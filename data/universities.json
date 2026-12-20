@@ -12,7 +12,12 @@
         {
           "name": "政治経済学部",
           "url": "https://www.waseda.jp/fpse/pse/",
-          "departments": null
+          "departments": [
+            "政治学科",
+            "経済学科",
+            "国際政治経済学科"
+          ],
+          "departments_source": "各学部公式サイト"
         },
         {
           "name": "法学部",
@@ -32,7 +37,16 @@
         {
           "name": "教育学部",
           "url": "https://www.waseda.jp/fedu/edu/",
-          "departments": null
+          "departments": [
+            "教育学科",
+            "国語国文学科",
+            "英語英文学科",
+            "社会科",
+            "理学科",
+            "数学科",
+            "複合文化学科"
+          ],
+          "departments_source": "各学部公式サイト"
         },
         {
           "name": "商学部",
@@ -42,17 +56,41 @@
         {
           "name": "基幹理工学部",
           "url": "http://www.fse.sci.waseda.ac.jp/",
-          "departments": null
+          "departments": [
+            "数学科",
+            "応用数理学科",
+            "機械科学・航空宇宙学科",
+            "電子物理システム学科",
+            "情報理工学科",
+            "情報通信学科",
+            "表現工学科"
+          ],
+          "departments_source": "各学部公式サイト"
         },
         {
           "name": "創造理工学部",
           "url": "https://souzou.w.waseda.jp/",
-          "departments": null
+          "departments": [
+            "建築学科",
+            "総合機械工学科",
+            "経営システム工学科",
+            "社会環境工学科",
+            "環境資源工学科"
+          ],
+          "departments_source": "各学部公式サイト"
         },
         {
           "name": "先進理工学部",
           "url": "http://www.ase.sci.waseda.ac.jp/",
-          "departments": null
+          "departments": [
+            "物理学科",
+            "応用物理学科",
+            "化学・生命化学科",
+            "応用化学科",
+            "生命医科学科",
+            "電気・情報生命工学科"
+          ],
+          "departments_source": "各学部公式サイト"
         },
         {
           "name": "社会科学部",
@@ -88,52 +126,94 @@
         {
           "name": "文学部",
           "url": "https://www.keio.ac.jp/ja/flet/",
-          "departments": null
+          "departments": [
+            "人文社会学科"
+          ],
+          "departments_source": "https://www.keio.ac.jp/ja/about/assets/data/2025-enrollment-quota.pdf"
         },
         {
           "name": "経済学部",
           "url": "https://www.keio.ac.jp/ja/econ/",
-          "departments": null
+          "departments": [
+            "経済学科"
+          ],
+          "departments_source": "https://www.keio.ac.jp/ja/about/assets/data/2025-enrollment-quota.pdf"
         },
         {
           "name": "法学部",
           "url": "https://www.keio.ac.jp/ja/law/",
-          "departments": null
+          "departments": [
+            "法律学科",
+            "政治学科"
+          ],
+          "departments_source": "https://www.keio.ac.jp/ja/about/assets/data/2025-enrollment-quota.pdf"
         },
         {
           "name": "商学部",
           "url": "https://www.keio.ac.jp/ja/fbc/",
-          "departments": null
+          "departments": [
+            "商学科"
+          ],
+          "departments_source": "https://www.keio.ac.jp/ja/about/assets/data/2025-enrollment-quota.pdf"
         },
         {
           "name": "医学部",
           "url": "https://www.keio.ac.jp/ja/med/",
-          "departments": null
+          "departments": [
+            "医学科"
+          ],
+          "departments_source": "https://www.keio.ac.jp/ja/about/assets/data/2025-enrollment-quota.pdf"
         },
         {
           "name": "理工学部",
           "url": "https://www.keio.ac.jp/ja/st/",
-          "departments": null
+          "departments": [
+            "機械工学科",
+            "電気情報工学科",
+            "応用化学科",
+            "物理情報工学科",
+            "管理工学科",
+            "数理科学科",
+            "物理学科",
+            "化学科",
+            "システムデザイン工学科",
+            "情報工学科",
+            "生命情報学科"
+          ],
+          "departments_source": "https://www.keio.ac.jp/ja/about/assets/data/2025-enrollment-quota.pdf"
         },
         {
           "name": "総合政策学部",
           "url": "https://www.keio.ac.jp/ja/sfc-pmei/",
-          "departments": null
+          "departments": [
+            "総合政策学科"
+          ],
+          "departments_source": "https://www.keio.ac.jp/ja/about/assets/data/2025-enrollment-quota.pdf"
         },
         {
           "name": "環境情報学部",
           "url": "https://www.keio.ac.jp/ja/sfc-pmei/",
-          "departments": null
+          "departments": [
+            "環境情報学科"
+          ],
+          "departments_source": "https://www.keio.ac.jp/ja/about/assets/data/2025-enrollment-quota.pdf"
         },
         {
           "name": "看護医療学部",
           "url": "https://www.keio.ac.jp/ja/nmc/",
-          "departments": null
+          "departments": [
+            "看護学科"
+          ],
+          "departments_source": "https://www.keio.ac.jp/ja/about/assets/data/2025-enrollment-quota.pdf"
         },
         {
           "name": "薬学部",
           "url": "https://www.keio.ac.jp/ja/pha/",
-          "departments": null
+          "departments": [
+            "薬学科",
+            "薬科学科"
+          ],
+          "departments_source": "https://www.keio.ac.jp/ja/about/assets/data/2025-enrollment-quota.pdf"
         }
       ]
     },
@@ -356,52 +436,100 @@
         {
           "name": "法学部",
           "url": "https://www.meiji.ac.jp/hogaku/index.html",
-          "departments": null
+          "departments": [
+            "法律学科"
+          ],
+          "departments_source": "https://www.meiji.ac.jp/koho/guide/meiji_univGB26.pdf"
         },
         {
           "name": "商学部",
           "url": "https://www.meiji.ac.jp/shogaku/index.html",
-          "departments": null
+          "departments": [
+            "商学科"
+          ],
+          "departments_source": "https://www.meiji.ac.jp/koho/guide/meiji_univGB26.pdf"
         },
         {
           "name": "政治経済学部",
           "url": "https://www.meiji.ac.jp/seikei/index.html",
-          "departments": null
+          "departments": [
+            "政治学科",
+            "経済学科",
+            "政策学科"
+          ],
+          "departments_source": "https://www.meiji.ac.jp/koho/guide/meiji_univGB26.pdf"
         },
         {
           "name": "文学部",
           "url": "https://www.meiji.ac.jp/bungaku/index.html",
-          "departments": null
+          "departments": [
+            "文学科",
+            "史学地理学科",
+            "心理社会学科"
+          ],
+          "departments_source": "https://www.meiji.ac.jp/koho/guide/meiji_univGB26.pdf"
         },
         {
           "name": "理工学部",
           "url": "https://www.meiji.ac.jp/sst/index.html",
-          "departments": null
+          "departments": [
+            "電気電子生命学科",
+            "機械工学科",
+            "機械情報工学科",
+            "建築学科",
+            "応用化学科",
+            "情報科学科",
+            "数学科",
+            "物理学科"
+          ],
+          "departments_source": "https://www.meiji.ac.jp/koho/guide/meiji_univGB26.pdf"
         },
         {
           "name": "農学部",
           "url": "https://www.meiji.ac.jp/agri/index.html",
-          "departments": null
+          "departments": [
+            "農学科",
+            "農芸化学科",
+            "生命科学科",
+            "食糧環境政策学科"
+          ],
+          "departments_source": "https://www.meiji.ac.jp/koho/guide/meiji_univGB26.pdf"
         },
         {
           "name": "経営学部",
           "url": "https://www.meiji.ac.jp/keiei/index.html",
-          "departments": null
+          "departments": [
+            "経営学科",
+            "会計学科",
+            "公共経営学科"
+          ],
+          "departments_source": "https://www.meiji.ac.jp/koho/guide/meiji_univGB26.pdf"
         },
         {
           "name": "情報コミュニケーション学部",
           "url": "https://www.meiji.ac.jp/infocom/index.html",
-          "departments": null
+          "departments": [
+            "情報コミュニケーション学科"
+          ],
+          "departments_source": "https://www.meiji.ac.jp/koho/guide/meiji_univGB26.pdf"
         },
         {
           "name": "国際日本学部",
           "url": "https://www.meiji.ac.jp/nippon/index.html",
-          "departments": null
+          "departments": [
+            "国際日本学科"
+          ],
+          "departments_source": "https://www.meiji.ac.jp/koho/guide/meiji_univGB26.pdf"
         },
         {
           "name": "総合数理学部",
           "url": "https://www.meiji.ac.jp/ims/index.html",
-          "departments": null
+          "departments": [
+            "現象数理統計学科",
+            "先端メディアサイエンス学科",
+            "ネットワークデザイン学科"
+          ],
+          "departments_source": "https://www.meiji.ac.jp/koho/guide/meiji_univGB26.pdf"
         }
       ]
     },
@@ -637,52 +765,98 @@
         {
           "name": "法学部",
           "url": "https://www.chuo-u.ac.jp/academics/faculties/law/",
-          "departments": null
+          "departments": [
+            "法律学科",
+            "政治学科",
+            "国際企業関係法学科"
+          ],
+          "departments_source": "https://www.chuo-u.ac.jp/media/gaiyo/gaiyo26-27_56.pdf"
         },
         {
           "name": "経済学部",
           "url": "https://www.chuo-u.ac.jp/academics/faculties/economics/",
-          "departments": null
+          "departments": [
+            "経済学科",
+            "経済情報システム学科",
+            "国際経済学科",
+            "公共・環境経済学科"
+          ],
+          "departments_source": "https://www.chuo-u.ac.jp/media/gaiyo/gaiyo26-27_56.pdf"
         },
         {
           "name": "商学部",
           "url": "https://www.chuo-u.ac.jp/academics/faculties/commerce/",
-          "departments": null
+          "departments": [
+            "経営学科",
+            "会計学科",
+            "国際マーケティング学科",
+            "金融学科"
+          ],
+          "departments_source": "https://www.chuo-u.ac.jp/media/gaiyo/gaiyo26-27_56.pdf"
         },
         {
           "name": "基幹理工学部",
           "url": "https://www.chuo-u.ac.jp/academics/faculties/fundamental/",
-          "departments": null
+          "departments": [
+            "数学科",
+            "物理学科",
+            "応用化学科",
+            "生命科学科"
+          ],
+          "departments_source": "https://www.chuo-u.ac.jp/media/gaiyo/gaiyo26-27_56.pdf"
         },
         {
           "name": "社会理工学部",
           "url": "https://www.chuo-u.ac.jp/academics/faculties/society/",
-          "departments": null
+          "departments": [
+            "都市環境学科",
+            "ビジネスデータサイエンス学科",
+            "人間総合理工学科"
+          ],
+          "departments_source": "https://www.chuo-u.ac.jp/media/gaiyo/gaiyo26-27_56.pdf"
         },
         {
           "name": "先進理工学部",
           "url": "https://www.chuo-u.ac.jp/academics/faculties/advanced/",
-          "departments": null
+          "departments": [
+            "精密機械工学科",
+            "電気電子情報通信工学科",
+            "情報工学科"
+          ],
+          "departments_source": "https://www.chuo-u.ac.jp/media/gaiyo/gaiyo26-27_56.pdf"
         },
         {
           "name": "文学部",
           "url": "https://www.chuo-u.ac.jp/academics/faculties/letters/",
-          "departments": null
+          "departments": [
+            "人文社会学科"
+          ],
+          "departments_source": "https://www.chuo-u.ac.jp/media/gaiyo/gaiyo26-27_56.pdf"
         },
         {
           "name": "総合政策学部",
           "url": "https://www.chuo-u.ac.jp/academics/faculties/policystudies/",
-          "departments": null
+          "departments": [
+            "政策科学科",
+            "国際政策文化学科"
+          ],
+          "departments_source": "https://www.chuo-u.ac.jp/media/gaiyo/gaiyo26-27_56.pdf"
         },
         {
           "name": "国際経営学部",
           "url": "https://www.chuo-u.ac.jp/academics/faculties/globalmanagement/",
-          "departments": null
+          "departments": [
+            "国際経営学科"
+          ],
+          "departments_source": "https://www.chuo-u.ac.jp/media/gaiyo/gaiyo26-27_56.pdf"
         },
         {
           "name": "国際情報学部",
           "url": "https://www.chuo-u.ac.jp/academics/faculties/itl/",
-          "departments": null
+          "departments": [
+            "国際情報学科"
+          ],
+          "departments_source": "https://www.chuo-u.ac.jp/media/gaiyo/gaiyo26-27_56.pdf"
         },
         {
           "name": "スポーツ情報学部",
@@ -703,77 +877,145 @@
         {
           "name": "法学部",
           "url": "https://www.hosei.ac.jp/hogaku",
-          "departments": null
+          "departments": [
+            "法律学科",
+            "政治学科",
+            "国際政治学科"
+          ],
+          "departments_source": "https://www.hosei.ac.jp/application/files/5817/8243/3878/712026.pdf"
         },
         {
           "name": "人間環境学部",
           "url": "https://www.hosei.ac.jp/ningenkankyo",
-          "departments": null
+          "departments": [
+            "人間環境学科"
+          ],
+          "departments_source": "https://www.hosei.ac.jp/application/files/5817/8243/3878/712026.pdf"
         },
         {
           "name": "文学部",
           "url": "https://www.hosei.ac.jp/bungaku",
-          "departments": null
+          "departments": [
+            "哲学科",
+            "日本文学科",
+            "英文学科",
+            "史学科",
+            "地理学科",
+            "心理学科"
+          ],
+          "departments_source": "https://www.hosei.ac.jp/application/files/5817/8243/3878/712026.pdf"
         },
         {
           "name": "キャリアデザイン学部",
           "url": "https://www.hosei.ac.jp/careerdesign",
-          "departments": null
+          "departments": [
+            "キャリアデザイン学科"
+          ],
+          "departments_source": "https://www.hosei.ac.jp/application/files/5817/8243/3878/712026.pdf"
         },
         {
           "name": "経営学部",
           "url": "https://www.hosei.ac.jp/keiei",
-          "departments": null
+          "departments": [
+            "経営学科",
+            "経営戦略学科",
+            "市場経営学科"
+          ],
+          "departments_source": "https://www.hosei.ac.jp/application/files/5817/8243/3878/712026.pdf"
         },
         {
           "name": "デザイン工学部",
           "url": "https://www.hosei.ac.jp/edn",
-          "departments": null
+          "departments": [
+            "建築学科",
+            "都市環境デザイン工学科",
+            "システムデザイン学科"
+          ],
+          "departments_source": "https://www.hosei.ac.jp/application/files/5817/8243/3878/712026.pdf"
         },
         {
           "name": "国際文化学部",
           "url": "https://www.hosei.ac.jp/kokusai",
-          "departments": null
+          "departments": [
+            "国際文化学科"
+          ],
+          "departments_source": "https://www.hosei.ac.jp/application/files/5817/8243/3878/712026.pdf"
         },
         {
           "name": "グローバル教養学部（GIS）",
           "url": "https://www.hosei.ac.jp/gis",
-          "departments": null
+          "departments": [
+            "グローバル教養学科"
+          ],
+          "departments_source": "https://www.hosei.ac.jp/application/files/5817/8243/3878/712026.pdf"
         },
         {
           "name": "経済学部",
           "url": "https://www.hosei.ac.jp/keizai",
-          "departments": null
+          "departments": [
+            "経済学科",
+            "国際経済学科",
+            "現代ビジネス学科"
+          ],
+          "departments_source": "https://www.hosei.ac.jp/application/files/5817/8243/3878/712026.pdf"
         },
         {
           "name": "社会学部",
           "url": "https://www.hosei.ac.jp/shakai",
-          "departments": null
+          "departments": [
+            "社会政策科学科",
+            "社会学科",
+            "メディア社会学科"
+          ],
+          "departments_source": "https://www.hosei.ac.jp/application/files/5817/8243/3878/712026.pdf"
         },
         {
           "name": "現代福祉学部",
           "url": "https://www.hosei.ac.jp/gendaifukushi",
-          "departments": null
+          "departments": [
+            "福祉コミュニティ学科",
+            "臨床心理学科"
+          ],
+          "departments_source": "https://www.hosei.ac.jp/application/files/5817/8243/3878/712026.pdf"
         },
         {
           "name": "スポーツ健康学部",
           "url": "https://www.hosei.ac.jp/sports",
-          "departments": null
+          "departments": [
+            "スポーツ健康学科"
+          ],
+          "departments_source": "https://www.hosei.ac.jp/application/files/5817/8243/3878/712026.pdf"
         },
         {
           "name": "情報科学部",
           "url": "https://cis.hosei.ac.jp/",
-          "departments": null
+          "departments": [
+            "コンピュータ科学科",
+            "ディジタルメディア学科"
+          ],
+          "departments_source": "https://www.hosei.ac.jp/application/files/5817/8243/3878/712026.pdf"
         },
         {
           "name": "理工学部",
           "url": "https://www.hosei.ac.jp/riko",
-          "departments": null
+          "departments": [
+            "機械工学科",
+            "電気電子学科",
+            "応用情報工学科",
+            "経営システム工学科",
+            "創生科学科"
+          ],
+          "departments_source": "https://www.hosei.ac.jp/application/files/5817/8243/3878/712026.pdf"
         },
         {
           "name": "生命科学部",
           "url": "https://www.hosei.ac.jp/seimei",
-          "departments": null
+          "departments": [
+            "生命機能学科",
+            "環境応用化学科",
+            "応用植物科学科"
+          ],
+          "departments_source": "https://www.hosei.ac.jp/application/files/5817/8243/3878/712026.pdf"
         }
       ]
     },
@@ -789,32 +1031,64 @@
         {
           "name": "法学部",
           "url": "https://www.univ.gakushuin.ac.jp/academics/law/",
-          "departments": null
+          "departments": [
+            "法学科",
+            "政治学科"
+          ],
+          "departments_source": "https://www.univ.gakushuin.ac.jp/academics/"
         },
         {
           "name": "経済学部",
           "url": "https://www.univ.gakushuin.ac.jp/academics/eco/",
-          "departments": null
+          "departments": [
+            "経済学科",
+            "経営学科"
+          ],
+          "departments_source": "https://www.univ.gakushuin.ac.jp/academics/"
         },
         {
           "name": "文学部",
           "url": "https://www.univ.gakushuin.ac.jp/academics/let/",
-          "departments": null
+          "departments": [
+            "哲学科",
+            "史学科",
+            "日本語日本文学科",
+            "英語英米文化学科",
+            "ドイツ語圏文化学科",
+            "フランス語圏文化学科",
+            "心理学科",
+            "教育学科"
+          ],
+          "departments_source": "https://www.univ.gakushuin.ac.jp/academics/"
         },
         {
           "name": "理学部",
           "url": "https://www.univ.gakushuin.ac.jp/academics/sci/",
-          "departments": null
+          "departments": [
+            "物理学科",
+            "化学科",
+            "数学科",
+            "生命科学科"
+          ],
+          "departments_source": "https://www.univ.gakushuin.ac.jp/academics/"
         },
         {
           "name": "国際社会科学部",
           "url": "https://www.univ.gakushuin.ac.jp/academics/iss/",
-          "departments": null
+          "departments": [
+            "国際社会科学科"
+          ],
+          "departments_source": "https://www.univ.gakushuin.ac.jp/academics/"
         },
         {
           "name": "国際文化交流学部",
           "url": "https://www.univ.gakushuin.ac.jp/academics/icr/",
-          "departments": null
+          "departments": [
+            "日本文化学科",
+            "国際コミュニケーション学科",
+            "英語コミュニケーション学科"
+          ],
+          "departments_source": "https://www.univ.gakushuin.ac.jp/academics/"
         }
       ]
     },
@@ -1145,7 +1419,7 @@
     }
   ],
   "_meta": {
-    "description": "対象15校と学部・学科一覧。departments が null の学部は学科一覧を未取得。",
+    "description": "対象15校と学部・学科一覧。departments が null の学部は、公式サイトで学科区分を確認できていない（学科なしの学部を含む可能性）。",
     "retrieved": "2026-12-20"
   }
 }
