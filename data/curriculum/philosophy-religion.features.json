@@ -254,16 +254,16 @@
    "christianity-intro": 2,
    "ethics": 2,
    "philosophy-intro": 2,
-   "bible": 1,
    "academic-skills": 1,
-   "church-history": 1,
-   "ministry-practice": 1,
-   "christian-ethics": 1,
-   "classical-language": 1,
    "aesthetics": 1,
-   "metaphysics": 1,
+   "bible": 1,
+   "christian-ethics": 1,
+   "church-history": 1,
+   "classical-language": 1,
+   "history-of-thought": 1,
    "logic": 1,
-   "history-of-thought": 1
+   "metaphysics": 1,
+   "ministry-practice": 1
   }
  }
 }

@@ -252,15 +252,15 @@
   "rare_threshold": 2,
   "base": [],
   "concept_counts": {
-   "intro-seminar": 2,
    "faculty-intro": 2,
-   "second-language": 1,
+   "intro-seminar": 2,
    "cross-discipline": 1,
-   "sociology-theory": 1,
-   "social-research": 1,
-   "seminar": 1,
-   "english-required": 1,
    "data-science": 1,
+   "english-required": 1,
+   "second-language": 1,
+   "seminar": 1,
+   "social-research": 1,
+   "sociology-theory": 1,
    "study-abroad": 1
   }
  }

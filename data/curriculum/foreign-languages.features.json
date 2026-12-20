@@ -880,22 +880,22 @@
    "english-academic": 5,
    "course-choice": 4,
    "lit-culture-intro": 3,
-   "research-methods": 3,
    "lit-history": 3,
+   "research-methods": 3,
    "area-history": 2,
-   "culture-society": 2,
    "comm-theory": 2,
-   "linguistics-intro": 2,
    "cultural-exchange": 2,
-   "critical-reading": 1,
-   "clil": 1,
-   "cultural-history": 1,
-   "intercultural": 1,
-   "global-studies": 1,
+   "culture-society": 2,
+   "linguistics-intro": 2,
    "academic-skills": 1,
-   "translation": 1,
+   "business-english": 1,
+   "clil": 1,
+   "critical-reading": 1,
+   "cultural-history": 1,
+   "global-studies": 1,
+   "intercultural": 1,
    "study-abroad": 1,
-   "business-english": 1
+   "translation": 1
   }
  }
 }

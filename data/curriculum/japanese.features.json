@@ -384,19 +384,19 @@
   "concept_counts": {
    "seminar-thesis": 6,
    "literary-history": 4,
-   "japanese-linguistics": 3,
-   "intro-seminar": 3,
    "course-choice": 3,
-   "research-methods": 2,
+   "intro-seminar": 3,
+   "japanese-linguistics": 3,
    "english-intensive": 2,
-   "modern-lit": 1,
+   "research-methods": 2,
+   "academic-writing": 1,
    "classical-chinese": 1,
    "classical-lit": 1,
-   "academic-writing": 1,
-   "ict-literacy": 1,
-   "japanese-lit-survey": 1,
    "comparative-culture": 1,
-   "japanese-culture": 1
+   "ict-literacy": 1,
+   "japanese-culture": 1,
+   "japanese-lit-survey": 1,
+   "modern-lit": 1
   }
  }
 }

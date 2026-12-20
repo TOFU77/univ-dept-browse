@@ -1351,19 +1351,19 @@
    "english-medium": 4,
    "finance": 4,
    "marketing": 4,
-   "seminar-thesis": 3,
    "public-management": 3,
-   "track-choice": 2,
-   "commerce": 2,
+   "seminar-thesis": 3,
    "area-studies": 2,
+   "commerce": 2,
+   "track-choice": 2,
    "business-law": 1,
    "career": 1,
-   "tech": 1,
    "design": 1,
-   "political-economy": 1,
-   "international-business": 1,
    "econ-history": 1,
-   "game-theory": 1
+   "game-theory": 1,
+   "international-business": 1,
+   "political-economy": 1,
+   "tech": 1
   }
  }
 }

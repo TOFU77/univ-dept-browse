@@ -1,0 +1,462 @@
+{
+ "_meta": {
+  "group_id": "chemistry",
+  "group_name": "化学",
+  "description": "学科ごとの『全員が通る科目』（必修・選択必修の中心・入口の仕組み）と、それを概念にそろえたタグ。",
+  "method": "docs/curriculum-concepts.md",
+  "retrieved": "2026-12-20"
+ },
+ "concepts": {
+  "physical-chem": "物理化学",
+  "organic-chem": "有機化学",
+  "inorganic-chem": "無機化学",
+  "analytical-chem": "分析化学",
+  "biochem": "生化学・生命化学",
+  "quantum-chem": "量子化学",
+  "chem-lab": "化学実験を学期ごとに積み上げる",
+  "math-physics-basics": "数学・物理の基礎も必修",
+  "bio-basics": "生物学・生命科学の基礎も必修",
+  "eng-practice": "電気計測・ものづくりなど理工共通の実習",
+  "programming": "情報処理・プログラミング",
+  "sci-english": "科学英語・英語で学ぶ化学",
+  "info-chem": "情報化学",
+  "colloquium": "輪講",
+  "seminar-thesis": "卒業研究が必修",
+  "research-project": "研究プロジェクト（学士課程の研究体験）"
+ },
+ "departments": [
+  {
+   "university": "waseda",
+   "faculty": "先進理工学部",
+   "department": "化学・生命化学科",
+   "year": 2022,
+   "required": [
+    "基礎化学演習、基礎化学A・B",
+    "無機化学A・B、有機化学A〜C、物理化学A〜C、生命化学A〜C、分析化学概論",
+    "無機分析化学実験、有機化学演習・実験、生命化学実験、機器分析実験、物理化学演習・実験",
+    "卒業論文"
+   ],
+   "tags": [
+    "inorganic-chem",
+    "organic-chem",
+    "physical-chem",
+    "biochem",
+    "analytical-chem",
+    "chem-lab",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": "公開されている学部要項は2022年度版（最新版はMyWasedaのログインが必要）。",
+   "source_url": "https://www.waseda.jp/fsci/assets/uploads/2022/02/28_Student-Handbook-2022.pdf",
+   "features": [],
+   "weak_features": [],
+   "standard_type": true,
+   "shared_with_some": [
+    {
+     "concept": "biochem",
+     "label": "生化学・生命化学",
+     "departments_with_it": 4
+    }
+   ]
+  },
+  {
+   "university": "keio",
+   "faculty": "理工学部",
+   "department": "化学科",
+   "year": 2026,
+   "required": [
+    "2年次の学科必修: 化学統計熱力学（物理化学基礎第1）、理工学基礎実験、基礎化学実験、生体物質化学基礎、無機分析基礎第2・第3"
+   ],
+   "tags": [
+    "physical-chem",
+    "chem-lab",
+    "biochem",
+    "inorganic-chem",
+    "analytical-chem"
+   ],
+   "reference": [],
+   "note": "日吉（1・2年）の履修案内にある2年次の学科必修だけで判断（3・4年次の必修一覧は公開資料で見つからず）。全学科で基礎教育科目28単位と英語・もう1言語が必修。",
+   "source_url": "https://www.students.keio.ac.jp/hy/class/registration/files/h_rikou.pdf",
+   "features": [],
+   "weak_features": [],
+   "standard_type": true,
+   "shared_with_some": [
+    {
+     "concept": "biochem",
+     "label": "生化学・生命化学",
+     "departments_with_it": 4
+    }
+   ]
+  },
+  {
+   "university": "tus",
+   "faculty": "理学部第一部",
+   "department": "化学科",
+   "year": 2026,
+   "required": [
+    "無機化学1A・1B・2、分析化学、物理化学1A〜3B、有機化学1A〜3、生化学1・2",
+    "1年次化学実験、一般化学実験、有機化学実験、無機及分析化学実験、物理化学実験",
+    "化学1・2、数学1・2及演習、物理学1・2",
+    "選択必修: 卒業研究、化学数学"
+   ],
+   "tags": [
+    "inorganic-chem",
+    "analytical-chem",
+    "physical-chem",
+    "organic-chem",
+    "biochem",
+    "chem-lab",
+    "math-physics-basics"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.tus.ac.jp/academics/subject_system/files/ri1_che_fac_system_2026.pdf",
+   "weak_tags": [
+    "seminar-thesis"
+   ],
+   "features": [],
+   "weak_features": [],
+   "standard_type": true,
+   "shared_with_some": [
+    {
+     "concept": "biochem",
+     "label": "生化学・生命化学",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "math-physics-basics",
+     "label": "数学・物理の基礎も必修",
+     "departments_with_it": 4
+    }
+   ]
+  },
+  {
+   "university": "tus",
+   "faculty": "理学部第二部",
+   "department": "化学科",
+   "year": 2026,
+   "required": [
+    "必修: 微分積分学1・2、応用物理学1・2、生物学1・2、卒業研究",
+    "化学の中核科目は選択必修"
+   ],
+   "tags": [
+    "math-physics-basics",
+    "bio-basics",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": "理学部第二部（夜間）。科目系統図の色分けで化学の中核が選択必修に見えるが、凡例の色の読み違いの可能性があり要確認。",
+   "source_url": "https://www.tus.ac.jp/academics/subject_system/files/ri2_che_fac_system_2026.pdf",
+   "weak_tags": [
+    "physical-chem",
+    "organic-chem",
+    "inorganic-chem",
+    "analytical-chem"
+   ],
+   "features": [],
+   "weak_features": [],
+   "standard_type": true,
+   "shared_with_some": [
+    {
+     "concept": "bio-basics",
+     "label": "生物学・生命科学の基礎も必修",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "math-physics-basics",
+     "label": "数学・物理の基礎も必修",
+     "departments_with_it": 4
+    }
+   ]
+  },
+  {
+   "university": "aoyama",
+   "faculty": "理工学部",
+   "department": "化学・生命科学科",
+   "year": 2026,
+   "required": [
+    "理工学部共通の必修: 物理基礎実験、化学基礎実験、電気計測実験、ものづくり実習、情報処理実習",
+    "学科の必修: 物質分析化学実験、物理化学実験、有機化学実験、生命科学実験Ⅰ",
+    "輪講、卒業研究"
+   ],
+   "tags": [
+    "chem-lab",
+    "eng-practice",
+    "programming",
+    "bio-basics",
+    "colloquium",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": "講義科目に必修はなく、実験・実習が必修の中心。",
+   "source_url": "https://www.aoyama.ac.jp/wp-content/uploads/2026/03/2026授業要覧-理工学部.pdf",
+   "features": [
+    {
+     "concept": "eng-practice",
+     "label": "電気計測・ものづくりなど理工共通の実習",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "programming",
+     "label": "情報処理・プログラミング",
+     "departments_with_it": 1
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "bio-basics",
+     "label": "生物学・生命科学の基礎も必修",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "colloquium",
+     "label": "輪講",
+     "departments_with_it": 3
+    }
+   ]
+  },
+  {
+   "university": "rikkyo",
+   "faculty": "理学部",
+   "department": "化学科",
+   "year": 2026,
+   "required": [
+    "基礎化学実験、物理化学入門、分析化学入門、有機化学入門、無機化学入門、数学（化）、物理学1",
+    "化学実験A・B・C、物理化学1・2、分析化学1、有機化学1・2、無機化学1、反応速度論、有機構造決定法",
+    "科学英語（化）、輪講、卒業研究"
+   ],
+   "tags": [
+    "chem-lab",
+    "physical-chem",
+    "analytical-chem",
+    "organic-chem",
+    "inorganic-chem",
+    "math-physics-basics",
+    "sci-english",
+    "colloquium",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.rikkyo.ac.jp/about/disclosure/educational_policy/qo9edr000000egc2-att/science_department_03.pdf",
+   "features": [
+    {
+     "concept": "sci-english",
+     "label": "科学英語・英語で学ぶ化学",
+     "departments_with_it": 2
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "colloquium",
+     "label": "輪講",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "math-physics-basics",
+     "label": "数学・物理の基礎も必修",
+     "departments_with_it": 4
+    }
+   ]
+  },
+  {
+   "university": "gakushuin",
+   "faculty": "理学部",
+   "department": "化学科",
+   "year": 2026,
+   "required": [
+    "数学1〜3・数学演習、物理学1〜4、基礎生命科学、基礎科学実験",
+    "無機化学Ⅰ〜Ⅲ、有機化学概論Ⅰ・Ⅱ、有機化学Ⅰ・Ⅱ、物理化学Ⅰ〜Ⅳ、分析化学1・2",
+    "化学実験1〜3、化学輪講、化学特別研究（必修79単位）"
+   ],
+   "tags": [
+    "math-physics-basics",
+    "bio-basics",
+    "inorganic-chem",
+    "organic-chem",
+    "physical-chem",
+    "analytical-chem",
+    "chem-lab",
+    "colloquium",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.univ.gakushuin.ac.jp/life/docs/2026%20%E5%AD%A6%E7%BF%92%E9%99%A2%E5%A4%A7%E5%AD%A6%204%E3%80%8C%E7%90%86%E5%AD%A6%E9%83%A8%20%E5%B1%A5%E4%BF%AE%E8%A6%81%E8%A6%A7%E3%80%8D.pdf",
+   "features": [],
+   "weak_features": [],
+   "standard_type": true,
+   "shared_with_some": [
+    {
+     "concept": "bio-basics",
+     "label": "生物学・生命科学の基礎も必修",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "colloquium",
+     "label": "輪講",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "math-physics-basics",
+     "label": "数学・物理の基礎も必修",
+     "departments_with_it": 4
+    }
+   ]
+  },
+  {
+   "university": "jwu",
+   "faculty": "理学部",
+   "department": "化学生命科学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "学科のカリキュラムページがJavaScriptで表示され、科目一覧を取得できなかった。",
+   "source_url": "https://www.jwu.ac.jp/unv/academics/science/curriculum/curriculum.html"
+  },
+  {
+   "university": "utokyo",
+   "faculty": "理学部",
+   "department": "化学科",
+   "year": 2026,
+   "required": [
+    "物理化学・有機化学・無機化学・分析化学・生物化学・情報化学をバランスよく学ぶ",
+    "演習実験で洞察力と判断力を養う",
+    "授業は英語で行う"
+   ],
+   "tags": [
+    "physical-chem",
+    "organic-chem",
+    "inorganic-chem",
+    "analytical-chem",
+    "biochem",
+    "info-chem",
+    "chem-lab",
+    "sci-english"
+   ],
+   "reference": [],
+   "note": "東大理学部の必修科目名（理学部規則の別表）は公開PDFに載っていないため、理学部公式の学科紹介にある「必修」の記述から記入。",
+   "source_url": "https://www.s.u-tokyo.ac.jp/ja/overview/faculty02.html",
+   "features": [
+    {
+     "concept": "info-chem",
+     "label": "情報化学",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "sci-english",
+     "label": "科学英語・英語で学ぶ化学",
+     "departments_with_it": 2
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "biochem",
+     "label": "生化学・生命化学",
+     "departments_with_it": 4
+    }
+   ]
+  },
+  {
+   "university": "isct",
+   "faculty": "理学院",
+   "department": "化学系",
+   "year": 2025,
+   "required": [
+    "無機化学第一・第二、基礎分析化学、量子化学序論、化学統計熱力学、反応物理化学序論、有機化学第一〜第三",
+    "無機・分析化学、物理化学、有機化学の基礎実験と総合実験",
+    "研究プロジェクト、学士特定課題研究"
+   ],
+   "tags": [
+    "inorganic-chem",
+    "analytical-chem",
+    "quantum-chem",
+    "physical-chem",
+    "organic-chem",
+    "chem-lab",
+    "research-project",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": "学修案内2025の◎（必修）科目。科学大は全系で「研究プロジェクト」と「学士特定課題研究」が必修。",
+   "source_url": "https://www.titech.ac.jp/guide/guide_2025/gakubu1/pdf/26-03.pdf",
+   "features": [
+    {
+     "concept": "quantum-chem",
+     "label": "量子化学",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "research-project",
+     "label": "研究プロジェクト（学士課程の研究体験）",
+     "departments_with_it": 1
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": []
+  }
+ ],
+ "_analysis": {
+  "departments_with_data": 9,
+  "base_threshold": 0.6,
+  "rare_threshold": 2,
+  "base": [
+   {
+    "concept": "chem-lab",
+    "label": "化学実験を学期ごとに積み上げる",
+    "departments_with_it": 8
+   },
+   {
+    "concept": "analytical-chem",
+    "label": "分析化学",
+    "departments_with_it": 7
+   },
+   {
+    "concept": "inorganic-chem",
+    "label": "無機化学",
+    "departments_with_it": 7
+   },
+   {
+    "concept": "physical-chem",
+    "label": "物理化学",
+    "departments_with_it": 7
+   },
+   {
+    "concept": "organic-chem",
+    "label": "有機化学",
+    "departments_with_it": 6
+   },
+   {
+    "concept": "seminar-thesis",
+    "label": "卒業研究が必修",
+    "departments_with_it": 6
+   }
+  ],
+  "concept_counts": {
+   "chem-lab": 8,
+   "analytical-chem": 7,
+   "inorganic-chem": 7,
+   "physical-chem": 7,
+   "organic-chem": 6,
+   "seminar-thesis": 6,
+   "biochem": 4,
+   "math-physics-basics": 4,
+   "bio-basics": 3,
+   "colloquium": 3,
+   "sci-english": 2,
+   "eng-practice": 1,
+   "info-chem": 1,
+   "programming": 1,
+   "quantum-chem": 1,
+   "research-project": 1
+  }
+ }
+}

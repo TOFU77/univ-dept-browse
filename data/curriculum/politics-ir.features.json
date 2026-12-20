@@ -591,23 +591,23 @@
   "concept_counts": {
    "political-science": 7,
    "ir": 6,
-   "political-theory": 5,
    "intro-seminar": 5,
+   "political-theory": 5,
    "english-intensive": 4,
    "comparative-politics": 3,
+   "constitution": 3,
    "economics": 3,
    "sociology": 3,
-   "constitution": 3,
-   "writing": 2,
-   "public-admin": 2,
-   "stats": 2,
-   "public-philosophy": 2,
-   "law-basics": 2,
    "course-choice": 2,
-   "math": 1,
+   "law-basics": 2,
+   "public-admin": 2,
+   "public-philosophy": 2,
+   "stats": 2,
+   "writing": 2,
+   "field-spread": 1,
    "game-theory": 1,
    "japanese-politics": 1,
-   "field-spread": 1
+   "math": 1
   }
  }
 }

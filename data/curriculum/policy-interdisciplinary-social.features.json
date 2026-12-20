@@ -330,17 +330,17 @@
   "concept_counts": {
    "intro-seminar": 4,
    "policy-intro": 4,
-   "english-intensive": 2,
    "course-choice": 2,
-   "stats": 2,
+   "english-intensive": 2,
    "seminar-thesis": 2,
    "social-research": 2,
-   "writing": 1,
-   "social-science-intro": 1,
-   "free-choice": 1,
-   "culture-policy": 1,
+   "stats": 2,
    "community": 1,
-   "info-science": 1
+   "culture-policy": 1,
+   "free-choice": 1,
+   "info-science": 1,
+   "social-science-intro": 1,
+   "writing": 1
   }
  }
 }

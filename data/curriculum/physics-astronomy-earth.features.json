@@ -1,0 +1,1079 @@
+{
+ "_meta": {
+  "group_id": "physics-astronomy-earth",
+  "group_name": "物理・天文・地球",
+  "description": "学科ごとの『全員が通る科目』（必修・選択必修の中心・入口の仕組み）と、それを概念にそろえたタグ。",
+  "method": "docs/curriculum-concepts.md",
+  "retrieved": "2026-12-20"
+ },
+ "concepts": {
+  "mechanics": "力学",
+  "em": "電磁気学",
+  "quantum": "量子力学",
+  "stat-mech": "熱力学・統計力学",
+  "analytical-mech": "解析力学",
+  "math-physics": "物理数学（物理のための数学）",
+  "waves": "振動・波動",
+  "relativity": "相対論",
+  "optics-solid": "物性・光学・半導体",
+  "phys-lab": "物理学実験を学期ごとに積み上げる",
+  "programming": "計算機・プログラミング",
+  "electric-circuits": "電気回路・電子回路",
+  "measurement": "電気計測・ものづくり実習",
+  "chem-bio-basics": "化学・生命科学の基礎も必修",
+  "colloquium": "輪講・特別講義・ゼミ",
+  "seminar-thesis": "卒業研究が必修",
+  "research-project": "研究プロジェクト（学士課程の研究体験）",
+  "astronomy": "天文学と観測実習",
+  "earth-planet": "地球惑星科学",
+  "field-work": "野外調査・実習",
+  "data-analysis": "観測データ解析・シミュレーション",
+  "biology-track": "生物学（形態学実験・生態学実習）"
+ },
+ "departments": [
+  {
+   "university": "waseda",
+   "faculty": "教育学部",
+   "department": "理学科",
+   "year": 2025,
+   "required": [
+    "生物学専修: 生物学基礎実験Ⅰ・Ⅱ、生物学実験Ⅰ〜Ⅷ、動物形態学・実験、植物形態学・実験、生物学特殊演習、卒業研究。選択必修で生態学・実習か海洋生物学・実習",
+    "地球科学専修: 地球科学演習（3年）、演習と卒業研究（4年）。教職課程表では地質学入門、惑星地球の変動と進化、惑星地球科学入門が専門必修"
+   ],
+   "tags": [
+    "seminar-thesis",
+    "field-work"
+   ],
+   "reference": [],
+   "note": "生物学専修と地球科学専修に分かれる。共通は卒業研究と野外実習、専修の分野は弱いタグ。必修の全科目名の表はなく、注意事項と教職課程表から拾った。",
+   "source_url": "https://www.waseda.jp/fedu/edu/assets/uploads/2025/03/courseguide_science_2025.pdf",
+   "weak_tags": [
+    "biology-track",
+    "earth-planet"
+   ],
+   "features": [
+    {
+     "concept": "field-work",
+     "label": "野外調査・実習",
+     "departments_with_it": 2
+    }
+   ],
+   "weak_features": [
+    {
+     "concept": "biology-track",
+     "label": "生物学（形態学実験・生態学実習）",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "earth-planet",
+     "label": "地球惑星科学",
+     "departments_with_it": 4
+    }
+   ],
+   "standard_type": false,
+   "shared_with_some": []
+  },
+  {
+   "university": "waseda",
+   "faculty": "先進理工学部",
+   "department": "物理学科",
+   "year": 2022,
+   "required": [
+    "物理学研究ゼミナール、物理入門、波の物理、物理学演習A",
+    "数学: 数学概論A、場の数理、常微分方程式、複素関数論1・2、フーリエ解析",
+    "解析力学、電磁気学A・B、量子力学A・B、熱力学、統計力学A",
+    "物理実験B、卒業研究"
+   ],
+   "tags": [
+    "waves",
+    "analytical-mech",
+    "em",
+    "quantum",
+    "stat-mech",
+    "math-physics",
+    "phys-lab",
+    "colloquium",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": "公開されている学部要項は2022年度版（最新版はMyWasedaのログインが必要）。",
+   "source_url": "https://www.waseda.jp/fsci/assets/uploads/2022/02/28_Student-Handbook-2022.pdf",
+   "features": [],
+   "weak_features": [],
+   "standard_type": true,
+   "shared_with_some": [
+    {
+     "concept": "waves",
+     "label": "振動・波動",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "colloquium",
+     "label": "輪講・特別講義・ゼミ",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "analytical-mech",
+     "label": "解析力学",
+     "departments_with_it": 7
+    },
+    {
+     "concept": "em",
+     "label": "電磁気学",
+     "departments_with_it": 10
+    },
+    {
+     "concept": "quantum",
+     "label": "量子力学",
+     "departments_with_it": 10
+    },
+    {
+     "concept": "stat-mech",
+     "label": "熱力学・統計力学",
+     "departments_with_it": 10
+    }
+   ]
+  },
+  {
+   "university": "waseda",
+   "faculty": "先進理工学部",
+   "department": "応用物理学科",
+   "year": 2022,
+   "required": [
+    "物理学科と共通の必修（物理入門、波の物理、解析力学、電磁気学、量子力学、熱力学、統計力学、物理数学）",
+    "学科独自: 回路理論A、Cプログラミング入門、応用物理学実験B",
+    "卒業研究"
+   ],
+   "tags": [
+    "waves",
+    "analytical-mech",
+    "em",
+    "quantum",
+    "stat-mech",
+    "math-physics",
+    "electric-circuits",
+    "programming",
+    "phys-lab",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": "公開されている学部要項は2022年度版（最新版はMyWasedaのログインが必要）。",
+   "source_url": "https://www.waseda.jp/fsci/assets/uploads/2022/02/28_Student-Handbook-2022.pdf",
+   "features": [
+    {
+     "concept": "electric-circuits",
+     "label": "電気回路・電子回路",
+     "departments_with_it": 2
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "waves",
+     "label": "振動・波動",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "analytical-mech",
+     "label": "解析力学",
+     "departments_with_it": 7
+    },
+    {
+     "concept": "programming",
+     "label": "計算機・プログラミング",
+     "departments_with_it": 8
+    },
+    {
+     "concept": "em",
+     "label": "電磁気学",
+     "departments_with_it": 10
+    },
+    {
+     "concept": "quantum",
+     "label": "量子力学",
+     "departments_with_it": 10
+    },
+    {
+     "concept": "stat-mech",
+     "label": "熱力学・統計力学",
+     "departments_with_it": 10
+    }
+   ]
+  },
+  {
+   "university": "keio",
+   "faculty": "理工学部",
+   "department": "物理情報工学科",
+   "year": 2026,
+   "required": [
+    "2年次の学科必修: 電気回路同演習、電磁気学同演習、物理情報数学A・B・C、理工学基礎実験、電子回路同演習、熱物理、プログラミング基礎同演習、量子力学入門"
+   ],
+   "tags": [
+    "electric-circuits",
+    "em",
+    "math-physics",
+    "phys-lab",
+    "stat-mech",
+    "programming",
+    "quantum"
+   ],
+   "reference": [],
+   "note": "日吉（1・2年）の履修案内にある2年次の学科必修だけで判断（3・4年次の必修一覧は公開資料で見つからず）。全学科で基礎教育科目28単位と英語・もう1言語が必修。",
+   "source_url": "https://www.students.keio.ac.jp/hy/class/registration/files/h_rikou.pdf",
+   "features": [
+    {
+     "concept": "electric-circuits",
+     "label": "電気回路・電子回路",
+     "departments_with_it": 2
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "programming",
+     "label": "計算機・プログラミング",
+     "departments_with_it": 8
+    },
+    {
+     "concept": "em",
+     "label": "電磁気学",
+     "departments_with_it": 10
+    },
+    {
+     "concept": "quantum",
+     "label": "量子力学",
+     "departments_with_it": 10
+    },
+    {
+     "concept": "stat-mech",
+     "label": "熱力学・統計力学",
+     "departments_with_it": 10
+    }
+   ]
+  },
+  {
+   "university": "keio",
+   "faculty": "理工学部",
+   "department": "物理学科",
+   "year": 2026,
+   "required": [
+    "2年次の学科必修: 解析力学、理工学基礎実験、量子力学入門、電磁気学第1、熱力学、物理数学、量子力学第1"
+   ],
+   "tags": [
+    "analytical-mech",
+    "phys-lab",
+    "quantum",
+    "em",
+    "stat-mech",
+    "math-physics"
+   ],
+   "reference": [],
+   "note": "日吉（1・2年）の履修案内にある2年次の学科必修だけで判断（3・4年次の必修一覧は公開資料で見つからず）。全学科で基礎教育科目28単位と英語・もう1言語が必修。",
+   "source_url": "https://www.students.keio.ac.jp/hy/class/registration/files/h_rikou.pdf",
+   "features": [],
+   "weak_features": [],
+   "standard_type": true,
+   "shared_with_some": [
+    {
+     "concept": "analytical-mech",
+     "label": "解析力学",
+     "departments_with_it": 7
+    },
+    {
+     "concept": "em",
+     "label": "電磁気学",
+     "departments_with_it": 10
+    },
+    {
+     "concept": "quantum",
+     "label": "量子力学",
+     "departments_with_it": 10
+    },
+    {
+     "concept": "stat-mech",
+     "label": "熱力学・統計力学",
+     "departments_with_it": 10
+    }
+   ]
+  },
+  {
+   "university": "tus",
+   "faculty": "理学部第一部",
+   "department": "物理学科",
+   "year": 2026,
+   "required": [
+    "必修: 物理学序論、力学1、物理数学1A・1B、物理学実験1〜3、物理学、卒業研究",
+    "選択必修（専門）: 力学2、物理数学2、相対論、電磁気学1〜3、量子力学1〜3、熱力学、統計力学1・2"
+   ],
+   "tags": [
+    "mechanics",
+    "math-physics",
+    "phys-lab",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": "理学部第一部。科目系統図の色分け（必修／選択必修）を読み取り。電磁気・量子・統計は選択必修。",
+   "source_url": "https://www.tus.ac.jp/academics/subject_system/files/ri1_phy_fac_system_2026.pdf",
+   "weak_tags": [
+    "em",
+    "quantum",
+    "stat-mech",
+    "relativity"
+   ],
+   "features": [],
+   "weak_features": [
+    {
+     "concept": "relativity",
+     "label": "相対論",
+     "departments_with_it": 2
+    }
+   ],
+   "standard_type": true,
+   "shared_with_some": [
+    {
+     "concept": "mechanics",
+     "label": "力学",
+     "departments_with_it": 6
+    }
+   ]
+  },
+  {
+   "university": "tus",
+   "faculty": "理学部第一部",
+   "department": "応用物理学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "2023年度から募集停止（先進工学部 物理工学科に改組）。集計から外した。",
+   "source_url": null
+  },
+  {
+   "university": "tus",
+   "faculty": "創域理工学部",
+   "department": "先端物理学科",
+   "year": 2026,
+   "required": [
+    "基幹基礎・専門基礎（必修）: 力学A・B、電磁気学A・B、ベクトル解析、線形代数1、微分積分学、コンピュータリテラシー、基礎数学演習",
+    "専門必修: 物理学実験1A〜3B、物理学特別講義1A・1B、物理数学A、解析力学、量子力学入門・量子力学1、振動と波動、熱力学、統計力学1、電磁気学演習",
+    "卒業研究A・B"
+   ],
+   "tags": [
+    "mechanics",
+    "em",
+    "math-physics",
+    "analytical-mech",
+    "quantum",
+    "waves",
+    "stat-mech",
+    "phys-lab",
+    "colloquium",
+    "programming",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": "創域理工学部。科目系統図（画像）から読み取り。",
+   "source_url": "https://www.tus.ac.jp/academics/subject_system/files/riko_phy_fac_system_2026.pdf",
+   "features": [],
+   "weak_features": [],
+   "standard_type": true,
+   "shared_with_some": [
+    {
+     "concept": "waves",
+     "label": "振動・波動",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "colloquium",
+     "label": "輪講・特別講義・ゼミ",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "mechanics",
+     "label": "力学",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "analytical-mech",
+     "label": "解析力学",
+     "departments_with_it": 7
+    },
+    {
+     "concept": "programming",
+     "label": "計算機・プログラミング",
+     "departments_with_it": 8
+    },
+    {
+     "concept": "em",
+     "label": "電磁気学",
+     "departments_with_it": 10
+    },
+    {
+     "concept": "quantum",
+     "label": "量子力学",
+     "departments_with_it": 10
+    },
+    {
+     "concept": "stat-mech",
+     "label": "熱力学・統計力学",
+     "departments_with_it": 10
+    }
+   ]
+  },
+  {
+   "university": "tus",
+   "faculty": "先進工学部",
+   "department": "物理工学科",
+   "year": 2026,
+   "required": [
+    "必修: コンピュータ基礎1・2、卒業研究",
+    "選択必修: 固体物理A〜D、材料科学、半導体物理、光学ほか"
+   ],
+   "tags": [
+    "programming",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": "先進工学部（旧 理学部第一部 応用物理学科）。必修が少なく、物性・光学系の選択必修が中心。",
+   "source_url": "https://www.tus.ac.jp/academics/subject_system/files/senshin_ade_fac_system_2026.pdf",
+   "weak_tags": [
+    "optics-solid"
+   ],
+   "features": [],
+   "weak_features": [
+    {
+     "concept": "optics-solid",
+     "label": "物性・光学・半導体",
+     "departments_with_it": 2
+    }
+   ],
+   "standard_type": true,
+   "shared_with_some": [
+    {
+     "concept": "programming",
+     "label": "計算機・プログラミング",
+     "departments_with_it": 8
+    }
+   ]
+  },
+  {
+   "university": "tus",
+   "faculty": "理学部第二部",
+   "department": "物理学科",
+   "year": 2026,
+   "required": [
+    "専門必修: 線形代数学A・B、物理数学1・2、ベクトル解析、力学A・B、入門相対論、電磁気学1A・1B、振動波動学、入門量子力学、量子力学1A・1B、熱力学、統計力学1",
+    "物理学実験A・B、基礎物理学実験A・B、卒業研究A"
+   ],
+   "tags": [
+    "math-physics",
+    "mechanics",
+    "relativity",
+    "em",
+    "waves",
+    "quantum",
+    "stat-mech",
+    "phys-lab",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": "理学部第二部（夜間）。科目系統図の色分けを読み取り。",
+   "source_url": "https://www.tus.ac.jp/academics/subject_system/files/ri2_phy_fac_system_2026.pdf",
+   "features": [
+    {
+     "concept": "relativity",
+     "label": "相対論",
+     "departments_with_it": 1
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "waves",
+     "label": "振動・波動",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "mechanics",
+     "label": "力学",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "em",
+     "label": "電磁気学",
+     "departments_with_it": 10
+    },
+    {
+     "concept": "quantum",
+     "label": "量子力学",
+     "departments_with_it": 10
+    },
+    {
+     "concept": "stat-mech",
+     "label": "熱力学・統計力学",
+     "departments_with_it": 10
+    }
+   ]
+  },
+  {
+   "university": "meiji",
+   "faculty": "理工学部",
+   "department": "物理学科",
+   "year": 2027,
+   "required": [
+    "必修: 物理学実験1〜4、ゼミナール1・2、卒業研究1・2",
+    "選択必修: 量子力学1・2、統計力学1・2、物理数学3"
+   ],
+   "tags": [
+    "phys-lab",
+    "colloquium",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": "ガイドブックの科目アイコン（必修・選択必修）を読み取り。力学・電磁気学は印のない主要科目。",
+   "source_url": "https://www.meiji.ac.jp/koho/guidebook/undergraduate/2027_05_sst.pdf",
+   "weak_tags": [
+    "quantum",
+    "stat-mech",
+    "math-physics"
+   ],
+   "features": [],
+   "weak_features": [],
+   "standard_type": true,
+   "shared_with_some": [
+    {
+     "concept": "colloquium",
+     "label": "輪講・特別講義・ゼミ",
+     "departments_with_it": 6
+    }
+   ]
+  },
+  {
+   "university": "aoyama",
+   "faculty": "理工学部",
+   "department": "物理科学科",
+   "year": 2026,
+   "required": [
+    "理工学部共通の必修: 物理基礎実験、化学基礎実験、電気計測実験、ものづくり実習、情報処理実習",
+    "学科の必修: 力学Ⅰ・Ⅱ、線形代数ⅠA・B、解析学ⅠA・B、基礎物理数学、物理計測基礎実験Ⅰ・Ⅱ、コンピュータプログラミング演習、コンピュータアプリケーション演習、物理専門実験",
+    "電磁気学、量子力学Ⅰ、統計力学Ⅰ",
+    "物理学輪講、卒業研究"
+   ],
+   "tags": [
+    "mechanics",
+    "math-physics",
+    "phys-lab",
+    "measurement",
+    "chem-bio-basics",
+    "programming",
+    "em",
+    "quantum",
+    "stat-mech",
+    "colloquium",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.aoyama.ac.jp/wp-content/uploads/2026/03/2026授業要覧-理工学部.pdf",
+   "features": [
+    {
+     "concept": "measurement",
+     "label": "電気計測・ものづくり実習",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "chem-bio-basics",
+     "label": "化学・生命科学の基礎も必修",
+     "departments_with_it": 2
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "colloquium",
+     "label": "輪講・特別講義・ゼミ",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "mechanics",
+     "label": "力学",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "programming",
+     "label": "計算機・プログラミング",
+     "departments_with_it": 8
+    },
+    {
+     "concept": "em",
+     "label": "電磁気学",
+     "departments_with_it": 10
+    },
+    {
+     "concept": "quantum",
+     "label": "量子力学",
+     "departments_with_it": 10
+    },
+    {
+     "concept": "stat-mech",
+     "label": "熱力学・統計力学",
+     "departments_with_it": 10
+    }
+   ]
+  },
+  {
+   "university": "rikkyo",
+   "faculty": "理学部",
+   "department": "物理学科",
+   "year": 2026,
+   "required": [
+    "物理学概論、力学1・2、熱力学、基礎物理学演習1・2、微分積分1・2、線形代数1・2、基礎数学演習",
+    "コンピュータ実験1・2、基礎物理実験、物理学実験1",
+    "解析力学、波動と量子、電磁気学1・2、物理数学1・2、物理学演習1・2、量子力学1、統計力学1（各演習つき）",
+    "卒業研究1・2"
+   ],
+   "tags": [
+    "mechanics",
+    "stat-mech",
+    "analytical-mech",
+    "waves",
+    "em",
+    "math-physics",
+    "quantum",
+    "programming",
+    "phys-lab",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.rikkyo.ac.jp/about/disclosure/educational_policy/qo9edr000000egc2-att/science_department_02.pdf",
+   "features": [],
+   "weak_features": [],
+   "standard_type": true,
+   "shared_with_some": [
+    {
+     "concept": "waves",
+     "label": "振動・波動",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "mechanics",
+     "label": "力学",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "analytical-mech",
+     "label": "解析力学",
+     "departments_with_it": 7
+    },
+    {
+     "concept": "programming",
+     "label": "計算機・プログラミング",
+     "departments_with_it": 8
+    },
+    {
+     "concept": "em",
+     "label": "電磁気学",
+     "departments_with_it": 10
+    },
+    {
+     "concept": "quantum",
+     "label": "量子力学",
+     "departments_with_it": 10
+    },
+    {
+     "concept": "stat-mech",
+     "label": "熱力学・統計力学",
+     "departments_with_it": 10
+    }
+   ]
+  },
+  {
+   "university": "chuo",
+   "faculty": "基幹理工学部",
+   "department": "物理学科",
+   "year": 2026,
+   "required": [
+    "基礎（14単位必修）: 数学1・2、線形代数1・2、物理1、化学1、物理実験",
+    "コア必修（13単位）: 情報処理概論、物理学実験1・2、物理学特別演習、卒業研究Ⅰ・Ⅱ",
+    "コア選択（24単位）: 力学及演習1・2、物理数学及演習、電磁気学及演習、量子力学、統計力学"
+   ],
+   "tags": [
+    "phys-lab",
+    "programming",
+    "colloquium",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": "基幹理工学部。カリキュラム表（画像PDF）から読み取り。物理の中核科目はコア選択。",
+   "source_url": "https://www.chuo-u.ac.jp/uploads/2026/03/academics_faculties_fundamental_guide_curriculum_2026hyou_02.pdf",
+   "weak_tags": [
+    "mechanics",
+    "em",
+    "quantum",
+    "stat-mech",
+    "math-physics"
+   ],
+   "features": [],
+   "weak_features": [],
+   "standard_type": true,
+   "shared_with_some": [
+    {
+     "concept": "colloquium",
+     "label": "輪講・特別講義・ゼミ",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "programming",
+     "label": "計算機・プログラミング",
+     "departments_with_it": 8
+    }
+   ]
+  },
+  {
+   "university": "gakushuin",
+   "faculty": "理学部",
+   "department": "物理学科",
+   "year": 2026,
+   "required": [
+    "一般物理学、力学基礎1・2、電磁気学1〜3、数学Ⅰ〜Ⅴ、物理学・数学演習1〜3",
+    "基礎科学実験、基礎生命科学、基礎化学、原子物理学概論",
+    "解析力学、量子力学1〜3、熱学および統計力学1〜3、光学、物性物理学1・2、数値解析および計算機1",
+    "物理実験1〜3、物理学輪講、物理学特別研究（必修84単位）"
+   ],
+   "tags": [
+    "mechanics",
+    "em",
+    "math-physics",
+    "analytical-mech",
+    "quantum",
+    "stat-mech",
+    "optics-solid",
+    "programming",
+    "chem-bio-basics",
+    "phys-lab",
+    "colloquium",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": "必修が84単位と多く、光学・物性まで全員が履修する。",
+   "source_url": "https://www.univ.gakushuin.ac.jp/life/docs/2026%20%E5%AD%A6%E7%BF%92%E9%99%A2%E5%A4%A7%E5%AD%A6%204%E3%80%8C%E7%90%86%E5%AD%A6%E9%83%A8%20%E5%B1%A5%E4%BF%AE%E8%A6%81%E8%A6%A7%E3%80%8D.pdf",
+   "features": [
+    {
+     "concept": "optics-solid",
+     "label": "物性・光学・半導体",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "chem-bio-basics",
+     "label": "化学・生命科学の基礎も必修",
+     "departments_with_it": 2
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "colloquium",
+     "label": "輪講・特別講義・ゼミ",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "mechanics",
+     "label": "力学",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "analytical-mech",
+     "label": "解析力学",
+     "departments_with_it": 7
+    },
+    {
+     "concept": "programming",
+     "label": "計算機・プログラミング",
+     "departments_with_it": 8
+    },
+    {
+     "concept": "em",
+     "label": "電磁気学",
+     "departments_with_it": 10
+    },
+    {
+     "concept": "quantum",
+     "label": "量子力学",
+     "departments_with_it": 10
+    },
+    {
+     "concept": "stat-mech",
+     "label": "熱力学・統計力学",
+     "departments_with_it": 10
+    }
+   ]
+  },
+  {
+   "university": "utokyo",
+   "faculty": "工学部",
+   "department": "物理工学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "工学部の学科別必修科目を公開資料で確認できなかった（工学部便覧はUTokyo Accountのログインが必要）。",
+   "source_url": null
+  },
+  {
+   "university": "utokyo",
+   "faculty": "理学部",
+   "department": "物理学科",
+   "year": 2026,
+   "required": [
+    "2・3年次の重要科目は演習と実験を組み合わせ、必修",
+    "4年次は研究室に所属して実験または理論の研究"
+   ],
+   "tags": [
+    "phys-lab",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": "東大理学部の必修科目名（理学部規則の別表）は公開PDFに載っていないため、理学部公式の学科紹介にある「必修」の記述から記入。",
+   "source_url": "https://www.s.u-tokyo.ac.jp/ja/overview/faculty02.html",
+   "features": [],
+   "weak_features": [],
+   "standard_type": true,
+   "shared_with_some": []
+  },
+  {
+   "university": "utokyo",
+   "faculty": "理学部",
+   "department": "天文学科",
+   "year": 2026,
+   "required": [
+    "天文学の講義に加え、物理学科の講義を含む専門科目",
+    "観測実習・先端観測装置を使う実習"
+   ],
+   "tags": [
+    "astronomy"
+   ],
+   "reference": [],
+   "note": "東大理学部の必修科目名（理学部規則の別表）は公開PDFに載っていないため、理学部公式の学科紹介にある「必修」の記述から記入。",
+   "source_url": "https://www.s.u-tokyo.ac.jp/ja/overview/faculty02.html",
+   "features": [
+    {
+     "concept": "astronomy",
+     "label": "天文学と観測実習",
+     "departments_with_it": 1
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": []
+  },
+  {
+   "university": "utokyo",
+   "faculty": "理学部",
+   "department": "地球惑星物理学科",
+   "year": 2026,
+   "required": [
+    "物理学と応用数学の基礎を重視",
+    "観測データの解析とシミュレーションの手法"
+   ],
+   "tags": [
+    "earth-planet",
+    "math-physics",
+    "data-analysis"
+   ],
+   "reference": [],
+   "note": "東大理学部の必修科目名（理学部規則の別表）は公開PDFに載っていないため、理学部公式の学科紹介にある「必修」の記述から記入。",
+   "source_url": "https://www.s.u-tokyo.ac.jp/ja/overview/faculty02.html",
+   "features": [
+    {
+     "concept": "data-analysis",
+     "label": "観測データ解析・シミュレーション",
+     "departments_with_it": 2
+    },
+    {
+     "concept": "earth-planet",
+     "label": "地球惑星科学",
+     "departments_with_it": 3
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": []
+  },
+  {
+   "university": "utokyo",
+   "faculty": "理学部",
+   "department": "地球惑星環境学科",
+   "year": 2026,
+   "required": [
+    "野外観察と室内分析による実証的な理解を重視"
+   ],
+   "tags": [
+    "earth-planet",
+    "field-work"
+   ],
+   "reference": [],
+   "note": "東大理学部の必修科目名（理学部規則の別表）は公開PDFに載っていないため、理学部公式の学科紹介にある「必修」の記述から記入。",
+   "source_url": "https://www.s.u-tokyo.ac.jp/ja/overview/faculty02.html",
+   "features": [
+    {
+     "concept": "field-work",
+     "label": "野外調査・実習",
+     "departments_with_it": 2
+    },
+    {
+     "concept": "earth-planet",
+     "label": "地球惑星科学",
+     "departments_with_it": 3
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": []
+  },
+  {
+   "university": "isct",
+   "faculty": "理学院",
+   "department": "物理学系",
+   "year": 2025,
+   "required": [
+    "電磁気学、物理数学I、解析力学、量子力学入門、量子力学II、熱力学、統計力学",
+    "物理実験学、物理学実験A・B",
+    "研究プロジェクト、学士特定課題研究"
+   ],
+   "tags": [
+    "em",
+    "math-physics",
+    "analytical-mech",
+    "quantum",
+    "stat-mech",
+    "phys-lab",
+    "research-project",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": "学修案内2025の◎（必修）科目。科学大は全系で「研究プロジェクト」と「学士特定課題研究」が必修。",
+   "source_url": "https://www.titech.ac.jp/guide/guide_2025/gakubu1/pdf/26-02.pdf",
+   "features": [
+    {
+     "concept": "research-project",
+     "label": "研究プロジェクト（学士課程の研究体験）",
+     "departments_with_it": 2
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "analytical-mech",
+     "label": "解析力学",
+     "departments_with_it": 7
+    },
+    {
+     "concept": "em",
+     "label": "電磁気学",
+     "departments_with_it": 10
+    },
+    {
+     "concept": "quantum",
+     "label": "量子力学",
+     "departments_with_it": 10
+    },
+    {
+     "concept": "stat-mech",
+     "label": "熱力学・統計力学",
+     "departments_with_it": 10
+    }
+   ]
+  },
+  {
+   "university": "isct",
+   "faculty": "理学院",
+   "department": "地球惑星科学系",
+   "year": 2025,
+   "required": [
+    "地惑実験学（安全・データ解析）",
+    "研究プロジェクト、学士特定課題研究"
+   ],
+   "tags": [
+    "earth-planet",
+    "data-analysis",
+    "research-project",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": "学修案内2025の◎（必修）科目。科学大は全系で「研究プロジェクト」と「学士特定課題研究」が必修。 地惑系の必修は少なく、分野は選択で組む。",
+   "source_url": "https://www.titech.ac.jp/guide/guide_2025/gakubu1/pdf/26-04.pdf",
+   "features": [
+    {
+     "concept": "data-analysis",
+     "label": "観測データ解析・シミュレーション",
+     "departments_with_it": 2
+    },
+    {
+     "concept": "research-project",
+     "label": "研究プロジェクト（学士課程の研究体験）",
+     "departments_with_it": 2
+    },
+    {
+     "concept": "earth-planet",
+     "label": "地球惑星科学",
+     "departments_with_it": 3
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": []
+  }
+ ],
+ "_analysis": {
+  "departments_with_data": 20,
+  "base_threshold": 0.6,
+  "rare_threshold": 4,
+  "base": [
+   {
+    "concept": "seminar-thesis",
+    "label": "卒業研究が必修",
+    "departments_with_it": 15
+   },
+   {
+    "concept": "phys-lab",
+    "label": "物理学実験を学期ごとに積み上げる",
+    "departments_with_it": 14
+   },
+   {
+    "concept": "math-physics",
+    "label": "物理数学（物理のための数学）",
+    "departments_with_it": 12
+   }
+  ],
+  "concept_counts": {
+   "seminar-thesis": 15,
+   "phys-lab": 14,
+   "math-physics": 12,
+   "em": 10,
+   "quantum": 10,
+   "stat-mech": 10,
+   "programming": 8,
+   "analytical-mech": 7,
+   "colloquium": 6,
+   "mechanics": 6,
+   "waves": 5,
+   "earth-planet": 3,
+   "chem-bio-basics": 2,
+   "data-analysis": 2,
+   "electric-circuits": 2,
+   "field-work": 2,
+   "research-project": 2,
+   "astronomy": 1,
+   "measurement": 1,
+   "optics-solid": 1,
+   "relativity": 1
+  }
+ }
+}

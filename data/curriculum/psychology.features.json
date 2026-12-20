@@ -317,28 +317,28 @@
     "departments_with_it": 5
    },
    {
-    "concept": "seminar-thesis",
-    "label": "ゼミ・卒業論文（研究）が必修",
+    "concept": "psych-intro",
+    "label": "心理学概論",
     "departments_with_it": 4
    },
    {
-    "concept": "psych-intro",
-    "label": "心理学概論",
+    "concept": "seminar-thesis",
+    "label": "ゼミ・卒業論文（研究）が必修",
     "departments_with_it": 4
    }
   ],
   "concept_counts": {
    "intro-seminar": 5,
-   "seminar-thesis": 4,
    "psych-intro": 4,
-   "research-methods": 3,
-   "psych-stats": 3,
+   "seminar-thesis": 4,
    "experiment": 3,
-   "psych-theory": 1,
-   "mind-issues": 1,
+   "psych-stats": 3,
+   "research-methods": 3,
+   "career-psych": 1,
    "course-choice": 1,
    "literature-reading": 1,
-   "career-psych": 1
+   "mind-issues": 1,
+   "psych-theory": 1
   }
  }
 }

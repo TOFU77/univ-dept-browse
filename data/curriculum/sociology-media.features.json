@@ -480,9 +480,9 @@
   "rare_threshold": 2,
   "base": [],
   "concept_counts": {
-   "social-research": 5,
-   "seminar-thesis": 5,
    "intro-seminar": 5,
+   "seminar-thesis": 5,
+   "social-research": 5,
    "soc-theory": 4,
    "course-choice": 3,
    "interdisciplinary-intro": 2,
@@ -490,10 +490,10 @@
    "communication": 1,
    "faculty-intro": 1,
    "field-spread": 1,
-   "stats": 1,
    "human-science": 1,
    "info-science": 1,
-   "media": 1
+   "media": 1,
+   "stats": 1
   }
  }
 }

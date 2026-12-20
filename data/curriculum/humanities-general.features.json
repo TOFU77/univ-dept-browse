@@ -409,10 +409,10 @@
    "major-choice": 4,
    "seminar-thesis": 4,
    "two-languages": 3,
-   "intro-lectures": 2,
    "academic-writing": 2,
-   "info-processing": 1,
-   "academic-skills": 1
+   "intro-lectures": 2,
+   "academic-skills": 1,
+   "info-processing": 1
   }
  }
 }
