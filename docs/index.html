@@ -79,7 +79,13 @@ main{display:grid;grid-template-columns:minmax(118px,38%) 1fr;min-height:0}
 .dhm{flex:1;min-width:0}
 .dh{flex-wrap:wrap}
 .meters{order:-1;flex:0 0 100%;display:grid;grid-template-columns:1fr 1fr;gap:3px 14px;padding-bottom:6px;margin-bottom:2px;border-bottom:1px dotted var(--line);font-size:10px;color:var(--fg2)}
-@media (max-width:899px){.meters{grid-template-columns:1fr}}
+@media (max-width:899px){.meters{grid-template-columns:1fr}
+  /* スマホ: 左の学科タイル列を細くし、右の詳細を広げる */
+  main{grid-template-columns:minmax(104px,32%) 1fr}
+  #list{padding:6px 3px 40px 4px}
+  #detail{padding:8px 8px 48px}
+  .dh{top:-8px;margin:-8px -8px 0;padding:8px 8px 6px}
+  .tile.sel{transform:translateX(2px)}}
 .mt{display:grid;grid-template-columns:4.2em 1fr 4.6em;align-items:center;gap:6px;min-width:0}
 .mt .v{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--fg)}
 .mt .v.na{color:var(--ink2)}
@@ -377,7 +383,7 @@ function admRows(d){
 function renderDetail(d){
   const g = state.gmap[d.group_id]; const fav = state.fav.has(keyOf(d));
   let h = `<div class="dh">${icon(d.group_id)}<div class="dhm"><div class="u">${d.university_name}　${d.faculty}</div><h2>${d.department}</h2>
-    <div class="g">${g?.major||""} › ${g?.name||""}${d.year?`　（${d.year}年度資料）`:""}</div></div>
+    <div class="g">${g?.major||""} › ${g?.name||""}</div></div>
     <button class="star ${fav?"on":""}" id="favBtn" aria-label="栞">${fav?"★":"☆"}</button>${meters(d)}</div>`;
   // 基本データ（資料集ふうの表）
   const b = d.basic||{}; const tr=(k,v)=>v?`<tr><th>${k}</th><td>${v}</td></tr>`:"";
