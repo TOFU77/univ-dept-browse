@@ -100,7 +100,10 @@ body.tree-on #list, body.tree-on #detail{padding-top:calc(var(--treeH) + 8px)}
 .tn{flex:none;border:1px solid var(--ink2);background:transparent;color:var(--paper);border-radius:6px;padding:4px 8px;font-size:12px;cursor:pointer;white-space:nowrap;position:relative}
 .tn.on{background:var(--paper);color:var(--ink)}
 .tn.hit{border-color:var(--coral)} .tn.hit::after{content:attr(data-n);position:absolute;top:-6px;right:-4px;background:var(--coral);color:#fff;border-radius:999px;font-size:9px;padding:0 4px;line-height:14px}
-.tn.L{font-weight:700;min-width:32px}
+.tn.L{display:flex;align-items:center;gap:4px;padding:3px 8px 3px 3px;font-size:12px}
+.tn.L .ki{width:26px;height:26px;background-size:208px 130px;image-rendering:pixelated;border-radius:3px;flex:none}
+#tM,#tS{margin-top:12px} #tL,#tM,#tS{position:relative;z-index:1}
+#branch{position:absolute;inset:0;pointer-events:none;z-index:0;width:100%;height:100%}
 .sm{flex:none;width:64px;border:0;background:transparent;color:var(--paper);cursor:pointer;padding:2px;border-radius:6px;opacity:.45;position:relative}
 .sm .ki{width:44px;height:44px;margin:0 auto;background-size:352px 220px;image-rendering:pixelated;border-radius:4px}
 .sm span{display:block;font-size:9px;line-height:1.2;margin-top:2px;max-height:2.4em;overflow:hidden}
@@ -149,6 +152,7 @@ footer{background:var(--ink);padding:0 8px;padding-bottom:max(6px,env(safe-area-
 </footer>
 <section id="tree" aria-label="カリキュラム体系樹（科研費の審査区分）">
   <div class="lbl"><span id="treePath">大区分</span><button id="treeClose">閉じる ×</button></div>
+  <svg id="branch" aria-hidden="true"></svg>
   <div class="row" id="tL"></div>
   <div class="row" id="tM"></div>
   <div class="row" id="tS"></div>
@@ -308,7 +312,10 @@ function litCounts(){
   }
   return {S,M,L};
 }
-function iconStyle(code){ const i=T.icon[code]; if(!i) return ""; const k=44/96;
+// 大区分は学問の名前と代表の小区分アイコンで示す
+const LARGE = {A:["人文・社会","01010"],B:["理学","16010"],C:["機械・電気・建築","18010"],D:["材料・応用物理","26010"],E:["化学","32010"],
+  F:["農学","38010"],G:["生物学","43010"],H:["薬学・基礎医学","47010"],I:["臨床医学・看護","52010"],J:["情報学","60010"],K:["環境学","63010"]};
+function iconStyle(code, px=44){ const i=T.icon[code]; if(!i) return ""; const k=px/96;
   return `background-image:url(assets/kaken-icons/${i.sheet});background-position:-${i.x*k}px -${i.y*k}px`; }
 function renderTree(){
   if(!T.on || !T.N) return;
@@ -316,7 +323,7 @@ function renderTree(){
   if(!T.L) T.L = Object.keys(c.L)[0] || T.large[0].id;
   const Lnode = T.N[T.L];
   if(!T.M || !Lnode.children_ids.includes("M_"+T.M)) T.M = (Lnode.children_ids.map(midOf).find(m=>c.M[m]) || midOf(Lnode.children_ids[0]));
-  $("#tL").innerHTML = T.large.map(n=>`<button class="tn L ${n.id===T.L?"on":""} ${c.L[n.id]?"hit":""}" data-n="${c.L[n.id]||""}" data-l="${n.id}" title="${n.name}">${n.code}</button>`).join("");
+  $("#tL").innerHTML = T.large.map(n=>`<button class="tn L ${n.id===T.L?"on":""} ${c.L[n.id]?"hit":""}" data-n="${c.L[n.id]||""}" data-l="${n.id}" title="${n.code} ${n.name}"><div class="ki" style="${iconStyle(LARGE[n.code]?.[1],26)}"></div>${LARGE[n.code]?.[0]||n.code}</button>`).join("");
   $("#tM").innerHTML = Lnode.children_ids.map(id=>{const n=T.N[id], m=midOf(id);
     return `<button class="tn ${m===T.M?"on":""} ${c.M[m]?"hit":""}" data-n="${c.M[m]||""}" data-m="${m}">${m} ${n.name.replace(/およびその関連分野|およびその関連分野、/,"")}</button>`}).join("");
   const Mnode = T.N["M_"+T.M];
@@ -324,7 +331,21 @@ function renderTree(){
     return `<button class="sm ${c.S[s]?"hit":""} ${s===T.S?"on":""}" data-s="${s}" title="${n.code} ${n.name}"><div class="ki" style="${iconStyle(s)}"></div>${k?`<i class="n">${k}</i>`:""}<span>${n.name.replace(/関連$/,"")}</span></button>`}).join("");
   $("#treePath").textContent = `${Lnode.code} ${Lnode.name} › ${T.M} ${Mnode.name}`;
   for(const r of ["#tL .on","#tM .on","#tS .on, #tS .hit"]){ const el=$(r); if(el){ const row=el.parentElement; row.scrollLeft = el.offsetLeft - row.clientWidth/2 + el.offsetWidth/2; } }
-  renderCousins(); requestAnimationFrame(drawWire);
+  renderCousins(); requestAnimationFrame(()=>{ drawBranches(); drawWire(); });
+}
+// 系統樹の枝: 選んだ大区分→中区分の行、選んだ中区分→小区分の行を低コントラストの線でつなぐ
+function drawBranches(){
+  const svg=$("#branch"); if(!T.on) return; const o=$("#tree").getBoundingClientRect(); let h="";
+  const link=(par, kids)=>{ if(!par || !kids.length) return;
+    const a=par.getBoundingClientRect(); const x0=a.left+a.width/2-o.left, y0=a.bottom-o.top;
+    const ys=kids[0].getBoundingClientRect().top-o.top, ym=(y0+ys)/2;
+    const xs=kids.map(k=>{const r=k.getBoundingClientRect(); return r.left+r.width/2-o.left;}).filter(x=>x>-40 && x<o.width+40);
+    h += `<path d="M${x0},${y0} V${ym}"/>`;
+    if(xs.length) h += `<path d="M${Math.min(x0,...xs)},${ym} H${Math.max(x0,...xs)}"/>` + xs.map(x=>`<path d="M${x},${ym} V${ys}"/>`).join("");
+  };
+  link($("#tL .on"), [...document.querySelectorAll("#tM .tn")]);
+  link($("#tM .on"), [...document.querySelectorAll("#tS .sm")]);
+  svg.innerHTML = `<g fill="none" stroke="#d9d9cc" stroke-opacity=".28" stroke-width="1.5">${h}</g>`;
 }
 // 従兄弟: 同じ小区分につながる、別の学科・別のグループの概念。グループが違うもの（枝を跨ぐもの）を水色で先に出す
 function renderCousins(){
@@ -391,8 +412,9 @@ function jumpTo(k){
   const d = state.data.departments.find(x=>keyOf(x)===k); if(!d) return;
   state.sel = k; switchView("group"); T.focus=null; T.S=null; T.cz=null; renderTree();
 }
+for(const el of ["#tL","#tM","#tS"]) $(el).addEventListener("scroll", ()=>requestAnimationFrame(drawBranches), {passive:true});
 for(const el of ["#detail","#list","#tS"]) $(el).addEventListener("scroll", ()=>requestAnimationFrame(drawWire), {passive:true});
-addEventListener("resize", ()=>{ document.documentElement.style.setProperty("--hdr", $("header").offsetHeight+"px"); drawWire(); });
+addEventListener("resize", ()=>{ document.documentElement.style.setProperty("--hdr", $("header").offsetHeight+"px"); drawBranches(); drawWire(); });
 
 // 操作
 document.querySelector(".views").addEventListener("click", e=>{
