@@ -1,0 +1,269 @@
+{
+ "_meta": {
+  "group_id": "philosophy-religion",
+  "group_name": "哲学・宗教・思想",
+  "description": "学科ごとの『全員が通る科目』（必修・選択必修の中心・入口の仕組み）と、それを概念にそろえたタグ。",
+  "method": "docs/curriculum-concepts.md",
+  "retrieved": "2026-12-20"
+ },
+ "concepts": {
+  "intro-seminar": "1年次の少人数演習（導入演習・基礎演習）",
+  "seminar-thesis": "ゼミ・卒業論文（研究）が必修",
+  "christianity-intro": "キリスト教学の入門",
+  "bible": "聖書（旧約・新約）概説",
+  "christian-ethics": "キリスト教倫理",
+  "church-history": "キリスト教の歴史",
+  "academic-skills": "アカデミック・スキルズ",
+  "ministry-practice": "宣教・実務の基礎演習",
+  "philosophy-intro": "哲学概論・哲学入門",
+  "history-of-philosophy": "哲学史",
+  "metaphysics": "形而上学",
+  "ethics": "倫理学",
+  "aesthetics": "美学",
+  "classical-language": "古典語（ラテン語など）",
+  "logic": "論理学",
+  "history-of-thought": "思想史"
+ },
+ "departments": [
+  {
+   "university": "sophia",
+   "faculty": "神学部",
+   "department": "神学科",
+   "year": 2026,
+   "required": [
+    "学科科目（必修30単位）: キリスト教学入門Ⅰ・Ⅱ、キリスト教倫理、キリスト教の歴史、神と人間、旧約聖書概説、新約聖書概説、神学アカデミック・スキルズ、宣教実務基礎演習、卒業論文"
+   ],
+   "tags": [
+    "christianity-intro",
+    "bible",
+    "christian-ethics",
+    "church-history",
+    "academic-skills",
+    "ministry-practice",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://piloti.sophia.ac.jp/assets/uploads/2026/03/941b7a1d614f44034416b7be297f9c46.pdf",
+   "features": [
+    {
+     "concept": "academic-skills",
+     "label": "アカデミック・スキルズ",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "bible",
+     "label": "聖書（旧約・新約）概説",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "christian-ethics",
+     "label": "キリスト教倫理",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "church-history",
+     "label": "キリスト教の歴史",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "ministry-practice",
+     "label": "宣教・実務の基礎演習",
+     "departments_with_it": 1
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": []
+  },
+  {
+   "university": "sophia",
+   "faculty": "文学部",
+   "department": "哲学科",
+   "year": 2026,
+   "required": [
+    "学科科目（必修28単位）: 哲学入門、古代哲学史、中世哲学史、近世哲学史、形而上学、倫理学、美学、哲学演習Ⅱ、卒業論文",
+    "古典語（ラテン語など）"
+   ],
+   "tags": [
+    "philosophy-intro",
+    "history-of-philosophy",
+    "metaphysics",
+    "ethics",
+    "aesthetics",
+    "classical-language",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://piloti.sophia.ac.jp/assets/uploads/2026/03/82b2b9ae6065bd19a917c793a1535b49.pdf",
+   "features": [
+    {
+     "concept": "aesthetics",
+     "label": "美学",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "classical-language",
+     "label": "古典語（ラテン語など）",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "metaphysics",
+     "label": "形而上学",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "ethics",
+     "label": "倫理学",
+     "departments_with_it": 2
+    },
+    {
+     "concept": "philosophy-intro",
+     "label": "哲学概論・哲学入門",
+     "departments_with_it": 2
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": []
+  },
+  {
+   "university": "rikkyo",
+   "faculty": "文学部",
+   "department": "キリスト教学科",
+   "year": 2026,
+   "required": [
+    "必修: 入門演習A1・A2、キリスト教学基礎"
+   ],
+   "tags": [
+    "intro-seminar",
+    "christianity-intro"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.rikkyo.ac.jp/about/disclosure/educational_policy/qo9edr000000e4pn-att/arts_department_01.pdf",
+   "features": [
+    {
+     "concept": "christianity-intro",
+     "label": "キリスト教学の入門",
+     "departments_with_it": 2
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": []
+  },
+  {
+   "university": "hosei",
+   "faculty": "文学部",
+   "department": "哲学科",
+   "year": 2026,
+   "required": [
+    "必修: 哲学概論1・2、論理学概論1・2、倫理学概論1・2、西洋哲学史Ⅰ・Ⅱ、基礎演習1・2、卒業論文",
+    "選択必修: 哲学特講、哲学演習、文献講読（ドイツ語・フランス語など）"
+   ],
+   "tags": [
+    "philosophy-intro",
+    "logic",
+    "ethics",
+    "history-of-philosophy",
+    "intro-seminar",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.hosei.ac.jp/application/files/4817/7434/5733/02_2026.pdf",
+   "features": [
+    {
+     "concept": "logic",
+     "label": "論理学",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "ethics",
+     "label": "倫理学",
+     "departments_with_it": 2
+    },
+    {
+     "concept": "philosophy-intro",
+     "label": "哲学概論・哲学入門",
+     "departments_with_it": 2
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": []
+  },
+  {
+   "university": "gakushuin",
+   "faculty": "文学部",
+   "department": "哲学科",
+   "year": 2026,
+   "required": [
+    "哲学系の必修（専門56単位）: 基礎演習A、2年次演習A、哲学史8単位、卒業論文",
+    "思想史講義・哲学講義から12単位、哲学演習・思想史演習から16単位",
+    "現代論理学演習・現代哲学演習から選択"
+   ],
+   "tags": [
+    "intro-seminar",
+    "history-of-philosophy",
+    "history-of-thought",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": "哲学科は哲学系と美学美術史系に分かれ、ここは哲学系の規定。",
+   "source_url": "https://www.univ.gakushuin.ac.jp/life/docs/2026%20%E5%AD%A6%E7%BF%92%E9%99%A2%E5%A4%A7%E5%AD%A6%203%E3%80%8C%E6%96%87%E5%AD%A6%E9%83%A8%20%E5%B1%A5%E4%BF%AE%E8%A6%81%E8%A6%A7%E3%80%8D.pdf",
+   "features": [
+    {
+     "concept": "history-of-thought",
+     "label": "思想史",
+     "departments_with_it": 1
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": []
+  }
+ ],
+ "_analysis": {
+  "departments_with_data": 5,
+  "base_threshold": 0.6,
+  "rare_threshold": 2,
+  "base": [
+   {
+    "concept": "seminar-thesis",
+    "label": "ゼミ・卒業論文（研究）が必修",
+    "departments_with_it": 4
+   },
+   {
+    "concept": "history-of-philosophy",
+    "label": "哲学史",
+    "departments_with_it": 3
+   },
+   {
+    "concept": "intro-seminar",
+    "label": "1年次の少人数演習（導入演習・基礎演習）",
+    "departments_with_it": 3
+   }
+  ],
+  "concept_counts": {
+   "seminar-thesis": 4,
+   "history-of-philosophy": 3,
+   "intro-seminar": 3,
+   "christianity-intro": 2,
+   "ethics": 2,
+   "philosophy-intro": 2,
+   "bible": 1,
+   "academic-skills": 1,
+   "church-history": 1,
+   "ministry-practice": 1,
+   "christian-ethics": 1,
+   "classical-language": 1,
+   "aesthetics": 1,
+   "metaphysics": 1,
+   "logic": 1,
+   "history-of-thought": 1
+  }
+ }
+}

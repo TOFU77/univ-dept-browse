@@ -1,0 +1,137 @@
+{
+ "_meta": {
+  "group_id": "cultural-studies",
+  "group_name": "文化・国際文化研究",
+  "description": "学科ごとの『全員が通る科目』（必修・選択必修の中心・入口の仕組み）と、それを概念にそろえたタグ。",
+  "method": "docs/curriculum-concepts.md",
+  "retrieved": "2026-12-20"
+ },
+ "concepts": {
+  "intro-seminar": "1年次の少人数演習（導入演習・基礎演習）",
+  "second-language": "英語以外の外国語が必修",
+  "cross-discipline": "文理にまたがる学部共通科目",
+  "sociology-theory": "社会学原論",
+  "social-research": "社会調査法",
+  "seminar": "専門演習（ゼミ）が必修",
+  "faculty-intro": "学部の入門講義",
+  "english-required": "英語の必修単位",
+  "data-science": "情報・データサイエンス",
+  "area-studies-intro": "地域文化・民族と文化の入門",
+  "cultural-anthropology": "文化人類学",
+  "study-abroad": "全員が海外留学",
+  "info-culture": "情報文化",
+  "representation-culture": "表象文化",
+  "language-culture": "言語文化",
+  "intl-society": "国際社会"
+ },
+ "departments": [
+  {
+   "university": "waseda",
+   "faculty": "教育学部",
+   "department": "複合文化学科",
+   "year": 2026,
+   "required": [
+    "外国語A（英語以外の未習外国語: ドイツ語・フランス語・中国語・ロシア語・スペイン語）2科目6単位",
+    "外国語B（英語）: 所定のTOEIC・TOEFLスコアか指定科目",
+    "学部共通科目: 人文・社会・自然・数理情報・総合系から6科目12単位以上"
+   ],
+   "tags": [
+    "second-language",
+    "cross-discipline"
+   ],
+   "reference": [],
+   "note": "学部要項はログインが必要で、公開ページで確認できたのは外国語と学部共通科目の要件。",
+   "source_url": "https://prj-edu-culture.w.waseda.jp/curriculum.html"
+  },
+  {
+   "university": "rikkyo",
+   "faculty": "社会学部",
+   "department": "現代文化学科",
+   "year": 2026,
+   "required": [
+    "社会学部共通の1年次必修: 社会学原論1・2、社会調査法1・2、基礎演習",
+    "専門演習1"
+   ],
+   "tags": [
+    "sociology-theory",
+    "social-research",
+    "intro-seminar",
+    "seminar"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.rikkyo.ac.jp/about/disclosure/educational_policy/qo9edr000000enw1-att/sociology_department_02.pdf"
+  },
+  {
+   "university": "chuo",
+   "faculty": "総合政策学部",
+   "department": "国際政策文化学科",
+   "year": 2026,
+   "required": [
+    "導入: 総合政策概論、基礎演習Ⅰ（必修）",
+    "英語12単位必修、ほかの外国語は選択必修",
+    "情報学基礎、AI・データサイエンス入門、AI・データサイエンスと現代社会、統計学入門（必修）",
+    "基礎科目（国際地域文化・国際現代社会）: 入門・民族と文化、文化人類学Ⅰ、入門・宗教と社会、入門・歴史と文明、入門・哲学ほか"
+   ],
+   "tags": [
+    "faculty-intro",
+    "intro-seminar",
+    "english-required",
+    "data-science"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.chuo-u.ac.jp/uploads/2026/03/academics_faculties_policystudies_guide_curriculum_06.pdf",
+   "weak_tags": [
+    "area-studies-intro",
+    "cultural-anthropology"
+   ]
+  },
+  {
+   "university": "hosei",
+   "faculty": "国際文化学部",
+   "department": "国際文化学科",
+   "year": 2026,
+   "required": [
+    "1年次必修: 国際文化情報学入門",
+    "全員が海外留学（SAプログラム、2年次秋学期）",
+    "4つの科目群（情報文化・表象文化・言語文化・国際社会）から万遍なく履修"
+   ],
+   "tags": [
+    "faculty-intro",
+    "study-abroad"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.hosei.ac.jp/kokusai/shokai/policy/curriculum",
+   "weak_tags": [
+    "info-culture",
+    "representation-culture",
+    "language-culture",
+    "intl-society"
+   ]
+  },
+  {
+   "university": "jwu",
+   "faculty": "人間社会学部",
+   "department": "文化学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "公式サイトのカリキュラムのページは学科名だけを表示し、科目の一覧を取得できなかった。",
+   "source_url": "https://www.jwu.ac.jp/unv/academics/integrated_arts_and_social_sciences/curriculum/curriculum.html"
+  },
+  {
+   "university": "jwu",
+   "faculty": "国際文化学部",
+   "department": "国際文化学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "公式サイトのカリキュラムのページは学科名だけを表示し、科目の一覧を取得できなかった。",
+   "source_url": "https://www.jwu.ac.jp/unv/academics/transcultural_studies/curriculum/curriculum.html"
+  }
+ ]
+}

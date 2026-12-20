@@ -1,0 +1,901 @@
+{
+ "_meta": {
+  "group_id": "foreign-languages",
+  "group_name": "外国語・外国文学・異文化",
+  "description": "学科ごとの『全員が通る科目』（必修・選択必修の中心・入口の仕組み）と、それを概念にそろえたタグ。",
+  "method": "docs/curriculum-concepts.md",
+  "retrieved": "2026-12-20"
+ },
+ "concepts": {
+  "intro-seminar": "1年次の少人数演習（導入演習・基礎演習）",
+  "seminar-thesis": "ゼミ・卒業論文（研究）が必修",
+  "course-choice": "コース・専攻を選ぶ",
+  "research-methods": "研究法・研究入門の講義",
+  "lang-intensive": "専攻語の集中訓練",
+  "english-academic": "英語のアカデミック・スキル（読む・書く・発表）",
+  "critical-reading": "批評的な読解",
+  "clil": "内容言語統合型の演習（CLIL）",
+  "lit-culture-intro": "文学・文化研究の入門",
+  "linguistics-intro": "言語学・英語学の概論",
+  "lit-history": "文学史",
+  "cultural-history": "文化・思想史",
+  "area-studies-intro": "語圏の地域研究入門",
+  "area-history": "語圏の歴史（概史）",
+  "culture-society": "語圏の文化と社会",
+  "comm-theory": "コミュニケーション学の概論",
+  "intercultural": "異文化コミュニケーション",
+  "global-studies": "グローバル研究",
+  "cultural-exchange": "交流体験の科目（Cultural Exchange）",
+  "academic-skills": "アカデミック・スキルズ",
+  "translation": "翻訳（卒業翻訳）",
+  "study-abroad": "海外研修が必修",
+  "business-english": "ビジネス英語"
+ },
+ "departments": [
+  {
+   "university": "waseda",
+   "faculty": "教育学部",
+   "department": "英語英文学科",
+   "year": 2026,
+   "required": [
+    "1・2年次: 文学・文化と言語学・応用言語学の基礎（英語で学ぶ授業を段階的に導入）",
+    "3・4年次: 演習と選択科目",
+    "卒業論文（演習の担当教員が指導）"
+   ],
+   "tags": [
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": "学部要項はログインが必要で、公開ページは必修科目名を出していない。1・2年次の基礎の分野を弱いタグにした。",
+   "source_url": "https://www.waseda.jp/fedu/edu/about/overview/english/",
+   "weak_tags": [
+    "lit-culture-intro",
+    "linguistics-intro"
+   ],
+   "features": [],
+   "weak_features": [
+    {
+     "concept": "lit-culture-intro",
+     "label": "文学・文化研究の入門",
+     "departments_with_it": 4
+    }
+   ],
+   "standard_type": true,
+   "shared_with_some": [
+    {
+     "concept": "seminar-thesis",
+     "label": "ゼミ・卒業論文（研究）が必修",
+     "departments_with_it": 10
+    }
+   ]
+  },
+  {
+   "university": "sophia",
+   "faculty": "文学部",
+   "department": "英文学科",
+   "year": 2026,
+   "required": [
+    "学科科目（必修44単位）: MORNING ENGLISH 1・2、READING & RESEARCH 1・2、DISCUSSION & PRESENTATION 1・2、WRITING WORKSHOP 1・2、CRITICAL READING 1・2、ADVANCED ACADEMIC ENGLISH 1・2、CLIL-BASED SEMINAR 1・2、RESEARCH PROJECT 1・2（卒業論文）"
+   ],
+   "tags": [
+    "english-academic",
+    "critical-reading",
+    "clil",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://piloti.sophia.ac.jp/assets/uploads/2026/03/82b2b9ae6065bd19a917c793a1535b49.pdf",
+   "features": [
+    {
+     "concept": "clil",
+     "label": "内容言語統合型の演習（CLIL）",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "critical-reading",
+     "label": "批評的な読解",
+     "departments_with_it": 1
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "english-academic",
+     "label": "英語のアカデミック・スキル（読む・書く・発表）",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "seminar-thesis",
+     "label": "ゼミ・卒業論文（研究）が必修",
+     "departments_with_it": 10
+    }
+   ]
+  },
+  {
+   "university": "sophia",
+   "faculty": "文学部",
+   "department": "ドイツ文学科",
+   "year": 2026,
+   "required": [
+    "学科科目（必修42単位）: ドイツ語Ⅰ・Ⅱ、ドイツ文学入門、研究基礎、ドイツ文化・思想史、卒業論文"
+   ],
+   "tags": [
+    "lang-intensive",
+    "lit-culture-intro",
+    "research-methods",
+    "cultural-history",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://piloti.sophia.ac.jp/assets/uploads/2026/03/82b2b9ae6065bd19a917c793a1535b49.pdf",
+   "features": [
+    {
+     "concept": "cultural-history",
+     "label": "文化・思想史",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "lit-culture-intro",
+     "label": "文学・文化研究の入門",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "research-methods",
+     "label": "研究法・研究入門の講義",
+     "departments_with_it": 3
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "seminar-thesis",
+     "label": "ゼミ・卒業論文（研究）が必修",
+     "departments_with_it": 10
+    }
+   ]
+  },
+  {
+   "university": "sophia",
+   "faculty": "文学部",
+   "department": "フランス文学科",
+   "year": 2026,
+   "required": [
+    "学科科目（必修42単位）: 専門基礎フランス語、特修フランス語、フランス文学史、研究入門、卒業論文"
+   ],
+   "tags": [
+    "lang-intensive",
+    "lit-history",
+    "research-methods",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://piloti.sophia.ac.jp/assets/uploads/2026/03/82b2b9ae6065bd19a917c793a1535b49.pdf",
+   "features": [
+    {
+     "concept": "lit-history",
+     "label": "文学史",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "research-methods",
+     "label": "研究法・研究入門の講義",
+     "departments_with_it": 3
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "seminar-thesis",
+     "label": "ゼミ・卒業論文（研究）が必修",
+     "departments_with_it": 10
+    }
+   ]
+  },
+  {
+   "university": "sophia",
+   "faculty": "外国語学部",
+   "department": "英語学科",
+   "year": 2026,
+   "required": [
+    "第一主専攻必修（1・2年）: ENGLISH SKILLS A・B、ENGLISH COMPOSITION A・B、CULTURES OF THE ENGLISH-SPEAKING WORLD 1・2"
+   ],
+   "tags": [
+    "lang-intensive",
+    "english-academic",
+    "area-studies-intro"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://piloti.sophia.ac.jp/assets/uploads/2026/03/6cceb0d2d40cc6871734705414554d52.pdf",
+   "features": [],
+   "weak_features": [],
+   "standard_type": true,
+   "shared_with_some": [
+    {
+     "concept": "english-academic",
+     "label": "英語のアカデミック・スキル（読む・書く・発表）",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "area-studies-intro",
+     "label": "語圏の地域研究入門",
+     "departments_with_it": 7
+    }
+   ]
+  },
+  {
+   "university": "sophia",
+   "faculty": "外国語学部",
+   "department": "ドイツ語学科",
+   "year": 2026,
+   "required": [
+    "第一主専攻必修（32単位）: 基礎ドイツ語Ⅰa・Ⅰb・Ⅱa・Ⅱb、ドイツ語圏研究"
+   ],
+   "tags": [
+    "lang-intensive",
+    "area-studies-intro"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://piloti.sophia.ac.jp/assets/uploads/2026/03/6cceb0d2d40cc6871734705414554d52.pdf",
+   "features": [],
+   "weak_features": [],
+   "standard_type": true,
+   "shared_with_some": [
+    {
+     "concept": "area-studies-intro",
+     "label": "語圏の地域研究入門",
+     "departments_with_it": 7
+    }
+   ]
+  },
+  {
+   "university": "sophia",
+   "faculty": "外国語学部",
+   "department": "フランス語学科",
+   "year": 2026,
+   "required": [
+    "第一主専攻必修（32単位）: 基礎フランス語Ⅰ・Ⅱ、フランス語圏研究A（歴史と文化）・B（政治と宗教）・C（社会と経済）・D（総論）"
+   ],
+   "tags": [
+    "lang-intensive",
+    "area-studies-intro"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://piloti.sophia.ac.jp/assets/uploads/2026/03/6cceb0d2d40cc6871734705414554d52.pdf",
+   "features": [],
+   "weak_features": [],
+   "standard_type": true,
+   "shared_with_some": [
+    {
+     "concept": "area-studies-intro",
+     "label": "語圏の地域研究入門",
+     "departments_with_it": 7
+    }
+   ]
+  },
+  {
+   "university": "sophia",
+   "faculty": "外国語学部",
+   "department": "イスパニア語学科",
+   "year": 2026,
+   "required": [
+    "第一主専攻必修（32単位）: 基礎イスパニア語ⅠA・ⅠB・ⅡA・ⅡB、イスパニア語圏研究入門、西概史、西米概史、西・西米文学史"
+   ],
+   "tags": [
+    "lang-intensive",
+    "area-studies-intro",
+    "area-history",
+    "lit-history"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://piloti.sophia.ac.jp/assets/uploads/2026/03/6cceb0d2d40cc6871734705414554d52.pdf",
+   "features": [
+    {
+     "concept": "area-history",
+     "label": "語圏の歴史（概史）",
+     "departments_with_it": 2
+    },
+    {
+     "concept": "lit-history",
+     "label": "文学史",
+     "departments_with_it": 3
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "area-studies-intro",
+     "label": "語圏の地域研究入門",
+     "departments_with_it": 7
+    }
+   ]
+  },
+  {
+   "university": "sophia",
+   "faculty": "外国語学部",
+   "department": "ロシア語学科",
+   "year": 2026,
+   "required": [
+    "第一主専攻必修（30単位）: 基礎ロシア語Ⅰ・Ⅱ、ロシア研究方法論、ロシア・ユーラシア文化入門、ロシア・ユーラシア地域研究入門"
+   ],
+   "tags": [
+    "lang-intensive",
+    "area-studies-intro",
+    "research-methods"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://piloti.sophia.ac.jp/assets/uploads/2026/03/6cceb0d2d40cc6871734705414554d52.pdf",
+   "features": [
+    {
+     "concept": "research-methods",
+     "label": "研究法・研究入門の講義",
+     "departments_with_it": 3
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "area-studies-intro",
+     "label": "語圏の地域研究入門",
+     "departments_with_it": 7
+    }
+   ]
+  },
+  {
+   "university": "sophia",
+   "faculty": "外国語学部",
+   "department": "ポルトガル語学科",
+   "year": 2026,
+   "required": [
+    "第一主専攻必修: 基礎ポルトガル語Ⅰ・Ⅱ、ポルトガル史、ブラジル史"
+   ],
+   "tags": [
+    "lang-intensive",
+    "area-history"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://piloti.sophia.ac.jp/assets/uploads/2026/03/6cceb0d2d40cc6871734705414554d52.pdf",
+   "features": [
+    {
+     "concept": "area-history",
+     "label": "語圏の歴史（概史）",
+     "departments_with_it": 2
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": []
+  },
+  {
+   "university": "aoyama",
+   "faculty": "文学部",
+   "department": "英米文学科",
+   "year": 2026,
+   "required": [
+    "英語科目（必修6単位）: Reading Ⅰ・Ⅱ、Academic Writing、Academic Skills",
+    "英語科目（選択必修12単位）: Integrated English Ⅰ〜Ⅲ、IE Seminar",
+    "専門科目（必修）: 基礎演習Ⅰ・Ⅱ",
+    "専門科目（選択必修16単位）: 英米文学史・概論、英語学概論、英語史、コミュニケーション概論、英語教育学概論ほか"
+   ],
+   "tags": [
+    "english-academic",
+    "lang-intensive",
+    "intro-seminar"
+   ],
+   "reference": [
+    "通訳・翻訳プログラム、PESEプログラム（登録制）"
+   ],
+   "note": null,
+   "source_url": "https://www.aoyama.ac.jp/wp-content/uploads/2026/03/2026授業要覧-文学部.pdf",
+   "weak_tags": [
+    "lit-history",
+    "linguistics-intro",
+    "comm-theory"
+   ],
+   "features": [],
+   "weak_features": [
+    {
+     "concept": "comm-theory",
+     "label": "コミュニケーション学の概論",
+     "departments_with_it": 3
+    }
+   ],
+   "standard_type": true,
+   "shared_with_some": [
+    {
+     "concept": "english-academic",
+     "label": "英語のアカデミック・スキル（読む・書く・発表）",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "intro-seminar",
+     "label": "1年次の少人数演習（導入演習・基礎演習）",
+     "departments_with_it": 7
+    }
+   ]
+  },
+  {
+   "university": "aoyama",
+   "faculty": "文学部",
+   "department": "フランス文学科",
+   "year": 2026,
+   "required": [
+    "フランス語科目（必修16単位、3年次進級条件）: フランス語文法、文法演習、講読、会話",
+    "専門科目（必修24単位）: フランスの文化と社会Ⅰ・Ⅱ、フランス語精読、速読、エクスプレシオン・エクリット、エクスプレシオン・オラル、フランス文学史概説Ⅰ・Ⅱ"
+   ],
+   "tags": [
+    "lang-intensive",
+    "culture-society",
+    "lit-history"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.aoyama.ac.jp/wp-content/uploads/2026/03/2026授業要覧-文学部.pdf",
+   "features": [
+    {
+     "concept": "culture-society",
+     "label": "語圏の文化と社会",
+     "departments_with_it": 2
+    },
+    {
+     "concept": "lit-history",
+     "label": "文学史",
+     "departments_with_it": 3
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": []
+  },
+  {
+   "university": "aoyama",
+   "faculty": "国際政治経済学部",
+   "department": "国際コミュニケーション学科",
+   "year": 2026,
+   "required": [
+    "必修: 入門セミナーⅠ・Ⅱ（学部共通）、国際コミュニケーション総論Ⅰ・Ⅱ、言語科学概論Ⅰ・Ⅱ"
+   ],
+   "tags": [
+    "intro-seminar",
+    "comm-theory",
+    "linguistics-intro"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.aoyama.ac.jp/wp-content/uploads/2026/03/2026授業要覧-国際政治経済学部.pdf",
+   "features": [
+    {
+     "concept": "comm-theory",
+     "label": "コミュニケーション学の概論",
+     "departments_with_it": 2
+    },
+    {
+     "concept": "linguistics-intro",
+     "label": "言語学・英語学の概論",
+     "departments_with_it": 2
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "intro-seminar",
+     "label": "1年次の少人数演習（導入演習・基礎演習）",
+     "departments_with_it": 7
+    }
+   ]
+  },
+  {
+   "university": "rikkyo",
+   "faculty": "異文化コミュニケーション学部",
+   "department": "異文化コミュニケーション学科",
+   "year": 2026,
+   "required": [
+    "必修: 異文化コミュニケーション研究入門、言語・コミュニケーション研究入門、グローバル研究入門、基礎演習A・B、Cultural Exchange"
+   ],
+   "tags": [
+    "intercultural",
+    "comm-theory",
+    "global-studies",
+    "intro-seminar",
+    "cultural-exchange"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.rikkyo.ac.jp/about/disclosure/educational_policy/qo9edr000000e9n7-att/ic_department_01.pdf",
+   "features": [
+    {
+     "concept": "global-studies",
+     "label": "グローバル研究",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "intercultural",
+     "label": "異文化コミュニケーション",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "comm-theory",
+     "label": "コミュニケーション学の概論",
+     "departments_with_it": 2
+    },
+    {
+     "concept": "cultural-exchange",
+     "label": "交流体験の科目（Cultural Exchange）",
+     "departments_with_it": 2
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "intro-seminar",
+     "label": "1年次の少人数演習（導入演習・基礎演習）",
+     "departments_with_it": 7
+    }
+   ]
+  },
+  {
+   "university": "hosei",
+   "faculty": "文学部",
+   "department": "英文学科",
+   "year": 2026,
+   "required": [
+    "必修: 卒業論文（1年次の基礎ゼミは学部の導入科目）",
+    "選択必修: 英語史、英文学史、米文学史、英語学概論、言語学概論ほか"
+   ],
+   "tags": [
+    "intro-seminar",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": "カリキュラム・マップで必修は卒業論文だけ。選択必修の中心の分野を弱いタグにした。",
+   "source_url": "https://www.hosei.ac.jp/application/files/4917/7434/7549/06_2026-2024.pdf",
+   "weak_tags": [
+    "lit-history",
+    "linguistics-intro"
+   ],
+   "features": [],
+   "weak_features": [],
+   "standard_type": true,
+   "shared_with_some": [
+    {
+     "concept": "intro-seminar",
+     "label": "1年次の少人数演習（導入演習・基礎演習）",
+     "departments_with_it": 7
+    },
+    {
+     "concept": "seminar-thesis",
+     "label": "ゼミ・卒業論文（研究）が必修",
+     "departments_with_it": 10
+    }
+   ]
+  },
+  {
+   "university": "gakushuin",
+   "faculty": "文学部",
+   "department": "英語英米文化学科",
+   "year": 2026,
+   "required": [
+    "必修（専門48単位）: 各コース入門講義（現代研究・英語文化・言語・教育）、文化背景演習、アカデミック・ライティング演習、アカデミック・プレゼンテーション演習、コースゼミナール、卒業論文",
+    "3年次に3コースから選ぶ"
+   ],
+   "tags": [
+    "lit-culture-intro",
+    "culture-society",
+    "english-academic",
+    "course-choice",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.univ.gakushuin.ac.jp/life/docs/2026%20%E5%AD%A6%E7%BF%92%E9%99%A2%E5%A4%A7%E5%AD%A6%203%E3%80%8C%E6%96%87%E5%AD%A6%E9%83%A8%20%E5%B1%A5%E4%BF%AE%E8%A6%81%E8%A6%A7%E3%80%8D.pdf",
+   "features": [
+    {
+     "concept": "culture-society",
+     "label": "語圏の文化と社会",
+     "departments_with_it": 2
+    },
+    {
+     "concept": "lit-culture-intro",
+     "label": "文学・文化研究の入門",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "course-choice",
+     "label": "コース・専攻を選ぶ",
+     "departments_with_it": 4
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "english-academic",
+     "label": "英語のアカデミック・スキル（読む・書く・発表）",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "seminar-thesis",
+     "label": "ゼミ・卒業論文（研究）が必修",
+     "departments_with_it": 10
+    }
+   ]
+  },
+  {
+   "university": "gakushuin",
+   "faculty": "文学部",
+   "department": "ドイツ語圏文化学科",
+   "year": 2026,
+   "required": [
+    "必修（専門38単位）: コミュニケーション演習（初級・中級）、アカデミック・スキルズ入門、現代地域事情入門ゼミナール、言語・情報入門ゼミナール、文学・文化入門ゼミナール、コースゼミナール、卒業論文または卒業研究",
+    "3年次に3コースから選ぶ"
+   ],
+   "tags": [
+    "lang-intensive",
+    "academic-skills",
+    "area-studies-intro",
+    "linguistics-intro",
+    "lit-culture-intro",
+    "course-choice",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.univ.gakushuin.ac.jp/life/docs/2026%20%E5%AD%A6%E7%BF%92%E9%99%A2%E5%A4%A7%E5%AD%A6%203%E3%80%8C%E6%96%87%E5%AD%A6%E9%83%A8%20%E5%B1%A5%E4%BF%AE%E8%A6%81%E8%A6%A7%E3%80%8D.pdf",
+   "features": [
+    {
+     "concept": "academic-skills",
+     "label": "アカデミック・スキルズ",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "linguistics-intro",
+     "label": "言語学・英語学の概論",
+     "departments_with_it": 2
+    },
+    {
+     "concept": "lit-culture-intro",
+     "label": "文学・文化研究の入門",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "course-choice",
+     "label": "コース・専攻を選ぶ",
+     "departments_with_it": 4
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "area-studies-intro",
+     "label": "語圏の地域研究入門",
+     "departments_with_it": 7
+    },
+    {
+     "concept": "seminar-thesis",
+     "label": "ゼミ・卒業論文（研究）が必修",
+     "departments_with_it": 10
+    }
+   ]
+  },
+  {
+   "university": "gakushuin",
+   "faculty": "文学部",
+   "department": "フランス語圏文化学科",
+   "year": 2026,
+   "required": [
+    "必修（専門34単位）: 入門演習、基礎演習Ⅰ・Ⅱ、フランス語演習、ゼミナール、卒業論文または卒業翻訳",
+    "外国語（フランス語）14単位必修",
+    "選択必修: フランス語圏文化入門（言語・翻訳／舞台・映像／広域文化／文学・思想）から2科目"
+   ],
+   "tags": [
+    "intro-seminar",
+    "lang-intensive",
+    "seminar-thesis",
+    "translation",
+    "course-choice"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.univ.gakushuin.ac.jp/life/docs/2026%20%E5%AD%A6%E7%BF%92%E9%99%A2%E5%A4%A7%E5%AD%A6%203%E3%80%8C%E6%96%87%E5%AD%A6%E9%83%A8%20%E5%B1%A5%E4%BF%AE%E8%A6%81%E8%A6%A7%E3%80%8D.pdf",
+   "features": [
+    {
+     "concept": "translation",
+     "label": "翻訳（卒業翻訳）",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "course-choice",
+     "label": "コース・専攻を選ぶ",
+     "departments_with_it": 4
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "intro-seminar",
+     "label": "1年次の少人数演習（導入演習・基礎演習）",
+     "departments_with_it": 7
+    },
+    {
+     "concept": "seminar-thesis",
+     "label": "ゼミ・卒業論文（研究）が必修",
+     "departments_with_it": 10
+    }
+   ]
+  },
+  {
+   "university": "gakushuin",
+   "faculty": "国際文化交流学部",
+   "department": "国際コミュニケーション学科",
+   "year": 2026,
+   "required": [
+    "学部共通の英語7科目14単位",
+    "国際コミュニケーション基礎演習4科目",
+    "国際関係・地域文化・英語圏文化の基礎科目8科目",
+    "英語演習Ⅰ・Ⅱ（2年）、外国語演習Ⅰ・Ⅱ（3年）",
+    "専門演習4科目と卒業研究または卒業論文（ジェネラルコースを除く）"
+   ],
+   "tags": [
+    "lang-intensive",
+    "intro-seminar",
+    "area-studies-intro",
+    "seminar-thesis",
+    "course-choice"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.univ.gakushuin.ac.jp/life/docs/2026%20%E5%AD%A6%E7%BF%92%E9%99%A2%E5%A4%A7%E5%AD%A6%206-1%E3%80%8C%E5%B1%A5%E4%BF%AE%E8%A6%81%E8%A6%A7%20%E5%9B%BD%E9%9A%9B%E6%96%87%E5%8C%96%E4%BA%A4%E6%B5%81%E5%AD%A6%E9%83%A8%E3%80%8D.pdf",
+   "features": [
+    {
+     "concept": "course-choice",
+     "label": "コース・専攻を選ぶ",
+     "departments_with_it": 4
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "area-studies-intro",
+     "label": "語圏の地域研究入門",
+     "departments_with_it": 7
+    },
+    {
+     "concept": "intro-seminar",
+     "label": "1年次の少人数演習（導入演習・基礎演習）",
+     "departments_with_it": 7
+    },
+    {
+     "concept": "seminar-thesis",
+     "label": "ゼミ・卒業論文（研究）が必修",
+     "departments_with_it": 10
+    }
+   ]
+  },
+  {
+   "university": "gakushuin",
+   "faculty": "国際文化交流学部",
+   "department": "英語コミュニケーション学科",
+   "year": 2026,
+   "required": [
+    "基礎演習3科目、Cultural Exchange、海外研修（2年次、16単位）",
+    "1・2年次の英語演習11科目22単位（TOEIC、Writing、Presentation、Listeningほか）",
+    "3年次: Debate、Business Presentations、Business Writingなどから4科目、特殊演習",
+    "演習4科目と卒業研究または卒業論文"
+   ],
+   "tags": [
+    "study-abroad",
+    "lang-intensive",
+    "english-academic",
+    "business-english",
+    "intro-seminar",
+    "cultural-exchange",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.univ.gakushuin.ac.jp/life/docs/2026%20%E5%AD%A6%E7%BF%92%E9%99%A2%E5%A4%A7%E5%AD%A6%206-1%E3%80%8C%E5%B1%A5%E4%BF%AE%E8%A6%81%E8%A6%A7%20%E5%9B%BD%E9%9A%9B%E6%96%87%E5%8C%96%E4%BA%A4%E6%B5%81%E5%AD%A6%E9%83%A8%E3%80%8D.pdf",
+   "features": [
+    {
+     "concept": "business-english",
+     "label": "ビジネス英語",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "study-abroad",
+     "label": "海外研修が必修",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "cultural-exchange",
+     "label": "交流体験の科目（Cultural Exchange）",
+     "departments_with_it": 2
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "english-academic",
+     "label": "英語のアカデミック・スキル（読む・書く・発表）",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "intro-seminar",
+     "label": "1年次の少人数演習（導入演習・基礎演習）",
+     "departments_with_it": 7
+    },
+    {
+     "concept": "seminar-thesis",
+     "label": "ゼミ・卒業論文（研究）が必修",
+     "departments_with_it": 10
+    }
+   ]
+  },
+  {
+   "university": "jwu",
+   "faculty": "文学部",
+   "department": "英文学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "公式サイトのカリキュラムのページは学科名だけを表示し、科目の一覧を取得できなかった。",
+   "source_url": "https://www.jwu.ac.jp/unv/academics/humanities/curriculum/curriculum.html"
+  }
+ ],
+ "_analysis": {
+  "departments_with_data": 20,
+  "base_threshold": 0.6,
+  "rare_threshold": 4,
+  "base": [
+   {
+    "concept": "lang-intensive",
+    "label": "専攻語の集中訓練",
+    "departments_with_it": 14
+   }
+  ],
+  "concept_counts": {
+   "lang-intensive": 14,
+   "seminar-thesis": 10,
+   "area-studies-intro": 7,
+   "intro-seminar": 7,
+   "english-academic": 5,
+   "course-choice": 4,
+   "lit-culture-intro": 3,
+   "research-methods": 3,
+   "lit-history": 3,
+   "area-history": 2,
+   "culture-society": 2,
+   "comm-theory": 2,
+   "linguistics-intro": 2,
+   "cultural-exchange": 2,
+   "critical-reading": 1,
+   "clil": 1,
+   "cultural-history": 1,
+   "intercultural": 1,
+   "global-studies": 1,
+   "academic-skills": 1,
+   "translation": 1,
+   "study-abroad": 1,
+   "business-english": 1
+  }
+ }
+}

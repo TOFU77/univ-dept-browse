@@ -1,0 +1,344 @@
+{
+ "_meta": {
+  "group_id": "psychology",
+  "group_name": "心理学",
+  "description": "学科ごとの『全員が通る科目』（必修・選択必修の中心・入口の仕組み）と、それを概念にそろえたタグ。",
+  "method": "docs/curriculum-concepts.md",
+  "retrieved": "2026-12-20"
+ },
+ "concepts": {
+  "intro-seminar": "1年次の少人数演習（導入演習・基礎演習）",
+  "seminar-thesis": "ゼミ・卒業論文（研究）が必修",
+  "course-choice": "コース・専攻を選ぶ",
+  "research-methods": "研究法・研究入門の講義",
+  "psych-intro": "心理学概論",
+  "psych-stats": "心理学統計法",
+  "experiment": "心理学実験・実習",
+  "psych-theory": "心理学基礎論（理論の土台）",
+  "mind-issues": "心をめぐる現代の諸問題",
+  "career-psych": "キャリアと心理学",
+  "literature-reading": "心理学の文献講読",
+  "brain-science": "脳科学（ブレインサイエンス）",
+  "data-science": "データサイエンス",
+  "clinical-psych": "臨床心理学（アセスメント・支援法）",
+  "community-psych": "コミュニティ心理学・地域問題",
+  "social-work": "ソーシャルワーク"
+ },
+ "departments": [
+  {
+   "university": "sophia",
+   "faculty": "総合人間科学部",
+   "department": "心理学科",
+   "year": 2026,
+   "required": [
+    "学科科目（必修）: 心理学概論、心理学統計法、心理学研究法、心理学演習、心理学基礎論、卒業研究"
+   ],
+   "tags": [
+    "psych-intro",
+    "psych-stats",
+    "research-methods",
+    "intro-seminar",
+    "psych-theory",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://piloti.sophia.ac.jp/assets/uploads/2026/03/af9c1f5d61a41745111a658005a35144.pdf",
+   "features": [
+    {
+     "concept": "psych-theory",
+     "label": "心理学基礎論（理論の土台）",
+     "departments_with_it": 1
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "psych-stats",
+     "label": "心理学統計法",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "research-methods",
+     "label": "研究法・研究入門の講義",
+     "departments_with_it": 3
+    }
+   ]
+  },
+  {
+   "university": "aoyama",
+   "faculty": "教育人間科学部",
+   "department": "心理学科",
+   "year": 2026,
+   "required": [
+    "各コース共通の必修22単位: 心理学概論、心理学研究法、心理学実験、心理学統計法Ⅰ・Ⅱ、心理統計基礎、心理学基礎演習、心をめぐる諸問題、心理学応用演習、特別研究演習Ⅰ・Ⅱ",
+    "一般心理コースと臨床心理コース（公認心理師の科目41単位がコース別必修）に分かれる"
+   ],
+   "tags": [
+    "psych-intro",
+    "research-methods",
+    "experiment",
+    "psych-stats",
+    "intro-seminar",
+    "mind-issues",
+    "seminar-thesis",
+    "course-choice"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.aoyama.ac.jp/wp-content/uploads/2026/03/2026授業要覧-教育人間科学部.pdf",
+   "features": [
+    {
+     "concept": "course-choice",
+     "label": "コース・専攻を選ぶ",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "mind-issues",
+     "label": "心をめぐる現代の諸問題",
+     "departments_with_it": 1
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "experiment",
+     "label": "心理学実験・実習",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "psych-stats",
+     "label": "心理学統計法",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "research-methods",
+     "label": "研究法・研究入門の講義",
+     "departments_with_it": 3
+    }
+   ]
+  },
+  {
+   "university": "rikkyo",
+   "faculty": "現代心理学部",
+   "department": "心理学科",
+   "year": 2026,
+   "required": [
+    "必修: 現代心理学入門、キャリアと心理学、心理学概論1・2、心理学統計法1・2、心理学実験実習／調査実習、心理学文献講読"
+   ],
+   "tags": [
+    "psych-intro",
+    "career-psych",
+    "psych-stats",
+    "experiment",
+    "literature-reading"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.rikkyo.ac.jp/about/disclosure/educational_policy/qo9edr000000et2n-att/cp_department_01.pdf",
+   "features": [
+    {
+     "concept": "career-psych",
+     "label": "キャリアと心理学",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "literature-reading",
+     "label": "心理学の文献講読",
+     "departments_with_it": 1
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "experiment",
+     "label": "心理学実験・実習",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "psych-stats",
+     "label": "心理学統計法",
+     "departments_with_it": 3
+    }
+   ]
+  },
+  {
+   "university": "hosei",
+   "faculty": "文学部",
+   "department": "心理学科",
+   "year": 2026,
+   "required": [
+    "必修: 卒業論文（1年次の基礎ゼミⅠ・Ⅱは学部の導入科目）",
+    "学科基礎科目（選択）: 心理学概論、ブレインサイエンス、認知心理学、発達心理学、心理統計法Ⅰ・Ⅱ、心理学基礎実験Ⅰ・Ⅱ、データサイエンスと心理学ほか"
+   ],
+   "tags": [
+    "intro-seminar",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": "カリキュラム・マップで「必修」の列にあるのは卒業論文だけ。学科基礎科目の分野を弱いタグにした。",
+   "source_url": "https://www.hosei.ac.jp/application/files/4117/7439/7561/12_2026_0325.pdf",
+   "weak_tags": [
+    "psych-intro",
+    "psych-stats",
+    "experiment",
+    "brain-science",
+    "data-science"
+   ],
+   "features": [],
+   "weak_features": [
+    {
+     "concept": "brain-science",
+     "label": "脳科学（ブレインサイエンス）",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "data-science",
+     "label": "データサイエンス",
+     "departments_with_it": 1
+    }
+   ],
+   "standard_type": true,
+   "shared_with_some": []
+  },
+  {
+   "university": "hosei",
+   "faculty": "現代福祉学部",
+   "department": "臨床心理学科",
+   "year": 2021,
+   "required": [
+    "学部共通: 基礎演習Ⅰ・Ⅱ",
+    "専門基礎科目: 心理学概論、心理学実験、心理学応用実験",
+    "専門基幹科目: 臨床心理学概論、心理的アセスメント、心理学的支援法、心理療法、コミュニティ心理学、地域問題入門、ソーシャルワークの基盤と専門職ほか"
+   ],
+   "tags": [
+    "intro-seminar"
+   ],
+   "reference": [],
+   "note": "カリキュラム・ツリー（2021年度以降入学者）は必修・選択の区別を示していない。基礎演習は学部共通の必修（福祉コミュニティ学科と同じ）。専門基礎・基幹科目の分野を弱いタグにした。",
+   "source_url": "https://www.hosei.ac.jp/application/files/9617/6178/7081/HP.pdf",
+   "weak_tags": [
+    "psych-intro",
+    "experiment",
+    "clinical-psych",
+    "community-psych",
+    "social-work"
+   ],
+   "features": [],
+   "weak_features": [
+    {
+     "concept": "clinical-psych",
+     "label": "臨床心理学（アセスメント・支援法）",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "community-psych",
+     "label": "コミュニティ心理学・地域問題",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "social-work",
+     "label": "ソーシャルワーク",
+     "departments_with_it": 1
+    }
+   ],
+   "standard_type": true,
+   "shared_with_some": []
+  },
+  {
+   "university": "gakushuin",
+   "faculty": "文学部",
+   "department": "心理学科",
+   "year": 2026,
+   "required": [
+    "必修（専門40単位）: 心理学概論、心理学研究法Ⅰ・Ⅱ、心理学演習Ⅰ・Ⅱ、心理学実験演習Ⅰ・Ⅱ、卒業論文",
+    "選択必修: 心理学科専門科目ゼミナール8単位"
+   ],
+   "tags": [
+    "psych-intro",
+    "research-methods",
+    "intro-seminar",
+    "experiment",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.univ.gakushuin.ac.jp/life/docs/2026%20%E5%AD%A6%E7%BF%92%E9%99%A2%E5%A4%A7%E5%AD%A6%203%E3%80%8C%E6%96%87%E5%AD%A6%E9%83%A8%20%E5%B1%A5%E4%BF%AE%E8%A6%81%E8%A6%A7%E3%80%8D.pdf",
+   "features": [],
+   "weak_features": [],
+   "standard_type": true,
+   "shared_with_some": [
+    {
+     "concept": "experiment",
+     "label": "心理学実験・実習",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "research-methods",
+     "label": "研究法・研究入門の講義",
+     "departments_with_it": 3
+    }
+   ]
+  },
+  {
+   "university": "jwu",
+   "faculty": "人間社会学部",
+   "department": "心理学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "公式サイトのカリキュラムのページは学科名だけを表示し、科目の一覧を取得できなかった。",
+   "source_url": "https://www.jwu.ac.jp/unv/academics/integrated_arts_and_social_sciences/curriculum/curriculum.html"
+  },
+  {
+   "university": "jwu",
+   "faculty": "人間科学部（仮称）",
+   "department": "心理学科（仮称）",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "2027年度開設予定の新学部で、公式ページにカリキュラムの科目一覧がまだない。",
+   "source_url": "https://www.jwu.ac.jp/unv/academics/human_sciences/index.html"
+  }
+ ],
+ "_analysis": {
+  "departments_with_data": 6,
+  "base_threshold": 0.6,
+  "rare_threshold": 2,
+  "base": [
+   {
+    "concept": "intro-seminar",
+    "label": "1年次の少人数演習（導入演習・基礎演習）",
+    "departments_with_it": 5
+   },
+   {
+    "concept": "seminar-thesis",
+    "label": "ゼミ・卒業論文（研究）が必修",
+    "departments_with_it": 4
+   },
+   {
+    "concept": "psych-intro",
+    "label": "心理学概論",
+    "departments_with_it": 4
+   }
+  ],
+  "concept_counts": {
+   "intro-seminar": 5,
+   "seminar-thesis": 4,
+   "psych-intro": 4,
+   "research-methods": 3,
+   "psych-stats": 3,
+   "experiment": 3,
+   "psych-theory": 1,
+   "mind-issues": 1,
+   "course-choice": 1,
+   "literature-reading": 1,
+   "career-psych": 1
+  }
+ }
+}
