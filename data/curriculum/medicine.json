@@ -1,0 +1,45 @@
+{
+ "_meta": {
+  "group_id": "medicine",
+  "group_name": "医学",
+  "description": "学科ごとの『全員が通る科目』（必修・選択必修の中心・入口の仕組み）と、それを概念にそろえたタグ。",
+  "method": "docs/curriculum-concepts.md",
+  "retrieved": null
+ },
+ "concepts": {},
+ "departments": [
+  {
+   "university": "keio",
+   "faculty": "医学部",
+   "department": "医学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": null,
+   "source_url": null
+  },
+  {
+   "university": "utokyo",
+   "faculty": "医学部",
+   "department": "医学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": null,
+   "source_url": null
+  },
+  {
+   "university": "isct",
+   "faculty": "医学部",
+   "department": "医学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": null,
+   "source_url": null
+  }
+ ]
+}

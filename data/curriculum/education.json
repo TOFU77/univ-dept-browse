@@ -1,0 +1,122 @@
+{
+ "_meta": {
+  "group_id": "education",
+  "group_name": "教育学",
+  "description": "学科ごとの『全員が通る科目』（必修・選択必修の中心・入口の仕組み）と、それを概念にそろえたタグ。",
+  "method": "docs/curriculum-concepts.md",
+  "retrieved": null
+ },
+ "concepts": {},
+ "departments": [
+  {
+   "university": "waseda",
+   "faculty": "教育学部",
+   "department": "教育学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": null,
+   "source_url": null
+  },
+  {
+   "university": "sophia",
+   "faculty": "総合人間科学部",
+   "department": "教育学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": null,
+   "source_url": null
+  },
+  {
+   "university": "aoyama",
+   "faculty": "教育人間科学部",
+   "department": "教育学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": null,
+   "source_url": null
+  },
+  {
+   "university": "rikkyo",
+   "faculty": "文学部",
+   "department": "教育学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": null,
+   "source_url": null
+  },
+  {
+   "university": "hosei",
+   "faculty": "キャリアデザイン学部",
+   "department": "キャリアデザイン学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": null,
+   "source_url": null
+  },
+  {
+   "university": "gakushuin",
+   "faculty": "文学部",
+   "department": "教育学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": null,
+   "source_url": null
+  },
+  {
+   "university": "jwu",
+   "faculty": "人間社会学部",
+   "department": "教育学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": null,
+   "source_url": null
+  },
+  {
+   "university": "jwu",
+   "faculty": "家政学部",
+   "department": "児童学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": null,
+   "source_url": null
+  },
+  {
+   "university": "jwu",
+   "faculty": "人間科学部（仮称）",
+   "department": "人間発達学科（仮称）",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": null,
+   "source_url": null
+  },
+  {
+   "university": "utokyo",
+   "faculty": "教育学部",
+   "department": "総合教育科学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": null,
+   "source_url": null
+  }
+ ]
+}

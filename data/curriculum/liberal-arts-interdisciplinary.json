@@ -1,0 +1,166 @@
+{
+ "_meta": {
+  "group_id": "liberal-arts-interdisciplinary",
+  "group_name": "教養・学際・グローバル",
+  "description": "学科ごとの『全員が通る科目』（必修・選択必修の中心・入口の仕組み）と、それを概念にそろえたタグ。",
+  "method": "docs/curriculum-concepts.md",
+  "retrieved": null
+ },
+ "concepts": {},
+ "departments": [
+  {
+   "university": "waseda",
+   "faculty": "人間科学部",
+   "department": "人間科学部（学科区分なし）",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": null,
+   "source_url": null
+  },
+  {
+   "university": "waseda",
+   "faculty": "国際教養学部",
+   "department": "国際教養学部（学科区分なし）",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": null,
+   "source_url": null
+  },
+  {
+   "university": "sophia",
+   "faculty": "総合グローバル学部",
+   "department": "総合グローバル学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": null,
+   "source_url": null
+  },
+  {
+   "university": "sophia",
+   "faculty": "国際教養学部",
+   "department": "国際教養学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": null,
+   "source_url": null
+  },
+  {
+   "university": "tus",
+   "faculty": "理学部第一部",
+   "department": "科学コミュニケーション学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": null,
+   "source_url": null
+  },
+  {
+   "university": "icu",
+   "faculty": "教養学部",
+   "department": "アーツ・サイエンス学科（31メジャー制）",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": null,
+   "source_url": null
+  },
+  {
+   "university": "aoyama",
+   "faculty": "地球社会共生学部",
+   "department": "地球社会共生学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": null,
+   "source_url": null
+  },
+  {
+   "university": "rikkyo",
+   "faculty": "グローバル リベラル アーツ プログラム（GLAP）",
+   "department": "グローバル リベラル アーツ プログラム（GLAP）",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": null,
+   "source_url": null
+  },
+  {
+   "university": "chuo",
+   "faculty": "国際情報学部",
+   "department": "国際情報学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": null,
+   "source_url": null
+  },
+  {
+   "university": "hosei",
+   "faculty": "グローバル教養学部（GIS）",
+   "department": "グローバル教養学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": null,
+   "source_url": null
+  },
+  {
+   "university": "gakushuin",
+   "faculty": "国際社会科学部",
+   "department": "国際社会科学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": null,
+   "source_url": null
+  },
+  {
+   "university": "utokyo",
+   "faculty": "教養学部",
+   "department": "教養学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": null,
+   "source_url": null
+  },
+  {
+   "university": "utokyo",
+   "faculty": "教養学部",
+   "department": "学際科学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": null,
+   "source_url": null
+  },
+  {
+   "university": "utokyo",
+   "faculty": "教養学部",
+   "department": "統合自然科学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": null,
+   "source_url": null
+  }
+ ]
+}

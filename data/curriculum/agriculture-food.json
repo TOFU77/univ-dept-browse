@@ -1,0 +1,122 @@
+{
+ "_meta": {
+  "group_id": "agriculture-food",
+  "group_name": "獣医・農学・食",
+  "description": "学科ごとの『全員が通る科目』（必修・選択必修の中心・入口の仕組み）と、それを概念にそろえたタグ。",
+  "method": "docs/curriculum-concepts.md",
+  "retrieved": null
+ },
+ "concepts": {},
+ "departments": [
+  {
+   "university": "meiji",
+   "faculty": "農学部",
+   "department": "農学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": null,
+   "source_url": null
+  },
+  {
+   "university": "meiji",
+   "faculty": "農学部",
+   "department": "農芸化学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": null,
+   "source_url": null
+  },
+  {
+   "university": "meiji",
+   "faculty": "農学部",
+   "department": "生命科学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": null,
+   "source_url": null
+  },
+  {
+   "university": "meiji",
+   "faculty": "農学部",
+   "department": "食糧環境政策学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": null,
+   "source_url": null
+  },
+  {
+   "university": "jwu",
+   "faculty": "家政学部",
+   "department": "食物学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": null,
+   "source_url": null
+  },
+  {
+   "university": "jwu",
+   "faculty": "食科学部",
+   "department": "食科学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": null,
+   "source_url": null
+  },
+  {
+   "university": "jwu",
+   "faculty": "食科学部",
+   "department": "栄養学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": null,
+   "source_url": null
+  },
+  {
+   "university": "utokyo",
+   "faculty": "農学部",
+   "department": "応用生命科学課程",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": null,
+   "source_url": null
+  },
+  {
+   "university": "utokyo",
+   "faculty": "農学部",
+   "department": "環境資源科学課程",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": null,
+   "source_url": null
+  },
+  {
+   "university": "utokyo",
+   "faculty": "農学部",
+   "department": "獣医学課程",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": null,
+   "source_url": null
+  }
+ ]
+}

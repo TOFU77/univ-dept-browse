@@ -1,0 +1,165 @@
+{
+ "_meta": {
+  "group_id": "pharmacy",
+  "group_name": "薬学",
+  "description": "学科ごとの『全員が通る科目』（必修・選択必修の中心・入口の仕組み）と、それを概念にそろえたタグ。",
+  "method": "docs/curriculum-concepts.md",
+  "retrieved": "2026-12-20"
+ },
+ "concepts": {
+  "organic-chem": "有機化学・医薬品化学",
+  "analytical-physchem": "分析化学・物理化学",
+  "biochem-molbio": "生化学・分子生物学・微生物",
+  "physiology": "機能形態学・生理学",
+  "pharmacology": "薬理学",
+  "pharmaceutics": "薬剤学・製剤学・薬物動態",
+  "hygiene": "衛生薬学・公衆衛生（栄養・環境・疾病予防）",
+  "pathophysiology": "病態・薬物治療学",
+  "natural-products": "生薬・天然物・漢方",
+  "clinical-practice": "病院・薬局での実務実習",
+  "regulatory": "薬事法規・レギュラトリーサイエンス",
+  "drug-info": "医薬品情報・薬学情報科学",
+  "communication": "医療コミュニケーション・多職種連携",
+  "self-medication": "セルフメディケーション",
+  "early-exposure": "早期体験学習",
+  "career": "キャリア学習",
+  "pharm-lab": "薬学の実習を学年ごとに積み上げる",
+  "seminar-thesis": "卒業研究が必修"
+ },
+ "departments": [
+  {
+   "university": "keio",
+   "faculty": "薬学部",
+   "department": "薬学科",
+   "year": 2026,
+   "required": [
+    "早期体験学習（薬学科）、分析・物理化学1、有機化学1、生化学、機能生理学1、分子生物学、代謝生化学、微生物学、アドバンスト情報科学",
+    "薬理学1、化学療法学1・2、製剤学1、調剤学、栄養と健康、天然物化学、医薬統計学、医薬品の開発と規制、薬物治療の個別最適化、地域医療と薬局薬剤師",
+    "実習: 薬学基礎実習、生薬学・生化学・有機化学・衛生化学・医薬品化学・微生物学・薬理学・薬剤学実習、薬剤師実務技能実習",
+    "必修165単位（6年制）"
+   ],
+   "tags": [
+    "early-exposure",
+    "analytical-physchem",
+    "organic-chem",
+    "biochem-molbio",
+    "physiology",
+    "pharmacology",
+    "pharmaceutics",
+    "hygiene",
+    "natural-products",
+    "drug-info",
+    "regulatory",
+    "clinical-practice",
+    "pharm-lab"
+   ],
+   "reference": [],
+   "note": "日吉・芝共立の履修案内の配当表から主な必修を抜粋（表の段組みが複雑で、全科目は拾えていない）。",
+   "source_url": "https://www.students.keio.ac.jp/hy/pha/class/registration/files/h_yaku.pdf"
+  },
+  {
+   "university": "keio",
+   "faculty": "薬学部",
+   "department": "薬科学科",
+   "year": 2026,
+   "required": [
+    "必修103単位（4年制）。配当表の段組みが読み取りにくく、科目名は一部のみ確認（数学1、細胞生物学、機能生理学2、免疫学1、疫学演習など）"
+   ],
+   "tags": [],
+   "reference": [],
+   "note": "科目名の一部しか確認できず弱いタグにした。要確認。",
+   "source_url": "https://www.students.keio.ac.jp/hy/pha/class/registration/files/h_yaku.pdf",
+   "weak_tags": [
+    "biochem-molbio",
+    "physiology",
+    "hygiene"
+   ]
+  },
+  {
+   "university": "tus",
+   "faculty": "薬学部",
+   "department": "薬学科",
+   "year": 2026,
+   "required": [
+    "薬学入門、早期体験学習、基礎化学、生命科学、機能形態学1・2、有機化学1〜3、分析化学1〜3、薬品物理化学1・2、生化学、分子生物学、微生物学、免疫学",
+    "薬理学総論・1・2、病態・薬物治療学1〜4、薬剤学、製剤学、薬物動態学、医薬化学、化学療法学、天然物化学、生薬学、漢方概論、放射性医薬品学",
+    "衛生系: 栄養と健康、集団の健康と疾病予防、生活環境と健康、化学物質の生体影響",
+    "医薬品情報学・医薬品情報解析学、薬学情報科学1・2、薬事関係法規・制度、レギュラトリーサイエンス、薬学と社会、医療コミュニケーション、セルフメディケーション学、調剤学、薬物治療の個別化",
+    "実習: 基礎薬学実習から実務薬学事前実習、病院実習・薬局実習まで、ケアコロキウム、特別講義1・2、卒業研究A〜C"
+   ],
+   "tags": [
+    "early-exposure",
+    "organic-chem",
+    "analytical-physchem",
+    "biochem-molbio",
+    "physiology",
+    "pharmacology",
+    "pathophysiology",
+    "pharmaceutics",
+    "natural-products",
+    "hygiene",
+    "drug-info",
+    "regulatory",
+    "communication",
+    "self-medication",
+    "clinical-practice",
+    "pharm-lab",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": "6年制。科目系統図の記号（□■＝必修）をテキストで読み取り。",
+   "source_url": "https://www.tus.ac.jp/academics/subject_system/files/yaku_med_fac_system_2026.pdf"
+  },
+  {
+   "university": "tus",
+   "faculty": "薬学部",
+   "department": "生命創薬科学科",
+   "year": 2026,
+   "required": [
+    "薬学入門、基礎化学、生命科学、機能形態学1・2、有機化学1〜3及び演習、分析化学1・2、薬品物理化学1・2、生化学、分子生物学、微生物学",
+    "薬理学総論・1、病態・薬物治療学1、薬剤学",
+    "栄養と健康、集団の健康と疾病予防、生活環境と健康、薬学情報科学1・2",
+    "キャリア学習A・B、基礎薬学実習から薬剤学実習までの実習、卒業研究"
+   ],
+   "tags": [
+    "organic-chem",
+    "analytical-physchem",
+    "biochem-molbio",
+    "physiology",
+    "pharmacology",
+    "pathophysiology",
+    "pharmaceutics",
+    "hygiene",
+    "drug-info",
+    "career",
+    "pharm-lab",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": "4年制（薬剤師国家試験の受験資格なし）。科目系統図の記号をテキストで読み取り。",
+   "source_url": "https://www.tus.ac.jp/academics/subject_system/files/yaku_souyaku_fac_system_2026.pdf"
+  },
+  {
+   "university": "utokyo",
+   "faculty": "薬学部",
+   "department": "薬科学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "東大薬学部の学科別必修は公開資料で確認できなかった（学部便覧はログイン制）。",
+   "source_url": null
+  },
+  {
+   "university": "utokyo",
+   "faculty": "薬学部",
+   "department": "薬学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "東大薬学部の学科別必修は公開資料で確認できなかった（学部便覧はログイン制）。",
+   "source_url": null
+  }
+ ]
+}
