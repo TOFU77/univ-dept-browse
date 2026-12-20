@@ -4,108 +4,208 @@
   "group_name": "社会学・メディア",
   "description": "学科ごとの『全員が通る科目』（必修・選択必修の中心・入口の仕組み）と、それを概念にそろえたタグ。",
   "method": "docs/curriculum-concepts.md",
-  "retrieved": null
+  "retrieved": "2026-12-20"
  },
- "concepts": {},
+ "concepts": {
+  "soc-theory": "社会学理論・社会学原論",
+  "social-research": "社会調査法",
+  "intro-seminar": "1年次の少人数演習",
+  "seminar-thesis": "ゼミ・卒業論文（研究）が必修",
+  "communication": "コミュニケーション論",
+  "media": "メディア社会論",
+  "info-science": "情報科学・コンピューティング",
+  "stats": "統計",
+  "human-science": "人間科学（心理）の概論",
+  "social-science-intro": "社会科学の概論",
+  "interdisciplinary-intro": "学際的な入門科目",
+  "field-spread": "人文・社会・自然の各分野から選ぶ",
+  "psychology": "心理学",
+  "philosophy": "哲学",
+  "faculty-intro": "学部の入門講義（総合人間科学入門など）",
+  "course-choice": "コース・専攻を選ぶ"
+ },
  "departments": [
   {
    "university": "sophia",
    "faculty": "文学部",
    "department": "新聞学科",
-   "year": null,
-   "required": [],
-   "tags": [],
+   "year": 2026,
+   "required": [
+    "学科科目（必修14単位）: コミュニケーション論Ⅰ、演習Ⅰ（メディアリサーチ）、演習Ⅱa・b、演習Ⅲa・b、演習Ⅳa・b、卒業論文a・b",
+    "コース共通科目群・A〜D群の選択必修"
+   ],
+   "tags": [
+    "communication",
+    "social-research",
+    "seminar-thesis"
+   ],
    "reference": [],
    "note": null,
-   "source_url": null
+   "source_url": "https://piloti.sophia.ac.jp/assets/uploads/2026/03/82b2b9ae6065bd19a917c793a1535b49.pdf"
   },
   {
    "university": "sophia",
    "faculty": "総合人間科学部",
    "department": "社会学科",
-   "year": null,
-   "required": [],
-   "tags": [],
+   "year": 2026,
+   "required": [
+    "総合人間科学入門（学部共通）",
+    "学科専門科目A群（必修20単位）: 基礎演習Ⅰ・Ⅱ、社会学理論Ⅰ・Ⅱ、社会調査方法論Ⅰ・Ⅱ、演習"
+   ],
+   "tags": [
+    "faculty-intro",
+    "intro-seminar",
+    "soc-theory",
+    "social-research",
+    "seminar-thesis"
+   ],
    "reference": [],
    "note": null,
-   "source_url": null
+   "source_url": "https://piloti.sophia.ac.jp/assets/uploads/2026/03/af9c1f5d61a41745111a658005a35144.pdf"
   },
   {
    "university": "meiji",
    "faculty": "文学部",
    "department": "心理社会学科",
-   "year": null,
-   "required": [],
-   "tags": [],
+   "year": 2027,
+   "required": [
+    "心理社会研究入門（学科共通）",
+    "専攻別の基礎演習: 基礎演習（臨床心理学）Ⅰ、心理社会研究基礎演習Ⅰ（現代社会学）、基礎演習（哲学）",
+    "専攻別の必修: 心理学研究法・心理学統計法（臨床心理学）、心理社会調査研究法A（現代社会学）、哲学プラクティスⅠ・Ⅱ（哲学）"
+   ],
+   "tags": [
+    "interdisciplinary-intro",
+    "intro-seminar",
+    "course-choice"
+   ],
    "reference": [],
-   "note": null,
-   "source_url": null
+   "note": "臨床心理学・現代社会学・哲学の3専攻に分かれ、専攻ごとに必修が違う。専攻固有のものは弱いタグにした。",
+   "source_url": "https://www.meiji.ac.jp/koho/guidebook/undergraduate/2027_04_bungaku.pdf",
+   "weak_tags": [
+    "psychology",
+    "social-research",
+    "philosophy"
+   ]
   },
   {
    "university": "meiji",
    "faculty": "情報コミュニケーション学部",
    "department": "情報コミュニケーション学科",
-   "year": null,
-   "required": [],
-   "tags": [],
+   "year": 2026,
+   "required": [
+    "学際科目群（必修4単位）: 情報コミュニケーション学入門A・B",
+    "社会科学4単位・人文科学4単位・自然科学2単位以上",
+    "社会システム／文化と表象／人間と環境の科目群"
+   ],
+   "tags": [
+    "interdisciplinary-intro",
+    "field-spread"
+   ],
    "reference": [],
    "note": null,
-   "source_url": null
+   "source_url": "https://www.meiji.ac.jp/infocom/office/6t5h7p000039xat0-att/2026_risyu_freshers.pdf"
   },
   {
    "university": "aoyama",
    "faculty": "社会情報学部",
    "department": "社会情報学科",
-   "year": null,
-   "required": [],
-   "tags": [],
+   "year": 2026,
+   "required": [
+    "コア科目（必修14単位）: 社会情報ナビゲーション、社会科学概論、情報科学概論、人間科学概論、社会情報特別講義、コンピューティング実習、統計入門",
+    "基礎科目（数理系）2単位以上",
+    "4年次: 卒業研究Ⅰ・Ⅱか特定課題演習／研究Ⅰ・Ⅱのどちらかが必修"
+   ],
+   "tags": [
+    "social-science-intro",
+    "info-science",
+    "human-science",
+    "stats",
+    "seminar-thesis"
+   ],
    "reference": [],
    "note": null,
-   "source_url": null
+   "source_url": "https://www.aoyama.ac.jp/wp-content/uploads/2026/03/2026授業要覧-社会情報学部.pdf"
   },
   {
    "university": "rikkyo",
    "faculty": "社会学部",
    "department": "社会学科",
-   "year": null,
-   "required": [],
-   "tags": [],
+   "year": 2026,
+   "required": [
+    "3学科共通の1年次必修: 社会学原論1・2、社会調査法1・2、基礎演習",
+    "専門演習1"
+   ],
+   "tags": [
+    "soc-theory",
+    "social-research",
+    "intro-seminar",
+    "seminar-thesis"
+   ],
    "reference": [],
    "note": null,
-   "source_url": null
+   "source_url": "https://www.rikkyo.ac.jp/about/disclosure/educational_policy/qo9edr000000enw1-att/sociology_department_01.pdf",
+   "weak_tags": []
   },
   {
    "university": "rikkyo",
    "faculty": "社会学部",
    "department": "メディア社会学科",
-   "year": null,
-   "required": [],
-   "tags": [],
+   "year": 2026,
+   "required": [
+    "3学科共通の1年次必修: 社会学原論1・2、社会調査法1・2、基礎演習",
+    "専門演習1",
+    "学科科目: メディア社会学科科目（演習・卒業論文ほか）"
+   ],
+   "tags": [
+    "soc-theory",
+    "social-research",
+    "intro-seminar",
+    "seminar-thesis"
+   ],
    "reference": [],
    "note": null,
-   "source_url": null
+   "source_url": "https://www.rikkyo.ac.jp/about/disclosure/educational_policy/qo9edr000000enw1-att/sociology_department_03.pdf",
+   "weak_tags": [
+    "media"
+   ]
   },
   {
    "university": "hosei",
    "faculty": "社会学部",
    "department": "社会学科",
-   "year": null,
-   "required": [],
-   "tags": [],
+   "year": 2024,
+   "required": [
+    "入門科目（2年次終了までに6単位以上）: 社会学への招待、社会学入門A・B、社会調査入門",
+    "社会調査の方法、社会調査のリテラシー",
+    "学科共通基礎科目A群（社会学理論A・B）6単位以上を含む12単位",
+    "2年次から人間・社会／地域・社会／文化・社会／国際・社会のコース"
+   ],
+   "tags": [
+    "soc-theory",
+    "social-research",
+    "course-choice"
+   ],
    "reference": [],
-   "note": null,
-   "source_url": null
+   "note": "カリキュラム・ツリー（2024年度以降入学生用）の表から読んだ。必修と選択必修の区別は表の配置から判断。",
+   "source_url": "https://www.hosei.ac.jp/application/files/5117/1192/7528/WEB2024.pdf"
   },
   {
    "university": "hosei",
    "faculty": "社会学部",
    "department": "メディア社会学科",
-   "year": null,
-   "required": [],
-   "tags": [],
+   "year": 2024,
+   "required": [
+    "入門科目（2年次終了までに6単位以上）: メディア研究法入門A・B、メディア社会入門Ⅰ・Ⅱ",
+    "学科共通基礎科目A群（メディア社会学基礎A〜C、メディアと人間Ⅰ・Ⅱ）4単位以上",
+    "メディア設計コースなどのコース"
+   ],
+   "tags": [
+    "media",
+    "course-choice"
+   ],
    "reference": [],
-   "note": null,
-   "source_url": null
+   "note": "カリキュラム・ツリー（2024年度以降入学生用）の表から読んだ。",
+   "source_url": "https://www.hosei.ac.jp/application/files/5117/1192/7528/WEB2024.pdf"
   },
   {
    "university": "jwu",
@@ -115,19 +215,25 @@
    "required": [],
    "tags": [],
    "reference": [],
-   "note": null,
-   "source_url": null
+   "note": "公式サイトのカリキュラムのページは学科名だけを表示し、科目の一覧を取得できなかった。",
+   "source_url": "https://www.jwu.ac.jp/unv/academics/integrated_arts_and_social_sciences/curriculum/curriculum.html"
   },
   {
    "university": "hitotsubashi",
    "faculty": "社会学部",
    "department": "社会学部（学科区分なし）",
-   "year": null,
-   "required": [],
-   "tags": [],
+   "year": 2025,
+   "required": [
+    "学部導入科目（必修）: 社会研究の世界、社会科学概論Ⅰ・Ⅱ、導入ゼミナールⅠ・Ⅱ",
+    "専攻やコース別の必修・選択必修はない"
+   ],
+   "tags": [
+    "social-science-intro",
+    "intro-seminar"
+   ],
    "reference": [],
    "note": null,
-   "source_url": null
+   "source_url": "https://mail.soc.hit-u.ac.jp/guide/fss_guide2025.pdf"
   }
  ]
 }

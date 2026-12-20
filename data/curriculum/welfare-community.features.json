@@ -1,0 +1,228 @@
+{
+ "_meta": {
+  "group_id": "welfare-community",
+  "group_name": "福祉・コミュニティ",
+  "description": "学科ごとの『全員が通る科目』（必修・選択必修の中心・入口の仕組み）と、それを概念にそろえたタグ。",
+  "method": "docs/curriculum-concepts.md",
+  "retrieved": "2026-12-20"
+ },
+ "concepts": {
+  "welfare-principles": "社会福祉原論・政策",
+  "social-work": "ソーシャルワーク論",
+  "social-security": "社会保障論",
+  "community": "コミュニティ・地域福祉",
+  "social-research": "社会調査",
+  "intro-seminar": "1年次の少人数演習",
+  "seminar-thesis": "ゼミ・卒業研究が必修",
+  "field-practice": "地域実習が必修",
+  "lifelong-learning": "地域学習・社会教育",
+  "administration": "地域行政",
+  "intersectionality": "社会問題のインターセクショナリティ",
+  "faculty-intro": "学部の入門講義"
+ },
+ "departments": [
+  {
+   "university": "sophia",
+   "faculty": "総合人間科学部",
+   "department": "社会福祉学科",
+   "year": 2026,
+   "required": [
+    "総合人間科学入門（学部共通）",
+    "学科専門科目（必修）: 社会保障論Ⅰ、ソーシャルワークの基盤と専門職、ソーシャルワーク論A、福祉経営論Ⅰ、地域福祉と包括的支援体制、社会福祉原論、社会福祉政策論、基礎演習、演習"
+   ],
+   "tags": [
+    "faculty-intro",
+    "social-security",
+    "social-work",
+    "community",
+    "welfare-principles",
+    "intro-seminar",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://piloti.sophia.ac.jp/assets/uploads/2026/03/af9c1f5d61a41745111a658005a35144.pdf",
+   "features": [
+    {
+     "concept": "faculty-intro",
+     "label": "学部の入門講義",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "social-security",
+     "label": "社会保障論",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "social-work",
+     "label": "ソーシャルワーク論",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "community",
+     "label": "コミュニティ・地域福祉",
+     "departments_with_it": 2
+    },
+    {
+     "concept": "welfare-principles",
+     "label": "社会福祉原論・政策",
+     "departments_with_it": 2
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": []
+  },
+  {
+   "university": "aoyama",
+   "faculty": "コミュニティ人間科学部",
+   "department": "コミュニティ人間科学科",
+   "year": 2026,
+   "required": [
+    "学部基礎科目（必修8単位）: 地域学習社会論、地域行政原論、コミュニティ創造論、コミュニティ社会学原論",
+    "研究理解科目（必修6単位）: 地域社会調査法入門（基礎・統計・質的調査）",
+    "演習（必修18単位）: 基礎演習Ⅰ・Ⅱ、応用演習Ⅰ・Ⅱ、専門演習Ⅰ・Ⅱ、卒業研究Ⅰ・Ⅱ",
+    "地域実習1・2（必修）"
+   ],
+   "tags": [
+    "lifelong-learning",
+    "administration",
+    "community",
+    "social-research",
+    "intro-seminar",
+    "seminar-thesis",
+    "field-practice"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.aoyama.ac.jp/wp-content/uploads/2026/03/2026授業要覧-コミュニティ人間科学部.pdf",
+   "features": [
+    {
+     "concept": "administration",
+     "label": "地域行政",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "field-practice",
+     "label": "地域実習が必修",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "lifelong-learning",
+     "label": "地域学習・社会教育",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "social-research",
+     "label": "社会調査",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "community",
+     "label": "コミュニティ・地域福祉",
+     "departments_with_it": 2
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": []
+  },
+  {
+   "university": "rikkyo",
+   "faculty": "コミュニティ福祉学部",
+   "department": "福祉学科",
+   "year": 2026,
+   "required": [
+    "必修: 基礎演習、社会福祉の原理と政策1、社会福祉入門演習、社会問題のインターセクショナリティ"
+   ],
+   "tags": [
+    "intro-seminar",
+    "welfare-principles",
+    "intersectionality"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.rikkyo.ac.jp/about/disclosure/educational_policy/qo9edr000000er30-att/chs_department_02.pdf",
+   "features": [
+    {
+     "concept": "intersectionality",
+     "label": "社会問題のインターセクショナリティ",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "welfare-principles",
+     "label": "社会福祉原論・政策",
+     "departments_with_it": 2
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": []
+  },
+  {
+   "university": "hosei",
+   "faculty": "現代福祉学部",
+   "department": "福祉コミュニティ学科",
+   "year": 2021,
+   "required": [
+    "基礎演習Ⅰ・Ⅱ（必修）",
+    "専門基礎科目6科目中4科目以上（8単位）",
+    "専門基幹科目10科目中5科目以上",
+    "専門演習ⅠA・ⅠB〜ⅢA・ⅢB（必修12単位）"
+   ],
+   "tags": [
+    "intro-seminar",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": "2026年度新4年生ガイダンス資料（2021年度以降入学者の卒業所要単位）。専門基礎・基幹の科目名は資料になし。",
+   "source_url": "https://www.hosei.ac.jp/application/files/6417/7491/6347/264.pdf",
+   "features": [],
+   "weak_features": [],
+   "standard_type": true,
+   "shared_with_some": []
+  },
+  {
+   "university": "jwu",
+   "faculty": "人間社会学部",
+   "department": "社会福祉学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "公式サイトのカリキュラムのページは学科名だけを表示し、科目の一覧を取得できなかった。",
+   "source_url": "https://www.jwu.ac.jp/unv/academics/integrated_arts_and_social_sciences/curriculum/curriculum.html"
+  }
+ ],
+ "_analysis": {
+  "departments_with_data": 4,
+  "base_threshold": 0.6,
+  "rare_threshold": 2,
+  "base": [
+   {
+    "concept": "intro-seminar",
+    "label": "1年次の少人数演習",
+    "departments_with_it": 4
+   },
+   {
+    "concept": "seminar-thesis",
+    "label": "ゼミ・卒業研究が必修",
+    "departments_with_it": 3
+   }
+  ],
+  "concept_counts": {
+   "intro-seminar": 4,
+   "seminar-thesis": 3,
+   "community": 2,
+   "welfare-principles": 2,
+   "faculty-intro": 1,
+   "social-security": 1,
+   "social-work": 1,
+   "field-practice": 1,
+   "social-research": 1,
+   "administration": 1,
+   "lifelong-learning": 1,
+   "intersectionality": 1
+  }
+ }
+}

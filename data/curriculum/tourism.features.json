@@ -1,0 +1,89 @@
+{
+ "_meta": {
+  "group_id": "tourism",
+  "group_name": "観光・交流文化",
+  "description": "学科ごとの『全員が通る科目』（必修・選択必修の中心・入口の仕組み）と、それを概念にそろえたタグ。",
+  "method": "docs/curriculum-concepts.md",
+  "retrieved": "2026-12-20"
+ },
+ "concepts": {
+  "tourism-intro": "観光学概論",
+  "tourism-business": "観光事業・経済・経営",
+  "tourism-humanities": "観光の人文学・社会学・人類学・地理学"
+ },
+ "departments": [
+  {
+   "university": "rikkyo",
+   "faculty": "観光学部",
+   "department": "観光学科",
+   "year": 2026,
+   "required": [
+    "専門必修: 観光学概論",
+    "学科選択科目1: 基礎演習、観光史、観光事業論、観光経済学、観光経営学、観光行動論、マーケティング、観光地経営論"
+   ],
+   "tags": [
+    "tourism-intro"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.rikkyo.ac.jp/about/disclosure/educational_policy/qo9edr000000djon-att/tourism_department_01.pdf",
+   "weak_tags": [
+    "tourism-business"
+   ],
+   "features": [],
+   "weak_features": [
+    {
+     "concept": "tourism-business",
+     "label": "観光事業・経済・経営",
+     "departments_with_it": 1
+    }
+   ],
+   "standard_type": true,
+   "shared_with_some": []
+  },
+  {
+   "university": "rikkyo",
+   "faculty": "観光学部",
+   "department": "交流文化学科",
+   "year": 2026,
+   "required": [
+    "専門必修: 観光学概論",
+    "学科選択科目1: 基礎演習、観光人文学概論、観光社会学概論、観光人類学概論、観光地理学概論、観光文学概論、観光歴史学概論"
+   ],
+   "tags": [
+    "tourism-intro"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.rikkyo.ac.jp/about/disclosure/educational_policy/qo9edr000000djon-att/tourism_department_02.pdf",
+   "weak_tags": [
+    "tourism-humanities"
+   ],
+   "features": [],
+   "weak_features": [
+    {
+     "concept": "tourism-humanities",
+     "label": "観光の人文学・社会学・人類学・地理学",
+     "departments_with_it": 1
+    }
+   ],
+   "standard_type": true,
+   "shared_with_some": []
+  }
+ ],
+ "_analysis": {
+  "departments_with_data": 2,
+  "base_threshold": 0.6,
+  "rare_threshold": 2,
+  "base": [
+   {
+    "concept": "tourism-intro",
+    "label": "観光学概論",
+    "departments_with_it": 2
+   }
+  ],
+  "concept_counts": {
+   "tourism-intro": 2
+  }
+ }
+}

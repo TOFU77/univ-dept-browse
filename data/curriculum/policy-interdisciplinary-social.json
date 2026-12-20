@@ -4,86 +4,162 @@
   "group_name": "総合政策・学際社会科学",
   "description": "学科ごとの『全員が通る科目』（必修・選択必修の中心・入口の仕組み）と、それを概念にそろえたタグ。",
   "method": "docs/curriculum-concepts.md",
-  "retrieved": null
+  "retrieved": "2026-12-20"
  },
- "concepts": {},
+ "concepts": {
+  "intro-seminar": "1年次の少人数演習",
+  "writing": "学術的文章の作成",
+  "stats": "統計",
+  "social-science-intro": "社会科学の各分野の入門（社会学・政治・経済・経営・法）",
+  "seminar-thesis": "ゼミ・卒業論文（プロジェクト）が必修",
+  "policy-intro": "政策学の入門",
+  "community": "コミュニティ論",
+  "social-research": "社会調査",
+  "culture-policy": "文化・メディア・表象の概論",
+  "info-science": "情報・データの基礎",
+  "free-choice": "1年次は科目を自由に選ぶ",
+  "english-intensive": "英語の集中科目が必修",
+  "course-choice": "コースを選ぶ"
+ },
  "departments": [
   {
    "university": "waseda",
    "faculty": "社会科学部",
    "department": "社会科学部（学科区分なし）",
-   "year": null,
-   "required": [],
-   "tags": [],
+   "year": 2026,
+   "required": [
+    "初年次教育（必修）: ラーニング・コミュニティ、学術的文章の作成、統計リテラシーα・β",
+    "必修外国語: AWADE α・β、Tutorial English、教養外国語4単位",
+    "入門科目（自動登録）: 社会学入門、政治学入門、経済学入門1（ミクロ経済学）、経営学入門、法学入門",
+    "2年次秋学期からコース科目"
+   ],
+   "tags": [
+    "intro-seminar",
+    "writing",
+    "stats",
+    "english-intensive",
+    "social-science-intro",
+    "course-choice"
+   ],
    "reference": [],
-   "note": null,
-   "source_url": null
+   "note": "入門科目は自動登録だが卒業必須ではない。",
+   "source_url": "https://www.waseda.jp/fsss/sss/assets/uploads/2026/01/34aac4af0cf73944e0bef8977a256230.pdf"
   },
   {
    "university": "keio",
    "faculty": "総合政策学部",
    "department": "総合政策学科",
-   "year": null,
-   "required": [],
-   "tags": [],
+   "year": 2014,
+   "required": [
+    "入学後最初の学期に総合講座科目",
+    "一部の基盤科目が必修・選択必修（科目名は図にあり本文から読めない）",
+    "2年次から研究会、4年次に卒業プロジェクト1・2（卒業要件）"
+   ],
+   "tags": [
+    "free-choice",
+    "seminar-thesis"
+   ],
    "reference": [],
-   "note": null,
-   "source_url": null
+   "note": "2014年度カリキュラムの説明ページ。必修の基盤科目の名前は確認できなかった。",
+   "source_url": "https://www.keio.ac.jp/ja/sfc-pem/pmei/curriculum/"
   },
   {
    "university": "meiji",
    "faculty": "政治経済学部",
    "department": "政策学科",
-   "year": null,
-   "required": [],
-   "tags": [],
+   "year": 2026,
+   "required": [
+    "1年次必修14単位（経済学科の関係科目と同じ枠）",
+    "2年次選択必修6単位: 行政学基礎、行政理論基礎、経済政策、政策研究総合講座"
+   ],
+   "tags": [
+    "policy-intro"
+   ],
    "reference": [],
-   "note": null,
-   "source_url": null
+   "note": "2026年度に地域行政学科から改組。PDFの表が崩れて1年次必修の科目名が読み切れなかった。",
+   "source_url": "https://www.meiji.ac.jp/seikei/outline/6t5h7p000000l858-att/a1785737306089.pdf"
   },
   {
    "university": "aoyama",
    "faculty": "総合文化政策学部",
    "department": "総合文化政策学科",
-   "year": null,
-   "required": [],
-   "tags": [],
+   "year": 2026,
+   "required": [
+    "基本科目（必修8単位）: メディア文化概論、ソーシャルデザイン概論、表象文化概論、総合文化政策学入門",
+    "演習（必修）: 文化基礎演習A・B",
+    "専門基礎A群（経済入門、マネジメント入門、コンピュータ統計基礎）・B群（文化と社会・経済、キリスト教文化論、哲学入門）から各2単位",
+    "専門共通: 政策・マネジメント12単位、文化・思想12単位"
+   ],
+   "tags": [
+    "culture-policy",
+    "policy-intro",
+    "intro-seminar"
+   ],
    "reference": [],
    "note": null,
-   "source_url": null
+   "source_url": "https://www.aoyama.ac.jp/wp-content/uploads/2026/03/2026授業要覧-総合文化政策学部.pdf"
   },
   {
    "university": "rikkyo",
    "faculty": "コミュニティ福祉学部",
    "department": "コミュニティ政策学科",
-   "year": null,
-   "required": [],
-   "tags": [],
+   "year": 2026,
+   "required": [
+    "必修: 基礎演習（学びの技法を含む）、コミュニティ政策学入門、社会調査入門",
+    "3・4年次: コミュニティ学演習または政策学演習、講読演習、社会調査実習"
+   ],
+   "tags": [
+    "intro-seminar",
+    "policy-intro",
+    "community",
+    "social-research",
+    "seminar-thesis"
+   ],
    "reference": [],
    "note": null,
-   "source_url": null
+   "source_url": "https://www.rikkyo.ac.jp/about/disclosure/educational_policy/qo9edr000000er30-att/chs_department_01.pdf"
   },
   {
    "university": "chuo",
    "faculty": "総合政策学部",
    "department": "政策科学科",
    "year": null,
-   "required": [],
-   "tags": [],
+   "required": [
+    "導入教育（必修4単位）: 基礎演習Ⅰ・Ⅱ",
+    "英語12単位必修",
+    "情報学基礎（必修）、統計と社会（政策科学科は必修）",
+    "学科間共通科目とマネジメント・ポリシーサイエンス分野から24単位"
+   ],
+   "tags": [
+    "intro-seminar",
+    "english-intensive",
+    "info-science",
+    "stats"
+   ],
    "reference": [],
-   "note": null,
-   "source_url": null
+   "note": "PDFの表が崩れていて年度表記なし（2024年4月掲載）。",
+   "source_url": "https://www.chuo-u.ac.jp/uploads/2024/04/academics_faculties_policystudies_guide_curriculum_03.pdf"
   },
   {
    "university": "hosei",
    "faculty": "社会学部",
    "department": "社会政策科学科",
-   "year": null,
-   "required": [],
-   "tags": [],
+   "year": 2024,
+   "required": [
+    "入門科目（2年次終了までに6単位以上）: 社会政策科学入門A〜D",
+    "社会調査のリテラシー",
+    "学科共通基礎科目: 政治学理論、日本経済論、憲法、民法、ミクロ・マクロ経済学、社会学理論ほか",
+    "外書講読（社会政策科学）",
+    "企業と社会などのコース"
+   ],
+   "tags": [
+    "policy-intro",
+    "social-research",
+    "course-choice"
+   ],
    "reference": [],
-   "note": null,
-   "source_url": null
+   "note": "カリキュラム・ツリー（2024年度以降入学生用）の表から読んだ。",
+   "source_url": "https://www.hosei.ac.jp/application/files/5117/1192/7528/WEB2024.pdf"
   }
  ]
 }

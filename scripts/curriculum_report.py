@@ -8,7 +8,7 @@ A=d["_analysis"]; n=A["departments_with_data"]
 L=[f"# カリキュラムから見た学科の特色（{g}）","",
 f"方法は `docs/curriculum-concepts.md`。このファイルは `scripts/curriculum_report.py` で生成。元データ: `data/curriculum/{g}.json`（科目と出典）、`data/curriculum/{g}.features.json`（集計結果）。","",
 f"- 対象: データを取れた{n}学科。",
-f"- **グループ共通の土台**（{int(A['base_threshold']*100)}%以上の学科で全員が通る）: "+"、".join(f"{b['label']}（{b['departments_with_it']}学科）" for b in A["base"]),
+f"- **グループ共通の土台**（{int(A['base_threshold']*100)}%以上の学科で全員が通る）: "+("、".join(f"{b['label']}（{b['departments_with_it']}学科）" for b in A["base"]) or "なし（学科ごとに入口がばらばら）"),
 f"- **特色**: 土台以外で、{A['rare_threshold']}学科以下にしかない概念。かっこ内はその概念を持つ学科数。",
 "- **一部と共通**: 特色ほど珍しくはないが、全体の土台でもないもの。",
 "- **特色（選択必修・弱）**: 学科別の必修がない学部で、学科の専門科目群（その中から一定単位を選ぶ）の分野から出したもの。必修ほど確かな共通基盤ではない。",""]
