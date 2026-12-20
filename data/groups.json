@@ -1,6 +1,7 @@
 {
   "_meta": {
-    "description": "37グループ（類似学科をマージした最小セット）。大分類は学校基本調査。adjacent は隣接グループ（未設定）。 kind=subfield の3件（考古学・文芸・宗教学）は親グループ内の学科用アイコン。"
+    "description": "37グループ（類似学科をマージした最小セット）。大分類は学校基本調査。adjacent は隣接グループ（未設定）。 kind=subfield の3件（考古学・文芸・宗教学）は親グループ内の学科用アイコン。",
+    "kaken_order": "学科・グループの並び順。科研費の審査区分（中区分コード）の若い順。1つの中区分に複数グループがあるときは data/research/kaken-to-groups.json の記載順。中区分に対応しないグループは末尾。"
   },
   "groups": [
     {
@@ -9,7 +10,9 @@
       "major": "人文科学",
       "icon": "assets/icons/humanities-general.png",
       "adjacent": [],
-      "department_count": 7
+      "department_count": 7,
+      "kaken_mid": "02",
+      "kaken_order": 5
     },
     {
       "id": "japanese",
@@ -17,7 +20,9 @@
       "major": "人文科学",
       "icon": "assets/icons/japanese.png",
       "adjacent": [],
-      "department_count": 8
+      "department_count": 8,
+      "kaken_mid": "02",
+      "kaken_order": 3
     },
     {
       "id": "foreign-languages",
@@ -25,7 +30,9 @@
       "major": "人文科学",
       "icon": "assets/icons/foreign-languages.png",
       "adjacent": [],
-      "department_count": 21
+      "department_count": 21,
+      "kaken_mid": "02",
+      "kaken_order": 4
     },
     {
       "id": "history-geography",
@@ -33,7 +40,9 @@
       "major": "人文科学",
       "icon": "assets/icons/history-geography.png",
       "adjacent": [],
-      "department_count": 9
+      "department_count": 9,
+      "kaken_mid": "03",
+      "kaken_order": 6
     },
     {
       "id": "cultural-studies",
@@ -41,7 +50,9 @@
       "major": "人文科学",
       "icon": "assets/icons/cultural-studies.png",
       "adjacent": [],
-      "department_count": 6
+      "department_count": 6,
+      "kaken_mid": "04",
+      "kaken_order": 7
     },
     {
       "id": "philosophy-religion",
@@ -49,7 +60,9 @@
       "major": "人文科学",
       "icon": "assets/icons/philosophy-religion.png",
       "adjacent": [],
-      "department_count": 5
+      "department_count": 5,
+      "kaken_mid": "01",
+      "kaken_order": 1
     },
     {
       "id": "psychology",
@@ -57,7 +70,9 @@
       "major": "人文科学",
       "icon": "assets/icons/psychology.png",
       "adjacent": [],
-      "department_count": 8
+      "department_count": 8,
+      "kaken_mid": "10",
+      "kaken_order": 16
     },
     {
       "id": "politics-ir",
@@ -65,7 +80,9 @@
       "major": "社会科学",
       "icon": "assets/icons/politics-ir.png",
       "adjacent": [],
-      "department_count": 11
+      "department_count": 11,
+      "kaken_mid": "06",
+      "kaken_order": 9
     },
     {
       "id": "economics",
@@ -73,7 +90,9 @@
       "major": "社会科学",
       "icon": "assets/icons/economics.png",
       "adjacent": [],
-      "department_count": 21
+      "department_count": 21,
+      "kaken_mid": "07",
+      "kaken_order": 10
     },
     {
       "id": "law",
@@ -81,7 +100,9 @@
       "major": "社会科学",
       "icon": "assets/icons/law.png",
       "adjacent": [],
-      "department_count": 17
+      "department_count": 17,
+      "kaken_mid": "05",
+      "kaken_order": 8
     },
     {
       "id": "business",
@@ -89,7 +110,9 @@
       "major": "社会科学",
       "icon": "assets/icons/business.png",
       "adjacent": [],
-      "department_count": 27
+      "department_count": 27,
+      "kaken_mid": "07",
+      "kaken_order": 11
     },
     {
       "id": "policy-interdisciplinary-social",
@@ -97,7 +120,9 @@
       "major": "社会科学",
       "icon": "assets/icons/policy-interdisciplinary-social.png",
       "adjacent": [],
-      "department_count": 7
+      "department_count": 7,
+      "kaken_mid": null,
+      "kaken_order": 39
     },
     {
       "id": "sociology-media",
@@ -105,7 +130,9 @@
       "major": "社会科学",
       "icon": "assets/icons/sociology-media.png",
       "adjacent": [],
-      "department_count": 11
+      "department_count": 11,
+      "kaken_mid": "08",
+      "kaken_order": 12
     },
     {
       "id": "welfare-community",
@@ -113,7 +140,9 @@
       "major": "社会科学",
       "icon": "assets/icons/welfare-community.png",
       "adjacent": [],
-      "department_count": 5
+      "department_count": 5,
+      "kaken_mid": "08",
+      "kaken_order": 13
     },
     {
       "id": "tourism",
@@ -121,7 +150,9 @@
       "major": "社会科学",
       "icon": "assets/icons/tourism.png",
       "adjacent": [],
-      "department_count": 2
+      "department_count": 2,
+      "kaken_mid": "08",
+      "kaken_order": 14
     },
     {
       "id": "physics-astronomy-earth",
@@ -129,7 +160,9 @@
       "major": "理学",
       "icon": "assets/icons/physics-astronomy-earth.png",
       "adjacent": [],
-      "department_count": 22
+      "department_count": 22,
+      "kaken_mid": "13",
+      "kaken_order": 19
     },
     {
       "id": "mathematics",
@@ -137,7 +170,9 @@
       "major": "理学",
       "icon": "assets/icons/mathematics.png",
       "adjacent": [],
-      "department_count": 15
+      "department_count": 15,
+      "kaken_mid": "11",
+      "kaken_order": 17
     },
     {
       "id": "chemistry",
@@ -145,7 +180,9 @@
       "major": "理学",
       "icon": "assets/icons/chemistry.png",
       "adjacent": [],
-      "department_count": 10
+      "department_count": 10,
+      "kaken_mid": "32",
+      "kaken_order": 26
     },
     {
       "id": "biology-life",
@@ -153,7 +190,9 @@
       "major": "理学",
       "icon": "assets/icons/biology-life.png",
       "adjacent": [],
-      "department_count": 13
+      "department_count": 13,
+      "kaken_mid": "37",
+      "kaken_order": 27
     },
     {
       "id": "mechanical-aerospace",
@@ -161,7 +200,9 @@
       "major": "工学",
       "icon": "assets/icons/mechanical-aerospace.png",
       "adjacent": [],
-      "department_count": 14
+      "department_count": 14,
+      "kaken_mid": "18",
+      "kaken_order": 20
     },
     {
       "id": "electrical-electronic",
@@ -169,7 +210,9 @@
       "major": "工学",
       "icon": "assets/icons/electrical-electronic.png",
       "adjacent": [],
-      "department_count": 10
+      "department_count": 10,
+      "kaken_mid": "21",
+      "kaken_order": 21
     },
     {
       "id": "information-computer",
@@ -177,7 +220,9 @@
       "major": "工学",
       "icon": "assets/icons/information-computer.png",
       "adjacent": [],
-      "department_count": 27
+      "department_count": 27,
+      "kaken_mid": "60",
+      "kaken_order": 34
     },
     {
       "id": "architecture-civil",
@@ -185,7 +230,9 @@
       "major": "工学",
       "icon": "assets/icons/architecture-civil.png",
       "adjacent": [],
-      "department_count": 17
+      "department_count": 17,
+      "kaken_mid": "22",
+      "kaken_order": 22
     },
     {
       "id": "systems-management-eng",
@@ -193,7 +240,9 @@
       "major": "工学",
       "icon": "assets/icons/systems-management-eng.png",
       "adjacent": [],
-      "department_count": 13
+      "department_count": 13,
+      "kaken_mid": "25",
+      "kaken_order": 23
     },
     {
       "id": "applied-chemistry-materials",
@@ -201,7 +250,9 @@
       "major": "工学",
       "icon": "assets/icons/applied-chemistry-materials.png",
       "adjacent": [],
-      "department_count": 17
+      "department_count": 17,
+      "kaken_mid": "26",
+      "kaken_order": 24
     },
     {
       "id": "data-science",
@@ -209,7 +260,9 @@
       "major": "工学",
       "icon": "assets/icons/data-science.png",
       "adjacent": [],
-      "department_count": 3
+      "department_count": 3,
+      "kaken_mid": "12",
+      "kaken_order": 18
     },
     {
       "id": "agriculture-food",
@@ -217,7 +270,9 @@
       "major": "農学",
       "icon": "assets/icons/agriculture-food.png",
       "adjacent": [],
-      "department_count": 10
+      "department_count": 10,
+      "kaken_mid": "38",
+      "kaken_order": 28
     },
     {
       "id": "medicine",
@@ -225,7 +280,9 @@
       "major": "保健",
       "icon": "assets/icons/medicine.png",
       "adjacent": [],
-      "department_count": 3
+      "department_count": 3,
+      "kaken_mid": "46",
+      "kaken_order": 29
     },
     {
       "id": "nursing-health",
@@ -233,7 +290,9 @@
       "major": "保健",
       "icon": "assets/icons/nursing-health.png",
       "adjacent": [],
-      "department_count": 4
+      "department_count": 4,
+      "kaken_mid": "58",
+      "kaken_order": 32
     },
     {
       "id": "pharmacy",
@@ -241,7 +300,9 @@
       "major": "保健",
       "icon": "assets/icons/pharmacy.png",
       "adjacent": [],
-      "department_count": 6
+      "department_count": 6,
+      "kaken_mid": "47",
+      "kaken_order": 30
     },
     {
       "id": "dentistry",
@@ -249,7 +310,9 @@
       "major": "保健",
       "icon": "assets/icons/dentistry.png",
       "adjacent": [],
-      "department_count": 2
+      "department_count": 2,
+      "kaken_mid": "57",
+      "kaken_order": 31
     },
     {
       "id": "home-economics",
@@ -257,7 +320,9 @@
       "major": "家政",
       "icon": "assets/icons/home-economics.png",
       "adjacent": [],
-      "department_count": 2
+      "department_count": 2,
+      "kaken_mid": null,
+      "kaken_order": 37
     },
     {
       "id": "education",
@@ -265,7 +330,9 @@
       "major": "教育",
       "icon": "assets/icons/education.png",
       "adjacent": [],
-      "department_count": 10
+      "department_count": 10,
+      "kaken_mid": "09",
+      "kaken_order": 15
     },
     {
       "id": "arts",
@@ -273,7 +340,9 @@
       "major": "芸術",
       "icon": "assets/icons/arts.png",
       "adjacent": [],
-      "department_count": 2
+      "department_count": 2,
+      "kaken_mid": "01",
+      "kaken_order": 2
     },
     {
       "id": "liberal-arts-interdisciplinary",
@@ -281,7 +350,9 @@
       "major": "その他",
       "icon": "assets/icons/liberal-arts-interdisciplinary.png",
       "adjacent": [],
-      "department_count": 14
+      "department_count": 14,
+      "kaken_mid": "80",
+      "kaken_order": 35
     },
     {
       "id": "sports-health",
@@ -289,7 +360,9 @@
       "major": "その他",
       "icon": "assets/icons/sports-health.png",
       "adjacent": [],
-      "department_count": 4
+      "department_count": 4,
+      "kaken_mid": "59",
+      "kaken_order": 33
     },
     {
       "id": "environment",
@@ -297,7 +370,9 @@
       "major": "その他",
       "icon": "assets/icons/environment.png",
       "adjacent": [],
-      "department_count": 3
+      "department_count": 3,
+      "kaken_mid": "31",
+      "kaken_order": 25
     },
     {
       "id": "archaeology",
@@ -306,7 +381,9 @@
       "parent": "history-geography",
       "major": "人文科学",
       "icon": "assets/icons/archaeology.png",
-      "note": "37グループの中の学科レベルの分野。親グループの中で、該当する学科・専修に付けるアイコン。"
+      "note": "37グループの中の学科レベルの分野。親グループの中で、該当する学科・専修に付けるアイコン。",
+      "kaken_mid": null,
+      "kaken_order": 36
     },
     {
       "id": "literary-arts",
@@ -315,7 +392,9 @@
       "parent": "humanities-general",
       "major": "人文科学",
       "icon": "assets/icons/literary-arts.png",
-      "note": "37グループの中の学科レベルの分野。親グループの中で、該当する学科・専修に付けるアイコン。"
+      "note": "37グループの中の学科レベルの分野。親グループの中で、該当する学科・専修に付けるアイコン。",
+      "kaken_mid": null,
+      "kaken_order": 38
     },
     {
       "id": "religious-studies",
@@ -324,7 +403,9 @@
       "parent": "philosophy-religion",
       "major": "人文科学",
       "icon": "assets/icons/religious-studies.png",
-      "note": "37グループの中の学科レベルの分野。親グループの中で、該当する学科・専修に付けるアイコン。"
+      "note": "37グループの中の学科レベルの分野。親グループの中で、該当する学科・専修に付けるアイコン。",
+      "kaken_mid": null,
+      "kaken_order": 40
     }
   ]
 }

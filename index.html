@@ -132,7 +132,9 @@ async function load(){
   const [cat, grp, uni] = await Promise.all([fetch("data/export/catalog.json").then(r=>r.json()), fetch("data/groups.json").then(r=>r.json()), fetch("data/universities.json").then(r=>r.json())]);
   // 大学の並び順（data/universities.json の display_order。暫定の一般的な難易度順で、出典つきの偏差値ではない）
   state.uorder = Object.fromEntries(uni.universities.map(u=>[u.id, u.display_order ?? 99]));
-  state.data = cat; state.groups = grp.groups;
+  // グループ（学科）の並びは科研費の中区分コード順（groups.json の kaken_order）。学科のないグループは出さない
+  const used = new Set(cat.departments.map(d=>d.group_id));
+  state.data = cat; state.groups = grp.groups.filter(g=>used.has(g.id)).sort((a,b)=>(a.kaken_order??99)-(b.kaken_order??99));
   state.gmap = Object.fromEntries(grp.groups.map(g=>[g.id,g]));
   // 概念ごとに、それを持つ学科を数える（ポップアップで「ほかにどこで学ぶか」を出す）
   state.holders = {};
@@ -169,7 +171,9 @@ function labelOf(gid,c){ return state.data.glossary[gid]?.[c]?.label || c; }
 function renderList(){
   const list = $("#list"); const R = rows(); let h = "", sec = null;
   const secKey = d => state.view==="group" ? d.university_name : (state.gmap[d.group_id]?.name||d.group_id);
-  const sorted = state.view==="group" ? [...R].sort((a,b)=>state.uorder[a.university]-state.uorder[b.university]) : [...R].sort((a,b)=>(a.group_id>b.group_id)-(a.group_id<b.group_id));
+  const ko = d => state.gmap[d.group_id]?.kaken_order ?? 99;
+  const sorted = state.view==="group" ? [...R].sort((a,b)=>state.uorder[a.university]-state.uorder[b.university])
+               : [...R].sort((a,b)=>ko(a)-ko(b) || state.uorder[a.university]-state.uorder[b.university]);
   for(const d of sorted){
     const s = secKey(d);
     if(s!==sec){ sec=s; h += `<div class="sec">${state.view!=="group"?icon(d.group_id):""}${s}</div>`; }
