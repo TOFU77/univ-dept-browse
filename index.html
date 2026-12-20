@@ -353,7 +353,7 @@ function meters(d){
 const EMPC = {"メーカー":"#7994d4","情報通信":"#79bee0","金融・保険":"#a7d950","商社・小売":"#d9cf91","専門サービス":"#d4996a",
   "建設・不動産":"#63b04f","運輸・旅行":"#bd46b7","インフラ":"#4e4cc7","マスコミ":"#e06767","教育":"#5d74cf","医療・福祉":"#a13567","公務":"#d9d9cc","その他":"#515369"};
 function empRow(e){
-  if(!e) return `<tr class="pend"><th>就職先の業種</th><td>公式の学部別データ未入手</td></tr>`;
+  if(!e) return `<tr><th>就職先の業種</th><td>—</td></tr>`;
   const c = e.categories;
   const bar = `<div class="bar emp">${c.map(x=>`<i style="width:${x.share}%;background:${EMPC[x.category]}" title="${x.category} ${x.share}%"></i>`).join("")}</div>`;
   const top = c.slice(0,4).map(x=>`<span class="ek"><i style="background:${EMPC[x.category]}"></i>${x.category} ${Math.round(x.share)}%</span>`).join("");
@@ -362,7 +362,7 @@ function empRow(e){
 }
 function admRows(d){
   const a = d.admissions; const tr=(k,v)=>v?`<tr><th>${k}</th><td>${v}</td></tr>`:"";
-  if(!a) return `<tr class="pend"><th>未収集</th><td>入試・学生数・進路</td></tr>`;
+  if(!a) return "";
   const src = (u,t)=>u?` <small><a href="${u}" target="_blank" rel="noopener">${t}</a></small>`:"";
   const b=a.border, st=a.students, pr=a.progress, se=a.selection||{};
   const sel = [se.ao?.length?`総合型：${se.ao.join("、")}`:"", se.rec?.length?`公募推薦：${se.rec.join("、")}`:""].filter(Boolean).join("／")
@@ -396,8 +396,6 @@ function renderDetail(d){
       const n=(state.holders[d.group_id+"|"+c]||[]).length;
       return `<button class="lab ${cls}" data-c="${c}" data-g="${d.group_id}" data-kind="${title}">${labelOf(d.group_id,c)}<span class="n">${n}</span></button>`;}).join("") + `</div></div>`;
   }
-  if(d.status==="no_data") h += `<div class="blk"><h3>カリキュラム</h3><div class="note">データ未取得</div></div>`;
-  if(d.note) h += `<div class="blk"><div class="note">${d.note}</div></div>`;
   if(d.required?.length) h += `<div class="blk"><details><summary>根拠（必修科目）</summary><ul>${d.required.map(r=>`<li>${r}</li>`).join("")}</ul></details></div>`;
   if(d.national_top10.length || d.research_focus.length){
     h += `<div class="blk"><h3>研究の厚み（科研費・大学全体の分野）</h3>`;
