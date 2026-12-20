@@ -48,7 +48,9 @@ data/universities.json    対象校の一覧
 data/taxonomy.json        学問ツリー（学校基本調査の学科系統分類ベース）
 data/groups.json          37グループ（アイコン、大分類）
 data/department-groups.json 学科 → グループの対応
-data/curriculum/          大学ごとのカリキュラムと抽出した概念
+data/curriculum/          グループごとのカリキュラム（{group}.json）と集計結果（{group}.features.json）
+scripts/                  データ取得・集計のscript（curriculum_*.py, kaken_*.py など）
+.claude/skills/curriculum-concepts/ カリキュラム調査の手順（スキル）
 data/research/            科研費の分野別上位機関、新設・改組の履歴
 assets/icons/             グループのアイコン
 assets/palette/           アイコンのカラーパレット（rampy16、UIの配色に使う）
