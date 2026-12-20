@@ -159,6 +159,14 @@ body.tree-view footer{background:var(--tree)}
 #tree .otools{display:flex;justify-content:flex-end;padding:0 8px;flex:none;margin-top:-2px}
 #tree .rt{flex:none;border:0;background:var(--tree);position:sticky;left:-8px;z-index:2;align-self:stretch;color:var(--mute);font-size:12px;cursor:pointer;padding:0 2px;width:18px}
 #tree .row.closed .tn:not(.on), #tree .row.closed .sm:not(.on){display:none}
+#tDept{flex:none;padding:6px 8px 4px;border-bottom:1px solid var(--plum);background:rgba(121,148,212,.08)}
+#tDept .none{font-size:11px;color:var(--mute)}
+#tDept .dn{font-size:13px;font-weight:600;color:var(--paper)} #tDept .dn small{font-weight:400;color:var(--sky);font-size:11px}
+#tDept .dl{display:flex;gap:4px;overflow-x:auto;padding:4px 0 2px;scrollbar-width:none}
+.dz{flex:none;border:1px solid var(--rose);background:rgba(161,53,103,.25);color:var(--paper);border-radius:4px;font-size:11px;padding:2px 6px;cursor:pointer;white-space:nowrap}
+.dz.on{background:var(--lime);color:var(--ink);border-color:var(--lime)} .dz.nolink{opacity:.45;border-style:dashed}
+#cousins .dep.me{border-left-color:var(--lime);background:rgba(167,217,80,.18)}
+@media (min-width:900px){ #tDept .dl{flex-wrap:wrap;overflow:visible} }
 /* 下の固定フレーム */
 footer{background:var(--ink);padding:0 8px;padding-bottom:max(6px,env(safe-area-inset-bottom))}
 
@@ -192,8 +200,8 @@ footer{background:var(--ink);padding:0 8px;padding-bottom:max(6px,env(safe-area-
   <ul>
     <li>左の<b>学科タイル</b>をタップすると、右にその学科の特色が出ます。</li>
     <li>下のタブで<b>分野で見る／大学で見る</b>を切り替えます（横スワイプでも可）。選んだ学科を軸に並びが変わり、別の分野や大学を押すと<b>似た学科</b>が選ばれた状態で移ります。</li>
-    <li>「共通」「特色」の<b>ラベル</b>をタップすると用語の解説。そこから<b>体系樹</b>へ飛べます。</li>
-    <li><b>体系樹</b>は学問の分類（科研費の審査区分）。小区分を選ぶと、分野を跨いで同じテーマを学ぶ学科が見つかります。</li>
+    <li>「共通」「特色」の<b>ラベル</b>をタップすると用語の解説が出ます。</li>
+    <li><b>体系樹</b>は学問の分類（科研費の審査区分）。上に選んでいた学科が出て、そのラベルを押すと分類のどこにあたるかが分かります。小区分を選ぶと、分野を跨いで同じテーマを学ぶ学科が見つかります。</li>
     <li>☆で<b>栞</b>をはさむと、栞タブにまとまります（この端末に保存）。</li>
   </ul>
   <div class="tap">タップして閉じる（右上のマスコットからもう一度見られます）</div>
@@ -205,6 +213,7 @@ footer{background:var(--ink);padding:0 8px;padding-bottom:max(6px,env(safe-area-
 </main>
 <div class="split" id="split1" title="ドラッグで幅を変える"></div>
 <section id="tree" aria-label="カリキュラム体系樹（科研費の審査区分）">
+  <div id="tDept"></div>
   <div class="lbl"><span id="treePath">大区分</span></div>
   <div class="otools tools"><button data-oall="open">全て表示</button><button data-oall="close">全て折りたたみ</button></div>
   <svg id="branch" aria-hidden="true"></svg>
@@ -225,7 +234,6 @@ footer{background:var(--ink);padding:0 8px;padding-bottom:max(6px,env(safe-area-
 <div id="pop" role="dialog" aria-modal="true"><div class="box">
   <div class="kind" id="popKind"></div><h4 id="popTitle"></h4>
   <p id="popText"></p><div class="who" id="popWho"></div>
-  <button id="popTree" class="totree">体系樹でつながりを見る</button>
   <button id="popClose">閉じる</button>
 </div></div>
 
@@ -410,8 +418,18 @@ function renderTree(){
     return `<button class="sm ${c.S[s]?"hit":""} ${s===T.S?"on":""}" data-s="${s}" title="${n.code} ${n.name}"><div class="ki" style="${iconStyle(s)}"></div>${k?`<i class="n">${k}</i>`:""}<span>${n.name.replace(/関連$/,"")}</span></button>`}).join("");
   $("#treePath").textContent = `${Lnode.code} ${Lnode.name} › ${T.M} ${Mnode.name}`;
   for(const r of ["#tL .on","#tM .on","#tS .on, #tS .hit"]){ const el=$(r); if(el){ const row=el.parentElement; row.scrollLeft = el.offsetLeft - row.clientWidth/2 + el.offsetWidth/2; } }
-  renderCousins(); requestAnimationFrame(drawBranches);
+  renderDeptStrip(); renderCousins(); requestAnimationFrame(drawBranches);
 }
+// 直前に選んでいた学科を体系樹の上に出す。ラベルをタップすると、その概念の小区分へ移る
+function renderDeptStrip(){
+  const d = curDept(); const box=$("#tDept");
+  if(!d){ box.innerHTML = `<div class="none">学科を選ぶと、ここにその学科の共通・特色が出ます</div>`; return; }
+  const ks = keysOfDept(d);
+  box.innerHTML = `<div class="dn"><small>${d.university_name}</small> ${d.department}</div><div class="dl">` +
+    ks.map(k=>{const [g,c]=k.split("/"); const lk=(T.links[k]||[]).length;
+      return `<button class="dz ${k===T.focus?"on":""} ${lk?"":"nolink"}" data-k="${k}">${labelOf(g,c)}</button>`}).join("") + `</div>`;
+}
+$("#tDept").addEventListener("click", e=>{ const z=e.target.closest(".dz"); if(!z) return; const [g,c]=z.dataset.k.split("/"); focusConcept(g,c); });
 // 系統樹の枝: 選んだ大区分→中区分の行、選んだ中区分→小区分の行を低コントラストの線でつなぐ
 function drawBranches(){
   const svg=$("#branch"); if(!T.on) return; const o=$("#tree").getBoundingClientRect(); let h="";
@@ -450,7 +468,7 @@ function renderCousins(){
     if(closed) continue;
     h += `<div class="gk">` + byG[g].map(k=>{const c=k.split("/")[1]; const hs=state.holders[g+"|"+c]||[]; const op=T.czOpen.has(k);
       return `<div class="cw ${op?"open":""}"><button class="cz ${k===T.focus?"self":""} ${op?"on":""}" data-k="${k}">${hs.length>1?`<span class="tw">${op?"▾":"▸"}</span>`:""}${labelOf(g,c)}<span class="n">${hs.length}学科</span></button>` +
-        (op? `<div class="deps">`+hs.map(d=>`<button class="dep" data-k="${keyOf(d)}" data-c="${k}"><small>${d.university_name}</small>${d.department}</button>`).join("")+`</div>` : "") + `</div>`}).join("") + `</div>`;
+        (op? `<div class="deps">`+hs.map(d=>`<button class="dep ${keyOf(d)===state.sel?"me":""}" data-k="${keyOf(d)}" data-c="${k}"><small>${d.university_name}</small>${d.department}</button>`).join("")+`</div>` : "") + `</div>`}).join("") + `</div>`;
   }
   box.innerHTML = h;
 }
@@ -544,7 +562,6 @@ $("#detail").addEventListener("click", e=>{
   if(e.target.id==="favBtn"){ const k=state.sel; state.fav.has(k)?state.fav.delete(k):state.fav.add(k);
     localStorage.setItem("fav",JSON.stringify([...state.fav])); renderDetail(state.data.departments.find(d=>keyOf(d)===k)); }
 });
-$("#popTree").onclick = ()=>{ $("#pop").classList.remove("show"); const [g,c]=state.popKey; if(!PC.matches) switchView("tree"); ensureTree().then(()=>focusConcept(g,c)); };
 $("#popClose").onclick = ()=>$("#pop").classList.remove("show");
 $("#pop").addEventListener("click", e=>{ if(e.target.id==="pop") $("#pop").classList.remove("show"); });
 // 横スワイプで観点を切り替え
