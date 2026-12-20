@@ -1,0 +1,1184 @@
+{
+ "_meta": {
+  "group_id": "information-computer",
+  "group_name": "情報・コンピュータ",
+  "description": "学科ごとの『全員が通る科目』（必修・選択必修の中心・入口の仕組み）と、それを概念にそろえたタグ。",
+  "method": "docs/curriculum-concepts.md",
+  "retrieved": "2026-12-20"
+ },
+ "concepts": {
+  "programming": "プログラミング（演習・実習つき）",
+  "algorithms": "アルゴリズムとデータ構造",
+  "discrete-math": "離散数学・情報数学・計算理論",
+  "computer-arch": "コンピュータの仕組み（論理回路・アーキテクチャ）",
+  "os-systems": "OS・システムソフトウェア",
+  "network": "ネットワーク・通信",
+  "signal": "信号処理・通信理論",
+  "software-eng": "ソフトウェア設計・データベース・言語処理系",
+  "ai-ml": "知能情報・機械学習",
+  "media": "メディア（CG・映像・音響・マルチメディア）",
+  "art-expression": "表現・芸術の基礎",
+  "hci": "人とコンピュータ（HCI・認知科学）",
+  "robotics": "ロボット・機械（ハードとソフトの融合）",
+  "control": "制御工学",
+  "stats": "確率統計・データサイエンス",
+  "modeling": "数理モデル・解析法",
+  "social-info": "社会情報学",
+  "electrical-basics": "電気回路・電磁気・電子回路も必修",
+  "math-basics": "工学のための数学（微積・線形）",
+  "physics-chem-basics": "物理・化学の基礎と実験",
+  "info-lab": "情報系の実験・実習を積み上げる",
+  "pbl": "プロジェクト型学習（PBL・探究）",
+  "intro-overview": "学科の概論（入口の科目）",
+  "career": "キャリアデザイン",
+  "tech-writing": "技術文書作成",
+  "ethics": "技術者倫理",
+  "colloquium": "輪講・ゼミ",
+  "seminar-thesis": "卒業研究が必修",
+  "research-project": "研究プロジェクト（学士課程の研究体験）"
+ },
+ "departments": [
+  {
+   "university": "waseda",
+   "faculty": "基幹理工学部",
+   "department": "情報理工学科",
+   "year": 2022,
+   "required": [
+    "基幹理工学部1年の共通必修: 基礎の数学、数学A2・B2、基礎物理学A・B、化学C、理工学基礎実験1A・1B、Cプログラミング入門・Cプログラミング",
+    "学科の必修: プログラミングA・B、情報数学A・B、アルゴリズムとデータ構造A・B、回路理論、論理回路、電子回路",
+    "コンピュータアーキテクチャA・B、オペレーティングシステムA、情報通信ネットワークA、ソフトウェア工学A、言語処理系、プログラミング言語、データベース",
+    "情報理工学実験A・B、卒業論文A・B"
+   ],
+   "tags": [
+    "math-basics",
+    "physics-chem-basics",
+    "programming",
+    "discrete-math",
+    "algorithms",
+    "electrical-basics",
+    "computer-arch",
+    "os-systems",
+    "network",
+    "software-eng",
+    "info-lab",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": "公開されている学部要項は2022年度版（最新版はMyWasedaのログインが必要）。",
+   "source_url": "https://www.waseda.jp/fsci/assets/uploads/2022/02/26_Student-Handbook-2022.pdf",
+   "features": [],
+   "weak_features": [],
+   "standard_type": true,
+   "shared_with_some": [
+    {
+     "concept": "electrical-basics",
+     "label": "電気回路・電磁気・電子回路も必修",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "os-systems",
+     "label": "OS・システムソフトウェア",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "network",
+     "label": "ネットワーク・通信",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "software-eng",
+     "label": "ソフトウェア設計・データベース・言語処理系",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "algorithms",
+     "label": "アルゴリズムとデータ構造",
+     "departments_with_it": 7
+    },
+    {
+     "concept": "computer-arch",
+     "label": "コンピュータの仕組み（論理回路・アーキテクチャ）",
+     "departments_with_it": 8
+    },
+    {
+     "concept": "discrete-math",
+     "label": "離散数学・情報数学・計算理論",
+     "departments_with_it": 9
+    }
+   ]
+  },
+  {
+   "university": "waseda",
+   "faculty": "基幹理工学部",
+   "department": "情報通信学科",
+   "year": 2022,
+   "required": [
+    "基幹理工学部1年の共通必修: 基礎の数学、数学A2・B2、基礎物理学A・B、化学C、理工学基礎実験1A・1B、Cプログラミング入門・Cプログラミング",
+    "学科の必修: プログラミングA、アルゴリズムとデータ構造A、離散数学、情報理論A、回路理論、論理回路、電子回路",
+    "信号処理、ディジタル信号処理、通信理論、トラヒック理論、情報通信ネットワークA・B、コンピュータアーキテクチャA、オペレーティングシステムA、マルチメディア工学A",
+    "情報通信実験A・B、卒業論文A・B"
+   ],
+   "tags": [
+    "math-basics",
+    "physics-chem-basics",
+    "programming",
+    "algorithms",
+    "discrete-math",
+    "electrical-basics",
+    "computer-arch",
+    "signal",
+    "network",
+    "os-systems",
+    "media",
+    "info-lab",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": "公開されている学部要項は2022年度版（最新版はMyWasedaのログインが必要）。",
+   "source_url": "https://www.waseda.jp/fsci/assets/uploads/2022/02/26_Student-Handbook-2022.pdf",
+   "features": [
+    {
+     "concept": "signal",
+     "label": "信号処理・通信理論",
+     "departments_with_it": 1
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "electrical-basics",
+     "label": "電気回路・電磁気・電子回路も必修",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "media",
+     "label": "メディア（CG・映像・音響・マルチメディア）",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "os-systems",
+     "label": "OS・システムソフトウェア",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "network",
+     "label": "ネットワーク・通信",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "algorithms",
+     "label": "アルゴリズムとデータ構造",
+     "departments_with_it": 7
+    },
+    {
+     "concept": "computer-arch",
+     "label": "コンピュータの仕組み（論理回路・アーキテクチャ）",
+     "departments_with_it": 8
+    },
+    {
+     "concept": "discrete-math",
+     "label": "離散数学・情報数学・計算理論",
+     "departments_with_it": 9
+    }
+   ]
+  },
+  {
+   "university": "waseda",
+   "faculty": "基幹理工学部",
+   "department": "表現工学科",
+   "year": 2022,
+   "required": [
+    "基幹理工学部1年の共通必修: 基礎の数学、数学A2・B2、基礎物理学A・B、化学C、理工学基礎実験1A・1B、Cプログラミング入門・Cプログラミング",
+    "学科の必修: CG基礎、ビジュアルプログラミング、音響学基礎、音楽表現基礎、立体映像表現、映像・映画構造論、表現構造論",
+    "表現工学基礎（科学）・（芸術）、認知科学基礎、ロボティクス表現デザイン",
+    "キャリアデザインA・B、プロジェクト学習A・B、卒業論文・制作"
+   ],
+   "tags": [
+    "math-basics",
+    "physics-chem-basics",
+    "programming",
+    "media",
+    "art-expression",
+    "hci",
+    "robotics",
+    "career",
+    "pbl",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": "公開されている学部要項は2022年度版（最新版はMyWasedaのログインが必要）。",
+   "source_url": "https://www.waseda.jp/fsci/assets/uploads/2022/02/26_Student-Handbook-2022.pdf",
+   "features": [
+    {
+     "concept": "art-expression",
+     "label": "表現・芸術の基礎",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "career",
+     "label": "キャリアデザイン",
+     "departments_with_it": 2
+    },
+    {
+     "concept": "hci",
+     "label": "人とコンピュータ（HCI・認知科学）",
+     "departments_with_it": 2
+    },
+    {
+     "concept": "pbl",
+     "label": "プロジェクト型学習（PBL・探究）",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "robotics",
+     "label": "ロボット・機械（ハードとソフトの融合）",
+     "departments_with_it": 3
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "media",
+     "label": "メディア（CG・映像・音響・マルチメディア）",
+     "departments_with_it": 4
+    }
+   ]
+  },
+  {
+   "university": "keio",
+   "faculty": "理工学部",
+   "department": "情報工学科",
+   "year": 2026,
+   "required": [
+    "2年次の学科必修: コンピュータ実習、プログラミング基礎同演習、プログラミング第1同演習、アルゴリズム第1、理工学基礎実験"
+   ],
+   "tags": [
+    "programming",
+    "algorithms",
+    "physics-chem-basics"
+   ],
+   "reference": [],
+   "note": "日吉（1・2年）の履修案内にある2年次の学科必修だけで判断（3・4年次の必修一覧は公開資料で見つからず）。全学科で基礎教育科目28単位と英語・もう1言語が必修。",
+   "source_url": "https://www.students.keio.ac.jp/hy/class/registration/files/h_rikou.pdf",
+   "features": [],
+   "weak_features": [],
+   "standard_type": true,
+   "shared_with_some": [
+    {
+     "concept": "algorithms",
+     "label": "アルゴリズムとデータ構造",
+     "departments_with_it": 7
+    }
+   ]
+  },
+  {
+   "university": "sophia",
+   "faculty": "理工学部",
+   "department": "情報理工学科",
+   "year": 2026,
+   "required": [
+    "理工共通Ⅰ群（必修）: 理工学概説、数学AⅠ・BⅠ、基礎物理学、基礎化学、基礎生物学、基礎情報学、数学演習Ⅰ、理工基礎実験・演習",
+    "学科コア（必修18単位）: 情報理工学Ⅰ（コンピュータアーキテクチュア）・Ⅱ（コンピュータソフトウェア）・Ⅲ（計算と情報の理論）、基礎プログラミング、情報学演習Ⅰ〜Ⅲ、情報数理演習Ⅰ・Ⅱ、情報理工学実験Ⅰ・Ⅱ",
+    "ゼミナールⅠ・Ⅱ、卒業研究Ⅰ・Ⅱ"
+   ],
+   "tags": [
+    "math-basics",
+    "physics-chem-basics",
+    "computer-arch",
+    "software-eng",
+    "discrete-math",
+    "programming",
+    "info-lab",
+    "colloquium",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://piloti.sophia.ac.jp/assets/uploads/2026/03/726c373f027a5599252936fa4228a898.pdf",
+   "features": [],
+   "weak_features": [],
+   "standard_type": true,
+   "shared_with_some": [
+    {
+     "concept": "colloquium",
+     "label": "輪講・ゼミ",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "software-eng",
+     "label": "ソフトウェア設計・データベース・言語処理系",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "computer-arch",
+     "label": "コンピュータの仕組み（論理回路・アーキテクチャ）",
+     "departments_with_it": 8
+    },
+    {
+     "concept": "discrete-math",
+     "label": "離散数学・情報数学・計算理論",
+     "departments_with_it": 9
+    }
+   ]
+  },
+  {
+   "university": "tus",
+   "faculty": "創域情報学部",
+   "department": "情報理工学科",
+   "year": 2026,
+   "required": [
+    "基幹基礎（必修）: 線形代数1・2及び演習、解析学1・2及び演習、情報数学及び演習、確率統計1、統計的方法及び演習1、計算機概論、プログラミング基礎1A・1B、情報理工学概論、データサイエンス概論、計測実験",
+    "専門基礎（必修）: 統計的方法及び演習2、確率統計2、プログラミング基礎2A・2B",
+    "プロジェクト実験、卒業研究1・2",
+    "選択必修: 研究セミナー・横断セミナー・専門セミナー"
+   ],
+   "tags": [
+    "math-basics",
+    "discrete-math",
+    "stats",
+    "computer-arch",
+    "programming",
+    "intro-overview",
+    "info-lab",
+    "pbl",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": "創域情報学部（2025年度開設）。科目系統図（画像、太字が必修）から。",
+   "source_url": "https://www.tus.ac.jp/academics/subject_system/files/info_sci_tech_fac_system_2026.pdf",
+   "weak_tags": [
+    "colloquium"
+   ],
+   "features": [
+    {
+     "concept": "pbl",
+     "label": "プロジェクト型学習（PBL・探究）",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "stats",
+     "label": "確率統計・データサイエンス",
+     "departments_with_it": 3
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "intro-overview",
+     "label": "学科の概論（入口の科目）",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "computer-arch",
+     "label": "コンピュータの仕組み（論理回路・アーキテクチャ）",
+     "departments_with_it": 8
+    },
+    {
+     "concept": "discrete-math",
+     "label": "離散数学・情報数学・計算理論",
+     "departments_with_it": 9
+    }
+   ]
+  },
+  {
+   "university": "tus",
+   "faculty": "工学部",
+   "department": "情報工学科",
+   "year": 2026,
+   "required": [
+    "微分積分1・2、線形代数1・2、数学演習1・2、応用数学A・B及び演習、確率統計1、物理学1・2、工学基礎実験",
+    "コンピュータサイエンス序論、情報工学概論、論理回路、離散数学及び演習、計算理論及び演習、計算機アーキテクチャ",
+    "プログラミング工学、データ構造とアルゴリズム論、情報処理演習、プログラミング演習1・2、ネットワークデザイン、オペレーティングシステム",
+    "キャリアデザイン、応用情報工学演習、情報工学実験1〜3、卒業研究1・2"
+   ],
+   "tags": [
+    "math-basics",
+    "stats",
+    "physics-chem-basics",
+    "intro-overview",
+    "computer-arch",
+    "discrete-math",
+    "software-eng",
+    "algorithms",
+    "programming",
+    "network",
+    "os-systems",
+    "career",
+    "info-lab",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": "工学部。科目系統図の色分けを読み取り。",
+   "source_url": "https://www.tus.ac.jp/academics/subject_system/files/ko_inf_fac_system_2026.pdf",
+   "features": [
+    {
+     "concept": "career",
+     "label": "キャリアデザイン",
+     "departments_with_it": 2
+    },
+    {
+     "concept": "stats",
+     "label": "確率統計・データサイエンス",
+     "departments_with_it": 3
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "os-systems",
+     "label": "OS・システムソフトウェア",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "network",
+     "label": "ネットワーク・通信",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "intro-overview",
+     "label": "学科の概論（入口の科目）",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "software-eng",
+     "label": "ソフトウェア設計・データベース・言語処理系",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "algorithms",
+     "label": "アルゴリズムとデータ構造",
+     "departments_with_it": 7
+    },
+    {
+     "concept": "computer-arch",
+     "label": "コンピュータの仕組み（論理回路・アーキテクチャ）",
+     "departments_with_it": 8
+    },
+    {
+     "concept": "discrete-math",
+     "label": "離散数学・情報数学・計算理論",
+     "departments_with_it": 9
+    }
+   ]
+  },
+  {
+   "university": "tus",
+   "faculty": "創域理工学部",
+   "department": "情報計算科学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "2026年度の科目系統図に掲載がない（2025年度の創域情報学部の開設で改組されたとみられる）。要確認。",
+   "source_url": null
+  },
+  {
+   "university": "tus",
+   "faculty": "創域理工学部",
+   "department": "電気電子情報工学科",
+   "year": 2026,
+   "required": [
+    "微分積分学1・2、線形代数学1・2、基礎電気数学及び演習、応用数学1A・1B・2A・2B、物理学A-1、物理学実験A・B",
+    "基礎情報工学A・B、電気電子情報工学概論、電気電子情報工学デザイン",
+    "基礎電気工学、電気磁気学A・B及び演習、電気回路A・B及び演習・C、電子回路A・B及び演習、電気物理学",
+    "電気電子情報工学実験1・2、電気電子情報工学探究、卒業研究"
+   ],
+   "tags": [
+    "math-basics",
+    "physics-chem-basics",
+    "programming",
+    "intro-overview",
+    "electrical-basics",
+    "info-lab",
+    "pbl",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": "創域理工学部。科目系統図（画像）から読み取り。電気電子寄りの必修構成。",
+   "source_url": "https://www.tus.ac.jp/academics/subject_system/files/riko_ele_fac_system_2026.pdf",
+   "features": [
+    {
+     "concept": "pbl",
+     "label": "プロジェクト型学習（PBL・探究）",
+     "departments_with_it": 3
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "electrical-basics",
+     "label": "電気回路・電磁気・電子回路も必修",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "intro-overview",
+     "label": "学科の概論（入口の科目）",
+     "departments_with_it": 6
+    }
+   ]
+  },
+  {
+   "university": "meiji",
+   "faculty": "理工学部",
+   "department": "機械情報工学科",
+   "year": 2027,
+   "required": [
+    "必修（2年次以降の表）: 基礎制御工学・演習、機械情報製図1・2、メカトロ設計実習1・2A・2B、機械情報工学実験1・2、技術者倫理",
+    "ゼミナール1・2、卒業研究1・2",
+    "選択必修: 材料・流体・熱・機械力学、制御工学、ロボット工学、コンピュータビジョン、AIプログラミング実習ほか"
+   ],
+   "tags": [
+    "control",
+    "robotics",
+    "info-lab",
+    "ethics",
+    "colloquium",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": "ガイドブックの科目アイコンを読み取り。",
+   "source_url": "https://www.meiji.ac.jp/koho/guidebook/undergraduate/2027_05_sst.pdf",
+   "weak_tags": [
+    "ai-ml"
+   ],
+   "features": [
+    {
+     "concept": "ethics",
+     "label": "技術者倫理",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "control",
+     "label": "制御工学",
+     "departments_with_it": 2
+    },
+    {
+     "concept": "robotics",
+     "label": "ロボット・機械（ハードとソフトの融合）",
+     "departments_with_it": 3
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "colloquium",
+     "label": "輪講・ゼミ",
+     "departments_with_it": 4
+    }
+   ]
+  },
+  {
+   "university": "meiji",
+   "faculty": "理工学部",
+   "department": "情報科学科",
+   "year": 2027,
+   "required": [
+    "必修（2年次以降の表）: 離散数学1・2、情報理論、情報数学演習、データ構造とアルゴリズム1・実習1、モダンプログラミング演習",
+    "ハードウェア実習、ソフトウェア実習、コンピュータネットワーク、コンピュータサイエンス実習A・B",
+    "ゼミナール2、卒業研究1・2"
+   ],
+   "tags": [
+    "discrete-math",
+    "algorithms",
+    "programming",
+    "computer-arch",
+    "software-eng",
+    "network",
+    "info-lab",
+    "colloquium",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": "ガイドブックの科目アイコンを読み取り。",
+   "source_url": "https://www.meiji.ac.jp/koho/guidebook/undergraduate/2027_05_sst.pdf",
+   "features": [],
+   "weak_features": [],
+   "standard_type": true,
+   "shared_with_some": [
+    {
+     "concept": "colloquium",
+     "label": "輪講・ゼミ",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "network",
+     "label": "ネットワーク・通信",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "software-eng",
+     "label": "ソフトウェア設計・データベース・言語処理系",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "algorithms",
+     "label": "アルゴリズムとデータ構造",
+     "departments_with_it": 7
+    },
+    {
+     "concept": "computer-arch",
+     "label": "コンピュータの仕組み（論理回路・アーキテクチャ）",
+     "departments_with_it": 8
+    },
+    {
+     "concept": "discrete-math",
+     "label": "離散数学・情報数学・計算理論",
+     "departments_with_it": 9
+    }
+   ]
+  },
+  {
+   "university": "meiji",
+   "faculty": "総合数理学部",
+   "department": "先端メディアサイエンス学科",
+   "year": 2027,
+   "required": [
+    "4年一貫のゼミナール: 総合数理ゼミナール、先端メディアゼミナールⅠ〜Ⅲ",
+    "技術基盤（プログラミング・数理・情報技術）と人間理解・表現（認知科学・デザイン・映像・CG・音楽）の両輪"
+   ],
+   "tags": [],
+   "reference": [],
+   "note": "ガイドブックに必修の印が読み取れず、学科紹介の「4年一貫のゼミナール」などの記述から弱いタグにした。総合数理学部は3年次まで英語が必修。",
+   "source_url": "https://www.meiji.ac.jp/koho/guidebook/undergraduate/2027_010_ims.pdf",
+   "weak_tags": [
+    "colloquium",
+    "media",
+    "hci"
+   ],
+   "features": [],
+   "weak_features": [
+    {
+     "concept": "hci",
+     "label": "人とコンピュータ（HCI・認知科学）",
+     "departments_with_it": 3
+    }
+   ],
+   "standard_type": true,
+   "shared_with_some": []
+  },
+  {
+   "university": "meiji",
+   "faculty": "総合数理学部",
+   "department": "ネットワークデザイン学科",
+   "year": 2027,
+   "required": [
+    "1年次 総合数理ゼミナール、2年次 ネットワークデザインゼミナール、4年次 卒業研究"
+   ],
+   "tags": [],
+   "reference": [],
+   "note": "ガイドブックに必修の印が読み取れず、学科紹介の「4年一貫のゼミナール」などの記述から弱いタグにした。総合数理学部は3年次まで英語が必修。",
+   "source_url": "https://www.meiji.ac.jp/koho/guidebook/undergraduate/2027_010_ims.pdf",
+   "weak_tags": [
+    "colloquium",
+    "network"
+   ],
+   "features": [],
+   "weak_features": [],
+   "standard_type": true,
+   "shared_with_some": []
+  },
+  {
+   "university": "aoyama",
+   "faculty": "理工学部",
+   "department": "情報テクノロジー学科",
+   "year": 2026,
+   "required": [
+    "理工学部共通の必修: 解析学ⅠA・B、線形代数ⅠA・B、物理基礎実験Ⅰ・Ⅱ、化学基礎実験、電気計測実験、ものづくり実習、情報処理実習",
+    "学科の必修: 情報数学Ⅰ・Ⅱ、情報テクノロジー体験演習、計算機実習、計算機概論、数理モデル解析法、データ構造とアルゴリズム、情報確率統計",
+    "ロボット工学、ソフトウェア設計、ヒューマンコンピュータインタラクション、マルチメディア工学",
+    "情報総合プログラミング実習Ⅰ・Ⅱ、システム構築実習、情報テクノロジー実験Ⅰ〜Ⅲ",
+    "情報テクノロジー輪講Ⅰ・Ⅱ、卒業研究Ⅰ・Ⅱ"
+   ],
+   "tags": [
+    "math-basics",
+    "physics-chem-basics",
+    "discrete-math",
+    "intro-overview",
+    "computer-arch",
+    "modeling",
+    "algorithms",
+    "stats",
+    "robotics",
+    "software-eng",
+    "hci",
+    "media",
+    "programming",
+    "info-lab",
+    "colloquium",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.aoyama.ac.jp/wp-content/uploads/2026/03/2026授業要覧-理工学部.pdf",
+   "features": [
+    {
+     "concept": "modeling",
+     "label": "数理モデル・解析法",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "hci",
+     "label": "人とコンピュータ（HCI・認知科学）",
+     "departments_with_it": 2
+    },
+    {
+     "concept": "robotics",
+     "label": "ロボット・機械（ハードとソフトの融合）",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "stats",
+     "label": "確率統計・データサイエンス",
+     "departments_with_it": 3
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "colloquium",
+     "label": "輪講・ゼミ",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "media",
+     "label": "メディア（CG・映像・音響・マルチメディア）",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "intro-overview",
+     "label": "学科の概論（入口の科目）",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "software-eng",
+     "label": "ソフトウェア設計・データベース・言語処理系",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "algorithms",
+     "label": "アルゴリズムとデータ構造",
+     "departments_with_it": 7
+    },
+    {
+     "concept": "computer-arch",
+     "label": "コンピュータの仕組み（論理回路・アーキテクチャ）",
+     "departments_with_it": 8
+    },
+    {
+     "concept": "discrete-math",
+     "label": "離散数学・情報数学・計算理論",
+     "departments_with_it": 9
+    }
+   ]
+  },
+  {
+   "university": "chuo",
+   "faculty": "先進理工学部",
+   "department": "電気電子情報通信工学科",
+   "year": 2024,
+   "required": [
+    "微分・積分1・2、線形代数1・2、物理1・2、物理実験、化学1・2",
+    "電気電子情報通信工学概論、回路基礎及演習1・2、ディジタル代数及演習、技術文書作成演習、プログラム言語及演習1・2",
+    "解析概論、電磁気学及演習1・2、制御工学、電子回路1、電子物性、情報理論",
+    "電気電子情報通信実験A・B、卒業研究Ⅰ・Ⅱ"
+   ],
+   "tags": [
+    "math-basics",
+    "physics-chem-basics",
+    "intro-overview",
+    "electrical-basics",
+    "discrete-math",
+    "tech-writing",
+    "programming",
+    "control",
+    "info-lab",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": "旧理工学部の2024年度入学生用カリキュラムマップ（画像）から。2026年度の改組後の版は未確認。",
+   "source_url": "https://www.chuo-u.ac.jp/uploads/2024/03/academics_faculties_science_guide_curriculum_2024curriculum_06_02.pdf",
+   "features": [
+    {
+     "concept": "tech-writing",
+     "label": "技術文書作成",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "control",
+     "label": "制御工学",
+     "departments_with_it": 2
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "electrical-basics",
+     "label": "電気回路・電磁気・電子回路も必修",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "intro-overview",
+     "label": "学科の概論（入口の科目）",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "discrete-math",
+     "label": "離散数学・情報数学・計算理論",
+     "departments_with_it": 9
+    }
+   ]
+  },
+  {
+   "university": "chuo",
+   "faculty": "先進理工学部",
+   "department": "情報工学科",
+   "year": 2024,
+   "required": [
+    "微分・積分1・2、線形代数1・2、物理1・2、物理実験",
+    "情報基礎数学、映像情報学、コンピュータの構造、情報総合概論、Cプログラミング初級・初級演習・中級演習、情報総合演習",
+    "社会情報学1、数理基礎1・2、応用数学、知能情報学、データベース技術、数理情報学1・2、数値計算1、プログラミング上級演習、アルゴリズムとデータ構造演習",
+    "オペレーティングシステム技術、ネットワーク技術、ソフトウェア技術、基盤系／開発系プログラミング演習、卒業研究Ⅰ・Ⅱ"
+   ],
+   "tags": [
+    "math-basics",
+    "physics-chem-basics",
+    "discrete-math",
+    "media",
+    "computer-arch",
+    "intro-overview",
+    "programming",
+    "social-info",
+    "ai-ml",
+    "software-eng",
+    "algorithms",
+    "os-systems",
+    "network",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": "旧理工学部の2024年度入学生用カリキュラムマップ（画像）から。2026年度の改組後の版は未確認。",
+   "source_url": "https://www.chuo-u.ac.jp/uploads/2024/03/academics_faculties_science_guide_curriculum_2024curriculum_09_02.pdf",
+   "features": [
+    {
+     "concept": "ai-ml",
+     "label": "知能情報・機械学習",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "social-info",
+     "label": "社会情報学",
+     "departments_with_it": 1
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "media",
+     "label": "メディア（CG・映像・音響・マルチメディア）",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "os-systems",
+     "label": "OS・システムソフトウェア",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "network",
+     "label": "ネットワーク・通信",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "intro-overview",
+     "label": "学科の概論（入口の科目）",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "software-eng",
+     "label": "ソフトウェア設計・データベース・言語処理系",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "algorithms",
+     "label": "アルゴリズムとデータ構造",
+     "departments_with_it": 7
+    },
+    {
+     "concept": "computer-arch",
+     "label": "コンピュータの仕組み（論理回路・アーキテクチャ）",
+     "departments_with_it": 8
+    },
+    {
+     "concept": "discrete-math",
+     "label": "離散数学・情報数学・計算理論",
+     "departments_with_it": 9
+    }
+   ]
+  },
+  {
+   "university": "hosei",
+   "faculty": "情報科学部",
+   "department": "コンピュータ科学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "法政 情報科学部の資料（cis.hosei.ac.jp）はこの環境から接続できず未取得。",
+   "source_url": null
+  },
+  {
+   "university": "hosei",
+   "faculty": "情報科学部",
+   "department": "ディジタルメディア学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "法政 情報科学部の資料（cis.hosei.ac.jp）はこの環境から接続できず未取得。",
+   "source_url": null
+  },
+  {
+   "university": "hosei",
+   "faculty": "理工学部",
+   "department": "応用情報工学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "法政理工のカリキュラムマップは必修の区分が記号の色だけで示され、機械的に読み取れなかった（要確認）。",
+   "source_url": null
+  },
+  {
+   "university": "jwu",
+   "faculty": "理学部",
+   "department": "数物情報科学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "学科のカリキュラムページがJavaScriptで表示され、科目一覧を取得できなかった。",
+   "source_url": null
+  },
+  {
+   "university": "utokyo",
+   "faculty": "工学部",
+   "department": "機械情報工学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "東大工学部の学科別必修は工学部便覧（UTokyo Accountのログインが必要）にあり、公開資料で確認できなかった。",
+   "source_url": null
+  },
+  {
+   "university": "utokyo",
+   "faculty": "工学部",
+   "department": "電子情報工学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "東大工学部の学科別必修は工学部便覧（UTokyo Accountのログインが必要）にあり、公開資料で確認できなかった。",
+   "source_url": null
+  },
+  {
+   "university": "utokyo",
+   "faculty": "工学部",
+   "department": "計数工学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "東大工学部の学科別必修は工学部便覧（UTokyo Accountのログインが必要）にあり、公開資料で確認できなかった。",
+   "source_url": null
+  },
+  {
+   "university": "utokyo",
+   "faculty": "理学部",
+   "department": "情報科学科",
+   "year": 2026,
+   "required": [
+    "学科紹介: 計算と知能の理論、コンピュータシステムとネットワーク、ソフトウェアとハードウェアの手法を重視"
+   ],
+   "tags": [],
+   "reference": [],
+   "note": "東大理学部の必修科目名（理学部規則の別表）は公開PDFに載っていないため、理学部公式の学科紹介にある「必修」の記述から記入。 情報科学科の紹介には「必修」の記述がなく、重視する分野を弱いタグにした。",
+   "source_url": "https://www.s.u-tokyo.ac.jp/ja/overview/faculty02.html",
+   "weak_tags": [
+    "discrete-math",
+    "ai-ml",
+    "os-systems",
+    "network",
+    "computer-arch",
+    "software-eng"
+   ],
+   "features": [],
+   "weak_features": [],
+   "standard_type": true,
+   "shared_with_some": []
+  },
+  {
+   "university": "isct",
+   "faculty": "工学院",
+   "department": "情報通信系",
+   "year": 2025,
+   "required": [
+    "プログラミング基礎（情報通信）、プログラミング発展",
+    "情報通信実験1〜5",
+    "研究プロジェクト、学士特定課題研究"
+   ],
+   "tags": [
+    "programming",
+    "info-lab",
+    "research-project",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": "学修案内2025の◎（必修）科目。科学大は全系で「研究プロジェクト」と「学士特定課題研究」が必修。",
+   "source_url": "https://www.titech.ac.jp/guide/guide_2025/gakubu1/pdf/26-08.pdf",
+   "features": [
+    {
+     "concept": "research-project",
+     "label": "研究プロジェクト（学士課程の研究体験）",
+     "departments_with_it": 3
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": []
+  },
+  {
+   "university": "isct",
+   "faculty": "情報理工学院",
+   "department": "数理・計算科学系",
+   "year": 2025,
+   "required": [
+    "必修は研究プロジェクトと学士特定課題研究のみ",
+    "系専門の選択必修A・B・C群から計18単位以上"
+   ],
+   "tags": [
+    "research-project",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": "学修案内2025の◎（必修）科目。科学大は全系で「研究プロジェクト」と「学士特定課題研究」が必修。",
+   "source_url": "https://www.titech.ac.jp/guide/guide_2025/gakubu1/pdf/26-12.pdf",
+   "features": [
+    {
+     "concept": "research-project",
+     "label": "研究プロジェクト（学士課程の研究体験）",
+     "departments_with_it": 3
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": []
+  },
+  {
+   "university": "isct",
+   "faculty": "情報理工学院",
+   "department": "情報工学系",
+   "year": 2025,
+   "required": [
+    "必修は研究プロジェクトと学士特定課題研究のみ",
+    "選択必修A群: 計算基礎論、確率論・統計学、オートマトンと形式言語、論理回路理論、情報論理、アセンブリ言語、データ構造とアルゴリズム、機械学習、コンピュータ論理設計、システムソフトウェア",
+    "選択必修C群: 手続き型・関数型プログラミング、プログラミング創造演習、システム設計演習ほか"
+   ],
+   "tags": [
+    "research-project",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": "学修案内2025の◎（必修）科目。科学大は全系で「研究プロジェクト」と「学士特定課題研究」が必修。",
+   "source_url": "https://www.titech.ac.jp/guide/guide_2025/gakubu1/pdf/26-13.pdf",
+   "weak_tags": [
+    "discrete-math",
+    "computer-arch",
+    "algorithms",
+    "programming",
+    "ai-ml"
+   ],
+   "features": [
+    {
+     "concept": "research-project",
+     "label": "研究プロジェクト（学士課程の研究体験）",
+     "departments_with_it": 3
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": []
+  }
+ ],
+ "_analysis": {
+  "departments_with_data": 16,
+  "base_threshold": 0.6,
+  "rare_threshold": 3,
+  "base": [
+   {
+    "concept": "seminar-thesis",
+    "label": "卒業研究が必修",
+    "departments_with_it": 15
+   },
+   {
+    "concept": "programming",
+    "label": "プログラミング（演習・実習つき）",
+    "departments_with_it": 13
+   },
+   {
+    "concept": "info-lab",
+    "label": "情報系の実験・実習を積み上げる",
+    "departments_with_it": 11
+   },
+   {
+    "concept": "math-basics",
+    "label": "工学のための数学（微積・線形）",
+    "departments_with_it": 10
+   },
+   {
+    "concept": "physics-chem-basics",
+    "label": "物理・化学の基礎と実験",
+    "departments_with_it": 10
+   }
+  ],
+  "concept_counts": {
+   "seminar-thesis": 15,
+   "programming": 13,
+   "info-lab": 11,
+   "math-basics": 10,
+   "physics-chem-basics": 10,
+   "discrete-math": 9,
+   "computer-arch": 8,
+   "algorithms": 7,
+   "intro-overview": 6,
+   "software-eng": 6,
+   "network": 5,
+   "colloquium": 4,
+   "electrical-basics": 4,
+   "media": 4,
+   "os-systems": 4,
+   "pbl": 3,
+   "research-project": 3,
+   "robotics": 3,
+   "stats": 3,
+   "career": 2,
+   "control": 2,
+   "hci": 2,
+   "ai-ml": 1,
+   "art-expression": 1,
+   "ethics": 1,
+   "modeling": 1,
+   "signal": 1,
+   "social-info": 1,
+   "tech-writing": 1
+  }
+ }
+}

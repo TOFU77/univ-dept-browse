@@ -1,0 +1,201 @@
+{
+ "_meta": {
+  "group_id": "data-science",
+  "group_name": "データサイエンス・統計",
+  "description": "学科ごとの『全員が通る科目』（必修・選択必修の中心・入口の仕組み）と、それを概念にそろえたタグ。",
+  "method": "docs/curriculum-concepts.md",
+  "retrieved": "2026-12-20"
+ },
+ "concepts": {
+  "stats": "確率・統計",
+  "programming": "プログラミング",
+  "algorithms": "アルゴリズムとデータ構造",
+  "modeling": "現象のモデリングとシミュレーション",
+  "or": "オペレーションズ・リサーチ",
+  "social-science": "社会科学の入門（経済・経営・法・社会）",
+  "law-ethics": "データの法と倫理",
+  "ds-intro": "データサイエンスの入門",
+  "ds-lab": "データサイエンス実験・演習",
+  "presentation": "プレゼンテーション",
+  "math-basics": "数学の基礎（微積・線形）",
+  "physics-chem-basics": "物理・化学の基礎と実験",
+  "english-3yr": "英語が3年次まで必修",
+  "pbl": "PBL演習（社会課題を扱う）",
+  "seminar-thesis": "ゼミ・卒業研究が必修"
+ },
+ "departments": [
+  {
+   "university": "meiji",
+   "faculty": "総合数理学部",
+   "department": "現象数理統計学科",
+   "year": 2027,
+   "required": [
+    "1年次の必修「現象のモデリングとシミュレーション」（学科紹介で明記）",
+    "総合数理学部は3年次まで英語が必修"
+   ],
+   "tags": [
+    "modeling",
+    "english-3yr"
+   ],
+   "reference": [],
+   "note": "総合数理学部。ガイドブックの記述から。必修科目の一覧は未確認。",
+   "source_url": "https://www.meiji.ac.jp/koho/guidebook/undergraduate/2027_010_ims.pdf",
+   "features": [
+    {
+     "concept": "english-3yr",
+     "label": "英語が3年次まで必修",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "modeling",
+     "label": "現象のモデリングとシミュレーション",
+     "departments_with_it": 1
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": []
+  },
+  {
+   "university": "chuo",
+   "faculty": "社会理工学部",
+   "department": "ビジネスデータサイエンス学科",
+   "year": 2024,
+   "required": [
+    "微分・積分1・2、線形代数1・2、物理1、化学1",
+    "データサイエンス概論、情報処理、情報処理演習、プログラム言語及演習1、確率論・演習、統計学・演習、応用解析1・2",
+    "データ解析1、オペレーションズ・リサーチ1・演習、テクニカル・プレゼンテーション、データ構造とアルゴリズム、データサイエンス実験A・B、データサイエンス演習",
+    "卒業研究Ⅰ・Ⅱ"
+   ],
+   "tags": [
+    "math-basics",
+    "physics-chem-basics",
+    "ds-intro",
+    "programming",
+    "stats",
+    "or",
+    "presentation",
+    "algorithms",
+    "ds-lab",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": "旧理工学部の2024年度入学生用カリキュラムマップ（画像）から。2026年度の改組後の版は未確認。 2026年度から社会理工学部。",
+   "source_url": "https://www.chuo-u.ac.jp/uploads/2024/03/academics_faculties_science_guide_curriculum_2024curriculum_08_02.pdf",
+   "features": [
+    {
+     "concept": "algorithms",
+     "label": "アルゴリズムとデータ構造",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "ds-lab",
+     "label": "データサイエンス実験・演習",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "or",
+     "label": "オペレーションズ・リサーチ",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "physics-chem-basics",
+     "label": "物理・化学の基礎と実験",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "presentation",
+     "label": "プレゼンテーション",
+     "departments_with_it": 1
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": []
+  },
+  {
+   "university": "hitotsubashi",
+   "faculty": "ソーシャル・データサイエンス学部",
+   "department": "ソーシャル・データサイエンス学部（学科区分なし）",
+   "year": 2026,
+   "required": [
+    "学部導入科目: ソーシャル・データサイエンス入門Ⅰ・Ⅱ、ソーシャル・データサイエンスの法と倫理、社会科学入門（経済学など）",
+    "全学共通の「数理・情報科目」から必修を指定",
+    "主ゼミナール（必修、卒業論文の合格が卒業要件）",
+    "PBL演習A〜F（選択必修4単位以上）"
+   ],
+   "tags": [
+    "ds-intro",
+    "law-ethics",
+    "social-science",
+    "math-basics",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.hit-u.ac.jp/kyomu/newstudents/pdf/R8_UG_SDS_guidance_about_learning.pdf",
+   "weak_tags": [
+    "pbl"
+   ],
+   "features": [
+    {
+     "concept": "law-ethics",
+     "label": "データの法と倫理",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "social-science",
+     "label": "社会科学の入門（経済・経営・法・社会）",
+     "departments_with_it": 1
+    }
+   ],
+   "weak_features": [
+    {
+     "concept": "pbl",
+     "label": "PBL演習（社会課題を扱う）",
+     "departments_with_it": 1
+    }
+   ],
+   "standard_type": false,
+   "shared_with_some": []
+  }
+ ],
+ "_analysis": {
+  "departments_with_data": 3,
+  "base_threshold": 0.6,
+  "rare_threshold": 2,
+  "base": [
+   {
+    "concept": "ds-intro",
+    "label": "データサイエンスの入門",
+    "departments_with_it": 2
+   },
+   {
+    "concept": "math-basics",
+    "label": "数学の基礎（微積・線形）",
+    "departments_with_it": 2
+   },
+   {
+    "concept": "seminar-thesis",
+    "label": "ゼミ・卒業研究が必修",
+    "departments_with_it": 2
+   }
+  ],
+  "concept_counts": {
+   "ds-intro": 2,
+   "math-basics": 2,
+   "seminar-thesis": 2,
+   "algorithms": 1,
+   "ds-lab": 1,
+   "english-3yr": 1,
+   "law-ethics": 1,
+   "modeling": 1,
+   "or": 1,
+   "physics-chem-basics": 1,
+   "presentation": 1,
+   "programming": 1,
+   "social-science": 1,
+   "stats": 1
+  }
+ }
+}
