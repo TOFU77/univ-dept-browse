@@ -1,0 +1,1151 @@
+{
+  "universities": [
+    {
+      "id": "waseda",
+      "name": "早稲田大学",
+      "type": "private",
+      "homepage": "https://www.waseda.jp/",
+      "faculty_list_source": "https://www.waseda.jp/top/academics",
+      "retrieved": "2026-12-20",
+      "note": null,
+      "faculties": [
+        {
+          "name": "政治経済学部",
+          "url": "https://www.waseda.jp/fpse/pse/",
+          "departments": null
+        },
+        {
+          "name": "法学部",
+          "url": "https://www.waseda.jp/folaw/law",
+          "departments": null
+        },
+        {
+          "name": "文化構想学部",
+          "url": "https://www.waseda.jp/flas/cms/",
+          "departments": null
+        },
+        {
+          "name": "文学部",
+          "url": "https://www.waseda.jp/flas/hss/",
+          "departments": null
+        },
+        {
+          "name": "教育学部",
+          "url": "https://www.waseda.jp/fedu/edu/",
+          "departments": null
+        },
+        {
+          "name": "商学部",
+          "url": "https://www.waseda.jp/fcom/soc/",
+          "departments": null
+        },
+        {
+          "name": "基幹理工学部",
+          "url": "http://www.fse.sci.waseda.ac.jp/",
+          "departments": null
+        },
+        {
+          "name": "創造理工学部",
+          "url": "https://souzou.w.waseda.jp/",
+          "departments": null
+        },
+        {
+          "name": "先進理工学部",
+          "url": "http://www.ase.sci.waseda.ac.jp/",
+          "departments": null
+        },
+        {
+          "name": "社会科学部",
+          "url": "https://www.waseda.jp/fsss/sss/",
+          "departments": null
+        },
+        {
+          "name": "人間科学部",
+          "url": "https://www.waseda.jp/fhum/hum/",
+          "departments": null
+        },
+        {
+          "name": "スポーツ科学部",
+          "url": "https://www.waseda.jp/fsps/sps/",
+          "departments": null
+        },
+        {
+          "name": "国際教養学部",
+          "url": "https://www.waseda.jp/fire/sils/",
+          "departments": null
+        }
+      ]
+    },
+    {
+      "id": "keio",
+      "name": "慶應義塾大学",
+      "type": "private",
+      "homepage": "https://www.keio.ac.jp/",
+      "faculty_list_source": "https://www.keio.ac.jp/ja/education/fields-of-study/undergraduate/",
+      "retrieved": "2026-12-20",
+      "note": null,
+      "faculties": [
+        {
+          "name": "文学部",
+          "url": "https://www.keio.ac.jp/ja/flet/",
+          "departments": null
+        },
+        {
+          "name": "経済学部",
+          "url": "https://www.keio.ac.jp/ja/econ/",
+          "departments": null
+        },
+        {
+          "name": "法学部",
+          "url": "https://www.keio.ac.jp/ja/law/",
+          "departments": null
+        },
+        {
+          "name": "商学部",
+          "url": "https://www.keio.ac.jp/ja/fbc/",
+          "departments": null
+        },
+        {
+          "name": "医学部",
+          "url": "https://www.keio.ac.jp/ja/med/",
+          "departments": null
+        },
+        {
+          "name": "理工学部",
+          "url": "https://www.keio.ac.jp/ja/st/",
+          "departments": null
+        },
+        {
+          "name": "総合政策学部",
+          "url": "https://www.keio.ac.jp/ja/sfc-pmei/",
+          "departments": null
+        },
+        {
+          "name": "環境情報学部",
+          "url": "https://www.keio.ac.jp/ja/sfc-pmei/",
+          "departments": null
+        },
+        {
+          "name": "看護医療学部",
+          "url": "https://www.keio.ac.jp/ja/nmc/",
+          "departments": null
+        },
+        {
+          "name": "薬学部",
+          "url": "https://www.keio.ac.jp/ja/pha/",
+          "departments": null
+        }
+      ]
+    },
+    {
+      "id": "sophia",
+      "name": "上智大学",
+      "type": "private",
+      "homepage": "https://www.sophia.ac.jp/",
+      "faculty_list_source": "https://www.sophia.ac.jp/jpn/admissions-and-aid/degree/",
+      "retrieved": "2026-12-20",
+      "note": null,
+      "faculties": [
+        {
+          "name": "神学部",
+          "url": null,
+          "departments": [
+            "神学科"
+          ]
+        },
+        {
+          "name": "文学部",
+          "url": null,
+          "departments": [
+            "哲学科",
+            "史学科",
+            "国文学科",
+            "英文学科",
+            "ドイツ文学科",
+            "フランス文学科",
+            "新聞学科"
+          ]
+        },
+        {
+          "name": "総合人間科学部",
+          "url": null,
+          "departments": [
+            "教育学科",
+            "心理学科",
+            "社会学科",
+            "社会福祉学科",
+            "看護学科"
+          ]
+        },
+        {
+          "name": "法学部",
+          "url": null,
+          "departments": [
+            "法律学科",
+            "国際関係法学科",
+            "地球環境法学科"
+          ]
+        },
+        {
+          "name": "経済学部",
+          "url": null,
+          "departments": [
+            "経済学科",
+            "経営学科"
+          ]
+        },
+        {
+          "name": "外国語学部",
+          "url": null,
+          "departments": [
+            "英語学科",
+            "ドイツ語学科",
+            "フランス語学科",
+            "イスパニア語学科",
+            "ロシア語学科",
+            "ポルトガル語学科"
+          ]
+        },
+        {
+          "name": "総合グローバル学部",
+          "url": null,
+          "departments": [
+            "総合グローバル学科"
+          ]
+        },
+        {
+          "name": "国際教養学部",
+          "url": null,
+          "departments": [
+            "国際教養学科"
+          ]
+        },
+        {
+          "name": "理工学部",
+          "url": null,
+          "departments": [
+            "物質生命理工学科",
+            "機能創造理工学科",
+            "情報理工学科"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tus",
+      "name": "東京理科大学",
+      "type": "private",
+      "homepage": "https://www.tus.ac.jp/",
+      "faculty_list_source": "https://www.tus.ac.jp/about/digest/",
+      "retrieved": "2026-12-20",
+      "note": null,
+      "faculties": [
+        {
+          "name": "理学部第一部",
+          "url": null,
+          "departments": [
+            "数学科",
+            "物理学科",
+            "化学科",
+            "応用数学科",
+            "応用物理学科",
+            "応用化学科",
+            "科学コミュニケーション学科"
+          ]
+        },
+        {
+          "name": "薬学部",
+          "url": null,
+          "departments": [
+            "薬学科",
+            "生命創薬科学科"
+          ]
+        },
+        {
+          "name": "創域情報学部",
+          "url": null,
+          "departments": [
+            "情報理工学科"
+          ]
+        },
+        {
+          "name": "経営学部",
+          "url": null,
+          "departments": [
+            "経営学科",
+            "ビジネスエコノミクス学科",
+            "国際デザイン経営学科"
+          ]
+        },
+        {
+          "name": "工学部",
+          "url": null,
+          "departments": [
+            "建築学科",
+            "工業化学科",
+            "電気工学科",
+            "情報工学科",
+            "機械工学科"
+          ]
+        },
+        {
+          "name": "創域理工学部",
+          "url": null,
+          "departments": [
+            "数理科学科",
+            "先端物理学科",
+            "情報計算科学科",
+            "生命生物科学科",
+            "建築学科",
+            "先端化学科",
+            "電気電子情報工学科",
+            "経営システム工学科",
+            "機械航空宇宙工学科",
+            "社会基盤工学科"
+          ]
+        },
+        {
+          "name": "先進工学部",
+          "url": null,
+          "departments": [
+            "電子システム工学科",
+            "マテリアル創成工学科",
+            "生命システム工学科",
+            "物理工学科",
+            "機能デザイン工学科"
+          ]
+        },
+        {
+          "name": "理学部第二部",
+          "url": null,
+          "departments": [
+            "数学科",
+            "物理学科",
+            "化学科"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "icu",
+      "name": "国際基督教大学",
+      "type": "private",
+      "homepage": "https://www.icu.ac.jp/",
+      "faculty_list_source": "https://www.icu.ac.jp/academics/undergraduate/major/",
+      "retrieved": "2026-12-20",
+      "note": "1学部1学科。31のメジャー（専修分野）から2年次末までに選ぶ。",
+      "faculties": [
+        {
+          "name": "教養学部",
+          "url": null,
+          "departments": [
+            "アーツ・サイエンス学科（31メジャー制）"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "meiji",
+      "name": "明治大学",
+      "type": "private",
+      "homepage": "https://www.meiji.ac.jp/",
+      "faculty_list_source": "https://www.meiji.ac.jp/koho/faculty/index.html",
+      "retrieved": "2026-12-20",
+      "note": null,
+      "faculties": [
+        {
+          "name": "法学部",
+          "url": "https://www.meiji.ac.jp/hogaku/index.html",
+          "departments": null
+        },
+        {
+          "name": "商学部",
+          "url": "https://www.meiji.ac.jp/shogaku/index.html",
+          "departments": null
+        },
+        {
+          "name": "政治経済学部",
+          "url": "https://www.meiji.ac.jp/seikei/index.html",
+          "departments": null
+        },
+        {
+          "name": "文学部",
+          "url": "https://www.meiji.ac.jp/bungaku/index.html",
+          "departments": null
+        },
+        {
+          "name": "理工学部",
+          "url": "https://www.meiji.ac.jp/sst/index.html",
+          "departments": null
+        },
+        {
+          "name": "農学部",
+          "url": "https://www.meiji.ac.jp/agri/index.html",
+          "departments": null
+        },
+        {
+          "name": "経営学部",
+          "url": "https://www.meiji.ac.jp/keiei/index.html",
+          "departments": null
+        },
+        {
+          "name": "情報コミュニケーション学部",
+          "url": "https://www.meiji.ac.jp/infocom/index.html",
+          "departments": null
+        },
+        {
+          "name": "国際日本学部",
+          "url": "https://www.meiji.ac.jp/nippon/index.html",
+          "departments": null
+        },
+        {
+          "name": "総合数理学部",
+          "url": "https://www.meiji.ac.jp/ims/index.html",
+          "departments": null
+        }
+      ]
+    },
+    {
+      "id": "aoyama",
+      "name": "青山学院大学",
+      "type": "private",
+      "homepage": "https://www.aoyama.ac.jp/",
+      "faculty_list_source": "https://www.aoyama.ac.jp/wp-content/uploads/2026/06/aa_outlineinformation_kakuninshinsei2026.pdf",
+      "retrieved": "2026-12-20",
+      "note": null,
+      "faculties": [
+        {
+          "name": "文学部",
+          "url": null,
+          "departments": [
+            "英米文学科",
+            "フランス文学科",
+            "日本文学科",
+            "史学科",
+            "比較芸術学科"
+          ]
+        },
+        {
+          "name": "教育人間科学部",
+          "url": null,
+          "departments": [
+            "教育学科",
+            "心理学科"
+          ]
+        },
+        {
+          "name": "経済学部",
+          "url": null,
+          "departments": [
+            "経済学科",
+            "現代経済デザイン学科"
+          ]
+        },
+        {
+          "name": "法学部",
+          "url": null,
+          "departments": [
+            "法学科",
+            "ヒューマンライツ学科"
+          ]
+        },
+        {
+          "name": "経営学部",
+          "url": null,
+          "departments": [
+            "経営学科",
+            "マーケティング学科"
+          ]
+        },
+        {
+          "name": "国際政治経済学部",
+          "url": null,
+          "departments": [
+            "国際政治学科",
+            "国際経済学科",
+            "国際コミュニケーション学科"
+          ]
+        },
+        {
+          "name": "総合文化政策学部",
+          "url": null,
+          "departments": [
+            "総合文化政策学科"
+          ]
+        },
+        {
+          "name": "理工学部",
+          "url": null,
+          "departments": [
+            "物理科学科",
+            "数理サイエンス学科",
+            "化学・生命科学科",
+            "電気電子工学科",
+            "機械創造工学科",
+            "経営システム工学科",
+            "情報テクノロジー学科"
+          ]
+        },
+        {
+          "name": "社会情報学部",
+          "url": null,
+          "departments": [
+            "社会情報学科"
+          ]
+        },
+        {
+          "name": "地球社会共生学部",
+          "url": null,
+          "departments": [
+            "地球社会共生学科"
+          ]
+        },
+        {
+          "name": "コミュニティ人間科学部",
+          "url": null,
+          "departments": [
+            "コミュニティ人間科学科"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rikkyo",
+      "name": "立教大学",
+      "type": "private",
+      "homepage": "https://www.rikkyo.ac.jp/",
+      "faculty_list_source": "https://www.rikkyo.ac.jp/undergraduate/",
+      "retrieved": "2026-12-20",
+      "note": null,
+      "faculties": [
+        {
+          "name": "文学部",
+          "url": "https://www.rikkyo.ac.jp/undergraduate/arts/index.html",
+          "departments": [
+            "キリスト教学科",
+            "文学科",
+            "史学科",
+            "教育学科"
+          ]
+        },
+        {
+          "name": "異文化コミュニケーション学部",
+          "url": "https://www.rikkyo.ac.jp/undergraduate/ic/index.html",
+          "departments": [
+            "異文化コミュニケーション学科"
+          ]
+        },
+        {
+          "name": "経済学部",
+          "url": "https://www.rikkyo.ac.jp/undergraduate/economics/index.html",
+          "departments": [
+            "経済学科",
+            "経済政策学科",
+            "会計ファイナンス学科"
+          ]
+        },
+        {
+          "name": "経営学部",
+          "url": "https://www.rikkyo.ac.jp/undergraduate/business/index.html",
+          "departments": [
+            "経営学科",
+            "国際経営学科"
+          ]
+        },
+        {
+          "name": "理学部",
+          "url": "https://www.rikkyo.ac.jp/undergraduate/science/index.html",
+          "departments": [
+            "数学科",
+            "物理学科",
+            "化学科",
+            "生命理学科"
+          ]
+        },
+        {
+          "name": "環境学部",
+          "url": "https://www.rikkyo.ac.jp/undergraduate/env/index.html",
+          "departments": [
+            "環境学科"
+          ]
+        },
+        {
+          "name": "社会学部",
+          "url": "https://www.rikkyo.ac.jp/undergraduate/sociology/index.html",
+          "departments": [
+            "社会学科",
+            "現代文化学科",
+            "メディア社会学科"
+          ]
+        },
+        {
+          "name": "法学部",
+          "url": "https://www.rikkyo.ac.jp/undergraduate/lp/index.html",
+          "departments": [
+            "法学科",
+            "国際ビジネス法学科",
+            "政治学科"
+          ]
+        },
+        {
+          "name": "観光学部",
+          "url": "https://www.rikkyo.ac.jp/undergraduate/tourism/index.html",
+          "departments": [
+            "観光学科",
+            "交流文化学科"
+          ]
+        },
+        {
+          "name": "コミュニティ福祉学部",
+          "url": "https://www.rikkyo.ac.jp/undergraduate/chs/index.html",
+          "departments": [
+            "コミュニティ政策学科",
+            "福祉学科"
+          ]
+        },
+        {
+          "name": "現代心理学部",
+          "url": "https://www.rikkyo.ac.jp/undergraduate/cp/index.html",
+          "departments": [
+            "心理学科",
+            "映像身体学科"
+          ]
+        },
+        {
+          "name": "スポーツウエルネス学部",
+          "url": "https://www.rikkyo.ac.jp/undergraduate/sw/index.html",
+          "departments": [
+            "スポーツウエルネス学科"
+          ]
+        },
+        {
+          "name": "グローバル リベラル アーツ プログラム（GLAP）",
+          "url": "https://www.rikkyo.ac.jp/undergraduate/glap/index.html",
+          "departments": []
+        }
+      ]
+    },
+    {
+      "id": "chuo",
+      "name": "中央大学",
+      "type": "private",
+      "homepage": "https://www.chuo-u.ac.jp/",
+      "faculty_list_source": "https://www.chuo-u.ac.jp/academics/faculties/",
+      "retrieved": "2026-12-20",
+      "note": "情報農学部（仮称）を設置構想中のため一覧から除外。",
+      "faculties": [
+        {
+          "name": "法学部",
+          "url": "https://www.chuo-u.ac.jp/academics/faculties/law/",
+          "departments": null
+        },
+        {
+          "name": "経済学部",
+          "url": "https://www.chuo-u.ac.jp/academics/faculties/economics/",
+          "departments": null
+        },
+        {
+          "name": "商学部",
+          "url": "https://www.chuo-u.ac.jp/academics/faculties/commerce/",
+          "departments": null
+        },
+        {
+          "name": "基幹理工学部",
+          "url": "https://www.chuo-u.ac.jp/academics/faculties/fundamental/",
+          "departments": null
+        },
+        {
+          "name": "社会理工学部",
+          "url": "https://www.chuo-u.ac.jp/academics/faculties/society/",
+          "departments": null
+        },
+        {
+          "name": "先進理工学部",
+          "url": "https://www.chuo-u.ac.jp/academics/faculties/advanced/",
+          "departments": null
+        },
+        {
+          "name": "文学部",
+          "url": "https://www.chuo-u.ac.jp/academics/faculties/letters/",
+          "departments": null
+        },
+        {
+          "name": "総合政策学部",
+          "url": "https://www.chuo-u.ac.jp/academics/faculties/policystudies/",
+          "departments": null
+        },
+        {
+          "name": "国際経営学部",
+          "url": "https://www.chuo-u.ac.jp/academics/faculties/globalmanagement/",
+          "departments": null
+        },
+        {
+          "name": "国際情報学部",
+          "url": "https://www.chuo-u.ac.jp/academics/faculties/itl/",
+          "departments": null
+        },
+        {
+          "name": "スポーツ情報学部",
+          "url": "https://www.chuo-u.ac.jp/academics/faculties/sdb/",
+          "departments": null
+        }
+      ]
+    },
+    {
+      "id": "hosei",
+      "name": "法政大学",
+      "type": "private",
+      "homepage": "https://www.hosei.ac.jp/",
+      "faculty_list_source": "https://www.hosei.ac.jp/",
+      "retrieved": "2026-12-20",
+      "note": null,
+      "faculties": [
+        {
+          "name": "法学部",
+          "url": "https://www.hosei.ac.jp/hogaku",
+          "departments": null
+        },
+        {
+          "name": "人間環境学部",
+          "url": "https://www.hosei.ac.jp/ningenkankyo",
+          "departments": null
+        },
+        {
+          "name": "文学部",
+          "url": "https://www.hosei.ac.jp/bungaku",
+          "departments": null
+        },
+        {
+          "name": "キャリアデザイン学部",
+          "url": "https://www.hosei.ac.jp/careerdesign",
+          "departments": null
+        },
+        {
+          "name": "経営学部",
+          "url": "https://www.hosei.ac.jp/keiei",
+          "departments": null
+        },
+        {
+          "name": "デザイン工学部",
+          "url": "https://www.hosei.ac.jp/edn",
+          "departments": null
+        },
+        {
+          "name": "国際文化学部",
+          "url": "https://www.hosei.ac.jp/kokusai",
+          "departments": null
+        },
+        {
+          "name": "グローバル教養学部（GIS）",
+          "url": "https://www.hosei.ac.jp/gis",
+          "departments": null
+        },
+        {
+          "name": "経済学部",
+          "url": "https://www.hosei.ac.jp/keizai",
+          "departments": null
+        },
+        {
+          "name": "社会学部",
+          "url": "https://www.hosei.ac.jp/shakai",
+          "departments": null
+        },
+        {
+          "name": "現代福祉学部",
+          "url": "https://www.hosei.ac.jp/gendaifukushi",
+          "departments": null
+        },
+        {
+          "name": "スポーツ健康学部",
+          "url": "https://www.hosei.ac.jp/sports",
+          "departments": null
+        },
+        {
+          "name": "情報科学部",
+          "url": "https://cis.hosei.ac.jp/",
+          "departments": null
+        },
+        {
+          "name": "理工学部",
+          "url": "https://www.hosei.ac.jp/riko",
+          "departments": null
+        },
+        {
+          "name": "生命科学部",
+          "url": "https://www.hosei.ac.jp/seimei",
+          "departments": null
+        }
+      ]
+    },
+    {
+      "id": "gakushuin",
+      "name": "学習院大学",
+      "type": "private",
+      "homepage": "https://www.univ.gakushuin.ac.jp/",
+      "faculty_list_source": "https://www.univ.gakushuin.ac.jp/",
+      "retrieved": "2026-12-20",
+      "note": null,
+      "faculties": [
+        {
+          "name": "法学部",
+          "url": "https://www.univ.gakushuin.ac.jp/academics/law/",
+          "departments": null
+        },
+        {
+          "name": "経済学部",
+          "url": "https://www.univ.gakushuin.ac.jp/academics/eco/",
+          "departments": null
+        },
+        {
+          "name": "文学部",
+          "url": "https://www.univ.gakushuin.ac.jp/academics/let/",
+          "departments": null
+        },
+        {
+          "name": "理学部",
+          "url": "https://www.univ.gakushuin.ac.jp/academics/sci/",
+          "departments": null
+        },
+        {
+          "name": "国際社会科学部",
+          "url": "https://www.univ.gakushuin.ac.jp/academics/iss/",
+          "departments": null
+        },
+        {
+          "name": "国際文化交流学部",
+          "url": "https://www.univ.gakushuin.ac.jp/academics/icr/",
+          "departments": null
+        }
+      ]
+    },
+    {
+      "id": "jwu",
+      "name": "日本女子大学",
+      "type": "private",
+      "homepage": "https://www.jwu.ac.jp/",
+      "faculty_list_source": "https://www.jwu.ac.jp/unv/academics/index.html",
+      "retrieved": "2026-12-20",
+      "note": "経済学部は2027年4月開設予定。（仮称）の学部は設置構想中。",
+      "faculties": [
+        {
+          "name": "文学部",
+          "url": "https://www.jwu.ac.jp/unv/academics/humanities/index.html",
+          "departments": [
+            "日本語日本文学科",
+            "英文学科",
+            "歴史文化学科"
+          ]
+        },
+        {
+          "name": "経済学部",
+          "url": "https://www.jwu.ac.jp/unv/academics/economics/index.html",
+          "departments": [
+            "経済学科"
+          ]
+        },
+        {
+          "name": "人間社会学部",
+          "url": "https://www.jwu.ac.jp/unv/academics/integrated_arts_and_social_sciences/index.html",
+          "departments": [
+            "現代社会学科",
+            "社会福祉学科",
+            "教育学科",
+            "心理学科",
+            "文化学科"
+          ]
+        },
+        {
+          "name": "国際文化学部",
+          "url": "https://www.jwu.ac.jp/unv/academics/transcultural_studies/index.html",
+          "departments": [
+            "国際文化学科"
+          ]
+        },
+        {
+          "name": "理学部",
+          "url": "https://www.jwu.ac.jp/unv/academics/science/index.html",
+          "departments": [
+            "数物情報科学科",
+            "化学生命科学科"
+          ]
+        },
+        {
+          "name": "建築デザイン学部",
+          "url": "https://www.jwu.ac.jp/unv/academics/architecture_and_design/index.html",
+          "departments": [
+            "建築デザイン学科"
+          ]
+        },
+        {
+          "name": "家政学部",
+          "url": "https://www.jwu.ac.jp/unv/academics/human_sciences_and_design/index.html",
+          "departments": [
+            "児童学科",
+            "食物学科",
+            "住居学科",
+            "被服学科",
+            "家政経済学科"
+          ]
+        },
+        {
+          "name": "食科学部",
+          "url": "https://www.jwu.ac.jp/unv/academics/food_and_nutritional_sciences/index.html",
+          "departments": [
+            "食科学科",
+            "栄養学科"
+          ]
+        },
+        {
+          "name": "ファッションデザイン学部（仮称）",
+          "url": "https://www.jwu.ac.jp/unv/academics/fashion_design/index.html",
+          "departments": [
+            "ファッションデザイン学科（仮称）"
+          ]
+        },
+        {
+          "name": "人間科学部（仮称）",
+          "url": "https://www.jwu.ac.jp/unv/academics/human_sciences/index.html",
+          "departments": [
+            "心理学科（仮称）",
+            "人間発達学科（仮称）"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "utokyo",
+      "name": "東京大学",
+      "type": "national",
+      "homepage": "https://www.u-tokyo.ac.jp/",
+      "faculty_list_source": "https://www.u-tokyo.ac.jp/ja/schools-orgs/faculties/faculty.html",
+      "retrieved": "2026-12-20",
+      "note": "入学時は前期課程の科類（文科一〜三類、理科一〜三類）に所属し、3年次から学部へ進む（進学選択）。",
+      "faculties": [
+        {
+          "name": "法学部",
+          "url": "https://www.j.u-tokyo.ac.jp/",
+          "departments": [
+            "第一類（法学総合コース）",
+            "第二類（法律プロフェッション・コース）",
+            "第三類（政治コース）"
+          ]
+        },
+        {
+          "name": "医学部",
+          "url": "https://www.m.u-tokyo.ac.jp/",
+          "departments": [
+            "医学科",
+            "健康総合科学科"
+          ]
+        },
+        {
+          "name": "工学部",
+          "url": "https://www.t.u-tokyo.ac.jp/foe",
+          "departments": [
+            "社会基盤学科",
+            "建築学科",
+            "都市工学科",
+            "機械工学科",
+            "機械情報工学科",
+            "航空宇宙工学科",
+            "精密工学科",
+            "電子情報工学科",
+            "電気電子工学科",
+            "物理工学科",
+            "計数工学科",
+            "マテリアル工学科",
+            "応用化学科",
+            "化学システム工学科",
+            "化学生命工学科",
+            "システム創成学科"
+          ]
+        },
+        {
+          "name": "文学部",
+          "url": "https://www.l.u-tokyo.ac.jp/",
+          "departments": [
+            "人文学科"
+          ]
+        },
+        {
+          "name": "理学部",
+          "url": "https://www.s.u-tokyo.ac.jp/ja/",
+          "departments": [
+            "数学科",
+            "情報科学科",
+            "物理学科",
+            "天文学科",
+            "地球惑星物理学科",
+            "地球惑星環境学科",
+            "化学科",
+            "生物化学科",
+            "生物学科",
+            "生物情報科学科"
+          ]
+        },
+        {
+          "name": "農学部",
+          "url": "https://www.a.u-tokyo.ac.jp/",
+          "departments": [
+            "応用生命科学課程",
+            "環境資源科学課程",
+            "獣医学課程"
+          ]
+        },
+        {
+          "name": "経済学部",
+          "url": "https://www.e.u-tokyo.ac.jp/",
+          "departments": [
+            "経済学科",
+            "経営学科",
+            "金融学科"
+          ]
+        },
+        {
+          "name": "教養学部",
+          "url": "https://www.c.u-tokyo.ac.jp/",
+          "departments": [
+            "教養学科",
+            "学際科学科",
+            "統合自然科学科"
+          ]
+        },
+        {
+          "name": "教育学部",
+          "url": "https://www.p.u-tokyo.ac.jp/",
+          "departments": [
+            "総合教育科学科"
+          ]
+        },
+        {
+          "name": "薬学部",
+          "url": "https://www.f.u-tokyo.ac.jp/",
+          "departments": [
+            "薬科学科",
+            "薬学科"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hitotsubashi",
+      "name": "一橋大学",
+      "type": "national",
+      "homepage": "https://www.hit-u.ac.jp/",
+      "faculty_list_source": "https://www.hit-u.ac.jp/",
+      "retrieved": "2026-12-20",
+      "note": null,
+      "faculties": [
+        {
+          "name": "商学部",
+          "url": "https://www.cm.hit-u.ac.jp/",
+          "departments": null
+        },
+        {
+          "name": "経済学部",
+          "url": "https://www.econ.hit-u.ac.jp/",
+          "departments": null
+        },
+        {
+          "name": "法学部",
+          "url": "https://www.law.hit-u.ac.jp/",
+          "departments": null
+        },
+        {
+          "name": "社会学部",
+          "url": "https://www.soc.hit-u.ac.jp/",
+          "departments": null
+        },
+        {
+          "name": "ソーシャル・データサイエンス学部",
+          "url": "https://www.sds.hit-u.ac.jp/",
+          "departments": null
+        }
+      ]
+    },
+    {
+      "id": "isct",
+      "name": "東京科学大学",
+      "type": "national",
+      "homepage": "https://www.isct.ac.jp/",
+      "faculty_list_source": "https://www.isct.ac.jp/ja/011/education/relationship",
+      "retrieved": "2026-12-20",
+      "note": "旧東京工業大学と旧東京医科歯科大学が2024年10月に統合。理工学系は学院単位で入学し、2年次から系に所属。",
+      "faculties": [
+        {
+          "name": "理学院",
+          "url": null,
+          "departments": [
+            "数学系",
+            "物理学系",
+            "化学系",
+            "地球惑星科学系"
+          ]
+        },
+        {
+          "name": "工学院",
+          "url": null,
+          "departments": [
+            "機械系",
+            "システム制御系",
+            "電気電子系",
+            "情報通信系",
+            "経営工学系"
+          ]
+        },
+        {
+          "name": "物質理工学院",
+          "url": null,
+          "departments": [
+            "材料系",
+            "応用化学系"
+          ]
+        },
+        {
+          "name": "情報理工学院",
+          "url": null,
+          "departments": [
+            "数理・計算科学系",
+            "情報工学系"
+          ]
+        },
+        {
+          "name": "生命理工学院",
+          "url": null,
+          "departments": [
+            "生命理工学系"
+          ]
+        },
+        {
+          "name": "環境・社会理工学院",
+          "url": null,
+          "departments": [
+            "建築学系",
+            "土木・環境工学系",
+            "融合理工学系"
+          ]
+        },
+        {
+          "name": "医学部",
+          "url": null,
+          "departments": [
+            "医学科",
+            "保健衛生学科"
+          ]
+        },
+        {
+          "name": "歯学部",
+          "url": null,
+          "departments": [
+            "歯学科",
+            "口腔保健学科"
+          ]
+        }
+      ]
+    }
+  ],
+  "_meta": {
+    "description": "対象15校と学部・学科一覧。departments が null の学部は学科一覧を未取得。",
+    "retrieved": "2026-12-20"
+  }
+}

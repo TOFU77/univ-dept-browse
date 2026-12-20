@@ -1,0 +1,26 @@
+{
+  "_meta": {
+    "description": "学問ツリー。大分類・中分類は文部科学省「学校基本調査」の学科系統分類（大学）に準拠。streets は本アプリ独自の層（街の通り）。",
+    "source_url": "https://www.mext.go.jp/content/20260324-mxt_chousa01-000048154_15.pdf",
+    "retrieved": "2026-12-20",
+    "status": "大分類・中分類は原本PDFの表と突き合わせ未了（要確認）"
+  },
+  "major": [
+    {"id": "humanities", "name": "人文科学", "middle": ["文学", "史学", "哲学", "その他"]},
+    {"id": "social", "name": "社会科学", "middle": ["法学・政治学", "商学・経済学", "社会学", "その他"]},
+    {"id": "science", "name": "理学", "middle": ["数学", "物理学", "化学", "生物", "地学", "その他"]},
+    {"id": "engineering", "name": "工学", "middle": ["機械工学", "電気通信工学", "土木建築工学", "応用化学", "応用理学", "原子力工学", "鉱山学", "金属工学", "繊維工学", "船舶工学", "航空工学", "経営工学", "工芸学", "その他"]},
+    {"id": "agriculture", "name": "農学", "middle": ["農学", "農芸化学", "農業工学", "農業経済学", "林学", "林産学", "獣医学畜産学", "水産学", "その他"]},
+    {"id": "health", "name": "保健", "middle": ["医学", "歯学", "薬学", "看護学", "その他"]},
+    {"id": "mercantile_marine", "name": "商船", "middle": ["商船"]},
+    {"id": "home_economics", "name": "家政", "middle": ["家政学", "食物学", "被服学", "住居学", "児童学", "その他"]},
+    {"id": "education", "name": "教育", "middle": ["教育学", "小学校課程", "中学校課程", "高等学校課程", "特別支援教育課程", "その他"]},
+    {"id": "arts", "name": "芸術", "middle": ["美術", "デザイン", "音楽", "その他"]},
+    {"id": "other", "name": "その他", "middle": ["教養学", "総合科学", "教養課程", "国際関係学", "人間関係科学", "その他"]}
+  ],
+  "streets": [
+    {"id": "economics", "name": "経済学通り", "major": "social", "middle": "商学・経済学", "note": "経済学科・経済政策・金融・国際経済など", "adjacent": ["business", "polisci-econ", "data-science"]},
+    {"id": "business", "name": "経営・商学横丁", "major": "social", "middle": "商学・経済学", "note": "経営学科・商学科・会計・マーケティングなど", "adjacent": ["economics", "management-eng"]},
+    {"id": "polisci-econ", "name": "政治経済小路", "major": "social", "middle": "法学・政治学", "note": "政治学と経済学を一つの学部で学ぶ構成（政治経済学部など）", "adjacent": ["economics"]}
+  ]
+}
