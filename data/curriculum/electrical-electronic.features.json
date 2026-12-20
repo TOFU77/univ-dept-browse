@@ -87,6 +87,16 @@
      "concept": "semiconductor",
      "label": "半導体・電子デバイス・電気物性",
      "departments_with_it": 3
+    },
+    {
+     "concept": "math-basics",
+     "label": "工学のための数学（微積・線形）",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "physics-chem-basics",
+     "label": "物理・化学の基礎と実験",
+     "departments_with_it": 5
     }
    ]
   },
@@ -141,7 +151,13 @@
    ],
    "weak_features": [],
    "standard_type": false,
-   "shared_with_some": []
+   "shared_with_some": [
+    {
+     "concept": "math-basics",
+     "label": "工学のための数学（微積・線形）",
+     "departments_with_it": 5
+    }
+   ]
   },
   {
    "university": "keio",
@@ -172,7 +188,18 @@
    ],
    "weak_features": [],
    "standard_type": false,
-   "shared_with_some": []
+   "shared_with_some": [
+    {
+     "concept": "colloquium",
+     "label": "輪講・セミナー",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "physics-chem-basics",
+     "label": "物理・化学の基礎と実験",
+     "departments_with_it": 5
+    }
+   ]
   },
   {
    "university": "tus",
@@ -221,6 +248,21 @@
      "concept": "semiconductor",
      "label": "半導体・電子デバイス・電気物性",
      "departments_with_it": 3
+    },
+    {
+     "concept": "colloquium",
+     "label": "輪講・セミナー",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "math-basics",
+     "label": "工学のための数学（微積・線形）",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "physics-chem-basics",
+     "label": "物理・化学の基礎と実験",
+     "departments_with_it": 5
     }
    ]
   },
@@ -272,7 +314,23 @@
    ],
    "weak_features": [],
    "standard_type": false,
-   "shared_with_some": []
+   "shared_with_some": [
+    {
+     "concept": "colloquium",
+     "label": "輪講・セミナー",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "math-basics",
+     "label": "工学のための数学（微積・線形）",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "physics-chem-basics",
+     "label": "物理・化学の基礎と実験",
+     "departments_with_it": 5
+    }
+   ]
   },
   {
    "university": "meiji",
@@ -302,15 +360,16 @@
      "concept": "bio-life",
      "label": "生命科学（電気と生命の融合）",
      "departments_with_it": 2
-    },
-    {
-     "concept": "signal-math",
-     "label": "信号とシステムの数学（フーリエ・ラプラス・確率）",
-     "departments_with_it": 2
     }
    ],
    "standard_type": true,
-   "shared_with_some": []
+   "shared_with_some": [
+    {
+     "concept": "colloquium",
+     "label": "輪講・セミナー",
+     "departments_with_it": 5
+    }
+   ]
   },
   {
    "university": "aoyama",
@@ -365,6 +424,21 @@
      "concept": "semiconductor",
      "label": "半導体・電子デバイス・電気物性",
      "departments_with_it": 3
+    },
+    {
+     "concept": "colloquium",
+     "label": "輪講・セミナー",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "math-basics",
+     "label": "工学のための数学（微積・線形）",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "physics-chem-basics",
+     "label": "物理・化学の基礎と実験",
+     "departments_with_it": 5
     }
    ]
   },
@@ -383,12 +457,34 @@
    "university": "utokyo",
    "faculty": "工学部",
    "department": "電気電子工学科",
-   "year": null,
-   "required": [],
-   "tags": [],
+   "year": 2026,
+   "required": [
+    "電気回路理論第一、電気電子数学演習",
+    "電磁気学I・II、ソフトウエアI",
+    "電気電子情報実験・演習第一・第二",
+    "卒業論文"
+   ],
+   "tags": [
+    "circuits",
+    "em",
+    "signal-math",
+    "programming",
+    "ee-lab",
+    "seminar-thesis"
+   ],
    "reference": [],
-   "note": "東大工学部の学科別必修は工学部便覧（UTokyo Accountのログインが必要）にあり、公開資料で確認できなかった。",
-   "source_url": null
+   "note": "工学部便覧2026の「工学部専門科目 配当表」（全学サイトで公開）の◎（必修）から読んだ。○（限定選択）は含めない。",
+   "source_url": "https://www.u-tokyo.ac.jp/content/400283135.pdf",
+   "features": [
+    {
+     "concept": "signal-math",
+     "label": "信号とシステムの数学（フーリエ・ラプラス・確率）",
+     "departments_with_it": 2
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": []
   },
   {
    "university": "isct",
@@ -423,11 +519,6 @@
      "departments_with_it": 1
     },
     {
-     "concept": "signal-math",
-     "label": "信号とシステムの数学（フーリエ・ラプラス・確率）",
-     "departments_with_it": 1
-    },
-    {
      "concept": "wave-eng",
      "label": "波動工学",
      "departments_with_it": 1
@@ -441,6 +532,11 @@
      "concept": "ethics",
      "label": "技術者倫理",
      "departments_with_it": 2
+    },
+    {
+     "concept": "signal-math",
+     "label": "信号とシステムの数学（フーリエ・ラプラス・確率）",
+     "departments_with_it": 2
     }
    ],
    "weak_features": [],
@@ -449,24 +545,24 @@
   }
  ],
  "_analysis": {
-  "departments_with_data": 8,
+  "departments_with_data": 9,
   "base_threshold": 0.6,
   "rare_threshold": 2,
   "base": [
    {
     "concept": "circuits",
     "label": "電気回路",
-    "departments_with_it": 7
+    "departments_with_it": 8
    },
    {
     "concept": "ee-lab",
     "label": "電気電子の実験を学期ごとに積み上げる",
-    "departments_with_it": 7
+    "departments_with_it": 8
    },
    {
     "concept": "seminar-thesis",
     "label": "卒業研究が必修",
-    "departments_with_it": 7
+    "departments_with_it": 8
    },
    {
     "concept": "electronic-circuits",
@@ -474,41 +570,26 @@
     "departments_with_it": 6
    },
    {
-    "concept": "colloquium",
-    "label": "輪講・セミナー",
-    "departments_with_it": 5
-   },
-   {
     "concept": "em",
     "label": "電磁気学",
-    "departments_with_it": 5
-   },
-   {
-    "concept": "math-basics",
-    "label": "工学のための数学（微積・線形）",
-    "departments_with_it": 5
-   },
-   {
-    "concept": "physics-chem-basics",
-    "label": "物理・化学の基礎と実験",
-    "departments_with_it": 5
+    "departments_with_it": 6
    },
    {
     "concept": "programming",
     "label": "計算機・プログラミング",
-    "departments_with_it": 5
+    "departments_with_it": 6
    }
   ],
   "concept_counts": {
-   "circuits": 7,
-   "ee-lab": 7,
-   "seminar-thesis": 7,
+   "circuits": 8,
+   "ee-lab": 8,
+   "seminar-thesis": 8,
    "electronic-circuits": 6,
+   "em": 6,
+   "programming": 6,
    "colloquium": 5,
-   "em": 5,
    "math-basics": 5,
    "physics-chem-basics": 5,
-   "programming": 5,
    "semiconductor": 3,
    "control": 2,
    "ethics": 2,
@@ -516,6 +597,7 @@
    "logic-computer": 2,
    "measurement": 2,
    "quantum": 2,
+   "signal-math": 2,
    "bio-life": 1,
    "design-thinking": 1,
    "info-comm": 1,
@@ -523,7 +605,6 @@
    "optics": 1,
    "project": 1,
    "research-project": 1,
-   "signal-math": 1,
    "wave-eng": 1
   }
  }

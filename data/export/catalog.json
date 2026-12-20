@@ -15,19 +15,20 @@
    "department": "農学科",
    "year": 2027,
    "status": "weak_only",
-   "group_base": [],
+   "group_base": [
+    "seminar-thesis"
+   ],
    "features": [],
    "weak_features": [
+    "crop-horticulture",
+    "plant-protection",
     "agri-engineering",
     "animal-science",
-    "crop-horticulture",
-    "landscape-ecology",
-    "plant-protection"
+    "landscape-ecology"
    ],
    "standard_type": null,
    "shared_with_some": [
-    "agri-lab",
-    "seminar-thesis"
+    "agri-lab"
    ],
    "required": [
     "学科主要科目（1年）: 栽培学入門、アニマルサイエンス入門、ランドスケープ入門、生産環境学入門、数学・化学・地学・物理学概論",
@@ -44,11 +45,11 @@
    "source_url": "https://www.meiji.ac.jp/koho/guidebook/undergraduate/2027_06_agri.pdf",
    "faculty_page": "https://www.meiji.ac.jp/agri/index.html",
    "researcher_search": [
+    "作物 https://kaken.nii.ac.jp/ja/search/?qe=%E6%98%8E%E6%B2%BB%E5%A4%A7%E5%AD%A6&kw=%E4%BD%9C%E7%89%A9",
+    "植物病理 https://kaken.nii.ac.jp/ja/search/?qe=%E6%98%8E%E6%B2%BB%E5%A4%A7%E5%AD%A6&kw=%E6%A4%8D%E7%89%A9%E7%97%85%E7%90%86",
     "農地工学 https://kaken.nii.ac.jp/ja/search/?qe=%E6%98%8E%E6%B2%BB%E5%A4%A7%E5%AD%A6&kw=%E8%BE%B2%E5%9C%B0%E5%B7%A5%E5%AD%A6",
     "動物 https://kaken.nii.ac.jp/ja/search/?qe=%E6%98%8E%E6%B2%BB%E5%A4%A7%E5%AD%A6&kw=%E5%8B%95%E7%89%A9",
-    "作物 https://kaken.nii.ac.jp/ja/search/?qe=%E6%98%8E%E6%B2%BB%E5%A4%A7%E5%AD%A6&kw=%E4%BD%9C%E7%89%A9",
-    "ランドスケープ https://kaken.nii.ac.jp/ja/search/?qe=%E6%98%8E%E6%B2%BB%E5%A4%A7%E5%AD%A6&kw=%E3%83%A9%E3%83%B3%E3%83%89%E3%82%B9%E3%82%B1%E3%83%BC%E3%83%97",
-    "植物病理 https://kaken.nii.ac.jp/ja/search/?qe=%E6%98%8E%E6%B2%BB%E5%A4%A7%E5%AD%A6&kw=%E6%A4%8D%E7%89%A9%E7%97%85%E7%90%86"
+    "ランドスケープ https://kaken.nii.ac.jp/ja/search/?qe=%E6%98%8E%E6%B2%BB%E5%A4%A7%E5%AD%A6&kw=%E3%83%A9%E3%83%B3%E3%83%89%E3%82%B9%E3%82%B1%E3%83%BC%E3%83%97"
    ],
    "basic": {
     "type": "私立",
@@ -316,13 +317,12 @@
    "status": "weak_only",
    "group_base": [],
    "features": [],
-   "weak_features": [
-    "agri-lab"
-   ],
+   "weak_features": [],
    "standard_type": null,
    "shared_with_some": [
     "life-molecular",
-    "microbiology"
+    "microbiology",
+    "agri-lab"
    ],
    "required": [
     "学科主要科目: 生命科学入門、動物生命科学、植物生命科学、分子生物学入門、遺伝学、細胞生物学、基礎生化学、微生物学Ⅰ、生命科学実験Ⅰ〜Ⅲ、キャリア教育"
@@ -335,9 +335,7 @@
    "note": "ガイドブックに必修の印がなく、学科主要科目の分野を弱いタグにした。",
    "source_url": "https://www.meiji.ac.jp/koho/guidebook/undergraduate/2027_06_agri.pdf",
    "faculty_page": "https://www.meiji.ac.jp/agri/index.html",
-   "researcher_search": [
-    "農学の実験を積み上げる https://kaken.nii.ac.jp/ja/search/?qe=%E6%98%8E%E6%B2%BB%E5%A4%A7%E5%AD%A6&kw=%E8%BE%B2%E5%AD%A6%E3%81%AE%E5%AE%9F%E9%A8%93%E3%82%92%E7%A9%8D%E3%81%BF%E4%B8%8A%E3%81%92%E3%82%8B"
-   ],
+   "researcher_search": [],
    "basic": {
     "type": "私立",
     "major": "農学",
@@ -469,11 +467,12 @@
    "department": "食糧環境政策学科",
    "year": 2027,
    "status": "required",
-   "group_base": [],
+   "group_base": [
+    "seminar-thesis",
+    "fieldwork"
+   ],
    "features": [
-    "farm-stay",
-    "fieldwork",
-    "seminar-thesis"
+    "farm-stay"
    ],
    "weak_features": [
     "food-policy"
@@ -886,14 +885,27 @@
    "university_name": "東京大学",
    "faculty": "農学部",
    "department": "応用生命科学課程",
-   "year": null,
-   "status": "no_data",
-   "group_base": [],
-   "features": [],
+   "year": 2026,
+   "status": "required",
+   "group_base": [
+    "seminar-thesis",
+    "fieldwork"
+   ],
+   "features": [
+    "life-molecular",
+    "agri-lab"
+   ],
    "weak_features": [],
-   "standard_type": null,
+   "standard_type": false,
    "shared_with_some": [],
-   "required": [],
+   "required": [
+    "全専修: 農学リテラシー、専修の実験・実習、卒業論文",
+    "生命化学・工学専修: 基礎有機化学、基礎分析化学、基礎微生物学、分子生物学、基礎生物化学、農芸化学概論、応用生物化学実験など",
+    "農業生物学専修: 栽培植物学、植物病理学、耕地生態学、フィールド農学基礎・応用・集中実習",
+    "水圏生物科学専修: 水生動物学、水圏環境科学、水産資源学、漁業学実習",
+    "動物生命システム科学専修: 応用遺伝学、応用免疫学、動物生命・牧場実習",
+    "生物素材化学専修: 木材化学、高分子材料学、セルロース科学、バイオマス科学実習"
+   ],
    "research_focus": [
     "農芸化学およびその関連分野"
    ],
@@ -904,10 +916,13 @@
     "社会経済農学、農業工学およびその関連分野（3位）",
     "獣医学、畜産学およびその関連分野（1位）"
    ],
-   "note": "東大農学部の課程別必修は公開資料で確認できなかった（学部便覧はログイン制）。",
-   "source_url": null,
+   "note": "農学部便覧2026（全学サイトの一部掲載版）の専修ごとの授業科目表の◎（必修）から読んだ。課程の中で専修ごとに必修が違うので、どの専修にも共通する型を中心にタグにした。",
+   "source_url": "https://www.u-tokyo.ac.jp/content/400283145.pdf",
    "faculty_page": "https://www.a.u-tokyo.ac.jp/",
-   "researcher_search": [],
+   "researcher_search": [
+    "分子生物学 https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E5%88%86%E5%AD%90%E7%94%9F%E7%89%A9%E5%AD%A6",
+    "農学の実験を積み上げる https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E8%BE%B2%E5%AD%A6%E3%81%AE%E5%AE%9F%E9%A8%93%E3%82%92%E7%A9%8D%E3%81%BF%E4%B8%8A%E3%81%92%E3%82%8B"
+   ],
    "basic": {
     "type": "国立",
     "major": "農学",
@@ -1015,14 +1030,30 @@
    "university_name": "東京大学",
    "faculty": "農学部",
    "department": "環境資源科学課程",
-   "year": null,
-   "status": "no_data",
-   "group_base": [],
-   "features": [],
+   "year": 2026,
+   "status": "required",
+   "group_base": [
+    "seminar-thesis",
+    "fieldwork"
+   ],
+   "features": [
+    "agri-engineering",
+    "food-policy",
+    "landscape-ecology",
+    "agri-lab"
+   ],
    "weak_features": [],
-   "standard_type": null,
+   "standard_type": false,
    "shared_with_some": [],
-   "required": [],
+   "required": [
+    "全専修: 農学リテラシー、卒業論文",
+    "緑地環境学専修: ランドスケープエコロジー、保全生態学、緑地計画学、緑地デザイン実習",
+    "木質構造科学専修: 構造力学、木質構造学、建築設計製図Ⅰ、木質構造科学実験",
+    "生物・環境工学専修: 流れ学、材料力学、応用解析および演習、生物・環境工学実験",
+    "農業・資源経済学専修: 農業資源経済学汎論、農村調査概論、農業・資源経済学演習、農作業実習",
+    "フィールド科学専修: 生物多様性科学、森圏管理学、沿岸生態学実習",
+    "国際開発農学専修: 国際農業生態学、農場・森林・臨海・牧場実習"
+   ],
    "research_focus": [
     "農芸化学およびその関連分野"
    ],
@@ -1033,10 +1064,15 @@
     "社会経済農学、農業工学およびその関連分野（3位）",
     "獣医学、畜産学およびその関連分野（1位）"
    ],
-   "note": "東大農学部の課程別必修は公開資料で確認できなかった（学部便覧はログイン制）。",
-   "source_url": null,
+   "note": "農学部便覧2026（全学サイトの一部掲載版）の専修ごとの授業科目表の◎（必修）から読んだ。課程の中で専修ごとに必修が違うので、どの専修にも共通する型を中心にタグにした。",
+   "source_url": "https://www.u-tokyo.ac.jp/content/400283145.pdf",
    "faculty_page": "https://www.a.u-tokyo.ac.jp/",
-   "researcher_search": [],
+   "researcher_search": [
+    "農地工学 https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E8%BE%B2%E5%9C%B0%E5%B7%A5%E5%AD%A6",
+    "食料 https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E9%A3%9F%E6%96%99",
+    "ランドスケープ https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E3%83%A9%E3%83%B3%E3%83%89%E3%82%B9%E3%82%B1%E3%83%BC%E3%83%97",
+    "農学の実験を積み上げる https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E8%BE%B2%E5%AD%A6%E3%81%AE%E5%AE%9F%E9%A8%93%E3%82%92%E7%A9%8D%E3%81%BF%E4%B8%8A%E3%81%92%E3%82%8B"
+   ],
    "basic": {
     "type": "国立",
     "major": "農学",
@@ -1144,14 +1180,25 @@
    "university_name": "東京大学",
    "faculty": "農学部",
    "department": "獣医学課程",
-   "year": null,
-   "status": "no_data",
-   "group_base": [],
-   "features": [],
+   "year": 2026,
+   "status": "required",
+   "group_base": [
+    "seminar-thesis"
+   ],
+   "features": [
+    "animal-science",
+    "microbiology",
+    "vet-clinical"
+   ],
    "weak_features": [],
-   "standard_type": null,
+   "standard_type": false,
    "shared_with_some": [],
-   "required": [],
+   "required": [
+    "動物生理学、組織学、発生学、獣医解剖学、薬理学、細菌学、ウイルス学、寄生虫学、病理学",
+    "公衆衛生学総論、獣医衛生学、食品衛生学、人獣共通感染症学、獣医事法規、獣医倫理・動物福祉学",
+    "内科・外科の各論（呼吸器・循環器・消化器など）、産業動物臨床学、馬臨床学",
+    "解剖学実習から小動物内科・外科臨床実習まで約20の実習、獣医学演習Ⅰ・Ⅱ、卒業論文"
+   ],
    "research_focus": [
     "農芸化学およびその関連分野"
    ],
@@ -1162,10 +1209,13 @@
     "社会経済農学、農業工学およびその関連分野（3位）",
     "獣医学、畜産学およびその関連分野（1位）"
    ],
-   "note": "東大農学部の課程別必修は公開資料で確認できなかった（学部便覧はログイン制）。",
-   "source_url": null,
+   "note": "農学部便覧2026（全学サイトの一部掲載版）の専修ごとの授業科目表の◎（必修）から読んだ。課程の中で専修ごとに必修が違うので、どの専修にも共通する型を中心にタグにした。",
+   "source_url": "https://www.u-tokyo.ac.jp/content/400283145.pdf",
    "faculty_page": "https://www.a.u-tokyo.ac.jp/",
-   "researcher_search": [],
+   "researcher_search": [
+    "動物 https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E5%8B%95%E7%89%A9",
+    "微生物学 https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E5%BE%AE%E7%94%9F%E7%89%A9%E5%AD%A6"
+   ],
    "basic": {
     "type": "国立",
     "major": "農学",
@@ -1277,8 +1327,7 @@
    "status": "required",
    "group_base": [
     "seminar-thesis",
-    "chem-lab",
-    "math-physics-basics"
+    "chem-lab"
    ],
    "features": [],
    "weak_features": [],
@@ -1289,9 +1338,10 @@
     "biochem",
     "colloquium",
     "inorganic-chem",
-    "organic-chem",
     "physical-chem",
-    "intro-overview"
+    "intro-overview",
+    "organic-chem",
+    "math-physics-basics"
    ],
    "required": [
     "応用化学入門、応用化学総論、化学数学A・B、応用化学基礎演習A〜D",
@@ -1411,8 +1461,8 @@
     "analytical-chem",
     "biochem",
     "inorganic-chem",
-    "organic-chem",
-    "physical-chem"
+    "physical-chem",
+    "organic-chem"
    ],
    "required": [
     "2年次の学科必修: 物理化学基礎1〜3、分析化学基礎、無機化学基礎、有機化学基礎、高分子化学基礎、生体物質化学基礎",
@@ -1457,13 +1507,13 @@
      "source_url": "https://search.keinet.ne.jp/2210/general/border_rate"
     },
     "students": {
-     "total": 4027.0,
-     "male": null,
-     "female": null,
+     "total": 4036,
+     "male": 3085,
+     "female": 951,
+     "year": 2026,
+     "source_url": "https://www.keio.ac.jp/fixed-files/2026-university.pdf",
      "level": "faculty",
-     "label": "理工学部",
-     "year": 2025,
-     "source_url": "https://search.keinet.ne.jp/2210/outline/department"
+     "label": "理工学部（大学公式）"
     },
     "progress": {
      "graduates": 876.0,
@@ -1551,8 +1601,7 @@
    "status": "required",
    "group_base": [
     "seminar-thesis",
-    "chem-lab",
-    "math-physics-basics"
+    "chem-lab"
    ],
    "features": [
     "bio-basics"
@@ -1561,7 +1610,8 @@
    "standard_type": false,
    "shared_with_some": [
     "colloquium",
-    "intro-overview"
+    "intro-overview",
+    "math-physics-basics"
    ],
    "required": [
     "理工共通Ⅰ群（必修）: 理工学概説、数学AⅠ・BⅠ、基礎物理学、基礎化学、基礎生物学、基礎情報学、数学演習Ⅰ、理工基礎実験・演習",
@@ -1693,8 +1743,7 @@
    "year": 2026,
    "status": "required",
    "group_base": [
-    "chem-lab",
-    "math-physics-basics"
+    "chem-lab"
    ],
    "features": [],
    "weak_features": [],
@@ -1703,9 +1752,10 @@
     "analytical-chem",
     "biochem",
     "inorganic-chem",
-    "organic-chem",
     "physical-chem",
-    "intro-overview"
+    "intro-overview",
+    "organic-chem",
+    "math-physics-basics"
    ],
    "required": [
     "物理化学1A・1B及び演習・2A・2B・3A・3B、無機化学1A・1B・2A・2B、理論無機化学、分析化学1・2、有機化学1A・1B・2〜4、生化学1",
@@ -1793,8 +1843,7 @@
    "status": "required",
    "group_base": [
     "seminar-thesis",
-    "chem-lab",
-    "math-physics-basics"
+    "chem-lab"
    ],
    "features": [],
    "weak_features": [],
@@ -1803,9 +1852,10 @@
     "chem-eng",
     "analytical-chem",
     "inorganic-chem",
-    "organic-chem",
     "physical-chem",
-    "intro-overview"
+    "intro-overview",
+    "organic-chem",
+    "math-physics-basics"
    ],
    "required": [
     "微分積分1・2、線形代数1・2、化学数学、物理学1・2、物理学実験1・2、化学1・2",
@@ -1885,13 +1935,16 @@
    "status": "required",
    "group_base": [
     "seminar-thesis",
-    "chem-lab",
-    "math-physics-basics"
+    "chem-lab"
    ],
    "features": [],
-   "weak_features": [],
+   "weak_features": [
+    "quantum-materials"
+   ],
    "standard_type": true,
-   "shared_with_some": [],
+   "shared_with_some": [
+    "math-physics-basics"
+   ],
    "required": [
     "化学1A・1B・2A・2B及び演習、線形代数学1・2、微分積分学1・2、物理学A1・A2・B1・B2",
     "化学実験、分析化学実験、無機化学実験、有機化学実験、物理化学実験",
@@ -1905,7 +1958,9 @@
    "note": "創域理工学部。科目系統図（画像）から読み取り。講義の中核は選択必修。",
    "source_url": "https://www.tus.ac.jp/academics/subject_system/files/riko_app_che_fac_system_2026.pdf",
    "faculty_page": "https://www.tus.ac.jp/academics/faculty/sciencetechnology/",
-   "researcher_search": [],
+   "researcher_search": [
+    "量子力学 https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%90%86%E7%A7%91%E5%A4%A7%E5%AD%A6&kw=%E9%87%8F%E5%AD%90%E5%8A%9B%E5%AD%A6"
+   ],
    "basic": {
     "type": "私立",
     "major": "工学",
@@ -1974,20 +2029,21 @@
    "year": 2026,
    "status": "required",
    "group_base": [
-    "seminar-thesis",
-    "math-physics-basics"
+    "seminar-thesis"
    ],
    "features": [
     "design-thinking",
     "mechanics-basics"
    ],
    "weak_features": [
-    "materials-sci"
+    "materials-sci",
+    "quantum-materials"
    ],
    "standard_type": false,
    "shared_with_some": [
     "materials-lab",
-    "colloquium"
+    "colloquium",
+    "math-physics-basics"
    ],
    "required": [
     "微分積分学1・2、線形代数学1・2、力学1・2、化学1・2、情報基礎、デザイン思考入門",
@@ -2005,7 +2061,8 @@
    "researcher_search": [
     "デザイン思考 https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%90%86%E7%A7%91%E5%A4%A7%E5%AD%A6&kw=%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3%E6%80%9D%E8%80%83",
     "力学 https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%90%86%E7%A7%91%E5%A4%A7%E5%AD%A6&kw=%E5%8A%9B%E5%AD%A6",
-    "材料科学 https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%90%86%E7%A7%91%E5%A4%A7%E5%AD%A6&kw=%E6%9D%90%E6%96%99%E7%A7%91%E5%AD%A6"
+    "材料科学 https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%90%86%E7%A7%91%E5%A4%A7%E5%AD%A6&kw=%E6%9D%90%E6%96%99%E7%A7%91%E5%AD%A6",
+    "量子力学 https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%90%86%E7%A7%91%E5%A4%A7%E5%AD%A6&kw=%E9%87%8F%E5%AD%90%E5%8A%9B%E5%AD%A6"
    ],
    "basic": {
     "type": "私立",
@@ -2070,8 +2127,7 @@
    "year": 2026,
    "status": "required",
    "group_base": [
-    "seminar-thesis",
-    "math-physics-basics"
+    "seminar-thesis"
    ],
    "features": [
     "bio-basics",
@@ -2085,7 +2141,8 @@
    "shared_with_some": [
     "materials-lab",
     "biochem",
-    "intro-overview"
+    "intro-overview",
+    "math-physics-basics"
    ],
    "required": [
     "微分積分学1・2、線形代数学1・2、応用数学、質点力学・剛体力学、電磁気学、物質化学、有機・無機化学、基礎生物学、生化学、プログラミング1・2",
@@ -2172,11 +2229,13 @@
     "chem-lab"
    ],
    "features": [],
-   "weak_features": [],
+   "weak_features": [
+    "polymer"
+   ],
    "standard_type": true,
    "shared_with_some": [
-    "chem-info",
     "colloquium",
+    "chem-info",
     "intro-overview"
    ],
    "required": [
@@ -2188,7 +2247,9 @@
    "note": "ガイドブックの科目アイコンを読み取り。化学情報実験が特徴。",
    "source_url": "https://www.meiji.ac.jp/koho/guidebook/undergraduate/2027_05_sst.pdf",
    "faculty_page": "https://www.meiji.ac.jp/sst/index.html",
-   "researcher_search": [],
+   "researcher_search": [
+    "高分子化学 https://kaken.nii.ac.jp/ja/search/?qe=%E6%98%8E%E6%B2%BB%E5%A4%A7%E5%AD%A6&kw=%E9%AB%98%E5%88%86%E5%AD%90%E5%8C%96%E5%AD%A6"
+   ],
    "basic": {
     "type": "私立",
     "major": "工学",
@@ -2315,18 +2376,18 @@
    "status": "required",
    "group_base": [
     "seminar-thesis",
-    "chem-lab",
-    "math-physics-basics"
+    "chem-lab"
    ],
    "features": [],
    "weak_features": [],
    "standard_type": true,
    "shared_with_some": [
     "chem-eng",
-    "chem-info",
     "inorganic-chem",
+    "chem-info",
+    "physical-chem",
     "organic-chem",
-    "physical-chem"
+    "math-physics-basics"
    ],
    "required": [
     "基礎（20単位必修）: 微分・積分1・2、物理1・2、物理実験、基礎物理化学、物理化学1",
@@ -2472,12 +2533,12 @@
    "group_base": [],
    "features": [],
    "weak_features": [
-    "green-env"
+    "green-env",
+    "polymer"
    ],
    "standard_type": null,
    "shared_with_some": [
-    "analytical-chem",
-    "polymer"
+    "analytical-chem"
    ],
    "required": [
     "学科の関連科目: グリーンケミストリ、環境安全化学、分析化学、機器分析学、物質構造化学、高分子化学、物質機能化学ほか"
@@ -2488,7 +2549,8 @@
    "source_url": "https://www.hosei.ac.jp/application/files/4215/7353/5609/curriculum_map_seimei.pdf",
    "faculty_page": "https://www.hosei.ac.jp/seimei",
    "researcher_search": [
-    "環境化学 https://kaken.nii.ac.jp/ja/search/?qe=%E6%B3%95%E6%94%BF%E5%A4%A7%E5%AD%A6&kw=%E7%92%B0%E5%A2%83%E5%8C%96%E5%AD%A6"
+    "環境化学 https://kaken.nii.ac.jp/ja/search/?qe=%E6%B3%95%E6%94%BF%E5%A4%A7%E5%AD%A6&kw=%E7%92%B0%E5%A2%83%E5%8C%96%E5%AD%A6",
+    "高分子化学 https://kaken.nii.ac.jp/ja/search/?qe=%E6%B3%95%E6%94%BF%E5%A4%A7%E5%AD%A6&kw=%E9%AB%98%E5%88%86%E5%AD%90%E5%8C%96%E5%AD%A6"
    ],
    "basic": {
     "type": "私立",
@@ -2545,14 +2607,25 @@
    "university_name": "東京大学",
    "faculty": "工学部",
    "department": "マテリアル工学科",
-   "year": null,
-   "status": "no_data",
-   "group_base": [],
-   "features": [],
+   "year": 2026,
+   "status": "required",
+   "group_base": [
+    "seminar-thesis"
+   ],
+   "features": [
+    "materials-sci"
+   ],
    "weak_features": [],
-   "standard_type": null,
-   "shared_with_some": [],
-   "required": [],
+   "standard_type": false,
+   "shared_with_some": [
+    "materials-lab",
+    "colloquium"
+   ],
+   "required": [
+    "基礎熱力学",
+    "マテリアル工学実験I・II",
+    "マテリアル工学卒業論文輪講、マテリアル工学演習、マテリアル工学卒業論文"
+   ],
    "research_focus": [],
    "national_top10": [
     "材料工学およびその関連分野（8位）",
@@ -2562,10 +2635,12 @@
     "高分子、有機材料およびその関連分野（4位）",
     "無機材料化学、エネルギー関連化学およびその関連分野（9位）"
    ],
-   "note": "東大工学部の学科別必修は工学部便覧（UTokyo Accountのログインが必要）にあり、公開資料で確認できなかった。",
-   "source_url": null,
+   "note": "工学部便覧2026の「工学部専門科目 配当表」（全学サイトで公開）の◎（必修）から読んだ。○（限定選択）は含めない。",
+   "source_url": "https://www.u-tokyo.ac.jp/content/400283135.pdf",
    "faculty_page": "https://www.t.u-tokyo.ac.jp/foe",
-   "researcher_search": [],
+   "researcher_search": [
+    "材料科学 https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E6%9D%90%E6%96%99%E7%A7%91%E5%AD%A6"
+   ],
    "basic": {
     "type": "国立",
     "major": "工学",
@@ -2690,14 +2765,26 @@
    "university_name": "東京大学",
    "faculty": "工学部",
    "department": "応用化学科",
-   "year": null,
-   "status": "no_data",
-   "group_base": [],
+   "year": 2026,
+   "status": "required",
+   "group_base": [
+    "seminar-thesis",
+    "chem-lab"
+   ],
    "features": [],
    "weak_features": [],
-   "standard_type": null,
-   "shared_with_some": [],
-   "required": [],
+   "standard_type": true,
+   "shared_with_some": [
+    "analytical-chem",
+    "chem-info",
+    "physical-chem",
+    "organic-chem"
+   ],
+   "required": [
+    "分析化学・有機化学・物理化学・化学工学の実験及演習",
+    "コンピュテーショナル化学演習",
+    "化学・生命系実験及演習1・2、卒業論文（応用化学）"
+   ],
    "research_focus": [],
    "national_top10": [
     "材料工学およびその関連分野（8位）",
@@ -2707,8 +2794,8 @@
     "高分子、有機材料およびその関連分野（4位）",
     "無機材料化学、エネルギー関連化学およびその関連分野（9位）"
    ],
-   "note": "東大工学部の学科別必修は工学部便覧（UTokyo Accountのログインが必要）にあり、公開資料で確認できなかった。",
-   "source_url": null,
+   "note": "工学部便覧2026の「工学部専門科目 配当表」（全学サイトで公開）の◎（必修）から読んだ。○（限定選択）は含めない。",
+   "source_url": "https://www.u-tokyo.ac.jp/content/400283135.pdf",
    "faculty_page": "https://www.t.u-tokyo.ac.jp/foe",
    "researcher_search": [],
    "basic": {
@@ -2835,14 +2922,24 @@
    "university_name": "東京大学",
    "faculty": "工学部",
    "department": "化学システム工学科",
-   "year": null,
-   "status": "no_data",
-   "group_base": [],
+   "year": 2026,
+   "status": "required",
+   "group_base": [
+    "seminar-thesis",
+    "chem-lab"
+   ],
    "features": [],
    "weak_features": [],
-   "standard_type": null,
-   "shared_with_some": [],
-   "required": [],
+   "standard_type": true,
+   "shared_with_some": [
+    "chem-eng",
+    "chem-info"
+   ],
+   "required": [
+    "分析化学・有機化学・物理化学・化学工学の実験及演習",
+    "コンピュテーショナル化学演習",
+    "化学・生命系実験及演習1・2、卒業論文（化学システム工学）"
+   ],
    "research_focus": [],
    "national_top10": [
     "材料工学およびその関連分野（8位）",
@@ -2852,8 +2949,8 @@
     "高分子、有機材料およびその関連分野（4位）",
     "無機材料化学、エネルギー関連化学およびその関連分野（9位）"
    ],
-   "note": "東大工学部の学科別必修は工学部便覧（UTokyo Accountのログインが必要）にあり、公開資料で確認できなかった。",
-   "source_url": null,
+   "note": "工学部便覧2026の「工学部専門科目 配当表」（全学サイトで公開）の◎（必修）から読んだ。○（限定選択）は含めない。",
+   "source_url": "https://www.u-tokyo.ac.jp/content/400283135.pdf",
    "faculty_page": "https://www.t.u-tokyo.ac.jp/foe",
    "researcher_search": [],
    "basic": {
@@ -2980,14 +3077,27 @@
    "university_name": "東京大学",
    "faculty": "工学部",
    "department": "化学生命工学科",
-   "year": null,
-   "status": "no_data",
-   "group_base": [],
+   "year": 2026,
+   "status": "required",
+   "group_base": [
+    "seminar-thesis",
+    "chem-lab"
+   ],
    "features": [],
    "weak_features": [],
-   "standard_type": null,
-   "shared_with_some": [],
-   "required": [],
+   "standard_type": true,
+   "shared_with_some": [
+    "biochem",
+    "chem-info",
+    "intro-overview",
+    "organic-chem"
+   ],
+   "required": [
+    "有機化学実験及演習、生命工学実験及演習",
+    "コンピュテーショナル化学演習",
+    "化学・生命研究倫理、化学生命工学最前線",
+    "化学・生命系実験及演習1・2、卒業論文（化学生命工学）"
+   ],
    "research_focus": [],
    "national_top10": [
     "材料工学およびその関連分野（8位）",
@@ -2997,8 +3107,8 @@
     "高分子、有機材料およびその関連分野（4位）",
     "無機材料化学、エネルギー関連化学およびその関連分野（9位）"
    ],
-   "note": "東大工学部の学科別必修は工学部便覧（UTokyo Accountのログインが必要）にあり、公開資料で確認できなかった。",
-   "source_url": null,
+   "note": "工学部便覧2026の「工学部専門科目 配当表」（全学サイトで公開）の◎（必修）から読んだ。○（限定選択）は含めない。",
+   "source_url": "https://www.u-tokyo.ac.jp/content/400283135.pdf",
    "faculty_page": "https://www.t.u-tokyo.ac.jp/foe",
    "researcher_search": [],
    "basic": {
@@ -3131,15 +3241,15 @@
     "seminar-thesis"
    ],
    "features": [
-    "materials-sci",
     "quantum-materials",
+    "materials-sci",
     "research-project"
    ],
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": [
-    "chem-info",
-    "materials-lab"
+    "materials-lab",
+    "chem-info"
    ],
    "required": [
     "材料量子力学、材料熱力学、情報処理概論演習",
@@ -3162,8 +3272,8 @@
    "source_url": "https://www.titech.ac.jp/guide/guide_2025/gakubu1/pdf/26-10.pdf",
    "faculty_page": "https://www.titech.ac.jp/about/organization/schools/organization03",
    "researcher_search": [
-    "材料科学 https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%A7%91%E5%AD%A6%E5%A4%A7%E5%AD%A6&kw=%E6%9D%90%E6%96%99%E7%A7%91%E5%AD%A6",
-    "量子力学 https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%A7%91%E5%AD%A6%E5%A4%A7%E5%AD%A6&kw=%E9%87%8F%E5%AD%90%E5%8A%9B%E5%AD%A6"
+    "量子力学 https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%A7%91%E5%AD%A6%E5%A4%A7%E5%AD%A6&kw=%E9%87%8F%E5%AD%90%E5%8A%9B%E5%AD%A6",
+    "材料科学 https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%A7%91%E5%AD%A6%E5%A4%A7%E5%AD%A6&kw=%E6%9D%90%E6%96%99%E7%A7%91%E5%AD%A6"
    ],
    "basic": {
     "type": "国立",
@@ -3318,22 +3428,22 @@
    "year": 2022,
    "status": "required",
    "group_base": [
-    "seminar-thesis",
-    "intro-overview"
+    "seminar-thesis"
    ],
    "features": [
-    "disaster"
+    "disaster",
+    "arch-history",
+    "environment-equip",
+    "materials-construction",
+    "structure"
    ],
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": [
-    "arch-history",
     "arch-planning",
-    "environment-equip",
-    "materials-construction",
-    "structure",
+    "law",
     "design-studio",
-    "law"
+    "intro-overview"
    ],
    "required": [
     "創造理工リテラシー、建築と社会、建築意匠と歴史、建築と建築工学、建築設計原論",
@@ -3352,7 +3462,11 @@
    "source_url": "https://www.waseda.jp/fsci/assets/uploads/2022/02/27_Student-Handbook-2022.pdf",
    "faculty_page": "https://souzou.w.waseda.jp/",
    "researcher_search": [
-    "防災 https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A9%E7%A8%B2%E7%94%B0%E5%A4%A7%E5%AD%A6&kw=%E9%98%B2%E7%81%BD"
+    "防災 https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A9%E7%A8%B2%E7%94%B0%E5%A4%A7%E5%AD%A6&kw=%E9%98%B2%E7%81%BD",
+    "建築史 https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A9%E7%A8%B2%E7%94%B0%E5%A4%A7%E5%AD%A6&kw=%E5%BB%BA%E7%AF%89%E5%8F%B2",
+    "建築環境 https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A9%E7%A8%B2%E7%94%B0%E5%A4%A7%E5%AD%A6&kw=%E5%BB%BA%E7%AF%89%E7%92%B0%E5%A2%83",
+    "建築材料 https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A9%E7%A8%B2%E7%94%B0%E5%A4%A7%E5%AD%A6&kw=%E5%BB%BA%E7%AF%89%E6%9D%90%E6%96%99",
+    "構造力学 https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A9%E7%A8%B2%E7%94%B0%E5%A4%A7%E5%AD%A6&kw=%E6%A7%8B%E9%80%A0%E5%8A%9B%E5%AD%A6"
    ],
    "basic": {
     "type": "私立",
@@ -3448,21 +3562,21 @@
    "year": 2022,
    "status": "required",
    "group_base": [
-    "seminar-thesis",
-    "intro-overview"
+    "seminar-thesis"
    ],
    "features": [
     "concrete",
-    "soil"
+    "soil",
+    "civil-planning",
+    "hydraulics",
+    "structural-mech"
    ],
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": [
-    "civil-planning",
-    "hydraulics",
-    "structural-mech",
     "water-env",
-    "civil-lab"
+    "civil-lab",
+    "intro-overview"
    ],
    "required": [
     "創造理工リテラシー、空間デザイン、構造デザイン、計画基礎手法、計画システム",
@@ -3481,7 +3595,10 @@
    "faculty_page": "https://souzou.w.waseda.jp/",
    "researcher_search": [
     "コンクリート工学 https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A9%E7%A8%B2%E7%94%B0%E5%A4%A7%E5%AD%A6&kw=%E3%82%B3%E3%83%B3%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%88%E5%B7%A5%E5%AD%A6",
-    "土質 https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A9%E7%A8%B2%E7%94%B0%E5%A4%A7%E5%AD%A6&kw=%E5%9C%9F%E8%B3%AA"
+    "土質 https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A9%E7%A8%B2%E7%94%B0%E5%A4%A7%E5%AD%A6&kw=%E5%9C%9F%E8%B3%AA",
+    "土木計画 https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A9%E7%A8%B2%E7%94%B0%E5%A4%A7%E5%AD%A6&kw=%E5%9C%9F%E6%9C%A8%E8%A8%88%E7%94%BB",
+    "水理学 https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A9%E7%A8%B2%E7%94%B0%E5%A4%A7%E5%AD%A6&kw=%E6%B0%B4%E7%90%86%E5%AD%A6",
+    "構造力学 https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A9%E7%A8%B2%E7%94%B0%E5%A4%A7%E5%AD%A6&kw=%E6%A7%8B%E9%80%A0%E5%8A%9B%E5%AD%A6"
    ],
    "basic": {
     "type": "私立",
@@ -3575,18 +3692,18 @@
    "year": 2022,
    "status": "required",
    "group_base": [
-    "seminar-thesis",
-    "intro-overview"
+    "seminar-thesis"
    ],
    "features": [
-    "earth-resources"
+    "earth-resources",
+    "math-physics-basics"
    ],
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": [
-    "math-physics-basics",
     "water-env",
-    "civil-lab"
+    "civil-lab",
+    "intro-overview"
    ],
    "required": [
     "創造理工リテラシー、環境資源工学の展望、環境資源と社会、環境資源経済論",
@@ -3699,25 +3816,22 @@
    "year": 2026,
    "status": "required",
    "group_base": [
-    "seminar-thesis",
-    "intro-overview"
+    "seminar-thesis"
    ],
    "features": [
     "digital-design",
-    "drawing-intro"
+    "arch-history",
+    "drawing-intro",
+    "environment-equip",
+    "materials-construction"
    ],
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": [
-    "arch-history",
     "arch-planning",
-    "environment-equip",
-    "materials-construction",
-    "math-physics-basics",
-    "programming",
-    "structure",
+    "law",
     "design-studio",
-    "law"
+    "intro-overview"
    ],
    "required": [
     "線形代数1・2、微分積分1・2、物理学1・2、デジタルデザイン、プログラミング概論",
@@ -3738,7 +3852,10 @@
    "source_url": "https://www.tus.ac.jp/academics/subject_system/files/ko_arc_fac_system_2026.pdf",
    "faculty_page": "https://www.tus.ac.jp/academics/faculty/engineering/",
    "researcher_search": [
-    "デジタルデザイン https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%90%86%E7%A7%91%E5%A4%A7%E5%AD%A6&kw=%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3"
+    "デジタルデザイン https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%90%86%E7%A7%91%E5%A4%A7%E5%AD%A6&kw=%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3",
+    "建築史 https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%90%86%E7%A7%91%E5%A4%A7%E5%AD%A6&kw=%E5%BB%BA%E7%AF%89%E5%8F%B2",
+    "建築環境 https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%90%86%E7%A7%91%E5%A4%A7%E5%AD%A6&kw=%E5%BB%BA%E7%AF%89%E7%92%B0%E5%A2%83",
+    "建築材料 https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%90%86%E7%A7%91%E5%A4%A7%E5%AD%A6&kw=%E5%BB%BA%E7%AF%89%E6%9D%90%E6%96%99"
    ],
    "basic": {
     "type": "私立",
@@ -3803,23 +3920,22 @@
    "year": 2026,
    "status": "required",
    "group_base": [
-    "seminar-thesis",
-    "intro-overview"
+    "seminar-thesis"
    ],
    "features": [
     "arch-lab",
-    "disaster"
+    "disaster",
+    "arch-history",
+    "environment-equip",
+    "materials-construction"
    ],
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": [
-    "arch-history",
     "arch-planning",
-    "environment-equip",
-    "materials-construction",
-    "structure",
+    "law",
     "design-studio",
-    "law"
+    "intro-overview"
    ],
    "required": [
     "建築学入門、建築学研究入門、近現代建築史、建築計画1・2、都市デザイン、設計製図1〜3、建築法規",
@@ -3839,7 +3955,10 @@
    "faculty_page": "https://www.tus.ac.jp/academics/faculty/sciencetechnology/",
    "researcher_search": [
     "建築の実験 https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%90%86%E7%A7%91%E5%A4%A7%E5%AD%A6&kw=%E5%BB%BA%E7%AF%89%E3%81%AE%E5%AE%9F%E9%A8%93",
-    "防災 https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%90%86%E7%A7%91%E5%A4%A7%E5%AD%A6&kw=%E9%98%B2%E7%81%BD"
+    "防災 https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%90%86%E7%A7%91%E5%A4%A7%E5%AD%A6&kw=%E9%98%B2%E7%81%BD",
+    "建築史 https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%90%86%E7%A7%91%E5%A4%A7%E5%AD%A6&kw=%E5%BB%BA%E7%AF%89%E5%8F%B2",
+    "建築環境 https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%90%86%E7%A7%91%E5%A4%A7%E5%AD%A6&kw=%E5%BB%BA%E7%AF%89%E7%92%B0%E5%A2%83",
+    "建築材料 https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%90%86%E7%A7%91%E5%A4%A7%E5%AD%A6&kw=%E5%BB%BA%E7%AF%89%E6%9D%90%E6%96%99"
    ],
    "basic": {
     "type": "私立",
@@ -3909,25 +4028,21 @@
    "year": 2026,
    "status": "required",
    "group_base": [
-    "seminar-thesis",
-    "intro-overview"
+    "seminar-thesis"
    ],
    "features": [
     "concrete",
-    "drawing-intro",
     "soil",
-    "survey"
+    "survey",
+    "civil-planning",
+    "drawing-intro"
    ],
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": [
-    "civil-planning",
-    "hydraulics",
-    "math-physics-basics",
-    "programming",
-    "structural-mech",
     "water-env",
-    "civil-lab"
+    "civil-lab",
+    "intro-overview"
    ],
    "required": [
     "微分積分学1・2、代数学1・2、コンピュータ概論、プログラミング演習（基礎）・（応用）、図学",
@@ -3949,7 +4064,8 @@
    "researcher_search": [
     "コンクリート工学 https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%90%86%E7%A7%91%E5%A4%A7%E5%AD%A6&kw=%E3%82%B3%E3%83%B3%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%88%E5%B7%A5%E5%AD%A6",
     "土質 https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%90%86%E7%A7%91%E5%A4%A7%E5%AD%A6&kw=%E5%9C%9F%E8%B3%AA",
-    "測量 https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%90%86%E7%A7%91%E5%A4%A7%E5%AD%A6&kw=%E6%B8%AC%E9%87%8F"
+    "測量 https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%90%86%E7%A7%91%E5%A4%A7%E5%AD%A6&kw=%E6%B8%AC%E9%87%8F",
+    "土木計画 https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%90%86%E7%A7%91%E5%A4%A7%E5%AD%A6&kw=%E5%9C%9F%E6%9C%A8%E8%A8%88%E7%94%BB"
    ],
    "basic": {
     "type": "私立",
@@ -4169,14 +4285,17 @@
    "features": [
     "colloquium",
     "career-ethics",
-    "field-practice"
-   ],
-   "weak_features": [],
-   "standard_type": false,
-   "shared_with_some": [
     "hydraulics",
     "programming",
-    "structural-mech",
+    "structural-mech"
+   ],
+   "weak_features": [
+    "concrete",
+    "soil"
+   ],
+   "standard_type": false,
+   "shared_with_some": [
+    "field-practice",
     "civil-lab"
    ],
    "required": [
@@ -4192,7 +4311,13 @@
    "note": "中央 社会理工学部（2026年度改組）。旧理工学部の2024年度入学生用マップ（画像）から。 環境クリエイターコース版。",
    "source_url": "https://www.chuo-u.ac.jp/uploads/2024/03/academics_faculties_science_guide_curriculum_2024curriculum_03_02.pdf",
    "faculty_page": "https://www.chuo-u.ac.jp/academics/faculties/society/",
-   "researcher_search": [],
+   "researcher_search": [
+    "水理学 https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%A6&kw=%E6%B0%B4%E7%90%86%E5%AD%A6",
+    "プログラミング https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%A6&kw=%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%9F%E3%83%B3%E3%82%B0",
+    "構造力学 https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%A6&kw=%E6%A7%8B%E9%80%A0%E5%8A%9B%E5%AD%A6",
+    "コンクリート工学 https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%A6&kw=%E3%82%B3%E3%83%B3%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%88%E5%B7%A5%E5%AD%A6",
+    "土質 https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%A6&kw=%E5%9C%9F%E8%B3%AA"
+   ],
    "basic": {
     "type": "私立",
     "major": "工学",
@@ -4625,22 +4750,29 @@
    "university_name": "東京大学",
    "faculty": "工学部",
    "department": "社会基盤学科",
-   "year": null,
-   "status": "no_data",
-   "group_base": [],
+   "year": 2026,
+   "status": "required",
+   "group_base": [
+    "seminar-thesis"
+   ],
    "features": [],
    "weak_features": [],
-   "standard_type": null,
-   "shared_with_some": [],
-   "required": [],
+   "standard_type": true,
+   "shared_with_some": [
+    "field-practice"
+   ],
+   "required": [
+    "フィールド演習",
+    "社会基盤プロジェクト（卒研）"
+   ],
    "research_focus": [],
    "national_top10": [
     "土木工学およびその関連分野（2位）",
     "建築学およびその関連分野（1位）",
     "原子力工学、地球資源工学、エネルギー学およびその関連分野（2位）"
    ],
-   "note": "東大工学部の学科別必修は工学部便覧（UTokyo Accountのログインが必要）にあり、公開資料で確認できなかった。",
-   "source_url": null,
+   "note": "工学部便覧2026の「工学部専門科目 配当表」（全学サイトで公開）の◎（必修）から読んだ。○（限定選択）は含めない。",
+   "source_url": "https://www.u-tokyo.ac.jp/content/400283135.pdf",
    "faculty_page": "https://www.t.u-tokyo.ac.jp/foe",
    "researcher_search": [],
    "basic": {
@@ -4767,22 +4899,31 @@
    "university_name": "東京大学",
    "faculty": "工学部",
    "department": "建築学科",
-   "year": null,
-   "status": "no_data",
-   "group_base": [],
-   "features": [],
+   "year": 2026,
+   "status": "required",
+   "group_base": [
+    "seminar-thesis"
+   ],
+   "features": [
+    "drawing-intro"
+   ],
    "weak_features": [],
-   "standard_type": null,
-   "shared_with_some": [],
-   "required": [],
+   "standard_type": false,
+   "shared_with_some": [
+    "design-studio"
+   ],
+   "required": [
+    "建築設計製図第一・第二、建築設計基礎第一・第二",
+    "卒業考査、（建築）卒業論文、卒業制作"
+   ],
    "research_focus": [],
    "national_top10": [
     "土木工学およびその関連分野（2位）",
     "建築学およびその関連分野（1位）",
     "原子力工学、地球資源工学、エネルギー学およびその関連分野（2位）"
    ],
-   "note": "東大工学部の学科別必修は工学部便覧（UTokyo Accountのログインが必要）にあり、公開資料で確認できなかった。",
-   "source_url": null,
+   "note": "工学部便覧2026の「工学部専門科目 配当表」（全学サイトで公開）の◎（必修）から読んだ。○（限定選択）は含めない。",
+   "source_url": "https://www.u-tokyo.ac.jp/content/400283135.pdf",
    "faculty_page": "https://www.t.u-tokyo.ac.jp/foe",
    "researcher_search": [],
    "basic": {
@@ -4909,22 +5050,34 @@
    "university_name": "東京大学",
    "faculty": "工学部",
    "department": "都市工学科",
-   "year": null,
-   "status": "no_data",
-   "group_base": [],
+   "year": 2026,
+   "status": "required",
+   "group_base": [
+    "seminar-thesis"
+   ],
    "features": [],
    "weak_features": [],
-   "standard_type": null,
-   "shared_with_some": [],
-   "required": [],
+   "standard_type": true,
+   "shared_with_some": [
+    "arch-planning",
+    "field-practice",
+    "water-env",
+    "design-studio"
+   ],
+   "required": [
+    "環境計画基礎演習、都市工学設計製図",
+    "都市工学演習A第一〜第三（計画）、都市工学演習B第一〜第三（環境）",
+    "環境工学実験演習第一・第二",
+    "（都市）卒業研究"
+   ],
    "research_focus": [],
    "national_top10": [
     "土木工学およびその関連分野（2位）",
     "建築学およびその関連分野（1位）",
     "原子力工学、地球資源工学、エネルギー学およびその関連分野（2位）"
    ],
-   "note": "東大工学部の学科別必修は工学部便覧（UTokyo Accountのログインが必要）にあり、公開資料で確認できなかった。",
-   "source_url": null,
+   "note": "工学部便覧2026の「工学部専門科目 配当表」（全学サイトで公開）の◎（必修）から読んだ。○（限定選択）は含めない。",
+   "source_url": "https://www.u-tokyo.ac.jp/content/400283135.pdf",
    "faculty_page": "https://www.t.u-tokyo.ac.jp/foe",
    "researcher_search": [],
    "basic": {
@@ -5148,14 +5301,14 @@
    ],
    "features": [
     "career-ethics",
-    "field-practice",
     "research-project",
-    "survey"
+    "survey",
+    "civil-planning"
    ],
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": [
-    "civil-planning",
+    "field-practice",
     "civil-lab"
    ],
    "required": [
@@ -5174,7 +5327,8 @@
    "source_url": "https://www.titech.ac.jp/guide/guide_2025/gakubu1/pdf/26-16.pdf",
    "faculty_page": "https://www.titech.ac.jp/about/organization/schools/organization06",
    "researcher_search": [
-    "測量 https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%A7%91%E5%AD%A6%E5%A4%A7%E5%AD%A6&kw=%E6%B8%AC%E9%87%8F"
+    "測量 https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%A7%91%E5%AD%A6%E5%A4%A7%E5%AD%A6&kw=%E6%B8%AC%E9%87%8F",
+    "土木計画 https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%A7%91%E5%AD%A6%E5%A4%A7%E5%AD%A6&kw=%E5%9C%9F%E6%9C%A8%E8%A8%88%E7%94%BB"
    ],
    "basic": {
     "type": "国立",
@@ -5653,13 +5807,13 @@
      "source_url": "https://search.keinet.ne.jp/2210/general/border_rate"
     },
     "students": {
-     "total": 4027.0,
-     "male": null,
-     "female": null,
+     "total": 4036,
+     "male": 3085,
+     "female": 951,
+     "year": 2026,
+     "source_url": "https://www.keio.ac.jp/fixed-files/2026-university.pdf",
      "level": "faculty",
-     "label": "理工学部",
-     "year": 2025,
-     "source_url": "https://search.keinet.ne.jp/2210/outline/department"
+     "label": "理工学部（大学公式）"
     },
     "progress": {
      "graduates": 876.0,
@@ -7117,13 +7271,13 @@
      "source_url": "https://search.keinet.ne.jp/2210/general/border_rate"
     },
     "students": {
-     "total": 4430.0,
-     "male": null,
-     "female": null,
+     "total": 4468,
+     "male": 3152,
+     "female": 1316,
+     "year": 2026,
+     "source_url": "https://www.keio.ac.jp/fixed-files/2026-university.pdf",
      "level": "faculty",
-     "label": "商学部",
-     "year": 2025,
-     "source_url": "https://search.keinet.ne.jp/2210/outline/department"
+     "label": "商学部（大学公式）"
     },
     "progress": {
      "graduates": 973.0,
@@ -10342,13 +10496,13 @@
      "source_url": "https://search.keinet.ne.jp/2210/general/border_rate"
     },
     "students": {
-     "total": 4027.0,
-     "male": null,
-     "female": null,
+     "total": 4036,
+     "male": 3085,
+     "female": 951,
+     "year": 2026,
+     "source_url": "https://www.keio.ac.jp/fixed-files/2026-university.pdf",
      "level": "faculty",
-     "label": "理工学部",
-     "year": 2025,
-     "source_url": "https://search.keinet.ne.jp/2210/outline/department"
+     "label": "理工学部（大学公式）"
     },
     "progress": {
      "graduates": 876.0,
@@ -12922,13 +13076,13 @@
      "source_url": "https://search.keinet.ne.jp/2210/general/border_rate"
     },
     "students": {
-     "total": 5392.0,
-     "male": null,
-     "female": null,
+     "total": 5347,
+     "male": 4080,
+     "female": 1267,
+     "year": 2026,
+     "source_url": "https://www.keio.ac.jp/fixed-files/2026-university.pdf",
      "level": "faculty",
-     "label": "経済学部",
-     "year": 2025,
-     "source_url": "https://search.keinet.ne.jp/2210/outline/department"
+     "label": "経済学部（大学公式）"
     },
     "progress": {
      "graduates": 1136.0,
@@ -16062,8 +16216,6 @@
     "seminar-thesis",
     "electronic-circuits",
     "em",
-    "math-basics",
-    "physics-chem-basics",
     "programming"
    ],
    "features": [
@@ -16074,7 +16226,9 @@
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": [
-    "semiconductor"
+    "semiconductor",
+    "math-basics",
+    "physics-chem-basics"
    ],
    "required": [
     "基幹理工学部1年の共通必修: 基礎の数学、数学A2・B2、基礎物理学A・B、化学C、理工学基礎実験1A・1B、Cプログラミング入門・Cプログラミング",
@@ -16191,8 +16345,7 @@
    "group_base": [
     "circuits",
     "ee-lab",
-    "seminar-thesis",
-    "math-basics"
+    "seminar-thesis"
    ],
    "features": [
     "bio-life",
@@ -16202,7 +16355,9 @@
    ],
    "weak_features": [],
    "standard_type": false,
-   "shared_with_some": [],
+   "shared_with_some": [
+    "math-basics"
+   ],
    "required": [
     "電気・情報生命工学フロンティア、生命科学A、数学D（微分方程式）",
     "回路理論A・演習、電気・情報生命工学実験A〜C",
@@ -16314,8 +16469,6 @@
    "group_base": [
     "circuits",
     "electronic-circuits",
-    "colloquium",
-    "physics-chem-basics",
     "programming"
    ],
    "features": [
@@ -16323,7 +16476,10 @@
    ],
    "weak_features": [],
    "standard_type": false,
-   "shared_with_some": [],
+   "shared_with_some": [
+    "colloquium",
+    "physics-chem-basics"
+   ],
    "required": [
     "2年次の学科必修: エレクトロニクス基礎、電気回路基礎、デジタル・アナログ回路、量子力学基礎",
     "プログラム実習、理工学基礎実験、電気情報工学セミナーⅠ"
@@ -16369,13 +16525,13 @@
      "source_url": "https://search.keinet.ne.jp/2210/general/border_rate"
     },
     "students": {
-     "total": 4027.0,
-     "male": null,
-     "female": null,
+     "total": 4036,
+     "male": 3085,
+     "female": 951,
+     "year": 2026,
+     "source_url": "https://www.keio.ac.jp/fixed-files/2026-university.pdf",
      "level": "faculty",
-     "label": "理工学部",
-     "year": 2025,
-     "source_url": "https://search.keinet.ne.jp/2210/outline/department"
+     "label": "理工学部（大学公式）"
     },
     "progress": {
      "graduates": 876.0,
@@ -16468,10 +16624,7 @@
     "ee-lab",
     "seminar-thesis",
     "electronic-circuits",
-    "colloquium",
     "em",
-    "math-basics",
-    "physics-chem-basics",
     "programming"
    ],
    "features": [
@@ -16481,7 +16634,10 @@
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": [
-    "semiconductor"
+    "semiconductor",
+    "colloquium",
+    "math-basics",
+    "physics-chem-basics"
    ],
    "required": [
     "微分積分1・2、線形代数1・2、物理学1・2、化学、物理学実験、電気基礎実験",
@@ -16567,10 +16723,7 @@
     "ee-lab",
     "seminar-thesis",
     "electronic-circuits",
-    "colloquium",
     "em",
-    "math-basics",
-    "physics-chem-basics",
     "programming"
    ],
    "features": [
@@ -16580,7 +16733,11 @@
    ],
    "weak_features": [],
    "standard_type": false,
-   "shared_with_some": [],
+   "shared_with_some": [
+    "colloquium",
+    "math-basics",
+    "physics-chem-basics"
+   ],
    "required": [
     "微分積分学、線形代数学、力学、化学・化学基礎、電気数学基礎・1・2",
     "エレクトロニクスの基礎1・2、電磁気工学基礎・電磁気工学、電気回路1・2、論理回路、コンピュータシステム1、計測基礎",
@@ -16664,16 +16821,16 @@
    "status": "required",
    "group_base": [
     "ee-lab",
-    "seminar-thesis",
-    "colloquium"
+    "seminar-thesis"
    ],
    "features": [],
    "weak_features": [
-    "bio-life",
-    "signal-math"
+    "bio-life"
    ],
    "standard_type": true,
-   "shared_with_some": [],
+   "shared_with_some": [
+    "colloquium"
+   ],
    "required": [
     "必修（2年次以降の表）: 電気電子生命実験2・3、ゼミナール1・2、卒業研究1・2",
     "電気電子工学専攻と生命理工学専攻に分かれ、専攻ごとに必修・選択必修が違う（信号処理、電子回路、神経科学、認知脳科学など）"
@@ -16684,8 +16841,7 @@
    "source_url": "https://www.meiji.ac.jp/koho/guidebook/undergraduate/2027_05_sst.pdf",
    "faculty_page": "https://www.meiji.ac.jp/sst/index.html",
    "researcher_search": [
-    "生命科学 https://kaken.nii.ac.jp/ja/search/?qe=%E6%98%8E%E6%B2%BB%E5%A4%A7%E5%AD%A6&kw=%E7%94%9F%E5%91%BD%E7%A7%91%E5%AD%A6",
-    "信号とシステムの数学 https://kaken.nii.ac.jp/ja/search/?qe=%E6%98%8E%E6%B2%BB%E5%A4%A7%E5%AD%A6&kw=%E4%BF%A1%E5%8F%B7%E3%81%A8%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%81%AE%E6%95%B0%E5%AD%A6"
+    "生命科学 https://kaken.nii.ac.jp/ja/search/?qe=%E6%98%8E%E6%B2%BB%E5%A4%A7%E5%AD%A6&kw=%E7%94%9F%E5%91%BD%E7%A7%91%E5%AD%A6"
    ],
    "basic": {
     "type": "私立",
@@ -16816,10 +16972,7 @@
     "ee-lab",
     "seminar-thesis",
     "electronic-circuits",
-    "colloquium",
     "em",
-    "math-basics",
-    "physics-chem-basics",
     "programming"
    ],
    "features": [
@@ -16830,7 +16983,10 @@
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": [
-    "semiconductor"
+    "semiconductor",
+    "colloquium",
+    "math-basics",
+    "physics-chem-basics"
    ],
    "required": [
     "理工学部共通の必修: 解析学ⅠA・B、線形代数ⅠA・B、物理基礎実験Ⅰ・Ⅱ、化学基礎実験、電気計測実験、ものづくり実習、情報処理実習",
@@ -17046,23 +17202,38 @@
    "university_name": "東京大学",
    "faculty": "工学部",
    "department": "電気電子工学科",
-   "year": null,
-   "status": "no_data",
-   "group_base": [],
-   "features": [],
+   "year": 2026,
+   "status": "required",
+   "group_base": [
+    "circuits",
+    "ee-lab",
+    "seminar-thesis",
+    "em",
+    "programming"
+   ],
+   "features": [
+    "signal-math"
+   ],
    "weak_features": [],
-   "standard_type": null,
+   "standard_type": false,
    "shared_with_some": [],
-   "required": [],
+   "required": [
+    "電気回路理論第一、電気電子数学演習",
+    "電磁気学I・II、ソフトウエアI",
+    "電気電子情報実験・演習第一・第二",
+    "卒業論文"
+   ],
    "research_focus": [],
    "national_top10": [
     "電気電子工学およびその関連分野（1位）",
     "応用物理工学およびその関連分野（2位）"
    ],
-   "note": "東大工学部の学科別必修は工学部便覧（UTokyo Accountのログインが必要）にあり、公開資料で確認できなかった。",
-   "source_url": null,
+   "note": "工学部便覧2026の「工学部専門科目 配当表」（全学サイトで公開）の◎（必修）から読んだ。○（限定選択）は含めない。",
+   "source_url": "https://www.u-tokyo.ac.jp/content/400283135.pdf",
    "faculty_page": "https://www.t.u-tokyo.ac.jp/foe",
-   "researcher_search": [],
+   "researcher_search": [
+    "信号とシステムの数学 https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E4%BF%A1%E5%8F%B7%E3%81%A8%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%81%AE%E6%95%B0%E5%AD%A6"
+   ],
    "basic": {
     "type": "国立",
     "major": "工学",
@@ -17198,10 +17369,10 @@
    ],
    "features": [
     "research-project",
-    "signal-math",
     "wave-eng",
     "control",
-    "ethics"
+    "ethics",
+    "signal-math"
    ],
    "weak_features": [],
    "standard_type": false,
@@ -17220,10 +17391,10 @@
    "source_url": "https://www.titech.ac.jp/guide/guide_2025/gakubu1/pdf/26-07.pdf",
    "faculty_page": "https://www.titech.ac.jp/about/organization/schools/organization02",
    "researcher_search": [
-    "信号とシステムの数学 https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%A7%91%E5%AD%A6%E5%A4%A7%E5%AD%A6&kw=%E4%BF%A1%E5%8F%B7%E3%81%A8%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%81%AE%E6%95%B0%E5%AD%A6",
     "波動工学 https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%A7%91%E5%AD%A6%E5%A4%A7%E5%AD%A6&kw=%E6%B3%A2%E5%8B%95%E5%B7%A5%E5%AD%A6",
     "制御工学 https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%A7%91%E5%AD%A6%E5%A4%A7%E5%AD%A6&kw=%E5%88%B6%E5%BE%A1%E5%B7%A5%E5%AD%A6",
-    "技術者倫理 https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%A7%91%E5%AD%A6%E5%A4%A7%E5%AD%A6&kw=%E6%8A%80%E8%A1%93%E8%80%85%E5%80%AB%E7%90%86"
+    "技術者倫理 https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%A7%91%E5%AD%A6%E5%A4%A7%E5%AD%A6&kw=%E6%8A%80%E8%A1%93%E8%80%85%E5%80%AB%E7%90%86",
+    "信号とシステムの数学 https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%A7%91%E5%AD%A6%E5%A4%A7%E5%AD%A6&kw=%E4%BF%A1%E5%8F%B7%E3%81%A8%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%81%AE%E6%95%B0%E5%AD%A6"
    ],
    "basic": {
     "type": "国立",
@@ -17327,13 +17498,13 @@
      "source_url": "https://search.keinet.ne.jp/2210/general/border_rate"
     },
     "students": {
-     "total": 2024.0,
-     "male": null,
-     "female": null,
+     "total": 1981,
+     "male": 1198,
+     "female": 783,
+     "year": 2026,
+     "source_url": "https://www.keio.ac.jp/fixed-files/2026-university.pdf",
      "level": "faculty",
-     "label": "環境情報学部",
-     "year": 2025,
-     "source_url": "https://search.keinet.ne.jp/2210/outline/department"
+     "label": "環境情報学部（大学公式）"
     },
     "progress": {
      "graduates": 394.0,
@@ -21459,13 +21630,13 @@
      "source_url": "https://search.keinet.ne.jp/2210/general/border_rate"
     },
     "students": {
-     "total": 3490.0,
-     "male": null,
-     "female": null,
+     "total": 3600,
+     "male": 1684,
+     "female": 1916,
+     "year": 2026,
+     "source_url": "https://www.keio.ac.jp/fixed-files/2026-university.pdf",
      "level": "faculty",
-     "label": "文学部",
-     "year": 2025,
-     "source_url": "https://search.keinet.ne.jp/2210/outline/department"
+     "label": "文学部（大学公式）"
     },
     "progress": {
      "graduates": 790.0,
@@ -22096,22 +22267,22 @@
    "group_base": [
     "seminar-thesis",
     "programming",
-    "math-basics",
-    "discrete-math",
-    "info-lab",
-    "physics-chem-basics"
+    "math-basics"
    ],
    "features": [
-    "electrical-basics",
     "os-systems"
    ],
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": [
+    "electrical-basics",
     "network",
     "software-eng",
     "algorithms",
-    "computer-arch"
+    "computer-arch",
+    "discrete-math",
+    "physics-chem-basics",
+    "info-lab"
    ],
    "required": [
     "基幹理工学部1年の共通必修: 基礎の数学、数学A2・B2、基礎物理学A・B、化学C、理工学基礎実験1A・1B、Cプログラミング入門・Cプログラミング",
@@ -22229,23 +22400,23 @@
    "group_base": [
     "seminar-thesis",
     "programming",
-    "math-basics",
-    "discrete-math",
-    "info-lab",
-    "physics-chem-basics"
+    "math-basics"
    ],
    "features": [
     "signal",
-    "electrical-basics",
     "media",
     "os-systems"
    ],
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": [
+    "electrical-basics",
     "network",
     "algorithms",
-    "computer-arch"
+    "computer-arch",
+    "discrete-math",
+    "physics-chem-basics",
+    "info-lab"
    ],
    "required": [
     "基幹理工学部1年の共通必修: 基礎の数学、数学A2・B2、基礎物理学A・B、化学C、理工学基礎実験1A・1B、Cプログラミング入門・Cプログラミング",
@@ -22365,19 +22536,20 @@
    "group_base": [
     "seminar-thesis",
     "programming",
-    "math-basics",
-    "physics-chem-basics"
+    "math-basics"
    ],
    "features": [
     "art-expression",
     "career",
     "hci",
     "pbl",
-    "robotics"
+    "media"
    ],
    "weak_features": [],
    "standard_type": false,
-   "shared_with_some": [],
+   "shared_with_some": [
+    "physics-chem-basics"
+   ],
    "required": [
     "基幹理工学部1年の共通必修: 基礎の数学、数学A2・B2、基礎物理学A・B、化学C、理工学基礎実験1A・1B、Cプログラミング入門・Cプログラミング",
     "学科の必修: CG基礎、ビジュアルプログラミング、音響学基礎、音楽表現基礎、立体映像表現、映像・映画構造論、表現構造論",
@@ -22395,7 +22567,7 @@
    "faculty_page": "http://www.fse.sci.waseda.ac.jp/",
    "researcher_search": [
     "人とコンピュータ https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A9%E7%A8%B2%E7%94%B0%E5%A4%A7%E5%AD%A6&kw=%E4%BA%BA%E3%81%A8%E3%82%B3%E3%83%B3%E3%83%94%E3%83%A5%E3%83%BC%E3%82%BF",
-    "ロボット https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A9%E7%A8%B2%E7%94%B0%E5%A4%A7%E5%AD%A6&kw=%E3%83%AD%E3%83%9C%E3%83%83%E3%83%88"
+    "メディア https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A9%E7%A8%B2%E7%94%B0%E5%A4%A7%E5%AD%A6&kw=%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2"
    ],
    "basic": {
     "type": "私立",
@@ -22493,14 +22665,14 @@
    "year": 2026,
    "status": "required",
    "group_base": [
-    "programming",
-    "physics-chem-basics"
+    "programming"
    ],
    "features": [],
    "weak_features": [],
    "standard_type": true,
    "shared_with_some": [
-    "algorithms"
+    "algorithms",
+    "physics-chem-basics"
    ],
    "required": [
     "2年次の学科必修: コンピュータ実習、プログラミング基礎同演習、プログラミング第1同演習、アルゴリズム第1、理工学基礎実験"
@@ -22542,13 +22714,13 @@
      "source_url": "https://search.keinet.ne.jp/2210/general/border_rate"
     },
     "students": {
-     "total": 4027.0,
-     "male": null,
-     "female": null,
+     "total": 4036,
+     "male": 3085,
+     "female": 951,
+     "year": 2026,
+     "source_url": "https://www.keio.ac.jp/fixed-files/2026-university.pdf",
      "level": "faculty",
-     "label": "理工学部",
-     "year": 2025,
-     "source_url": "https://search.keinet.ne.jp/2210/outline/department"
+     "label": "理工学部（大学公式）"
     },
     "progress": {
      "graduates": 876.0,
@@ -22639,10 +22811,7 @@
    "group_base": [
     "seminar-thesis",
     "programming",
-    "math-basics",
-    "discrete-math",
-    "info-lab",
-    "physics-chem-basics"
+    "math-basics"
    ],
    "features": [
     "colloquium"
@@ -22651,7 +22820,10 @@
    "standard_type": false,
    "shared_with_some": [
     "software-eng",
-    "computer-arch"
+    "computer-arch",
+    "discrete-math",
+    "physics-chem-basics",
+    "info-lab"
    ],
    "required": [
     "理工共通Ⅰ群（必修）: 理工学概説、数学AⅠ・BⅠ、基礎物理学、基礎化学、基礎生物学、基礎情報学、数学演習Ⅰ、理工基礎実験・演習",
@@ -22785,9 +22957,7 @@
    "group_base": [
     "seminar-thesis",
     "programming",
-    "math-basics",
-    "discrete-math",
-    "info-lab"
+    "math-basics"
    ],
    "features": [
     "pbl"
@@ -22797,7 +22967,9 @@
    "shared_with_some": [
     "stats",
     "intro-overview",
-    "computer-arch"
+    "computer-arch",
+    "discrete-math",
+    "info-lab"
    ],
    "required": [
     "基幹基礎（必修）: 線形代数1・2及び演習、解析学1・2及び演習、情報数学及び演習、確率統計1、統計的方法及び演習1、計算機概論、プログラミング基礎1A・1B、情報理工学概論、データサイエンス概論、計測実験",
@@ -22860,10 +23032,7 @@
    "group_base": [
     "seminar-thesis",
     "programming",
-    "math-basics",
-    "discrete-math",
-    "info-lab",
-    "physics-chem-basics"
+    "math-basics"
    ],
    "features": [
     "career",
@@ -22877,7 +23046,10 @@
     "software-eng",
     "intro-overview",
     "algorithms",
-    "computer-arch"
+    "computer-arch",
+    "discrete-math",
+    "physics-chem-basics",
+    "info-lab"
    ],
    "required": [
     "微分積分1・2、線形代数1・2、数学演習1・2、応用数学A・B及び演習、確率統計1、物理学1・2、工学基礎実験",
@@ -23042,18 +23214,18 @@
    "group_base": [
     "seminar-thesis",
     "programming",
-    "math-basics",
-    "info-lab",
-    "physics-chem-basics"
+    "math-basics"
    ],
    "features": [
-    "pbl",
-    "electrical-basics"
+    "pbl"
    ],
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": [
-    "intro-overview"
+    "electrical-basics",
+    "intro-overview",
+    "physics-chem-basics",
+    "info-lab"
    ],
    "required": [
     "微分積分学1・2、線形代数学1・2、基礎電気数学及び演習、応用数学1A・1B・2A・2B、物理学A-1、物理学実験A・B",
@@ -23138,18 +23310,19 @@
    "year": 2027,
    "status": "required",
    "group_base": [
-    "seminar-thesis",
-    "info-lab"
+    "seminar-thesis"
    ],
    "features": [
     "ethics",
     "control",
-    "robotics",
-    "colloquium"
+    "colloquium",
+    "robotics"
    ],
    "weak_features": [],
    "standard_type": false,
-   "shared_with_some": [],
+   "shared_with_some": [
+    "info-lab"
+   ],
    "required": [
     "必修（2年次以降の表）: 基礎制御工学・演習、機械情報製図1・2、メカトロ設計実習1・2A・2B、機械情報工学実験1・2、技術者倫理",
     "ゼミナール1・2、卒業研究1・2",
@@ -23294,9 +23467,7 @@
    "status": "required",
    "group_base": [
     "seminar-thesis",
-    "programming",
-    "discrete-math",
-    "info-lab"
+    "programming"
    ],
    "features": [
     "colloquium"
@@ -23307,7 +23478,9 @@
     "network",
     "software-eng",
     "algorithms",
-    "computer-arch"
+    "computer-arch",
+    "discrete-math",
+    "info-lab"
    ],
    "required": [
     "必修（2年次以降の表）: 離散数学1・2、情報理論、情報数学演習、データ構造とアルゴリズム1・実習1、モダンプログラミング演習",
@@ -23735,17 +23908,14 @@
    "group_base": [
     "seminar-thesis",
     "programming",
-    "math-basics",
-    "discrete-math",
-    "info-lab",
-    "physics-chem-basics"
+    "math-basics"
    ],
    "features": [
     "modeling",
     "hci",
-    "robotics",
     "colloquium",
-    "media"
+    "media",
+    "robotics"
    ],
    "weak_features": [],
    "standard_type": false,
@@ -23754,7 +23924,10 @@
     "software-eng",
     "intro-overview",
     "algorithms",
-    "computer-arch"
+    "computer-arch",
+    "discrete-math",
+    "physics-chem-basics",
+    "info-lab"
    ],
    "required": [
     "理工学部共通の必修: 解析学ⅠA・B、線形代数ⅠA・B、物理基礎実験Ⅰ・Ⅱ、化学基礎実験、電気計測実験、ものづくり実習、情報処理実習",
@@ -23771,8 +23944,8 @@
    "researcher_search": [
     "数理モデル https://kaken.nii.ac.jp/ja/search/?qe=%E9%9D%92%E5%B1%B1%E5%AD%A6%E9%99%A2%E5%A4%A7%E5%AD%A6&kw=%E6%95%B0%E7%90%86%E3%83%A2%E3%83%87%E3%83%AB",
     "人とコンピュータ https://kaken.nii.ac.jp/ja/search/?qe=%E9%9D%92%E5%B1%B1%E5%AD%A6%E9%99%A2%E5%A4%A7%E5%AD%A6&kw=%E4%BA%BA%E3%81%A8%E3%82%B3%E3%83%B3%E3%83%94%E3%83%A5%E3%83%BC%E3%82%BF",
-    "ロボット https://kaken.nii.ac.jp/ja/search/?qe=%E9%9D%92%E5%B1%B1%E5%AD%A6%E9%99%A2%E5%A4%A7%E5%AD%A6&kw=%E3%83%AD%E3%83%9C%E3%83%83%E3%83%88",
-    "メディア https://kaken.nii.ac.jp/ja/search/?qe=%E9%9D%92%E5%B1%B1%E5%AD%A6%E9%99%A2%E5%A4%A7%E5%AD%A6&kw=%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2"
+    "メディア https://kaken.nii.ac.jp/ja/search/?qe=%E9%9D%92%E5%B1%B1%E5%AD%A6%E9%99%A2%E5%A4%A7%E5%AD%A6&kw=%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2",
+    "ロボット https://kaken.nii.ac.jp/ja/search/?qe=%E9%9D%92%E5%B1%B1%E5%AD%A6%E9%99%A2%E5%A4%A7%E5%AD%A6&kw=%E3%83%AD%E3%83%9C%E3%83%83%E3%83%88"
    ],
    "basic": {
     "type": "私立",
@@ -23903,20 +24076,20 @@
    "group_base": [
     "seminar-thesis",
     "programming",
-    "math-basics",
-    "discrete-math",
-    "info-lab",
-    "physics-chem-basics"
+    "math-basics"
    ],
    "features": [
     "tech-writing",
-    "control",
-    "electrical-basics"
+    "control"
    ],
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": [
-    "intro-overview"
+    "electrical-basics",
+    "intro-overview",
+    "discrete-math",
+    "physics-chem-basics",
+    "info-lab"
    ],
    "required": [
     "微分・積分1・2、線形代数1・2、物理1・2、物理実験、化学1・2",
@@ -24065,9 +24238,7 @@
    "group_base": [
     "seminar-thesis",
     "programming",
-    "math-basics",
-    "discrete-math",
-    "physics-chem-basics"
+    "math-basics"
    ],
    "features": [
     "social-info",
@@ -24082,7 +24253,9 @@
     "software-eng",
     "intro-overview",
     "algorithms",
-    "computer-arch"
+    "computer-arch",
+    "discrete-math",
+    "physics-chem-basics"
    ],
    "required": [
     "微分・積分1・2、線形代数1・2、物理1・2、物理実験",
@@ -24233,8 +24406,7 @@
    "group_base": [
     "seminar-thesis",
     "programming",
-    "math-basics",
-    "discrete-math"
+    "math-basics"
    ],
    "features": [
     "ai-ml"
@@ -24247,7 +24419,8 @@
     "stats",
     "intro-overview",
     "algorithms",
-    "computer-arch"
+    "computer-arch",
+    "discrete-math"
    ],
    "required": [
     "学部共通の必修: 微積分法の基礎、線形代数の基礎、統計学1、数理実験、情報科学入門、コンピュータシステム入門1・2、離散構造1・2、プログラミング入門1〜3、データ構造とアルゴリズム1、人工知能、情報科学特講、情報科学卒業論文",
@@ -24327,9 +24500,7 @@
    "group_base": [
     "seminar-thesis",
     "programming",
-    "math-basics",
-    "discrete-math",
-    "physics-chem-basics"
+    "math-basics"
    ],
    "features": [
     "ai-ml"
@@ -24342,7 +24513,9 @@
     "stats",
     "intro-overview",
     "algorithms",
-    "computer-arch"
+    "computer-arch",
+    "discrete-math",
+    "physics-chem-basics"
    ],
    "required": [
     "学部共通の必修: 微積分法の基礎、線形代数の基礎、統計学1、数理実験、情報科学入門、コンピュータシステム入門1・2、離散構造1・2、プログラミング入門1〜3、データ構造とアルゴリズム1、人工知能、情報科学特講、情報科学卒業論文",
@@ -24497,14 +24670,15 @@
    "status": "weak_only",
    "group_base": [
     "programming",
-    "math-basics",
-    "discrete-math",
-    "physics-chem-basics"
+    "math-basics"
    ],
    "features": [],
    "weak_features": [],
    "standard_type": null,
-   "shared_with_some": [],
+   "shared_with_some": [
+    "physics-chem-basics",
+    "discrete-math"
+   ],
    "required": [
     "（必修の区別なし）科目一覧から: 理学部共通: 基礎数理、物理学概論、化学概論・実験、情報科学概論、プログラミング実習",
     "学科: 線形代数学、解析学、幾何学、代数学、物理学、情報科学"
@@ -24573,24 +24747,35 @@
    "university_name": "東京大学",
    "faculty": "工学部",
    "department": "機械情報工学科",
-   "year": null,
-   "status": "no_data",
-   "group_base": [],
-   "features": [],
+   "year": 2026,
+   "status": "required",
+   "group_base": [
+    "seminar-thesis",
+    "programming"
+   ],
+   "features": [
+    "robotics"
+   ],
    "weak_features": [],
-   "standard_type": null,
+   "standard_type": false,
    "shared_with_some": [],
-   "required": [],
+   "required": [
+    "機械工学総合演習第一・第二",
+    "メカトロニクス設計演習、ロボットシステム演習、知能ソフトウェア演習",
+    "卒業論文"
+   ],
    "research_focus": [],
    "national_top10": [
     "情報科学、情報工学およびその関連分野（1位）",
     "人間情報学およびその関連分野（1位）",
     "応用情報学およびその関連分野（1位）"
    ],
-   "note": "東大工学部の学科別必修は工学部便覧（UTokyo Accountのログインが必要）にあり、公開資料で確認できなかった。",
-   "source_url": null,
+   "note": "工学部便覧2026の「工学部専門科目 配当表」（全学サイトで公開）の◎（必修）から読んだ。○（限定選択）は含めない。",
+   "source_url": "https://www.u-tokyo.ac.jp/content/400283135.pdf",
    "faculty_page": "https://www.t.u-tokyo.ac.jp/foe",
-   "researcher_search": [],
+   "researcher_search": [
+    "ロボット https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E3%83%AD%E3%83%9C%E3%83%83%E3%83%88"
+   ],
    "basic": {
     "type": "国立",
     "major": "工学",
@@ -24715,22 +24900,34 @@
    "university_name": "東京大学",
    "faculty": "工学部",
    "department": "電子情報工学科",
-   "year": null,
-   "status": "no_data",
-   "group_base": [],
+   "year": 2026,
+   "status": "required",
+   "group_base": [
+    "seminar-thesis",
+    "programming",
+    "math-basics"
+   ],
    "features": [],
    "weak_features": [],
-   "standard_type": null,
-   "shared_with_some": [],
-   "required": [],
+   "standard_type": true,
+   "shared_with_some": [
+    "electrical-basics",
+    "info-lab"
+   ],
+   "required": [
+    "電気回路理論第一、電気電子数学演習、電磁気学I",
+    "ソフトウエアI・II",
+    "電気電子情報実験・演習第一・第二",
+    "卒業論文"
+   ],
    "research_focus": [],
    "national_top10": [
     "情報科学、情報工学およびその関連分野（1位）",
     "人間情報学およびその関連分野（1位）",
     "応用情報学およびその関連分野（1位）"
    ],
-   "note": "東大工学部の学科別必修は工学部便覧（UTokyo Accountのログインが必要）にあり、公開資料で確認できなかった。",
-   "source_url": null,
+   "note": "工学部便覧2026の「工学部専門科目 配当表」（全学サイトで公開）の◎（必修）から読んだ。○（限定選択）は含めない。",
+   "source_url": "https://www.u-tokyo.ac.jp/content/400283135.pdf",
    "faculty_page": "https://www.t.u-tokyo.ac.jp/foe",
    "researcher_search": [],
    "basic": {
@@ -24857,22 +25054,28 @@
    "university_name": "東京大学",
    "faculty": "工学部",
    "department": "計数工学科",
-   "year": null,
-   "status": "no_data",
-   "group_base": [],
+   "year": 2026,
+   "status": "required",
+   "group_base": [
+    "programming",
+    "math-basics"
+   ],
    "features": [],
    "weak_features": [],
-   "standard_type": null,
+   "standard_type": true,
    "shared_with_some": [],
-   "required": [],
+   "required": [
+    "数学1D・2D、数学及力学演習I",
+    "計数工学プログラミング演習"
+   ],
    "research_focus": [],
    "national_top10": [
     "情報科学、情報工学およびその関連分野（1位）",
     "人間情報学およびその関連分野（1位）",
     "応用情報学およびその関連分野（1位）"
    ],
-   "note": "東大工学部の学科別必修は工学部便覧（UTokyo Accountのログインが必要）にあり、公開資料で確認できなかった。",
-   "source_url": null,
+   "note": "工学部便覧2026の「工学部専門科目 配当表」（全学サイトで公開）の◎（必修）から読んだ。○（限定選択）は含めない。",
+   "source_url": "https://www.u-tokyo.ac.jp/content/400283135.pdf",
    "faculty_page": "https://www.t.u-tokyo.ac.jp/foe",
    "researcher_search": [],
    "basic": {
@@ -25001,13 +25204,12 @@
    "department": "情報科学科",
    "year": 2026,
    "status": "weak_only",
-   "group_base": [
-    "discrete-math"
-   ],
+   "group_base": [],
    "features": [],
    "weak_features": [],
    "standard_type": null,
    "shared_with_some": [
+    "discrete-math",
     "ai-ml",
     "os-systems",
     "network",
@@ -25141,15 +25343,16 @@
    "status": "required",
    "group_base": [
     "seminar-thesis",
-    "programming",
-    "info-lab"
+    "programming"
    ],
    "features": [
     "research-project"
    ],
    "weak_features": [],
    "standard_type": false,
-   "shared_with_some": [],
+   "shared_with_some": [
+    "info-lab"
+   ],
    "required": [
     "プログラミング基礎（情報通信）、プログラミング発展",
     "情報通信実験1〜5",
@@ -26456,13 +26659,13 @@
      "source_url": "https://search.keinet.ne.jp/2210/general/border_rate"
     },
     "students": {
-     "total": 5230.0,
-     "male": null,
-     "female": null,
+     "total": 5183,
+     "male": 3104,
+     "female": 2079,
+     "year": 2026,
+     "source_url": "https://www.keio.ac.jp/fixed-files/2026-university.pdf",
      "level": "faculty",
-     "label": "法学部",
-     "year": 2025,
-     "source_url": "https://search.keinet.ne.jp/2210/outline/department"
+     "label": "法学部（大学公式）"
     },
     "progress": {
      "graduates": 1158.0,
@@ -28954,9 +29157,9 @@
    "group_base": [],
    "features": [
     "science-communication",
-    "science-ethics-elsi",
     "stats-ds",
-    "steam-lab"
+    "steam-lab",
+    "science-ethics-elsi"
    ],
    "weak_features": [],
    "standard_type": false,
@@ -28975,9 +29178,9 @@
    "faculty_page": "https://www.tus.ac.jp/academics/faculty/sciencedivision1/",
    "researcher_search": [
     "科学コミュニケーション https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%90%86%E7%A7%91%E5%A4%A7%E5%AD%A6&kw=%E7%A7%91%E5%AD%A6%E3%82%B3%E3%83%9F%E3%83%A5%E3%83%8B%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3",
-    "科学技術とELSI https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%90%86%E7%A7%91%E5%A4%A7%E5%AD%A6&kw=%E7%A7%91%E5%AD%A6%E6%8A%80%E8%A1%93%E3%81%A8ELSI",
     "統計 https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%90%86%E7%A7%91%E5%A4%A7%E5%AD%A6&kw=%E7%B5%B1%E8%A8%88",
-    "STEAM実験 https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%90%86%E7%A7%91%E5%A4%A7%E5%AD%A6&kw=STEAM%E5%AE%9F%E9%A8%93"
+    "STEAM実験 https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%90%86%E7%A7%91%E5%A4%A7%E5%AD%A6&kw=STEAM%E5%AE%9F%E9%A8%93",
+    "科学技術とELSI https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%90%86%E7%A7%91%E5%A4%A7%E5%AD%A6&kw=%E7%A7%91%E5%AD%A6%E6%8A%80%E8%A1%93%E3%81%A8ELSI"
    ],
    "basic": {
     "type": "私立",
@@ -29627,20 +29830,31 @@
    "university_name": "東京大学",
    "faculty": "教養学部",
    "department": "教養学科",
-   "year": null,
-   "status": "no_data",
+   "year": 2026,
+   "status": "required",
    "group_base": [],
-   "features": [],
+   "features": [
+    "area-language",
+    "course-core"
+   ],
    "weak_features": [],
-   "standard_type": null,
-   "shared_with_some": [],
-   "required": [],
+   "standard_type": false,
+   "shared_with_some": [
+    "seminar-thesis"
+   ],
+   "required": [
+    "言語専門科目（英語、フランス語、ドイツ語、ロシア語、中国語、スペイン語、アラビア語など）",
+    "各コースの基礎論・基礎演習（例: 文化人類学基礎論・基礎演習、フィールド演習、表象文化基礎論・基礎論演習）",
+    "卒業論文演習"
+   ],
    "research_focus": [],
    "national_top10": [],
-   "note": "教養学部後期課程は多数のコースに分かれ、学科共通の必修を公開資料で確認できなかった。",
-   "source_url": null,
+   "note": "教養学部便覧Ⅱ（後期課程）2026の学科科目表（全学サイトの抜粋版、画像）から読んだ。必修はコースごとに決まっている。",
+   "source_url": "https://www.u-tokyo.ac.jp/content/400283147.pdf",
    "faculty_page": "https://www.c.u-tokyo.ac.jp/",
-   "researcher_search": [],
+   "researcher_search": [
+    "地域研究と専門の外国語 https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E5%9C%B0%E5%9F%9F%E7%A0%94%E7%A9%B6%E3%81%A8%E5%B0%82%E9%96%80%E3%81%AE%E5%A4%96%E5%9B%BD%E8%AA%9E"
+   ],
    "basic": {
     "type": "国立",
     "major": "その他",
@@ -29756,20 +29970,27 @@
    "university_name": "東京大学",
    "faculty": "教養学部",
    "department": "学際科学科",
-   "year": null,
-   "status": "no_data",
+   "year": 2026,
+   "status": "required",
    "group_base": [],
-   "features": [],
+   "features": [
+    "science-ethics-elsi",
+    "course-core"
+   ],
    "weak_features": [],
-   "standard_type": null,
+   "standard_type": false,
    "shared_with_some": [],
-   "required": [],
+   "required": [
+    "各コースの概論・基礎演習（例: 科学技術論コースの科学哲学概論・応用倫理学概論、地理・空間コースの自然環境論・地理情報分析基礎Ⅰ・Ⅱ）"
+   ],
    "research_focus": [],
    "national_top10": [],
-   "note": "教養学部後期課程は多数のコースに分かれ、学科共通の必修を公開資料で確認できなかった。",
-   "source_url": null,
+   "note": "教養学部便覧Ⅱ（後期課程）2026の学科科目表（全学サイトの抜粋版、画像）から読んだ。必修はコースごとに決まっている。",
+   "source_url": "https://www.u-tokyo.ac.jp/content/400283147.pdf",
    "faculty_page": "https://www.c.u-tokyo.ac.jp/",
-   "researcher_search": [],
+   "researcher_search": [
+    "科学技術とELSI https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E7%A7%91%E5%AD%A6%E6%8A%80%E8%A1%93%E3%81%A8ELSI"
+   ],
    "basic": {
     "type": "国立",
     "major": "その他",
@@ -29885,18 +30106,24 @@
    "university_name": "東京大学",
    "faculty": "教養学部",
    "department": "統合自然科学科",
-   "year": null,
-   "status": "no_data",
+   "year": 2026,
+   "status": "required",
    "group_base": [],
-   "features": [],
+   "features": [
+    "integrated-seminar",
+    "course-core"
+   ],
    "weak_features": [],
-   "standard_type": null,
+   "standard_type": false,
    "shared_with_some": [],
-   "required": [],
+   "required": [
+    "統合自然科学セミナー（学科共通）",
+    "各コースのセミナー・実験・演習（例: 数理科学セミナーⅠ〜Ⅲ、物質科学実験Ⅰ〜Ⅲ、数理科学演習Ⅰ・Ⅱ）"
+   ],
    "research_focus": [],
    "national_top10": [],
-   "note": "教養学部後期課程は多数のコースに分かれ、学科共通の必修を公開資料で確認できなかった。",
-   "source_url": null,
+   "note": "教養学部便覧Ⅱ（後期課程）2026の学科科目表（全学サイトの抜粋版、画像）から読んだ。必修はコースごとに決まっている。",
+   "source_url": "https://www.u-tokyo.ac.jp/content/400283147.pdf",
    "faculty_page": "https://www.c.u-tokyo.ac.jp/",
    "researcher_search": [],
    "basic": {
@@ -30441,13 +30668,13 @@
      "source_url": "https://search.keinet.ne.jp/2210/general/border_rate"
     },
     "students": {
-     "total": 4027.0,
-     "male": null,
-     "female": null,
+     "total": 4036,
+     "male": 3085,
+     "female": 951,
+     "year": 2026,
+     "source_url": "https://www.keio.ac.jp/fixed-files/2026-university.pdf",
      "level": "faculty",
-     "label": "理工学部",
-     "year": 2025,
-     "source_url": "https://search.keinet.ne.jp/2210/outline/department"
+     "label": "理工学部（大学公式）"
     },
     "progress": {
      "graduates": 876.0,
@@ -31777,20 +32004,20 @@
    "year": 2022,
    "status": "required",
    "group_base": [
-    "mech-4",
     "seminar-thesis",
     "design-drawing",
-    "math-basics",
+    "mech-4",
     "mech-lab",
-    "physics-chem-basics",
-    "programming",
-    "machining"
+    "math-basics"
    ],
    "features": [],
    "weak_features": [],
    "standard_type": true,
    "shared_with_some": [
-    "materials"
+    "materials",
+    "machining",
+    "physics-chem-basics",
+    "programming"
    ],
    "required": [
     "基幹理工学部1年の共通必修: 基礎の数学、数学A2・B2、基礎物理学A・B、化学C、理工学基礎実験1A・1B、Cプログラミング入門・Cプログラミング",
@@ -31902,23 +32129,23 @@
    "year": 2022,
    "status": "required",
    "group_base": [
-    "mech-4",
     "seminar-thesis",
     "design-drawing",
-    "mech-lab",
-    "machining"
+    "mech-4",
+    "mech-lab"
    ],
    "features": [
-    "design-thinking",
-    "mechatronics"
+    "mechatronics",
+    "design-thinking"
    ],
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": [
     "colloquium",
-    "pbl",
     "control",
-    "materials"
+    "pbl",
+    "materials",
+    "machining"
    ],
    "required": [
     "ビジュアルシンキング、創造理工リテラシー、デザインエンジニアリング",
@@ -31935,8 +32162,8 @@
    "source_url": "https://www.waseda.jp/fsci/assets/uploads/2022/02/27_Student-Handbook-2022.pdf",
    "faculty_page": "https://souzou.w.waseda.jp/",
    "researcher_search": [
-    "ビジュアルシンキング https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A9%E7%A8%B2%E7%94%B0%E5%A4%A7%E5%AD%A6&kw=%E3%83%93%E3%82%B8%E3%83%A5%E3%82%A2%E3%83%AB%E3%82%B7%E3%83%B3%E3%82%AD%E3%83%B3%E3%82%B0",
-    "メカトロニクス https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A9%E7%A8%B2%E7%94%B0%E5%A4%A7%E5%AD%A6&kw=%E3%83%A1%E3%82%AB%E3%83%88%E3%83%AD%E3%83%8B%E3%82%AF%E3%82%B9"
+    "メカトロニクス https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A9%E7%A8%B2%E7%94%B0%E5%A4%A7%E5%AD%A6&kw=%E3%83%A1%E3%82%AB%E3%83%88%E3%83%AD%E3%83%8B%E3%82%AF%E3%82%B9",
+    "ビジュアルシンキング https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A9%E7%A8%B2%E7%94%B0%E5%A4%A7%E5%AD%A6&kw=%E3%83%93%E3%82%B8%E3%83%A5%E3%82%A2%E3%83%AB%E3%82%B7%E3%83%B3%E3%82%AD%E3%83%B3%E3%82%B0"
    ],
    "basic": {
     "type": "私立",
@@ -32031,8 +32258,7 @@
    "status": "required",
    "group_base": [
     "mech-4",
-    "math-basics",
-    "physics-chem-basics"
+    "math-basics"
    ],
    "features": [
     "shape-info"
@@ -32040,7 +32266,8 @@
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": [
-    "pbl"
+    "pbl",
+    "physics-chem-basics"
    ],
    "required": [
     "2年次の学科必修: 応用解析第1、機械力学の基礎、材料力学の基礎、熱力学の基礎、流体力学の基礎",
@@ -32085,13 +32312,13 @@
      "source_url": "https://search.keinet.ne.jp/2210/general/border_rate"
     },
     "students": {
-     "total": 4027.0,
-     "male": null,
-     "female": null,
+     "total": 4036,
+     "male": 3085,
+     "female": 951,
+     "year": 2026,
+     "source_url": "https://www.keio.ac.jp/fixed-files/2026-university.pdf",
      "level": "faculty",
-     "label": "理工学部",
-     "year": 2025,
-     "source_url": "https://search.keinet.ne.jp/2210/outline/department"
+     "label": "理工学部（大学公式）"
     },
     "progress": {
      "graduates": 876.0,
@@ -32179,16 +32406,16 @@
    "status": "required",
    "group_base": [
     "seminar-thesis",
-    "math-basics",
     "mech-lab",
-    "physics-chem-basics",
-    "programming"
+    "math-basics"
    ],
    "features": [],
    "weak_features": [],
    "standard_type": true,
    "shared_with_some": [
-    "intro-overview"
+    "intro-overview",
+    "physics-chem-basics",
+    "programming"
    ],
    "required": [
     "理工共通Ⅰ群（必修16単位）: 理工学概説、数学AⅠ（線型代数）、数学BⅠ（微分積分）、基礎物理学、基礎化学、基礎生物学、基礎情報学、数学演習Ⅰ、理工基礎実験・演習",
@@ -32320,14 +32547,11 @@
    "year": 2026,
    "status": "required",
    "group_base": [
-    "mech-4",
     "seminar-thesis",
     "design-drawing",
-    "math-basics",
+    "mech-4",
     "mech-lab",
-    "physics-chem-basics",
-    "programming",
-    "machining"
+    "math-basics"
    ],
    "features": [
     "heat-transfer"
@@ -32336,7 +32560,10 @@
    "standard_type": false,
    "shared_with_some": [
     "intro-overview",
-    "materials"
+    "materials",
+    "machining",
+    "physics-chem-basics",
+    "programming"
    ],
    "required": [
     "微分積分1・2、線形代数1・2、物理学1〜3、化学A・B、一般物理実験、工業数学1及び演習、確率・統計学",
@@ -32419,14 +32646,11 @@
    "year": 2026,
    "status": "required",
    "group_base": [
-    "mech-4",
     "seminar-thesis",
     "design-drawing",
-    "math-basics",
+    "mech-4",
     "mech-lab",
-    "physics-chem-basics",
-    "programming",
-    "machining"
+    "math-basics"
    ],
    "features": [
     "aero"
@@ -32435,7 +32659,10 @@
    "standard_type": false,
    "shared_with_some": [
     "control",
-    "materials"
+    "materials",
+    "machining",
+    "physics-chem-basics",
+    "programming"
    ],
    "required": [
     "微分積分学1・2、線形代数学1・2（演習つき）、物理学B1・B2、物理学実験A・B、化学1・2、物理数学1・2、プログラミング1",
@@ -32525,12 +32752,11 @@
    "year": 2027,
    "status": "required",
    "group_base": [
-    "mech-4",
     "seminar-thesis",
     "design-drawing",
-    "math-basics",
+    "mech-4",
     "mech-lab",
-    "machining"
+    "math-basics"
    ],
    "features": [
     "ethics"
@@ -32539,7 +32765,8 @@
    "standard_type": false,
    "shared_with_some": [
     "colloquium",
-    "control"
+    "control",
+    "machining"
    ],
    "required": [
     "技術者倫理、安全学概論",
@@ -32680,12 +32907,10 @@
    "year": 2026,
    "status": "required",
    "group_base": [
-    "mech-4",
     "seminar-thesis",
     "design-drawing",
-    "math-basics",
-    "physics-chem-basics",
-    "programming"
+    "mech-4",
+    "math-basics"
    ],
    "features": [
     "making"
@@ -32694,7 +32919,9 @@
    "standard_type": false,
    "shared_with_some": [
     "colloquium",
-    "intro-overview"
+    "intro-overview",
+    "physics-chem-basics",
+    "programming"
    ],
    "required": [
     "理工学部共通の必修: 解析学ⅠA・B、線形代数ⅠA・B、物理基礎実験Ⅰ・Ⅱ、化学基礎実験、電気計測実験、ものづくり実習、情報処理実習",
@@ -32837,27 +33064,27 @@
    "year": 2024,
    "status": "required",
    "group_base": [
-    "mech-4",
     "seminar-thesis",
     "design-drawing",
-    "math-basics",
+    "mech-4",
     "mech-lab",
-    "physics-chem-basics",
-    "programming",
-    "machining"
+    "math-basics"
    ],
    "features": [
     "electrical-basics",
-    "precision",
-    "heat-transfer"
+    "heat-transfer",
+    "precision"
    ],
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": [
-    "pbl",
     "control",
+    "pbl",
     "intro-overview",
-    "materials"
+    "materials",
+    "machining",
+    "physics-chem-basics",
+    "programming"
    ],
    "required": [
     "数学Ⅰ〜Ⅳ、数学演習Ⅰ、物理学、物理実験、化学Ⅰ・Ⅱ、力学Ⅰ・Ⅱ、情報処理",
@@ -32873,8 +33100,8 @@
    "source_url": "https://www.chuo-u.ac.jp/uploads/2024/03/academics_faculties_science_guide_curriculum_2024curriculum_05_02.pdf",
    "faculty_page": "https://www.chuo-u.ac.jp/academics/faculties/advanced/",
    "researcher_search": [
-    "精密計測 https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%A6&kw=%E7%B2%BE%E5%AF%86%E8%A8%88%E6%B8%AC",
-    "伝熱工学 https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%A6&kw=%E4%BC%9D%E7%86%B1%E5%B7%A5%E5%AD%A6"
+    "伝熱工学 https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%A6&kw=%E4%BC%9D%E7%86%B1%E5%B7%A5%E5%AD%A6",
+    "精密計測 https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%A6&kw=%E7%B2%BE%E5%AF%86%E8%A8%88%E6%B8%AC"
    ],
    "basic": {
     "type": "私立",
@@ -33072,14 +33299,22 @@
    "university_name": "東京大学",
    "faculty": "工学部",
    "department": "機械工学科",
-   "year": null,
-   "status": "no_data",
-   "group_base": [],
+   "year": 2026,
+   "status": "required",
+   "group_base": [
+    "seminar-thesis",
+    "design-drawing"
+   ],
    "features": [],
    "weak_features": [],
-   "standard_type": null,
-   "shared_with_some": [],
-   "required": [],
+   "standard_type": true,
+   "shared_with_some": [
+    "pbl"
+   ],
+   "required": [
+    "機械工学総合演習第一・第二、創造設計演習",
+    "卒業論文"
+   ],
    "research_focus": [],
    "national_top10": [
     "材料力学、生産工学、設計工学およびその関連分野（4位）",
@@ -33088,8 +33323,8 @@
     "航空宇宙工学、船舶海洋工学およびその関連分野（3位）",
     "人間医工学およびその関連分野（1位）"
    ],
-   "note": "東大工学部の学科別必修は工学部便覧（UTokyo Accountのログインが必要）にあり、公開資料で確認できなかった。",
-   "source_url": null,
+   "note": "工学部便覧2026の「工学部専門科目 配当表」（全学サイトで公開）の◎（必修）から読んだ。○（限定選択）は含めない。",
+   "source_url": "https://www.u-tokyo.ac.jp/content/400283135.pdf",
    "faculty_page": "https://www.t.u-tokyo.ac.jp/foe",
    "researcher_search": [],
    "basic": {
@@ -33216,14 +33451,27 @@
    "university_name": "東京大学",
    "faculty": "工学部",
    "department": "航空宇宙工学科",
-   "year": null,
-   "status": "no_data",
-   "group_base": [],
-   "features": [],
+   "year": 2026,
+   "status": "required",
+   "group_base": [
+    "seminar-thesis",
+    "design-drawing",
+    "mech-lab"
+   ],
+   "features": [
+    "aero",
+    "ethics"
+   ],
    "weak_features": [],
-   "standard_type": null,
+   "standard_type": false,
    "shared_with_some": [],
-   "required": [],
+   "required": [
+    "数学及力学演習G",
+    "航空宇宙学製図第一・第二、航空宇宙システム学製図／推進学製図",
+    "航空宇宙システム学実験／推進学実験",
+    "航空宇宙学倫理",
+    "計画及製図、卒業論文"
+   ],
    "research_focus": [],
    "national_top10": [
     "材料力学、生産工学、設計工学およびその関連分野（4位）",
@@ -33232,10 +33480,13 @@
     "航空宇宙工学、船舶海洋工学およびその関連分野（3位）",
     "人間医工学およびその関連分野（1位）"
    ],
-   "note": "東大工学部の学科別必修は工学部便覧（UTokyo Accountのログインが必要）にあり、公開資料で確認できなかった。",
-   "source_url": null,
+   "note": "工学部便覧2026の「工学部専門科目 配当表」（全学サイトで公開）の◎（必修）から読んだ。○（限定選択）は含めない。",
+   "source_url": "https://www.u-tokyo.ac.jp/content/400283135.pdf",
    "faculty_page": "https://www.t.u-tokyo.ac.jp/foe",
-   "researcher_search": [],
+   "researcher_search": [
+    "航空宇宙 https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E8%88%AA%E7%A9%BA%E5%AE%87%E5%AE%99",
+    "技術者倫理 https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E6%8A%80%E8%A1%93%E8%80%85%E5%80%AB%E7%90%86"
+   ],
    "basic": {
     "type": "国立",
     "major": "工学",
@@ -33360,14 +33611,27 @@
    "university_name": "東京大学",
    "faculty": "工学部",
    "department": "精密工学科",
-   "year": null,
-   "status": "no_data",
-   "group_base": [],
-   "features": [],
+   "year": 2026,
+   "status": "required",
+   "group_base": [
+    "seminar-thesis"
+   ],
+   "features": [
+    "design-thinking",
+    "precision",
+    "shape-info"
+   ],
    "weak_features": [],
-   "standard_type": null,
-   "shared_with_some": [],
-   "required": [],
+   "standard_type": false,
+   "shared_with_some": [
+    "colloquium"
+   ],
+   "required": [
+    "CAD演習、デザイン演習",
+    "精密工学基礎演習、精密工学実践演習、シミュレーション演習",
+    "精密工学輪講・工場見学、英語プレゼンテーションA・B",
+    "精密工学卒業研究"
+   ],
    "research_focus": [],
    "national_top10": [
     "材料力学、生産工学、設計工学およびその関連分野（4位）",
@@ -33376,10 +33640,14 @@
     "航空宇宙工学、船舶海洋工学およびその関連分野（3位）",
     "人間医工学およびその関連分野（1位）"
    ],
-   "note": "東大工学部の学科別必修は工学部便覧（UTokyo Accountのログインが必要）にあり、公開資料で確認できなかった。",
-   "source_url": null,
+   "note": "工学部便覧2026の「工学部専門科目 配当表」（全学サイトで公開）の◎（必修）から読んだ。○（限定選択）は含めない。",
+   "source_url": "https://www.u-tokyo.ac.jp/content/400283135.pdf",
    "faculty_page": "https://www.t.u-tokyo.ac.jp/foe",
-   "researcher_search": [],
+   "researcher_search": [
+    "ビジュアルシンキング https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E3%83%93%E3%82%B8%E3%83%A5%E3%82%A2%E3%83%AB%E3%82%B7%E3%83%B3%E3%82%AD%E3%83%B3%E3%82%B0",
+    "精密計測 https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E7%B2%BE%E5%AF%86%E8%A8%88%E6%B8%AC",
+    "図形 https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E5%9B%B3%E5%BD%A2"
+   ],
    "basic": {
     "type": "国立",
     "major": "工学",
@@ -33507,11 +33775,10 @@
    "year": 2025,
    "status": "required",
    "group_base": [
-    "mech-4",
     "seminar-thesis",
     "design-drawing",
-    "mech-lab",
-    "programming"
+    "mech-4",
+    "mech-lab"
    ],
    "features": [
     "research-project"
@@ -33519,7 +33786,8 @@
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": [
-    "intro-overview"
+    "intro-overview",
+    "programming"
    ],
    "required": [
     "工業力学、機械系リテラシー、情報数理基礎",
@@ -33662,13 +33930,13 @@
      "source_url": "https://search.keinet.ne.jp/2210/general/border_rate"
     },
     "students": {
-     "total": 669.0,
-     "male": null,
-     "female": null,
+     "total": 665,
+     "male": 460,
+     "female": 205,
+     "year": 2026,
+     "source_url": "https://www.keio.ac.jp/fixed-files/2026-university.pdf",
      "level": "faculty",
-     "label": "医学部",
-     "year": 2025,
-     "source_url": "https://search.keinet.ne.jp/2210/outline/department"
+     "label": "医学部（大学公式）"
     },
     "progress": {
      "graduates": 108.0,
@@ -33970,13 +34238,13 @@
      "source_url": "https://search.keinet.ne.jp/2210/general/border_rate"
     },
     "students": {
-     "total": 452.0,
-     "male": null,
-     "female": null,
+     "total": 443,
+     "male": 20,
+     "female": 423,
+     "year": 2026,
+     "source_url": "https://www.keio.ac.jp/fixed-files/2026-university.pdf",
      "level": "faculty",
-     "label": "看護医療学部",
-     "year": 2025,
-     "source_url": "https://search.keinet.ne.jp/2210/outline/department"
+     "label": "看護医療学部（大学公式）"
     },
     "progress": {
      "graduates": 103.0,
@@ -34404,21 +34672,22 @@
    "group_base": [
     "analytical-physchem",
     "biochem-molbio",
-    "drug-info",
-    "hygiene",
     "organic-chem",
     "pharm-lab",
-    "pharmaceutics",
-    "pharmacology",
     "physiology",
+    "drug-info",
+    "hygiene",
+    "pharmaceutics",
     "clinical-practice",
-    "early-exposure",
     "natural-products",
+    "pharmacology",
     "regulatory"
    ],
-   "features": [],
+   "features": [
+    "early-exposure"
+   ],
    "weak_features": [],
-   "standard_type": true,
+   "standard_type": false,
    "shared_with_some": [],
    "required": [
     "早期体験学習（薬学科）、分析・物理化学1、有機化学1、生化学、機能生理学1、分子生物学、代謝生化学、微生物学、アドバンスト情報科学",
@@ -34454,13 +34723,13 @@
      "source_url": "https://search.keinet.ne.jp/2210/general/border_rate"
     },
     "students": {
-     "total": 1181.0,
-     "male": null,
-     "female": null,
+     "total": 1174,
+     "male": 498,
+     "female": 676,
+     "year": 2026,
+     "source_url": "https://www.keio.ac.jp/fixed-files/2026-university.pdf",
      "level": "faculty",
-     "label": "薬学部",
-     "year": 2025,
-     "source_url": "https://search.keinet.ne.jp/2210/outline/department"
+     "label": "薬学部（大学公式）"
     },
     "progress": {
      "graduates": 194.0,
@@ -34548,8 +34817,8 @@
    "status": "weak_only",
    "group_base": [
     "biochem-molbio",
-    "hygiene",
-    "physiology"
+    "physiology",
+    "hygiene"
    ],
    "features": [],
    "weak_features": [],
@@ -34586,13 +34855,13 @@
      "source_url": "https://search.keinet.ne.jp/2210/general/border_rate"
     },
     "students": {
-     "total": 1181.0,
-     "male": null,
-     "female": null,
+     "total": 1174,
+     "male": 498,
+     "female": 676,
+     "year": 2026,
+     "source_url": "https://www.keio.ac.jp/fixed-files/2026-university.pdf",
      "level": "faculty",
-     "label": "薬学部",
-     "year": 2025,
-     "source_url": "https://search.keinet.ne.jp/2210/outline/department"
+     "label": "薬学部（大学公式）"
     },
     "progress": {
      "graduates": 194.0,
@@ -34681,23 +34950,23 @@
    "group_base": [
     "analytical-physchem",
     "biochem-molbio",
-    "drug-info",
-    "hygiene",
     "organic-chem",
     "pharm-lab",
-    "pharmaceutics",
-    "pharmacology",
     "physiology",
+    "drug-info",
+    "hygiene",
+    "pharmaceutics",
+    "seminar-thesis",
     "clinical-practice",
-    "early-exposure",
     "natural-products",
-    "pathophysiology",
-    "regulatory",
-    "seminar-thesis"
+    "pharmacology",
+    "regulatory"
    ],
    "features": [
     "communication",
-    "self-medication"
+    "self-medication",
+    "early-exposure",
+    "pathophysiology"
    ],
    "weak_features": [],
    "standard_type": false,
@@ -34718,7 +34987,8 @@
    "faculty_page": "https://www.tus.ac.jp/academics/faculty/pharmaceuticalsciences/",
    "researcher_search": [
     "医療コミュニケーション https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%90%86%E7%A7%91%E5%A4%A7%E5%AD%A6&kw=%E5%8C%BB%E7%99%82%E3%82%B3%E3%83%9F%E3%83%A5%E3%83%8B%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3",
-    "セルフメディケーション https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%90%86%E7%A7%91%E5%A4%A7%E5%AD%A6&kw=%E3%82%BB%E3%83%AB%E3%83%95%E3%83%A1%E3%83%87%E3%82%A3%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3"
+    "セルフメディケーション https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%90%86%E7%A7%91%E5%A4%A7%E5%AD%A6&kw=%E3%82%BB%E3%83%AB%E3%83%95%E3%83%A1%E3%83%87%E3%82%A3%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3",
+    "病態 https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%90%86%E7%A7%91%E5%A4%A7%E5%AD%A6&kw=%E7%97%85%E6%85%8B"
    ],
    "basic": {
     "type": "私立",
@@ -34781,18 +35051,18 @@
    "group_base": [
     "analytical-physchem",
     "biochem-molbio",
-    "drug-info",
-    "hygiene",
     "organic-chem",
     "pharm-lab",
-    "pharmaceutics",
-    "pharmacology",
     "physiology",
-    "pathophysiology",
-    "seminar-thesis"
+    "drug-info",
+    "hygiene",
+    "pharmaceutics",
+    "seminar-thesis",
+    "pharmacology"
    ],
    "features": [
-    "career"
+    "career",
+    "pathophysiology"
    ],
    "weak_features": [],
    "standard_type": false,
@@ -34810,7 +35080,9 @@
    "note": "4年制（薬剤師国家試験の受験資格なし）。科目系統図の記号をテキストで読み取り。",
    "source_url": "https://www.tus.ac.jp/academics/subject_system/files/yaku_souyaku_fac_system_2026.pdf",
    "faculty_page": "https://www.tus.ac.jp/academics/faculty/pharmaceuticalsciences/",
-   "researcher_search": [],
+   "researcher_search": [
+    "病態 https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%90%86%E7%A7%91%E5%A4%A7%E5%AD%A6&kw=%E7%97%85%E6%85%8B"
+   ],
    "basic": {
     "type": "私立",
     "major": "保健",
@@ -34867,20 +35139,32 @@
    "university_name": "東京大学",
    "faculty": "薬学部",
    "department": "薬科学科",
-   "year": null,
-   "status": "no_data",
-   "group_base": [],
+   "year": 2026,
+   "status": "required",
+   "group_base": [
+    "analytical-physchem",
+    "biochem-molbio",
+    "organic-chem",
+    "pharm-lab",
+    "physiology",
+    "pharmaceutics",
+    "seminar-thesis"
+   ],
    "features": [],
    "weak_features": [],
-   "standard_type": null,
+   "standard_type": true,
    "shared_with_some": [],
-   "required": [],
+   "required": [
+    "両学科共通: 有機化学Ⅰ〜Ⅵ、物理化学Ⅰ〜Ⅲ、分析化学Ⅰ・Ⅱ、分子生物学、細胞生物学、機能形態学、機能生物学、放射化学、薬学概論、薬物動態制御学",
+    "医薬化学Ⅰ・Ⅱ",
+    "薬学実習Ⅰ〜Ⅴ、薬学卒業実習"
+   ],
    "research_focus": [],
    "national_top10": [
     "薬学およびその関連分野（1位）"
    ],
-   "note": "東大薬学部の学科別必修は公開資料で確認できなかった（学部便覧はログイン制）。",
-   "source_url": null,
+   "note": "薬学部便覧2026の授業科目一覧の印（④薬科学科の必修、⑥薬学科の必修）から読んだ。",
+   "source_url": "https://www.u-tokyo.ac.jp/content/400283148.pdf",
    "faculty_page": "https://www.f.u-tokyo.ac.jp/",
    "researcher_search": [],
    "basic": {
@@ -34961,20 +35245,36 @@
    "university_name": "東京大学",
    "faculty": "薬学部",
    "department": "薬学科",
-   "year": null,
-   "status": "no_data",
-   "group_base": [],
+   "year": 2026,
+   "status": "required",
+   "group_base": [
+    "analytical-physchem",
+    "biochem-molbio",
+    "organic-chem",
+    "pharm-lab",
+    "physiology",
+    "drug-info",
+    "hygiene",
+    "seminar-thesis",
+    "clinical-practice",
+    "natural-products",
+    "regulatory"
+   ],
    "features": [],
    "weak_features": [],
-   "standard_type": null,
+   "standard_type": true,
    "shared_with_some": [],
-   "required": [],
+   "required": [
+    "両学科共通: 有機化学Ⅰ〜Ⅵ、物理化学Ⅰ〜Ⅲ、分析化学Ⅰ・Ⅱ、分子生物学、細胞生物学、機能形態学、機能生物学、放射化学、薬学概論、薬物動態制御学",
+    "衛生化学、公衆衛生学、天然物化学、製剤設計学、医薬品情報学、医薬品安全性学、医薬品評価科学、疾患代謝学、薬事法・特許法",
+    "薬学実習Ⅰ〜Ⅵ、薬学実務実習Ⅰ〜Ⅳ、薬学卒業実習"
+   ],
    "research_focus": [],
    "national_top10": [
     "薬学およびその関連分野（1位）"
    ],
-   "note": "東大薬学部の学科別必修は公開資料で確認できなかった（学部便覧はログイン制）。",
-   "source_url": null,
+   "note": "薬学部便覧2026の授業科目一覧の印（④薬科学科の必修、⑥薬学科の必修）から読んだ。",
+   "source_url": "https://www.u-tokyo.ac.jp/content/400283148.pdf",
    "faculty_page": "https://www.f.u-tokyo.ac.jp/",
    "researcher_search": [],
    "basic": {
@@ -36023,13 +36323,13 @@
      "source_url": "https://search.keinet.ne.jp/2210/general/border_rate"
     },
     "students": {
-     "total": 4027.0,
-     "male": null,
-     "female": null,
+     "total": 4036,
+     "male": 3085,
+     "female": 951,
+     "year": 2026,
+     "source_url": "https://www.keio.ac.jp/fixed-files/2026-university.pdf",
      "level": "faculty",
-     "label": "理工学部",
-     "year": 2025,
-     "source_url": "https://search.keinet.ne.jp/2210/outline/department"
+     "label": "理工学部（大学公式）"
     },
     "progress": {
      "graduates": 876.0,
@@ -36170,13 +36470,13 @@
      "source_url": "https://search.keinet.ne.jp/2210/general/border_rate"
     },
     "students": {
-     "total": 4027.0,
-     "male": null,
-     "female": null,
+     "total": 4036,
+     "male": 3085,
+     "female": 951,
+     "year": 2026,
+     "source_url": "https://www.keio.ac.jp/fixed-files/2026-university.pdf",
      "level": "faculty",
-     "label": "理工学部",
-     "year": 2025,
-     "source_url": "https://search.keinet.ne.jp/2210/outline/department"
+     "label": "理工学部（大学公式）"
     },
     "progress": {
      "graduates": 876.0,
@@ -37259,8 +37559,8 @@
     "math-physics"
    ],
    "features": [
-    "optics-solid",
-    "chem-bio-basics"
+    "chem-bio-basics",
+    "optics-solid"
    ],
    "weak_features": [],
    "standard_type": false,
@@ -37348,14 +37648,29 @@
    "university_name": "東京大学",
    "faculty": "工学部",
    "department": "物理工学科",
-   "year": null,
-   "status": "no_data",
-   "group_base": [],
-   "features": [],
+   "year": 2026,
+   "status": "required",
+   "group_base": [
+    "seminar-thesis",
+    "phys-lab",
+    "math-physics"
+   ],
+   "features": [
+    "optics-solid"
+   ],
    "weak_features": [],
-   "standard_type": null,
-   "shared_with_some": [],
-   "required": [],
+   "standard_type": false,
+   "shared_with_some": [
+    "em",
+    "quantum",
+    "stat-mech"
+   ],
+   "required": [
+    "数学1D・2D、数学及力学演習I",
+    "電磁気学第二、統計力学第一・第二、量子力学第二",
+    "固体物理第一",
+    "物理実験の基礎、物理工学実験法、物理工学基礎演習、物理工学実験第一・第二、物理工学倫理"
+   ],
    "research_focus": [
     "物性物理学およびその関連分野",
     "素粒子、原子核、宇宙物理学およびその関連分野",
@@ -37371,10 +37686,12 @@
     "応用物理物性およびその関連分野（1位）",
     "応用物理工学およびその関連分野（2位）"
    ],
-   "note": "工学部の学科別必修科目を公開資料で確認できなかった（工学部便覧はUTokyo Accountのログインが必要）。",
-   "source_url": null,
+   "note": "工学部便覧2026の「工学部専門科目 配当表」（全学サイトで公開）の◎（必修）から読んだ。○（限定選択）は含めない。",
+   "source_url": "https://www.u-tokyo.ac.jp/content/400283135.pdf",
    "faculty_page": "https://www.t.u-tokyo.ac.jp/foe",
-   "researcher_search": [],
+   "researcher_search": [
+    "物性 https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E7%89%A9%E6%80%A7"
+   ],
    "basic": {
     "type": "国立",
     "major": "理学",
@@ -38414,13 +38731,13 @@
      "source_url": "https://search.keinet.ne.jp/2210/general/border_rate"
     },
     "students": {
-     "total": 1944.0,
-     "male": null,
-     "female": null,
+     "total": 1949,
+     "male": 1085,
+     "female": 864,
+     "year": 2026,
+     "source_url": "https://www.keio.ac.jp/fixed-files/2026-university.pdf",
      "level": "faculty",
-     "label": "総合政策学部",
-     "year": 2025,
-     "source_url": "https://search.keinet.ne.jp/2210/outline/department"
+     "label": "総合政策学部（大学公式）"
     },
     "progress": {
      "graduates": 396.0,
@@ -39410,13 +39727,13 @@
      "source_url": "https://search.keinet.ne.jp/2210/general/border_rate"
     },
     "students": {
-     "total": 5230.0,
-     "male": null,
-     "female": null,
+     "total": 5183,
+     "male": 3104,
+     "female": 2079,
+     "year": 2026,
+     "source_url": "https://www.keio.ac.jp/fixed-files/2026-university.pdf",
      "level": "faculty",
-     "label": "法学部",
-     "year": 2025,
-     "source_url": "https://search.keinet.ne.jp/2210/outline/department"
+     "label": "法学部（大学公式）"
     },
     "progress": {
      "graduates": 1158.0,
@@ -42935,13 +43252,13 @@
      "source_url": "https://search.keinet.ne.jp/2210/general/border_rate"
     },
     "students": {
-     "total": 4027.0,
-     "male": null,
-     "female": null,
+     "total": 4036,
+     "male": 3085,
+     "female": 951,
+     "year": 2026,
+     "source_url": "https://www.keio.ac.jp/fixed-files/2026-university.pdf",
      "level": "faculty",
-     "label": "理工学部",
-     "year": 2025,
-     "source_url": "https://search.keinet.ne.jp/2210/outline/department"
+     "label": "理工学部（大学公式）"
     },
     "progress": {
      "graduates": 876.0,
@@ -43088,13 +43405,13 @@
      "source_url": "https://search.keinet.ne.jp/2210/general/border_rate"
     },
     "students": {
-     "total": 4027.0,
-     "male": null,
-     "female": null,
+     "total": 4036,
+     "male": 3085,
+     "female": 951,
+     "year": 2026,
+     "source_url": "https://www.keio.ac.jp/fixed-files/2026-university.pdf",
      "level": "faculty",
-     "label": "理工学部",
-     "year": 2025,
-     "source_url": "https://search.keinet.ne.jp/2210/outline/department"
+     "label": "理工学部（大学公式）"
     },
     "progress": {
      "graduates": 876.0,
@@ -43771,20 +44088,28 @@
    "university_name": "東京大学",
    "faculty": "工学部",
    "department": "システム創成学科",
-   "year": null,
-   "status": "no_data",
-   "group_base": [],
-   "features": [],
+   "year": 2026,
+   "status": "required",
+   "group_base": [
+    "seminar-thesis"
+   ],
+   "features": [
+    "project-ladder"
+   ],
    "weak_features": [],
-   "standard_type": null,
+   "standard_type": false,
    "shared_with_some": [],
-   "required": [],
+   "required": [
+    "動機付けプロジェクト（2年）",
+    "基礎プロジェクト、応用プロジェクト（3年）",
+    "領域プロジェクト1（4年）、卒業研究（3コースとも同じ構成）"
+   ],
    "research_focus": [],
    "national_top10": [
     "社会システム工学、安全工学、防災工学およびその関連分野（1位）"
    ],
-   "note": "東大工学部の学科別必修は工学部便覧（UTokyo Accountのログインが必要）にあり、公開資料で確認できなかった。",
-   "source_url": null,
+   "note": "工学部便覧2026の「工学部専門科目 配当表」（全学サイトで公開）の◎（必修）から読んだ。○（限定選択）は含めない。",
+   "source_url": "https://www.u-tokyo.ac.jp/content/400283135.pdf",
    "faculty_page": "https://www.t.u-tokyo.ac.jp/foe",
    "researcher_search": [],
    "basic": {
@@ -44981,6 +45306,10 @@
    "human-physiology": {
     "label": "解剖生理学・生化学（人の体の仕組み）",
     "explanation": "人の体がどう作られ、どう動いているかを学びます。栄養を考えるための土台です。"
+   },
+   "vet-clinical": {
+    "label": "獣医学の基礎から臨床（小動物・産業動物）までほぼ全科目が必修",
+    "explanation": "動物の体の仕組みや病気の基礎から、犬猫などの小動物と牛馬などの産業動物の診察・手術まで、獣医師になるための科目をほぼすべて必修で学ぶ仕組みです。"
    }
   },
   "applied-chemistry-materials": {
@@ -46589,6 +46918,18 @@
    "clusters": {
     "label": "7つの科目群（クラスター）から学ぶ",
     "explanation": "7つの科目群から選んで学び、幅広さと専門性を両立させる仕組みです。"
+   },
+   "area-language": {
+    "label": "地域研究と専門の外国語（言語専門科目）",
+    "explanation": "世界の地域を、その土地の言葉で書かれた資料を読みながら研究するために、英語やフランス語、アラビア語などの外国語を専門科目として学ぶ仕組みです。"
+   },
+   "course-core": {
+    "label": "コースごとの基礎論・基礎演習が必修（学科共通の必修はない）",
+    "explanation": "学科の中にいくつものコースがあり、選んだコースの入口になる講義と演習を必ず取る仕組みです。学科全体で同じ科目を取るわけではありません。"
+   },
+   "integrated-seminar": {
+    "label": "コースを越えた統合自然科学セミナー",
+    "explanation": "数学・物理・化学・生命・心理・スポーツなど違う分野の学生が一緒に参加し、分野をまたいで自然科学を考えるセミナーです。"
    }
   },
   "mathematics": {
@@ -47439,6 +47780,10 @@
    "research-project": {
     "label": "研究プロジェクト（学士課程の研究体験）",
     "explanation": "学部生のうちから研究室で本物の研究に参加する科目です。"
+   },
+   "project-ladder": {
+    "label": "プロジェクト科目を学年ごとに積み上げる",
+    "explanation": "2年の動機付けから3年の基礎・応用、4年の領域プロジェクトへと、チームで課題に取り組む演習が毎年続く仕組みです。"
    }
   },
   "tourism": {

@@ -288,34 +288,64 @@
    "university": "utokyo",
    "faculty": "工学部",
    "department": "機械工学科",
-   "year": null,
-   "required": [],
-   "tags": [],
+   "year": 2026,
+   "required": [
+    "機械工学総合演習第一・第二、創造設計演習",
+    "卒業論文"
+   ],
+   "tags": [
+    "design-drawing",
+    "pbl",
+    "seminar-thesis"
+   ],
    "reference": [],
-   "note": "東大工学部の学科別必修は工学部便覧（UTokyo Accountのログインが必要）にあり、公開資料で確認できなかった。",
-   "source_url": null
+   "note": "工学部便覧2026の「工学部専門科目 配当表」（全学サイトで公開）の◎（必修）から読んだ。○（限定選択）は含めない。",
+   "source_url": "https://www.u-tokyo.ac.jp/content/400283135.pdf"
   },
   {
    "university": "utokyo",
    "faculty": "工学部",
    "department": "航空宇宙工学科",
-   "year": null,
-   "required": [],
-   "tags": [],
+   "year": 2026,
+   "required": [
+    "数学及力学演習G",
+    "航空宇宙学製図第一・第二、航空宇宙システム学製図／推進学製図",
+    "航空宇宙システム学実験／推進学実験",
+    "航空宇宙学倫理",
+    "計画及製図、卒業論文"
+   ],
+   "tags": [
+    "aero",
+    "design-drawing",
+    "mech-lab",
+    "ethics",
+    "seminar-thesis"
+   ],
    "reference": [],
-   "note": "東大工学部の学科別必修は工学部便覧（UTokyo Accountのログインが必要）にあり、公開資料で確認できなかった。",
-   "source_url": null
+   "note": "工学部便覧2026の「工学部専門科目 配当表」（全学サイトで公開）の◎（必修）から読んだ。○（限定選択）は含めない。",
+   "source_url": "https://www.u-tokyo.ac.jp/content/400283135.pdf"
   },
   {
    "university": "utokyo",
    "faculty": "工学部",
    "department": "精密工学科",
-   "year": null,
-   "required": [],
-   "tags": [],
+   "year": 2026,
+   "required": [
+    "CAD演習、デザイン演習",
+    "精密工学基礎演習、精密工学実践演習、シミュレーション演習",
+    "精密工学輪講・工場見学、英語プレゼンテーションA・B",
+    "精密工学卒業研究"
+   ],
+   "tags": [
+    "shape-info",
+    "design-thinking",
+    "precision",
+    "colloquium",
+    "seminar-thesis"
+   ],
    "reference": [],
-   "note": "東大工学部の学科別必修は工学部便覧（UTokyo Accountのログインが必要）にあり、公開資料で確認できなかった。",
-   "source_url": null
+   "note": "工学部便覧2026の「工学部専門科目 配当表」（全学サイトで公開）の◎（必修）から読んだ。○（限定選択）は含めない。",
+   "source_url": "https://www.u-tokyo.ac.jp/content/400283135.pdf"
   },
   {
    "university": "isct",

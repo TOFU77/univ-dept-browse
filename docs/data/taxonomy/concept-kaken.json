@@ -4,7 +4,7 @@
   "generated_by": "scripts/concept_kaken_map.py",
   "retrieved": "2026-12-20",
   "stats": {
-   "override": 635,
+   "override": 640,
    "match": 0,
    "cross": 0,
    "fallback": 0,
@@ -4354,6 +4354,55 @@
    },
    {
     "code": "01030",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "systems-management-eng/project-ladder": [
+   {
+    "code": "25010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "25020",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "agriculture-food/vet-clinical": [
+   {
+    "code": "42020",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "42010",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "liberal-arts-interdisciplinary/area-language": [
+   {
+    "code": "80010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "02100",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "liberal-arts-interdisciplinary/course-core": [],
+  "liberal-arts-interdisciplinary/integrated-seminar": [
+   {
+    "code": "13010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "43040",
     "score": 1.0,
     "how": "manual"
    }

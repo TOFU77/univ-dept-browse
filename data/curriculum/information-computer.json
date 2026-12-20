@@ -537,34 +537,59 @@
    "university": "utokyo",
    "faculty": "工学部",
    "department": "機械情報工学科",
-   "year": null,
-   "required": [],
-   "tags": [],
+   "year": 2026,
+   "required": [
+    "機械工学総合演習第一・第二",
+    "メカトロニクス設計演習、ロボットシステム演習、知能ソフトウェア演習",
+    "卒業論文"
+   ],
+   "tags": [
+    "robotics",
+    "programming",
+    "seminar-thesis"
+   ],
    "reference": [],
-   "note": "東大工学部の学科別必修は工学部便覧（UTokyo Accountのログインが必要）にあり、公開資料で確認できなかった。",
-   "source_url": null
+   "note": "工学部便覧2026の「工学部専門科目 配当表」（全学サイトで公開）の◎（必修）から読んだ。○（限定選択）は含めない。",
+   "source_url": "https://www.u-tokyo.ac.jp/content/400283135.pdf"
   },
   {
    "university": "utokyo",
    "faculty": "工学部",
    "department": "電子情報工学科",
-   "year": null,
-   "required": [],
-   "tags": [],
+   "year": 2026,
+   "required": [
+    "電気回路理論第一、電気電子数学演習、電磁気学I",
+    "ソフトウエアI・II",
+    "電気電子情報実験・演習第一・第二",
+    "卒業論文"
+   ],
+   "tags": [
+    "electrical-basics",
+    "programming",
+    "math-basics",
+    "info-lab",
+    "seminar-thesis"
+   ],
    "reference": [],
-   "note": "東大工学部の学科別必修は工学部便覧（UTokyo Accountのログインが必要）にあり、公開資料で確認できなかった。",
-   "source_url": null
+   "note": "工学部便覧2026の「工学部専門科目 配当表」（全学サイトで公開）の◎（必修）から読んだ。○（限定選択）は含めない。",
+   "source_url": "https://www.u-tokyo.ac.jp/content/400283135.pdf"
   },
   {
    "university": "utokyo",
    "faculty": "工学部",
    "department": "計数工学科",
-   "year": null,
-   "required": [],
-   "tags": [],
+   "year": 2026,
+   "required": [
+    "数学1D・2D、数学及力学演習I",
+    "計数工学プログラミング演習"
+   ],
+   "tags": [
+    "math-basics",
+    "programming"
+   ],
    "reference": [],
-   "note": "東大工学部の学科別必修は工学部便覧（UTokyo Accountのログインが必要）にあり、公開資料で確認できなかった。",
-   "source_url": null
+   "note": "工学部便覧2026の「工学部専門科目 配当表」（全学サイトで公開）の◎（必修）から読んだ。○（限定選択）は含めない。",
+   "source_url": "https://www.u-tokyo.ac.jp/content/400283135.pdf"
   },
   {
    "university": "utokyo",

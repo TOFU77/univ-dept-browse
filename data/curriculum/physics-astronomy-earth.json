@@ -390,12 +390,25 @@
    "university": "utokyo",
    "faculty": "工学部",
    "department": "物理工学科",
-   "year": null,
-   "required": [],
-   "tags": [],
+   "year": 2026,
+   "required": [
+    "数学1D・2D、数学及力学演習I",
+    "電磁気学第二、統計力学第一・第二、量子力学第二",
+    "固体物理第一",
+    "物理実験の基礎、物理工学実験法、物理工学基礎演習、物理工学実験第一・第二、物理工学倫理"
+   ],
+   "tags": [
+    "math-physics",
+    "em",
+    "stat-mech",
+    "quantum",
+    "optics-solid",
+    "phys-lab",
+    "seminar-thesis"
+   ],
    "reference": [],
-   "note": "工学部の学科別必修科目を公開資料で確認できなかった（工学部便覧はUTokyo Accountのログインが必要）。",
-   "source_url": null
+   "note": "工学部便覧2026の「工学部専門科目 配当表」（全学サイトで公開）の◎（必修）から読んだ。○（限定選択）は含めない。",
+   "source_url": "https://www.u-tokyo.ac.jp/content/400283135.pdf"
   },
   {
    "university": "utokyo",

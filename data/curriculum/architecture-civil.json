@@ -330,34 +330,58 @@
    "university": "utokyo",
    "faculty": "工学部",
    "department": "社会基盤学科",
-   "year": null,
-   "required": [],
-   "tags": [],
+   "year": 2026,
+   "required": [
+    "フィールド演習",
+    "社会基盤プロジェクト（卒研）"
+   ],
+   "tags": [
+    "field-practice",
+    "seminar-thesis"
+   ],
    "reference": [],
-   "note": "東大工学部の学科別必修は工学部便覧（UTokyo Accountのログインが必要）にあり、公開資料で確認できなかった。",
-   "source_url": null
+   "note": "工学部便覧2026の「工学部専門科目 配当表」（全学サイトで公開）の◎（必修）から読んだ。○（限定選択）は含めない。",
+   "source_url": "https://www.u-tokyo.ac.jp/content/400283135.pdf"
   },
   {
    "university": "utokyo",
    "faculty": "工学部",
    "department": "建築学科",
-   "year": null,
-   "required": [],
-   "tags": [],
+   "year": 2026,
+   "required": [
+    "建築設計製図第一・第二、建築設計基礎第一・第二",
+    "卒業考査、（建築）卒業論文、卒業制作"
+   ],
+   "tags": [
+    "design-studio",
+    "drawing-intro",
+    "seminar-thesis"
+   ],
    "reference": [],
-   "note": "東大工学部の学科別必修は工学部便覧（UTokyo Accountのログインが必要）にあり、公開資料で確認できなかった。",
-   "source_url": null
+   "note": "工学部便覧2026の「工学部専門科目 配当表」（全学サイトで公開）の◎（必修）から読んだ。○（限定選択）は含めない。",
+   "source_url": "https://www.u-tokyo.ac.jp/content/400283135.pdf"
   },
   {
    "university": "utokyo",
    "faculty": "工学部",
    "department": "都市工学科",
-   "year": null,
-   "required": [],
-   "tags": [],
+   "year": 2026,
+   "required": [
+    "環境計画基礎演習、都市工学設計製図",
+    "都市工学演習A第一〜第三（計画）、都市工学演習B第一〜第三（環境）",
+    "環境工学実験演習第一・第二",
+    "（都市）卒業研究"
+   ],
+   "tags": [
+    "arch-planning",
+    "design-studio",
+    "water-env",
+    "field-practice",
+    "seminar-thesis"
+   ],
    "reference": [],
-   "note": "東大工学部の学科別必修は工学部便覧（UTokyo Accountのログインが必要）にあり、公開資料で確認できなかった。",
-   "source_url": null
+   "note": "工学部便覧2026の「工学部専門科目 配当表」（全学サイトで公開）の◎（必修）から読んだ。○（限定選択）は含めない。",
+   "source_url": "https://www.u-tokyo.ac.jp/content/400283135.pdf"
   },
   {
    "university": "isct",

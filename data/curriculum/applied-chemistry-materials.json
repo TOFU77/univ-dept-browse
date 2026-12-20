@@ -311,45 +311,86 @@
    "university": "utokyo",
    "faculty": "工学部",
    "department": "マテリアル工学科",
-   "year": null,
-   "required": [],
-   "tags": [],
+   "year": 2026,
+   "required": [
+    "基礎熱力学",
+    "マテリアル工学実験I・II",
+    "マテリアル工学卒業論文輪講、マテリアル工学演習、マテリアル工学卒業論文"
+   ],
+   "tags": [
+    "materials-sci",
+    "materials-lab",
+    "colloquium",
+    "seminar-thesis"
+   ],
    "reference": [],
-   "note": "東大工学部の学科別必修は工学部便覧（UTokyo Accountのログインが必要）にあり、公開資料で確認できなかった。",
-   "source_url": null
+   "note": "工学部便覧2026の「工学部専門科目 配当表」（全学サイトで公開）の◎（必修）から読んだ。○（限定選択）は含めない。",
+   "source_url": "https://www.u-tokyo.ac.jp/content/400283135.pdf"
   },
   {
    "university": "utokyo",
    "faculty": "工学部",
    "department": "応用化学科",
-   "year": null,
-   "required": [],
-   "tags": [],
+   "year": 2026,
+   "required": [
+    "分析化学・有機化学・物理化学・化学工学の実験及演習",
+    "コンピュテーショナル化学演習",
+    "化学・生命系実験及演習1・2、卒業論文（応用化学）"
+   ],
+   "tags": [
+    "chem-lab",
+    "analytical-chem",
+    "organic-chem",
+    "physical-chem",
+    "chem-info",
+    "seminar-thesis"
+   ],
    "reference": [],
-   "note": "東大工学部の学科別必修は工学部便覧（UTokyo Accountのログインが必要）にあり、公開資料で確認できなかった。",
-   "source_url": null
+   "note": "工学部便覧2026の「工学部専門科目 配当表」（全学サイトで公開）の◎（必修）から読んだ。○（限定選択）は含めない。",
+   "source_url": "https://www.u-tokyo.ac.jp/content/400283135.pdf"
   },
   {
    "university": "utokyo",
    "faculty": "工学部",
    "department": "化学システム工学科",
-   "year": null,
-   "required": [],
-   "tags": [],
+   "year": 2026,
+   "required": [
+    "分析化学・有機化学・物理化学・化学工学の実験及演習",
+    "コンピュテーショナル化学演習",
+    "化学・生命系実験及演習1・2、卒業論文（化学システム工学）"
+   ],
+   "tags": [
+    "chem-lab",
+    "chem-eng",
+    "chem-info",
+    "seminar-thesis"
+   ],
    "reference": [],
-   "note": "東大工学部の学科別必修は工学部便覧（UTokyo Accountのログインが必要）にあり、公開資料で確認できなかった。",
-   "source_url": null
+   "note": "工学部便覧2026の「工学部専門科目 配当表」（全学サイトで公開）の◎（必修）から読んだ。○（限定選択）は含めない。",
+   "source_url": "https://www.u-tokyo.ac.jp/content/400283135.pdf"
   },
   {
    "university": "utokyo",
    "faculty": "工学部",
    "department": "化学生命工学科",
-   "year": null,
-   "required": [],
-   "tags": [],
+   "year": 2026,
+   "required": [
+    "有機化学実験及演習、生命工学実験及演習",
+    "コンピュテーショナル化学演習",
+    "化学・生命研究倫理、化学生命工学最前線",
+    "化学・生命系実験及演習1・2、卒業論文（化学生命工学）"
+   ],
+   "tags": [
+    "chem-lab",
+    "biochem",
+    "organic-chem",
+    "chem-info",
+    "intro-overview",
+    "seminar-thesis"
+   ],
    "reference": [],
-   "note": "東大工学部の学科別必修は工学部便覧（UTokyo Accountのログインが必要）にあり、公開資料で確認できなかった。",
-   "source_url": null
+   "note": "工学部便覧2026の「工学部専門科目 配当表」（全学サイトで公開）の◎（必修）から読んだ。○（限定選択）は含めない。",
+   "source_url": "https://www.u-tokyo.ac.jp/content/400283135.pdf"
   },
   {
    "university": "isct",

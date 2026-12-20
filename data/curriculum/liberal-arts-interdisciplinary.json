@@ -31,7 +31,10 @@
   "cross-discipline-ge": "人文・社会・自然の各分野から必修（文理横断）",
   "major-choice-later": "入学後にメジャー（専攻）を選ぶ",
   "econ-issues-world": "Economics in the World／Issues in the World",
-  "clusters": "7つの科目群（クラスター）から学ぶ"
+  "clusters": "7つの科目群（クラスター）から学ぶ",
+  "area-language": "地域研究と専門の外国語（言語専門科目）",
+  "course-core": "コースごとの基礎論・基礎演習が必修（学科共通の必修はない）",
+  "integrated-seminar": "コースを越えた統合自然科学セミナー"
  },
  "departments": [
   {
@@ -252,34 +255,53 @@
    "university": "utokyo",
    "faculty": "教養学部",
    "department": "教養学科",
-   "year": null,
-   "required": [],
-   "tags": [],
+   "year": 2026,
+   "required": [
+    "言語専門科目（英語、フランス語、ドイツ語、ロシア語、中国語、スペイン語、アラビア語など）",
+    "各コースの基礎論・基礎演習（例: 文化人類学基礎論・基礎演習、フィールド演習、表象文化基礎論・基礎論演習）",
+    "卒業論文演習"
+   ],
+   "tags": [
+    "area-language",
+    "course-core",
+    "seminar-thesis"
+   ],
    "reference": [],
-   "note": "教養学部後期課程は多数のコースに分かれ、学科共通の必修を公開資料で確認できなかった。",
-   "source_url": null
+   "note": "教養学部便覧Ⅱ（後期課程）2026の学科科目表（全学サイトの抜粋版、画像）から読んだ。必修はコースごとに決まっている。",
+   "source_url": "https://www.u-tokyo.ac.jp/content/400283147.pdf"
   },
   {
    "university": "utokyo",
    "faculty": "教養学部",
    "department": "学際科学科",
-   "year": null,
-   "required": [],
-   "tags": [],
+   "year": 2026,
+   "required": [
+    "各コースの概論・基礎演習（例: 科学技術論コースの科学哲学概論・応用倫理学概論、地理・空間コースの自然環境論・地理情報分析基礎Ⅰ・Ⅱ）"
+   ],
+   "tags": [
+    "course-core",
+    "science-ethics-elsi"
+   ],
    "reference": [],
-   "note": "教養学部後期課程は多数のコースに分かれ、学科共通の必修を公開資料で確認できなかった。",
-   "source_url": null
+   "note": "教養学部便覧Ⅱ（後期課程）2026の学科科目表（全学サイトの抜粋版、画像）から読んだ。必修はコースごとに決まっている。",
+   "source_url": "https://www.u-tokyo.ac.jp/content/400283147.pdf"
   },
   {
    "university": "utokyo",
    "faculty": "教養学部",
    "department": "統合自然科学科",
-   "year": null,
-   "required": [],
-   "tags": [],
+   "year": 2026,
+   "required": [
+    "統合自然科学セミナー（学科共通）",
+    "各コースのセミナー・実験・演習（例: 数理科学セミナーⅠ〜Ⅲ、物質科学実験Ⅰ〜Ⅲ、数理科学演習Ⅰ・Ⅱ）"
+   ],
+   "tags": [
+    "integrated-seminar",
+    "course-core"
+   ],
    "reference": [],
-   "note": "教養学部後期課程は多数のコースに分かれ、学科共通の必修を公開資料で確認できなかった。",
-   "source_url": null
+   "note": "教養学部便覧Ⅱ（後期課程）2026の学科科目表（全学サイトの抜粋版、画像）から読んだ。必修はコースごとに決まっている。",
+   "source_url": "https://www.u-tokyo.ac.jp/content/400283147.pdf"
   }
  ]
 }

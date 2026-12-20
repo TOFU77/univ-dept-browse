@@ -25,7 +25,8 @@
   "gatekeeping": "指定科目の単位で進級を判定",
   "colloquium": "輪講・ゼミ",
   "seminar-thesis": "卒業研究が必修",
-  "research-project": "研究プロジェクト（学士課程の研究体験）"
+  "research-project": "研究プロジェクト（学士課程の研究体験）",
+  "project-ladder": "プロジェクト科目を学年ごとに積み上げる"
  },
  "departments": [
   {
@@ -191,12 +192,19 @@
    "university": "utokyo",
    "faculty": "工学部",
    "department": "システム創成学科",
-   "year": null,
-   "required": [],
-   "tags": [],
+   "year": 2026,
+   "required": [
+    "動機付けプロジェクト（2年）",
+    "基礎プロジェクト、応用プロジェクト（3年）",
+    "領域プロジェクト1（4年）、卒業研究（3コースとも同じ構成）"
+   ],
+   "tags": [
+    "project-ladder",
+    "seminar-thesis"
+   ],
    "reference": [],
-   "note": "東大工学部の学科別必修は工学部便覧（UTokyo Accountのログインが必要）にあり、公開資料で確認できなかった。",
-   "source_url": null
+   "note": "工学部便覧2026の「工学部専門科目 配当表」（全学サイトで公開）の◎（必修）から読んだ。○（限定選択）は含めない。",
+   "source_url": "https://www.u-tokyo.ac.jp/content/400283135.pdf"
   },
   {
    "university": "isct",

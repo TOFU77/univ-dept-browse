@@ -120,17 +120,17 @@
     {
      "concept": "em",
      "label": "電磁気学",
-     "departments_with_it": 10
+     "departments_with_it": 11
     },
     {
      "concept": "quantum",
      "label": "量子力学",
-     "departments_with_it": 10
+     "departments_with_it": 11
     },
     {
      "concept": "stat-mech",
      "label": "熱力学・統計力学",
-     "departments_with_it": 10
+     "departments_with_it": 11
     }
    ]
   },
@@ -187,17 +187,17 @@
     {
      "concept": "em",
      "label": "電磁気学",
-     "departments_with_it": 10
+     "departments_with_it": 11
     },
     {
      "concept": "quantum",
      "label": "量子力学",
-     "departments_with_it": 10
+     "departments_with_it": 11
     },
     {
      "concept": "stat-mech",
      "label": "熱力学・統計力学",
-     "departments_with_it": 10
+     "departments_with_it": 11
     }
    ]
   },
@@ -239,17 +239,17 @@
     {
      "concept": "em",
      "label": "電磁気学",
-     "departments_with_it": 10
+     "departments_with_it": 11
     },
     {
      "concept": "quantum",
      "label": "量子力学",
-     "departments_with_it": 10
+     "departments_with_it": 11
     },
     {
      "concept": "stat-mech",
      "label": "熱力学・統計力学",
-     "departments_with_it": 10
+     "departments_with_it": 11
     }
    ]
   },
@@ -284,17 +284,17 @@
     {
      "concept": "em",
      "label": "電磁気学",
-     "departments_with_it": 10
+     "departments_with_it": 11
     },
     {
      "concept": "quantum",
      "label": "量子力学",
-     "departments_with_it": 10
+     "departments_with_it": 11
     },
     {
      "concept": "stat-mech",
      "label": "熱力学・統計力学",
-     "departments_with_it": 10
+     "departments_with_it": 11
     }
    ]
   },
@@ -408,17 +408,17 @@
     {
      "concept": "em",
      "label": "電磁気学",
-     "departments_with_it": 10
+     "departments_with_it": 11
     },
     {
      "concept": "quantum",
      "label": "量子力学",
-     "departments_with_it": 10
+     "departments_with_it": 11
     },
     {
      "concept": "stat-mech",
      "label": "熱力学・統計力学",
-     "departments_with_it": 10
+     "departments_with_it": 11
     }
    ]
   },
@@ -446,7 +446,7 @@
     {
      "concept": "optics-solid",
      "label": "物性・光学・半導体",
-     "departments_with_it": 2
+     "departments_with_it": 3
     }
    ],
    "standard_type": true,
@@ -504,17 +504,17 @@
     {
      "concept": "em",
      "label": "電磁気学",
-     "departments_with_it": 10
+     "departments_with_it": 11
     },
     {
      "concept": "quantum",
      "label": "量子力学",
-     "departments_with_it": 10
+     "departments_with_it": 11
     },
     {
      "concept": "stat-mech",
      "label": "熱力学・統計力学",
-     "departments_with_it": 10
+     "departments_with_it": 11
     }
    ]
   },
@@ -611,17 +611,17 @@
     {
      "concept": "em",
      "label": "電磁気学",
-     "departments_with_it": 10
+     "departments_with_it": 11
     },
     {
      "concept": "quantum",
      "label": "量子力学",
-     "departments_with_it": 10
+     "departments_with_it": 11
     },
     {
      "concept": "stat-mech",
      "label": "熱力学・統計力学",
-     "departments_with_it": 10
+     "departments_with_it": 11
     }
    ]
   },
@@ -678,17 +678,17 @@
     {
      "concept": "em",
      "label": "電磁気学",
-     "departments_with_it": 10
+     "departments_with_it": 11
     },
     {
      "concept": "quantum",
      "label": "量子力学",
-     "departments_with_it": 10
+     "departments_with_it": 11
     },
     {
      "concept": "stat-mech",
      "label": "熱力学・統計力学",
-     "departments_with_it": 10
+     "departments_with_it": 11
     }
    ]
   },
@@ -764,13 +764,13 @@
    "source_url": "https://www.univ.gakushuin.ac.jp/life/docs/2026%20%E5%AD%A6%E7%BF%92%E9%99%A2%E5%A4%A7%E5%AD%A6%204%E3%80%8C%E7%90%86%E5%AD%A6%E9%83%A8%20%E5%B1%A5%E4%BF%AE%E8%A6%81%E8%A6%A7%E3%80%8D.pdf",
    "features": [
     {
-     "concept": "optics-solid",
-     "label": "物性・光学・半導体",
-     "departments_with_it": 1
-    },
-    {
      "concept": "chem-bio-basics",
      "label": "化学・生命科学の基礎も必修",
+     "departments_with_it": 2
+    },
+    {
+     "concept": "optics-solid",
+     "label": "物性・光学・半導体",
      "departments_with_it": 2
     }
    ],
@@ -800,17 +800,17 @@
     {
      "concept": "em",
      "label": "電磁気学",
-     "departments_with_it": 10
+     "departments_with_it": 11
     },
     {
      "concept": "quantum",
      "label": "量子力学",
-     "departments_with_it": 10
+     "departments_with_it": 11
     },
     {
      "concept": "stat-mech",
      "label": "熱力学・統計力学",
-     "departments_with_it": 10
+     "departments_with_it": 11
     }
    ]
   },
@@ -818,12 +818,51 @@
    "university": "utokyo",
    "faculty": "工学部",
    "department": "物理工学科",
-   "year": null,
-   "required": [],
-   "tags": [],
+   "year": 2026,
+   "required": [
+    "数学1D・2D、数学及力学演習I",
+    "電磁気学第二、統計力学第一・第二、量子力学第二",
+    "固体物理第一",
+    "物理実験の基礎、物理工学実験法、物理工学基礎演習、物理工学実験第一・第二、物理工学倫理"
+   ],
+   "tags": [
+    "math-physics",
+    "em",
+    "stat-mech",
+    "quantum",
+    "optics-solid",
+    "phys-lab",
+    "seminar-thesis"
+   ],
    "reference": [],
-   "note": "工学部の学科別必修科目を公開資料で確認できなかった（工学部便覧はUTokyo Accountのログインが必要）。",
-   "source_url": null
+   "note": "工学部便覧2026の「工学部専門科目 配当表」（全学サイトで公開）の◎（必修）から読んだ。○（限定選択）は含めない。",
+   "source_url": "https://www.u-tokyo.ac.jp/content/400283135.pdf",
+   "features": [
+    {
+     "concept": "optics-solid",
+     "label": "物性・光学・半導体",
+     "departments_with_it": 2
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "em",
+     "label": "電磁気学",
+     "departments_with_it": 11
+    },
+    {
+     "concept": "quantum",
+     "label": "量子力学",
+     "departments_with_it": 11
+    },
+    {
+     "concept": "stat-mech",
+     "label": "熱力学・統計力学",
+     "departments_with_it": 11
+    }
+   ]
   },
   {
    "university": "utokyo",
@@ -977,17 +1016,17 @@
     {
      "concept": "em",
      "label": "電磁気学",
-     "departments_with_it": 10
+     "departments_with_it": 11
     },
     {
      "concept": "quantum",
      "label": "量子力学",
-     "departments_with_it": 10
+     "departments_with_it": 11
     },
     {
      "concept": "stat-mech",
      "label": "熱力学・統計力学",
-     "departments_with_it": 10
+     "departments_with_it": 11
     }
    ]
   },
@@ -1032,33 +1071,33 @@
   }
  ],
  "_analysis": {
-  "departments_with_data": 20,
+  "departments_with_data": 21,
   "base_threshold": 0.6,
   "rare_threshold": 4,
   "base": [
    {
     "concept": "seminar-thesis",
     "label": "卒業研究が必修",
-    "departments_with_it": 15
+    "departments_with_it": 16
    },
    {
     "concept": "phys-lab",
     "label": "物理学実験を学期ごとに積み上げる",
-    "departments_with_it": 14
+    "departments_with_it": 15
    },
    {
     "concept": "math-physics",
     "label": "物理数学（物理のための数学）",
-    "departments_with_it": 12
+    "departments_with_it": 13
    }
   ],
   "concept_counts": {
-   "seminar-thesis": 15,
-   "phys-lab": 14,
-   "math-physics": 12,
-   "em": 10,
-   "quantum": 10,
-   "stat-mech": 10,
+   "seminar-thesis": 16,
+   "phys-lab": 15,
+   "math-physics": 13,
+   "em": 11,
+   "quantum": 11,
+   "stat-mech": 11,
    "programming": 8,
    "analytical-mech": 7,
    "colloquium": 6,
@@ -1069,10 +1108,10 @@
    "data-analysis": 2,
    "electric-circuits": 2,
    "field-work": 2,
+   "optics-solid": 2,
    "research-project": 2,
    "astronomy": 1,
    "measurement": 1,
-   "optics-solid": 1,
    "relativity": 1
   }
  }

@@ -29,6 +29,20 @@ UTOKYO_KARUI = {
 OLD_FACULTY = {("chuo", "基幹理工"): "理工", ("chuo", "社会理工"): "理工", ("chuo", "先進理工"): "理工"}
 
 
+
+def _load_official_students():
+    import csv
+    out = {}
+    with open("data/admissions/students-official.csv", encoding="utf-8") as f:
+        for r in csv.DictReader(f):
+            out[(r["university"], r["faculty"])] = {
+                "total": int(r["total"]), "male": int(r["male"]), "female": int(r["female"]),
+                "year": int(r["year"]), "source_url": r["source_url"]}
+    return out
+
+
+OFFICIAL_STUDENTS = _load_official_students()
+
 def nfac(s):
     s = unicodedata.normalize("NFKC", s or "").replace(" ", "")
     s = re.sub(r"\(([^)]*第二部[^)]*)\)", r"\1", s)        # 理(第二部)学部 → 理第二部学部
@@ -134,6 +148,11 @@ def main():
             rec["students"] = {**s, "level": lv, "label": sf + ("（改組前）" if lv == "旧学部" else ""),
                                "year": ku["students_year"], "source_url": ku["students_url"]}
             stats["students"] += 1
+        # 大学公式の学部別男女（Kei-Netに男女が無い大学を補う。公式を優先）
+        off = OFFICIAL_STUDENTS.get((u, fac))
+        if off:
+            rec["students"] = {**off, "level": "faculty", "label": fac + "（大学公式）"}
+            stats["students"] += 0 if sf else 1
         # --- 進路（大学院等への進学） ---
         pk = [k for k in ku["progress"] if nfac(k) == nfac(fac)]
         sub = [k for k in ku["progress"] if k.startswith(fac + "（")]

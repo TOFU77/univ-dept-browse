@@ -864,13 +864,13 @@
     "source_url": "https://search.keinet.ne.jp/2210/general/border_rate"
    },
    "students": {
-    "total": 4027.0,
-    "male": null,
-    "female": null,
+    "total": 4036,
+    "male": 3085,
+    "female": 951,
+    "year": 2026,
+    "source_url": "https://www.keio.ac.jp/fixed-files/2026-university.pdf",
     "level": "faculty",
-    "label": "理工学部",
-    "year": 2025,
-    "source_url": "https://search.keinet.ne.jp/2210/outline/department"
+    "label": "理工学部（大学公式）"
    },
    "progress": {
     "graduates": 876.0,
@@ -3077,13 +3077,13 @@
     "source_url": "https://search.keinet.ne.jp/2210/general/border_rate"
    },
    "students": {
-    "total": 4027.0,
-    "male": null,
-    "female": null,
+    "total": 4036,
+    "male": 3085,
+    "female": 951,
+    "year": 2026,
+    "source_url": "https://www.keio.ac.jp/fixed-files/2026-university.pdf",
     "level": "faculty",
-    "label": "理工学部",
-    "year": 2025,
-    "source_url": "https://search.keinet.ne.jp/2210/outline/department"
+    "label": "理工学部（大学公式）"
    },
    "progress": {
     "graduates": 876.0,
@@ -3840,13 +3840,13 @@
     "source_url": "https://search.keinet.ne.jp/2210/general/border_rate"
    },
    "students": {
-    "total": 4430.0,
-    "male": null,
-    "female": null,
+    "total": 4468,
+    "male": 3152,
+    "female": 1316,
+    "year": 2026,
+    "source_url": "https://www.keio.ac.jp/fixed-files/2026-university.pdf",
     "level": "faculty",
-    "label": "商学部",
-    "year": 2025,
-    "source_url": "https://search.keinet.ne.jp/2210/outline/department"
+    "label": "商学部（大学公式）"
    },
    "progress": {
     "graduates": 973.0,
@@ -5730,13 +5730,13 @@
     "source_url": "https://search.keinet.ne.jp/2210/general/border_rate"
    },
    "students": {
-    "total": 4027.0,
-    "male": null,
-    "female": null,
+    "total": 4036,
+    "male": 3085,
+    "female": 951,
+    "year": 2026,
+    "source_url": "https://www.keio.ac.jp/fixed-files/2026-university.pdf",
     "level": "faculty",
-    "label": "理工学部",
-    "year": 2025,
-    "source_url": "https://search.keinet.ne.jp/2210/outline/department"
+    "label": "理工学部（大学公式）"
    },
    "progress": {
     "graduates": 876.0,
@@ -7107,13 +7107,13 @@
     "source_url": "https://search.keinet.ne.jp/2210/general/border_rate"
    },
    "students": {
-    "total": 5392.0,
-    "male": null,
-    "female": null,
+    "total": 5347,
+    "male": 4080,
+    "female": 1267,
+    "year": 2026,
+    "source_url": "https://www.keio.ac.jp/fixed-files/2026-university.pdf",
     "level": "faculty",
-    "label": "経済学部",
-    "year": 2025,
-    "source_url": "https://search.keinet.ne.jp/2210/outline/department"
+    "label": "経済学部（大学公式）"
    },
    "progress": {
     "graduates": 1136.0,
@@ -9035,13 +9035,13 @@
     "source_url": "https://search.keinet.ne.jp/2210/general/border_rate"
    },
    "students": {
-    "total": 4027.0,
-    "male": null,
-    "female": null,
+    "total": 4036,
+    "male": 3085,
+    "female": 951,
+    "year": 2026,
+    "source_url": "https://www.keio.ac.jp/fixed-files/2026-university.pdf",
     "level": "faculty",
-    "label": "理工学部",
-    "year": 2025,
-    "source_url": "https://search.keinet.ne.jp/2210/outline/department"
+    "label": "理工学部（大学公式）"
    },
    "progress": {
     "graduates": 876.0,
@@ -9554,13 +9554,13 @@
     "source_url": "https://search.keinet.ne.jp/2210/general/border_rate"
    },
    "students": {
-    "total": 2024.0,
-    "male": null,
-    "female": null,
+    "total": 1981,
+    "male": 1198,
+    "female": 783,
+    "year": 2026,
+    "source_url": "https://www.keio.ac.jp/fixed-files/2026-university.pdf",
     "level": "faculty",
-    "label": "環境情報学部",
-    "year": 2025,
-    "source_url": "https://search.keinet.ne.jp/2210/outline/department"
+    "label": "環境情報学部（大学公式）"
    },
    "progress": {
     "graduates": 394.0,
@@ -11840,13 +11840,13 @@
     "source_url": "https://search.keinet.ne.jp/2210/general/border_rate"
    },
    "students": {
-    "total": 3490.0,
-    "male": null,
-    "female": null,
+    "total": 3600,
+    "male": 1684,
+    "female": 1916,
+    "year": 2026,
+    "source_url": "https://www.keio.ac.jp/fixed-files/2026-university.pdf",
     "level": "faculty",
-    "label": "文学部",
-    "year": 2025,
-    "source_url": "https://search.keinet.ne.jp/2210/outline/department"
+    "label": "文学部（大学公式）"
    },
    "progress": {
     "graduates": 790.0,
@@ -12469,13 +12469,13 @@
     "source_url": "https://search.keinet.ne.jp/2210/general/border_rate"
    },
    "students": {
-    "total": 4027.0,
-    "male": null,
-    "female": null,
+    "total": 4036,
+    "male": 3085,
+    "female": 951,
+    "year": 2026,
+    "source_url": "https://www.keio.ac.jp/fixed-files/2026-university.pdf",
     "level": "faculty",
-    "label": "理工学部",
-    "year": 2025,
-    "source_url": "https://search.keinet.ne.jp/2210/outline/department"
+    "label": "理工学部（大学公式）"
    },
    "progress": {
     "graduates": 876.0,
@@ -14586,13 +14586,13 @@
     "source_url": "https://search.keinet.ne.jp/2210/general/border_rate"
    },
    "students": {
-    "total": 5230.0,
-    "male": null,
-    "female": null,
+    "total": 5183,
+    "male": 3104,
+    "female": 2079,
+    "year": 2026,
+    "source_url": "https://www.keio.ac.jp/fixed-files/2026-university.pdf",
     "level": "faculty",
-    "label": "法学部",
-    "year": 2025,
-    "source_url": "https://search.keinet.ne.jp/2210/outline/department"
+    "label": "法学部（大学公式）"
    },
    "progress": {
     "graduates": 1158.0,
@@ -16998,13 +16998,13 @@
     "source_url": "https://search.keinet.ne.jp/2210/general/border_rate"
    },
    "students": {
-    "total": 4027.0,
-    "male": null,
-    "female": null,
+    "total": 4036,
+    "male": 3085,
+    "female": 951,
+    "year": 2026,
+    "source_url": "https://www.keio.ac.jp/fixed-files/2026-university.pdf",
     "level": "faculty",
-    "label": "理工学部",
-    "year": 2025,
-    "source_url": "https://search.keinet.ne.jp/2210/outline/department"
+    "label": "理工学部（大学公式）"
    },
    "progress": {
     "graduates": 876.0,
@@ -17842,13 +17842,13 @@
     "source_url": "https://search.keinet.ne.jp/2210/general/border_rate"
    },
    "students": {
-    "total": 4027.0,
-    "male": null,
-    "female": null,
+    "total": 4036,
+    "male": 3085,
+    "female": 951,
+    "year": 2026,
+    "source_url": "https://www.keio.ac.jp/fixed-files/2026-university.pdf",
     "level": "faculty",
-    "label": "理工学部",
-    "year": 2025,
-    "source_url": "https://search.keinet.ne.jp/2210/outline/department"
+    "label": "理工学部（大学公式）"
    },
    "progress": {
     "graduates": 876.0,
@@ -18720,13 +18720,13 @@
     "source_url": "https://search.keinet.ne.jp/2210/general/border_rate"
    },
    "students": {
-    "total": 669.0,
-    "male": null,
-    "female": null,
+    "total": 665,
+    "male": 460,
+    "female": 205,
+    "year": 2026,
+    "source_url": "https://www.keio.ac.jp/fixed-files/2026-university.pdf",
     "level": "faculty",
-    "label": "医学部",
-    "year": 2025,
-    "source_url": "https://search.keinet.ne.jp/2210/outline/department"
+    "label": "医学部（大学公式）"
    },
    "progress": {
     "graduates": 108.0,
@@ -18868,13 +18868,13 @@
     "source_url": "https://search.keinet.ne.jp/2210/general/border_rate"
    },
    "students": {
-    "total": 452.0,
-    "male": null,
-    "female": null,
+    "total": 443,
+    "male": 20,
+    "female": 423,
+    "year": 2026,
+    "source_url": "https://www.keio.ac.jp/fixed-files/2026-university.pdf",
     "level": "faculty",
-    "label": "看護医療学部",
-    "year": 2025,
-    "source_url": "https://search.keinet.ne.jp/2210/outline/department"
+    "label": "看護医療学部（大学公式）"
    },
    "progress": {
     "graduates": 103.0,
@@ -19153,13 +19153,13 @@
     "source_url": "https://search.keinet.ne.jp/2210/general/border_rate"
    },
    "students": {
-    "total": 1181.0,
-    "male": null,
-    "female": null,
+    "total": 1174,
+    "male": 498,
+    "female": 676,
+    "year": 2026,
+    "source_url": "https://www.keio.ac.jp/fixed-files/2026-university.pdf",
     "level": "faculty",
-    "label": "薬学部",
-    "year": 2025,
-    "source_url": "https://search.keinet.ne.jp/2210/outline/department"
+    "label": "薬学部（大学公式）"
    },
    "progress": {
     "graduates": 194.0,
@@ -19243,13 +19243,13 @@
     "source_url": "https://search.keinet.ne.jp/2210/general/border_rate"
    },
    "students": {
-    "total": 1181.0,
-    "male": null,
-    "female": null,
+    "total": 1174,
+    "male": 498,
+    "female": 676,
+    "year": 2026,
+    "source_url": "https://www.keio.ac.jp/fixed-files/2026-university.pdf",
     "level": "faculty",
-    "label": "薬学部",
-    "year": 2025,
-    "source_url": "https://search.keinet.ne.jp/2210/outline/department"
+    "label": "薬学部（大学公式）"
    },
    "progress": {
     "graduates": 194.0,
@@ -20010,13 +20010,13 @@
     "source_url": "https://search.keinet.ne.jp/2210/general/border_rate"
    },
    "students": {
-    "total": 4027.0,
-    "male": null,
-    "female": null,
+    "total": 4036,
+    "male": 3085,
+    "female": 951,
+    "year": 2026,
+    "source_url": "https://www.keio.ac.jp/fixed-files/2026-university.pdf",
     "level": "faculty",
-    "label": "理工学部",
-    "year": 2025,
-    "source_url": "https://search.keinet.ne.jp/2210/outline/department"
+    "label": "理工学部（大学公式）"
    },
    "progress": {
     "graduates": 876.0,
@@ -20102,13 +20102,13 @@
     "source_url": "https://search.keinet.ne.jp/2210/general/border_rate"
    },
    "students": {
-    "total": 4027.0,
-    "male": null,
-    "female": null,
+    "total": 4036,
+    "male": 3085,
+    "female": 951,
+    "year": 2026,
+    "source_url": "https://www.keio.ac.jp/fixed-files/2026-university.pdf",
     "level": "faculty",
-    "label": "理工学部",
-    "year": 2025,
-    "source_url": "https://search.keinet.ne.jp/2210/outline/department"
+    "label": "理工学部（大学公式）"
    },
    "progress": {
     "graduates": 876.0,
@@ -21287,13 +21287,13 @@
     "source_url": "https://search.keinet.ne.jp/2210/general/border_rate"
    },
    "students": {
-    "total": 1944.0,
-    "male": null,
-    "female": null,
+    "total": 1949,
+    "male": 1085,
+    "female": 864,
+    "year": 2026,
+    "source_url": "https://www.keio.ac.jp/fixed-files/2026-university.pdf",
     "level": "faculty",
-    "label": "総合政策学部",
-    "year": 2025,
-    "source_url": "https://search.keinet.ne.jp/2210/outline/department"
+    "label": "総合政策学部（大学公式）"
    },
    "progress": {
     "graduates": 396.0,
@@ -21875,13 +21875,13 @@
     "source_url": "https://search.keinet.ne.jp/2210/general/border_rate"
    },
    "students": {
-    "total": 5230.0,
-    "male": null,
-    "female": null,
+    "total": 5183,
+    "male": 3104,
+    "female": 2079,
+    "year": 2026,
+    "source_url": "https://www.keio.ac.jp/fixed-files/2026-university.pdf",
     "level": "faculty",
-    "label": "法学部",
-    "year": 2025,
-    "source_url": "https://search.keinet.ne.jp/2210/outline/department"
+    "label": "法学部（大学公式）"
    },
    "progress": {
     "graduates": 1158.0,
@@ -23819,13 +23819,13 @@
     "source_url": "https://search.keinet.ne.jp/2210/general/border_rate"
    },
    "students": {
-    "total": 4027.0,
-    "male": null,
-    "female": null,
+    "total": 4036,
+    "male": 3085,
+    "female": 951,
+    "year": 2026,
+    "source_url": "https://www.keio.ac.jp/fixed-files/2026-university.pdf",
     "level": "faculty",
-    "label": "理工学部",
-    "year": 2025,
-    "source_url": "https://search.keinet.ne.jp/2210/outline/department"
+    "label": "理工学部（大学公式）"
    },
    "progress": {
     "graduates": 876.0,
@@ -23911,13 +23911,13 @@
     "source_url": "https://search.keinet.ne.jp/2210/general/border_rate"
    },
    "students": {
-    "total": 4027.0,
-    "male": null,
-    "female": null,
+    "total": 4036,
+    "male": 3085,
+    "female": 951,
+    "year": 2026,
+    "source_url": "https://www.keio.ac.jp/fixed-files/2026-university.pdf",
     "level": "faculty",
-    "label": "理工学部",
-    "year": 2025,
-    "source_url": "https://search.keinet.ne.jp/2210/outline/department"
+    "label": "理工学部（大学公式）"
    },
    "progress": {
     "graduates": 876.0,

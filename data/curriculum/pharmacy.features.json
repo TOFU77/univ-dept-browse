@@ -56,9 +56,15 @@
    "reference": [],
    "note": "日吉・芝共立の履修案内の配当表から主な必修を抜粋（表の段組みが複雑で、全科目は拾えていない）。",
    "source_url": "https://www.students.keio.ac.jp/hy/pha/class/registration/files/h_yaku.pdf",
-   "features": [],
+   "features": [
+    {
+     "concept": "early-exposure",
+     "label": "早期体験学習",
+     "departments_with_it": 2
+    }
+   ],
    "weak_features": [],
-   "standard_type": true,
+   "standard_type": false,
    "shared_with_some": []
   },
   {
@@ -127,6 +133,16 @@
      "concept": "self-medication",
      "label": "セルフメディケーション",
      "departments_with_it": 1
+    },
+    {
+     "concept": "early-exposure",
+     "label": "早期体験学習",
+     "departments_with_it": 2
+    },
+    {
+     "concept": "pathophysiology",
+     "label": "病態・薬物治療学",
+     "departments_with_it": 2
     }
    ],
    "weak_features": [],
@@ -166,6 +182,11 @@
      "concept": "career",
      "label": "キャリア学習",
      "departments_with_it": 1
+    },
+    {
+     "concept": "pathophysiology",
+     "label": "病態・薬物治療学",
+     "departments_with_it": 2
     }
    ],
    "weak_features": [],
@@ -176,63 +197,119 @@
    "university": "utokyo",
    "faculty": "薬学部",
    "department": "薬科学科",
-   "year": null,
-   "required": [],
-   "tags": [],
+   "year": 2026,
+   "required": [
+    "両学科共通: 有機化学Ⅰ〜Ⅵ、物理化学Ⅰ〜Ⅲ、分析化学Ⅰ・Ⅱ、分子生物学、細胞生物学、機能形態学、機能生物学、放射化学、薬学概論、薬物動態制御学",
+    "医薬化学Ⅰ・Ⅱ",
+    "薬学実習Ⅰ〜Ⅴ、薬学卒業実習"
+   ],
+   "tags": [
+    "organic-chem",
+    "analytical-physchem",
+    "biochem-molbio",
+    "physiology",
+    "pharmaceutics",
+    "pharm-lab",
+    "seminar-thesis"
+   ],
    "reference": [],
-   "note": "東大薬学部の学科別必修は公開資料で確認できなかった（学部便覧はログイン制）。",
-   "source_url": null
+   "note": "薬学部便覧2026の授業科目一覧の印（④薬科学科の必修、⑥薬学科の必修）から読んだ。",
+   "source_url": "https://www.u-tokyo.ac.jp/content/400283148.pdf",
+   "features": [],
+   "weak_features": [],
+   "standard_type": true,
+   "shared_with_some": []
   },
   {
    "university": "utokyo",
    "faculty": "薬学部",
    "department": "薬学科",
-   "year": null,
-   "required": [],
-   "tags": [],
+   "year": 2026,
+   "required": [
+    "両学科共通: 有機化学Ⅰ〜Ⅵ、物理化学Ⅰ〜Ⅲ、分析化学Ⅰ・Ⅱ、分子生物学、細胞生物学、機能形態学、機能生物学、放射化学、薬学概論、薬物動態制御学",
+    "衛生化学、公衆衛生学、天然物化学、製剤設計学、医薬品情報学、医薬品安全性学、医薬品評価科学、疾患代謝学、薬事法・特許法",
+    "薬学実習Ⅰ〜Ⅵ、薬学実務実習Ⅰ〜Ⅳ、薬学卒業実習"
+   ],
+   "tags": [
+    "organic-chem",
+    "analytical-physchem",
+    "biochem-molbio",
+    "physiology",
+    "hygiene",
+    "natural-products",
+    "drug-info",
+    "regulatory",
+    "clinical-practice",
+    "pharm-lab",
+    "seminar-thesis"
+   ],
    "reference": [],
-   "note": "東大薬学部の学科別必修は公開資料で確認できなかった（学部便覧はログイン制）。",
-   "source_url": null
+   "note": "薬学部便覧2026の授業科目一覧の印（④薬科学科の必修、⑥薬学科の必修）から読んだ。",
+   "source_url": "https://www.u-tokyo.ac.jp/content/400283148.pdf",
+   "features": [],
+   "weak_features": [],
+   "standard_type": true,
+   "shared_with_some": []
   }
  ],
  "_analysis": {
-  "departments_with_data": 3,
+  "departments_with_data": 5,
   "base_threshold": 0.6,
   "rare_threshold": 2,
   "base": [
    {
     "concept": "analytical-physchem",
     "label": "分析化学・物理化学",
-    "departments_with_it": 3
+    "departments_with_it": 5
    },
    {
     "concept": "biochem-molbio",
     "label": "生化学・分子生物学・微生物",
-    "departments_with_it": 3
-   },
-   {
-    "concept": "drug-info",
-    "label": "医薬品情報・薬学情報科学",
-    "departments_with_it": 3
-   },
-   {
-    "concept": "hygiene",
-    "label": "衛生薬学・公衆衛生（栄養・環境・疾病予防）",
-    "departments_with_it": 3
+    "departments_with_it": 5
    },
    {
     "concept": "organic-chem",
     "label": "有機化学・医薬品化学",
-    "departments_with_it": 3
+    "departments_with_it": 5
    },
    {
     "concept": "pharm-lab",
     "label": "薬学の実習を学年ごとに積み上げる",
-    "departments_with_it": 3
+    "departments_with_it": 5
+   },
+   {
+    "concept": "physiology",
+    "label": "機能形態学・生理学",
+    "departments_with_it": 5
+   },
+   {
+    "concept": "drug-info",
+    "label": "医薬品情報・薬学情報科学",
+    "departments_with_it": 4
+   },
+   {
+    "concept": "hygiene",
+    "label": "衛生薬学・公衆衛生（栄養・環境・疾病予防）",
+    "departments_with_it": 4
    },
    {
     "concept": "pharmaceutics",
     "label": "薬剤学・製剤学・薬物動態",
+    "departments_with_it": 4
+   },
+   {
+    "concept": "seminar-thesis",
+    "label": "卒業研究が必修",
+    "departments_with_it": 4
+   },
+   {
+    "concept": "clinical-practice",
+    "label": "病院・薬局での実務実習",
+    "departments_with_it": 3
+   },
+   {
+    "concept": "natural-products",
+    "label": "生薬・天然物・漢方",
     "departments_with_it": 3
    },
    {
@@ -241,57 +318,27 @@
     "departments_with_it": 3
    },
    {
-    "concept": "physiology",
-    "label": "機能形態学・生理学",
-    "departments_with_it": 3
-   },
-   {
-    "concept": "clinical-practice",
-    "label": "病院・薬局での実務実習",
-    "departments_with_it": 2
-   },
-   {
-    "concept": "early-exposure",
-    "label": "早期体験学習",
-    "departments_with_it": 2
-   },
-   {
-    "concept": "natural-products",
-    "label": "生薬・天然物・漢方",
-    "departments_with_it": 2
-   },
-   {
-    "concept": "pathophysiology",
-    "label": "病態・薬物治療学",
-    "departments_with_it": 2
-   },
-   {
     "concept": "regulatory",
     "label": "薬事法規・レギュラトリーサイエンス",
-    "departments_with_it": 2
-   },
-   {
-    "concept": "seminar-thesis",
-    "label": "卒業研究が必修",
-    "departments_with_it": 2
+    "departments_with_it": 3
    }
   ],
   "concept_counts": {
-   "analytical-physchem": 3,
-   "biochem-molbio": 3,
-   "drug-info": 3,
-   "hygiene": 3,
-   "organic-chem": 3,
-   "pharm-lab": 3,
-   "pharmaceutics": 3,
+   "analytical-physchem": 5,
+   "biochem-molbio": 5,
+   "organic-chem": 5,
+   "pharm-lab": 5,
+   "physiology": 5,
+   "drug-info": 4,
+   "hygiene": 4,
+   "pharmaceutics": 4,
+   "seminar-thesis": 4,
+   "clinical-practice": 3,
+   "natural-products": 3,
    "pharmacology": 3,
-   "physiology": 3,
-   "clinical-practice": 2,
+   "regulatory": 3,
    "early-exposure": 2,
-   "natural-products": 2,
    "pathophysiology": 2,
-   "regulatory": 2,
-   "seminar-thesis": 2,
    "career": 1,
    "communication": 1,
    "self-medication": 1

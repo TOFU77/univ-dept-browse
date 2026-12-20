@@ -15,6 +15,18 @@
    "curriculum": "https://www.meiji.ac.jp/koho/guidebook/undergraduate/2027_06_agri.pdf",
    "researchers": [
     {
+     "concept": "crop-horticulture",
+     "label": "作物・園芸・育種",
+     "keyword": "作物",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%98%8E%E6%B2%BB%E5%A4%A7%E5%AD%A6&kw=%E4%BD%9C%E7%89%A9"
+    },
+    {
+     "concept": "plant-protection",
+     "label": "植物病理・害虫・雑草（植物保護）",
+     "keyword": "植物病理",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%98%8E%E6%B2%BB%E5%A4%A7%E5%AD%A6&kw=%E6%A4%8D%E7%89%A9%E7%97%85%E7%90%86"
+    },
+    {
      "concept": "agri-engineering",
      "label": "農地工学・水理・農村計画",
      "keyword": "農地工学",
@@ -27,22 +39,10 @@
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%98%8E%E6%B2%BB%E5%A4%A7%E5%AD%A6&kw=%E5%8B%95%E7%89%A9"
     },
     {
-     "concept": "crop-horticulture",
-     "label": "作物・園芸・育種",
-     "keyword": "作物",
-     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%98%8E%E6%B2%BB%E5%A4%A7%E5%AD%A6&kw=%E4%BD%9C%E7%89%A9"
-    },
-    {
      "concept": "landscape-ecology",
      "label": "ランドスケープ・保全生態",
      "keyword": "ランドスケープ",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%98%8E%E6%B2%BB%E5%A4%A7%E5%AD%A6&kw=%E3%83%A9%E3%83%B3%E3%83%89%E3%82%B9%E3%82%B1%E3%83%BC%E3%83%97"
-    },
-    {
-     "concept": "plant-protection",
-     "label": "植物病理・害虫・雑草（植物保護）",
-     "keyword": "植物病理",
-     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%98%8E%E6%B2%BB%E5%A4%A7%E5%AD%A6&kw=%E6%A4%8D%E7%89%A9%E7%97%85%E7%90%86"
     }
    ],
    "syllabus": null
@@ -73,14 +73,7 @@
    "faculty_page": "https://www.meiji.ac.jp/agri/index.html",
    "university_page": "https://www.meiji.ac.jp/",
    "curriculum": "https://www.meiji.ac.jp/koho/guidebook/undergraduate/2027_06_agri.pdf",
-   "researchers": [
-    {
-     "concept": "agri-lab",
-     "label": "農学の実験を積み上げる",
-     "keyword": "農学の実験を積み上げる",
-     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%98%8E%E6%B2%BB%E5%A4%A7%E5%AD%A6&kw=%E8%BE%B2%E5%AD%A6%E3%81%AE%E5%AE%9F%E9%A8%93%E3%82%92%E7%A9%8D%E3%81%BF%E4%B8%8A%E3%81%92%E3%82%8B"
-    }
-   ],
+   "researchers": [],
    "syllabus": null
   },
   {
@@ -180,8 +173,21 @@
    "department": "応用生命科学課程",
    "faculty_page": "https://www.a.u-tokyo.ac.jp/",
    "university_page": "https://www.u-tokyo.ac.jp/",
-   "curriculum": null,
-   "researchers": [],
+   "curriculum": "https://www.u-tokyo.ac.jp/content/400283145.pdf",
+   "researchers": [
+    {
+     "concept": "life-molecular",
+     "label": "分子生物学・生化学",
+     "keyword": "分子生物学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E5%88%86%E5%AD%90%E7%94%9F%E7%89%A9%E5%AD%A6"
+    },
+    {
+     "concept": "agri-lab",
+     "label": "農学の実験を積み上げる",
+     "keyword": "農学の実験を積み上げる",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E8%BE%B2%E5%AD%A6%E3%81%AE%E5%AE%9F%E9%A8%93%E3%82%92%E7%A9%8D%E3%81%BF%E4%B8%8A%E3%81%92%E3%82%8B"
+    }
+   ],
    "syllabus": null
   },
   {
@@ -191,8 +197,33 @@
    "department": "環境資源科学課程",
    "faculty_page": "https://www.a.u-tokyo.ac.jp/",
    "university_page": "https://www.u-tokyo.ac.jp/",
-   "curriculum": null,
-   "researchers": [],
+   "curriculum": "https://www.u-tokyo.ac.jp/content/400283145.pdf",
+   "researchers": [
+    {
+     "concept": "agri-engineering",
+     "label": "農地工学・水理・農村計画",
+     "keyword": "農地工学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E8%BE%B2%E5%9C%B0%E5%B7%A5%E5%AD%A6"
+    },
+    {
+     "concept": "food-policy",
+     "label": "食料・環境の経済と政策",
+     "keyword": "食料",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E9%A3%9F%E6%96%99"
+    },
+    {
+     "concept": "landscape-ecology",
+     "label": "ランドスケープ・保全生態",
+     "keyword": "ランドスケープ",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E3%83%A9%E3%83%B3%E3%83%89%E3%82%B9%E3%82%B1%E3%83%BC%E3%83%97"
+    },
+    {
+     "concept": "agri-lab",
+     "label": "農学の実験を積み上げる",
+     "keyword": "農学の実験を積み上げる",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E8%BE%B2%E5%AD%A6%E3%81%AE%E5%AE%9F%E9%A8%93%E3%82%92%E7%A9%8D%E3%81%BF%E4%B8%8A%E3%81%92%E3%82%8B"
+    }
+   ],
    "syllabus": null
   },
   {
@@ -202,8 +233,21 @@
    "department": "獣医学課程",
    "faculty_page": "https://www.a.u-tokyo.ac.jp/",
    "university_page": "https://www.u-tokyo.ac.jp/",
-   "curriculum": null,
-   "researchers": [],
+   "curriculum": "https://www.u-tokyo.ac.jp/content/400283145.pdf",
+   "researchers": [
+    {
+     "concept": "animal-science",
+     "label": "動物・畜産",
+     "keyword": "動物",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E5%8B%95%E7%89%A9"
+    },
+    {
+     "concept": "microbiology",
+     "label": "微生物学",
+     "keyword": "微生物学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E5%BE%AE%E7%94%9F%E7%89%A9%E5%AD%A6"
+    }
+   ],
    "syllabus": null
   },
   {
@@ -276,7 +320,14 @@
    "faculty_page": "https://www.tus.ac.jp/academics/faculty/sciencetechnology/",
    "university_page": "https://www.tus.ac.jp/",
    "curriculum": "https://www.tus.ac.jp/academics/subject_system/files/riko_app_che_fac_system_2026.pdf",
-   "researchers": [],
+   "researchers": [
+    {
+     "concept": "quantum-materials",
+     "label": "量子力学・量子化学",
+     "keyword": "量子力学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%90%86%E7%A7%91%E5%A4%A7%E5%AD%A6&kw=%E9%87%8F%E5%AD%90%E5%8A%9B%E5%AD%A6"
+    }
+   ],
    "syllabus": null
   },
   {
@@ -305,6 +356,12 @@
      "label": "材料科学（材料の力学・物理・熱力学）",
      "keyword": "材料科学",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%90%86%E7%A7%91%E5%A4%A7%E5%AD%A6&kw=%E6%9D%90%E6%96%99%E7%A7%91%E5%AD%A6"
+    },
+    {
+     "concept": "quantum-materials",
+     "label": "量子力学・量子化学",
+     "keyword": "量子力学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%90%86%E7%A7%91%E5%A4%A7%E5%AD%A6&kw=%E9%87%8F%E5%AD%90%E5%8A%9B%E5%AD%A6"
     }
    ],
    "syllabus": null
@@ -347,7 +404,14 @@
    "faculty_page": "https://www.meiji.ac.jp/sst/index.html",
    "university_page": "https://www.meiji.ac.jp/",
    "curriculum": "https://www.meiji.ac.jp/koho/guidebook/undergraduate/2027_05_sst.pdf",
-   "researchers": [],
+   "researchers": [
+    {
+     "concept": "polymer",
+     "label": "高分子化学",
+     "keyword": "高分子化学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%98%8E%E6%B2%BB%E5%A4%A7%E5%AD%A6&kw=%E9%AB%98%E5%88%86%E5%AD%90%E5%8C%96%E5%AD%A6"
+    }
+   ],
    "syllabus": null
   },
   {
@@ -375,6 +439,12 @@
      "label": "環境化学・グリーンケミストリ",
      "keyword": "環境化学",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%B3%95%E6%94%BF%E5%A4%A7%E5%AD%A6&kw=%E7%92%B0%E5%A2%83%E5%8C%96%E5%AD%A6"
+    },
+    {
+     "concept": "polymer",
+     "label": "高分子化学",
+     "keyword": "高分子化学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%B3%95%E6%94%BF%E5%A4%A7%E5%AD%A6&kw=%E9%AB%98%E5%88%86%E5%AD%90%E5%8C%96%E5%AD%A6"
     }
    ],
    "syllabus": null
@@ -386,8 +456,15 @@
    "department": "マテリアル工学科",
    "faculty_page": "https://www.t.u-tokyo.ac.jp/foe",
    "university_page": "https://www.u-tokyo.ac.jp/",
-   "curriculum": null,
-   "researchers": [],
+   "curriculum": "https://www.u-tokyo.ac.jp/content/400283135.pdf",
+   "researchers": [
+    {
+     "concept": "materials-sci",
+     "label": "材料科学（材料の力学・物理・熱力学）",
+     "keyword": "材料科学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E6%9D%90%E6%96%99%E7%A7%91%E5%AD%A6"
+    }
+   ],
    "syllabus": null
   },
   {
@@ -397,7 +474,7 @@
    "department": "応用化学科",
    "faculty_page": "https://www.t.u-tokyo.ac.jp/foe",
    "university_page": "https://www.u-tokyo.ac.jp/",
-   "curriculum": null,
+   "curriculum": "https://www.u-tokyo.ac.jp/content/400283135.pdf",
    "researchers": [],
    "syllabus": null
   },
@@ -408,7 +485,7 @@
    "department": "化学システム工学科",
    "faculty_page": "https://www.t.u-tokyo.ac.jp/foe",
    "university_page": "https://www.u-tokyo.ac.jp/",
-   "curriculum": null,
+   "curriculum": "https://www.u-tokyo.ac.jp/content/400283135.pdf",
    "researchers": [],
    "syllabus": null
   },
@@ -419,7 +496,7 @@
    "department": "化学生命工学科",
    "faculty_page": "https://www.t.u-tokyo.ac.jp/foe",
    "university_page": "https://www.u-tokyo.ac.jp/",
-   "curriculum": null,
+   "curriculum": "https://www.u-tokyo.ac.jp/content/400283135.pdf",
    "researchers": [],
    "syllabus": null
   },
@@ -433,16 +510,16 @@
    "curriculum": "https://www.titech.ac.jp/guide/guide_2025/gakubu1/pdf/26-10.pdf",
    "researchers": [
     {
-     "concept": "materials-sci",
-     "label": "材料科学（材料の力学・物理・熱力学）",
-     "keyword": "材料科学",
-     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%A7%91%E5%AD%A6%E5%A4%A7%E5%AD%A6&kw=%E6%9D%90%E6%96%99%E7%A7%91%E5%AD%A6"
-    },
-    {
      "concept": "quantum-materials",
      "label": "量子力学・量子化学",
      "keyword": "量子力学",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%A7%91%E5%AD%A6%E5%A4%A7%E5%AD%A6&kw=%E9%87%8F%E5%AD%90%E5%8A%9B%E5%AD%A6"
+    },
+    {
+     "concept": "materials-sci",
+     "label": "材料科学（材料の力学・物理・熱力学）",
+     "keyword": "材料科学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%A7%91%E5%AD%A6%E5%A4%A7%E5%AD%A6&kw=%E6%9D%90%E6%96%99%E7%A7%91%E5%AD%A6"
     }
    ],
    "syllabus": null
@@ -472,6 +549,30 @@
      "label": "防災",
      "keyword": "防災",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A9%E7%A8%B2%E7%94%B0%E5%A4%A7%E5%AD%A6&kw=%E9%98%B2%E7%81%BD"
+    },
+    {
+     "concept": "arch-history",
+     "label": "建築史・意匠",
+     "keyword": "建築史",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A9%E7%A8%B2%E7%94%B0%E5%A4%A7%E5%AD%A6&kw=%E5%BB%BA%E7%AF%89%E5%8F%B2"
+    },
+    {
+     "concept": "environment-equip",
+     "label": "建築環境・設備（熱・光・音・空気）",
+     "keyword": "建築環境",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A9%E7%A8%B2%E7%94%B0%E5%A4%A7%E5%AD%A6&kw=%E5%BB%BA%E7%AF%89%E7%92%B0%E5%A2%83"
+    },
+    {
+     "concept": "materials-construction",
+     "label": "建築材料・施工",
+     "keyword": "建築材料",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A9%E7%A8%B2%E7%94%B0%E5%A4%A7%E5%AD%A6&kw=%E5%BB%BA%E7%AF%89%E6%9D%90%E6%96%99"
+    },
+    {
+     "concept": "structure",
+     "label": "構造力学・建築構造",
+     "keyword": "構造力学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A9%E7%A8%B2%E7%94%B0%E5%A4%A7%E5%AD%A6&kw=%E6%A7%8B%E9%80%A0%E5%8A%9B%E5%AD%A6"
     }
    ],
    "syllabus": null
@@ -496,6 +597,24 @@
      "label": "土質・地盤",
      "keyword": "土質",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A9%E7%A8%B2%E7%94%B0%E5%A4%A7%E5%AD%A6&kw=%E5%9C%9F%E8%B3%AA"
+    },
+    {
+     "concept": "civil-planning",
+     "label": "土木計画・交通・景観",
+     "keyword": "土木計画",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A9%E7%A8%B2%E7%94%B0%E5%A4%A7%E5%AD%A6&kw=%E5%9C%9F%E6%9C%A8%E8%A8%88%E7%94%BB"
+    },
+    {
+     "concept": "hydraulics",
+     "label": "水理学",
+     "keyword": "水理学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A9%E7%A8%B2%E7%94%B0%E5%A4%A7%E5%AD%A6&kw=%E6%B0%B4%E7%90%86%E5%AD%A6"
+    },
+    {
+     "concept": "structural-mech",
+     "label": "構造力学（土木）",
+     "keyword": "構造力学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A9%E7%A8%B2%E7%94%B0%E5%A4%A7%E5%AD%A6&kw=%E6%A7%8B%E9%80%A0%E5%8A%9B%E5%AD%A6"
     }
    ],
    "syllabus": null
@@ -532,6 +651,24 @@
      "label": "デジタルデザイン・CAD・BIM",
      "keyword": "デジタルデザイン",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%90%86%E7%A7%91%E5%A4%A7%E5%AD%A6&kw=%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3"
+    },
+    {
+     "concept": "arch-history",
+     "label": "建築史・意匠",
+     "keyword": "建築史",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%90%86%E7%A7%91%E5%A4%A7%E5%AD%A6&kw=%E5%BB%BA%E7%AF%89%E5%8F%B2"
+    },
+    {
+     "concept": "environment-equip",
+     "label": "建築環境・設備（熱・光・音・空気）",
+     "keyword": "建築環境",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%90%86%E7%A7%91%E5%A4%A7%E5%AD%A6&kw=%E5%BB%BA%E7%AF%89%E7%92%B0%E5%A2%83"
+    },
+    {
+     "concept": "materials-construction",
+     "label": "建築材料・施工",
+     "keyword": "建築材料",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%90%86%E7%A7%91%E5%A4%A7%E5%AD%A6&kw=%E5%BB%BA%E7%AF%89%E6%9D%90%E6%96%99"
     }
    ],
    "syllabus": null
@@ -556,6 +693,24 @@
      "label": "防災",
      "keyword": "防災",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%90%86%E7%A7%91%E5%A4%A7%E5%AD%A6&kw=%E9%98%B2%E7%81%BD"
+    },
+    {
+     "concept": "arch-history",
+     "label": "建築史・意匠",
+     "keyword": "建築史",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%90%86%E7%A7%91%E5%A4%A7%E5%AD%A6&kw=%E5%BB%BA%E7%AF%89%E5%8F%B2"
+    },
+    {
+     "concept": "environment-equip",
+     "label": "建築環境・設備（熱・光・音・空気）",
+     "keyword": "建築環境",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%90%86%E7%A7%91%E5%A4%A7%E5%AD%A6&kw=%E5%BB%BA%E7%AF%89%E7%92%B0%E5%A2%83"
+    },
+    {
+     "concept": "materials-construction",
+     "label": "建築材料・施工",
+     "keyword": "建築材料",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%90%86%E7%A7%91%E5%A4%A7%E5%AD%A6&kw=%E5%BB%BA%E7%AF%89%E6%9D%90%E6%96%99"
     }
    ],
    "syllabus": null
@@ -586,6 +741,12 @@
      "label": "測量",
      "keyword": "測量",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%90%86%E7%A7%91%E5%A4%A7%E5%AD%A6&kw=%E6%B8%AC%E9%87%8F"
+    },
+    {
+     "concept": "civil-planning",
+     "label": "土木計画・交通・景観",
+     "keyword": "土木計画",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%90%86%E7%A7%91%E5%A4%A7%E5%AD%A6&kw=%E5%9C%9F%E6%9C%A8%E8%A8%88%E7%94%BB"
     }
    ],
    "syllabus": null
@@ -609,7 +770,38 @@
    "faculty_page": "https://www.chuo-u.ac.jp/academics/faculties/society/",
    "university_page": "https://www.chuo-u.ac.jp/",
    "curriculum": "https://www.chuo-u.ac.jp/uploads/2024/03/academics_faculties_science_guide_curriculum_2024curriculum_03_02.pdf",
-   "researchers": [],
+   "researchers": [
+    {
+     "concept": "hydraulics",
+     "label": "水理学",
+     "keyword": "水理学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%A6&kw=%E6%B0%B4%E7%90%86%E5%AD%A6"
+    },
+    {
+     "concept": "programming",
+     "label": "プログラミング",
+     "keyword": "プログラミング",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%A6&kw=%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%9F%E3%83%B3%E3%82%B0"
+    },
+    {
+     "concept": "structural-mech",
+     "label": "構造力学（土木）",
+     "keyword": "構造力学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%A6&kw=%E6%A7%8B%E9%80%A0%E5%8A%9B%E5%AD%A6"
+    },
+    {
+     "concept": "concrete",
+     "label": "コンクリート工学",
+     "keyword": "コンクリート工学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%A6&kw=%E3%82%B3%E3%83%B3%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%88%E5%B7%A5%E5%AD%A6"
+    },
+    {
+     "concept": "soil",
+     "label": "土質・地盤",
+     "keyword": "土質",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%A6&kw=%E5%9C%9F%E8%B3%AA"
+    }
+   ],
    "syllabus": null
   },
   {
@@ -677,7 +869,7 @@
    "department": "社会基盤学科",
    "faculty_page": "https://www.t.u-tokyo.ac.jp/foe",
    "university_page": "https://www.u-tokyo.ac.jp/",
-   "curriculum": null,
+   "curriculum": "https://www.u-tokyo.ac.jp/content/400283135.pdf",
    "researchers": [],
    "syllabus": null
   },
@@ -688,7 +880,7 @@
    "department": "建築学科",
    "faculty_page": "https://www.t.u-tokyo.ac.jp/foe",
    "university_page": "https://www.u-tokyo.ac.jp/",
-   "curriculum": null,
+   "curriculum": "https://www.u-tokyo.ac.jp/content/400283135.pdf",
    "researchers": [],
    "syllabus": null
   },
@@ -699,7 +891,7 @@
    "department": "都市工学科",
    "faculty_page": "https://www.t.u-tokyo.ac.jp/foe",
    "university_page": "https://www.u-tokyo.ac.jp/",
-   "curriculum": null,
+   "curriculum": "https://www.u-tokyo.ac.jp/content/400283135.pdf",
    "researchers": [],
    "syllabus": null
   },
@@ -735,6 +927,12 @@
      "label": "測量",
      "keyword": "測量",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%A7%91%E5%AD%A6%E5%A4%A7%E5%AD%A6&kw=%E6%B8%AC%E9%87%8F"
+    },
+    {
+     "concept": "civil-planning",
+     "label": "土木計画・交通・景観",
+     "keyword": "土木計画",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%A7%91%E5%AD%A6%E5%A4%A7%E5%AD%A6&kw=%E5%9C%9F%E6%9C%A8%E8%A8%88%E7%94%BB"
     }
    ],
    "syllabus": null
@@ -2582,12 +2780,6 @@
      "label": "生命科学（電気と生命の融合）",
      "keyword": "生命科学",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%98%8E%E6%B2%BB%E5%A4%A7%E5%AD%A6&kw=%E7%94%9F%E5%91%BD%E7%A7%91%E5%AD%A6"
-    },
-    {
-     "concept": "signal-math",
-     "label": "信号とシステムの数学（フーリエ・ラプラス・確率）",
-     "keyword": "信号とシステムの数学",
-     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%98%8E%E6%B2%BB%E5%A4%A7%E5%AD%A6&kw=%E4%BF%A1%E5%8F%B7%E3%81%A8%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%81%AE%E6%95%B0%E5%AD%A6"
     }
    ],
    "syllabus": null
@@ -2634,8 +2826,15 @@
    "department": "電気電子工学科",
    "faculty_page": "https://www.t.u-tokyo.ac.jp/foe",
    "university_page": "https://www.u-tokyo.ac.jp/",
-   "curriculum": null,
-   "researchers": [],
+   "curriculum": "https://www.u-tokyo.ac.jp/content/400283135.pdf",
+   "researchers": [
+    {
+     "concept": "signal-math",
+     "label": "信号とシステムの数学（フーリエ・ラプラス・確率）",
+     "keyword": "信号とシステムの数学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E4%BF%A1%E5%8F%B7%E3%81%A8%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%81%AE%E6%95%B0%E5%AD%A6"
+    }
+   ],
    "syllabus": null
   },
   {
@@ -2647,12 +2846,6 @@
    "university_page": "https://www.isct.ac.jp/",
    "curriculum": "https://www.titech.ac.jp/guide/guide_2025/gakubu1/pdf/26-07.pdf",
    "researchers": [
-    {
-     "concept": "signal-math",
-     "label": "信号とシステムの数学（フーリエ・ラプラス・確率）",
-     "keyword": "信号とシステムの数学",
-     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%A7%91%E5%AD%A6%E5%A4%A7%E5%AD%A6&kw=%E4%BF%A1%E5%8F%B7%E3%81%A8%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%81%AE%E6%95%B0%E5%AD%A6"
-    },
     {
      "concept": "wave-eng",
      "label": "波動工学",
@@ -2670,6 +2863,12 @@
      "label": "技術者倫理",
      "keyword": "技術者倫理",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%A7%91%E5%AD%A6%E5%A4%A7%E5%AD%A6&kw=%E6%8A%80%E8%A1%93%E8%80%85%E5%80%AB%E7%90%86"
+    },
+    {
+     "concept": "signal-math",
+     "label": "信号とシステムの数学（フーリエ・ラプラス・確率）",
+     "keyword": "信号とシステムの数学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%A7%91%E5%AD%A6%E5%A4%A7%E5%AD%A6&kw=%E4%BF%A1%E5%8F%B7%E3%81%A8%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%81%AE%E6%95%B0%E5%AD%A6"
     }
    ],
    "syllabus": null
@@ -3509,10 +3708,10 @@
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A9%E7%A8%B2%E7%94%B0%E5%A4%A7%E5%AD%A6&kw=%E4%BA%BA%E3%81%A8%E3%82%B3%E3%83%B3%E3%83%94%E3%83%A5%E3%83%BC%E3%82%BF"
     },
     {
-     "concept": "robotics",
-     "label": "ロボット・機械（ハードとソフトの融合）",
-     "keyword": "ロボット",
-     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A9%E7%A8%B2%E7%94%B0%E5%A4%A7%E5%AD%A6&kw=%E3%83%AD%E3%83%9C%E3%83%83%E3%83%88"
+     "concept": "media",
+     "label": "メディア（CG・映像・音響・マルチメディア）",
+     "keyword": "メディア",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A9%E7%A8%B2%E7%94%B0%E5%A4%A7%E5%AD%A6&kw=%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2"
     }
    ],
    "syllabus": null
@@ -3682,16 +3881,16 @@
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E9%9D%92%E5%B1%B1%E5%AD%A6%E9%99%A2%E5%A4%A7%E5%AD%A6&kw=%E4%BA%BA%E3%81%A8%E3%82%B3%E3%83%B3%E3%83%94%E3%83%A5%E3%83%BC%E3%82%BF"
     },
     {
-     "concept": "robotics",
-     "label": "ロボット・機械（ハードとソフトの融合）",
-     "keyword": "ロボット",
-     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E9%9D%92%E5%B1%B1%E5%AD%A6%E9%99%A2%E5%A4%A7%E5%AD%A6&kw=%E3%83%AD%E3%83%9C%E3%83%83%E3%83%88"
-    },
-    {
      "concept": "media",
      "label": "メディア（CG・映像・音響・マルチメディア）",
      "keyword": "メディア",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E9%9D%92%E5%B1%B1%E5%AD%A6%E9%99%A2%E5%A4%A7%E5%AD%A6&kw=%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2"
+    },
+    {
+     "concept": "robotics",
+     "label": "ロボット・機械（ハードとソフトの融合）",
+     "keyword": "ロボット",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E9%9D%92%E5%B1%B1%E5%AD%A6%E9%99%A2%E5%A4%A7%E5%AD%A6&kw=%E3%83%AD%E3%83%9C%E3%83%83%E3%83%88"
     }
    ],
    "syllabus": null
@@ -3833,8 +4032,15 @@
    "department": "機械情報工学科",
    "faculty_page": "https://www.t.u-tokyo.ac.jp/foe",
    "university_page": "https://www.u-tokyo.ac.jp/",
-   "curriculum": null,
-   "researchers": [],
+   "curriculum": "https://www.u-tokyo.ac.jp/content/400283135.pdf",
+   "researchers": [
+    {
+     "concept": "robotics",
+     "label": "ロボット・機械（ハードとソフトの融合）",
+     "keyword": "ロボット",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E3%83%AD%E3%83%9C%E3%83%83%E3%83%88"
+    }
+   ],
    "syllabus": null
   },
   {
@@ -3844,7 +4050,7 @@
    "department": "電子情報工学科",
    "faculty_page": "https://www.t.u-tokyo.ac.jp/foe",
    "university_page": "https://www.u-tokyo.ac.jp/",
-   "curriculum": null,
+   "curriculum": "https://www.u-tokyo.ac.jp/content/400283135.pdf",
    "researchers": [],
    "syllabus": null
   },
@@ -3855,7 +4061,7 @@
    "department": "計数工学科",
    "faculty_page": "https://www.t.u-tokyo.ac.jp/foe",
    "university_page": "https://www.u-tokyo.ac.jp/",
-   "curriculum": null,
+   "curriculum": "https://www.u-tokyo.ac.jp/content/400283135.pdf",
    "researchers": [],
    "syllabus": null
   },
@@ -4407,12 +4613,6 @@
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%90%86%E7%A7%91%E5%A4%A7%E5%AD%A6&kw=%E7%A7%91%E5%AD%A6%E3%82%B3%E3%83%9F%E3%83%A5%E3%83%8B%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3"
     },
     {
-     "concept": "science-ethics-elsi",
-     "label": "科学技術とELSI（倫理・法・社会）",
-     "keyword": "科学技術とELSI",
-     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%90%86%E7%A7%91%E5%A4%A7%E5%AD%A6&kw=%E7%A7%91%E5%AD%A6%E6%8A%80%E8%A1%93%E3%81%A8ELSI"
-    },
-    {
      "concept": "stats-ds",
      "label": "統計・データサイエンス・機械学習",
      "keyword": "統計",
@@ -4423,6 +4623,12 @@
      "label": "STEAM実験",
      "keyword": "STEAM実験",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%90%86%E7%A7%91%E5%A4%A7%E5%AD%A6&kw=STEAM%E5%AE%9F%E9%A8%93"
+    },
+    {
+     "concept": "science-ethics-elsi",
+     "label": "科学技術とELSI（倫理・法・社会）",
+     "keyword": "科学技術とELSI",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%90%86%E7%A7%91%E5%A4%A7%E5%AD%A6&kw=%E7%A7%91%E5%AD%A6%E6%8A%80%E8%A1%93%E3%81%A8ELSI"
     }
    ],
    "syllabus": null
@@ -4507,8 +4713,15 @@
    "department": "教養学科",
    "faculty_page": "https://www.c.u-tokyo.ac.jp/",
    "university_page": "https://www.u-tokyo.ac.jp/",
-   "curriculum": null,
-   "researchers": [],
+   "curriculum": "https://www.u-tokyo.ac.jp/content/400283147.pdf",
+   "researchers": [
+    {
+     "concept": "area-language",
+     "label": "地域研究と専門の外国語（言語専門科目）",
+     "keyword": "地域研究と専門の外国語",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E5%9C%B0%E5%9F%9F%E7%A0%94%E7%A9%B6%E3%81%A8%E5%B0%82%E9%96%80%E3%81%AE%E5%A4%96%E5%9B%BD%E8%AA%9E"
+    }
+   ],
    "syllabus": null
   },
   {
@@ -4518,8 +4731,15 @@
    "department": "学際科学科",
    "faculty_page": "https://www.c.u-tokyo.ac.jp/",
    "university_page": "https://www.u-tokyo.ac.jp/",
-   "curriculum": null,
-   "researchers": [],
+   "curriculum": "https://www.u-tokyo.ac.jp/content/400283147.pdf",
+   "researchers": [
+    {
+     "concept": "science-ethics-elsi",
+     "label": "科学技術とELSI（倫理・法・社会）",
+     "keyword": "科学技術とELSI",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E7%A7%91%E5%AD%A6%E6%8A%80%E8%A1%93%E3%81%A8ELSI"
+    }
+   ],
    "syllabus": null
   },
   {
@@ -4529,7 +4749,7 @@
    "department": "統合自然科学科",
    "faculty_page": "https://www.c.u-tokyo.ac.jp/",
    "university_page": "https://www.u-tokyo.ac.jp/",
-   "curriculum": null,
+   "curriculum": "https://www.u-tokyo.ac.jp/content/400283147.pdf",
    "researchers": [],
    "syllabus": null
   },
@@ -4733,16 +4953,16 @@
    "curriculum": "https://www.waseda.jp/fsci/assets/uploads/2022/02/27_Student-Handbook-2022.pdf",
    "researchers": [
     {
-     "concept": "design-thinking",
-     "label": "ビジュアルシンキング・デザイン思考",
-     "keyword": "ビジュアルシンキング",
-     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A9%E7%A8%B2%E7%94%B0%E5%A4%A7%E5%AD%A6&kw=%E3%83%93%E3%82%B8%E3%83%A5%E3%82%A2%E3%83%AB%E3%82%B7%E3%83%B3%E3%82%AD%E3%83%B3%E3%82%B0"
-    },
-    {
      "concept": "mechatronics",
      "label": "メカトロニクス",
      "keyword": "メカトロニクス",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A9%E7%A8%B2%E7%94%B0%E5%A4%A7%E5%AD%A6&kw=%E3%83%A1%E3%82%AB%E3%83%88%E3%83%AD%E3%83%8B%E3%82%AF%E3%82%B9"
+    },
+    {
+     "concept": "design-thinking",
+     "label": "ビジュアルシンキング・デザイン思考",
+     "keyword": "ビジュアルシンキング",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A9%E7%A8%B2%E7%94%B0%E5%A4%A7%E5%AD%A6&kw=%E3%83%93%E3%82%B8%E3%83%A5%E3%82%A2%E3%83%AB%E3%82%B7%E3%83%B3%E3%82%AD%E3%83%B3%E3%82%B0"
     }
    ],
    "syllabus": null
@@ -4851,16 +5071,16 @@
    "curriculum": "https://www.chuo-u.ac.jp/uploads/2024/03/academics_faculties_science_guide_curriculum_2024curriculum_05_02.pdf",
    "researchers": [
     {
-     "concept": "precision",
-     "label": "精密計測・計測工学",
-     "keyword": "精密計測",
-     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%A6&kw=%E7%B2%BE%E5%AF%86%E8%A8%88%E6%B8%AC"
-    },
-    {
      "concept": "heat-transfer",
      "label": "伝熱工学・熱物質移動",
      "keyword": "伝熱工学",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%A6&kw=%E4%BC%9D%E7%86%B1%E5%B7%A5%E5%AD%A6"
+    },
+    {
+     "concept": "precision",
+     "label": "精密計測・計測工学",
+     "keyword": "精密計測",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%A6&kw=%E7%B2%BE%E5%AF%86%E8%A8%88%E6%B8%AC"
     }
    ],
    "syllabus": null
@@ -4883,7 +5103,7 @@
    "department": "機械工学科",
    "faculty_page": "https://www.t.u-tokyo.ac.jp/foe",
    "university_page": "https://www.u-tokyo.ac.jp/",
-   "curriculum": null,
+   "curriculum": "https://www.u-tokyo.ac.jp/content/400283135.pdf",
    "researchers": [],
    "syllabus": null
   },
@@ -4894,8 +5114,21 @@
    "department": "航空宇宙工学科",
    "faculty_page": "https://www.t.u-tokyo.ac.jp/foe",
    "university_page": "https://www.u-tokyo.ac.jp/",
-   "curriculum": null,
-   "researchers": [],
+   "curriculum": "https://www.u-tokyo.ac.jp/content/400283135.pdf",
+   "researchers": [
+    {
+     "concept": "aero",
+     "label": "航空宇宙（機械航空宇宙力学）",
+     "keyword": "航空宇宙",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E8%88%AA%E7%A9%BA%E5%AE%87%E5%AE%99"
+    },
+    {
+     "concept": "ethics",
+     "label": "技術者倫理・安全",
+     "keyword": "技術者倫理",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E6%8A%80%E8%A1%93%E8%80%85%E5%80%AB%E7%90%86"
+    }
+   ],
    "syllabus": null
   },
   {
@@ -4905,8 +5138,27 @@
    "department": "精密工学科",
    "faculty_page": "https://www.t.u-tokyo.ac.jp/foe",
    "university_page": "https://www.u-tokyo.ac.jp/",
-   "curriculum": null,
-   "researchers": [],
+   "curriculum": "https://www.u-tokyo.ac.jp/content/400283135.pdf",
+   "researchers": [
+    {
+     "concept": "design-thinking",
+     "label": "ビジュアルシンキング・デザイン思考",
+     "keyword": "ビジュアルシンキング",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E3%83%93%E3%82%B8%E3%83%A5%E3%82%A2%E3%83%AB%E3%82%B7%E3%83%B3%E3%82%AD%E3%83%B3%E3%82%B0"
+    },
+    {
+     "concept": "precision",
+     "label": "精密計測・計測工学",
+     "keyword": "精密計測",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E7%B2%BE%E5%AF%86%E8%A8%88%E6%B8%AC"
+    },
+    {
+     "concept": "shape-info",
+     "label": "図形・形状情報処理（CAD）",
+     "keyword": "図形",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E5%9B%B3%E5%BD%A2"
+    }
+   ],
    "syllabus": null
   },
   {
@@ -5098,6 +5350,12 @@
      "label": "セルフメディケーション",
      "keyword": "セルフメディケーション",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%90%86%E7%A7%91%E5%A4%A7%E5%AD%A6&kw=%E3%82%BB%E3%83%AB%E3%83%95%E3%83%A1%E3%83%87%E3%82%A3%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3"
+    },
+    {
+     "concept": "pathophysiology",
+     "label": "病態・薬物治療学",
+     "keyword": "病態",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%90%86%E7%A7%91%E5%A4%A7%E5%AD%A6&kw=%E7%97%85%E6%85%8B"
     }
    ],
    "syllabus": null
@@ -5110,7 +5368,14 @@
    "faculty_page": "https://www.tus.ac.jp/academics/faculty/pharmaceuticalsciences/",
    "university_page": "https://www.tus.ac.jp/",
    "curriculum": "https://www.tus.ac.jp/academics/subject_system/files/yaku_souyaku_fac_system_2026.pdf",
-   "researchers": [],
+   "researchers": [
+    {
+     "concept": "pathophysiology",
+     "label": "病態・薬物治療学",
+     "keyword": "病態",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%90%86%E7%A7%91%E5%A4%A7%E5%AD%A6&kw=%E7%97%85%E6%85%8B"
+    }
+   ],
    "syllabus": null
   },
   {
@@ -5120,7 +5385,7 @@
    "department": "薬科学科",
    "faculty_page": "https://www.f.u-tokyo.ac.jp/",
    "university_page": "https://www.u-tokyo.ac.jp/",
-   "curriculum": null,
+   "curriculum": "https://www.u-tokyo.ac.jp/content/400283148.pdf",
    "researchers": [],
    "syllabus": null
   },
@@ -5131,7 +5396,7 @@
    "department": "薬学科",
    "faculty_page": "https://www.f.u-tokyo.ac.jp/",
    "university_page": "https://www.u-tokyo.ac.jp/",
-   "curriculum": null,
+   "curriculum": "https://www.u-tokyo.ac.jp/content/400283148.pdf",
    "researchers": [],
    "syllabus": null
   },
@@ -5481,8 +5746,15 @@
    "department": "物理工学科",
    "faculty_page": "https://www.t.u-tokyo.ac.jp/foe",
    "university_page": "https://www.u-tokyo.ac.jp/",
-   "curriculum": null,
-   "researchers": [],
+   "curriculum": "https://www.u-tokyo.ac.jp/content/400283135.pdf",
+   "researchers": [
+    {
+     "concept": "optics-solid",
+     "label": "物性・光学・半導体",
+     "keyword": "物性",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E7%89%A9%E6%80%A7"
+    }
+   ],
    "syllabus": null
   },
   {
@@ -6507,7 +6779,7 @@
    "department": "システム創成学科",
    "faculty_page": "https://www.t.u-tokyo.ac.jp/foe",
    "university_page": "https://www.u-tokyo.ac.jp/",
-   "curriculum": null,
+   "curriculum": "https://www.u-tokyo.ac.jp/content/400283135.pdf",
    "researchers": [],
    "syllabus": null
   },

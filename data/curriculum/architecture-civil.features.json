@@ -70,19 +70,10 @@
      "concept": "disaster",
      "label": "防災",
      "departments_with_it": 2
-    }
-   ],
-   "weak_features": [],
-   "standard_type": false,
-   "shared_with_some": [
+    },
     {
      "concept": "arch-history",
      "label": "建築史・意匠",
-     "departments_with_it": 3
-    },
-    {
-     "concept": "arch-planning",
-     "label": "建築計画・都市計画",
      "departments_with_it": 3
     },
     {
@@ -99,16 +90,30 @@
      "concept": "structure",
      "label": "構造力学・建築構造",
      "departments_with_it": 3
-    },
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
     {
-     "concept": "design-studio",
-     "label": "設計製図（スタジオ）",
+     "concept": "arch-planning",
+     "label": "建築計画・都市計画",
      "departments_with_it": 4
     },
     {
      "concept": "law",
      "label": "建築法規",
      "departments_with_it": 4
+    },
+    {
+     "concept": "design-studio",
+     "label": "設計製図（スタジオ）",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "intro-overview",
+     "label": "学科の概論・入門（入口の科目）",
+     "departments_with_it": 6
     }
    ]
   },
@@ -147,11 +152,7 @@
      "concept": "soil",
      "label": "土質・地盤",
      "departments_with_it": 2
-    }
-   ],
-   "weak_features": [],
-   "standard_type": false,
-   "shared_with_some": [
+    },
     {
      "concept": "civil-planning",
      "label": "土木計画・交通・景観",
@@ -166,16 +167,25 @@
      "concept": "structural-mech",
      "label": "構造力学（土木）",
      "departments_with_it": 3
-    },
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
     {
      "concept": "water-env",
      "label": "水環境・環境工学",
-     "departments_with_it": 3
+     "departments_with_it": 4
     },
     {
      "concept": "civil-lab",
      "label": "土木の実験（構造・水理・土質・コンクリート）",
      "departments_with_it": 5
+    },
+    {
+     "concept": "intro-overview",
+     "label": "学科の概論・入門（入口の科目）",
+     "departments_with_it": 6
     }
    ]
   },
@@ -207,25 +217,30 @@
      "concept": "earth-resources",
      "label": "地球科学・資源",
      "departments_with_it": 1
+    },
+    {
+     "concept": "math-physics-basics",
+     "label": "数学・物理の基礎も必修",
+     "departments_with_it": 3
     }
    ],
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": [
     {
-     "concept": "math-physics-basics",
-     "label": "数学・物理の基礎も必修",
-     "departments_with_it": 3
-    },
-    {
      "concept": "water-env",
      "label": "水環境・環境工学",
-     "departments_with_it": 3
+     "departments_with_it": 4
     },
     {
      "concept": "civil-lab",
      "label": "土木の実験（構造・水理・土質・コンクリート）",
      "departments_with_it": 5
+    },
+    {
+     "concept": "intro-overview",
+     "label": "学科の概論・入門（入口の科目）",
+     "departments_with_it": 6
     }
    ]
   },
@@ -267,22 +282,13 @@
      "departments_with_it": 1
     },
     {
-     "concept": "drawing-intro",
-     "label": "図学・設計基礎",
-     "departments_with_it": 2
-    }
-   ],
-   "weak_features": [],
-   "standard_type": false,
-   "shared_with_some": [
-    {
      "concept": "arch-history",
      "label": "建築史・意匠",
      "departments_with_it": 3
     },
     {
-     "concept": "arch-planning",
-     "label": "建築計画・都市計画",
+     "concept": "drawing-intro",
+     "label": "図学・設計基礎",
      "departments_with_it": 3
     },
     {
@@ -294,31 +300,30 @@
      "concept": "materials-construction",
      "label": "建築材料・施工",
      "departments_with_it": 3
-    },
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
     {
-     "concept": "math-physics-basics",
-     "label": "数学・物理の基礎も必修",
-     "departments_with_it": 3
-    },
-    {
-     "concept": "programming",
-     "label": "プログラミング",
-     "departments_with_it": 3
-    },
-    {
-     "concept": "structure",
-     "label": "構造力学・建築構造",
-     "departments_with_it": 3
-    },
-    {
-     "concept": "design-studio",
-     "label": "設計製図（スタジオ）",
+     "concept": "arch-planning",
+     "label": "建築計画・都市計画",
      "departments_with_it": 4
     },
     {
      "concept": "law",
      "label": "建築法規",
      "departments_with_it": 4
+    },
+    {
+     "concept": "design-studio",
+     "label": "設計製図（スタジオ）",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "intro-overview",
+     "label": "学科の概論・入門（入口の科目）",
+     "departments_with_it": 6
     }
    ]
   },
@@ -359,19 +364,10 @@
      "concept": "disaster",
      "label": "防災",
      "departments_with_it": 2
-    }
-   ],
-   "weak_features": [],
-   "standard_type": false,
-   "shared_with_some": [
+    },
     {
      "concept": "arch-history",
      "label": "建築史・意匠",
-     "departments_with_it": 3
-    },
-    {
-     "concept": "arch-planning",
-     "label": "建築計画・都市計画",
      "departments_with_it": 3
     },
     {
@@ -383,21 +379,30 @@
      "concept": "materials-construction",
      "label": "建築材料・施工",
      "departments_with_it": 3
-    },
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
     {
-     "concept": "structure",
-     "label": "構造力学・建築構造",
-     "departments_with_it": 3
-    },
-    {
-     "concept": "design-studio",
-     "label": "設計製図（スタジオ）",
+     "concept": "arch-planning",
+     "label": "建築計画・都市計画",
      "departments_with_it": 4
     },
     {
      "concept": "law",
      "label": "建築法規",
      "departments_with_it": 4
+    },
+    {
+     "concept": "design-studio",
+     "label": "設計製図（スタジオ）",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "intro-overview",
+     "label": "学科の概論・入門（入口の科目）",
+     "departments_with_it": 6
     }
    ]
   },
@@ -438,11 +443,6 @@
      "departments_with_it": 2
     },
     {
-     "concept": "drawing-intro",
-     "label": "図学・設計基礎",
-     "departments_with_it": 2
-    },
-    {
      "concept": "soil",
      "label": "土質・地盤",
      "departments_with_it": 2
@@ -451,45 +451,35 @@
      "concept": "survey",
      "label": "測量",
      "departments_with_it": 2
-    }
-   ],
-   "weak_features": [],
-   "standard_type": false,
-   "shared_with_some": [
+    },
     {
      "concept": "civil-planning",
      "label": "土木計画・交通・景観",
      "departments_with_it": 3
     },
     {
-     "concept": "hydraulics",
-     "label": "水理学",
+     "concept": "drawing-intro",
+     "label": "図学・設計基礎",
      "departments_with_it": 3
-    },
-    {
-     "concept": "math-physics-basics",
-     "label": "数学・物理の基礎も必修",
-     "departments_with_it": 3
-    },
-    {
-     "concept": "programming",
-     "label": "プログラミング",
-     "departments_with_it": 3
-    },
-    {
-     "concept": "structural-mech",
-     "label": "構造力学（土木）",
-     "departments_with_it": 3
-    },
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
     {
      "concept": "water-env",
      "label": "水環境・環境工学",
-     "departments_with_it": 3
+     "departments_with_it": 4
     },
     {
      "concept": "civil-lab",
      "label": "土木の実験（構造・水理・土質・コンクリート）",
      "departments_with_it": 5
+    },
+    {
+     "concept": "intro-overview",
+     "label": "学科の概論・入門（入口の科目）",
+     "departments_with_it": 6
     }
    ]
   },
@@ -568,15 +558,6 @@
      "departments_with_it": 2
     },
     {
-     "concept": "field-practice",
-     "label": "現場実習・プロジェクト演習",
-     "departments_with_it": 2
-    }
-   ],
-   "weak_features": [],
-   "standard_type": false,
-   "shared_with_some": [
-    {
      "concept": "hydraulics",
      "label": "水理学",
      "departments_with_it": 3
@@ -590,6 +571,26 @@
      "concept": "structural-mech",
      "label": "構造力学（土木）",
      "departments_with_it": 3
+    }
+   ],
+   "weak_features": [
+    {
+     "concept": "concrete",
+     "label": "コンクリート工学",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "soil",
+     "label": "土質・地盤",
+     "departments_with_it": 3
+    }
+   ],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "field-practice",
+     "label": "現場実習・プロジェクト演習",
+     "departments_with_it": 4
     },
     {
      "concept": "civil-lab",
@@ -687,34 +688,109 @@
    "university": "utokyo",
    "faculty": "工学部",
    "department": "社会基盤学科",
-   "year": null,
-   "required": [],
-   "tags": [],
+   "year": 2026,
+   "required": [
+    "フィールド演習",
+    "社会基盤プロジェクト（卒研）"
+   ],
+   "tags": [
+    "field-practice",
+    "seminar-thesis"
+   ],
    "reference": [],
-   "note": "東大工学部の学科別必修は工学部便覧（UTokyo Accountのログインが必要）にあり、公開資料で確認できなかった。",
-   "source_url": null
+   "note": "工学部便覧2026の「工学部専門科目 配当表」（全学サイトで公開）の◎（必修）から読んだ。○（限定選択）は含めない。",
+   "source_url": "https://www.u-tokyo.ac.jp/content/400283135.pdf",
+   "features": [],
+   "weak_features": [],
+   "standard_type": true,
+   "shared_with_some": [
+    {
+     "concept": "field-practice",
+     "label": "現場実習・プロジェクト演習",
+     "departments_with_it": 4
+    }
+   ]
   },
   {
    "university": "utokyo",
    "faculty": "工学部",
    "department": "建築学科",
-   "year": null,
-   "required": [],
-   "tags": [],
+   "year": 2026,
+   "required": [
+    "建築設計製図第一・第二、建築設計基礎第一・第二",
+    "卒業考査、（建築）卒業論文、卒業制作"
+   ],
+   "tags": [
+    "design-studio",
+    "drawing-intro",
+    "seminar-thesis"
+   ],
    "reference": [],
-   "note": "東大工学部の学科別必修は工学部便覧（UTokyo Accountのログインが必要）にあり、公開資料で確認できなかった。",
-   "source_url": null
+   "note": "工学部便覧2026の「工学部専門科目 配当表」（全学サイトで公開）の◎（必修）から読んだ。○（限定選択）は含めない。",
+   "source_url": "https://www.u-tokyo.ac.jp/content/400283135.pdf",
+   "features": [
+    {
+     "concept": "drawing-intro",
+     "label": "図学・設計基礎",
+     "departments_with_it": 3
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "design-studio",
+     "label": "設計製図（スタジオ）",
+     "departments_with_it": 6
+    }
+   ]
   },
   {
    "university": "utokyo",
    "faculty": "工学部",
    "department": "都市工学科",
-   "year": null,
-   "required": [],
-   "tags": [],
+   "year": 2026,
+   "required": [
+    "環境計画基礎演習、都市工学設計製図",
+    "都市工学演習A第一〜第三（計画）、都市工学演習B第一〜第三（環境）",
+    "環境工学実験演習第一・第二",
+    "（都市）卒業研究"
+   ],
+   "tags": [
+    "arch-planning",
+    "design-studio",
+    "water-env",
+    "field-practice",
+    "seminar-thesis"
+   ],
    "reference": [],
-   "note": "東大工学部の学科別必修は工学部便覧（UTokyo Accountのログインが必要）にあり、公開資料で確認できなかった。",
-   "source_url": null
+   "note": "工学部便覧2026の「工学部専門科目 配当表」（全学サイトで公開）の◎（必修）から読んだ。○（限定選択）は含めない。",
+   "source_url": "https://www.u-tokyo.ac.jp/content/400283135.pdf",
+   "features": [],
+   "weak_features": [],
+   "standard_type": true,
+   "shared_with_some": [
+    {
+     "concept": "arch-planning",
+     "label": "建築計画・都市計画",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "field-practice",
+     "label": "現場実習・プロジェクト演習",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "water-env",
+     "label": "水環境・環境工学",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "design-studio",
+     "label": "設計製図（スタジオ）",
+     "departments_with_it": 6
+    }
+   ]
   },
   {
    "university": "isct",
@@ -752,7 +828,7 @@
     {
      "concept": "design-studio",
      "label": "設計製図（スタジオ）",
-     "departments_with_it": 4
+     "departments_with_it": 6
     }
    ]
   },
@@ -786,11 +862,6 @@
      "departments_with_it": 2
     },
     {
-     "concept": "field-practice",
-     "label": "現場実習・プロジェクト演習",
-     "departments_with_it": 2
-    },
-    {
      "concept": "research-project",
      "label": "研究プロジェクト（学士課程の研究体験）",
      "departments_with_it": 2
@@ -799,15 +870,20 @@
      "concept": "survey",
      "label": "測量",
      "departments_with_it": 2
+    },
+    {
+     "concept": "civil-planning",
+     "label": "土木計画・交通・景観",
+     "departments_with_it": 3
     }
    ],
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": [
     {
-     "concept": "civil-planning",
-     "label": "土木計画・交通・景観",
-     "departments_with_it": 3
+     "concept": "field-practice",
+     "label": "現場実習・プロジェクト演習",
+     "departments_with_it": 4
     },
     {
      "concept": "civil-lab",
@@ -818,30 +894,28 @@
   }
  ],
  "_analysis": {
-  "departments_with_data": 10,
+  "departments_with_data": 13,
   "base_threshold": 0.6,
-  "rare_threshold": 2,
+  "rare_threshold": 3,
   "base": [
    {
     "concept": "seminar-thesis",
     "label": "卒業研究・卒業設計が必修",
-    "departments_with_it": 10
-   },
-   {
-    "concept": "intro-overview",
-    "label": "学科の概論・入門（入口の科目）",
-    "departments_with_it": 6
+    "departments_with_it": 13
    }
   ],
   "concept_counts": {
-   "seminar-thesis": 10,
+   "seminar-thesis": 13,
+   "design-studio": 6,
    "intro-overview": 6,
    "civil-lab": 5,
-   "design-studio": 4,
+   "arch-planning": 4,
+   "field-practice": 4,
    "law": 4,
+   "water-env": 4,
    "arch-history": 3,
-   "arch-planning": 3,
    "civil-planning": 3,
+   "drawing-intro": 3,
    "environment-equip": 3,
    "hydraulics": 3,
    "materials-construction": 3,
@@ -849,13 +923,10 @@
    "programming": 3,
    "structural-mech": 3,
    "structure": 3,
-   "water-env": 3,
    "arch-lab": 2,
    "career-ethics": 2,
    "concrete": 2,
    "disaster": 2,
-   "drawing-intro": 2,
-   "field-practice": 2,
    "research-project": 2,
    "soil": 2,
    "survey": 2,

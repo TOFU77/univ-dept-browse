@@ -24,7 +24,8 @@
   "seminar-thesis": "ゼミ・卒業論文（研究）が必修",
   "food-development": "食品開発",
   "dietitian": "管理栄養士の養成（臨床・公衆栄養）",
-  "human-physiology": "解剖生理学・生化学（人の体の仕組み）"
+  "human-physiology": "解剖生理学・生化学（人の体の仕組み）",
+  "vet-clinical": "獣医学の基礎から臨床（小動物・産業動物）までほぼ全科目が必修"
  },
  "departments": [
   {
@@ -54,29 +55,29 @@
    "features": [],
    "weak_features": [
     {
-     "concept": "agri-engineering",
-     "label": "農地工学・水理・農村計画",
-     "departments_with_it": 1
-    },
-    {
-     "concept": "animal-science",
-     "label": "動物・畜産",
-     "departments_with_it": 1
-    },
-    {
      "concept": "crop-horticulture",
      "label": "作物・園芸・育種",
-     "departments_with_it": 1
-    },
-    {
-     "concept": "landscape-ecology",
-     "label": "ランドスケープ・保全生態",
      "departments_with_it": 1
     },
     {
      "concept": "plant-protection",
      "label": "植物病理・害虫・雑草（植物保護）",
      "departments_with_it": 1
+    },
+    {
+     "concept": "agri-engineering",
+     "label": "農地工学・水理・農村計画",
+     "departments_with_it": 2
+    },
+    {
+     "concept": "animal-science",
+     "label": "動物・畜産",
+     "departments_with_it": 2
+    },
+    {
+     "concept": "landscape-ecology",
+     "label": "ランドスケープ・保全生態",
+     "departments_with_it": 2
     }
    ],
    "standard_type": true,
@@ -138,13 +139,7 @@
     "agri-lab"
    ],
    "features": [],
-   "weak_features": [
-    {
-     "concept": "agri-lab",
-     "label": "農学の実験を積み上げる",
-     "departments_with_it": 2
-    }
-   ],
+   "weak_features": [],
    "standard_type": true,
    "shared_with_some": []
   },
@@ -174,23 +169,13 @@
      "concept": "farm-stay",
      "label": "ファームステイ・農場実習",
      "departments_with_it": 1
-    },
-    {
-     "concept": "fieldwork",
-     "label": "フィールドワーク実習",
-     "departments_with_it": 1
-    },
-    {
-     "concept": "seminar-thesis",
-     "label": "ゼミ・卒業論文（研究）が必修",
-     "departments_with_it": 1
     }
    ],
    "weak_features": [
     {
      "concept": "food-policy",
      "label": "食料・環境の経済と政策",
-     "departments_with_it": 1
+     "departments_with_it": 2
     }
    ],
    "standard_type": false,
@@ -306,46 +291,162 @@
    "university": "utokyo",
    "faculty": "農学部",
    "department": "応用生命科学課程",
-   "year": null,
-   "required": [],
-   "tags": [],
+   "year": 2026,
+   "required": [
+    "全専修: 農学リテラシー、専修の実験・実習、卒業論文",
+    "生命化学・工学専修: 基礎有機化学、基礎分析化学、基礎微生物学、分子生物学、基礎生物化学、農芸化学概論、応用生物化学実験など",
+    "農業生物学専修: 栽培植物学、植物病理学、耕地生態学、フィールド農学基礎・応用・集中実習",
+    "水圏生物科学専修: 水生動物学、水圏環境科学、水産資源学、漁業学実習",
+    "動物生命システム科学専修: 応用遺伝学、応用免疫学、動物生命・牧場実習",
+    "生物素材化学専修: 木材化学、高分子材料学、セルロース科学、バイオマス科学実習"
+   ],
+   "tags": [
+    "agri-lab",
+    "life-molecular",
+    "fieldwork",
+    "seminar-thesis"
+   ],
    "reference": [],
-   "note": "東大農学部の課程別必修は公開資料で確認できなかった（学部便覧はログイン制）。",
-   "source_url": null
+   "note": "農学部便覧2026（全学サイトの一部掲載版）の専修ごとの授業科目表の◎（必修）から読んだ。課程の中で専修ごとに必修が違うので、どの専修にも共通する型を中心にタグにした。",
+   "source_url": "https://www.u-tokyo.ac.jp/content/400283145.pdf",
+   "features": [
+    {
+     "concept": "life-molecular",
+     "label": "分子生物学・生化学",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "agri-lab",
+     "label": "農学の実験を積み上げる",
+     "departments_with_it": 2
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": []
   },
   {
    "university": "utokyo",
    "faculty": "農学部",
    "department": "環境資源科学課程",
-   "year": null,
-   "required": [],
-   "tags": [],
+   "year": 2026,
+   "required": [
+    "全専修: 農学リテラシー、卒業論文",
+    "緑地環境学専修: ランドスケープエコロジー、保全生態学、緑地計画学、緑地デザイン実習",
+    "木質構造科学専修: 構造力学、木質構造学、建築設計製図Ⅰ、木質構造科学実験",
+    "生物・環境工学専修: 流れ学、材料力学、応用解析および演習、生物・環境工学実験",
+    "農業・資源経済学専修: 農業資源経済学汎論、農村調査概論、農業・資源経済学演習、農作業実習",
+    "フィールド科学専修: 生物多様性科学、森圏管理学、沿岸生態学実習",
+    "国際開発農学専修: 国際農業生態学、農場・森林・臨海・牧場実習"
+   ],
+   "tags": [
+    "landscape-ecology",
+    "fieldwork",
+    "agri-engineering",
+    "food-policy",
+    "agri-lab",
+    "seminar-thesis"
+   ],
    "reference": [],
-   "note": "東大農学部の課程別必修は公開資料で確認できなかった（学部便覧はログイン制）。",
-   "source_url": null
+   "note": "農学部便覧2026（全学サイトの一部掲載版）の専修ごとの授業科目表の◎（必修）から読んだ。課程の中で専修ごとに必修が違うので、どの専修にも共通する型を中心にタグにした。",
+   "source_url": "https://www.u-tokyo.ac.jp/content/400283145.pdf",
+   "features": [
+    {
+     "concept": "agri-engineering",
+     "label": "農地工学・水理・農村計画",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "food-policy",
+     "label": "食料・環境の経済と政策",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "landscape-ecology",
+     "label": "ランドスケープ・保全生態",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "agri-lab",
+     "label": "農学の実験を積み上げる",
+     "departments_with_it": 2
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": []
   },
   {
    "university": "utokyo",
    "faculty": "農学部",
    "department": "獣医学課程",
-   "year": null,
-   "required": [],
-   "tags": [],
+   "year": 2026,
+   "required": [
+    "動物生理学、組織学、発生学、獣医解剖学、薬理学、細菌学、ウイルス学、寄生虫学、病理学",
+    "公衆衛生学総論、獣医衛生学、食品衛生学、人獣共通感染症学、獣医事法規、獣医倫理・動物福祉学",
+    "内科・外科の各論（呼吸器・循環器・消化器など）、産業動物臨床学、馬臨床学",
+    "解剖学実習から小動物内科・外科臨床実習まで約20の実習、獣医学演習Ⅰ・Ⅱ、卒業論文"
+   ],
+   "tags": [
+    "vet-clinical",
+    "animal-science",
+    "microbiology",
+    "seminar-thesis"
+   ],
    "reference": [],
-   "note": "東大農学部の課程別必修は公開資料で確認できなかった（学部便覧はログイン制）。",
-   "source_url": null
+   "note": "農学部便覧2026（全学サイトの一部掲載版）の専修ごとの授業科目表の◎（必修）から読んだ。課程の中で専修ごとに必修が違うので、どの専修にも共通する型を中心にタグにした。",
+   "source_url": "https://www.u-tokyo.ac.jp/content/400283145.pdf",
+   "features": [
+    {
+     "concept": "animal-science",
+     "label": "動物・畜産",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "microbiology",
+     "label": "微生物学",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "vet-clinical",
+     "label": "獣医学の基礎から臨床（小動物・産業動物）までほぼ全科目が必修",
+     "departments_with_it": 1
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": []
   }
  ],
  "_analysis": {
-  "departments_with_data": 2,
+  "departments_with_data": 5,
   "base_threshold": 0.6,
   "rare_threshold": 2,
-  "base": [],
+  "base": [
+   {
+    "concept": "seminar-thesis",
+    "label": "ゼミ・卒業論文（研究）が必修",
+    "departments_with_it": 4
+   },
+   {
+    "concept": "fieldwork",
+    "label": "フィールドワーク実習",
+    "departments_with_it": 3
+   }
+  ],
   "concept_counts": {
+   "seminar-thesis": 4,
+   "fieldwork": 3,
+   "agri-lab": 2,
    "agri-chem": 1,
+   "agri-engineering": 1,
+   "animal-science": 1,
    "farm-stay": 1,
-   "fieldwork": 1,
-   "seminar-thesis": 1
+   "food-policy": 1,
+   "landscape-ecology": 1,
+   "life-molecular": 1,
+   "microbiology": 1,
+   "vet-clinical": 1
   }
  }
 }
