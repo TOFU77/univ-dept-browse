@@ -1,0 +1,829 @@
+{
+ "_meta": {
+  "group_id": "law",
+  "group_name": "法学",
+  "description": "学科ごとの『全員が通る科目』（必修・選択必修の中心・入口の仕組み）と、それを概念にそろえたタグ。",
+  "method": "docs/curriculum-concepts.md",
+  "retrieved": "2026-12-20",
+  "note": "立教の法学部は専門の必修科目を置かない方針で、学科A科目群の分野を weak_tags にした。"
+ },
+ "concepts": {
+  "legal-intro": "法学入門",
+  "constitution": "憲法",
+  "civil-law": "民法",
+  "criminal-law": "刑法",
+  "commercial-law": "商法・会社法",
+  "procedure": "訴訟法・裁判の入門",
+  "intl-law": "国際法",
+  "basic-legal-studies": "基礎法学（法哲学・法社会学・比較法など）",
+  "administrative-law": "行政法",
+  "environmental-law": "環境法",
+  "human-rights": "人権（人権法・人権問題の現場）",
+  "political-science": "政治学",
+  "economics": "経済学（ミクロ・マクロ）",
+  "social-science-intro": "社会科学の入門（政治・経済・公共政策）",
+  "social-research": "社会調査",
+  "intro-seminar": "1年次の少人数演習（導入演習・基礎演習）",
+  "seminar-thesis": "ゼミ・卒業論文（研究）が必修",
+  "english-intensive": "英語の集中科目が必修",
+  "course-choice": "コースを選ぶ",
+  "legal-writing": "法律文章・日本語表現の訓練",
+  "intl-business-law": "国際ビジネス法・国際私法",
+  "corporate-law": "企業法務・税法・経済法"
+ },
+ "departments": [
+  {
+   "university": "waseda",
+   "faculty": "法学部",
+   "department": "法学部（学科区分なし）",
+   "year": 2026,
+   "required": [
+    "導入教育科目: 導入講義（法学入門）、導入演習（必修）",
+    "法律必修科目（1年）: 憲法Ⅰ・Ⅱ、民法Ⅰ（総則Ⅰ・Ⅱ）、刑法Ⅰ（刑法総論）",
+    "法律必修科目（2年）: 民法Ⅱ（物権法）、民法Ⅲ（債権総論Ⅰ・Ⅱ）、商法Ⅰ（会社法）、刑法Ⅱ（刑法各論）、民事訴訟法Ⅰか刑事訴訟法のどちらか",
+    "法律必修科目（3年）: 民法Ⅳ（債権各論Ⅰ・Ⅱ）"
+   ],
+   "tags": [
+    "legal-intro",
+    "intro-seminar",
+    "constitution",
+    "civil-law",
+    "criminal-law",
+    "commercial-law",
+    "procedure"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.waseda.jp/folaw/law/assets/uploads/2026/02/ba96ff9629f2fa53333dc5a77a150acd-2.pdf",
+   "features": [
+    {
+     "concept": "commercial-law",
+     "label": "商法・会社法",
+     "departments_with_it": 2
+    },
+    {
+     "concept": "procedure",
+     "label": "訴訟法・裁判の入門",
+     "departments_with_it": 2
+    }
+   ],
+   "weak_features": [],
+   "shared_with_some": [
+    {
+     "concept": "criminal-law",
+     "label": "刑法",
+     "departments_with_it": 9
+    },
+    {
+     "concept": "legal-intro",
+     "label": "法学入門",
+     "departments_with_it": 9
+    },
+    {
+     "concept": "intro-seminar",
+     "label": "1年次の少人数演習（導入演習・基礎演習）",
+     "departments_with_it": 10
+    }
+   ]
+  },
+  {
+   "university": "keio",
+   "faculty": "法学部",
+   "department": "法律学科",
+   "year": 2026,
+   "required": [
+    "社会科学科目（必修）: 法学Ⅰ・Ⅱ（憲法を含む）",
+    "導入科目（必修12単位）: 憲法（総論・人権）Ⅰ・Ⅱ、民法（総論）Ⅰ・Ⅱ、刑法（総論）Ⅰ・Ⅱ",
+    "導入科目（選択必修2単位以上）: 国際化と法、法制史概論、法文化論",
+    "社会科学科目（選択必修4単位以上）: 社会学、地理学、経済学、政治学、近代思想史"
+   ],
+   "tags": [
+    "legal-intro",
+    "constitution",
+    "civil-law",
+    "criminal-law"
+   ],
+   "reference": [],
+   "note": "2024年度以降入学者の規定。",
+   "source_url": "https://www.students.keio.ac.jp/hy/class/registration/files/webup_hou_rishuannai_2026.pdf",
+   "features": [],
+   "weak_features": [],
+   "shared_with_some": [
+    {
+     "concept": "criminal-law",
+     "label": "刑法",
+     "departments_with_it": 9
+    },
+    {
+     "concept": "legal-intro",
+     "label": "法学入門",
+     "departments_with_it": 9
+    }
+   ]
+  },
+  {
+   "university": "sophia",
+   "faculty": "法学部",
+   "department": "法律学科",
+   "year": 2026,
+   "required": [
+    "3学科共通の必修: 法学入門、導入演習、憲法（基本的人権）、憲法（統治機構）、民法総則Ⅰ・Ⅱ、必修演習A・B（4年）",
+    "学科の必修: 債権法各論Ⅰ（契約）、債権法各論Ⅱ（事務管理、不当利得、不法行為）、刑法総論"
+   ],
+   "tags": [
+    "legal-intro",
+    "intro-seminar",
+    "constitution",
+    "civil-law",
+    "criminal-law",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://piloti.sophia.ac.jp/assets/uploads/2026/03/79020339924f083988544186f7d18ab4.pdf",
+   "features": [],
+   "weak_features": [],
+   "shared_with_some": [
+    {
+     "concept": "seminar-thesis",
+     "label": "ゼミ・卒業論文（研究）が必修",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "criminal-law",
+     "label": "刑法",
+     "departments_with_it": 9
+    },
+    {
+     "concept": "legal-intro",
+     "label": "法学入門",
+     "departments_with_it": 9
+    },
+    {
+     "concept": "intro-seminar",
+     "label": "1年次の少人数演習（導入演習・基礎演習）",
+     "departments_with_it": 10
+    }
+   ]
+  },
+  {
+   "university": "sophia",
+   "faculty": "法学部",
+   "department": "国際関係法学科",
+   "year": 2026,
+   "required": [
+    "3学科共通の必修: 法学入門、導入演習、憲法（基本的人権）、憲法（統治機構）、民法総則Ⅰ・Ⅱ、必修演習A・B（4年）",
+    "学科の必修: 英語導入演習、国際法総論"
+   ],
+   "tags": [
+    "legal-intro",
+    "intro-seminar",
+    "constitution",
+    "civil-law",
+    "intl-law",
+    "english-intensive",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://piloti.sophia.ac.jp/assets/uploads/2026/03/79020339924f083988544186f7d18ab4.pdf",
+   "features": [
+    {
+     "concept": "english-intensive",
+     "label": "英語の集中科目が必修",
+     "departments_with_it": 2
+    },
+    {
+     "concept": "intl-law",
+     "label": "国際法",
+     "departments_with_it": 2
+    }
+   ],
+   "weak_features": [],
+   "shared_with_some": [
+    {
+     "concept": "seminar-thesis",
+     "label": "ゼミ・卒業論文（研究）が必修",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "legal-intro",
+     "label": "法学入門",
+     "departments_with_it": 9
+    },
+    {
+     "concept": "intro-seminar",
+     "label": "1年次の少人数演習（導入演習・基礎演習）",
+     "departments_with_it": 10
+    }
+   ]
+  },
+  {
+   "university": "sophia",
+   "faculty": "法学部",
+   "department": "地球環境法学科",
+   "year": 2026,
+   "required": [
+    "3学科共通の必修: 法学入門、導入演習、憲法（基本的人権）、憲法（統治機構）、民法総則Ⅰ・Ⅱ、必修演習A・B（4年）",
+    "学科の必修: 行政法総論、環境法入門、環境法総論、環境法各論"
+   ],
+   "tags": [
+    "legal-intro",
+    "intro-seminar",
+    "constitution",
+    "civil-law",
+    "administrative-law",
+    "environmental-law",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://piloti.sophia.ac.jp/assets/uploads/2026/03/79020339924f083988544186f7d18ab4.pdf",
+   "features": [
+    {
+     "concept": "administrative-law",
+     "label": "行政法",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "environmental-law",
+     "label": "環境法",
+     "departments_with_it": 1
+    }
+   ],
+   "weak_features": [],
+   "shared_with_some": [
+    {
+     "concept": "seminar-thesis",
+     "label": "ゼミ・卒業論文（研究）が必修",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "legal-intro",
+     "label": "法学入門",
+     "departments_with_it": 9
+    },
+    {
+     "concept": "intro-seminar",
+     "label": "1年次の少人数演習（導入演習・基礎演習）",
+     "departments_with_it": 10
+    }
+   ]
+  },
+  {
+   "university": "meiji",
+   "faculty": "法学部",
+   "department": "法律学科",
+   "year": 2027,
+   "required": [
+    "基礎科目群（必修）: 法律リテラシー、法学部生のための日本語Ⅰ（リテラシー）・Ⅱ（精読）",
+    "法律必修科目群: 憲法（人権）Ⅰ・Ⅱ、憲法（統治）Ⅰ・Ⅱ、民法（総則）Ⅰ・Ⅱ、民法（債権総論）Ⅰ・Ⅱ、刑法（総論）Ⅰ・Ⅱ、刑法（各論）Ⅰ・Ⅱ",
+    "演習科目群（必修）: 専門演習AⅠ・Ⅱ、専門演習BⅠ・Ⅱ",
+    "1年次10月に5コース（ビジネスロー・国際関係法・法と情報・公共法務・法曹）から選択"
+   ],
+   "tags": [
+    "legal-writing",
+    "constitution",
+    "civil-law",
+    "criminal-law",
+    "seminar-thesis",
+    "course-choice"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.meiji.ac.jp/koho/guidebook/undergraduate/2027_01_hogaku.pdf",
+   "features": [
+    {
+     "concept": "legal-writing",
+     "label": "法律文章・日本語表現の訓練",
+     "departments_with_it": 1
+    }
+   ],
+   "weak_features": [],
+   "shared_with_some": [
+    {
+     "concept": "course-choice",
+     "label": "コースを選ぶ",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "seminar-thesis",
+     "label": "ゼミ・卒業論文（研究）が必修",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "criminal-law",
+     "label": "刑法",
+     "departments_with_it": 9
+    }
+   ]
+  },
+  {
+   "university": "aoyama",
+   "faculty": "法学部",
+   "department": "法学科",
+   "year": 2026,
+   "required": [
+    "必修12単位: 法学入門、民法入門、刑事法入門、憲法入門、民事裁判入門",
+    "導入演習（1年、新入生は必ず履修）",
+    "選択必修: 基礎科目8単位（法哲学、比較法入門、近代法史、現代社会と法ほか）、基本科目8単位（民法・刑法）、法律科目34単位"
+   ],
+   "tags": [
+    "legal-intro",
+    "civil-law",
+    "criminal-law",
+    "constitution",
+    "procedure",
+    "intro-seminar"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.aoyama.ac.jp/wp-content/uploads/2026/03/2026授業要覧-法学部.pdf",
+   "features": [
+    {
+     "concept": "procedure",
+     "label": "訴訟法・裁判の入門",
+     "departments_with_it": 2
+    }
+   ],
+   "weak_features": [],
+   "shared_with_some": [
+    {
+     "concept": "criminal-law",
+     "label": "刑法",
+     "departments_with_it": 9
+    },
+    {
+     "concept": "legal-intro",
+     "label": "法学入門",
+     "departments_with_it": 9
+    },
+    {
+     "concept": "intro-seminar",
+     "label": "1年次の少人数演習（導入演習・基礎演習）",
+     "departments_with_it": 10
+    }
+   ]
+  },
+  {
+   "university": "aoyama",
+   "faculty": "法学部",
+   "department": "ヒューマンライツ学科",
+   "year": 2026,
+   "required": [
+    "必修16単位: 法学入門、民法入門、刑事法入門、ヒューマンライツの現場A・B、法哲学A・B、人権法入門",
+    "入門科目（新入生は全科目履修）: 政治学入門、経済分析入門、公共政策入門、社会調査論A・B",
+    "導入演習（1年、新入生は必ず履修）"
+   ],
+   "tags": [
+    "legal-intro",
+    "civil-law",
+    "criminal-law",
+    "human-rights",
+    "basic-legal-studies",
+    "social-science-intro",
+    "social-research",
+    "intro-seminar"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.aoyama.ac.jp/wp-content/uploads/2026/03/2026授業要覧-法学部.pdf",
+   "features": [
+    {
+     "concept": "human-rights",
+     "label": "人権（人権法・人権問題の現場）",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "social-research",
+     "label": "社会調査",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "social-science-intro",
+     "label": "社会科学の入門（政治・経済・公共政策）",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "basic-legal-studies",
+     "label": "基礎法学（法哲学・法社会学・比較法など）",
+     "departments_with_it": 3
+    }
+   ],
+   "weak_features": [],
+   "shared_with_some": [
+    {
+     "concept": "criminal-law",
+     "label": "刑法",
+     "departments_with_it": 9
+    },
+    {
+     "concept": "legal-intro",
+     "label": "法学入門",
+     "departments_with_it": 9
+    },
+    {
+     "concept": "intro-seminar",
+     "label": "1年次の少人数演習（導入演習・基礎演習）",
+     "departments_with_it": 10
+    }
+   ]
+  },
+  {
+   "university": "rikkyo",
+   "faculty": "法学部",
+   "department": "法学科",
+   "year": 2026,
+   "required": [
+    "基礎文献講読（1年次、自動登録）",
+    "学科A科目群（選択）: 法学入門、政治学入門、憲法、民法、刑法、商法、行政法、国際法、民事訴訟法、刑事訴訟法、労働法、法哲学、法社会学ほか"
+   ],
+   "tags": [
+    "intro-seminar"
+   ],
+   "reference": [],
+   "note": "法学部には専門の必修科目がない（履修要項に明記）。1年次の基礎文献講読は自動登録。学科は「学科A」科目群の単位要件で分かれるので、その分野を弱いタグにした。",
+   "source_url": "https://www.rikkyo.ac.jp/about/disclosure/educational_policy/qo9edr000000eq8s-att/lp_department_01.pdf",
+   "weak_tags": [
+    "constitution",
+    "civil-law",
+    "criminal-law",
+    "commercial-law",
+    "procedure",
+    "basic-legal-studies"
+   ],
+   "features": [],
+   "weak_features": [],
+   "shared_with_some": [
+    {
+     "concept": "intro-seminar",
+     "label": "1年次の少人数演習（導入演習・基礎演習）",
+     "departments_with_it": 10
+    }
+   ]
+  },
+  {
+   "university": "rikkyo",
+   "faculty": "法学部",
+   "department": "国際ビジネス法学科",
+   "year": 2026,
+   "required": [
+    "基礎文献講読（1年次、自動登録）",
+    "学科A科目群（選択）: 法学入門、政治学入門、憲法、民法概論、刑法、商法（1）〜（4）、倒産法、国際私法、国際ビジネス法総合、経済法、国際経済法、租税法、知的財産法、英米法ほか"
+   ],
+   "tags": [
+    "intro-seminar"
+   ],
+   "reference": [],
+   "note": "法学部には専門の必修科目がない（履修要項に明記）。1年次の基礎文献講読は自動登録。学科は「学科A」科目群の単位要件で分かれるので、その分野を弱いタグにした。",
+   "source_url": "https://www.rikkyo.ac.jp/about/disclosure/educational_policy/qo9edr000000eq8s-att/lp_department_02.pdf",
+   "weak_tags": [
+    "commercial-law",
+    "intl-business-law",
+    "corporate-law"
+   ],
+   "features": [],
+   "weak_features": [
+    {
+     "concept": "corporate-law",
+     "label": "企業法務・税法・経済法",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "intl-business-law",
+     "label": "国際ビジネス法・国際私法",
+     "departments_with_it": 1
+    }
+   ],
+   "shared_with_some": [
+    {
+     "concept": "intro-seminar",
+     "label": "1年次の少人数演習（導入演習・基礎演習）",
+     "departments_with_it": 10
+    }
+   ]
+  },
+  {
+   "university": "chuo",
+   "faculty": "法学部",
+   "department": "法律学科",
+   "year": 2023,
+   "required": [
+    "基本科目A（16単位必修）: 法学入門、憲法1（人権）、民法概論・総則A、民法総則B・物権総論、債権総論、刑法総論",
+    "基本科目B・基幹科目・展開科目からの単位要件",
+    "法曹・公共法務・企業の3コース"
+   ],
+   "tags": [
+    "legal-intro",
+    "constitution",
+    "civil-law",
+    "criminal-law",
+    "course-choice"
+   ],
+   "reference": [],
+   "note": "「2023年度以降」入学者向けの授業科目一覧表（企業コース版）。基本科目Aは3コース共通。",
+   "source_url": "https://www.chuo-u.ac.jp/uploads/2024/09/academics_faculties_law_guide_curriculum_law_04.pdf",
+   "features": [],
+   "weak_features": [],
+   "shared_with_some": [
+    {
+     "concept": "course-choice",
+     "label": "コースを選ぶ",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "criminal-law",
+     "label": "刑法",
+     "departments_with_it": 9
+    },
+    {
+     "concept": "legal-intro",
+     "label": "法学入門",
+     "departments_with_it": 9
+    }
+   ]
+  },
+  {
+   "university": "chuo",
+   "faculty": "法学部",
+   "department": "国際企業関係法学科",
+   "year": 2023,
+   "required": [
+    "A群（22単位必修）: 憲法、刑法、民法総則・物権総論、債権総論、外交と国際法1・2、債権各論",
+    "B群（8単位）: 比較法文化論、ミクロ経済学1・2、マクロ経済学1・2ほか",
+    "グローバル社会と法・演習: 法学基礎演習ほか（8単位）",
+    "英語の必修単位が法律学科より多い"
+   ],
+   "tags": [
+    "constitution",
+    "criminal-law",
+    "civil-law",
+    "intl-law",
+    "economics",
+    "english-intensive"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.chuo-u.ac.jp/uploads/2024/09/academics_faculties_law_guide_curriculum_international_02.pdf",
+   "features": [
+    {
+     "concept": "economics",
+     "label": "経済学（ミクロ・マクロ）",
+     "departments_with_it": 2
+    },
+    {
+     "concept": "english-intensive",
+     "label": "英語の集中科目が必修",
+     "departments_with_it": 2
+    },
+    {
+     "concept": "intl-law",
+     "label": "国際法",
+     "departments_with_it": 2
+    }
+   ],
+   "weak_features": [],
+   "shared_with_some": [
+    {
+     "concept": "criminal-law",
+     "label": "刑法",
+     "departments_with_it": 9
+    }
+   ]
+  },
+  {
+   "university": "hosei",
+   "faculty": "法学部",
+   "department": "法律学科",
+   "year": 2026,
+   "required": [
+    "専門の必修科目はない（法学入門も選択科目）",
+    "3・4年次にコースを選び、コースの推薦科目を中心に履修"
+   ],
+   "tags": [
+    "course-choice"
+   ],
+   "reference": [],
+   "note": "公式の学科紹介で「法学入門は選択科目」と明記。2年次の科目例（民事法総論、契約法、刑法総論・各論、民事手続法入門など）を弱いタグにした。",
+   "source_url": "https://www.hosei.ac.jp/hogaku/gakka/horitsu/tokushoku",
+   "weak_tags": [
+    "civil-law",
+    "criminal-law",
+    "procedure"
+   ],
+   "features": [],
+   "weak_features": [],
+   "shared_with_some": [
+    {
+     "concept": "course-choice",
+     "label": "コースを選ぶ",
+     "departments_with_it": 4
+    }
+   ]
+  },
+  {
+   "university": "gakushuin",
+   "faculty": "法学部",
+   "department": "法学科",
+   "year": 2026,
+   "required": [
+    "必須法律科目（7科目中5科目20単位の選択必修）: 憲法Ⅰ・Ⅱ、刑法Ⅰ、民法Ⅰ・Ⅱ・Ⅲ、商法Ⅰ",
+    "基本法律科目28単位（選択必修）"
+   ],
+   "tags": [
+    "constitution",
+    "civil-law",
+    "criminal-law",
+    "commercial-law"
+   ],
+   "reference": [],
+   "note": "7科目から5科目を選ぶので、どれも全員必修ではないが、大半の学生が通る中核として扱った。",
+   "source_url": "https://www.univ.gakushuin.ac.jp/life/docs/2026%20%E5%AD%A6%E7%BF%92%E9%99%A2%E5%A4%A7%E5%AD%A6%201%20%E3%80%8C%E6%B3%95%E5%AD%A6%E9%83%A8%20%E5%B1%A5%E4%BF%AE%E8%A6%81%E8%A6%A7%E3%80%8D.pdf",
+   "features": [
+    {
+     "concept": "commercial-law",
+     "label": "商法・会社法",
+     "departments_with_it": 2
+    }
+   ],
+   "weak_features": [],
+   "shared_with_some": [
+    {
+     "concept": "criminal-law",
+     "label": "刑法",
+     "departments_with_it": 9
+    }
+   ]
+  },
+  {
+   "university": "utokyo",
+   "faculty": "法学部",
+   "department": "第一類（法学総合コース）",
+   "year": 2025,
+   "required": [
+    "必修24単位（全類共通の基本科目として憲法、民法第1部、政治学を含む）",
+    "選択必修: 実定法12単位以上、基礎法学4単位以上、政治4単位以上、経済"
+   ],
+   "tags": [
+    "constitution",
+    "civil-law",
+    "political-science",
+    "basic-legal-studies",
+    "economics"
+   ],
+   "reference": [],
+   "note": "必修の科目名の一覧（法学部規則の別表）は取得できず、法学部案内の「全類で憲法・民法第1部・政治学が必修」の記述と規則本文の単位要件から記入。",
+   "source_url": "https://www.u-tokyo.ac.jp/gen01/reiki_int/reiki_pdf/s26112701.pdf",
+   "features": [
+    {
+     "concept": "economics",
+     "label": "経済学（ミクロ・マクロ）",
+     "departments_with_it": 2
+    },
+    {
+     "concept": "basic-legal-studies",
+     "label": "基礎法学（法哲学・法社会学・比較法など）",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "political-science",
+     "label": "政治学",
+     "departments_with_it": 3
+    }
+   ],
+   "weak_features": [],
+   "shared_with_some": []
+  },
+  {
+   "university": "utokyo",
+   "faculty": "法学部",
+   "department": "第二類（法律プロフェッション・コース）",
+   "year": 2025,
+   "required": [
+    "必修46単位（憲法、民法第1部、政治学を含む。民法基礎演習は自動登録）",
+    "選択必修: 基礎法学4単位以上ほか"
+   ],
+   "tags": [
+    "constitution",
+    "civil-law",
+    "political-science",
+    "basic-legal-studies",
+    "intro-seminar"
+   ],
+   "reference": [],
+   "note": "必修の科目名の一覧（法学部規則の別表）は取得できなかった。必修単位が第1類の約2倍。",
+   "source_url": "https://www.u-tokyo.ac.jp/gen01/reiki_int/reiki_pdf/s26112701.pdf",
+   "features": [
+    {
+     "concept": "basic-legal-studies",
+     "label": "基礎法学（法哲学・法社会学・比較法など）",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "political-science",
+     "label": "政治学",
+     "departments_with_it": 3
+    }
+   ],
+   "weak_features": [],
+   "shared_with_some": [
+    {
+     "concept": "intro-seminar",
+     "label": "1年次の少人数演習（導入演習・基礎演習）",
+     "departments_with_it": 10
+    }
+   ]
+  },
+  {
+   "university": "hitotsubashi",
+   "faculty": "法学部",
+   "department": "法学部（学科区分なし）",
+   "year": 2025,
+   "required": [
+    "学部導入科目（4単位）: 法と社会、実定法と社会、現代国際社会と政治、導入ゼミナール",
+    "前期指定基礎科目（16単位）: 7つの授業部門の基礎科目",
+    "卒業論文（学士論文）試験の合格が卒業要件",
+    "3年次に法学・国際関係・法曹の3コースから選択"
+   ],
+   "tags": [
+    "legal-intro",
+    "political-science",
+    "intro-seminar",
+    "seminar-thesis",
+    "course-choice"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.hit-u.ac.jp/guide/information/pdf/25_4law.pdf",
+   "features": [
+    {
+     "concept": "political-science",
+     "label": "政治学",
+     "departments_with_it": 3
+    }
+   ],
+   "weak_features": [],
+   "shared_with_some": [
+    {
+     "concept": "course-choice",
+     "label": "コースを選ぶ",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "seminar-thesis",
+     "label": "ゼミ・卒業論文（研究）が必修",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "legal-intro",
+     "label": "法学入門",
+     "departments_with_it": 9
+    },
+    {
+     "concept": "intro-seminar",
+     "label": "1年次の少人数演習（導入演習・基礎演習）",
+     "departments_with_it": 10
+    }
+   ]
+  }
+ ],
+ "_analysis": {
+  "departments_with_data": 17,
+  "base_threshold": 0.6,
+  "rare_threshold": 3,
+  "base": [
+   {
+    "concept": "civil-law",
+    "label": "民法",
+    "departments_with_it": 13
+   },
+   {
+    "concept": "constitution",
+    "label": "憲法",
+    "departments_with_it": 12
+   }
+  ],
+  "concept_counts": {
+   "civil-law": 13,
+   "constitution": 12,
+   "intro-seminar": 10,
+   "criminal-law": 9,
+   "legal-intro": 9,
+   "seminar-thesis": 5,
+   "course-choice": 4,
+   "basic-legal-studies": 3,
+   "political-science": 3,
+   "commercial-law": 2,
+   "procedure": 2,
+   "english-intensive": 2,
+   "intl-law": 2,
+   "economics": 2,
+   "environmental-law": 1,
+   "administrative-law": 1,
+   "legal-writing": 1,
+   "social-research": 1,
+   "social-science-intro": 1,
+   "human-rights": 1
+  }
+ }
+}

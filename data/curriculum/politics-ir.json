@@ -4,130 +4,270 @@
   "group_name": "政治学・国際関係",
   "description": "学科ごとの『全員が通る科目』（必修・選択必修の中心・入口の仕組み）と、それを概念にそろえたタグ。",
   "method": "docs/curriculum-concepts.md",
-  "retrieved": null
+  "retrieved": "2026-12-20"
  },
- "concepts": {},
+ "concepts": {
+  "political-science": "政治学の入門・原論",
+  "political-theory": "政治理論・政治思想",
+  "comparative-politics": "比較政治・地域研究",
+  "ir": "国際政治・国際関係論",
+  "japanese-politics": "日本政治",
+  "public-admin": "行政学・公共政策",
+  "constitution": "憲法",
+  "law-basics": "法学",
+  "economics": "経済学（ミクロ・マクロ）",
+  "stats": "統計学",
+  "sociology": "社会学・社会心理学",
+  "public-philosophy": "公共哲学",
+  "game-theory": "ゲーム理論",
+  "math": "数学",
+  "intro-seminar": "1年次の少人数演習",
+  "english-intensive": "英語の集中科目が必修",
+  "course-choice": "コースを選ぶ",
+  "writing": "学術的文章の作成",
+  "field-spread": "複数分野にまたがって基礎科目を選ぶ"
+ },
  "departments": [
   {
    "university": "waseda",
    "faculty": "政治経済学部",
    "department": "政治学科",
-   "year": null,
-   "required": [],
-   "tags": [],
+   "year": 2026,
+   "required": [
+    "基礎演習、学術的文章の作成",
+    "英語 Tutorial・Reading・Writing・Theme-Based Studies",
+    "公共哲学（政治）、政治分析入門、日本政治論入門か国際関係論入門",
+    "現代政治分析・比較政治学・国際政治学・公共政策・政治理論史から3科目",
+    "ミクロ経済学入門、マクロ経済学入門、統計リテラシーα・β、統計学Ⅱ"
+   ],
+   "tags": [
+    "intro-seminar",
+    "writing",
+    "english-intensive",
+    "public-philosophy",
+    "political-science",
+    "comparative-politics",
+    "ir",
+    "public-admin",
+    "political-theory",
+    "economics",
+    "stats"
+   ],
    "reference": [],
    "note": null,
-   "source_url": null
+   "source_url": "https://www.waseda.jp/fpse/pse/assets/uploads/2026/03/8e4bbb1081f67d241b21608a7f320dfc.pdf"
   },
   {
    "university": "waseda",
    "faculty": "政治経済学部",
    "department": "国際政治経済学科",
-   "year": null,
-   "required": [],
-   "tags": [],
+   "year": 2026,
+   "required": [
+    "基礎演習、学術的文章の作成",
+    "英語 Tutorial・Reading・Writing・Theme-Based Studies",
+    "公共哲学（政治）・（経済）、政治分析入門、国際関係論入門",
+    "ミクロ経済学入門、マクロ経済学入門、公共経済学、日本経済論",
+    "統計リテラシーα・β、統計学Ⅱ、ゲーム理論入門、経済数学入門"
+   ],
+   "tags": [
+    "intro-seminar",
+    "writing",
+    "english-intensive",
+    "public-philosophy",
+    "political-science",
+    "ir",
+    "economics",
+    "stats",
+    "game-theory",
+    "math"
+   ],
    "reference": [],
    "note": null,
-   "source_url": null
+   "source_url": "https://www.waseda.jp/fpse/pse/assets/uploads/2026/03/8e4bbb1081f67d241b21608a7f320dfc.pdf"
   },
   {
    "university": "keio",
    "faculty": "法学部",
    "department": "政治学科",
-   "year": null,
-   "required": [],
-   "tags": [],
+   "year": 2026,
+   "required": [
+    "社会科学科目（必修20単位）: 社会学、法学（憲法を含む）、経済原論Ⅰ・Ⅱ、憲法",
+    "政治学基礎科目（必修10単位）: 政治思想基礎、政治理論基礎、日本政治基礎、地域研究・比較政治基礎、国際政治基礎",
+    "系列科目（各系列4単位以上）: 政治思想論、政治・社会論、日本政治論、地域研究・比較政治論、国際政治論"
+   ],
+   "tags": [
+    "sociology",
+    "law-basics",
+    "economics",
+    "constitution",
+    "political-theory",
+    "japanese-politics",
+    "comparative-politics",
+    "ir"
+   ],
    "reference": [],
    "note": null,
-   "source_url": null
+   "source_url": "https://www.students.keio.ac.jp/hy/class/registration/files/webup_hou_rishuannai_2026.pdf"
   },
   {
    "university": "meiji",
    "faculty": "政治経済学部",
    "department": "政治学科",
-   "year": null,
-   "required": [],
-   "tags": [],
+   "year": 2026,
+   "required": [
+    "1年次必修10単位: 憲法A・B、政治学基礎、政治理論基礎、政治学・社会学総合講座",
+    "2年次必修: 政治学原論",
+    "3・4年次の政治学関係の基本科目から12単位"
+   ],
+   "tags": [
+    "constitution",
+    "political-science",
+    "political-theory",
+    "sociology"
+   ],
    "reference": [],
    "note": null,
-   "source_url": null
+   "source_url": "https://www.meiji.ac.jp/seikei/outline/6t5h7p000000l858-att/a1785737306089.pdf"
   },
   {
    "university": "aoyama",
    "faculty": "国際政治経済学部",
    "department": "国際政治学科",
-   "year": null,
-   "required": [],
-   "tags": [],
+   "year": 2026,
+   "required": [
+    "入門セミナーⅠ・Ⅱ（全学科必修）",
+    "政治理論入門、国際関係論入門（国際政治学科のみ必修）",
+    "A群英語必修14単位: Writing、Reading、Media Literacy、Public Speaking、Debate & Discussion、Academic English、English Seminarほか",
+    "2年次から政治外交・安全保障／グローバル・ガバナンスのコース"
+   ],
+   "tags": [
+    "intro-seminar",
+    "political-theory",
+    "ir",
+    "english-intensive",
+    "course-choice"
+   ],
    "reference": [],
    "note": null,
-   "source_url": null
+   "source_url": "https://www.aoyama.ac.jp/wp-content/uploads/2026/03/2026授業要覧-国際政治経済学部.pdf"
   },
   {
    "university": "rikkyo",
    "faculty": "法学部",
    "department": "政治学科",
-   "year": null,
-   "required": [],
-   "tags": [],
+   "year": 2026,
+   "required": [
+    "基礎文献講読（1年次、自動登録）",
+    "学科A科目群（選択）: 法学入門、政治学入門、憲法、民法概論、現代政治理論、国際政治、行政学、日本政治論、各地域の政治論、政治史、政治思想史、政治社会学、政治過程論、比較政治、地方自治ほか"
+   ],
+   "tags": [
+    "intro-seminar"
+   ],
    "reference": [],
-   "note": null,
-   "source_url": null
+   "note": "法学部には専門の必修科目がない（履修要項に明記）。学科A科目群の分野を弱いタグにした。",
+   "source_url": "https://www.rikkyo.ac.jp/about/disclosure/educational_policy/qo9edr000000eq8s-att/lp_department_03.pdf",
+   "weak_tags": [
+    "political-theory",
+    "comparative-politics",
+    "japanese-politics",
+    "public-admin",
+    "ir"
+   ]
   },
   {
    "university": "chuo",
    "faculty": "法学部",
    "department": "政治学科",
-   "year": null,
-   "required": [],
-   "tags": [],
+   "year": 2023,
+   "required": [
+    "政治学1・2（4単位必修）",
+    "現代政治理論・行政学・国際政治学ほかから8単位",
+    "比較政治論などから16単位",
+    "公共政策・地域創造・国際政治・メディア政治の4コース"
+   ],
+   "tags": [
+    "political-science",
+    "political-theory",
+    "public-admin",
+    "ir",
+    "comparative-politics",
+    "course-choice"
+   ],
    "reference": [],
-   "note": null,
-   "source_url": null
+   "note": "「2023年度以降」入学者向けの授業科目一覧表（公共政策コース版）。",
+   "source_url": "https://www.chuo-u.ac.jp/uploads/2024/09/academics_faculties_law_guide_curriculum_political_02.pdf"
   },
   {
    "university": "hosei",
    "faculty": "法学部",
    "department": "政治学科",
-   "year": null,
-   "required": [],
-   "tags": [],
+   "year": 2026,
+   "required": [
+    "専門必修: 政治学入門Ⅰ・Ⅱ（1年次）",
+    "2021年から選択必修（学科基礎・政治学基本・現代政治・歴史思想・行政地方自治の科目群）"
+   ],
+   "tags": [
+    "political-science"
+   ],
    "reference": [],
-   "note": null,
-   "source_url": null
+   "note": "選択必修の科目名は履修の手引きにあり、取得した資料には載っていない。",
+   "source_url": "https://gakububbs.hosei.ac.jp/wp-content/uploads/zaigakusei_gaidansu_law.pdf"
   },
   {
    "university": "hosei",
    "faculty": "法学部",
    "department": "国際政治学科",
-   "year": null,
-   "required": [],
-   "tags": [],
-   "reference": [],
+   "year": 2026,
+   "required": [
+    "専門必修: 国際政治への案内、Intensive English（1年次）",
+    "政治学科より必修・選択必修が多い（公式の学科紹介）"
+   ],
+   "tags": [
+    "ir",
+    "english-intensive"
+   ],
+   "reference": [
+    "Overseas Study Program（希望者のみ、費用別）"
+   ],
    "note": null,
-   "source_url": null
+   "source_url": "https://gakububbs.hosei.ac.jp/wp-content/uploads/zaigakusei_gaidansu_law.pdf"
   },
   {
    "university": "gakushuin",
    "faculty": "法学部",
    "department": "政治学科",
-   "year": null,
-   "required": [],
-   "tags": [],
+   "year": 2026,
+   "required": [
+    "政治学科基礎演習Ⅰ・Ⅱ、政治学科基礎講義Ⅰ・Ⅱ（1年次のみ履修可）",
+    "政治学科基礎科目（基礎演習・基礎講義と合わせて44単位の選択必修）: 政治学、行政学、日本政治過程論、日本政治外交史、公共政策、国際政治、比較政治、各地域の政治、政治思想史、社会学、社会心理学、公共哲学ほか"
+   ],
+   "tags": [
+    "intro-seminar",
+    "political-science",
+    "sociology",
+    "field-spread"
+   ],
    "reference": [],
-   "note": null,
-   "source_url": null
+   "note": "基礎演習・基礎講義は44単位の選択必修の一部で、全員必修とは書かれていない。",
+   "source_url": "https://www.univ.gakushuin.ac.jp/life/docs/2026%20%E5%AD%A6%E7%BF%92%E9%99%A2%E5%A4%A7%E5%AD%A6%201%20%E3%80%8C%E6%B3%95%E5%AD%A6%E9%83%A8%20%E5%B1%A5%E4%BF%AE%E8%A6%81%E8%A6%A7%E3%80%8D.pdf"
   },
   {
    "university": "utokyo",
    "faculty": "法学部",
    "department": "第三類（政治コース）",
-   "year": null,
-   "required": [],
-   "tags": [],
+   "year": 2025,
+   "required": [
+    "必修20単位（全類共通の基本科目として憲法、民法第1部、政治学を含む）",
+    "選択必修: 法学4単位以上、政治16単位以上、ほか"
+   ],
+   "tags": [
+    "constitution",
+    "law-basics",
+    "political-science"
+   ],
    "reference": [],
-   "note": null,
-   "source_url": null
+   "note": "必修の科目名の一覧（法学部規則の別表）は取得できなかった。",
+   "source_url": "https://www.u-tokyo.ac.jp/gen01/reiki_int/reiki_pdf/s26112701.pdf"
   }
  ]
 }
