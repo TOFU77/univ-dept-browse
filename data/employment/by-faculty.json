@@ -1790,6 +1790,7 @@
     },
     "unit": "count",
     "note": "上智大学 卒業・修了者進路状況報告書（業種別進路状況）。",
+    "label": null,
     "unknown": 0,
     "total": 31.0,
     "top5_only": false,
@@ -1853,6 +1854,7 @@
     },
     "unit": "count",
     "note": "上智大学 卒業・修了者進路状況報告書（業種別進路状況）。",
+    "label": null,
     "unknown": 0,
     "total": 399.0,
     "top5_only": false,
@@ -1916,6 +1918,7 @@
     },
     "unit": "count",
     "note": "上智大学 卒業・修了者進路状況報告書（業種別進路状況）。",
+    "label": null,
     "unknown": 0,
     "total": 263.0,
     "top5_only": false,
@@ -1979,6 +1982,7 @@
     },
     "unit": "count",
     "note": "上智大学 卒業・修了者進路状況報告書（業種別進路状況）。",
+    "label": null,
     "unknown": 0,
     "total": 261.0,
     "top5_only": false,
@@ -2042,6 +2046,7 @@
     },
     "unit": "count",
     "note": "上智大学 卒業・修了者進路状況報告書（業種別進路状況）。",
+    "label": null,
     "unknown": 0,
     "total": 258.0,
     "top5_only": false,
@@ -2105,6 +2110,7 @@
     },
     "unit": "count",
     "note": "上智大学 卒業・修了者進路状況報告書（業種別進路状況）。",
+    "label": null,
     "unknown": 0,
     "total": 439.0,
     "top5_only": false,
@@ -2168,6 +2174,7 @@
     },
     "unit": "count",
     "note": "上智大学 卒業・修了者進路状況報告書（業種別進路状況）。",
+    "label": null,
     "unknown": 0,
     "total": 170.0,
     "top5_only": false,
@@ -2231,6 +2238,7 @@
     },
     "unit": "count",
     "note": "上智大学 卒業・修了者進路状況報告書（業種別進路状況）。",
+    "label": null,
     "unknown": 0,
     "total": 116.0,
     "top5_only": false,
@@ -2294,6 +2302,7 @@
     },
     "unit": "count",
     "note": "上智大学 卒業・修了者進路状況報告書（業種別進路状況）。",
+    "label": null,
     "unknown": 0,
     "total": 165.0,
     "top5_only": false,
@@ -2366,6 +2375,7 @@
     },
     "unit": "share",
     "note": "中央大学 業種別就職状況（円グラフの割合を転記）。",
+    "label": null,
     "unknown": 0,
     "total": null,
     "top5_only": false,
@@ -2448,6 +2458,7 @@
     },
     "unit": "share",
     "note": "中央大学 業種別就職状況（円グラフの割合を転記）。",
+    "label": null,
     "unknown": 0,
     "total": null,
     "top5_only": false,
@@ -2530,6 +2541,7 @@
     },
     "unit": "share",
     "note": "中央大学 業種別就職状況（円グラフの割合を転記）。",
+    "label": null,
     "unknown": 0,
     "total": null,
     "top5_only": false,
@@ -2612,6 +2624,7 @@
     },
     "unit": "share",
     "note": "中央大学 業種別就職状況（円グラフの割合を転記）。",
+    "label": null,
     "unknown": 0,
     "total": null,
     "top5_only": false,
@@ -2690,6 +2703,7 @@
     },
     "unit": "share",
     "note": "中央大学 業種別就職状況（円グラフの割合を転記）。",
+    "label": null,
     "unknown": 0,
     "total": null,
     "top5_only": false,
@@ -2771,6 +2785,7 @@
     },
     "unit": "share",
     "note": "中央大学 業種別就職状況（円グラフの割合を転記）。",
+    "label": null,
     "unknown": 0,
     "total": null,
     "top5_only": false,
@@ -2853,6 +2868,7 @@
     },
     "unit": "share",
     "note": "中央大学 業種別就職状況（円グラフの割合を転記）。",
+    "label": null,
     "unknown": 0,
     "total": null,
     "top5_only": false,
@@ -2930,6 +2946,7 @@
     },
     "unit": "share",
     "note": "中央大学 業種別就職状況（円グラフの割合を転記）。",
+    "label": null,
     "unknown": 0,
     "total": null,
     "top5_only": false,
@@ -2994,6 +3011,7 @@
     },
     "unit": "count",
     "note": "早稲田大学 学部別進路状況（各学部の上位5業種のみ）。",
+    "label": null,
     "unknown": 0,
     "total": 537.0,
     "top5_only": true,
@@ -3032,6 +3050,7 @@
     },
     "unit": "count",
     "note": "早稲田大学 学部別進路状況（各学部の上位5業種のみ）。",
+    "label": null,
     "unknown": 0,
     "total": 408.0,
     "top5_only": true,
@@ -3070,6 +3089,7 @@
     },
     "unit": "count",
     "note": "早稲田大学 学部別進路状況（各学部の上位5業種のみ）。",
+    "label": null,
     "unknown": 0,
     "total": 512.0,
     "top5_only": true,
@@ -3108,6 +3128,7 @@
     },
     "unit": "count",
     "note": "早稲田大学 学部別進路状況（各学部の上位5業種のみ）。",
+    "label": null,
     "unknown": 0,
     "total": 662.0,
     "top5_only": true,
@@ -3146,6 +3167,7 @@
     },
     "unit": "count",
     "note": "早稲田大学 学部別進路状況（各学部の上位5業種のみ）。",
+    "label": null,
     "unknown": 0,
     "total": 405.0,
     "top5_only": true,
@@ -3184,6 +3206,7 @@
     },
     "unit": "count",
     "note": "早稲田大学 学部別進路状況（各学部の上位5業種のみ）。",
+    "label": null,
     "unknown": 0,
     "total": 339.0,
     "top5_only": true,
@@ -3222,6 +3245,7 @@
     },
     "unit": "count",
     "note": "早稲田大学 学部別進路状況（各学部の上位5業種のみ）。",
+    "label": null,
     "unknown": 0,
     "total": 229.0,
     "top5_only": true,
@@ -3260,6 +3284,7 @@
     },
     "unit": "count",
     "note": "早稲田大学 学部別進路状況（各学部の上位5業種のみ）。",
+    "label": null,
     "unknown": 0,
     "total": 274.0,
     "top5_only": true,
@@ -3298,6 +3323,7 @@
     },
     "unit": "count",
     "note": "早稲田大学 学部別進路状況（各学部の上位5業種のみ）。",
+    "label": null,
     "unknown": 0,
     "total": 572.0,
     "top5_only": true,
@@ -3336,6 +3362,7 @@
     },
     "unit": "count",
     "note": "早稲田大学 学部別進路状況（各学部の上位5業種のみ）。",
+    "label": null,
     "unknown": 0,
     "total": 367.0,
     "top5_only": true,
@@ -3374,6 +3401,7 @@
     },
     "unit": "count",
     "note": "早稲田大学 学部別進路状況（各学部の上位5業種のみ）。",
+    "label": null,
     "unknown": 0,
     "total": 122.0,
     "top5_only": true,
@@ -3412,6 +3440,7 @@
     },
     "unit": "count",
     "note": "早稲田大学 学部別進路状況（各学部の上位5業種のみ）。",
+    "label": null,
     "unknown": 0,
     "total": 134.0,
     "top5_only": true,
@@ -3450,6 +3479,7 @@
     },
     "unit": "count",
     "note": "早稲田大学 学部別進路状況（各学部の上位5業種のみ）。",
+    "label": null,
     "unknown": 0,
     "total": 62.0,
     "top5_only": true,
@@ -3502,6 +3532,7 @@
     },
     "unit": "count",
     "note": "青山学院大学 就職決定者数【業種別】（学部）。日本標準産業分類の大分類に集計。",
+    "label": null,
     "unknown": 0,
     "total": 620.0,
     "top5_only": false,
@@ -3578,6 +3609,7 @@
     },
     "unit": "count",
     "note": "青山学院大学 就職決定者数【業種別】（学部）。日本標準産業分類の大分類に集計。",
+    "label": null,
     "unknown": 0,
     "total": 248.0,
     "top5_only": false,
@@ -3656,6 +3688,7 @@
     },
     "unit": "count",
     "note": "青山学院大学 就職決定者数【業種別】（学部）。日本標準産業分類の大分類に集計。",
+    "label": null,
     "unknown": 0,
     "total": 449.0,
     "top5_only": false,
@@ -3732,6 +3765,7 @@
     },
     "unit": "count",
     "note": "青山学院大学 就職決定者数【業種別】（学部）。日本標準産業分類の大分類に集計。",
+    "label": null,
     "unknown": 0,
     "total": 403.0,
     "top5_only": false,
@@ -3804,6 +3838,7 @@
     },
     "unit": "count",
     "note": "青山学院大学 就職決定者数【業種別】（学部）。日本標準産業分類の大分類に集計。",
+    "label": null,
     "unknown": 0,
     "total": 467.0,
     "top5_only": false,
@@ -3875,6 +3910,7 @@
     },
     "unit": "count",
     "note": "青山学院大学 就職決定者数【業種別】（学部）。日本標準産業分類の大分類に集計。",
+    "label": null,
     "unknown": 0,
     "total": 265.0,
     "top5_only": false,
@@ -3946,6 +3982,7 @@
     },
     "unit": "count",
     "note": "青山学院大学 就職決定者数【業種別】（学部）。日本標準産業分類の大分類に集計。",
+    "label": null,
     "unknown": 0,
     "total": 225.0,
     "top5_only": false,
@@ -4018,6 +4055,7 @@
     },
     "unit": "count",
     "note": "青山学院大学 就職決定者数【業種別】（学部）。日本標準産業分類の大分類に集計。",
+    "label": null,
     "unknown": 0,
     "total": 171.0,
     "top5_only": false,
@@ -4091,6 +4129,7 @@
     },
     "unit": "count",
     "note": "青山学院大学 就職決定者数【業種別】（学部）。日本標準産業分類の大分類に集計。",
+    "label": null,
     "unknown": 0,
     "total": 224.0,
     "top5_only": false,
@@ -4166,6 +4205,7 @@
     },
     "unit": "count",
     "note": "青山学院大学 就職決定者数【業種別】（学部）。日本標準産業分類の大分類に集計。",
+    "label": null,
     "unknown": 0,
     "total": 291.0,
     "top5_only": false,
@@ -4236,6 +4276,7 @@
     },
     "unit": "count",
     "note": "青山学院大学 就職決定者数【業種別】（学部）。日本標準産業分類の大分類に集計。",
+    "label": null,
     "unknown": 0,
     "total": 179.0,
     "top5_only": false,
@@ -4311,6 +4352,7 @@
     },
     "unit": "count",
     "note": "慶應義塾大学 業種別就職および進学等状況（塾生サイト、Googleドライブ配布）。",
+    "label": null,
     "unknown": 3.0,
     "total": 638.0,
     "top5_only": false,
@@ -4387,6 +4429,7 @@
     },
     "unit": "count",
     "note": "慶應義塾大学 業種別就職および進学等状況（塾生サイト、Googleドライブ配布）。",
+    "label": null,
     "unknown": 1.0,
     "total": 964.0,
     "top5_only": false,
@@ -4464,6 +4507,7 @@
     },
     "unit": "count",
     "note": "慶應義塾大学 業種別就職および進学等状況（塾生サイト、Googleドライブ配布）。",
+    "label": null,
     "unknown": 19.0,
     "total": 933.0,
     "top5_only": false,
@@ -4541,6 +4585,7 @@
     },
     "unit": "count",
     "note": "慶應義塾大学 業種別就職および進学等状況（塾生サイト、Googleドライブ配布）。",
+    "label": null,
     "unknown": 1.0,
     "total": 865.0,
     "top5_only": false,
@@ -4616,6 +4661,7 @@
     },
     "unit": "count",
     "note": "慶應義塾大学 業種別就職および進学等状況（塾生サイト、Googleドライブ配布）。",
+    "label": null,
     "unknown": 0,
     "total": 171.0,
     "top5_only": false,
@@ -4689,6 +4735,7 @@
     },
     "unit": "count",
     "note": "慶應義塾大学 業種別就職および進学等状況（塾生サイト、Googleドライブ配布）。",
+    "label": null,
     "unknown": 4.0,
     "total": 328.0,
     "top5_only": false,
@@ -4764,6 +4811,7 @@
     },
     "unit": "count",
     "note": "慶應義塾大学 業種別就職および進学等状況（塾生サイト、Googleドライブ配布）。",
+    "label": null,
     "unknown": 1.0,
     "total": 318.0,
     "top5_only": false,
@@ -4824,6 +4872,7 @@
     },
     "unit": "count",
     "note": "慶應義塾大学 業種別就職および進学等状況（塾生サイト、Googleドライブ配布）。",
+    "label": null,
     "unknown": 0,
     "total": 93.0,
     "top5_only": false,
@@ -4877,6 +4926,7 @@
     },
     "unit": "count",
     "note": "慶應義塾大学 業種別就職および進学等状況（塾生サイト、Googleドライブ配布）。",
+    "label": null,
     "unknown": 0,
     "total": 130.0,
     "top5_only": false,
@@ -4924,6 +4974,1262 @@
      {
       "category": "建設・不動産",
       "share": 0.8
+     }
+    ]
+   }
+  },
+  "icu": {
+   "教養学部": {
+    "url": "https://www.icu.ac.jp/campuslife/career/",
+    "year": 2025,
+    "items": {
+     "サービス業（学術研究，専門・技術）": 22.4,
+     "情報通信業": 20.6,
+     "製造業": 12.2,
+     "卸売業、小売業": 9.7,
+     "金融業、保険業": 9.0,
+     "サービス業（ほかに分類されないもの）": 6.2,
+     "運輸業、郵便業": 5.5,
+     "教育、学習支援業": 4.2,
+     "不動産業、物品賃貸業": 2.5,
+     "サービス業（生活関連）、娯楽業": 1.8,
+     "公務（他に分類されるものを除く）": 1.6,
+     "サービス業（宿泊業，飲食）": 1.2,
+     "その他": 3.0
+    },
+    "unit": "share",
+    "note": "国際基督教大学 業種別就職状況（円グラフの割合を転記）。",
+    "label": null,
+    "unknown": 0,
+    "total": null,
+    "top5_only": false,
+    "categories": [
+     {
+      "category": "専門サービス",
+      "share": 22.4
+     },
+     {
+      "category": "情報通信",
+      "share": 20.6
+     },
+     {
+      "category": "メーカー",
+      "share": 12.2
+     },
+     {
+      "category": "その他",
+      "share": 12.2
+     },
+     {
+      "category": "商社・小売",
+      "share": 9.7
+     },
+     {
+      "category": "金融・保険",
+      "share": 9.0
+     },
+     {
+      "category": "運輸・旅行",
+      "share": 5.5
+     },
+     {
+      "category": "教育",
+      "share": 4.2
+     },
+     {
+      "category": "建設・不動産",
+      "share": 2.5
+     },
+     {
+      "category": "公務",
+      "share": 1.6
+     }
+    ]
+   }
+  },
+  "jwu": {
+   "家政学部|児童学科": {
+    "url": "https://www.jwu.ac.jp/unv/seg_student/career_support/employment.html",
+    "year": 2025,
+    "items": {
+     "教育・学習支援": 23.1,
+     "公務": 18.3,
+     "医療・福祉": 15.4,
+     "金融・保険": 9.6,
+     "卸・小売": 8.7,
+     "サービス": 8.7,
+     "情報通信": 6.7,
+     "製造": 6.7,
+     "運輸・郵便": 1.9,
+     "不動産・物品賃貸": 1.0
+    },
+    "unit": "share",
+    "note": "日本女子大学 業種別就職状況（学科別の帯グラフ。色の幅から割合を読み取った）。",
+    "label": "児童学科",
+    "unknown": 0,
+    "total": null,
+    "top5_only": false,
+    "categories": [
+     {
+      "category": "教育",
+      "share": 23.1
+     },
+     {
+      "category": "公務",
+      "share": 18.3
+     },
+     {
+      "category": "医療・福祉",
+      "share": 15.4
+     },
+     {
+      "category": "金融・保険",
+      "share": 9.6
+     },
+     {
+      "category": "商社・小売",
+      "share": 8.7
+     },
+     {
+      "category": "その他",
+      "share": 8.7
+     },
+     {
+      "category": "情報通信",
+      "share": 6.7
+     },
+     {
+      "category": "メーカー",
+      "share": 6.7
+     },
+     {
+      "category": "運輸・旅行",
+      "share": 1.9
+     },
+     {
+      "category": "建設・不動産",
+      "share": 1.0
+     }
+    ]
+   },
+   "家政学部|食物学科": {
+    "url": "https://www.jwu.ac.jp/unv/seg_student/career_support/employment.html",
+    "year": 2025,
+    "items": {
+     "製造": 41.4,
+     "卸・小売": 7.1,
+     "建設": 1.4,
+     "医療・福祉": 12.9,
+     "公務": 5.7,
+     "金融・保険": 2.9,
+     "情報通信": 1.4,
+     "サービス": 22.8,
+     "運輸・郵便": 2.8,
+     "教育・学習支援": 1.4
+    },
+    "unit": "share",
+    "note": "日本女子大学 業種別就職状況（学科別の帯グラフ。色の幅から割合を読み取った）。",
+    "label": "食物学科（食物学専攻・管理栄養士専攻の就職者数で加重）",
+    "unknown": 0,
+    "total": null,
+    "top5_only": false,
+    "categories": [
+     {
+      "category": "メーカー",
+      "share": 41.5
+     },
+     {
+      "category": "その他",
+      "share": 22.8
+     },
+     {
+      "category": "医療・福祉",
+      "share": 12.9
+     },
+     {
+      "category": "商社・小売",
+      "share": 7.1
+     },
+     {
+      "category": "公務",
+      "share": 5.7
+     },
+     {
+      "category": "金融・保険",
+      "share": 2.9
+     },
+     {
+      "category": "運輸・旅行",
+      "share": 2.8
+     },
+     {
+      "category": "建設・不動産",
+      "share": 1.4
+     },
+     {
+      "category": "情報通信",
+      "share": 1.4
+     },
+     {
+      "category": "教育",
+      "share": 1.4
+     }
+    ]
+   },
+   "食科学部|食科学科": {
+    "url": "https://www.jwu.ac.jp/unv/seg_student/career_support/employment.html",
+    "year": 2025,
+    "items": {
+     "製造": 58.4,
+     "公務": 12.5,
+     "卸・小売": 8.3,
+     "サービス": 8.3,
+     "金融・保険": 4.2,
+     "建設": 4.1,
+     "情報通信": 4.1
+    },
+    "unit": "share",
+    "note": "日本女子大学 業種別就職状況（学科別の帯グラフ。色の幅から割合を読み取った）。",
+    "label": "家政学部食物学科食物学専攻（改組前）",
+    "unknown": 0,
+    "total": null,
+    "top5_only": false,
+    "categories": [
+     {
+      "category": "メーカー",
+      "share": 58.5
+     },
+     {
+      "category": "公務",
+      "share": 12.5
+     },
+     {
+      "category": "商社・小売",
+      "share": 8.3
+     },
+     {
+      "category": "その他",
+      "share": 8.3
+     },
+     {
+      "category": "金融・保険",
+      "share": 4.2
+     },
+     {
+      "category": "建設・不動産",
+      "share": 4.1
+     },
+     {
+      "category": "情報通信",
+      "share": 4.1
+     }
+    ]
+   },
+   "食科学部|栄養学科": {
+    "url": "https://www.jwu.ac.jp/unv/seg_student/career_support/employment.html",
+    "year": 2025,
+    "items": {
+     "製造": 32.6,
+     "サービス": 30.4,
+     "医療・福祉": 19.6,
+     "卸・小売": 6.5,
+     "運輸・郵便": 4.3,
+     "教育・学習支援": 2.2,
+     "公務": 2.2,
+     "金融・保険": 2.2
+    },
+    "unit": "share",
+    "note": "日本女子大学 業種別就職状況（学科別の帯グラフ。色の幅から割合を読み取った）。",
+    "label": "家政学部食物学科管理栄養士専攻（改組前）",
+    "unknown": 0,
+    "total": null,
+    "top5_only": false,
+    "categories": [
+     {
+      "category": "メーカー",
+      "share": 32.6
+     },
+     {
+      "category": "その他",
+      "share": 30.4
+     },
+     {
+      "category": "医療・福祉",
+      "share": 19.6
+     },
+     {
+      "category": "商社・小売",
+      "share": 6.5
+     },
+     {
+      "category": "運輸・旅行",
+      "share": 4.3
+     },
+     {
+      "category": "教育",
+      "share": 2.2
+     },
+     {
+      "category": "公務",
+      "share": 2.2
+     },
+     {
+      "category": "金融・保険",
+      "share": 2.2
+     }
+    ]
+   },
+   "家政学部|住居学科": {
+    "url": "https://www.jwu.ac.jp/unv/seg_student/career_support/employment.html",
+    "year": 2025,
+    "items": {
+     "建設": 49.1,
+     "製造": 8.8,
+     "卸・小売": 3.6,
+     "公務": 8.8,
+     "金融・保険": 1.8,
+     "不動産・物品賃貸": 5.2,
+     "情報通信": 7.0,
+     "サービス": 10.6,
+     "運輸・郵便": 5.2
+    },
+    "unit": "share",
+    "note": "日本女子大学 業種別就職状況（学科別の帯グラフ。色の幅から割合を読み取った）。",
+    "label": "住居学科（2専攻の就職者数で加重）",
+    "unknown": 0,
+    "total": null,
+    "top5_only": false,
+    "categories": [
+     {
+      "category": "建設・不動産",
+      "share": 54.2
+     },
+     {
+      "category": "その他",
+      "share": 10.6
+     },
+     {
+      "category": "メーカー",
+      "share": 8.8
+     },
+     {
+      "category": "公務",
+      "share": 8.8
+     },
+     {
+      "category": "情報通信",
+      "share": 7.0
+     },
+     {
+      "category": "運輸・旅行",
+      "share": 5.2
+     },
+     {
+      "category": "商社・小売",
+      "share": 3.6
+     },
+     {
+      "category": "金融・保険",
+      "share": 1.8
+     }
+    ]
+   },
+   "建築デザイン学部|建築デザイン学科": {
+    "url": "https://www.jwu.ac.jp/unv/seg_student/career_support/employment.html",
+    "year": 2025,
+    "items": {
+     "建設": 49.1,
+     "製造": 8.8,
+     "卸・小売": 3.6,
+     "公務": 8.8,
+     "金融・保険": 1.8,
+     "不動産・物品賃貸": 5.2,
+     "情報通信": 7.0,
+     "サービス": 10.6,
+     "運輸・郵便": 5.2
+    },
+    "unit": "share",
+    "note": "日本女子大学 業種別就職状況（学科別の帯グラフ。色の幅から割合を読み取った）。",
+    "label": "家政学部住居学科（改組前、2専攻の就職者数で加重）",
+    "unknown": 0,
+    "total": null,
+    "top5_only": false,
+    "categories": [
+     {
+      "category": "建設・不動産",
+      "share": 54.2
+     },
+     {
+      "category": "その他",
+      "share": 10.6
+     },
+     {
+      "category": "メーカー",
+      "share": 8.8
+     },
+     {
+      "category": "公務",
+      "share": 8.8
+     },
+     {
+      "category": "情報通信",
+      "share": 7.0
+     },
+     {
+      "category": "運輸・旅行",
+      "share": 5.2
+     },
+     {
+      "category": "商社・小売",
+      "share": 3.6
+     },
+     {
+      "category": "金融・保険",
+      "share": 1.8
+     }
+    ]
+   },
+   "家政学部|被服学科": {
+    "url": "https://www.jwu.ac.jp/unv/seg_student/career_support/employment.html",
+    "year": 2025,
+    "items": {
+     "卸・小売": 31.3,
+     "情報通信": 19.3,
+     "サービス": 18.1,
+     "製造": 13.3,
+     "不動産・物品賃貸": 6.0,
+     "教育・学習支援": 3.6,
+     "公務": 2.4,
+     "金融・保険": 2.4,
+     "医療・福祉": 2.4,
+     "建設": 1.2
+    },
+    "unit": "share",
+    "note": "日本女子大学 業種別就職状況（学科別の帯グラフ。色の幅から割合を読み取った）。",
+    "label": "被服学科",
+    "unknown": 0,
+    "total": null,
+    "top5_only": false,
+    "categories": [
+     {
+      "category": "商社・小売",
+      "share": 31.3
+     },
+     {
+      "category": "情報通信",
+      "share": 19.3
+     },
+     {
+      "category": "その他",
+      "share": 18.1
+     },
+     {
+      "category": "メーカー",
+      "share": 13.3
+     },
+     {
+      "category": "建設・不動産",
+      "share": 7.2
+     },
+     {
+      "category": "教育",
+      "share": 3.6
+     },
+     {
+      "category": "公務",
+      "share": 2.4
+     },
+     {
+      "category": "金融・保険",
+      "share": 2.4
+     },
+     {
+      "category": "医療・福祉",
+      "share": 2.4
+     }
+    ]
+   },
+   "家政学部|家政経済学科": {
+    "url": "https://www.jwu.ac.jp/unv/seg_student/career_support/employment.html",
+    "year": 2025,
+    "items": {
+     "金融・保険": 33.8,
+     "サービス": 18.1,
+     "情報通信": 16.8,
+     "公務": 7.2,
+     "製造": 6.0,
+     "不動産・物品賃貸": 6.0,
+     "医療・福祉": 4.8,
+     "卸・小売": 2.4,
+     "教育・学習支援": 2.4,
+     "運輸・郵便": 1.2,
+     "建設": 1.2
+    },
+    "unit": "share",
+    "note": "日本女子大学 業種別就職状況（学科別の帯グラフ。色の幅から割合を読み取った）。",
+    "label": "家政経済学科",
+    "unknown": 0,
+    "total": null,
+    "top5_only": false,
+    "categories": [
+     {
+      "category": "金融・保険",
+      "share": 33.8
+     },
+     {
+      "category": "その他",
+      "share": 18.1
+     },
+     {
+      "category": "情報通信",
+      "share": 16.8
+     },
+     {
+      "category": "公務",
+      "share": 7.2
+     },
+     {
+      "category": "建設・不動産",
+      "share": 7.2
+     },
+     {
+      "category": "メーカー",
+      "share": 6.0
+     },
+     {
+      "category": "医療・福祉",
+      "share": 4.8
+     },
+     {
+      "category": "商社・小売",
+      "share": 2.4
+     },
+     {
+      "category": "教育",
+      "share": 2.4
+     },
+     {
+      "category": "運輸・旅行",
+      "share": 1.2
+     }
+    ]
+   },
+   "経済学部|経済学科": {
+    "url": "https://www.jwu.ac.jp/unv/seg_student/career_support/employment.html",
+    "year": 2025,
+    "items": {
+     "金融・保険": 33.8,
+     "サービス": 18.1,
+     "情報通信": 16.8,
+     "公務": 7.2,
+     "製造": 6.0,
+     "不動産・物品賃貸": 6.0,
+     "医療・福祉": 4.8,
+     "卸・小売": 2.4,
+     "教育・学習支援": 2.4,
+     "運輸・郵便": 1.2,
+     "建設": 1.2
+    },
+    "unit": "share",
+    "note": "日本女子大学 業種別就職状況（学科別の帯グラフ。色の幅から割合を読み取った）。",
+    "label": "家政学部家政経済学科（改組前）",
+    "unknown": 0,
+    "total": null,
+    "top5_only": false,
+    "categories": [
+     {
+      "category": "金融・保険",
+      "share": 33.8
+     },
+     {
+      "category": "その他",
+      "share": 18.1
+     },
+     {
+      "category": "情報通信",
+      "share": 16.8
+     },
+     {
+      "category": "公務",
+      "share": 7.2
+     },
+     {
+      "category": "建設・不動産",
+      "share": 7.2
+     },
+     {
+      "category": "メーカー",
+      "share": 6.0
+     },
+     {
+      "category": "医療・福祉",
+      "share": 4.8
+     },
+     {
+      "category": "商社・小売",
+      "share": 2.4
+     },
+     {
+      "category": "教育",
+      "share": 2.4
+     },
+     {
+      "category": "運輸・旅行",
+      "share": 1.2
+     }
+    ]
+   },
+   "文学部|日本語日本文学科": {
+    "url": "https://www.jwu.ac.jp/unv/seg_student/career_support/employment.html",
+    "year": 2025,
+    "items": {
+     "情報通信": 26.8,
+     "サービス": 14.7,
+     "公務": 13.0,
+     "金融・保険": 12.2,
+     "卸・小売": 9.8,
+     "製造": 8.1,
+     "教育・学習支援": 7.3,
+     "運輸・郵便": 4.1,
+     "医療・福祉": 1.6,
+     "建設": 1.6,
+     "不動産・物品賃貸": 0.8
+    },
+    "unit": "share",
+    "note": "日本女子大学 業種別就職状況（学科別の帯グラフ。色の幅から割合を読み取った）。",
+    "label": "日本文学科（改称前）",
+    "unknown": 0,
+    "total": null,
+    "top5_only": false,
+    "categories": [
+     {
+      "category": "情報通信",
+      "share": 26.8
+     },
+     {
+      "category": "その他",
+      "share": 14.7
+     },
+     {
+      "category": "公務",
+      "share": 13.0
+     },
+     {
+      "category": "金融・保険",
+      "share": 12.2
+     },
+     {
+      "category": "商社・小売",
+      "share": 9.8
+     },
+     {
+      "category": "メーカー",
+      "share": 8.1
+     },
+     {
+      "category": "教育",
+      "share": 7.3
+     },
+     {
+      "category": "運輸・旅行",
+      "share": 4.1
+     },
+     {
+      "category": "建設・不動産",
+      "share": 2.4
+     },
+     {
+      "category": "医療・福祉",
+      "share": 1.6
+     }
+    ]
+   },
+   "文学部|英文学科": {
+    "url": "https://www.jwu.ac.jp/unv/seg_student/career_support/employment.html",
+    "year": 2025,
+    "items": {
+     "サービス": 21.2,
+     "金融・保険": 17.1,
+     "情報通信": 16.2,
+     "卸・小売": 11.4,
+     "運輸・郵便": 8.2,
+     "教育・学習支援": 6.5,
+     "公務": 5.7,
+     "不動産・物品賃貸": 5.7,
+     "製造": 5.7,
+     "建設": 1.6,
+     "電気・ガス": 0.8
+    },
+    "unit": "share",
+    "note": "日本女子大学 業種別就職状況（学科別の帯グラフ。色の幅から割合を読み取った）。",
+    "label": "英文学科",
+    "unknown": 0,
+    "total": null,
+    "top5_only": false,
+    "categories": [
+     {
+      "category": "その他",
+      "share": 21.2
+     },
+     {
+      "category": "金融・保険",
+      "share": 17.1
+     },
+     {
+      "category": "情報通信",
+      "share": 16.2
+     },
+     {
+      "category": "商社・小売",
+      "share": 11.4
+     },
+     {
+      "category": "運輸・旅行",
+      "share": 8.2
+     },
+     {
+      "category": "建設・不動産",
+      "share": 7.3
+     },
+     {
+      "category": "教育",
+      "share": 6.5
+     },
+     {
+      "category": "公務",
+      "share": 5.7
+     },
+     {
+      "category": "メーカー",
+      "share": 5.7
+     },
+     {
+      "category": "インフラ",
+      "share": 0.8
+     }
+    ]
+   },
+   "文学部|歴史文化学科": {
+    "url": "https://www.jwu.ac.jp/unv/seg_student/career_support/employment.html",
+    "year": 2025,
+    "items": {
+     "サービス": 19.4,
+     "情報通信": 16.5,
+     "教育・学習支援": 12.7,
+     "公務": 10.7,
+     "卸・小売": 7.8,
+     "金融・保険": 7.8,
+     "製造": 7.8,
+     "不動産・物品賃貸": 7.7,
+     "医療・福祉": 4.9,
+     "運輸・郵便": 2.0,
+     "建設": 1.9,
+     "電気・ガス": 1.0
+    },
+    "unit": "share",
+    "note": "日本女子大学 業種別就職状況（学科別の帯グラフ。色の幅から割合を読み取った）。",
+    "label": "史学科（改称前）",
+    "unknown": 0,
+    "total": null,
+    "top5_only": false,
+    "categories": [
+     {
+      "category": "その他",
+      "share": 19.4
+     },
+     {
+      "category": "情報通信",
+      "share": 16.5
+     },
+     {
+      "category": "教育",
+      "share": 12.7
+     },
+     {
+      "category": "公務",
+      "share": 10.7
+     },
+     {
+      "category": "建設・不動産",
+      "share": 9.6
+     },
+     {
+      "category": "商社・小売",
+      "share": 7.8
+     },
+     {
+      "category": "金融・保険",
+      "share": 7.8
+     },
+     {
+      "category": "メーカー",
+      "share": 7.8
+     },
+     {
+      "category": "医療・福祉",
+      "share": 4.9
+     },
+     {
+      "category": "運輸・旅行",
+      "share": 2.0
+     },
+     {
+      "category": "インフラ",
+      "share": 1.0
+     }
+    ]
+   },
+   "人間社会学部|現代社会学科": {
+    "url": "https://www.jwu.ac.jp/unv/seg_student/career_support/employment.html",
+    "year": 2025,
+    "items": {
+     "建設": 2.4,
+     "製造": 9.5,
+     "情報通信": 27.4,
+     "運輸・郵便": 6.0,
+     "卸・小売": 10.7,
+     "金融・保険": 19.0,
+     "不動産・物品賃貸": 4.8,
+     "サービス": 9.5,
+     "教育・学習支援": 3.6,
+     "医療・福祉": 1.2,
+     "公務": 6.0
+    },
+    "unit": "share",
+    "note": "日本女子大学 業種別就職状況（学科別の帯グラフ。色の幅から割合を読み取った）。",
+    "label": "現代社会学科",
+    "unknown": 0,
+    "total": null,
+    "top5_only": false,
+    "categories": [
+     {
+      "category": "情報通信",
+      "share": 27.4
+     },
+     {
+      "category": "金融・保険",
+      "share": 19.0
+     },
+     {
+      "category": "商社・小売",
+      "share": 10.7
+     },
+     {
+      "category": "メーカー",
+      "share": 9.5
+     },
+     {
+      "category": "その他",
+      "share": 9.5
+     },
+     {
+      "category": "建設・不動産",
+      "share": 7.2
+     },
+     {
+      "category": "運輸・旅行",
+      "share": 6.0
+     },
+     {
+      "category": "公務",
+      "share": 6.0
+     },
+     {
+      "category": "教育",
+      "share": 3.6
+     },
+     {
+      "category": "医療・福祉",
+      "share": 1.2
+     }
+    ]
+   },
+   "人間社会学部|社会福祉学科": {
+    "url": "https://www.jwu.ac.jp/unv/seg_student/career_support/employment.html",
+    "year": 2025,
+    "items": {
+     "公務": 20.9,
+     "医療・福祉": 18.7,
+     "情報通信": 14.3,
+     "金融・保険": 13.2,
+     "サービス": 13.2,
+     "製造": 5.5,
+     "教育・学習支援": 3.3,
+     "卸・小売": 3.3,
+     "不動産・物品賃貸": 3.3,
+     "運輸・郵便": 2.2,
+     "電気・ガス": 1.1,
+     "建設": 1.0
+    },
+    "unit": "share",
+    "note": "日本女子大学 業種別就職状況（学科別の帯グラフ。色の幅から割合を読み取った）。",
+    "label": "社会福祉学科",
+    "unknown": 0,
+    "total": null,
+    "top5_only": false,
+    "categories": [
+     {
+      "category": "公務",
+      "share": 20.9
+     },
+     {
+      "category": "医療・福祉",
+      "share": 18.7
+     },
+     {
+      "category": "情報通信",
+      "share": 14.3
+     },
+     {
+      "category": "金融・保険",
+      "share": 13.2
+     },
+     {
+      "category": "その他",
+      "share": 13.2
+     },
+     {
+      "category": "メーカー",
+      "share": 5.5
+     },
+     {
+      "category": "建設・不動産",
+      "share": 4.3
+     },
+     {
+      "category": "教育",
+      "share": 3.3
+     },
+     {
+      "category": "商社・小売",
+      "share": 3.3
+     },
+     {
+      "category": "運輸・旅行",
+      "share": 2.2
+     },
+     {
+      "category": "インフラ",
+      "share": 1.1
+     }
+    ]
+   },
+   "人間社会学部|教育学科": {
+    "url": "https://www.jwu.ac.jp/unv/seg_student/career_support/employment.html",
+    "year": 2025,
+    "items": {
+     "教育・学習支援": 40.0,
+     "金融・保険": 12.2,
+     "情報通信": 12.2,
+     "サービス": 12.2,
+     "運輸・郵便": 5.6,
+     "公務": 4.5,
+     "製造": 4.4,
+     "不動産・物品賃貸": 3.3,
+     "卸・小売": 2.2,
+     "電気・ガス": 1.1,
+     "医療・福祉": 1.1,
+     "建設": 1.1
+    },
+    "unit": "share",
+    "note": "日本女子大学 業種別就職状況（学科別の帯グラフ。色の幅から割合を読み取った）。",
+    "label": "教育学科",
+    "unknown": 0,
+    "total": null,
+    "top5_only": false,
+    "categories": [
+     {
+      "category": "教育",
+      "share": 40.0
+     },
+     {
+      "category": "金融・保険",
+      "share": 12.2
+     },
+     {
+      "category": "情報通信",
+      "share": 12.2
+     },
+     {
+      "category": "その他",
+      "share": 12.2
+     },
+     {
+      "category": "運輸・旅行",
+      "share": 5.6
+     },
+     {
+      "category": "公務",
+      "share": 4.5
+     },
+     {
+      "category": "メーカー",
+      "share": 4.4
+     },
+     {
+      "category": "建設・不動産",
+      "share": 4.4
+     },
+     {
+      "category": "商社・小売",
+      "share": 2.2
+     },
+     {
+      "category": "インフラ",
+      "share": 1.1
+     },
+     {
+      "category": "医療・福祉",
+      "share": 1.1
+     }
+    ]
+   },
+   "人間社会学部|心理学科": {
+    "url": "https://www.jwu.ac.jp/unv/seg_student/career_support/employment.html",
+    "year": 2025,
+    "items": {
+     "情報通信": 33.3,
+     "サービス": 14.6,
+     "卸・小売": 12.5,
+     "金融・保険": 12.5,
+     "建設": 8.3,
+     "公務": 6.2,
+     "教育・学習支援": 4.2,
+     "不動産・物品賃貸": 4.2,
+     "運輸・郵便": 2.1,
+     "製造": 2.1
+    },
+    "unit": "share",
+    "note": "日本女子大学 業種別就職状況（学科別の帯グラフ。色の幅から割合を読み取った）。",
+    "label": "心理学科",
+    "unknown": 0,
+    "total": null,
+    "top5_only": false,
+    "categories": [
+     {
+      "category": "情報通信",
+      "share": 33.3
+     },
+     {
+      "category": "その他",
+      "share": 14.6
+     },
+     {
+      "category": "商社・小売",
+      "share": 12.5
+     },
+     {
+      "category": "金融・保険",
+      "share": 12.5
+     },
+     {
+      "category": "建設・不動産",
+      "share": 12.5
+     },
+     {
+      "category": "公務",
+      "share": 6.2
+     },
+     {
+      "category": "教育",
+      "share": 4.2
+     },
+     {
+      "category": "運輸・旅行",
+      "share": 2.1
+     },
+     {
+      "category": "メーカー",
+      "share": 2.1
+     }
+    ]
+   },
+   "人間社会学部|文化学科": {
+    "url": "https://www.jwu.ac.jp/unv/seg_student/career_support/employment.html",
+    "year": 2025,
+    "items": {
+     "サービス": 37.9,
+     "情報通信": 23.3,
+     "卸・小売": 9.7,
+     "製造": 6.8,
+     "金融・保険": 6.8,
+     "不動産・物品賃貸": 5.8,
+     "運輸・郵便": 3.9,
+     "公務": 2.0,
+     "教育・学習支援": 1.9,
+     "医療・福祉": 1.0,
+     "建設": 0.9
+    },
+    "unit": "share",
+    "note": "日本女子大学 業種別就職状況（学科別の帯グラフ。色の幅から割合を読み取った）。",
+    "label": "文化学科",
+    "unknown": 0,
+    "total": null,
+    "top5_only": false,
+    "categories": [
+     {
+      "category": "その他",
+      "share": 37.9
+     },
+     {
+      "category": "情報通信",
+      "share": 23.3
+     },
+     {
+      "category": "商社・小売",
+      "share": 9.7
+     },
+     {
+      "category": "メーカー",
+      "share": 6.8
+     },
+     {
+      "category": "金融・保険",
+      "share": 6.8
+     },
+     {
+      "category": "建設・不動産",
+      "share": 6.7
+     },
+     {
+      "category": "運輸・旅行",
+      "share": 3.9
+     },
+     {
+      "category": "公務",
+      "share": 2.0
+     },
+     {
+      "category": "教育",
+      "share": 1.9
+     },
+     {
+      "category": "医療・福祉",
+      "share": 1.0
+     }
+    ]
+   },
+   "理学部|数物情報科学科": {
+    "url": "https://www.jwu.ac.jp/unv/seg_student/career_support/employment.html",
+    "year": 2025,
+    "items": {
+     "情報通信": 48.0,
+     "サービス": 20.0,
+     "製造": 8.0,
+     "教育・学習支援": 5.4,
+     "金融・保険": 4.0,
+     "建設": 4.0,
+     "電気・ガス": 2.7,
+     "公務": 2.7,
+     "卸・小売": 1.3,
+     "運輸・郵便": 1.3,
+     "医療・福祉": 1.3,
+     "不動産・物品賃貸": 1.3
+    },
+    "unit": "share",
+    "note": "日本女子大学 業種別就職状況（学科別の帯グラフ。色の幅から割合を読み取った）。",
+    "label": "数物情報科学科",
+    "unknown": 0,
+    "total": null,
+    "top5_only": false,
+    "categories": [
+     {
+      "category": "情報通信",
+      "share": 48.0
+     },
+     {
+      "category": "その他",
+      "share": 20.0
+     },
+     {
+      "category": "メーカー",
+      "share": 8.0
+     },
+     {
+      "category": "教育",
+      "share": 5.4
+     },
+     {
+      "category": "建設・不動産",
+      "share": 5.3
+     },
+     {
+      "category": "金融・保険",
+      "share": 4.0
+     },
+     {
+      "category": "インフラ",
+      "share": 2.7
+     },
+     {
+      "category": "公務",
+      "share": 2.7
+     },
+     {
+      "category": "商社・小売",
+      "share": 1.3
+     },
+     {
+      "category": "運輸・旅行",
+      "share": 1.3
+     },
+     {
+      "category": "医療・福祉",
+      "share": 1.3
+     }
+    ]
+   },
+   "理学部|化学生命科学科": {
+    "url": "https://www.jwu.ac.jp/unv/seg_student/career_support/employment.html",
+    "year": 2025,
+    "items": {
+     "情報通信": 56.2,
+     "サービス": 19.3,
+     "製造": 8.7,
+     "金融・保険": 5.3,
+     "電気・ガス": 3.5,
+     "公務": 3.5,
+     "卸・小売": 1.8,
+     "教育・学習支援": 1.7
+    },
+    "unit": "share",
+    "note": "日本女子大学 業種別就職状況（学科別の帯グラフ。色の幅から割合を読み取った）。",
+    "label": "化学生命科学科",
+    "unknown": 0,
+    "total": null,
+    "top5_only": false,
+    "categories": [
+     {
+      "category": "情報通信",
+      "share": 56.2
+     },
+     {
+      "category": "その他",
+      "share": 19.3
+     },
+     {
+      "category": "メーカー",
+      "share": 8.7
+     },
+     {
+      "category": "金融・保険",
+      "share": 5.3
+     },
+     {
+      "category": "インフラ",
+      "share": 3.5
+     },
+     {
+      "category": "公務",
+      "share": 3.5
+     },
+     {
+      "category": "商社・小売",
+      "share": 1.8
+     },
+     {
+      "category": "教育",
+      "share": 1.7
      }
     ]
    }

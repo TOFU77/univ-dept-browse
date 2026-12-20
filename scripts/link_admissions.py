@@ -207,6 +207,8 @@ def main():
         eu = EMP.get(u, {})
         ef = find_fac(eu, fac)
         lv = "faculty"
+        if f"{fac}|{dep}" in eu:  # 学科単位の値（日本女子など）
+            ef, lv = f"{fac}|{dep}", "department"
         if not ef and (u, nfac(fac)) in OLD_FACULTY:
             ef = find_fac(eu, OLD_FACULTY[(u, nfac(fac))] + "学部")
             lv = "旧学部"
@@ -214,7 +216,7 @@ def main():
             e = eu[ef]
             rec["employment"] = {"categories": e["categories"], "total": e["total"], "unit": e["unit"],
                                  "top5_only": e["top5_only"], "year": e["year"], "note": e["note"],
-                                 "label": ef + ("（改組前）" if lv == "旧学部" else ""), "level": lv,
+                                 "label": e.get("label") or ef + ("（改組前）" if lv == "旧学部" else ""), "level": lv,
                                  "source_url": e["url"]}
             stats["employment"] = stats.get("employment", 0) + 1
         out[f"{u}|{fac}|{dep}"] = rec
