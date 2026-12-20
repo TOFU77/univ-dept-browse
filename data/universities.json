@@ -112,7 +112,8 @@
           "url": "https://www.waseda.jp/fire/sils/",
           "departments": null
         }
-      ]
+      ],
+      "display_order": 4
     },
     {
       "id": "keio",
@@ -215,7 +216,8 @@
           ],
           "departments_source": "https://www.keio.ac.jp/ja/about/assets/data/2025-enrollment-quota.pdf"
         }
-      ]
+      ],
+      "display_order": 5
     },
     {
       "id": "sophia",
@@ -309,7 +311,8 @@
             "情報理工学科"
           ]
         }
-      ]
+      ],
+      "display_order": 6
     },
     {
       "id": "tus",
@@ -404,7 +407,8 @@
             "化学科"
           ]
         }
-      ]
+      ],
+      "display_order": 8
     },
     {
       "id": "icu",
@@ -422,7 +426,8 @@
             "アーツ・サイエンス学科（31メジャー制）"
           ]
         }
-      ]
+      ],
+      "display_order": 7
     },
     {
       "id": "meiji",
@@ -531,7 +536,8 @@
           ],
           "departments_source": "https://www.meiji.ac.jp/koho/guide/meiji_univGB26.pdf"
         }
-      ]
+      ],
+      "display_order": 9
     },
     {
       "id": "aoyama",
@@ -635,7 +641,8 @@
             "コミュニティ人間科学科"
           ]
         }
-      ]
+      ],
+      "display_order": 10
     },
     {
       "id": "rikkyo",
@@ -751,7 +758,8 @@
           "url": "https://www.rikkyo.ac.jp/undergraduate/glap/index.html",
           "departments": []
         }
-      ]
+      ],
+      "display_order": 11
     },
     {
       "id": "chuo",
@@ -863,7 +871,8 @@
           "url": "https://www.chuo-u.ac.jp/academics/faculties/sdb/",
           "departments": null
         }
-      ]
+      ],
+      "display_order": 12
     },
     {
       "id": "hosei",
@@ -1017,7 +1026,8 @@
           ],
           "departments_source": "https://www.hosei.ac.jp/application/files/5817/8243/3878/712026.pdf"
         }
-      ]
+      ],
+      "display_order": 13
     },
     {
       "id": "gakushuin",
@@ -1090,7 +1100,8 @@
           ],
           "departments_source": "https://www.univ.gakushuin.ac.jp/academics/"
         }
-      ]
+      ],
+      "display_order": 14
     },
     {
       "id": "jwu",
@@ -1184,7 +1195,8 @@
             "人間発達学科（仮称）"
           ]
         }
-      ]
+      ],
+      "display_order": 15
     },
     {
       "id": "utokyo",
@@ -1299,7 +1311,8 @@
             "薬学科"
           ]
         }
-      ]
+      ],
+      "display_order": 1
     },
     {
       "id": "hitotsubashi",
@@ -1335,7 +1348,8 @@
           "url": "https://www.sds.hit-u.ac.jp/",
           "departments": null
         }
-      ]
+      ],
+      "display_order": 2
     },
     {
       "id": "isct",
@@ -1415,11 +1429,13 @@
             "口腔保健学科"
           ]
         }
-      ]
+      ],
+      "display_order": 3
     }
   ],
   "_meta": {
     "description": "対象15校と学部・学科一覧。departments が null の学部は、公式サイトで学科区分を確認できていない（学科なしの学部を含む可能性）。",
-    "retrieved": "2026-12-20"
+    "retrieved": "2026-12-20",
+    "display_order": "画面の大学の並び順。2026-12-20時点では一般的な難易度の目安による暫定（出典つきの偏差値ではない）。Kei-Netのボーダー偏差値を集めたら置き換える。"
   }
 }

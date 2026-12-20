@@ -129,7 +129,9 @@ const keyOf = d => `${d.university}|${d.faculty}|${d.department}`;
 const KIND = {group_base:["グループ共通の土台","base"], features:["特色","feature"], weak_features:["特色（選択必修・弱）","weak"], shared_with_some:["一部と共通","shared"]};
 
 async function load(){
-  const [cat, grp] = await Promise.all([fetch("data/export/catalog.json").then(r=>r.json()), fetch("data/groups.json").then(r=>r.json())]);
+  const [cat, grp, uni] = await Promise.all([fetch("data/export/catalog.json").then(r=>r.json()), fetch("data/groups.json").then(r=>r.json()), fetch("data/universities.json").then(r=>r.json())]);
+  // 大学の並び順（data/universities.json の display_order。暫定の一般的な難易度順で、出典つきの偏差値ではない）
+  state.uorder = Object.fromEntries(uni.universities.map(u=>[u.id, u.display_order ?? 99]));
   state.data = cat; state.groups = grp.groups;
   state.gmap = Object.fromEntries(grp.groups.map(g=>[g.id,g]));
   // 概念ごとに、それを持つ学科を数える（ポップアップで「ほかにどこで学ぶか」を出す）
@@ -147,7 +149,7 @@ function renderFilters(){
   if(state.view==="group") for(const g of state.groups)
     h += `<button class="chip ${state.filter===g.id?"on":""}" data-f="${g.id}">${icon(g.id)}${g.name}</button>`;
   else if(state.view==="univ"){
-    const us=[...new Map(state.data.departments.map(d=>[d.university,d.university_name])).entries()];
+    const us=[...new Map(state.data.departments.map(d=>[d.university,d.university_name])).entries()].sort((a,b)=>state.uorder[a[0]]-state.uorder[b[0]]);
     if(!us.some(([id])=>id===state.filter)) state.filter=us[0][0];
     for(const [id,name] of us) h += `<button class="chip noimg ${state.filter===id?"on":""}" data-f="${id}">${name}</button>`;
   } else h = `<span style="font-size:12px;color:var(--ink2);padding:4px">☆で栞をはさんだ学科（この端末に保存）</span>`;
@@ -167,7 +169,7 @@ function labelOf(gid,c){ return state.data.glossary[gid]?.[c]?.label || c; }
 function renderList(){
   const list = $("#list"); const R = rows(); let h = "", sec = null;
   const secKey = d => state.view==="group" ? d.university_name : (state.gmap[d.group_id]?.name||d.group_id);
-  const sorted = state.view==="group" ? R : [...R].sort((a,b)=>(a.group_id>b.group_id)-(a.group_id<b.group_id));
+  const sorted = state.view==="group" ? [...R].sort((a,b)=>state.uorder[a.university]-state.uorder[b.university]) : [...R].sort((a,b)=>(a.group_id>b.group_id)-(a.group_id<b.group_id));
   for(const d of sorted){
     const s = secKey(d);
     if(s!==sec){ sec=s; h += `<div class="sec">${state.view!=="group"?icon(d.group_id):""}${s}</div>`; }
