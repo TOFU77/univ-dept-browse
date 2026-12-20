@@ -1,4 +1,4 @@
-# data/curriculum/{group}.features.json から読みやすいまとめ docs/curriculum-{group}.md を作る。
+# data/curriculum/{group}.features.json から読みやすいまとめ notes/curriculum-{group}.md を作る。
 import json,os,sys
 REPO=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 g=sys.argv[1]
@@ -6,7 +6,7 @@ d=json.load(open(os.path.join(REPO,f"data/curriculum/{g}.features.json")))
 U={u["id"]:u["name"] for u in json.load(open(os.path.join(REPO,"data/universities.json")))["universities"]}
 A=d["_analysis"]; n=A["departments_with_data"]
 L=[f"# カリキュラムから見た学科の特色（{g}）","",
-f"方法は `docs/curriculum-concepts.md`。このファイルは `scripts/curriculum_report.py` で生成。元データ: `data/curriculum/{g}.json`（科目と出典）、`data/curriculum/{g}.features.json`（集計結果）。","",
+f"方法は `notes/curriculum-concepts.md`。このファイルは `scripts/curriculum_report.py` で生成。元データ: `data/curriculum/{g}.json`（科目と出典）、`data/curriculum/{g}.features.json`（集計結果）。","",
 f"- 対象: データを取れた{n}学科。",
 f"- **グループ共通の土台**（{int(A['base_threshold']*100)}%以上の学科で全員が通る）: "+("、".join(f"{b['label']}（{b['departments_with_it']}学科）" for b in A["base"]) or "なし（学科ごとに入口がばらばら）"),
 f"- **特色**: 土台以外で、{A['rare_threshold']}学科以下にしかない概念。かっこ内はその概念を持つ学科数。",
@@ -26,4 +26,4 @@ for x in d["departments"]:
   if x.get("reference"): L.append("- 参考（希望者のみ等）: "+"、".join(x["reference"]))
   if x.get("note"): L.append("- 注記: "+x["note"])
   L.append(f"- 出典: {x['source_url']}"); L.append("")
-open(os.path.join(REPO,f"docs/curriculum-{g}.md"),"w").write("\n".join(L))
+open(os.path.join(REPO,f"notes/curriculum-{g}.md"),"w").write("\n".join(L))

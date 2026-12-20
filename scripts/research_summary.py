@@ -1,4 +1,4 @@
-# data/research の集計結果から docs/research-summary.md（大学別の読みやすいまとめ）を作る。
+# data/research の集計結果から notes/research-summary.md（大学別の読みやすいまとめ）を作る。
 import json,os
 REPO=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 J=lambda p: json.load(open(os.path.join(REPO,p)))
@@ -22,4 +22,4 @@ for uid,v in d.items():
   ev=[e for e in R if e["university"]==uid]
   L.append("- 新設・改組: "+("、".join(f"{e['year'] or '年未確認'} {e['kind']} {e['target']}" for e in ev) if ev else "2015年以降の確認なし"))
   L.append("")
-open(os.path.join(REPO,'docs/research-summary.md'),'w').write("\n".join(L))
+open(os.path.join(REPO,'notes/research-summary.md'),'w').write("\n".join(L))

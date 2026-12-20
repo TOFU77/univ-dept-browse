@@ -7,4 +7,4 @@ g="$1"
 python3 scripts/curriculum_validate.py "$g"
 python3 scripts/curriculum_features.py "$g" > /dev/null
 python3 scripts/curriculum_report.py "$g"
-echo "done: docs/curriculum-$g.md"
+echo "done: notes/curriculum-$g.md"

@@ -5,7 +5,7 @@ description: 37グループの1つについて、各学科の公式カリキュ�
 
 # 学科ならではの概念をカリキュラムから抽出する
 
-経済学グループ（2026-12-20）で確立した手順。方法の考え方は `docs/curriculum-concepts.md`、結果の例は `docs/curriculum-economics.md`。
+経済学グループ（2026-12-20）で確立した手順。方法の考え方は `notes/curriculum-concepts.md`、結果の例は `notes/curriculum-economics.md`。
 
 ## ねらい
 
@@ -62,11 +62,11 @@ scripts/curriculum_pipeline.sh <group_id>
 
 1. `curriculum_validate.py`: 未定義タグ、出典なし、未記入（理由なし）を検出。NGがあれば止まる。
 2. `curriculum_features.py`: 60%以上の学科が持つタグを「グループ共通の土台」、学科数の20%以下（最低2）にしかないタグを「特色」として学科ごとに最大5個選ぶ。結果は `data/curriculum/<group_id>.features.json`。
-3. `curriculum_report.py`: `docs/curriculum-<group_id>.md` を生成。
+3. `curriculum_report.py`: `notes/curriculum-<group_id>.md` を生成。
 
 ### 5. 記録と報告
 
-- `docs/progress.md` に、対象学科数、取得できなかった学科と理由、古い資料しかなかった学科を追記する。
+- `notes/progress.md` に、対象学科数、取得できなかった学科と理由、古い資料しかなかった学科を追記する。
 - 生成した md を `/mnt/project-files/univ-dept-browse/` にコピーしてユーザーに渡す。
 - 報告では「共通の土台」「特色の例」「特色が出なかった学科」「残っている課題」を短く伝える。
 

@@ -18,18 +18,24 @@
 
 ## 進め方
 
-1. データ収集（いまここ）: 項目と出典ルールを `docs/data-policy.md` に固定し、学部・学科一覧から集める。
+1. データ収集（いまここ）: 項目と出典ルールを `notes/data-policy.md` に固定し、学部・学科一覧から集める。
 2. 1分野（経済・経営系）で全項目を試しに埋め、集め方を確かめる。
 3. 全分野に広げる。
 4. UIの試作（スマホ基本）。
 
-進捗と決定事項は `docs/progress.md` に記録する。
+進捗と決定事項は `notes/progress.md` に記録する。
 
-## データのルール（要約。詳細は docs/data-policy.md）
+## データのルール（要約。詳細は notes/data-policy.md）
 
 - 情報源は各大学の公式サイトが基本。それ以外は、全大学を同じ基準で扱う公的・中立な情報源に限る。
 - すべての値に `source_url` と `retrieved`（取得日）を付ける。確認できない値は `null` にし、推測で埋めない。
 - 推計値（新卒年収）は `estimated: true` を持たせ、画面でも「推計」と明記する。
+
+## 公開の手順
+
+1. データを更新したら `python3 scripts/link_admissions.py && python3 scripts/export_catalog.py`
+2. `python3 scripts/build_site.py` で docs/ にデータとアセットをコピー
+3. 画面は docs/index.html を直接編集する。制作メモ（判断理由・収集の課題）は画面に出さず notes/ とプロジェクトの memory に残す
 
 ## UIの方針（データが揃ってから）
 
@@ -42,8 +48,10 @@
 
 ```
 CLAUDE.md                 このファイル
-docs/data-policy.md       項目定義と出典ルール
-docs/progress.md          進捗ログと決定事項
+docs/                     公開フォルダ（GitHub Pages の公開元）。docs/index.html が画面の本体。data・assets は scripts/build_site.py でコピーする
+notes/                    制作メモ・設計文書（公開しない）
+notes/data-policy.md       項目定義と出典ルール
+notes/progress.md          進捗ログと決定事項
 data/universities.json    対象校の一覧
 data/taxonomy.json        学問ツリー（学校基本調査の学科系統分類ベース）
 data/groups.json          37グループ（アイコン、大分類）
@@ -58,8 +66,8 @@ data/curriculum/concept-glossary.csv 概念の用語解説（ポップアップ�
 assets/icons/             グループのアイコン
 assets/kaken-icons/        科研費 小区分のアイコン（体系樹用、ユーザー提供）
 data/taxonomy/            科研費 審査区分DAG（kakenhi_full_tree.json）と概念→小区分の対応（concept-kaken.json）
-docs/tree-design.md       カリキュラム体系樹タブの設計
+notes/tree-design.md       カリキュラム体系樹タブの設計
 assets/palette/           アイコンのカラーパレット（rampy16、UIの配色に使う）
-docs/architecture.md      置き場とアクセス設計（集めるのは大学ごと、見るのはグループごと）
-docs/curriculum-concepts.md 学科ならではの概念の抽出方法
+notes/architecture.md      置き場とアクセス設計（集めるのは大学ごと、見るのはグループごと）
+notes/curriculum-concepts.md 学科ならではの概念の抽出方法
 ```

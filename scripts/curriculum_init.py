@@ -12,7 +12,7 @@ rows=[r for r in J("data/department-groups.json") if r["group_id"]==g]
 path=os.path.join(REPO,f"data/curriculum/{g}.json")
 if os.path.exists(path): d=json.load(open(path))
 else:
-  d={"_meta":{"group_id":g,"group_name":groups[g]["name"],"description":"学科ごとの『全員が通る科目』（必修・選択必修の中心・入口の仕組み）と、それを概念にそろえたタグ。","method":"docs/curriculum-concepts.md","retrieved":None},"concepts":{},"departments":[]}
+  d={"_meta":{"group_id":g,"group_name":groups[g]["name"],"description":"学科ごとの『全員が通る科目』（必修・選択必修の中心・入口の仕組み）と、それを概念にそろえたタグ。","method":"notes/curriculum-concepts.md","retrieved":None},"concepts":{},"departments":[]}
 have={(x["university"],x["faculty"],x["department"]) for x in d["departments"]}
 added=0
 for r in rows:
