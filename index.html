@@ -17,23 +17,24 @@
 html,body{margin:0;height:100%}
 /* 日本語の字形で表示する（system-ui は Windows で中国語の字形になることがある） */
 body{line-height:1.45;font-family:"Yu Gothic UI","Yu Gothic","游ゴシック","Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP","Noto Sans CJK JP","Meiryo",sans-serif;color:var(--ink);background:var(--bg);
-  display:grid;grid-template-rows:auto auto 1fr auto;height:100dvh;overflow:hidden}
+  display:grid;grid-template-rows:auto 1fr auto auto;height:100dvh;overflow:hidden}
 img.px{image-rendering:pixelated}
 button{font:inherit;color:inherit}
 
 /* 上の固定フレーム */
-header{background:var(--ink);color:var(--paper);padding:8px 12px calc(6px) 12px;padding-top:max(8px,env(safe-area-inset-top))}
-header h1{font-size:15px;margin:0 0 6px;letter-spacing:.05em;display:flex;justify-content:space-between;align-items:baseline}
+header{background:var(--ink);color:var(--paper);padding:6px 12px;padding-top:max(6px,env(safe-area-inset-top))}
+header .here{font-size:11px;color:var(--sky);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+header h1{font-size:15px;margin:0 0 2px;letter-spacing:.05em;display:flex;justify-content:space-between;align-items:baseline}
 header h1 small{font-weight:400;color:var(--mute);font-size:11px}
 .views{display:flex;gap:4px}
-.views button{flex:1;border:0;border-radius:6px 6px 0 0;padding:6px 0;background:var(--ink2);color:var(--paper);font-size:13px;cursor:pointer}
+.views button{flex:1;border:0;border-radius:0 0 8px 8px;padding:12px 0;background:var(--ink2);color:var(--paper);font-size:14px;cursor:pointer}
 .views button[aria-selected=true]{background:var(--bg);color:var(--ink);font-weight:700}
 
 /* 絞り込み（グループ／大学）の横スクロール */
-.filters{display:flex;gap:6px;overflow-x:auto;padding:8px 10px;background:var(--bg);border-bottom:1px solid var(--paper);scrollbar-width:none}
+.filters{display:flex;gap:6px;overflow-x:auto;padding:8px 10px;background:var(--bg);border-top:1px solid var(--paper);scrollbar-width:none}
 .filters::-webkit-scrollbar{display:none}
-.chip{flex:none;display:flex;align-items:center;gap:4px;border:1px solid var(--paper);background:var(--card);border-radius:999px;padding:3px 10px 3px 4px;font-size:12px;cursor:pointer;white-space:nowrap}
-.chip img{width:24px;height:24px}
+.chip{flex:none;display:flex;align-items:center;gap:4px;border:1px solid var(--paper);background:var(--card);border-radius:999px;padding:6px 12px 6px 6px;font-size:13px;min-height:40px;cursor:pointer;white-space:nowrap}
+.chip img{width:28px;height:28px}
 .chip.on{background:var(--ink);color:var(--paper);border-color:var(--ink)}
 .chip.noimg{padding-left:10px}
 
@@ -88,9 +89,7 @@ details li{margin:3px 0;line-height:1.45}
 #pop button{margin-top:8px;width:100%;border:0;background:var(--ink);color:var(--paper);border-radius:6px;padding:8px;cursor:pointer}
 
 /* 下の固定フレーム */
-footer{background:var(--ink);color:var(--paper);font-size:11px;padding:6px 12px;padding-bottom:max(6px,env(safe-area-inset-bottom));display:flex;gap:10px;align-items:center}
-footer .here{flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-footer .key span{display:inline-block;width:9px;height:9px;border-radius:2px;margin:0 2px 0 6px;vertical-align:-1px}
+footer{background:var(--ink);padding:0 8px;padding-bottom:max(6px,env(safe-area-inset-bottom))}
 
 @media (min-width:900px){
   main{grid-template-columns:320px 1fr}
@@ -101,20 +100,19 @@ footer .key span{display:inline-block;width:9px;height:9px;border-radius:2px;mar
 <body>
 <header>
   <h1>学部カタログ <small>試作・データ閲覧</small></h1>
+  <div class="here" id="here">読み込み中…</div>
+</header>
+<main>
+  <div id="list" aria-label="学科の一覧"></div>
+  <article id="detail"><div class="empty">学科を選んでください</div></article>
+</main>
+<nav class="filters" id="filters" aria-label="第2階層"></nav>
+<footer>
   <div class="views" role="tablist">
     <button role="tab" data-v="group" aria-selected="true">分野で見る</button>
     <button role="tab" data-v="univ" aria-selected="false">大学で見る</button>
     <button role="tab" data-v="fav" aria-selected="false">栞</button>
   </div>
-</header>
-<nav class="filters" id="filters"></nav>
-<main>
-  <div id="list" aria-label="学科の一覧"></div>
-  <article id="detail"><div class="empty">左の学科を選んでください</div></article>
-</main>
-<footer>
-  <div class="here" id="here">読み込み中…</div>
-  <div class="key"><span style="background:var(--rose)"></span>特色<span style="background:var(--aqua)"></span>一部と共通<span style="background:var(--paper)"></span>土台</div>
 </footer>
 <div id="pop" role="dialog" aria-modal="true"><div class="box">
   <div class="kind" id="popKind"></div><h4 id="popTitle"></h4>
@@ -188,7 +186,7 @@ function renderList(){
   const here = state.view==="group" ? `分野 › ${state.gmap[state.filter]?.major} › ${state.gmap[state.filter]?.name}` :
                state.view==="univ" ? `大学 › ${R[0]?.university_name||""}` : "栞";
   $("#here").textContent = `${here}（${R.length}学科）`;
-  if(!R.some(d=>keyOf(d)===state.sel)) { state.sel=null; $("#detail").innerHTML='<div class="empty">左の学科を選んでください</div>'; }
+  if(!R.some(d=>keyOf(d)===state.sel)) { state.sel=null; $("#detail").innerHTML='<div class="empty">学科を選んでください</div>'; }
 }
 
 function renderDetail(d){
