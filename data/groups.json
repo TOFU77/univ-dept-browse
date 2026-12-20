@@ -1,0 +1,321 @@
+{
+  "_meta": {
+    "description": "37グループ（類似学科をマージした最小セット）。大分類は学校基本調査。adjacent は隣接グループ（未設定）。"
+  },
+  "groups": [
+    {
+      "id": "humanities-general",
+      "name": "人文学（総合）",
+      "major": "人文科学",
+      "icon": "assets/icons/humanities-general.png",
+      "adjacent": [],
+      "department_count": 7
+    },
+    {
+      "id": "japanese",
+      "name": "日本語・日本文学・日本文化",
+      "major": "人文科学",
+      "icon": "assets/icons/japanese.png",
+      "adjacent": [],
+      "department_count": 8
+    },
+    {
+      "id": "foreign-languages",
+      "name": "外国語・外国文学・異文化",
+      "major": "人文科学",
+      "icon": "assets/icons/foreign-languages.png",
+      "adjacent": [],
+      "department_count": 21
+    },
+    {
+      "id": "history-geography",
+      "name": "歴史・地理・文化財",
+      "major": "人文科学",
+      "icon": "assets/icons/history-geography.png",
+      "adjacent": [],
+      "department_count": 9
+    },
+    {
+      "id": "cultural-studies",
+      "name": "文化・国際文化研究",
+      "major": "人文科学",
+      "icon": "assets/icons/cultural-studies.png",
+      "adjacent": [],
+      "department_count": 6
+    },
+    {
+      "id": "philosophy-religion",
+      "name": "哲学・宗教・思想",
+      "major": "人文科学",
+      "icon": "assets/icons/philosophy-religion.png",
+      "adjacent": [],
+      "department_count": 5
+    },
+    {
+      "id": "psychology",
+      "name": "心理学",
+      "major": "人文科学",
+      "icon": "assets/icons/psychology.png",
+      "adjacent": [],
+      "department_count": 8
+    },
+    {
+      "id": "politics-ir",
+      "name": "政治学・国際関係",
+      "major": "社会科学",
+      "icon": "assets/icons/politics-ir.png",
+      "adjacent": [],
+      "department_count": 11
+    },
+    {
+      "id": "economics",
+      "name": "経済学",
+      "major": "社会科学",
+      "icon": "assets/icons/economics.png",
+      "adjacent": [],
+      "department_count": 21
+    },
+    {
+      "id": "law",
+      "name": "法学",
+      "major": "社会科学",
+      "icon": "assets/icons/law.png",
+      "adjacent": [],
+      "department_count": 17
+    },
+    {
+      "id": "business",
+      "name": "経営・商学・会計",
+      "major": "社会科学",
+      "icon": "assets/icons/business.png",
+      "adjacent": [],
+      "department_count": 27
+    },
+    {
+      "id": "policy-interdisciplinary-social",
+      "name": "総合政策・学際社会科学",
+      "major": "社会科学",
+      "icon": "assets/icons/policy-interdisciplinary-social.png",
+      "adjacent": [],
+      "department_count": 7
+    },
+    {
+      "id": "sociology-media",
+      "name": "社会学・メディア",
+      "major": "社会科学",
+      "icon": "assets/icons/sociology-media.png",
+      "adjacent": [],
+      "department_count": 11
+    },
+    {
+      "id": "welfare-community",
+      "name": "福祉・コミュニティ",
+      "major": "社会科学",
+      "icon": "assets/icons/welfare-community.png",
+      "adjacent": [],
+      "department_count": 5
+    },
+    {
+      "id": "tourism",
+      "name": "観光・交流文化",
+      "major": "社会科学",
+      "icon": "assets/icons/tourism.png",
+      "adjacent": [],
+      "department_count": 2
+    },
+    {
+      "id": "physics-astronomy-earth",
+      "name": "物理・天文・地球",
+      "major": "理学",
+      "icon": "assets/icons/physics-astronomy-earth.png",
+      "adjacent": [],
+      "department_count": 22
+    },
+    {
+      "id": "mathematics",
+      "name": "数学・数理",
+      "major": "理学",
+      "icon": "assets/icons/mathematics.png",
+      "adjacent": [],
+      "department_count": 15
+    },
+    {
+      "id": "chemistry",
+      "name": "化学",
+      "major": "理学",
+      "icon": "assets/icons/chemistry.png",
+      "adjacent": [],
+      "department_count": 10
+    },
+    {
+      "id": "biology-life",
+      "name": "生物・生命科学",
+      "major": "理学",
+      "icon": "assets/icons/biology-life.png",
+      "adjacent": [],
+      "department_count": 13
+    },
+    {
+      "id": "mechanical-aerospace",
+      "name": "機械・航空宇宙",
+      "major": "工学",
+      "icon": "assets/icons/mechanical-aerospace.png",
+      "adjacent": [],
+      "department_count": 14
+    },
+    {
+      "id": "electrical-electronic",
+      "name": "電気電子",
+      "major": "工学",
+      "icon": "assets/icons/electrical-electronic.png",
+      "adjacent": [],
+      "department_count": 10
+    },
+    {
+      "id": "information-computer",
+      "name": "情報・コンピュータ",
+      "major": "工学",
+      "icon": "assets/icons/information-computer.png",
+      "adjacent": [],
+      "department_count": 27
+    },
+    {
+      "id": "architecture-civil",
+      "name": "建築・都市・土木",
+      "major": "工学",
+      "icon": "assets/icons/architecture-civil.png",
+      "adjacent": [],
+      "department_count": 17
+    },
+    {
+      "id": "systems-management-eng",
+      "name": "経営工学・システム",
+      "major": "工学",
+      "icon": "assets/icons/systems-management-eng.png",
+      "adjacent": [],
+      "department_count": 13
+    },
+    {
+      "id": "applied-chemistry-materials",
+      "name": "応用化学・材料",
+      "major": "工学",
+      "icon": "assets/icons/applied-chemistry-materials.png",
+      "adjacent": [],
+      "department_count": 17
+    },
+    {
+      "id": "data-science",
+      "name": "データサイエンス・統計",
+      "major": "工学",
+      "icon": "assets/icons/data-science.png",
+      "adjacent": [],
+      "department_count": 3
+    },
+    {
+      "id": "agriculture-food",
+      "name": "獣医・農学・食",
+      "major": "農学",
+      "icon": "assets/icons/agriculture-food.png",
+      "adjacent": [],
+      "department_count": 10
+    },
+    {
+      "id": "medicine",
+      "name": "医学",
+      "major": "保健",
+      "icon": "assets/icons/medicine.png",
+      "adjacent": [],
+      "department_count": 3
+    },
+    {
+      "id": "nursing-health",
+      "name": "看護・保健",
+      "major": "保健",
+      "icon": "assets/icons/nursing-health.png",
+      "adjacent": [],
+      "department_count": 4
+    },
+    {
+      "id": "pharmacy",
+      "name": "薬学",
+      "major": "保健",
+      "icon": "assets/icons/pharmacy.png",
+      "adjacent": [],
+      "department_count": 6
+    },
+    {
+      "id": "dentistry",
+      "name": "歯学・口腔保健",
+      "major": "保健",
+      "icon": "assets/icons/dentistry.png",
+      "adjacent": [],
+      "department_count": 2
+    },
+    {
+      "id": "home-economics",
+      "name": "家政・生活・デザイン",
+      "major": "家政",
+      "icon": "assets/icons/home-economics.png",
+      "adjacent": [],
+      "department_count": 2
+    },
+    {
+      "id": "education",
+      "name": "教育学",
+      "major": "教育",
+      "icon": "assets/icons/education.png",
+      "adjacent": [],
+      "department_count": 10
+    },
+    {
+      "id": "arts",
+      "name": "芸術・表現",
+      "major": "芸術",
+      "icon": "assets/icons/arts.png",
+      "adjacent": [],
+      "department_count": 2
+    },
+    {
+      "id": "liberal-arts-interdisciplinary",
+      "name": "教養・学際・グローバル",
+      "major": "その他",
+      "icon": "assets/icons/liberal-arts-interdisciplinary.png",
+      "adjacent": [],
+      "department_count": 14
+    },
+    {
+      "id": "sports-health",
+      "name": "スポーツ・健康",
+      "major": "その他",
+      "icon": "assets/icons/sports-health.png",
+      "adjacent": [],
+      "department_count": 4
+    },
+    {
+      "id": "environment",
+      "name": "環境学",
+      "major": "その他",
+      "icon": "assets/icons/environment.png",
+      "adjacent": [],
+      "department_count": 3
+    },
+    {
+      "id": "extra-1",
+      "name": null,
+      "icon": "assets/icons/extra-1.png",
+      "note": "用途未定（ユーザー指定の3学科用）。絵柄: （追加1）壺"
+    },
+    {
+      "id": "extra-2",
+      "name": null,
+      "icon": "assets/icons/extra-2.png",
+      "note": "用途未定（ユーザー指定の3学科用）。絵柄: （追加2）本と羽ペン"
+    },
+    {
+      "id": "extra-3",
+      "name": null,
+      "icon": "assets/icons/extra-3.png",
+      "note": "用途未定（ユーザー指定の3学科用）。絵柄: （追加3）社殿風の建物"
+    }
+  ]
+}

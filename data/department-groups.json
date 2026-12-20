@@ -4,2701 +4,3087 @@
   "faculty": "政治経済学部",
   "dept": "政治学科",
   "group": "政治学・国際関係",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "politics-ir"
  },
  {
   "univ": "早稲田大学",
   "faculty": "政治経済学部",
   "dept": "経済学科",
   "group": "経済学",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "economics"
  },
  {
   "univ": "早稲田大学",
   "faculty": "政治経済学部",
   "dept": "国際政治経済学科",
   "group": "政治学・国際関係",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "politics-ir"
  },
  {
   "univ": "早稲田大学",
   "faculty": "法学部",
   "dept": "法学部（学科区分なし／未確認）",
   "group": "法学",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "law"
  },
  {
   "univ": "早稲田大学",
   "faculty": "文化構想学部",
   "dept": "文化構想学部（学科区分なし／未確認）",
   "group": "人文学（総合）",
-  "major": "人文科学"
+  "major": "人文科学",
+  "group_id": "humanities-general"
  },
  {
   "univ": "早稲田大学",
   "faculty": "文学部",
   "dept": "文学部（学科区分なし／未確認）",
   "group": "人文学（総合）",
-  "major": "人文科学"
+  "major": "人文科学",
+  "group_id": "humanities-general"
  },
  {
   "univ": "早稲田大学",
   "faculty": "教育学部",
   "dept": "教育学科",
   "group": "教育学",
-  "major": "教育"
+  "major": "教育",
+  "group_id": "education"
  },
  {
   "univ": "早稲田大学",
   "faculty": "教育学部",
   "dept": "国語国文学科",
   "group": "日本語・日本文学・日本文化",
-  "major": "人文科学"
+  "major": "人文科学",
+  "group_id": "japanese"
  },
  {
   "univ": "早稲田大学",
   "faculty": "教育学部",
   "dept": "英語英文学科",
   "group": "外国語・外国文学・異文化",
-  "major": "人文科学"
+  "major": "人文科学",
+  "group_id": "foreign-languages"
  },
  {
   "univ": "早稲田大学",
   "faculty": "教育学部",
   "dept": "社会科",
   "group": "歴史・地理・文化財",
-  "major": "人文科学"
+  "major": "人文科学",
+  "group_id": "history-geography"
  },
  {
   "univ": "早稲田大学",
   "faculty": "教育学部",
   "dept": "理学科",
   "group": "物理・天文・地球",
-  "major": "理学"
+  "major": "理学",
+  "group_id": "physics-astronomy-earth"
  },
  {
   "univ": "早稲田大学",
   "faculty": "教育学部",
   "dept": "数学科",
   "group": "数学・数理",
-  "major": "理学"
+  "major": "理学",
+  "group_id": "mathematics"
  },
  {
   "univ": "早稲田大学",
   "faculty": "教育学部",
   "dept": "複合文化学科",
   "group": "文化・国際文化研究",
-  "major": "人文科学"
+  "major": "人文科学",
+  "group_id": "cultural-studies"
  },
  {
   "univ": "早稲田大学",
   "faculty": "商学部",
   "dept": "商学部（学科区分なし／未確認）",
   "group": "経営・商学・会計",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "business"
  },
  {
   "univ": "早稲田大学",
   "faculty": "基幹理工学部",
   "dept": "数学科",
   "group": "数学・数理",
-  "major": "理学"
+  "major": "理学",
+  "group_id": "mathematics"
  },
  {
   "univ": "早稲田大学",
   "faculty": "基幹理工学部",
   "dept": "応用数理学科",
   "group": "数学・数理",
-  "major": "理学"
+  "major": "理学",
+  "group_id": "mathematics"
  },
  {
   "univ": "早稲田大学",
   "faculty": "基幹理工学部",
   "dept": "機械科学・航空宇宙学科",
   "group": "機械・航空宇宙",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "mechanical-aerospace"
  },
  {
   "univ": "早稲田大学",
   "faculty": "基幹理工学部",
   "dept": "電子物理システム学科",
   "group": "電気電子",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "electrical-electronic"
  },
  {
   "univ": "早稲田大学",
   "faculty": "基幹理工学部",
   "dept": "情報理工学科",
   "group": "情報・コンピュータ",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "information-computer"
  },
  {
   "univ": "早稲田大学",
   "faculty": "基幹理工学部",
   "dept": "情報通信学科",
   "group": "情報・コンピュータ",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "information-computer"
  },
  {
   "univ": "早稲田大学",
   "faculty": "基幹理工学部",
   "dept": "表現工学科",
   "group": "情報・コンピュータ",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "information-computer"
  },
  {
   "univ": "早稲田大学",
   "faculty": "創造理工学部",
   "dept": "建築学科",
   "group": "建築・都市・土木",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "architecture-civil"
  },
  {
   "univ": "早稲田大学",
   "faculty": "創造理工学部",
   "dept": "総合機械工学科",
   "group": "機械・航空宇宙",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "mechanical-aerospace"
  },
  {
   "univ": "早稲田大学",
   "faculty": "創造理工学部",
   "dept": "経営システム工学科",
   "group": "経営工学・システム",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "systems-management-eng"
  },
  {
   "univ": "早稲田大学",
   "faculty": "創造理工学部",
   "dept": "社会環境工学科",
   "group": "建築・都市・土木",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "architecture-civil"
  },
  {
   "univ": "早稲田大学",
   "faculty": "創造理工学部",
   "dept": "環境資源工学科",
   "group": "建築・都市・土木",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "architecture-civil"
  },
  {
   "univ": "早稲田大学",
   "faculty": "先進理工学部",
   "dept": "物理学科",
   "group": "物理・天文・地球",
-  "major": "理学"
+  "major": "理学",
+  "group_id": "physics-astronomy-earth"
  },
  {
   "univ": "早稲田大学",
   "faculty": "先進理工学部",
   "dept": "応用物理学科",
   "group": "物理・天文・地球",
-  "major": "理学"
+  "major": "理学",
+  "group_id": "physics-astronomy-earth"
  },
  {
   "univ": "早稲田大学",
   "faculty": "先進理工学部",
   "dept": "化学・生命化学科",
   "group": "化学",
-  "major": "理学"
+  "major": "理学",
+  "group_id": "chemistry"
  },
  {
   "univ": "早稲田大学",
   "faculty": "先進理工学部",
   "dept": "応用化学科",
   "group": "応用化学・材料",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "applied-chemistry-materials"
  },
  {
   "univ": "早稲田大学",
   "faculty": "先進理工学部",
   "dept": "生命医科学科",
   "group": "生物・生命科学",
-  "major": "理学"
+  "major": "理学",
+  "group_id": "biology-life"
  },
  {
   "univ": "早稲田大学",
   "faculty": "先進理工学部",
   "dept": "電気・情報生命工学科",
   "group": "電気電子",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "electrical-electronic"
  },
  {
   "univ": "早稲田大学",
   "faculty": "社会科学部",
   "dept": "社会科学部（学科区分なし／未確認）",
   "group": "総合政策・学際社会科学",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "policy-interdisciplinary-social"
  },
  {
   "univ": "早稲田大学",
   "faculty": "人間科学部",
   "dept": "人間科学部（学科区分なし／未確認）",
   "group": "教養・学際・グローバル",
-  "major": "その他"
+  "major": "その他",
+  "group_id": "liberal-arts-interdisciplinary"
  },
  {
   "univ": "早稲田大学",
   "faculty": "スポーツ科学部",
   "dept": "スポーツ科学部（学科区分なし／未確認）",
   "group": "スポーツ・健康",
-  "major": "その他"
+  "major": "その他",
+  "group_id": "sports-health"
  },
  {
   "univ": "早稲田大学",
   "faculty": "国際教養学部",
   "dept": "国際教養学部（学科区分なし／未確認）",
   "group": "教養・学際・グローバル",
-  "major": "その他"
+  "major": "その他",
+  "group_id": "liberal-arts-interdisciplinary"
  },
  {
   "univ": "慶應義塾大学",
   "faculty": "文学部",
   "dept": "人文社会学科",
   "group": "人文学（総合）",
-  "major": "人文科学"
+  "major": "人文科学",
+  "group_id": "humanities-general"
  },
  {
   "univ": "慶應義塾大学",
   "faculty": "経済学部",
   "dept": "経済学科",
   "group": "経済学",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "economics"
  },
  {
   "univ": "慶應義塾大学",
   "faculty": "法学部",
   "dept": "法律学科",
   "group": "法学",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "law"
  },
  {
   "univ": "慶應義塾大学",
   "faculty": "法学部",
   "dept": "政治学科",
   "group": "政治学・国際関係",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "politics-ir"
  },
  {
   "univ": "慶應義塾大学",
   "faculty": "商学部",
   "dept": "商学科",
   "group": "経営・商学・会計",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "business"
  },
  {
   "univ": "慶應義塾大学",
   "faculty": "医学部",
   "dept": "医学科",
   "group": "医学",
-  "major": "保健"
+  "major": "保健",
+  "group_id": "medicine"
  },
  {
   "univ": "慶應義塾大学",
   "faculty": "理工学部",
   "dept": "機械工学科",
   "group": "機械・航空宇宙",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "mechanical-aerospace"
  },
  {
   "univ": "慶應義塾大学",
   "faculty": "理工学部",
   "dept": "電気情報工学科",
   "group": "電気電子",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "electrical-electronic"
  },
  {
   "univ": "慶應義塾大学",
   "faculty": "理工学部",
   "dept": "応用化学科",
   "group": "応用化学・材料",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "applied-chemistry-materials"
  },
  {
   "univ": "慶應義塾大学",
   "faculty": "理工学部",
   "dept": "物理情報工学科",
   "group": "物理・天文・地球",
-  "major": "理学"
+  "major": "理学",
+  "group_id": "physics-astronomy-earth"
  },
  {
   "univ": "慶應義塾大学",
   "faculty": "理工学部",
   "dept": "管理工学科",
   "group": "経営工学・システム",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "systems-management-eng"
  },
  {
   "univ": "慶應義塾大学",
   "faculty": "理工学部",
   "dept": "数理科学科",
   "group": "数学・数理",
-  "major": "理学"
+  "major": "理学",
+  "group_id": "mathematics"
  },
  {
   "univ": "慶應義塾大学",
   "faculty": "理工学部",
   "dept": "物理学科",
   "group": "物理・天文・地球",
-  "major": "理学"
+  "major": "理学",
+  "group_id": "physics-astronomy-earth"
  },
  {
   "univ": "慶應義塾大学",
   "faculty": "理工学部",
   "dept": "化学科",
   "group": "化学",
-  "major": "理学"
+  "major": "理学",
+  "group_id": "chemistry"
  },
  {
   "univ": "慶應義塾大学",
   "faculty": "理工学部",
   "dept": "システムデザイン工学科",
   "group": "経営工学・システム",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "systems-management-eng"
  },
  {
   "univ": "慶應義塾大学",
   "faculty": "理工学部",
   "dept": "情報工学科",
   "group": "情報・コンピュータ",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "information-computer"
  },
  {
   "univ": "慶應義塾大学",
   "faculty": "理工学部",
   "dept": "生命情報学科",
   "group": "生物・生命科学",
-  "major": "理学"
+  "major": "理学",
+  "group_id": "biology-life"
  },
  {
   "univ": "慶應義塾大学",
   "faculty": "総合政策学部",
   "dept": "総合政策学科",
   "group": "総合政策・学際社会科学",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "policy-interdisciplinary-social"
  },
  {
   "univ": "慶應義塾大学",
   "faculty": "環境情報学部",
   "dept": "環境情報学科",
   "group": "環境学",
-  "major": "その他"
+  "major": "その他",
+  "group_id": "environment"
  },
  {
   "univ": "慶應義塾大学",
   "faculty": "看護医療学部",
   "dept": "看護学科",
   "group": "看護・保健",
-  "major": "保健"
+  "major": "保健",
+  "group_id": "nursing-health"
  },
  {
   "univ": "慶應義塾大学",
   "faculty": "薬学部",
   "dept": "薬学科",
   "group": "薬学",
-  "major": "保健"
+  "major": "保健",
+  "group_id": "pharmacy"
  },
  {
   "univ": "慶應義塾大学",
   "faculty": "薬学部",
   "dept": "薬科学科",
   "group": "薬学",
-  "major": "保健"
+  "major": "保健",
+  "group_id": "pharmacy"
  },
  {
   "univ": "上智大学",
   "faculty": "神学部",
   "dept": "神学科",
   "group": "哲学・宗教・思想",
-  "major": "人文科学"
+  "major": "人文科学",
+  "group_id": "philosophy-religion"
  },
  {
   "univ": "上智大学",
   "faculty": "文学部",
   "dept": "哲学科",
   "group": "哲学・宗教・思想",
-  "major": "人文科学"
+  "major": "人文科学",
+  "group_id": "philosophy-religion"
  },
  {
   "univ": "上智大学",
   "faculty": "文学部",
   "dept": "史学科",
   "group": "歴史・地理・文化財",
-  "major": "人文科学"
+  "major": "人文科学",
+  "group_id": "history-geography"
  },
  {
   "univ": "上智大学",
   "faculty": "文学部",
   "dept": "国文学科",
   "group": "日本語・日本文学・日本文化",
-  "major": "人文科学"
+  "major": "人文科学",
+  "group_id": "japanese"
  },
  {
   "univ": "上智大学",
   "faculty": "文学部",
   "dept": "英文学科",
   "group": "外国語・外国文学・異文化",
-  "major": "人文科学"
+  "major": "人文科学",
+  "group_id": "foreign-languages"
  },
  {
   "univ": "上智大学",
   "faculty": "文学部",
   "dept": "ドイツ文学科",
   "group": "外国語・外国文学・異文化",
-  "major": "人文科学"
+  "major": "人文科学",
+  "group_id": "foreign-languages"
  },
  {
   "univ": "上智大学",
   "faculty": "文学部",
   "dept": "フランス文学科",
   "group": "外国語・外国文学・異文化",
-  "major": "人文科学"
+  "major": "人文科学",
+  "group_id": "foreign-languages"
  },
  {
   "univ": "上智大学",
   "faculty": "文学部",
   "dept": "新聞学科",
   "group": "社会学・メディア",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "sociology-media"
  },
  {
   "univ": "上智大学",
   "faculty": "総合人間科学部",
   "dept": "教育学科",
   "group": "教育学",
-  "major": "教育"
+  "major": "教育",
+  "group_id": "education"
  },
  {
   "univ": "上智大学",
   "faculty": "総合人間科学部",
   "dept": "心理学科",
   "group": "心理学",
-  "major": "人文科学"
+  "major": "人文科学",
+  "group_id": "psychology"
  },
  {
   "univ": "上智大学",
   "faculty": "総合人間科学部",
   "dept": "社会学科",
   "group": "社会学・メディア",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "sociology-media"
  },
  {
   "univ": "上智大学",
   "faculty": "総合人間科学部",
   "dept": "社会福祉学科",
   "group": "福祉・コミュニティ",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "welfare-community"
  },
  {
   "univ": "上智大学",
   "faculty": "総合人間科学部",
   "dept": "看護学科",
   "group": "看護・保健",
-  "major": "保健"
+  "major": "保健",
+  "group_id": "nursing-health"
  },
  {
   "univ": "上智大学",
   "faculty": "法学部",
   "dept": "法律学科",
   "group": "法学",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "law"
  },
  {
   "univ": "上智大学",
   "faculty": "法学部",
   "dept": "国際関係法学科",
   "group": "法学",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "law"
  },
  {
   "univ": "上智大学",
   "faculty": "法学部",
   "dept": "地球環境法学科",
   "group": "法学",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "law"
  },
  {
   "univ": "上智大学",
   "faculty": "経済学部",
   "dept": "経済学科",
   "group": "経済学",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "economics"
  },
  {
   "univ": "上智大学",
   "faculty": "経済学部",
   "dept": "経営学科",
   "group": "経営・商学・会計",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "business"
  },
  {
   "univ": "上智大学",
   "faculty": "外国語学部",
   "dept": "英語学科",
   "group": "外国語・外国文学・異文化",
-  "major": "人文科学"
+  "major": "人文科学",
+  "group_id": "foreign-languages"
  },
  {
   "univ": "上智大学",
   "faculty": "外国語学部",
   "dept": "ドイツ語学科",
   "group": "外国語・外国文学・異文化",
-  "major": "人文科学"
+  "major": "人文科学",
+  "group_id": "foreign-languages"
  },
  {
   "univ": "上智大学",
   "faculty": "外国語学部",
   "dept": "フランス語学科",
   "group": "外国語・外国文学・異文化",
-  "major": "人文科学"
+  "major": "人文科学",
+  "group_id": "foreign-languages"
  },
  {
   "univ": "上智大学",
   "faculty": "外国語学部",
   "dept": "イスパニア語学科",
   "group": "外国語・外国文学・異文化",
-  "major": "人文科学"
+  "major": "人文科学",
+  "group_id": "foreign-languages"
  },
  {
   "univ": "上智大学",
   "faculty": "外国語学部",
   "dept": "ロシア語学科",
   "group": "外国語・外国文学・異文化",
-  "major": "人文科学"
+  "major": "人文科学",
+  "group_id": "foreign-languages"
  },
  {
   "univ": "上智大学",
   "faculty": "外国語学部",
   "dept": "ポルトガル語学科",
   "group": "外国語・外国文学・異文化",
-  "major": "人文科学"
+  "major": "人文科学",
+  "group_id": "foreign-languages"
  },
  {
   "univ": "上智大学",
   "faculty": "総合グローバル学部",
   "dept": "総合グローバル学科",
   "group": "教養・学際・グローバル",
-  "major": "その他"
+  "major": "その他",
+  "group_id": "liberal-arts-interdisciplinary"
  },
  {
   "univ": "上智大学",
   "faculty": "国際教養学部",
   "dept": "国際教養学科",
   "group": "教養・学際・グローバル",
-  "major": "その他"
+  "major": "その他",
+  "group_id": "liberal-arts-interdisciplinary"
  },
  {
   "univ": "上智大学",
   "faculty": "理工学部",
   "dept": "物質生命理工学科",
   "group": "応用化学・材料",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "applied-chemistry-materials"
  },
  {
   "univ": "上智大学",
   "faculty": "理工学部",
   "dept": "機能創造理工学科",
   "group": "機械・航空宇宙",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "mechanical-aerospace"
  },
  {
   "univ": "上智大学",
   "faculty": "理工学部",
   "dept": "情報理工学科",
   "group": "情報・コンピュータ",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "information-computer"
  },
  {
   "univ": "東京理科大学",
   "faculty": "理学部第一部",
   "dept": "数学科",
   "group": "数学・数理",
-  "major": "理学"
+  "major": "理学",
+  "group_id": "mathematics"
  },
  {
   "univ": "東京理科大学",
   "faculty": "理学部第一部",
   "dept": "物理学科",
   "group": "物理・天文・地球",
-  "major": "理学"
+  "major": "理学",
+  "group_id": "physics-astronomy-earth"
  },
  {
   "univ": "東京理科大学",
   "faculty": "理学部第一部",
   "dept": "化学科",
   "group": "化学",
-  "major": "理学"
+  "major": "理学",
+  "group_id": "chemistry"
  },
  {
   "univ": "東京理科大学",
   "faculty": "理学部第一部",
   "dept": "応用数学科",
   "group": "数学・数理",
-  "major": "理学"
+  "major": "理学",
+  "group_id": "mathematics"
  },
  {
   "univ": "東京理科大学",
   "faculty": "理学部第一部",
   "dept": "応用物理学科",
   "group": "物理・天文・地球",
-  "major": "理学"
+  "major": "理学",
+  "group_id": "physics-astronomy-earth"
  },
  {
   "univ": "東京理科大学",
   "faculty": "理学部第一部",
   "dept": "応用化学科",
   "group": "応用化学・材料",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "applied-chemistry-materials"
  },
  {
   "univ": "東京理科大学",
   "faculty": "理学部第一部",
   "dept": "科学コミュニケーション学科",
   "group": "教養・学際・グローバル",
-  "major": "その他"
+  "major": "その他",
+  "group_id": "liberal-arts-interdisciplinary"
  },
  {
   "univ": "東京理科大学",
   "faculty": "薬学部",
   "dept": "薬学科",
   "group": "薬学",
-  "major": "保健"
+  "major": "保健",
+  "group_id": "pharmacy"
  },
  {
   "univ": "東京理科大学",
   "faculty": "薬学部",
   "dept": "生命創薬科学科",
   "group": "薬学",
-  "major": "保健"
+  "major": "保健",
+  "group_id": "pharmacy"
  },
  {
   "univ": "東京理科大学",
   "faculty": "創域情報学部",
   "dept": "情報理工学科",
   "group": "情報・コンピュータ",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "information-computer"
  },
  {
   "univ": "東京理科大学",
   "faculty": "経営学部",
   "dept": "経営学科",
   "group": "経営・商学・会計",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "business"
  },
  {
   "univ": "東京理科大学",
   "faculty": "経営学部",
   "dept": "ビジネスエコノミクス学科",
   "group": "経営・商学・会計",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "business"
  },
  {
   "univ": "東京理科大学",
   "faculty": "経営学部",
   "dept": "国際デザイン経営学科",
   "group": "経営・商学・会計",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "business"
  },
  {
   "univ": "東京理科大学",
   "faculty": "工学部",
   "dept": "建築学科",
   "group": "建築・都市・土木",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "architecture-civil"
  },
  {
   "univ": "東京理科大学",
   "faculty": "工学部",
   "dept": "工業化学科",
   "group": "応用化学・材料",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "applied-chemistry-materials"
  },
  {
   "univ": "東京理科大学",
   "faculty": "工学部",
   "dept": "電気工学科",
   "group": "電気電子",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "electrical-electronic"
  },
  {
   "univ": "東京理科大学",
   "faculty": "工学部",
   "dept": "情報工学科",
   "group": "情報・コンピュータ",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "information-computer"
  },
  {
   "univ": "東京理科大学",
   "faculty": "工学部",
   "dept": "機械工学科",
   "group": "機械・航空宇宙",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "mechanical-aerospace"
  },
  {
   "univ": "東京理科大学",
   "faculty": "創域理工学部",
   "dept": "数理科学科",
   "group": "数学・数理",
-  "major": "理学"
+  "major": "理学",
+  "group_id": "mathematics"
  },
  {
   "univ": "東京理科大学",
   "faculty": "創域理工学部",
   "dept": "先端物理学科",
   "group": "物理・天文・地球",
-  "major": "理学"
+  "major": "理学",
+  "group_id": "physics-astronomy-earth"
  },
  {
   "univ": "東京理科大学",
   "faculty": "創域理工学部",
   "dept": "情報計算科学科",
   "group": "情報・コンピュータ",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "information-computer"
  },
  {
   "univ": "東京理科大学",
   "faculty": "創域理工学部",
   "dept": "生命生物科学科",
   "group": "生物・生命科学",
-  "major": "理学"
+  "major": "理学",
+  "group_id": "biology-life"
  },
  {
   "univ": "東京理科大学",
   "faculty": "創域理工学部",
   "dept": "建築学科",
   "group": "建築・都市・土木",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "architecture-civil"
  },
  {
   "univ": "東京理科大学",
   "faculty": "創域理工学部",
   "dept": "先端化学科",
   "group": "応用化学・材料",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "applied-chemistry-materials"
  },
  {
   "univ": "東京理科大学",
   "faculty": "創域理工学部",
   "dept": "電気電子情報工学科",
   "group": "情報・コンピュータ",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "information-computer"
  },
  {
   "univ": "東京理科大学",
   "faculty": "創域理工学部",
   "dept": "経営システム工学科",
   "group": "経営工学・システム",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "systems-management-eng"
  },
  {
   "univ": "東京理科大学",
   "faculty": "創域理工学部",
   "dept": "機械航空宇宙工学科",
   "group": "機械・航空宇宙",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "mechanical-aerospace"
  },
  {
   "univ": "東京理科大学",
   "faculty": "創域理工学部",
   "dept": "社会基盤工学科",
   "group": "建築・都市・土木",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "architecture-civil"
  },
  {
   "univ": "東京理科大学",
   "faculty": "先進工学部",
   "dept": "電子システム工学科",
   "group": "電気電子",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "electrical-electronic"
  },
  {
   "univ": "東京理科大学",
   "faculty": "先進工学部",
   "dept": "マテリアル創成工学科",
   "group": "応用化学・材料",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "applied-chemistry-materials"
  },
  {
   "univ": "東京理科大学",
   "faculty": "先進工学部",
   "dept": "生命システム工学科",
   "group": "生物・生命科学",
-  "major": "理学"
+  "major": "理学",
+  "group_id": "biology-life"
  },
  {
   "univ": "東京理科大学",
   "faculty": "先進工学部",
   "dept": "物理工学科",
   "group": "物理・天文・地球",
-  "major": "理学"
+  "major": "理学",
+  "group_id": "physics-astronomy-earth"
  },
  {
   "univ": "東京理科大学",
   "faculty": "先進工学部",
   "dept": "機能デザイン工学科",
   "group": "応用化学・材料",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "applied-chemistry-materials"
  },
  {
   "univ": "東京理科大学",
   "faculty": "理学部第二部",
   "dept": "数学科",
   "group": "数学・数理",
-  "major": "理学"
+  "major": "理学",
+  "group_id": "mathematics"
  },
  {
   "univ": "東京理科大学",
   "faculty": "理学部第二部",
   "dept": "物理学科",
   "group": "物理・天文・地球",
-  "major": "理学"
+  "major": "理学",
+  "group_id": "physics-astronomy-earth"
  },
  {
   "univ": "東京理科大学",
   "faculty": "理学部第二部",
   "dept": "化学科",
   "group": "化学",
-  "major": "理学"
+  "major": "理学",
+  "group_id": "chemistry"
  },
  {
   "univ": "国際基督教大学",
   "faculty": "教養学部",
   "dept": "アーツ・サイエンス学科（31メジャー制）",
   "group": "教養・学際・グローバル",
-  "major": "その他"
+  "major": "その他",
+  "group_id": "liberal-arts-interdisciplinary"
  },
  {
   "univ": "明治大学",
   "faculty": "法学部",
   "dept": "法律学科",
   "group": "法学",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "law"
  },
  {
   "univ": "明治大学",
   "faculty": "商学部",
   "dept": "商学科",
   "group": "経営・商学・会計",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "business"
  },
  {
   "univ": "明治大学",
   "faculty": "政治経済学部",
   "dept": "政治学科",
   "group": "政治学・国際関係",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "politics-ir"
  },
  {
   "univ": "明治大学",
   "faculty": "政治経済学部",
   "dept": "経済学科",
   "group": "経済学",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "economics"
  },
  {
   "univ": "明治大学",
   "faculty": "政治経済学部",
   "dept": "政策学科",
   "group": "総合政策・学際社会科学",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "policy-interdisciplinary-social"
  },
  {
   "univ": "明治大学",
   "faculty": "文学部",
   "dept": "文学科",
   "group": "人文学（総合）",
-  "major": "人文科学"
+  "major": "人文科学",
+  "group_id": "humanities-general"
  },
  {
   "univ": "明治大学",
   "faculty": "文学部",
   "dept": "史学地理学科",
   "group": "歴史・地理・文化財",
-  "major": "人文科学"
+  "major": "人文科学",
+  "group_id": "history-geography"
  },
  {
   "univ": "明治大学",
   "faculty": "文学部",
   "dept": "心理社会学科",
   "group": "社会学・メディア",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "sociology-media"
  },
  {
   "univ": "明治大学",
   "faculty": "理工学部",
   "dept": "電気電子生命学科",
   "group": "電気電子",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "electrical-electronic"
  },
  {
   "univ": "明治大学",
   "faculty": "理工学部",
   "dept": "機械工学科",
   "group": "機械・航空宇宙",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "mechanical-aerospace"
  },
  {
   "univ": "明治大学",
   "faculty": "理工学部",
   "dept": "機械情報工学科",
   "group": "情報・コンピュータ",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "information-computer"
  },
  {
   "univ": "明治大学",
   "faculty": "理工学部",
   "dept": "建築学科",
   "group": "建築・都市・土木",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "architecture-civil"
  },
  {
   "univ": "明治大学",
   "faculty": "理工学部",
   "dept": "応用化学科",
   "group": "応用化学・材料",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "applied-chemistry-materials"
  },
  {
   "univ": "明治大学",
   "faculty": "理工学部",
   "dept": "情報科学科",
   "group": "情報・コンピュータ",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "information-computer"
  },
  {
   "univ": "明治大学",
   "faculty": "理工学部",
   "dept": "数学科",
   "group": "数学・数理",
-  "major": "理学"
+  "major": "理学",
+  "group_id": "mathematics"
  },
  {
   "univ": "明治大学",
   "faculty": "理工学部",
   "dept": "物理学科",
   "group": "物理・天文・地球",
-  "major": "理学"
+  "major": "理学",
+  "group_id": "physics-astronomy-earth"
  },
  {
   "univ": "明治大学",
   "faculty": "農学部",
   "dept": "農学科",
   "group": "獣医・農学・食",
-  "major": "農学"
+  "major": "農学",
+  "group_id": "agriculture-food"
  },
  {
   "univ": "明治大学",
   "faculty": "農学部",
   "dept": "農芸化学科",
   "group": "獣医・農学・食",
-  "major": "農学"
+  "major": "農学",
+  "group_id": "agriculture-food"
  },
  {
   "univ": "明治大学",
   "faculty": "農学部",
   "dept": "生命科学科",
   "group": "獣医・農学・食",
-  "major": "農学"
+  "major": "農学",
+  "group_id": "agriculture-food"
  },
  {
   "univ": "明治大学",
   "faculty": "農学部",
   "dept": "食糧環境政策学科",
   "group": "獣医・農学・食",
-  "major": "農学"
+  "major": "農学",
+  "group_id": "agriculture-food"
  },
  {
   "univ": "明治大学",
   "faculty": "経営学部",
   "dept": "経営学科",
   "group": "経営・商学・会計",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "business"
  },
  {
   "univ": "明治大学",
   "faculty": "経営学部",
   "dept": "会計学科",
   "group": "経営・商学・会計",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "business"
  },
  {
   "univ": "明治大学",
   "faculty": "経営学部",
   "dept": "公共経営学科",
   "group": "経営・商学・会計",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "business"
  },
  {
   "univ": "明治大学",
   "faculty": "情報コミュニケーション学部",
   "dept": "情報コミュニケーション学科",
   "group": "社会学・メディア",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "sociology-media"
  },
  {
   "univ": "明治大学",
   "faculty": "国際日本学部",
   "dept": "国際日本学科",
   "group": "日本語・日本文学・日本文化",
-  "major": "人文科学"
+  "major": "人文科学",
+  "group_id": "japanese"
  },
  {
   "univ": "明治大学",
   "faculty": "総合数理学部",
   "dept": "現象数理統計学科",
   "group": "データサイエンス・統計",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "data-science"
  },
  {
   "univ": "明治大学",
   "faculty": "総合数理学部",
   "dept": "先端メディアサイエンス学科",
   "group": "情報・コンピュータ",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "information-computer"
  },
  {
   "univ": "明治大学",
   "faculty": "総合数理学部",
   "dept": "ネットワークデザイン学科",
   "group": "情報・コンピュータ",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "information-computer"
  },
  {
   "univ": "青山学院大学",
   "faculty": "文学部",
   "dept": "英米文学科",
   "group": "外国語・外国文学・異文化",
-  "major": "人文科学"
+  "major": "人文科学",
+  "group_id": "foreign-languages"
  },
  {
   "univ": "青山学院大学",
   "faculty": "文学部",
   "dept": "フランス文学科",
   "group": "外国語・外国文学・異文化",
-  "major": "人文科学"
+  "major": "人文科学",
+  "group_id": "foreign-languages"
  },
  {
   "univ": "青山学院大学",
   "faculty": "文学部",
   "dept": "日本文学科",
   "group": "日本語・日本文学・日本文化",
-  "major": "人文科学"
+  "major": "人文科学",
+  "group_id": "japanese"
  },
  {
   "univ": "青山学院大学",
   "faculty": "文学部",
   "dept": "史学科",
   "group": "歴史・地理・文化財",
-  "major": "人文科学"
+  "major": "人文科学",
+  "group_id": "history-geography"
  },
  {
   "univ": "青山学院大学",
   "faculty": "文学部",
   "dept": "比較芸術学科",
   "group": "芸術・表現",
-  "major": "芸術"
+  "major": "芸術",
+  "group_id": "arts"
  },
  {
   "univ": "青山学院大学",
   "faculty": "教育人間科学部",
   "dept": "教育学科",
   "group": "教育学",
-  "major": "教育"
+  "major": "教育",
+  "group_id": "education"
  },
  {
   "univ": "青山学院大学",
   "faculty": "教育人間科学部",
   "dept": "心理学科",
   "group": "心理学",
-  "major": "人文科学"
+  "major": "人文科学",
+  "group_id": "psychology"
  },
  {
   "univ": "青山学院大学",
   "faculty": "経済学部",
   "dept": "経済学科",
   "group": "経済学",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "economics"
  },
  {
   "univ": "青山学院大学",
   "faculty": "経済学部",
   "dept": "現代経済デザイン学科",
   "group": "経済学",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "economics"
  },
  {
   "univ": "青山学院大学",
   "faculty": "法学部",
   "dept": "法学科",
   "group": "法学",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "law"
  },
  {
   "univ": "青山学院大学",
   "faculty": "法学部",
   "dept": "ヒューマンライツ学科",
   "group": "法学",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "law"
  },
  {
   "univ": "青山学院大学",
   "faculty": "経営学部",
   "dept": "経営学科",
   "group": "経営・商学・会計",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "business"
  },
  {
   "univ": "青山学院大学",
   "faculty": "経営学部",
   "dept": "マーケティング学科",
   "group": "経営・商学・会計",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "business"
  },
  {
   "univ": "青山学院大学",
   "faculty": "国際政治経済学部",
   "dept": "国際政治学科",
   "group": "政治学・国際関係",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "politics-ir"
  },
  {
   "univ": "青山学院大学",
   "faculty": "国際政治経済学部",
   "dept": "国際経済学科",
   "group": "経済学",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "economics"
  },
  {
   "univ": "青山学院大学",
   "faculty": "国際政治経済学部",
   "dept": "国際コミュニケーション学科",
   "group": "外国語・外国文学・異文化",
-  "major": "人文科学"
+  "major": "人文科学",
+  "group_id": "foreign-languages"
  },
  {
   "univ": "青山学院大学",
   "faculty": "総合文化政策学部",
   "dept": "総合文化政策学科",
   "group": "総合政策・学際社会科学",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "policy-interdisciplinary-social"
  },
  {
   "univ": "青山学院大学",
   "faculty": "理工学部",
   "dept": "物理科学科",
   "group": "物理・天文・地球",
-  "major": "理学"
+  "major": "理学",
+  "group_id": "physics-astronomy-earth"
  },
  {
   "univ": "青山学院大学",
   "faculty": "理工学部",
   "dept": "数理サイエンス学科",
   "group": "数学・数理",
-  "major": "理学"
+  "major": "理学",
+  "group_id": "mathematics"
  },
  {
   "univ": "青山学院大学",
   "faculty": "理工学部",
   "dept": "化学・生命科学科",
   "group": "化学",
-  "major": "理学"
+  "major": "理学",
+  "group_id": "chemistry"
  },
  {
   "univ": "青山学院大学",
   "faculty": "理工学部",
   "dept": "電気電子工学科",
   "group": "電気電子",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "electrical-electronic"
  },
  {
   "univ": "青山学院大学",
   "faculty": "理工学部",
   "dept": "機械創造工学科",
   "group": "機械・航空宇宙",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "mechanical-aerospace"
  },
  {
   "univ": "青山学院大学",
   "faculty": "理工学部",
   "dept": "経営システム工学科",
   "group": "経営工学・システム",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "systems-management-eng"
  },
  {
   "univ": "青山学院大学",
   "faculty": "理工学部",
   "dept": "情報テクノロジー学科",
   "group": "情報・コンピュータ",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "information-computer"
  },
  {
   "univ": "青山学院大学",
   "faculty": "社会情報学部",
   "dept": "社会情報学科",
   "group": "社会学・メディア",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "sociology-media"
  },
  {
   "univ": "青山学院大学",
   "faculty": "地球社会共生学部",
   "dept": "地球社会共生学科",
   "group": "教養・学際・グローバル",
-  "major": "その他"
+  "major": "その他",
+  "group_id": "liberal-arts-interdisciplinary"
  },
  {
   "univ": "青山学院大学",
   "faculty": "コミュニティ人間科学部",
   "dept": "コミュニティ人間科学科",
   "group": "福祉・コミュニティ",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "welfare-community"
  },
  {
   "univ": "立教大学",
   "faculty": "文学部",
   "dept": "キリスト教学科",
   "group": "哲学・宗教・思想",
-  "major": "人文科学"
+  "major": "人文科学",
+  "group_id": "philosophy-religion"
  },
  {
   "univ": "立教大学",
   "faculty": "文学部",
   "dept": "文学科",
   "group": "人文学（総合）",
-  "major": "人文科学"
+  "major": "人文科学",
+  "group_id": "humanities-general"
  },
  {
   "univ": "立教大学",
   "faculty": "文学部",
   "dept": "史学科",
   "group": "歴史・地理・文化財",
-  "major": "人文科学"
+  "major": "人文科学",
+  "group_id": "history-geography"
  },
  {
   "univ": "立教大学",
   "faculty": "文学部",
   "dept": "教育学科",
   "group": "教育学",
-  "major": "教育"
+  "major": "教育",
+  "group_id": "education"
  },
  {
   "univ": "立教大学",
   "faculty": "異文化コミュニケーション学部",
   "dept": "異文化コミュニケーション学科",
   "group": "外国語・外国文学・異文化",
-  "major": "人文科学"
+  "major": "人文科学",
+  "group_id": "foreign-languages"
  },
  {
   "univ": "立教大学",
   "faculty": "経済学部",
   "dept": "経済学科",
   "group": "経済学",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "economics"
  },
  {
   "univ": "立教大学",
   "faculty": "経済学部",
   "dept": "経済政策学科",
   "group": "経済学",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "economics"
  },
  {
   "univ": "立教大学",
   "faculty": "経済学部",
   "dept": "会計ファイナンス学科",
   "group": "経営・商学・会計",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "business"
  },
  {
   "univ": "立教大学",
   "faculty": "経営学部",
   "dept": "経営学科",
   "group": "経営・商学・会計",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "business"
  },
  {
   "univ": "立教大学",
   "faculty": "経営学部",
   "dept": "国際経営学科",
   "group": "経営・商学・会計",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "business"
  },
  {
   "univ": "立教大学",
   "faculty": "理学部",
   "dept": "数学科",
   "group": "数学・数理",
-  "major": "理学"
+  "major": "理学",
+  "group_id": "mathematics"
  },
  {
   "univ": "立教大学",
   "faculty": "理学部",
   "dept": "物理学科",
   "group": "物理・天文・地球",
-  "major": "理学"
+  "major": "理学",
+  "group_id": "physics-astronomy-earth"
  },
  {
   "univ": "立教大学",
   "faculty": "理学部",
   "dept": "化学科",
   "group": "化学",
-  "major": "理学"
+  "major": "理学",
+  "group_id": "chemistry"
  },
  {
   "univ": "立教大学",
   "faculty": "理学部",
   "dept": "生命理学科",
   "group": "生物・生命科学",
-  "major": "理学"
+  "major": "理学",
+  "group_id": "biology-life"
  },
  {
   "univ": "立教大学",
   "faculty": "環境学部",
   "dept": "環境学科",
   "group": "環境学",
-  "major": "その他"
+  "major": "その他",
+  "group_id": "environment"
  },
  {
   "univ": "立教大学",
   "faculty": "社会学部",
   "dept": "社会学科",
   "group": "社会学・メディア",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "sociology-media"
  },
  {
   "univ": "立教大学",
   "faculty": "社会学部",
   "dept": "現代文化学科",
   "group": "文化・国際文化研究",
-  "major": "人文科学"
+  "major": "人文科学",
+  "group_id": "cultural-studies"
  },
  {
   "univ": "立教大学",
   "faculty": "社会学部",
   "dept": "メディア社会学科",
   "group": "社会学・メディア",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "sociology-media"
  },
  {
   "univ": "立教大学",
   "faculty": "法学部",
   "dept": "法学科",
   "group": "法学",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "law"
  },
  {
   "univ": "立教大学",
   "faculty": "法学部",
   "dept": "国際ビジネス法学科",
   "group": "法学",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "law"
  },
  {
   "univ": "立教大学",
   "faculty": "法学部",
   "dept": "政治学科",
   "group": "政治学・国際関係",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "politics-ir"
  },
  {
   "univ": "立教大学",
   "faculty": "観光学部",
   "dept": "観光学科",
   "group": "観光・交流文化",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "tourism"
  },
  {
   "univ": "立教大学",
   "faculty": "観光学部",
   "dept": "交流文化学科",
   "group": "観光・交流文化",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "tourism"
  },
  {
   "univ": "立教大学",
   "faculty": "コミュニティ福祉学部",
   "dept": "コミュニティ政策学科",
   "group": "総合政策・学際社会科学",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "policy-interdisciplinary-social"
  },
  {
   "univ": "立教大学",
   "faculty": "コミュニティ福祉学部",
   "dept": "福祉学科",
   "group": "福祉・コミュニティ",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "welfare-community"
  },
  {
   "univ": "立教大学",
   "faculty": "現代心理学部",
   "dept": "心理学科",
   "group": "心理学",
-  "major": "人文科学"
+  "major": "人文科学",
+  "group_id": "psychology"
  },
  {
   "univ": "立教大学",
   "faculty": "現代心理学部",
   "dept": "映像身体学科",
   "group": "芸術・表現",
-  "major": "芸術"
+  "major": "芸術",
+  "group_id": "arts"
  },
  {
   "univ": "立教大学",
   "faculty": "スポーツウエルネス学部",
   "dept": "スポーツウエルネス学科",
   "group": "スポーツ・健康",
-  "major": "その他"
+  "major": "その他",
+  "group_id": "sports-health"
  },
  {
   "univ": "立教大学",
   "faculty": "グローバル リベラル アーツ プログラム（GLAP）",
   "dept": "グローバル リベラル アーツ プログラム（GLAP）",
   "group": "教養・学際・グローバル",
-  "major": "その他"
+  "major": "その他",
+  "group_id": "liberal-arts-interdisciplinary"
  },
  {
   "univ": "中央大学",
   "faculty": "法学部",
   "dept": "法律学科",
   "group": "法学",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "law"
  },
  {
   "univ": "中央大学",
   "faculty": "法学部",
   "dept": "政治学科",
   "group": "政治学・国際関係",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "politics-ir"
  },
  {
   "univ": "中央大学",
   "faculty": "法学部",
   "dept": "国際企業関係法学科",
   "group": "法学",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "law"
  },
  {
   "univ": "中央大学",
   "faculty": "経済学部",
   "dept": "経済学科",
   "group": "経済学",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "economics"
  },
  {
   "univ": "中央大学",
   "faculty": "経済学部",
   "dept": "経済情報システム学科",
   "group": "経済学",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "economics"
  },
  {
   "univ": "中央大学",
   "faculty": "経済学部",
   "dept": "国際経済学科",
   "group": "経済学",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "economics"
  },
  {
   "univ": "中央大学",
   "faculty": "経済学部",
   "dept": "公共・環境経済学科",
   "group": "経済学",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "economics"
  },
  {
   "univ": "中央大学",
   "faculty": "商学部",
   "dept": "経営学科",
   "group": "経営・商学・会計",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "business"
  },
  {
   "univ": "中央大学",
   "faculty": "商学部",
   "dept": "会計学科",
   "group": "経営・商学・会計",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "business"
  },
  {
   "univ": "中央大学",
   "faculty": "商学部",
   "dept": "国際マーケティング学科",
   "group": "経営・商学・会計",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "business"
  },
  {
   "univ": "中央大学",
   "faculty": "商学部",
   "dept": "金融学科",
   "group": "経営・商学・会計",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "business"
  },
  {
   "univ": "中央大学",
   "faculty": "基幹理工学部",
   "dept": "数学科",
   "group": "数学・数理",
-  "major": "理学"
+  "major": "理学",
+  "group_id": "mathematics"
  },
  {
   "univ": "中央大学",
   "faculty": "基幹理工学部",
   "dept": "物理学科",
   "group": "物理・天文・地球",
-  "major": "理学"
+  "major": "理学",
+  "group_id": "physics-astronomy-earth"
  },
  {
   "univ": "中央大学",
   "faculty": "基幹理工学部",
   "dept": "応用化学科",
   "group": "応用化学・材料",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "applied-chemistry-materials"
  },
  {
   "univ": "中央大学",
   "faculty": "基幹理工学部",
   "dept": "生命科学科",
   "group": "生物・生命科学",
-  "major": "理学"
+  "major": "理学",
+  "group_id": "biology-life"
  },
  {
   "univ": "中央大学",
   "faculty": "社会理工学部",
   "dept": "都市環境学科",
   "group": "建築・都市・土木",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "architecture-civil"
  },
  {
   "univ": "中央大学",
   "faculty": "社会理工学部",
   "dept": "ビジネスデータサイエンス学科",
   "group": "データサイエンス・統計",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "data-science"
  },
  {
   "univ": "中央大学",
   "faculty": "社会理工学部",
   "dept": "人間総合理工学科",
   "group": "経営工学・システム",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "systems-management-eng"
  },
  {
   "univ": "中央大学",
   "faculty": "先進理工学部",
   "dept": "精密機械工学科",
   "group": "機械・航空宇宙",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "mechanical-aerospace"
  },
  {
   "univ": "中央大学",
   "faculty": "先進理工学部",
   "dept": "電気電子情報通信工学科",
   "group": "情報・コンピュータ",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "information-computer"
  },
  {
   "univ": "中央大学",
   "faculty": "先進理工学部",
   "dept": "情報工学科",
   "group": "情報・コンピュータ",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "information-computer"
  },
  {
   "univ": "中央大学",
   "faculty": "文学部",
   "dept": "人文社会学科",
   "group": "人文学（総合）",
-  "major": "人文科学"
+  "major": "人文科学",
+  "group_id": "humanities-general"
  },
  {
   "univ": "中央大学",
   "faculty": "総合政策学部",
   "dept": "政策科学科",
   "group": "総合政策・学際社会科学",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "policy-interdisciplinary-social"
  },
  {
   "univ": "中央大学",
   "faculty": "総合政策学部",
   "dept": "国際政策文化学科",
   "group": "文化・国際文化研究",
-  "major": "人文科学"
+  "major": "人文科学",
+  "group_id": "cultural-studies"
  },
  {
   "univ": "中央大学",
   "faculty": "国際経営学部",
   "dept": "国際経営学科",
   "group": "経営・商学・会計",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "business"
  },
  {
   "univ": "中央大学",
   "faculty": "国際情報学部",
   "dept": "国際情報学科",
   "group": "教養・学際・グローバル",
-  "major": "その他"
+  "major": "その他",
+  "group_id": "liberal-arts-interdisciplinary"
  },
  {
   "univ": "中央大学",
   "faculty": "スポーツ情報学部",
   "dept": "スポーツ情報学部（学科区分なし／未確認）",
   "group": "スポーツ・健康",
-  "major": "その他"
+  "major": "その他",
+  "group_id": "sports-health"
  },
  {
   "univ": "法政大学",
   "faculty": "法学部",
   "dept": "法律学科",
   "group": "法学",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "law"
  },
  {
   "univ": "法政大学",
   "faculty": "法学部",
   "dept": "政治学科",
   "group": "政治学・国際関係",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "politics-ir"
  },
  {
   "univ": "法政大学",
   "faculty": "法学部",
   "dept": "国際政治学科",
   "group": "政治学・国際関係",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "politics-ir"
  },
  {
   "univ": "法政大学",
   "faculty": "人間環境学部",
   "dept": "人間環境学科",
   "group": "環境学",
-  "major": "その他"
+  "major": "その他",
+  "group_id": "environment"
  },
  {
   "univ": "法政大学",
   "faculty": "文学部",
   "dept": "哲学科",
   "group": "哲学・宗教・思想",
-  "major": "人文科学"
+  "major": "人文科学",
+  "group_id": "philosophy-religion"
  },
  {
   "univ": "法政大学",
   "faculty": "文学部",
   "dept": "日本文学科",
   "group": "日本語・日本文学・日本文化",
-  "major": "人文科学"
+  "major": "人文科学",
+  "group_id": "japanese"
  },
  {
   "univ": "法政大学",
   "faculty": "文学部",
   "dept": "英文学科",
   "group": "外国語・外国文学・異文化",
-  "major": "人文科学"
+  "major": "人文科学",
+  "group_id": "foreign-languages"
  },
  {
   "univ": "法政大学",
   "faculty": "文学部",
   "dept": "史学科",
   "group": "歴史・地理・文化財",
-  "major": "人文科学"
+  "major": "人文科学",
+  "group_id": "history-geography"
  },
  {
   "univ": "法政大学",
   "faculty": "文学部",
   "dept": "地理学科",
   "group": "歴史・地理・文化財",
-  "major": "人文科学"
+  "major": "人文科学",
+  "group_id": "history-geography"
  },
  {
   "univ": "法政大学",
   "faculty": "文学部",
   "dept": "心理学科",
   "group": "心理学",
-  "major": "人文科学"
+  "major": "人文科学",
+  "group_id": "psychology"
  },
  {
   "univ": "法政大学",
   "faculty": "キャリアデザイン学部",
   "dept": "キャリアデザイン学科",
   "group": "教育学",
-  "major": "教育"
+  "major": "教育",
+  "group_id": "education"
  },
  {
   "univ": "法政大学",
   "faculty": "経営学部",
   "dept": "経営学科",
   "group": "経営・商学・会計",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "business"
  },
  {
   "univ": "法政大学",
   "faculty": "経営学部",
   "dept": "経営戦略学科",
   "group": "経営・商学・会計",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "business"
  },
  {
   "univ": "法政大学",
   "faculty": "経営学部",
   "dept": "市場経営学科",
   "group": "経営・商学・会計",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "business"
  },
  {
   "univ": "法政大学",
   "faculty": "デザイン工学部",
   "dept": "建築学科",
   "group": "建築・都市・土木",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "architecture-civil"
  },
  {
   "univ": "法政大学",
   "faculty": "デザイン工学部",
   "dept": "都市環境デザイン工学科",
   "group": "建築・都市・土木",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "architecture-civil"
  },
  {
   "univ": "法政大学",
   "faculty": "デザイン工学部",
   "dept": "システムデザイン学科",
   "group": "経営工学・システム",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "systems-management-eng"
  },
  {
   "univ": "法政大学",
   "faculty": "国際文化学部",
   "dept": "国際文化学科",
   "group": "文化・国際文化研究",
-  "major": "人文科学"
+  "major": "人文科学",
+  "group_id": "cultural-studies"
  },
  {
   "univ": "法政大学",
   "faculty": "グローバル教養学部（GIS）",
   "dept": "グローバル教養学科",
   "group": "教養・学際・グローバル",
-  "major": "その他"
+  "major": "その他",
+  "group_id": "liberal-arts-interdisciplinary"
  },
  {
   "univ": "法政大学",
   "faculty": "経済学部",
   "dept": "経済学科",
   "group": "経済学",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "economics"
  },
  {
   "univ": "法政大学",
   "faculty": "経済学部",
   "dept": "国際経済学科",
   "group": "経済学",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "economics"
  },
  {
   "univ": "法政大学",
   "faculty": "経済学部",
   "dept": "現代ビジネス学科",
   "group": "経営・商学・会計",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "business"
  },
  {
   "univ": "法政大学",
   "faculty": "社会学部",
   "dept": "社会政策科学科",
   "group": "総合政策・学際社会科学",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "policy-interdisciplinary-social"
  },
  {
   "univ": "法政大学",
   "faculty": "社会学部",
   "dept": "社会学科",
   "group": "社会学・メディア",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "sociology-media"
  },
  {
   "univ": "法政大学",
   "faculty": "社会学部",
   "dept": "メディア社会学科",
   "group": "社会学・メディア",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "sociology-media"
  },
  {
   "univ": "法政大学",
   "faculty": "現代福祉学部",
   "dept": "福祉コミュニティ学科",
   "group": "福祉・コミュニティ",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "welfare-community"
  },
  {
   "univ": "法政大学",
   "faculty": "現代福祉学部",
   "dept": "臨床心理学科",
   "group": "心理学",
-  "major": "人文科学"
+  "major": "人文科学",
+  "group_id": "psychology"
  },
  {
   "univ": "法政大学",
   "faculty": "スポーツ健康学部",
   "dept": "スポーツ健康学科",
   "group": "スポーツ・健康",
-  "major": "その他"
+  "major": "その他",
+  "group_id": "sports-health"
  },
  {
   "univ": "法政大学",
   "faculty": "情報科学部",
   "dept": "コンピュータ科学科",
   "group": "情報・コンピュータ",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "information-computer"
  },
  {
   "univ": "法政大学",
   "faculty": "情報科学部",
   "dept": "ディジタルメディア学科",
   "group": "情報・コンピュータ",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "information-computer"
  },
  {
   "univ": "法政大学",
   "faculty": "理工学部",
   "dept": "機械工学科",
   "group": "機械・航空宇宙",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "mechanical-aerospace"
  },
  {
   "univ": "法政大学",
   "faculty": "理工学部",
   "dept": "電気電子学科",
   "group": "電気電子",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "electrical-electronic"
  },
  {
   "univ": "法政大学",
   "faculty": "理工学部",
   "dept": "応用情報工学科",
   "group": "情報・コンピュータ",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "information-computer"
  },
  {
   "univ": "法政大学",
   "faculty": "理工学部",
   "dept": "経営システム工学科",
   "group": "経営工学・システム",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "systems-management-eng"
  },
  {
   "univ": "法政大学",
   "faculty": "理工学部",
   "dept": "創生科学科",
   "group": "経営工学・システム",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "systems-management-eng"
  },
  {
   "univ": "法政大学",
   "faculty": "生命科学部",
   "dept": "生命機能学科",
   "group": "生物・生命科学",
-  "major": "理学"
+  "major": "理学",
+  "group_id": "biology-life"
  },
  {
   "univ": "法政大学",
   "faculty": "生命科学部",
   "dept": "環境応用化学科",
   "group": "応用化学・材料",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "applied-chemistry-materials"
  },
  {
   "univ": "法政大学",
   "faculty": "生命科学部",
   "dept": "応用植物科学科",
   "group": "生物・生命科学",
-  "major": "理学"
+  "major": "理学",
+  "group_id": "biology-life"
  },
  {
   "univ": "学習院大学",
   "faculty": "法学部",
   "dept": "法学科",
   "group": "法学",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "law"
  },
  {
   "univ": "学習院大学",
   "faculty": "法学部",
   "dept": "政治学科",
   "group": "政治学・国際関係",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "politics-ir"
  },
  {
   "univ": "学習院大学",
   "faculty": "経済学部",
   "dept": "経済学科",
   "group": "経済学",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "economics"
  },
  {
   "univ": "学習院大学",
   "faculty": "経済学部",
   "dept": "経営学科",
   "group": "経営・商学・会計",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "business"
  },
  {
   "univ": "学習院大学",
   "faculty": "文学部",
   "dept": "哲学科",
   "group": "哲学・宗教・思想",
-  "major": "人文科学"
+  "major": "人文科学",
+  "group_id": "philosophy-religion"
  },
  {
   "univ": "学習院大学",
   "faculty": "文学部",
   "dept": "史学科",
   "group": "歴史・地理・文化財",
-  "major": "人文科学"
+  "major": "人文科学",
+  "group_id": "history-geography"
  },
  {
   "univ": "学習院大学",
   "faculty": "文学部",
   "dept": "日本語日本文学科",
   "group": "日本語・日本文学・日本文化",
-  "major": "人文科学"
+  "major": "人文科学",
+  "group_id": "japanese"
  },
  {
   "univ": "学習院大学",
   "faculty": "文学部",
   "dept": "英語英米文化学科",
   "group": "外国語・外国文学・異文化",
-  "major": "人文科学"
+  "major": "人文科学",
+  "group_id": "foreign-languages"
  },
  {
   "univ": "学習院大学",
   "faculty": "文学部",
   "dept": "ドイツ語圏文化学科",
   "group": "外国語・外国文学・異文化",
-  "major": "人文科学"
+  "major": "人文科学",
+  "group_id": "foreign-languages"
  },
  {
   "univ": "学習院大学",
   "faculty": "文学部",
   "dept": "フランス語圏文化学科",
   "group": "外国語・外国文学・異文化",
-  "major": "人文科学"
+  "major": "人文科学",
+  "group_id": "foreign-languages"
  },
  {
   "univ": "学習院大学",
   "faculty": "文学部",
   "dept": "心理学科",
   "group": "心理学",
-  "major": "人文科学"
+  "major": "人文科学",
+  "group_id": "psychology"
  },
  {
   "univ": "学習院大学",
   "faculty": "文学部",
   "dept": "教育学科",
   "group": "教育学",
-  "major": "教育"
+  "major": "教育",
+  "group_id": "education"
  },
  {
   "univ": "学習院大学",
   "faculty": "理学部",
   "dept": "物理学科",
   "group": "物理・天文・地球",
-  "major": "理学"
+  "major": "理学",
+  "group_id": "physics-astronomy-earth"
  },
  {
   "univ": "学習院大学",
   "faculty": "理学部",
   "dept": "化学科",
   "group": "化学",
-  "major": "理学"
+  "major": "理学",
+  "group_id": "chemistry"
  },
  {
   "univ": "学習院大学",
   "faculty": "理学部",
   "dept": "数学科",
   "group": "数学・数理",
-  "major": "理学"
+  "major": "理学",
+  "group_id": "mathematics"
  },
  {
   "univ": "学習院大学",
   "faculty": "理学部",
   "dept": "生命科学科",
   "group": "生物・生命科学",
-  "major": "理学"
+  "major": "理学",
+  "group_id": "biology-life"
  },
  {
   "univ": "学習院大学",
   "faculty": "国際社会科学部",
   "dept": "国際社会科学科",
   "group": "教養・学際・グローバル",
-  "major": "その他"
+  "major": "その他",
+  "group_id": "liberal-arts-interdisciplinary"
  },
  {
   "univ": "学習院大学",
   "faculty": "国際文化交流学部",
   "dept": "日本文化学科",
   "group": "日本語・日本文学・日本文化",
-  "major": "人文科学"
+  "major": "人文科学",
+  "group_id": "japanese"
  },
  {
   "univ": "学習院大学",
   "faculty": "国際文化交流学部",
   "dept": "国際コミュニケーション学科",
   "group": "外国語・外国文学・異文化",
-  "major": "人文科学"
+  "major": "人文科学",
+  "group_id": "foreign-languages"
  },
  {
   "univ": "学習院大学",
   "faculty": "国際文化交流学部",
   "dept": "英語コミュニケーション学科",
   "group": "外国語・外国文学・異文化",
-  "major": "人文科学"
+  "major": "人文科学",
+  "group_id": "foreign-languages"
  },
  {
   "univ": "日本女子大学",
   "faculty": "文学部",
   "dept": "日本語日本文学科",
   "group": "日本語・日本文学・日本文化",
-  "major": "人文科学"
+  "major": "人文科学",
+  "group_id": "japanese"
  },
  {
   "univ": "日本女子大学",
   "faculty": "文学部",
   "dept": "英文学科",
   "group": "外国語・外国文学・異文化",
-  "major": "人文科学"
+  "major": "人文科学",
+  "group_id": "foreign-languages"
  },
  {
   "univ": "日本女子大学",
   "faculty": "文学部",
   "dept": "歴史文化学科",
   "group": "歴史・地理・文化財",
-  "major": "人文科学"
+  "major": "人文科学",
+  "group_id": "history-geography"
  },
  {
   "univ": "日本女子大学",
   "faculty": "経済学部",
   "dept": "経済学科",
   "group": "経済学",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "economics"
  },
  {
   "univ": "日本女子大学",
   "faculty": "人間社会学部",
   "dept": "現代社会学科",
   "group": "社会学・メディア",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "sociology-media"
  },
  {
   "univ": "日本女子大学",
   "faculty": "人間社会学部",
   "dept": "社会福祉学科",
   "group": "福祉・コミュニティ",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "welfare-community"
  },
  {
   "univ": "日本女子大学",
   "faculty": "人間社会学部",
   "dept": "教育学科",
   "group": "教育学",
-  "major": "教育"
+  "major": "教育",
+  "group_id": "education"
  },
  {
   "univ": "日本女子大学",
   "faculty": "人間社会学部",
   "dept": "心理学科",
   "group": "心理学",
-  "major": "人文科学"
+  "major": "人文科学",
+  "group_id": "psychology"
  },
  {
   "univ": "日本女子大学",
   "faculty": "人間社会学部",
   "dept": "文化学科",
   "group": "文化・国際文化研究",
-  "major": "人文科学"
+  "major": "人文科学",
+  "group_id": "cultural-studies"
  },
  {
   "univ": "日本女子大学",
   "faculty": "国際文化学部",
   "dept": "国際文化学科",
   "group": "文化・国際文化研究",
-  "major": "人文科学"
+  "major": "人文科学",
+  "group_id": "cultural-studies"
  },
  {
   "univ": "日本女子大学",
   "faculty": "理学部",
   "dept": "数物情報科学科",
   "group": "情報・コンピュータ",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "information-computer"
  },
  {
   "univ": "日本女子大学",
   "faculty": "理学部",
   "dept": "化学生命科学科",
   "group": "化学",
-  "major": "理学"
+  "major": "理学",
+  "group_id": "chemistry"
  },
  {
   "univ": "日本女子大学",
   "faculty": "建築デザイン学部",
   "dept": "建築デザイン学科",
   "group": "建築・都市・土木",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "architecture-civil"
  },
  {
   "univ": "日本女子大学",
   "faculty": "家政学部",
   "dept": "児童学科",
   "group": "教育学",
-  "major": "教育"
+  "major": "教育",
+  "group_id": "education"
  },
  {
   "univ": "日本女子大学",
   "faculty": "家政学部",
   "dept": "食物学科",
   "group": "獣医・農学・食",
-  "major": "農学"
+  "major": "農学",
+  "group_id": "agriculture-food"
  },
  {
   "univ": "日本女子大学",
   "faculty": "家政学部",
   "dept": "住居学科",
   "group": "建築・都市・土木",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "architecture-civil"
  },
  {
   "univ": "日本女子大学",
   "faculty": "家政学部",
   "dept": "被服学科",
   "group": "家政・生活・デザイン",
-  "major": "家政"
+  "major": "家政",
+  "group_id": "home-economics"
  },
  {
   "univ": "日本女子大学",
   "faculty": "家政学部",
   "dept": "家政経済学科",
   "group": "経済学",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "economics"
  },
  {
   "univ": "日本女子大学",
   "faculty": "食科学部",
   "dept": "食科学科",
   "group": "獣医・農学・食",
-  "major": "農学"
+  "major": "農学",
+  "group_id": "agriculture-food"
  },
  {
   "univ": "日本女子大学",
   "faculty": "食科学部",
   "dept": "栄養学科",
   "group": "獣医・農学・食",
-  "major": "農学"
+  "major": "農学",
+  "group_id": "agriculture-food"
  },
  {
   "univ": "日本女子大学",
   "faculty": "ファッションデザイン学部（仮称）",
   "dept": "ファッションデザイン学科（仮称）",
   "group": "家政・生活・デザイン",
-  "major": "家政"
+  "major": "家政",
+  "group_id": "home-economics"
  },
  {
   "univ": "日本女子大学",
   "faculty": "人間科学部（仮称）",
   "dept": "心理学科（仮称）",
   "group": "心理学",
-  "major": "人文科学"
+  "major": "人文科学",
+  "group_id": "psychology"
  },
  {
   "univ": "日本女子大学",
   "faculty": "人間科学部（仮称）",
   "dept": "人間発達学科（仮称）",
   "group": "教育学",
-  "major": "教育"
+  "major": "教育",
+  "group_id": "education"
  },
  {
   "univ": "東京大学",
   "faculty": "法学部",
   "dept": "第一類（法学総合コース）",
   "group": "法学",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "law"
  },
  {
   "univ": "東京大学",
   "faculty": "法学部",
   "dept": "第二類（法律プロフェッション・コース）",
   "group": "法学",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "law"
  },
  {
   "univ": "東京大学",
   "faculty": "法学部",
   "dept": "第三類（政治コース）",
   "group": "政治学・国際関係",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "politics-ir"
  },
  {
   "univ": "東京大学",
   "faculty": "医学部",
   "dept": "医学科",
   "group": "医学",
-  "major": "保健"
+  "major": "保健",
+  "group_id": "medicine"
  },
  {
   "univ": "東京大学",
   "faculty": "医学部",
   "dept": "健康総合科学科",
   "group": "看護・保健",
-  "major": "保健"
+  "major": "保健",
+  "group_id": "nursing-health"
  },
  {
   "univ": "東京大学",
   "faculty": "工学部",
   "dept": "社会基盤学科",
   "group": "建築・都市・土木",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "architecture-civil"
  },
  {
   "univ": "東京大学",
   "faculty": "工学部",
   "dept": "建築学科",
   "group": "建築・都市・土木",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "architecture-civil"
  },
  {
   "univ": "東京大学",
   "faculty": "工学部",
   "dept": "都市工学科",
   "group": "建築・都市・土木",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "architecture-civil"
  },
  {
   "univ": "東京大学",
   "faculty": "工学部",
   "dept": "機械工学科",
   "group": "機械・航空宇宙",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "mechanical-aerospace"
  },
  {
   "univ": "東京大学",
   "faculty": "工学部",
   "dept": "機械情報工学科",
   "group": "情報・コンピュータ",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "information-computer"
  },
  {
   "univ": "東京大学",
   "faculty": "工学部",
   "dept": "航空宇宙工学科",
   "group": "機械・航空宇宙",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "mechanical-aerospace"
  },
  {
   "univ": "東京大学",
   "faculty": "工学部",
   "dept": "精密工学科",
   "group": "機械・航空宇宙",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "mechanical-aerospace"
  },
  {
   "univ": "東京大学",
   "faculty": "工学部",
   "dept": "電子情報工学科",
   "group": "情報・コンピュータ",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "information-computer"
  },
  {
   "univ": "東京大学",
   "faculty": "工学部",
   "dept": "電気電子工学科",
   "group": "電気電子",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "electrical-electronic"
  },
  {
   "univ": "東京大学",
   "faculty": "工学部",
   "dept": "物理工学科",
   "group": "物理・天文・地球",
-  "major": "理学"
+  "major": "理学",
+  "group_id": "physics-astronomy-earth"
  },
  {
   "univ": "東京大学",
   "faculty": "工学部",
   "dept": "計数工学科",
   "group": "情報・コンピュータ",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "information-computer"
  },
  {
   "univ": "東京大学",
   "faculty": "工学部",
   "dept": "マテリアル工学科",
   "group": "応用化学・材料",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "applied-chemistry-materials"
  },
  {
   "univ": "東京大学",
   "faculty": "工学部",
   "dept": "応用化学科",
   "group": "応用化学・材料",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "applied-chemistry-materials"
  },
  {
   "univ": "東京大学",
   "faculty": "工学部",
   "dept": "化学システム工学科",
   "group": "応用化学・材料",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "applied-chemistry-materials"
  },
  {
   "univ": "東京大学",
   "faculty": "工学部",
   "dept": "化学生命工学科",
   "group": "応用化学・材料",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "applied-chemistry-materials"
  },
  {
   "univ": "東京大学",
   "faculty": "工学部",
   "dept": "システム創成学科",
   "group": "経営工学・システム",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "systems-management-eng"
  },
  {
   "univ": "東京大学",
   "faculty": "文学部",
   "dept": "人文学科",
   "group": "人文学（総合）",
-  "major": "人文科学"
+  "major": "人文科学",
+  "group_id": "humanities-general"
  },
  {
   "univ": "東京大学",
   "faculty": "理学部",
   "dept": "数学科",
   "group": "数学・数理",
-  "major": "理学"
+  "major": "理学",
+  "group_id": "mathematics"
  },
  {
   "univ": "東京大学",
   "faculty": "理学部",
   "dept": "情報科学科",
   "group": "情報・コンピュータ",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "information-computer"
  },
  {
   "univ": "東京大学",
   "faculty": "理学部",
   "dept": "物理学科",
   "group": "物理・天文・地球",
-  "major": "理学"
+  "major": "理学",
+  "group_id": "physics-astronomy-earth"
  },
  {
   "univ": "東京大学",
   "faculty": "理学部",
   "dept": "天文学科",
   "group": "物理・天文・地球",
-  "major": "理学"
+  "major": "理学",
+  "group_id": "physics-astronomy-earth"
  },
  {
   "univ": "東京大学",
   "faculty": "理学部",
   "dept": "地球惑星物理学科",
   "group": "物理・天文・地球",
-  "major": "理学"
+  "major": "理学",
+  "group_id": "physics-astronomy-earth"
  },
  {
   "univ": "東京大学",
   "faculty": "理学部",
   "dept": "地球惑星環境学科",
   "group": "物理・天文・地球",
-  "major": "理学"
+  "major": "理学",
+  "group_id": "physics-astronomy-earth"
  },
  {
   "univ": "東京大学",
   "faculty": "理学部",
   "dept": "化学科",
   "group": "化学",
-  "major": "理学"
+  "major": "理学",
+  "group_id": "chemistry"
  },
  {
   "univ": "東京大学",
   "faculty": "理学部",
   "dept": "生物化学科",
   "group": "生物・生命科学",
-  "major": "理学"
+  "major": "理学",
+  "group_id": "biology-life"
  },
  {
   "univ": "東京大学",
   "faculty": "理学部",
   "dept": "生物学科",
   "group": "生物・生命科学",
-  "major": "理学"
+  "major": "理学",
+  "group_id": "biology-life"
  },
  {
   "univ": "東京大学",
   "faculty": "理学部",
   "dept": "生物情報科学科",
   "group": "生物・生命科学",
-  "major": "理学"
+  "major": "理学",
+  "group_id": "biology-life"
  },
  {
   "univ": "東京大学",
   "faculty": "農学部",
   "dept": "応用生命科学課程",
   "group": "獣医・農学・食",
-  "major": "農学"
+  "major": "農学",
+  "group_id": "agriculture-food"
  },
  {
   "univ": "東京大学",
   "faculty": "農学部",
   "dept": "環境資源科学課程",
   "group": "獣医・農学・食",
-  "major": "農学"
+  "major": "農学",
+  "group_id": "agriculture-food"
  },
  {
   "univ": "東京大学",
   "faculty": "農学部",
   "dept": "獣医学課程",
   "group": "獣医・農学・食",
-  "major": "農学"
+  "major": "農学",
+  "group_id": "agriculture-food"
  },
  {
   "univ": "東京大学",
   "faculty": "経済学部",
   "dept": "経済学科",
   "group": "経済学",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "economics"
  },
  {
   "univ": "東京大学",
   "faculty": "経済学部",
   "dept": "経営学科",
   "group": "経営・商学・会計",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "business"
  },
  {
   "univ": "東京大学",
   "faculty": "経済学部",
   "dept": "金融学科",
   "group": "経済学",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "economics"
  },
  {
   "univ": "東京大学",
   "faculty": "教養学部",
   "dept": "教養学科",
   "group": "教養・学際・グローバル",
-  "major": "その他"
+  "major": "その他",
+  "group_id": "liberal-arts-interdisciplinary"
  },
  {
   "univ": "東京大学",
   "faculty": "教養学部",
   "dept": "学際科学科",
   "group": "教養・学際・グローバル",
-  "major": "その他"
+  "major": "その他",
+  "group_id": "liberal-arts-interdisciplinary"
  },
  {
   "univ": "東京大学",
   "faculty": "教養学部",
   "dept": "統合自然科学科",
   "group": "教養・学際・グローバル",
-  "major": "その他"
+  "major": "その他",
+  "group_id": "liberal-arts-interdisciplinary"
  },
  {
   "univ": "東京大学",
   "faculty": "教育学部",
   "dept": "総合教育科学科",
   "group": "教育学",
-  "major": "教育"
+  "major": "教育",
+  "group_id": "education"
  },
  {
   "univ": "東京大学",
   "faculty": "薬学部",
   "dept": "薬科学科",
   "group": "薬学",
-  "major": "保健"
+  "major": "保健",
+  "group_id": "pharmacy"
  },
  {
   "univ": "東京大学",
   "faculty": "薬学部",
   "dept": "薬学科",
   "group": "薬学",
-  "major": "保健"
+  "major": "保健",
+  "group_id": "pharmacy"
  },
  {
   "univ": "一橋大学",
   "faculty": "商学部",
   "dept": "商学部（学科区分なし／未確認）",
   "group": "経営・商学・会計",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "business"
  },
  {
   "univ": "一橋大学",
   "faculty": "経済学部",
   "dept": "経済学部（学科区分なし／未確認）",
   "group": "経済学",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "economics"
  },
  {
   "univ": "一橋大学",
   "faculty": "法学部",
   "dept": "法学部（学科区分なし／未確認）",
   "group": "法学",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "law"
  },
  {
   "univ": "一橋大学",
   "faculty": "社会学部",
   "dept": "社会学部（学科区分なし／未確認）",
   "group": "社会学・メディア",
-  "major": "社会科学"
+  "major": "社会科学",
+  "group_id": "sociology-media"
  },
  {
   "univ": "一橋大学",
   "faculty": "ソーシャル・データサイエンス学部",
   "dept": "ソーシャル・データサイエンス学部（学科区分なし／未確認）",
   "group": "データサイエンス・統計",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "data-science"
  },
  {
   "univ": "東京科学大学",
   "faculty": "理学院",
   "dept": "数学系",
   "group": "数学・数理",
-  "major": "理学"
+  "major": "理学",
+  "group_id": "mathematics"
  },
  {
   "univ": "東京科学大学",
   "faculty": "理学院",
   "dept": "物理学系",
   "group": "物理・天文・地球",
-  "major": "理学"
+  "major": "理学",
+  "group_id": "physics-astronomy-earth"
  },
  {
   "univ": "東京科学大学",
   "faculty": "理学院",
   "dept": "化学系",
   "group": "化学",
-  "major": "理学"
+  "major": "理学",
+  "group_id": "chemistry"
  },
  {
   "univ": "東京科学大学",
   "faculty": "理学院",
   "dept": "地球惑星科学系",
   "group": "物理・天文・地球",
-  "major": "理学"
+  "major": "理学",
+  "group_id": "physics-astronomy-earth"
  },
  {
   "univ": "東京科学大学",
   "faculty": "工学院",
   "dept": "機械系",
   "group": "機械・航空宇宙",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "mechanical-aerospace"
  },
  {
   "univ": "東京科学大学",
   "faculty": "工学院",
   "dept": "システム制御系",
   "group": "経営工学・システム",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "systems-management-eng"
  },
  {
   "univ": "東京科学大学",
   "faculty": "工学院",
   "dept": "電気電子系",
   "group": "電気電子",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "electrical-electronic"
  },
  {
   "univ": "東京科学大学",
   "faculty": "工学院",
   "dept": "情報通信系",
   "group": "情報・コンピュータ",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "information-computer"
  },
  {
   "univ": "東京科学大学",
   "faculty": "工学院",
   "dept": "経営工学系",
   "group": "経営工学・システム",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "systems-management-eng"
  },
  {
   "univ": "東京科学大学",
   "faculty": "物質理工学院",
   "dept": "材料系",
   "group": "応用化学・材料",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "applied-chemistry-materials"
  },
  {
   "univ": "東京科学大学",
   "faculty": "物質理工学院",
   "dept": "応用化学系",
   "group": "応用化学・材料",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "applied-chemistry-materials"
  },
  {
   "univ": "東京科学大学",
   "faculty": "情報理工学院",
   "dept": "数理・計算科学系",
   "group": "情報・コンピュータ",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "information-computer"
  },
  {
   "univ": "東京科学大学",
   "faculty": "情報理工学院",
   "dept": "情報工学系",
   "group": "情報・コンピュータ",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "information-computer"
  },
  {
   "univ": "東京科学大学",
   "faculty": "生命理工学院",
   "dept": "生命理工学系",
   "group": "生物・生命科学",
-  "major": "理学"
+  "major": "理学",
+  "group_id": "biology-life"
  },
  {
   "univ": "東京科学大学",
   "faculty": "環境・社会理工学院",
   "dept": "建築学系",
   "group": "建築・都市・土木",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "architecture-civil"
  },
  {
   "univ": "東京科学大学",
   "faculty": "環境・社会理工学院",
   "dept": "土木・環境工学系",
   "group": "建築・都市・土木",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "architecture-civil"
  },
  {
   "univ": "東京科学大学",
   "faculty": "環境・社会理工学院",
   "dept": "融合理工学系",
   "group": "経営工学・システム",
-  "major": "工学"
+  "major": "工学",
+  "group_id": "systems-management-eng"
  },
  {
   "univ": "東京科学大学",
   "faculty": "医学部",
   "dept": "医学科",
   "group": "医学",
-  "major": "保健"
+  "major": "保健",
+  "group_id": "medicine"
  },
  {
   "univ": "東京科学大学",
   "faculty": "医学部",
   "dept": "保健衛生学科",
   "group": "看護・保健",
-  "major": "保健"
+  "major": "保健",
+  "group_id": "nursing-health"
  },
  {
   "univ": "東京科学大学",
   "faculty": "歯学部",
   "dept": "歯学科",
   "group": "歯学・口腔保健",
-  "major": "保健"
+  "major": "保健",
+  "group_id": "dentistry"
  },
  {
   "univ": "東京科学大学",
   "faculty": "歯学部",
   "dept": "口腔保健学科",
   "group": "歯学・口腔保健",
-  "major": "保健"
+  "major": "保健",
+  "group_id": "dentistry"
  }
 ]
