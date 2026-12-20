@@ -15,6 +15,8 @@ import unicodedata
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 K = json.load(open(os.path.join(ROOT, "data/admissions/keinet.json"), encoding="utf-8"))
+_EMP = os.path.join(ROOT, "data/employment/by-faculty.json")
+EMP = json.load(open(_EMP, encoding="utf-8"))["universities"] if os.path.exists(_EMP) else {}
 CAT = json.load(open(os.path.join(ROOT, "data/export/catalog.json"), encoding="utf-8"))["departments"]
 
 # 東大は一般選抜を科類で募集する。学部ごとの主な進学元の科類（進学選択の指定科類）を使う。
@@ -126,7 +128,9 @@ def main():
             sf = find_fac(ku["students"], OLD_FACULTY[(u, nfac(fac))] + "学部")
             lv = "旧学部"
         if sf:
-            s = ku["students"][sf]
+            s = dict(ku["students"][sf])
+            if u == "jwu" and s["male"] is None:  # 女子大学（学部は女子のみ）
+                s["male"], s["female"] = 0, s["total"]
             rec["students"] = {**s, "level": lv, "label": sf + ("（改組前）" if lv == "旧学部" else ""),
                                "year": ku["students_year"], "source_url": ku["students_url"]}
             stats["students"] += 1
@@ -180,6 +184,20 @@ def main():
                             "rec_url": ku.get("rec_url"), "ao_url": ku.get("ao_url")}
         if sel.get("ao") or sel.get("rec"):
             stats["selection"] += 1
+        # --- 就職先の業種分布（学部単位。scripts/employment_build.py） ---
+        eu = EMP.get(u, {})
+        ef = find_fac(eu, fac)
+        lv = "faculty"
+        if not ef and (u, nfac(fac)) in OLD_FACULTY:
+            ef = find_fac(eu, OLD_FACULTY[(u, nfac(fac))] + "学部")
+            lv = "旧学部"
+        if ef:
+            e = eu[ef]
+            rec["employment"] = {"categories": e["categories"], "total": e["total"], "unit": e["unit"],
+                                 "top5_only": e["top5_only"], "year": e["year"], "note": e["note"],
+                                 "label": ef + ("（改組前）" if lv == "旧学部" else ""), "level": lv,
+                                 "source_url": e["url"]}
+            stats["employment"] = stats.get("employment", 0) + 1
         out[f"{u}|{fac}|{dep}"] = rec
     meta = {"source": K["_meta"]["source"], "retrieved": K["_meta"]["retrieved"], "notes": K["_meta"]["notes"],
             "stats": stats, "departments": len(out)}

@@ -88,6 +88,9 @@ main{display:grid;grid-template-columns:minmax(118px,38%) 1fr;min-height:0}
 .steps{display:grid;grid-template-columns:repeat(7,1fr);gap:2px}
 .steps i{height:7px;border-radius:1px;background:var(--ink)}
 .steps i.on{background:var(--tan)} .steps i.rg{background:#8a6a52}
+.bar.emp{height:9px;margin:3px 0 4px}
+.eks{display:flex;flex-wrap:wrap;gap:2px 10px;font-size:11px}
+.ek i{display:inline-block;width:8px;height:8px;border-radius:2px;margin-right:3px;vertical-align:-1px}
 .mt .lv{color:var(--mute);font-size:9px;margin-left:2px}
 .dh img{width:40px;height:40px;flex:none}
 .dh .u{font-size:12px;color:var(--fg2)} .dh h2{margin:0;font-size:18px;line-height:1.3}
@@ -346,6 +349,17 @@ function meters(d){
     <div class="mt"><span>学部生数</span>${stu}</div>
     <div class="mt"><span>男:女</span>${sex}</div></div>`;
 }
+// 就職先の業種（新卒年収の代わり）。大学ごとに業種の分け方が違うので、共通の区分にまとめて上位を出す
+const EMPC = {"メーカー":"#7994d4","情報通信":"#79bee0","金融・保険":"#a7d950","商社・小売":"#d9cf91","専門サービス":"#d4996a",
+  "建設・不動産":"#63b04f","運輸・旅行":"#bd46b7","インフラ":"#4e4cc7","マスコミ":"#e06767","教育":"#5d74cf","医療・福祉":"#a13567","公務":"#d9d9cc","その他":"#515369"};
+function empRow(e){
+  if(!e) return `<tr class="pend"><th>就職先の業種</th><td>公式の学部別データ未入手</td></tr>`;
+  const c = e.categories;
+  const bar = `<div class="bar emp">${c.map(x=>`<i style="width:${x.share}%;background:${EMPC[x.category]}" title="${x.category} ${x.share}%"></i>`).join("")}</div>`;
+  const top = c.slice(0,4).map(x=>`<span class="ek"><i style="background:${EMPC[x.category]}"></i>${x.category} ${Math.round(x.share)}%</span>`).join("");
+  const note = `${e.label}・${e.year?e.year+"年度卒":"年度表記なし"}${e.total?`・就職 ${e.total.toLocaleString()}人`:""}${e.top5_only?"・上位5業種の中の比率":""}`;
+  return `<tr><th>就職先の業種</th><td>${bar}<div class="eks">${top}</div><small>${note}</small> <small><a href="${e.source_url}" target="_blank" rel="noopener">${e.source_url.includes("portraits")?"大学ポートレート":"大学公式"}</a></small></td></tr>`;
+}
 function admRows(d){
   const a = d.admissions; const tr=(k,v)=>v?`<tr><th>${k}</th><td>${v}</td></tr>`:"";
   if(!a) return `<tr class="pend"><th>未収集</th><td>入試・学生数・進路</td></tr>`;
@@ -357,7 +371,7 @@ function admRows(d){
     tr("選抜型入試", sel + `<br><small>指定校推薦は含みません</small>${src(se.ao_url||se.rec_url,"Kei-Net")}`) +
     tr("学部生数", st? `${st.total.toLocaleString()}人` + (st.male!=null?`（男 ${st.male.toLocaleString()}・女 ${st.female.toLocaleString()}）`:"（男女別は未掲載）") + ` <small>${st.label}・${st.year}年度</small>${src(st.source_url,"Kei-Net／大学ポートレート")}` : "—") +
     tr("大学院等への進学", pr? `${pr.rate}%（卒業 ${pr.graduates.toLocaleString()}人中 ${pr.further_study.toLocaleString()}人）<small> ${pr.label}・${pr.year}年度卒</small>${src(pr.source_url,"Kei-Net／大学ポートレート")}` : "—") +
-    `<tr class="pend"><th>就職先の業種</th><td>収集中</td></tr>`;
+    empRow(a.employment);
 }
 
 function renderDetail(d){
