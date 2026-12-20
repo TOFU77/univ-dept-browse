@@ -16,10 +16,36 @@ groups = groups.get("groups", groups) if isinstance(groups, dict) else groups
 gname = {g["id"]: g.get("name") for g in groups}
 research = {(d["university"], d["faculty"], d["department"]): d for d in J("data/research/department-research.json")["departments"]}
 
+# 高校生向けの言い換え（data/curriculum/concept-phrases.csv、空なら label を使う）
+phr = {}
+_pp = os.path.join(ROOT, "data/curriculum/concept-phrases.csv")
+if os.path.exists(_pp):
+    for r in csv.DictReader(open(_pp, encoding="utf-8-sig")):
+        if r.get("phrase"):
+            phr[(r["group_id"], r["concept"])] = r["phrase"]
+
+def summarize(gid, base, ft, has_tags):
+    """学科の一行概説。型に概念の言い換えを差し込むだけ（文章生成はしない）。"""
+    P = lambda xs: "、".join(phr.get((gid, x["concept"]), x["label"]) for x in xs)
+    parts = []
+    if base:
+        parts.append(f"どの大学でも学ぶ土台は{P(base)}。")
+    if ft.get("features"):
+        parts.append(f"ここならではは{P(ft['features'])}。")
+    elif has_tags:
+        parts.append("王道の構成（標準型）。")
+    if ft.get("shared_with_some"):
+        parts.append(f"一部の大学と共通して{P(ft['shared_with_some'])}。")
+    if ft.get("weak_features"):
+        parts.append(f"選んで学ぶ専門は{P(ft['weak_features'])}。")
+    return "".join(parts) or None
+
 rows = []
 for f in sorted(glob.glob(os.path.join(ROOT, "data/curriculum/*.features.json"))):
     gid = os.path.basename(f)[: -len(".features.json")]
     src = J(f"data/curriculum/{gid}.json")
+    fj = J(f"data/curriculum/{gid}.features.json")
+    base = fj.get("_analysis", {}).get("base", [])
     feats = {(d["university"], d["faculty"], d["department"]): d for d in J(f"data/curriculum/{gid}.features.json")["departments"]}
     for d in src["departments"]:
         key = (d["university"], d["faculty"], d["department"])
@@ -30,6 +56,7 @@ for f in sorted(glob.glob(os.path.join(ROOT, "data/curriculum/*.features.json"))
             "university": d["university"], "university_name": unis.get(d["university"], {}).get("name"),
             "faculty": d["faculty"], "department": d["department"], "year": d.get("year"),
             "status": "required" if d.get("tags") else ("weak_only" if d.get("weak_tags") else "no_data"),
+            "summary": summarize(gid, base, ft, bool(d.get("tags"))) if (d.get("tags") or d.get("weak_tags")) else None,
             "features": [x["label"] for x in ft.get("features", [])],
             "weak_features": [x["label"] for x in ft.get("weak_features", [])],
             "standard_type": ft.get("standard_type", False) if d.get("tags") else None,

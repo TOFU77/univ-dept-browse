@@ -123,3 +123,4 @@
 
 ### 2026-12-20 一覧の書き出し
 - ユーザー依頼で、全386学科の特色・研究の厚み・出典を data/export/catalog.json と catalog.csv に書き出した（scripts/export_catalog.py）。データを直したら再実行する。
+- 一行概説（summary列）の枠を追加（12/20 ユーザー依頼、言い換えは後回し）。`data/curriculum/concept-phrases.csv` の phrase 列（622概念、いまは空）に高校生向けの言い換えを書けば、`python3 scripts/export_catalog.py` で summary に反映される。概念が増えたら `scripts/concept_phrases_init.py` で行を足す（既存の phrase は残る）。

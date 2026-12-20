@@ -53,6 +53,7 @@ scripts/                  データ取得・集計のscript（curriculum_*.py, k
 .claude/skills/curriculum-concepts/ カリキュラム調査の手順（スキル）
 data/research/            科研費の分野別上位機関、新設・改組の履歴
 data/export/              全学科の一覧（catalog.json / catalog.csv、scripts/export_catalog.py で生成）
+data/curriculum/concept-phrases.csv 概念の高校生向け言い換え（空欄は概念名のまま、summary 列に使う）
 assets/icons/             グループのアイコン
 assets/palette/           アイコンのカラーパレット（rampy16、UIの配色に使う）
 docs/architecture.md      置き場とアクセス設計（集めるのは大学ごと、見るのはグループごと）
