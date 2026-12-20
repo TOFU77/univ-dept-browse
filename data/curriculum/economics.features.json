@@ -1,0 +1,850 @@
+{
+ "_meta": {
+  "group_id": "economics",
+  "description": "経済学グループの学科ごとの『全員が通る科目』（必修・選択必修の中心・入口の仕組み）と、それを概念にそろえたタグ。tags は required（必修、または選択必修でも実質全員が通るもの）に基づく。参考（希望者のみのプログラム等）は reference に分ける。",
+  "method": "docs/curriculum-concepts.md",
+  "retrieved": "2026-12-20"
+ },
+ "concepts": {
+  "micro": "ミクロ経済学",
+  "macro": "マクロ経済学",
+  "stats": "統計学",
+  "econ-history": "経済史を全員が学ぶ",
+  "math": "経済数学を全員が学ぶ",
+  "econometrics": "計量経済学を基礎段階で学ぶ",
+  "game-theory": "ゲーム理論・制度設計",
+  "political-economy": "社会経済学・マルクス経済学の視点",
+  "politics": "政治学・公共哲学を併せて学ぶ",
+  "english-entry": "経済学の入口を英語で学ぶ",
+  "ict": "情報処理・データ・プログラミング",
+  "accounting-finance": "会計・ファイナンス・経営",
+  "public-regional": "公共経済・地域経済",
+  "international": "国際経済・開発",
+  "seminar-thesis": "ゼミと卒業論文が必修",
+  "two-entrances": "数学先習か歴史・実態先習かを選ぶ入口",
+  "policy-analysis": "政策分析",
+  "environment": "環境経済・環境科学",
+  "actuarial": "保険数理・デリバティブ・リスク管理",
+  "comprehensive-lecture": "学科総合講座（多分野の入門を全員で）",
+  "writing": "学術的文章の作成",
+  "track-choice": "コース・主専攻分野を選ぶ仕組み"
+ },
+ "departments": [
+  {
+   "university": "utokyo",
+   "faculty": "経済学部",
+   "department": "経済学科",
+   "year": 2025,
+   "required": [
+    "専門科目1（選択必修20単位）: ミクロ経済学Ⅰ・Ⅱ、マクロ経済学Ⅰ・Ⅱ、統計Ⅰ・Ⅱ、経営、経済史Ⅰ・Ⅱ、ファイナンス、ゲーム理論、会計",
+    "専門科目2（選択必修18単位）: 経済学史Ⅰ、現代資本主義論Ⅰ、近代日本経済史Ⅰ、現代日本経済史Ⅰ、現代西洋経済史Ⅰ、アジア経済史、計量経済学Ⅰ、経済学のための数学、数理統計Ⅰ、メカニズム・デザインほか"
+   ],
+   "tags": [
+    "micro",
+    "macro",
+    "stats",
+    "game-theory",
+    "accounting-finance",
+    "econ-history"
+   ],
+   "source_url": "https://www.student.e.u-tokyo.ac.jp/gakubu/gakububinran2025.pdf",
+   "features": [
+    {
+     "concept": "accounting-finance",
+     "label": "会計・ファイナンス・経営",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "game-theory",
+     "label": "ゲーム理論・制度設計",
+     "departments_with_it": 4
+    }
+   ],
+   "shared_with_some": [
+    {
+     "concept": "econ-history",
+     "label": "経済史を全員が学ぶ",
+     "departments_with_it": 7
+    },
+    {
+     "concept": "stats",
+     "label": "統計学",
+     "departments_with_it": 10
+    }
+   ]
+  },
+  {
+   "university": "utokyo",
+   "faculty": "経済学部",
+   "department": "金融学科",
+   "year": 2025,
+   "required": [
+    "専門科目1（選択必修20単位）: 経済学科と共通",
+    "専門科目4（選択必修18単位）: 保険数理Ⅰ、プログラミング、デリバティブ、金融機関のリスク管理、計量経済学Ⅰ、経済学のための数学、数理統計Ⅰ、経営財務Ⅰほか"
+   ],
+   "tags": [
+    "micro",
+    "macro",
+    "stats",
+    "game-theory",
+    "accounting-finance",
+    "actuarial",
+    "ict"
+   ],
+   "source_url": "https://www.student.e.u-tokyo.ac.jp/gakubu/gakububinran2025.pdf",
+   "features": [
+    {
+     "concept": "actuarial",
+     "label": "保険数理・デリバティブ・リスク管理",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "accounting-finance",
+     "label": "会計・ファイナンス・経営",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "game-theory",
+     "label": "ゲーム理論・制度設計",
+     "departments_with_it": 4
+    }
+   ],
+   "shared_with_some": [
+    {
+     "concept": "ict",
+     "label": "情報処理・データ・プログラミング",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "stats",
+     "label": "統計学",
+     "departments_with_it": 10
+    }
+   ]
+  },
+  {
+   "university": "hitotsubashi",
+   "faculty": "経済学部",
+   "department": "経済学部（学科区分なし）",
+   "required": [
+    "学部導入科目（必修）: 経済学入門、統計学入門、経済史入門",
+    "学部基礎科目（2年）: 基礎ミクロ経済学、基礎マクロ経済学、基礎計量経済学",
+    "ゼミナール（必修）と学士論文",
+    "数学科目（必修）"
+   ],
+   "tags": [
+    "micro",
+    "macro",
+    "stats",
+    "econ-history",
+    "econometrics",
+    "seminar-thesis",
+    "math"
+   ],
+   "source_url": "https://www.econ.hit-u.ac.jp/jpn/download/introduction/policy/ba_curriculum.pdf",
+   "features": [
+    {
+     "concept": "econometrics",
+     "label": "計量経済学を基礎段階で学ぶ",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "seminar-thesis",
+     "label": "ゼミと卒業論文が必修",
+     "departments_with_it": 1
+    }
+   ],
+   "shared_with_some": [
+    {
+     "concept": "math",
+     "label": "経済数学を全員が学ぶ",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "econ-history",
+     "label": "経済史を全員が学ぶ",
+     "departments_with_it": 7
+    },
+    {
+     "concept": "stats",
+     "label": "統計学",
+     "departments_with_it": 10
+    }
+   ]
+  },
+  {
+   "university": "keio",
+   "faculty": "経済学部",
+   "department": "経済学科",
+   "required": [
+    "履修タイプA（入試A方式）: 微分積分・線形代数が1年必修",
+    "履修タイプB（入試B方式・PEARL）: 日本経済概論・歴史的経済分析の視点が1年必修",
+    "マクロ経済学・統計学は両タイプ共通、3年で合流"
+   ],
+   "tags": [
+    "macro",
+    "stats",
+    "two-entrances",
+    "math",
+    "econ-history"
+   ],
+   "reference": [
+    "PEARL（英語学位）",
+    "DEEP（データ駆動型分析）",
+    "FACTS（フィールドワーク）"
+   ],
+   "source_url": "https://www.keio.ac.jp/ja/econ/department/economics/curriculum-hiyoshi/",
+   "features": [
+    {
+     "concept": "two-entrances",
+     "label": "数学先習か歴史・実態先習かを選ぶ入口",
+     "departments_with_it": 1
+    }
+   ],
+   "shared_with_some": [
+    {
+     "concept": "math",
+     "label": "経済数学を全員が学ぶ",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "econ-history",
+     "label": "経済史を全員が学ぶ",
+     "departments_with_it": 7
+    },
+    {
+     "concept": "stats",
+     "label": "統計学",
+     "departments_with_it": 10
+    }
+   ]
+  },
+  {
+   "university": "sophia",
+   "faculty": "経済学部",
+   "department": "経済学科",
+   "year": 2026,
+   "required": [
+    "A群（必修）: INTRODUCTION TO ECONOMICS、ミクロ経済学A、マクロ経済学A・B",
+    "B群（選択必修30単位）: 経済数学解析Ⅰ・Ⅱ、統計学Ⅰ・Ⅱ、計量経済学Ⅰ・Ⅱ、応用ゲーム理論、ビジネス・エコノミクス入門・Ⅰ・Ⅱほか"
+   ],
+   "tags": [
+    "micro",
+    "macro",
+    "english-entry",
+    "math",
+    "game-theory",
+    "accounting-finance"
+   ],
+   "reference": [
+    "経済学英語特修プログラム",
+    "SPSF（英語学位）"
+   ],
+   "source_url": "https://piloti.sophia.ac.jp/assets/uploads/2026/03/b64b684a4ff8b1697f889eb826cae6d2.pdf",
+   "features": [
+    {
+     "concept": "english-entry",
+     "label": "経済学の入口を英語で学ぶ",
+     "departments_with_it": 2
+    },
+    {
+     "concept": "accounting-finance",
+     "label": "会計・ファイナンス・経営",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "game-theory",
+     "label": "ゲーム理論・制度設計",
+     "departments_with_it": 4
+    }
+   ],
+   "shared_with_some": [
+    {
+     "concept": "math",
+     "label": "経済数学を全員が学ぶ",
+     "departments_with_it": 6
+    }
+   ]
+  },
+  {
+   "university": "rikkyo",
+   "faculty": "経済学部",
+   "department": "経済学科",
+   "required": [
+    "必修: 社会経済学入門、ミクロ・マクロ経済学入門",
+    "基本選択: 社会経済学1・2、初級ミクロ経済学1・2、初級マクロ経済学1・2"
+   ],
+   "tags": [
+    "micro",
+    "macro",
+    "political-economy"
+   ],
+   "source_url": "https://www.rikkyo.ac.jp/about/disclosure/educational_policy/qo9edr000000ebml-att/economics_department_01.pdf",
+   "features": [
+    {
+     "concept": "political-economy",
+     "label": "社会経済学・マルクス経済学の視点",
+     "departments_with_it": 4
+    }
+   ],
+   "shared_with_some": []
+  },
+  {
+   "university": "rikkyo",
+   "faculty": "経済学部",
+   "department": "経済政策学科",
+   "required": [
+    "必修: 社会経済学入門、ミクロ・マクロ経済学入門、政策分析概論"
+   ],
+   "tags": [
+    "micro",
+    "macro",
+    "political-economy",
+    "policy-analysis"
+   ],
+   "source_url": "https://www.rikkyo.ac.jp/about/disclosure/educational_policy/qo9edr000000ebml-att/economics_department_02.pdf",
+   "features": [
+    {
+     "concept": "policy-analysis",
+     "label": "政策分析",
+     "departments_with_it": 2
+    },
+    {
+     "concept": "political-economy",
+     "label": "社会経済学・マルクス経済学の視点",
+     "departments_with_it": 4
+    }
+   ],
+   "shared_with_some": []
+  },
+  {
+   "university": "chuo",
+   "faculty": "経済学部",
+   "department": "経済学科",
+   "year": 2026,
+   "required": [
+    "必修: 基礎マクロ経済学、基礎ミクロ経済学",
+    "選択必修（1年）: 日本経済史、西洋経済史、統計学",
+    "選択必修（2年以降）: マルクス経済学、経済政策論、経済学史、社会政策ほか"
+   ],
+   "tags": [
+    "micro",
+    "macro",
+    "stats",
+    "econ-history",
+    "political-economy"
+   ],
+   "source_url": "https://www.chuo-u.ac.jp/uploads/2026/03/academics_faculties_economics_guide_curriculum_01.pdf",
+   "features": [
+    {
+     "concept": "political-economy",
+     "label": "社会経済学・マルクス経済学の視点",
+     "departments_with_it": 4
+    }
+   ],
+   "shared_with_some": [
+    {
+     "concept": "econ-history",
+     "label": "経済史を全員が学ぶ",
+     "departments_with_it": 7
+    },
+    {
+     "concept": "stats",
+     "label": "統計学",
+     "departments_with_it": 10
+    }
+   ]
+  },
+  {
+   "university": "chuo",
+   "faculty": "経済学部",
+   "department": "経済情報システム学科",
+   "year": 2026,
+   "required": [
+    "必修: 基礎マクロ経済学、基礎ミクロ経済学",
+    "選択必修（学科基本）: ICTスキル、入門ICT演習、情報数学、情報科学、簿記論、財務会計論、管理会計論、経営戦略論、生産システム、データ分析演習ほか"
+   ],
+   "tags": [
+    "micro",
+    "macro",
+    "ict",
+    "accounting-finance"
+   ],
+   "source_url": "https://www.chuo-u.ac.jp/uploads/2026/03/academics_faculties_economics_guide_curriculum_02.pdf",
+   "features": [
+    {
+     "concept": "accounting-finance",
+     "label": "会計・ファイナンス・経営",
+     "departments_with_it": 4
+    }
+   ],
+   "shared_with_some": [
+    {
+     "concept": "ict",
+     "label": "情報処理・データ・プログラミング",
+     "departments_with_it": 5
+    }
+   ]
+  },
+  {
+   "university": "chuo",
+   "faculty": "経済学部",
+   "department": "国際経済学科",
+   "year": 2026,
+   "required": [
+    "必修: 基礎マクロ経済学、基礎ミクロ経済学、国際経済学",
+    "選択必修: 国際金融論、世界経済論、国際開発論、Economics Seminar Ⅰ・Ⅱほか"
+   ],
+   "tags": [
+    "micro",
+    "macro",
+    "international"
+   ],
+   "source_url": "https://www.chuo-u.ac.jp/uploads/2026/03/academics_faculties_economics_guide_curriculum_03.pdf",
+   "features": [
+    {
+     "concept": "international",
+     "label": "国際経済・開発",
+     "departments_with_it": 3
+    }
+   ],
+   "shared_with_some": []
+  },
+  {
+   "university": "chuo",
+   "faculty": "経済学部",
+   "department": "公共・環境経済学科",
+   "year": 2026,
+   "required": [
+    "必修: 基礎マクロ経済学、基礎ミクロ経済学",
+    "選択必修: 公共経済学、環境経済学、公共政策、行政学、費用便益分析、環境科学Ⅰ・Ⅱ、環境政策Ⅰ・Ⅱほか"
+   ],
+   "tags": [
+    "micro",
+    "macro",
+    "public-regional",
+    "environment",
+    "policy-analysis"
+   ],
+   "source_url": "https://www.chuo-u.ac.jp/uploads/2026/03/academics_faculties_economics_guide_curriculum_04.pdf",
+   "features": [
+    {
+     "concept": "environment",
+     "label": "環境経済・環境科学",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "policy-analysis",
+     "label": "政策分析",
+     "departments_with_it": 2
+    },
+    {
+     "concept": "public-regional",
+     "label": "公共経済・地域経済",
+     "departments_with_it": 2
+    }
+   ],
+   "shared_with_some": []
+  },
+  {
+   "university": "waseda",
+   "faculty": "政治経済学部",
+   "department": "経済学科",
+   "year": 2026,
+   "required": [
+    "必修: 公共哲学（政治）、政治分析入門、ミクロ経済学入門・Ⅰ、マクロ経済学入門・Ⅰ",
+    "分析手法: 統計リテラシーα・β、統計学Ⅱ、ゲーム理論入門、経済数学入門",
+    "基礎演習、学術的文章の作成"
+   ],
+   "tags": [
+    "micro",
+    "macro",
+    "stats",
+    "politics",
+    "game-theory",
+    "math",
+    "writing"
+   ],
+   "reference": [
+    "英語学位プログラム",
+    "政治経済学術院オナーズプログラム"
+   ],
+   "source_url": "https://www.waseda.jp/fpse/pse/assets/uploads/2026/03/8e4bbb1081f67d241b21608a7f320dfc.pdf",
+   "features": [
+    {
+     "concept": "writing",
+     "label": "学術的文章の作成",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "politics",
+     "label": "政治学・公共哲学を併せて学ぶ",
+     "departments_with_it": 2
+    },
+    {
+     "concept": "game-theory",
+     "label": "ゲーム理論・制度設計",
+     "departments_with_it": 4
+    }
+   ],
+   "shared_with_some": [
+    {
+     "concept": "math",
+     "label": "経済数学を全員が学ぶ",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "stats",
+     "label": "統計学",
+     "departments_with_it": 10
+    }
+   ]
+  },
+  {
+   "university": "meiji",
+   "faculty": "政治経済学部",
+   "department": "経済学科",
+   "year": 2027,
+   "required": [
+    "1年必修（基本科目）: マクロ経済学Ⅰ・Ⅱ、ミクロ経済学Ⅰ・Ⅱ、経済史、経済学総合講座",
+    "3年からゼミ指導型コース制（国際経済系、財政・金融系、総合経済政策系）"
+   ],
+   "tags": [
+    "micro",
+    "macro",
+    "econ-history",
+    "comprehensive-lecture",
+    "track-choice"
+   ],
+   "source_url": "https://www.meiji.ac.jp/koho/guidebook/undergraduate/2027_03_seikei.pdf",
+   "features": [
+    {
+     "concept": "comprehensive-lecture",
+     "label": "学科総合講座（多分野の入門を全員で）",
+     "departments_with_it": 2
+    }
+   ],
+   "shared_with_some": [
+    {
+     "concept": "track-choice",
+     "label": "コース・主専攻分野を選ぶ仕組み",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "econ-history",
+     "label": "経済史を全員が学ぶ",
+     "departments_with_it": 7
+    }
+   ]
+  },
+  {
+   "university": "aoyama",
+   "faculty": "経済学部",
+   "department": "経済学科",
+   "year": 2026,
+   "required": [
+    "必修: ミクロ経済学、マクロ経済学",
+    "選択必修（1年）: 経済学入門、経済数学入門Ⅰ・Ⅱ、経済史概論Ⅰ・Ⅱ、統計学概論Ⅰ・Ⅱ",
+    "3コース（理論・数量、応用経済、歴史・思想）"
+   ],
+   "tags": [
+    "micro",
+    "macro",
+    "stats",
+    "econ-history",
+    "math",
+    "track-choice"
+   ],
+   "source_url": "https://www.aoyama.ac.jp/wp-content/uploads/2026/03/2026授業要覧-経済学部.pdf",
+   "features": [],
+   "shared_with_some": [
+    {
+     "concept": "track-choice",
+     "label": "コース・主専攻分野を選ぶ仕組み",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "math",
+     "label": "経済数学を全員が学ぶ",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "econ-history",
+     "label": "経済史を全員が学ぶ",
+     "departments_with_it": 7
+    },
+    {
+     "concept": "stats",
+     "label": "統計学",
+     "departments_with_it": 10
+    }
+   ]
+  },
+  {
+   "university": "aoyama",
+   "faculty": "経済学部",
+   "department": "現代経済デザイン学科",
+   "year": 2026,
+   "required": [
+    "必修: 現代経済デザイン総合講義、ミクロ経済学講義・演習、公共経済学Ⅰ、地域経済学Ⅰ、マクロ経済学Ⅰ、経済情報",
+    "公共コース・地域コース（2年次の基礎演習で決定）"
+   ],
+   "tags": [
+    "micro",
+    "macro",
+    "public-regional",
+    "ict",
+    "comprehensive-lecture",
+    "track-choice"
+   ],
+   "source_url": "https://www.aoyama.ac.jp/wp-content/uploads/2026/03/2026授業要覧-経済学部.pdf",
+   "features": [
+    {
+     "concept": "comprehensive-lecture",
+     "label": "学科総合講座（多分野の入門を全員で）",
+     "departments_with_it": 2
+    },
+    {
+     "concept": "public-regional",
+     "label": "公共経済・地域経済",
+     "departments_with_it": 2
+    }
+   ],
+   "shared_with_some": [
+    {
+     "concept": "ict",
+     "label": "情報処理・データ・プログラミング",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "track-choice",
+     "label": "コース・主専攻分野を選ぶ仕組み",
+     "departments_with_it": 5
+    }
+   ]
+  },
+  {
+   "university": "aoyama",
+   "faculty": "国際政治経済学部",
+   "department": "国際経済学科",
+   "year": 2026,
+   "required": [
+    "A群（必修28単位を含む）: 経済学入門（ミクロ・マクロ）、国際経済学入門、グローバル経済史、社会科学のための統計学入門・数学入門、開発経済学入門、政治理論入門、国際関係論入門、国際コミュニケーション総論ほか",
+    "2年から国際経済政策／国際ビジネスのコース選択"
+   ],
+   "tags": [
+    "micro",
+    "macro",
+    "stats",
+    "math",
+    "international",
+    "politics",
+    "track-choice"
+   ],
+   "note": "A群のうちどれが必修かは元資料の太字で示され、取得テキストでは判別できなかった。",
+   "source_url": "https://www.aoyama.ac.jp/wp-content/uploads/2026/03/2026授業要覧-国際政治経済学部.pdf",
+   "features": [
+    {
+     "concept": "politics",
+     "label": "政治学・公共哲学を併せて学ぶ",
+     "departments_with_it": 2
+    },
+    {
+     "concept": "international",
+     "label": "国際経済・開発",
+     "departments_with_it": 3
+    }
+   ],
+   "shared_with_some": [
+    {
+     "concept": "track-choice",
+     "label": "コース・主専攻分野を選ぶ仕組み",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "math",
+     "label": "経済数学を全員が学ぶ",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "stats",
+     "label": "統計学",
+     "departments_with_it": 10
+    }
+   ]
+  },
+  {
+   "university": "hosei",
+   "faculty": "経済学部",
+   "department": "経済学科",
+   "year": 2021,
+   "required": [
+    "必修: 経済学入門A・B",
+    "選択必修（1年）: 現代経済学基礎、社会経済学基礎、統計学、経済史、コンピューター入門、ビジネス数学入門",
+    "3・4年は7分野から主専攻・副専攻を選ぶ"
+   ],
+   "tags": [
+    "micro",
+    "macro",
+    "stats",
+    "political-economy",
+    "econ-history",
+    "ict",
+    "track-choice"
+   ],
+   "note": "2021年度版の履修要綱。最新版で要確認。",
+   "source_url": "https://www.hosei.ac.jp/application/files/4716/1637/3563/2021___HP.pdf",
+   "features": [
+    {
+     "concept": "political-economy",
+     "label": "社会経済学・マルクス経済学の視点",
+     "departments_with_it": 4
+    }
+   ],
+   "shared_with_some": [
+    {
+     "concept": "ict",
+     "label": "情報処理・データ・プログラミング",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "track-choice",
+     "label": "コース・主専攻分野を選ぶ仕組み",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "econ-history",
+     "label": "経済史を全員が学ぶ",
+     "departments_with_it": 7
+    },
+    {
+     "concept": "stats",
+     "label": "統計学",
+     "departments_with_it": 10
+    }
+   ]
+  },
+  {
+   "university": "hosei",
+   "faculty": "経済学部",
+   "department": "国際経済学科",
+   "year": 2026,
+   "required": [
+    "専門教育科目の必修: 英語で学ぶ経済学入門A・B"
+   ],
+   "tags": [
+    "english-entry",
+    "international"
+   ],
+   "note": "新入生ガイダンス資料のみで、選択必修の科目名は未取得。",
+   "source_url": "https://www.hosei.ac.jp/application/files/5817/8243/3878/712026.pdf",
+   "features": [
+    {
+     "concept": "english-entry",
+     "label": "経済学の入口を英語で学ぶ",
+     "departments_with_it": 2
+    },
+    {
+     "concept": "international",
+     "label": "国際経済・開発",
+     "departments_with_it": 3
+    }
+   ],
+   "shared_with_some": []
+  },
+  {
+   "university": "gakushuin",
+   "faculty": "経済学部",
+   "department": "経済学科",
+   "year": 2018,
+   "required": [
+    "必修: 基礎ミクロ経済学、基礎マクロ経済学、統計学入門Ⅰ・Ⅱ、経済情報入門Ⅰ・Ⅱ",
+    "選択必修: 入門演習、経済数学Ⅰ・Ⅱ、英語で学ぶ経済学ほか"
+   ],
+   "tags": [
+    "micro",
+    "macro",
+    "stats",
+    "ict"
+   ],
+   "note": "2018年度入学者用の履修要覧。最新版で要確認。",
+   "source_url": "https://www.univ.gakushuin.ac.jp/life/685cbb95cf7a3a703d65b533b83bec57cdec098d.pdf",
+   "features": [],
+   "shared_with_some": [
+    {
+     "concept": "ict",
+     "label": "情報処理・データ・プログラミング",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "stats",
+     "label": "統計学",
+     "departments_with_it": 10
+    }
+   ]
+  },
+  {
+   "university": "jwu",
+   "faculty": "経済学部",
+   "department": "経済学科",
+   "year": 2027,
+   "required": [],
+   "tags": [],
+   "reference": [
+    "2つの学び: 「経営・起業」領域、「生活・公共」領域"
+   ],
+   "note": "2027年開設予定。必修科目の一覧は未公開（公式の学部ページに領域の説明のみ）。",
+   "source_url": "https://www.jwu.ac.jp/unv/academics/economics/index.html"
+  },
+  {
+   "university": "jwu",
+   "faculty": "家政学部",
+   "department": "家政経済学科",
+   "required": [],
+   "tags": [],
+   "note": "履修要覧を公式サイトで見つけられず未取得。2027年に経済学部へ移行予定。",
+   "source_url": null
+  }
+ ],
+ "_analysis": {
+  "departments_with_data": 19,
+  "base_threshold": 0.6,
+  "rare_threshold": 4,
+  "base": [
+   {
+    "concept": "macro",
+    "label": "マクロ経済学",
+    "departments_with_it": 18
+   },
+   {
+    "concept": "micro",
+    "label": "ミクロ経済学",
+    "departments_with_it": 17
+   }
+  ],
+  "concept_counts": {
+   "macro": 18,
+   "micro": 17,
+   "stats": 10,
+   "econ-history": 7,
+   "math": 6,
+   "ict": 5,
+   "track-choice": 5,
+   "accounting-finance": 4,
+   "game-theory": 4,
+   "political-economy": 4,
+   "international": 3,
+   "english-entry": 2,
+   "policy-analysis": 2,
+   "public-regional": 2,
+   "politics": 2,
+   "comprehensive-lecture": 2,
+   "actuarial": 1,
+   "econometrics": 1,
+   "seminar-thesis": 1,
+   "two-entrances": 1,
+   "environment": 1,
+   "writing": 1
+  }
+ }
+}
