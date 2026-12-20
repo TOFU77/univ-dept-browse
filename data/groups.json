@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "description": "37グループ（類似学科をマージした最小セット）。大分類は学校基本調査。adjacent は隣接グループ（未設定）。"
+    "description": "37グループ（類似学科をマージした最小セット）。大分類は学校基本調査。adjacent は隣接グループ（未設定）。 kind=subfield の3件（考古学・文芸・宗教学）は親グループ内の学科用アイコン。"
   },
   "groups": [
     {
@@ -300,22 +300,31 @@
       "department_count": 3
     },
     {
-      "id": "extra-1",
-      "name": null,
-      "icon": "assets/icons/extra-1.png",
-      "note": "用途未定（ユーザー指定の3学科用）。絵柄: （追加1）壺"
+      "id": "archaeology",
+      "name": "考古学",
+      "kind": "subfield",
+      "parent": "history-geography",
+      "major": "人文科学",
+      "icon": "assets/icons/archaeology.png",
+      "note": "37グループの中の学科レベルの分野。親グループの中で、該当する学科・専修に付けるアイコン。"
     },
     {
-      "id": "extra-2",
-      "name": null,
-      "icon": "assets/icons/extra-2.png",
-      "note": "用途未定（ユーザー指定の3学科用）。絵柄: （追加2）本と羽ペン"
+      "id": "literary-arts",
+      "name": "文芸",
+      "kind": "subfield",
+      "parent": "humanities-general",
+      "major": "人文科学",
+      "icon": "assets/icons/literary-arts.png",
+      "note": "37グループの中の学科レベルの分野。親グループの中で、該当する学科・専修に付けるアイコン。"
     },
     {
-      "id": "extra-3",
-      "name": null,
-      "icon": "assets/icons/extra-3.png",
-      "note": "用途未定（ユーザー指定の3学科用）。絵柄: （追加3）社殿風の建物"
+      "id": "religious-studies",
+      "name": "宗教学",
+      "kind": "subfield",
+      "parent": "philosophy-religion",
+      "major": "人文科学",
+      "icon": "assets/icons/religious-studies.png",
+      "note": "37グループの中の学科レベルの分野。親グループの中で、該当する学科・専修に付けるアイコン。"
     }
   ]
 }
