@@ -68,7 +68,11 @@ main{display:grid;grid-template-columns:minmax(118px,38%) 1fr;min-height:0}
 
 #detail{overflow-y:auto;padding:12px 12px 48px}
 #detail .empty{color:var(--mute);font-size:13px;margin-top:30px;text-align:center}
-.dh{display:flex;gap:8px;align-items:flex-start}
+.dh{display:flex;gap:8px;align-items:flex-start;position:sticky;top:-12px;z-index:3;background:var(--bg);margin:-12px -12px 0;padding:12px 12px 8px;border-bottom:1px solid var(--line)}
+.spec{border-collapse:collapse;font-size:12px;width:100%}
+.spec th{text-align:left;font-weight:400;color:var(--fg2);white-space:nowrap;padding:3px 10px 3px 0;vertical-align:top;width:1%}
+.spec td{padding:3px 0;border-bottom:1px dotted var(--line)}
+.spec tr:last-child td{color:var(--mute)}
 .dh img{width:40px;height:40px;flex:none}
 .dh .u{font-size:12px;color:var(--fg2)} .dh h2{margin:0;font-size:18px;line-height:1.3}
 .dh .g{font-size:11px;color:var(--fg2)}
@@ -174,6 +178,7 @@ footer{background:var(--ink);padding:0 8px;padding-bottom:max(6px,env(safe-area-
   #tree .lbl{flex-wrap:wrap}
   main{grid-template-columns:var(--listW,300px) minmax(0,1fr)}
   #detail{padding:20px 28px 48px;max-width:860px}
+  .dh{top:-20px;margin:-20px -28px 0;padding:20px 28px 10px}
 }
 </style>
 </head>
@@ -298,6 +303,16 @@ function renderDetail(d){
   let h = `<div class="dh">${icon(d.group_id)}<div><div class="u">${d.university_name}　${d.faculty}</div><h2>${d.department}</h2>
     <div class="g">${g?.major||""} › ${g?.name||""}${d.year?`　（${d.year}年度資料）`:""}</div></div>
     <button class="star ${fav?"on":""}" id="favBtn" aria-label="栞">${fav?"★":"☆"}</button></div>`;
+  // 基本データ（資料集ふうの表）
+  const b = d.basic||{}; const tr=(k,v)=>v?`<tr><th>${k}</th><td>${v}</td></tr>`:"";
+  h += `<div class="blk"><h3>基本データ</h3><table class="spec">` +
+    tr("大学", `${d.university_name}（${b.type||""}）`) + tr("学部", d.faculty) + tr("学科", d.department) +
+    tr("分野", `${b.major||""} › ${g?.name||""}`) +
+    tr("同じ学部の学科", (b.faculty_departments||[]).filter(x=>x!==d.department).join("、") || (b.faculty_departments? "（この学科のみ）" : "")) +
+    tr("新設・改組", (b.reorganizations||[]).map(e=>`${e.year??"年不明"} ${e.kind}：${e.target}`).join("<br>")) +
+    tr("カリキュラム資料", d.year? `${d.year}年度` : "") +
+    tr("未収集", "選抜型入試・合格偏差値・男女比・修士進学率・新卒年収（推計）") +
+    `</table></div>`;
   if(d.standard_type) h += `<div class="blk"><span class="std">標準型（王道の構成）</span></div>`;
   for(const [k,[title,cls]] of Object.entries(KIND)){
     if(!(d[k]||[]).length) continue;

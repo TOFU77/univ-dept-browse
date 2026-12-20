@@ -28,6 +28,24 @@ _lp = os.path.join(ROOT, "data/links/department-links.json")
 if os.path.exists(_lp):
     links = {(d["university"], d["faculty"], d["department"]): d for d in J("data/links/department-links.json")["departments"]}
 
+# 学科の基礎データ（最初に集めた学部・学科一覧 data/universities.json と、新設・改組の履歴）
+gmajor = {g["id"]: g.get("major") for g in groups}
+reorg = J("data/research/reorganizations.json")["events"]
+TYPE = {"private": "私立", "national": "国立"}
+def basic(uid, faculty, department, gid):
+    u = unis.get(uid, {})
+    fac = next((f for f in u.get("faculties", []) if f["name"] == faculty), None)
+    ev = [e for e in reorg if e["university"] == uid and (faculty in e["target"] or department in e["target"])]
+    return {
+        "type": TYPE.get(u.get("type"), u.get("type")),
+        "major": gmajor.get(gid),
+        "faculty_departments": (fac or {}).get("departments"),
+        "faculty_url": (fac or {}).get("url"),
+        "faculty_list_source": u.get("faculty_list_source"),
+        "retrieved": u.get("retrieved"),
+        "reorganizations": [{k: e.get(k) for k in ("year", "kind", "target", "source_url")} for e in ev],
+    }
+
 rows = []
 for f in sorted(glob.glob(os.path.join(ROOT, "data/curriculum/*.features.json"))):
     gid = os.path.basename(f)[: -len(".features.json")]
@@ -55,6 +73,7 @@ for f in sorted(glob.glob(os.path.join(ROOT, "data/curriculum/*.features.json"))
             "note": d.get("note"), "source_url": d.get("source_url"),
             "faculty_page": links.get(key, {}).get("faculty_page"),
             "researcher_search": [f'{r["keyword"]} {r["url"]}' for r in links.get(key, {}).get("researchers", [])],
+            "basic": basic(d["university"], d["faculty"], d["department"], gid),
         })
 
 os.makedirs(os.path.join(ROOT, "data/export"), exist_ok=True)
