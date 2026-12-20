@@ -85,7 +85,7 @@ for r in csv.DictReader(open(P("data/curriculum/concept-glossary.csv"), encoding
             stats["none"] += 1
     links[key] = cand
 
-out = {"_meta": {"description": "概念→科研費小区分の自動対応（文字の重なり。how=match:グループ内一致, cross:グループ外の強い一致, group:小区分不明でグループの中区分(mid)だけ, 学び方の形式は空, manual:人手）。要レビュー。",
+out = {"_meta": {"description": "概念→科研費小区分の対応。2026-12-20に全622概念を人手（Claude）で付け直し、overrides.csv に保存（how=manual、空＝学び方の形式でつながない）。自動対応（文字の重なり。how=match:グループ内一致, cross:グループ外の強い一致, group:小区分不明でグループの中区分(mid)だけ, 学び方の形式は空, manual:人手）。要レビュー。",
                  "generated_by": "scripts/concept_kaken_map.py", "retrieved": str(date.today()), "stats": stats},
        "links": links}
 json.dump(out, open(P("data/taxonomy/concept-kaken.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)

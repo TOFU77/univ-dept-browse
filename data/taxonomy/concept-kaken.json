@@ -1,801 +1,536 @@
 {
  "_meta": {
-  "description": "概念→科研費小区分の自動対応（文字の重なり。how=match:グループ内一致, cross:グループ外の強い一致, group:小区分不明でグループの中区分(mid)だけ, 学び方の形式は空, manual:人手）。要レビュー。",
+  "description": "概念→科研費小区分の対応。2026-12-20に全622概念を人手（Claude）で付け直し、overrides.csv に保存（how=manual、空＝学び方の形式でつながない）。自動対応（文字の重なり。how=match:グループ内一致, cross:グループ外の強い一致, group:小区分不明でグループの中区分(mid)だけ, 学び方の形式は空, manual:人手）。要レビュー。",
   "generated_by": "scripts/concept_kaken_map.py",
   "retrieved": "2026-12-20",
   "stats": {
-   "override": 0,
-   "match": 158,
-   "cross": 69,
-   "fallback": 235,
-   "none": 5,
-   "format": 155
+   "override": 622,
+   "match": 0,
+   "cross": 0,
+   "fallback": 0,
+   "none": 0,
+   "format": 0
   }
  },
  "links": {
   "agriculture-food/crop-horticulture": [
    {
+    "code": "39020",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
     "code": "39030",
-    "score": 0.5,
-    "how": "match"
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "39010",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "agriculture-food/animal-science": [
    {
     "code": "42010",
-    "score": 0.5,
-    "how": "match"
+    "score": 1.0,
+    "how": "manual"
    },
    {
     "code": "42030",
-    "score": 0.5,
-    "how": "match"
-   },
-   {
-    "code": "42040",
-    "score": 0.5,
-    "how": "match"
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "agriculture-food/plant-protection": [
    {
     "code": "39040",
-    "score": 0.75,
-    "how": "match"
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "39050",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "agriculture-food/agri-engineering": [
    {
     "code": "41030",
-    "score": 0.5,
-    "how": "match"
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "41040",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "agriculture-food/landscape-ecology": [
    {
     "code": "39070",
-    "score": 0.86,
-    "how": "match"
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "39060",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "agriculture-food/agri-chem": [
    {
-    "mid": "38",
-    "score": 0.0,
-    "how": "group"
+    "code": "38030",
+    "score": 1.0,
+    "how": "manual"
    },
    {
-    "mid": "39",
-    "score": 0.0,
-    "how": "group"
+    "code": "38040",
+    "score": 1.0,
+    "how": "manual"
    },
    {
-    "mid": "40",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "41",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "42",
-    "score": 0.0,
-    "how": "group"
+    "code": "38020",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "agriculture-food/soil-nutrition": [
    {
     "code": "38010",
     "score": 1.0,
-    "how": "match"
+    "how": "manual"
    }
   ],
   "agriculture-food/food-science": [
    {
     "code": "38050",
     "score": 1.0,
-    "how": "match"
+    "how": "manual"
    }
   ],
   "agriculture-food/microbiology": [
    {
     "code": "38020",
     "score": 1.0,
-    "how": "match"
-   },
-   {
-    "code": "38030",
-    "score": 0.5,
-    "how": "match"
-   },
-   {
-    "code": "38040",
-    "score": 0.5,
-    "how": "match"
+    "how": "manual"
    }
   ],
   "agriculture-food/life-molecular": [
    {
     "code": "43010",
-    "score": 0.9,
-    "how": "cross"
+    "score": 1.0,
+    "how": "manual"
    },
    {
-    "code": "38060",
-    "score": 0.5,
-    "how": "match"
+    "code": "38030",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "agriculture-food/food-policy": [
    {
-    "code": "41050",
-    "score": 0.5,
-    "how": "match"
+    "code": "41010",
+    "score": 1.0,
+    "how": "manual"
    },
    {
-    "code": "41010",
-    "score": 0.4,
-    "how": "match"
+    "code": "41020",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "agriculture-food/farm-stay": [],
   "agriculture-food/fieldwork": [],
-  "agriculture-food/agri-lab": [
-   {
-    "mid": "38",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "39",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "40",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "41",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "42",
-    "score": 0.0,
-    "how": "group"
-   }
-  ],
+  "agriculture-food/agri-lab": [],
   "agriculture-food/seminar-thesis": [],
   "applied-chemistry-materials/physical-chem": [
    {
     "code": "32010",
-    "score": 0.9,
-    "how": "cross"
+    "score": 1.0,
+    "how": "manual"
    },
    {
-    "code": "47020",
-    "score": 0.9,
-    "how": "cross"
-   },
-   {
-    "code": "28020",
-    "score": 0.5,
-    "how": "match"
+    "code": "32020",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "applied-chemistry-materials/organic-chem": [
    {
     "code": "33010",
-    "score": 0.9,
-    "how": "cross"
+    "score": 1.0,
+    "how": "manual"
    },
    {
-    "code": "38040",
-    "score": 0.9,
-    "how": "cross"
-   },
-   {
-    "code": "35030",
-    "score": 0.5,
-    "how": "match"
+    "code": "33020",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "applied-chemistry-materials/inorganic-chem": [
    {
-    "code": "26020",
-    "score": 0.5,
-    "how": "match"
+    "code": "34010",
+    "score": 1.0,
+    "how": "manual"
    },
    {
     "code": "36010",
-    "score": 0.5,
-    "how": "match"
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "applied-chemistry-materials/analytical-chem": [
    {
     "code": "34020",
-    "score": 0.9,
-    "how": "cross"
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "applied-chemistry-materials/polymer": [
    {
     "code": "35010",
     "score": 1.0,
-    "how": "match"
+    "how": "manual"
    },
    {
     "code": "35020",
-    "score": 0.67,
-    "how": "match"
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "applied-chemistry-materials/biochem": [
    {
-    "mid": "26",
-    "score": 0.0,
-    "how": "group"
+    "code": "37010",
+    "score": 1.0,
+    "how": "manual"
    },
    {
-    "mid": "27",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "28",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "29",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "35",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "36",
-    "score": 0.0,
-    "how": "group"
+    "code": "37020",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "applied-chemistry-materials/chem-eng": [
    {
+    "code": "27010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
     "code": "27020",
-    "score": 0.71,
-    "how": "match"
-   },
-   {
-    "code": "27030",
-    "score": 0.43,
-    "how": "match"
-   },
-   {
-    "code": "27040",
-    "score": 0.43,
-    "how": "match"
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "applied-chemistry-materials/materials-sci": [
    {
-    "code": "28030",
-    "score": 0.5,
-    "how": "match"
+    "code": "26010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "26040",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "applied-chemistry-materials/quantum-materials": [
    {
-    "mid": "26",
-    "score": 0.0,
-    "how": "group"
+    "code": "32010",
+    "score": 1.0,
+    "how": "manual"
    },
    {
-    "mid": "27",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "28",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "29",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "35",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "36",
-    "score": 0.0,
-    "how": "group"
+    "code": "13010",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "applied-chemistry-materials/chem-info": [
    {
-    "code": "60010",
-    "score": 0.9,
-    "how": "cross"
+    "code": "32010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "60100",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
-  "applied-chemistry-materials/chem-lab": [
-   {
-    "mid": "26",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "27",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "28",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "29",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "35",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "36",
-    "score": 0.0,
-    "how": "group"
-   }
-  ],
-  "applied-chemistry-materials/materials-lab": [
-   {
-    "mid": "26",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "27",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "28",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "29",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "35",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "36",
-    "score": 0.0,
-    "how": "group"
-   }
-  ],
+  "applied-chemistry-materials/chem-lab": [],
+  "applied-chemistry-materials/materials-lab": [],
   "applied-chemistry-materials/math-physics-basics": [],
-  "applied-chemistry-materials/bio-basics": [],
+  "applied-chemistry-materials/bio-basics": [
+   {
+    "code": "43010",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
   "applied-chemistry-materials/design-thinking": [
    {
     "code": "90010",
-    "score": 0.9,
-    "how": "cross"
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "applied-chemistry-materials/medical-eng": [
    {
-    "code": "48020",
-    "score": 0.9,
-    "how": "cross"
+    "code": "90120",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "90110",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "applied-chemistry-materials/mechanics-basics": [
    {
-    "mid": "26",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "27",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "28",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "29",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "35",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "36",
-    "score": 0.0,
-    "how": "group"
+    "code": "13010",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "applied-chemistry-materials/green-env": [
    {
     "code": "34030",
-    "score": 0.81,
-    "how": "cross"
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "64020",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
-  "applied-chemistry-materials/intro-overview": [
-   {
-    "mid": "26",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "27",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "28",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "29",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "35",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "36",
-    "score": 0.0,
-    "how": "group"
-   }
-  ],
+  "applied-chemistry-materials/intro-overview": [],
   "applied-chemistry-materials/colloquium": [],
   "applied-chemistry-materials/seminar-thesis": [],
   "applied-chemistry-materials/research-project": [],
   "architecture-civil/design-studio": [
    {
-    "mid": "22",
-    "score": 0.0,
-    "how": "group"
+    "code": "23030",
+    "score": 1.0,
+    "how": "manual"
    },
    {
-    "mid": "23",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "31",
-    "score": 0.0,
-    "how": "group"
+    "code": "23040",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "architecture-civil/arch-history": [
    {
     "code": "23040",
     "score": 1.0,
-    "how": "match"
+    "how": "manual"
    }
   ],
   "architecture-civil/arch-planning": [
    {
     "code": "23030",
     "score": 1.0,
-    "how": "match"
+    "how": "manual"
    }
   ],
   "architecture-civil/structure": [
    {
     "code": "23010",
-    "score": 0.75,
-    "how": "match"
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "22020",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "architecture-civil/materials-construction": [
    {
-    "code": "22010",
-    "score": 0.5,
-    "how": "match"
+    "code": "23010",
+    "score": 1.0,
+    "how": "manual"
    },
    {
-    "code": "23010",
-    "score": 0.5,
-    "how": "match"
+    "code": "22010",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "architecture-civil/environment-equip": [
    {
     "code": "23020",
-    "score": 0.8,
-    "how": "match"
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "architecture-civil/law": [
    {
-    "mid": "22",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "23",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "31",
-    "score": 0.0,
-    "how": "group"
+    "code": "23030",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "architecture-civil/disaster": [
    {
     "code": "25030",
-    "score": 0.9,
-    "how": "cross"
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "22020",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "architecture-civil/structural-mech": [
    {
-    "mid": "22",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "23",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "31",
-    "score": 0.0,
-    "how": "group"
+    "code": "22020",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "architecture-civil/hydraulics": [
    {
-    "mid": "22",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "23",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "31",
-    "score": 0.0,
-    "how": "group"
+    "code": "22040",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "architecture-civil/soil": [
    {
     "code": "22030",
-    "score": 0.5,
-    "how": "match"
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "architecture-civil/concrete": [
    {
-    "mid": "22",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "23",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "31",
-    "score": 0.0,
-    "how": "group"
+    "code": "22010",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "architecture-civil/survey": [
    {
-    "mid": "22",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "23",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "31",
-    "score": 0.0,
-    "how": "group"
+    "code": "22050",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "architecture-civil/civil-planning": [
    {
     "code": "22050",
-    "score": 0.8,
-    "how": "match"
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "architecture-civil/water-env": [
    {
-    "mid": "22",
-    "score": 0.0,
-    "how": "group"
+    "code": "22060",
+    "score": 1.0,
+    "how": "manual"
    },
    {
-    "mid": "23",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "31",
-    "score": 0.0,
-    "how": "group"
+    "code": "64020",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "architecture-civil/earth-resources": [
    {
     "code": "31020",
-    "score": 0.67,
-    "how": "match"
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "17040",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "architecture-civil/field-practice": [],
-  "architecture-civil/civil-lab": [
-   {
-    "mid": "22",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "23",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "31",
-    "score": 0.0,
-    "how": "group"
-   }
-  ],
-  "architecture-civil/arch-lab": [
-   {
-    "mid": "22",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "23",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "31",
-    "score": 0.0,
-    "how": "group"
-   }
-  ],
+  "architecture-civil/civil-lab": [],
+  "architecture-civil/arch-lab": [],
   "architecture-civil/drawing-intro": [
    {
-    "mid": "22",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "23",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "31",
-    "score": 0.0,
-    "how": "group"
+    "code": "23030",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "architecture-civil/digital-design": [
    {
-    "code": "90010",
+    "code": "23030",
     "score": 1.0,
-    "how": "match"
+    "how": "manual"
    }
   ],
   "architecture-civil/programming": [
    {
-    "mid": "22",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "23",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "31",
-    "score": 0.0,
-    "how": "group"
+    "code": "60050",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "architecture-civil/math-physics-basics": [],
-  "architecture-civil/intro-overview": [
+  "architecture-civil/intro-overview": [],
+  "architecture-civil/career-ethics": [
    {
-    "mid": "22",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "23",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "31",
-    "score": 0.0,
-    "how": "group"
+    "code": "25020",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
-  "architecture-civil/career-ethics": [],
   "architecture-civil/colloquium": [],
   "architecture-civil/seminar-thesis": [],
   "architecture-civil/research-project": [],
   "arts/compare-arts": [
    {
     "code": "01060",
-    "score": 0.5,
-    "how": "match"
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "01050",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "arts/art-and-law": [
    {
     "code": "01050",
-    "score": 0.5,
-    "how": "match"
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "05070",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "arts/seminar-thesis": [],
   "arts/body-image": [
    {
-    "mid": "01",
-    "score": 0.0,
-    "how": "group"
+    "code": "01050",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "01070",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "arts/psych-intro": [
    {
-    "mid": "01",
-    "score": 0.0,
-    "how": "group"
+    "code": "10040",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "arts/career-link": [],
@@ -803,297 +538,160 @@
    {
     "code": "43010",
     "score": 1.0,
-    "how": "match"
-   },
-   {
-    "code": "37020",
-    "score": 0.67,
-    "how": "match"
+    "how": "manual"
    }
   ],
   "biology-life/cell-bio": [
    {
     "code": "44010",
     "score": 1.0,
-    "how": "match"
-   },
-   {
-    "code": "38060",
-    "score": 0.9,
-    "how": "cross"
+    "how": "manual"
    }
   ],
   "biology-life/biochem": [
    {
-    "mid": "37",
-    "score": 0.0,
-    "how": "group"
+    "code": "43030",
+    "score": 1.0,
+    "how": "manual"
    },
    {
-    "mid": "43",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "44",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "45",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "46",
-    "score": 0.0,
-    "how": "group"
+    "code": "37010",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "biology-life/genetics": [
    {
     "code": "45010",
     "score": 1.0,
-    "how": "match"
+    "how": "manual"
+   },
+   {
+    "code": "43050",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "biology-life/physiology": [
    {
-    "code": "48020",
-    "score": 0.9,
-    "how": "cross"
+    "code": "44050",
+    "score": 1.0,
+    "how": "manual"
    },
    {
     "code": "44030",
-    "score": 0.67,
-    "how": "match"
-   },
-   {
-    "code": "44050",
-    "score": 0.67,
-    "how": "match"
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "biology-life/organism-bio": [
    {
-    "mid": "37",
-    "score": 0.0,
-    "how": "group"
+    "code": "44040",
+    "score": 1.0,
+    "how": "manual"
    },
    {
-    "mid": "43",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "44",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "45",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "46",
-    "score": 0.0,
-    "how": "group"
+    "code": "45030",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "biology-life/microbiology": [
    {
     "code": "38020",
-    "score": 0.9,
-    "how": "cross"
+    "score": 1.0,
+    "how": "manual"
    },
    {
-    "code": "37020",
-    "score": 0.5,
-    "how": "match"
-   },
-   {
-    "code": "43010",
-    "score": 0.5,
-    "how": "match"
+    "code": "49050",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "biology-life/ecology-evolution": [
    {
-    "code": "45030",
-    "score": 0.5,
-    "how": "match"
+    "code": "45040",
+    "score": 1.0,
+    "how": "manual"
    },
    {
-    "code": "45040",
-    "score": 0.5,
-    "how": "match"
+    "code": "45020",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "45030",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "biology-life/med-science": [
    {
-    "code": "47040",
-    "score": 0.9,
-    "how": "cross"
-   },
-   {
     "code": "48010",
-    "score": 0.9,
-    "how": "cross"
+    "score": 1.0,
+    "how": "manual"
    },
    {
     "code": "48030",
-    "score": 0.9,
-    "how": "cross"
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "biology-life/bioinformatics": [
    {
-    "code": "60010",
-    "score": 0.9,
-    "how": "cross"
+    "code": "62010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "43060",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "biology-life/chem-basics": [],
   "biology-life/physics-math-basics": [],
-  "biology-life/bio-lab": [
-   {
-    "mid": "37",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "43",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "44",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "45",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "46",
-    "score": 0.0,
-    "how": "group"
-   }
-  ],
-  "biology-life/sci-english": [
-   {
-    "code": "02080",
-    "score": 0.9,
-    "how": "cross"
-   }
-  ],
+  "biology-life/bio-lab": [],
+  "biology-life/sci-english": [],
   "biology-life/bioethics": [
    {
-    "mid": "37",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "43",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "44",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "45",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "46",
-    "score": 0.0,
-    "how": "group"
+    "code": "01010",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "biology-life/design-career": [],
   "biology-life/food-engineering": [
    {
-    "mid": "37",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "43",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "44",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "45",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "46",
-    "score": 0.0,
-    "how": "group"
+    "code": "38050",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "biology-life/anthropology": [
    {
     "code": "45050",
     "score": 1.0,
-    "how": "match"
-   },
-   {
-    "code": "45060",
-    "score": 1.0,
-    "how": "match"
-   },
-   {
-    "code": "04030",
-    "score": 0.9,
-    "how": "cross"
+    "how": "manual"
    }
   ],
   "biology-life/plant-medicine": [
    {
-    "mid": "37",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "43",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "44",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "45",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "46",
-    "score": 0.0,
-    "how": "group"
+    "code": "39040",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "biology-life/protein-genome": [
    {
+    "code": "43020",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
     "code": "43050",
-    "score": 0.5,
-    "how": "match"
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "biology-life/colloquium": [],
@@ -1103,677 +701,539 @@
    {
     "code": "07080",
     "score": 1.0,
-    "how": "match"
+    "how": "manual"
    }
   ],
   "business/accounting": [
    {
     "code": "07100",
     "score": 1.0,
-    "how": "match"
+    "how": "manual"
    }
   ],
   "business/marketing": [
    {
-    "mid": "07",
-    "score": 0.0,
-    "how": "group"
+    "code": "07090",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "business/finance": [
    {
     "code": "07060",
     "score": 1.0,
-    "how": "match"
+    "how": "manual"
    }
   ],
   "business/micro": [
    {
     "code": "07010",
-    "score": 0.5,
-    "how": "match"
-   },
-   {
-    "code": "07070",
-    "score": 0.5,
-    "how": "match"
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "business/macro": [
    {
     "code": "07010",
-    "score": 0.5,
-    "how": "match"
+    "score": 1.0,
+    "how": "manual"
    },
    {
-    "code": "07070",
-    "score": 0.5,
-    "how": "match"
+    "code": "07040",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "business/stats": [
    {
     "code": "07030",
     "score": 1.0,
-    "how": "match"
-   },
-   {
-    "code": "12040",
-    "score": 0.9,
-    "how": "cross"
+    "how": "manual"
    },
    {
     "code": "60030",
-    "score": 0.9,
-    "how": "cross"
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "business/math": [
    {
-    "code": "11010",
-    "score": 0.9,
-    "how": "cross"
+    "code": "12040",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "business/data-science": [
    {
-    "mid": "07",
-    "score": 0.0,
-    "how": "group"
+    "code": "60030",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "62020",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "business/business-law": [
    {
-    "mid": "07",
-    "score": 0.0,
-    "how": "group"
+    "code": "05060",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "business/intro-seminar": [],
   "business/seminar-thesis": [],
   "business/commerce": [
    {
-    "mid": "07",
-    "score": 0.0,
-    "how": "group"
+    "code": "07090",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "business/public-management": [
    {
     "code": "07080",
     "score": 1.0,
-    "how": "match"
+    "how": "manual"
    },
    {
-    "code": "07050",
-    "score": 0.67,
-    "how": "match"
+    "code": "06010",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "business/international-business": [
    {
     "code": "07080",
     "score": 1.0,
-    "how": "match"
+    "how": "manual"
    }
   ],
   "business/area-studies": [
    {
     "code": "80010",
-    "score": 0.9,
-    "how": "cross"
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "business/english-medium": [],
-  "business/design": [],
-  "business/tech": [
+  "business/design": [
    {
-    "mid": "07",
-    "score": 0.0,
-    "how": "group"
-   }
-  ],
-  "business/political-economy": [
-   {
-    "code": "06010",
-    "score": 0.9,
-    "how": "cross"
-   },
-   {
-    "code": "08010",
-    "score": 0.9,
-    "how": "cross"
-   },
-   {
-    "code": "07010",
-    "score": 0.5,
-    "how": "match"
-   }
-  ],
-  "business/track-choice": [
-   {
-    "mid": "07",
-    "score": 0.0,
-    "how": "group"
-   }
-  ],
-  "business/econ-history": [
-   {
-    "code": "07070",
+    "code": "90010",
     "score": 1.0,
-    "how": "match"
+    "how": "manual"
    },
    {
     "code": "07080",
     "score": 1.0,
-    "how": "match"
-   },
+    "how": "manual"
+   }
+  ],
+  "business/tech": [
    {
-    "code": "07010",
-    "score": 0.5,
-    "how": "match"
+    "code": "60010",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "business/political-economy": [
+   {
+    "code": "07020",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "business/track-choice": [],
+  "business/econ-history": [
+   {
+    "code": "07070",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "business/game-theory": [
    {
-    "mid": "07",
-    "score": 0.0,
-    "how": "group"
+    "code": "07010",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
-  "business/career": [],
-  "business/field-spread": [
+  "business/career": [
    {
-    "mid": "07",
-    "score": 0.0,
-    "how": "group"
+    "code": "07080",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
+  "business/field-spread": [],
   "business/org-hr": [
    {
-    "mid": "07",
-    "score": 0.0,
-    "how": "group"
+    "code": "07080",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "business/strategy": [
    {
     "code": "07080",
     "score": 1.0,
-    "how": "match"
+    "how": "manual"
    }
   ],
   "business/financial-reporting": [
    {
     "code": "07100",
     "score": 1.0,
-    "how": "match"
+    "how": "manual"
    }
   ],
   "business/public-nonprofit": [
    {
     "code": "07080",
     "score": 1.0,
-    "how": "match"
+    "how": "manual"
    },
    {
-    "code": "08010",
-    "score": 0.9,
-    "how": "cross"
+    "code": "08020",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "business/business-analysis": [
    {
     "code": "07080",
     "score": 1.0,
-    "how": "match"
+    "how": "manual"
+   },
+   {
+    "code": "07070",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "business/info-tech": [
    {
-    "code": "60010",
-    "score": 0.9,
-    "how": "cross"
+    "code": "07080",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "62020",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "chemistry/physical-chem": [
    {
     "code": "32010",
     "score": 1.0,
-    "how": "match"
+    "how": "manual"
    },
    {
-    "code": "47020",
-    "score": 0.9,
-    "how": "cross"
-   },
-   {
-    "code": "33010",
-    "score": 0.5,
-    "how": "match"
+    "code": "32020",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "chemistry/organic-chem": [
    {
     "code": "33010",
     "score": 1.0,
-    "how": "match"
-   },
-   {
-    "code": "38040",
-    "score": 0.9,
-    "how": "cross"
+    "how": "manual"
    },
    {
     "code": "33020",
-    "score": 0.5,
-    "how": "match"
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "chemistry/inorganic-chem": [
    {
-    "code": "33010",
-    "score": 0.5,
-    "how": "match"
+    "code": "34010",
+    "score": 1.0,
+    "how": "manual"
    },
    {
-    "code": "34010",
-    "score": 0.5,
-    "how": "match"
+    "code": "36010",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "chemistry/analytical-chem": [
    {
     "code": "34020",
     "score": 1.0,
-    "how": "match"
+    "how": "manual"
    }
   ],
   "chemistry/biochem": [
    {
-    "mid": "32",
-    "score": 0.0,
-    "how": "group"
+    "code": "37010",
+    "score": 1.0,
+    "how": "manual"
    },
    {
-    "mid": "33",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "34",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "37",
-    "score": 0.0,
-    "how": "group"
+    "code": "37020",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "chemistry/quantum-chem": [
    {
-    "code": "37020",
-    "score": 0.5,
-    "how": "match"
+    "code": "32010",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
-  "chemistry/chem-lab": [
-   {
-    "mid": "32",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "33",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "34",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "37",
-    "score": 0.0,
-    "how": "group"
-   }
-  ],
+  "chemistry/chem-lab": [],
   "chemistry/math-physics-basics": [],
-  "chemistry/bio-basics": [],
+  "chemistry/bio-basics": [
+   {
+    "code": "43010",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
   "chemistry/eng-practice": [],
   "chemistry/programming": [
    {
-    "code": "60010",
-    "score": 0.9,
-    "how": "cross"
+    "code": "60050",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "chemistry/sci-english": [],
   "chemistry/info-chem": [
    {
-    "code": "60010",
-    "score": 0.9,
-    "how": "cross"
+    "code": "32010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "60100",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "chemistry/colloquium": [],
   "chemistry/seminar-thesis": [],
   "chemistry/research-project": [],
   "cultural-studies/intro-seminar": [],
-  "cultural-studies/second-language": [],
-  "cultural-studies/cross-discipline": [
+  "cultural-studies/second-language": [
    {
-    "mid": "04",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "80",
-    "score": 0.0,
-    "how": "group"
+    "code": "02100",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
+  "cultural-studies/cross-discipline": [],
   "cultural-studies/sociology-theory": [
    {
     "code": "08010",
-    "score": 0.9,
-    "how": "cross"
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "cultural-studies/social-research": [
    {
     "code": "08010",
-    "score": 0.9,
-    "how": "cross"
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "cultural-studies/seminar": [],
-  "cultural-studies/faculty-intro": [
-   {
-    "mid": "04",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "80",
-    "score": 0.0,
-    "how": "group"
-   }
-  ],
+  "cultural-studies/faculty-intro": [],
   "cultural-studies/english-required": [
    {
-    "code": "02080",
-    "score": 0.9,
-    "how": "cross"
+    "code": "02100",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "cultural-studies/data-science": [
    {
-    "code": "60010",
-    "score": 0.9,
-    "how": "cross"
+    "code": "60030",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "cultural-studies/area-studies-intro": [
    {
-    "mid": "04",
-    "score": 0.0,
-    "how": "group"
+    "code": "80010",
+    "score": 1.0,
+    "how": "manual"
    },
    {
-    "mid": "80",
-    "score": 0.0,
-    "how": "group"
+    "code": "04030",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "cultural-studies/cultural-anthropology": [
    {
     "code": "04030",
     "score": 1.0,
-    "how": "match"
+    "how": "manual"
    }
   ],
   "cultural-studies/study-abroad": [],
   "cultural-studies/info-culture": [
    {
-    "code": "60010",
-    "score": 0.9,
-    "how": "cross"
+    "code": "90020",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "62020",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "cultural-studies/representation-culture": [
    {
-    "mid": "04",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "80",
-    "score": 0.0,
-    "how": "group"
+    "code": "01050",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "cultural-studies/language-culture": [
    {
     "code": "02060",
-    "score": 0.9,
-    "how": "cross"
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "cultural-studies/intl-society": [
    {
-    "code": "08010",
-    "score": 0.9,
-    "how": "cross"
+    "code": "06020",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "data-science/stats": [
    {
+    "code": "60030",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
     "code": "12040",
-    "score": 0.5,
-    "how": "match"
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "data-science/programming": [
    {
-    "mid": "12",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "61",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "62",
-    "score": 0.0,
-    "how": "group"
+    "code": "60050",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "data-science/algorithms": [
    {
-    "mid": "12",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "61",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "62",
-    "score": 0.0,
-    "how": "group"
+    "code": "60010",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "data-science/modeling": [
    {
-    "mid": "12",
-    "score": 0.0,
-    "how": "group"
+    "code": "60100",
+    "score": 1.0,
+    "how": "manual"
    },
    {
-    "mid": "61",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "62",
-    "score": 0.0,
-    "how": "group"
+    "code": "12040",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "data-science/or": [
    {
-    "mid": "12",
-    "score": 0.0,
-    "how": "group"
+    "code": "25010",
+    "score": 1.0,
+    "how": "manual"
    },
    {
-    "mid": "61",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "62",
-    "score": 0.0,
-    "how": "group"
+    "code": "12040",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "data-science/social-science": [
    {
-    "code": "07080",
-    "score": 0.9,
-    "how": "cross"
+    "code": "07010",
+    "score": 1.0,
+    "how": "manual"
    },
    {
     "code": "08010",
-    "score": 0.9,
-    "how": "cross"
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "data-science/law-ethics": [
    {
-    "mid": "12",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "61",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "62",
-    "score": 0.0,
-    "how": "group"
+    "code": "05070",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "data-science/ds-intro": [
    {
-    "mid": "12",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "61",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "62",
-    "score": 0.0,
-    "how": "group"
+    "code": "60030",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "data-science/ds-lab": [],
-  "data-science/presentation": [
-   {
-    "mid": "12",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "61",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "62",
-    "score": 0.0,
-    "how": "group"
-   }
-  ],
+  "data-science/presentation": [],
   "data-science/math-basics": [
    {
-    "mid": "12",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "61",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "62",
-    "score": 0.0,
-    "how": "group"
+    "code": "12040",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
-  "data-science/physics-chem-basics": [
-   {
-    "mid": "12",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "61",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "62",
-    "score": 0.0,
-    "how": "group"
-   }
-  ],
+  "data-science/physics-chem-basics": [],
   "data-science/english-3yr": [],
   "data-science/pbl": [],
   "data-science/seminar-thesis": [],
   "dentistry/early-clinical": [],
   "dentistry/research-intro": [],
-  "dentistry/molecular-lab": [],
+  "dentistry/molecular-lab": [
+   {
+    "code": "43010",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
   "dentistry/ipe": [
    {
-    "mid": "57",
-    "score": 0.0,
-    "how": "group"
+    "code": "58010",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
-  "dentistry/science-pbl": [
-   {
-    "mid": "57",
-    "score": 0.0,
-    "how": "group"
-   }
-  ],
+  "dentistry/science-pbl": [],
   "dentistry/dental-hygiene": [
    {
-    "mid": "57",
-    "score": 0.0,
-    "how": "group"
+    "code": "57080",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "dentistry/dental-technology": [
    {
-    "mid": "57",
-    "score": 0.0,
-    "how": "group"
+    "code": "57040",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "57050",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "dentistry/art-modeling": [],
@@ -1781,279 +1241,211 @@
   "economics/micro": [
    {
     "code": "07010",
-    "score": 0.5,
-    "how": "match"
-   },
-   {
-    "code": "07070",
-    "score": 0.5,
-    "how": "match"
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "economics/macro": [
    {
     "code": "07010",
-    "score": 0.5,
-    "how": "match"
+    "score": 1.0,
+    "how": "manual"
    },
    {
-    "code": "07070",
-    "score": 0.5,
-    "how": "match"
+    "code": "07040",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "economics/stats": [
    {
     "code": "07030",
     "score": 1.0,
-    "how": "match"
-   },
-   {
-    "code": "12040",
-    "score": 0.9,
-    "how": "cross"
-   },
-   {
-    "code": "60030",
-    "score": 0.9,
-    "how": "cross"
+    "how": "manual"
    }
   ],
   "economics/econ-history": [
    {
     "code": "07070",
     "score": 1.0,
-    "how": "match"
-   },
-   {
-    "code": "07010",
-    "score": 0.5,
-    "how": "match"
+    "how": "manual"
    }
   ],
   "economics/math": [
    {
-    "code": "07010",
-    "score": 0.5,
-    "how": "match"
-   },
-   {
-    "code": "07070",
-    "score": 0.5,
-    "how": "match"
+    "code": "12040",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "economics/econometrics": [
    {
-    "code": "07010",
-    "score": 0.5,
-    "how": "match"
-   },
-   {
-    "code": "07070",
-    "score": 0.5,
-    "how": "match"
+    "code": "07030",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "economics/game-theory": [
    {
-    "mid": "07",
-    "score": 0.0,
-    "how": "group"
+    "code": "07010",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "economics/political-economy": [
    {
-    "code": "08010",
-    "score": 0.9,
-    "how": "cross"
-   },
-   {
-    "code": "07010",
-    "score": 0.5,
-    "how": "match"
-   },
-   {
-    "code": "07070",
-    "score": 0.5,
-    "how": "match"
+    "code": "07020",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "economics/politics": [
    {
     "code": "06010",
-    "score": 0.9,
-    "how": "cross"
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "01010",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "economics/english-entry": [],
   "economics/ict": [
    {
-    "code": "60010",
-    "score": 0.9,
-    "how": "cross"
+    "code": "60030",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "60050",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "economics/accounting-finance": [
    {
-    "code": "07080",
-    "score": 1.0,
-    "how": "match"
-   },
-   {
     "code": "07100",
     "score": 1.0,
-    "how": "match"
+    "how": "manual"
    },
    {
     "code": "07060",
-    "score": 0.83,
-    "how": "match"
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "07080",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "economics/public-regional": [
    {
     "code": "07050",
-    "score": 0.6,
-    "how": "match"
-   },
-   {
-    "code": "07010",
-    "score": 0.5,
-    "how": "match"
-   },
-   {
-    "code": "07070",
-    "score": 0.5,
-    "how": "match"
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "economics/international": [
    {
-    "code": "07010",
-    "score": 0.5,
-    "how": "match"
-   },
-   {
-    "code": "07070",
-    "score": 0.5,
-    "how": "match"
+    "code": "07040",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "economics/seminar-thesis": [],
-  "economics/two-entrances": [
-   {
-    "mid": "07",
-    "score": 0.0,
-    "how": "group"
-   }
-  ],
+  "economics/two-entrances": [],
   "economics/policy-analysis": [
    {
-    "mid": "07",
-    "score": 0.0,
-    "how": "group"
+    "code": "07040",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "economics/environment": [
    {
-    "code": "07010",
-    "score": 0.5,
-    "how": "match"
+    "code": "64060",
+    "score": 1.0,
+    "how": "manual"
    },
    {
-    "code": "07070",
-    "score": 0.5,
-    "how": "match"
+    "code": "07040",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "economics/actuarial": [
    {
-    "mid": "07",
-    "score": 0.0,
-    "how": "group"
-   }
-  ],
-  "economics/comprehensive-lecture": [
+    "code": "07060",
+    "score": 1.0,
+    "how": "manual"
+   },
    {
-    "mid": "07",
-    "score": 0.0,
-    "how": "group"
+    "code": "12040",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
-  "economics/writing": [
-   {
-    "mid": "07",
-    "score": 0.0,
-    "how": "group"
-   }
-  ],
-  "economics/track-choice": [
-   {
-    "mid": "07",
-    "score": 0.0,
-    "how": "group"
-   }
-  ],
+  "economics/comprehensive-lecture": [],
+  "economics/writing": [],
+  "economics/track-choice": [],
   "education/edu-foundations": [
    {
     "code": "09010",
     "score": 1.0,
-    "how": "match"
+    "how": "manual"
+   },
+   {
+    "code": "10020",
+    "score": 1.0,
+    "how": "manual"
    },
    {
     "code": "09020",
     "score": 1.0,
-    "how": "match"
-   },
-   {
-    "code": "08010",
-    "score": 0.9,
-    "how": "cross"
+    "how": "manual"
    }
   ],
-  "education/research-methods-edu": [],
+  "education/research-methods-edu": [
+   {
+    "code": "09010",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
   "education/seminar-4years": [],
   "education/seminar-thesis": [],
   "education/intl-education": [
    {
     "code": "09010",
     "score": 1.0,
-    "how": "match"
+    "how": "manual"
    },
    {
-    "code": "09070",
-    "score": 0.5,
-    "how": "match"
-   },
-   {
-    "code": "09080",
-    "score": 0.5,
-    "how": "match"
+    "code": "09020",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "education/school-clinical": [
    {
-    "code": "08010",
-    "score": 0.9,
-    "how": "cross"
+    "code": "09020",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "education/elementary-teacher": [
    {
-    "code": "09010",
+    "code": "09040",
     "score": 1.0,
-    "how": "match"
+    "how": "manual"
    },
    {
-    "code": "09050",
-    "score": 0.67,
-    "how": "match"
-   },
-   {
-    "code": "09070",
-    "score": 0.5,
-    "how": "match"
+    "code": "09030",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "education/nature-social-experience": [],
@@ -2061,245 +1453,182 @@
    {
     "code": "09010",
     "score": 1.0,
-    "how": "match"
-   },
-   {
-    "code": "08010",
-    "score": 0.9,
-    "how": "cross"
-   },
+    "how": "manual"
+   }
+  ],
+  "education/career-studies": [
    {
     "code": "09020",
-    "score": 0.67,
-    "how": "match"
+    "score": 1.0,
+    "how": "manual"
    }
   ],
-  "education/career-studies": [],
-  "education/experiential-learning": [
+  "education/experiential-learning": [],
+  "education/edu-psych-lab": [
    {
-    "mid": "09",
-    "score": 0.0,
-    "how": "group"
-   }
-  ],
-  "education/edu-psych-lab": [],
-  "education/courses-tracks": [
-   {
-    "mid": "09",
-    "score": 0.0,
-    "how": "group"
-   }
-  ],
-  "electrical-electronic/circuits": [
-   {
-    "mid": "21",
-    "score": 0.0,
-    "how": "group"
+    "code": "10020",
+    "score": 1.0,
+    "how": "manual"
    },
    {
-    "mid": "30",
-    "score": 0.0,
-    "how": "group"
+    "code": "10040",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "education/courses-tracks": [],
+  "electrical-electronic/circuits": [
+   {
+    "code": "21010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "21060",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "electrical-electronic/electronic-circuits": [
    {
-    "mid": "21",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "30",
-    "score": 0.0,
-    "how": "group"
+    "code": "21060",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "electrical-electronic/em": [
    {
-    "mid": "21",
-    "score": 0.0,
-    "how": "group"
+    "code": "21050",
+    "score": 1.0,
+    "how": "manual"
    },
    {
-    "mid": "30",
-    "score": 0.0,
-    "how": "group"
+    "code": "13010",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "electrical-electronic/logic-computer": [
    {
-    "mid": "21",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "30",
-    "score": 0.0,
-    "how": "group"
+    "code": "60040",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "electrical-electronic/quantum": [
    {
-    "code": "30020",
-    "score": 0.5,
-    "how": "match"
+    "code": "13010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "13020",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "electrical-electronic/semiconductor": [
    {
     "code": "21060",
-    "score": 0.71,
-    "how": "match"
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "13020",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "electrical-electronic/optics": [
    {
-    "mid": "21",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "30",
-    "score": 0.0,
-    "how": "group"
+    "code": "30020",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "electrical-electronic/signal-math": [
    {
     "code": "21040",
-    "score": 0.6,
-    "how": "match"
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "12040",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "electrical-electronic/wave-eng": [
    {
-    "mid": "21",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "30",
-    "score": 0.0,
-    "how": "group"
+    "code": "21020",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "electrical-electronic/info-comm": [
    {
-    "code": "60010",
-    "score": 0.9,
-    "how": "cross"
+    "code": "21020",
+    "score": 1.0,
+    "how": "manual"
    },
    {
-    "code": "21020",
-    "score": 0.5,
-    "how": "match"
+    "code": "60010",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "electrical-electronic/control": [
    {
     "code": "21040",
-    "score": 0.5,
-    "how": "match"
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "electrical-electronic/measurement": [
    {
-    "code": "21050",
-    "score": 0.6,
-    "how": "match"
-   },
-   {
     "code": "21030",
-    "score": 0.5,
-    "how": "match"
+    "score": 1.0,
+    "how": "manual"
    }
   ],
-  "electrical-electronic/ee-lab": [
-   {
-    "code": "21050",
-    "score": 0.5,
-    "how": "match"
-   }
-  ],
+  "electrical-electronic/ee-lab": [],
   "electrical-electronic/programming": [
    {
-    "mid": "21",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "30",
-    "score": 0.0,
-    "how": "group"
+    "code": "60050",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "electrical-electronic/math-basics": [
    {
-    "mid": "21",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "30",
-    "score": 0.0,
-    "how": "group"
+    "code": "12040",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
-  "electrical-electronic/physics-chem-basics": [
-   {
-    "mid": "21",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "30",
-    "score": 0.0,
-    "how": "group"
-   }
-  ],
+  "electrical-electronic/physics-chem-basics": [],
   "electrical-electronic/making": [],
   "electrical-electronic/bio-life": [
    {
-    "mid": "21",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "30",
-    "score": 0.0,
-    "how": "group"
+    "code": "90110",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "electrical-electronic/design-thinking": [
    {
     "code": "90010",
-    "score": 0.9,
-    "how": "cross"
+    "score": 1.0,
+    "how": "manual"
    }
   ],
-  "electrical-electronic/intro-overview": [
-   {
-    "mid": "21",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "30",
-    "score": 0.0,
-    "how": "group"
-   }
-  ],
+  "electrical-electronic/intro-overview": [],
   "electrical-electronic/project": [],
   "electrical-electronic/ethics": [
    {
-    "mid": "21",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "30",
-    "score": 0.0,
-    "how": "group"
+    "code": "25020",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "electrical-electronic/colloquium": [],
@@ -2307,822 +1636,682 @@
   "electrical-electronic/research-project": [],
   "environment/env-principles": [
    {
-    "mid": "31",
-    "score": 0.0,
-    "how": "group"
+    "code": "64060",
+    "score": 1.0,
+    "how": "manual"
    },
    {
-    "mid": "63",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "64",
-    "score": 0.0,
-    "how": "group"
+    "code": "64040",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "environment/env-science-intro": [
    {
-    "mid": "31",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "63",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "64",
-    "score": 0.0,
-    "how": "group"
+    "code": "63010",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "environment/env-fieldstudy": [
    {
-    "mid": "31",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "63",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "64",
-    "score": 0.0,
-    "how": "group"
+    "code": "64040",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
-  "environment/programming-required": [],
-  "environment/data-science-required": [],
+  "environment/programming-required": [
+   {
+    "code": "60050",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "environment/data-science-required": [
+   {
+    "code": "60030",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "12040",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
   "environment/graduation-project": [],
-  "environment/fieldstudy": [
-   {
-    "mid": "31",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "63",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "64",
-    "score": 0.0,
-    "how": "group"
-   }
-  ],
+  "environment/fieldstudy": [],
   "environment/sustainability-policy": [
    {
-    "code": "08010",
-    "score": 0.9,
-    "how": "cross"
+    "code": "64060",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
-  "environment/courses-tracks": [
-   {
-    "mid": "31",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "63",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "64",
-    "score": 0.0,
-    "how": "group"
-   }
-  ],
+  "environment/courses-tracks": [],
   "foreign-languages/intro-seminar": [],
   "foreign-languages/seminar-thesis": [],
-  "foreign-languages/course-choice": [
-   {
-    "mid": "02",
-    "score": 0.0,
-    "how": "group"
-   }
-  ],
-  "foreign-languages/research-methods": [
-   {
-    "mid": "02",
-    "score": 0.0,
-    "how": "group"
-   }
-  ],
+  "foreign-languages/course-choice": [],
+  "foreign-languages/research-methods": [],
   "foreign-languages/lang-intensive": [
    {
-    "mid": "02",
-    "score": 0.0,
-    "how": "group"
+    "code": "02100",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
-  "foreign-languages/english-academic": [],
+  "foreign-languages/english-academic": [
+   {
+    "code": "02100",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "02080",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
   "foreign-languages/critical-reading": [
    {
-    "mid": "02",
-    "score": 0.0,
-    "how": "group"
+    "code": "02050",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
-  "foreign-languages/clil": [],
+  "foreign-languages/clil": [
+   {
+    "code": "02100",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
   "foreign-languages/lit-culture-intro": [
    {
-    "mid": "02",
-    "score": 0.0,
-    "how": "group"
+    "code": "02050",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "02030",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "foreign-languages/linguistics-intro": [
    {
     "code": "02060",
     "score": 1.0,
-    "how": "match"
+    "how": "manual"
    },
    {
     "code": "02080",
     "score": 1.0,
-    "how": "match"
-   },
-   {
-    "code": "02030",
-    "score": 0.5,
-    "how": "match"
+    "how": "manual"
    }
   ],
   "foreign-languages/lit-history": [
    {
-    "mid": "02",
-    "score": 0.0,
-    "how": "group"
+    "code": "02030",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "02040",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "foreign-languages/cultural-history": [
    {
     "code": "01040",
-    "score": 0.9,
-    "how": "cross"
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "03040",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "foreign-languages/area-studies-intro": [
    {
     "code": "80010",
-    "score": 0.9,
-    "how": "cross"
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "foreign-languages/area-history": [
    {
-    "mid": "02",
-    "score": 0.0,
-    "how": "group"
+    "code": "03040",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "03030",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "foreign-languages/culture-society": [
    {
-    "code": "08010",
-    "score": 0.9,
-    "how": "cross"
+    "code": "80010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "04030",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "foreign-languages/comm-theory": [
    {
-    "mid": "02",
-    "score": 0.0,
-    "how": "group"
+    "code": "02060",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "10010",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "foreign-languages/intercultural": [
    {
-    "mid": "02",
-    "score": 0.0,
-    "how": "group"
+    "code": "10010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "02060",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "foreign-languages/global-studies": [
    {
-    "mid": "02",
-    "score": 0.0,
-    "how": "group"
-   }
-  ],
-  "foreign-languages/cultural-exchange": [
+    "code": "06020",
+    "score": 1.0,
+    "how": "manual"
+   },
    {
-    "mid": "02",
-    "score": 0.0,
-    "how": "group"
+    "code": "80010",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
+  "foreign-languages/cultural-exchange": [],
   "foreign-languages/academic-skills": [],
-  "foreign-languages/translation": [],
+  "foreign-languages/translation": [
+   {
+    "code": "02060",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
   "foreign-languages/study-abroad": [],
   "foreign-languages/business-english": [
    {
-    "code": "02080",
+    "code": "02100",
     "score": 1.0,
-    "how": "match"
+    "how": "manual"
    }
   ],
   "history-geography/intro-seminar": [],
   "history-geography/seminar-thesis": [],
-  "history-geography/course-choice": [
-   {
-    "mid": "03",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "04",
-    "score": 0.0,
-    "how": "group"
-   }
-  ],
+  "history-geography/course-choice": [],
   "history-geography/history-intro": [
    {
-    "mid": "03",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "04",
-    "score": 0.0,
-    "how": "group"
+    "code": "03010",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "history-geography/survey-all-regions": [
    {
     "code": "03020",
-    "score": 0.5,
-    "how": "match"
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "03030",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "03040",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "history-geography/archaeology": [
    {
     "code": "03050",
     "score": 1.0,
-    "how": "match"
+    "how": "manual"
    }
   ],
   "history-geography/source-reading": [
    {
-    "mid": "03",
-    "score": 0.0,
-    "how": "group"
+    "code": "03010",
+    "score": 1.0,
+    "how": "manual"
    },
    {
-    "mid": "04",
-    "score": 0.0,
-    "how": "group"
+    "code": "03020",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "history-geography/archives": [
    {
-    "mid": "03",
-    "score": 0.0,
-    "how": "group"
+    "code": "03070",
+    "score": 1.0,
+    "how": "manual"
    },
    {
-    "mid": "04",
-    "score": 0.0,
-    "how": "group"
+    "code": "90020",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "history-geography/contemporary-history": [
    {
-    "mid": "03",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "04",
-    "score": 0.0,
-    "how": "group"
+    "code": "03010",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
-  "history-geography/field-trip": [
-   {
-    "mid": "03",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "04",
-    "score": 0.0,
-    "how": "group"
-   }
-  ],
+  "history-geography/field-trip": [],
   "history-geography/geography-intro": [
    {
     "code": "04010",
     "score": 1.0,
-    "how": "match"
+    "how": "manual"
    },
    {
     "code": "04020",
     "score": 1.0,
-    "how": "match"
+    "how": "manual"
    }
   ],
-  "history-geography/field-practice": [],
+  "history-geography/field-practice": [
+   {
+    "code": "04020",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
   "history-geography/civics-intro": [
    {
+    "code": "05010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
     "code": "06010",
-    "score": 0.9,
-    "how": "cross"
+    "score": 1.0,
+    "how": "manual"
    },
    {
     "code": "08010",
-    "score": 0.9,
-    "how": "cross"
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "humanities-general/intro-seminar": [],
   "humanities-general/seminar-thesis": [],
-  "humanities-general/intro-lectures": [
+  "humanities-general/intro-lectures": [],
+  "humanities-general/academic-writing": [],
+  "humanities-general/two-languages": [
    {
-    "mid": "02",
-    "score": 0.0,
-    "how": "group"
+    "code": "02100",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
-  "humanities-general/academic-writing": [
-   {
-    "mid": "02",
-    "score": 0.0,
-    "how": "group"
-   }
-  ],
-  "humanities-general/two-languages": [],
-  "humanities-general/major-choice": [
-   {
-    "mid": "02",
-    "score": 0.0,
-    "how": "group"
-   }
-  ],
+  "humanities-general/major-choice": [],
   "humanities-general/info-processing": [
    {
     "code": "60010",
-    "score": 0.9,
-    "how": "cross"
-   },
-   {
-    "code": "61010",
-    "score": 0.9,
-    "how": "cross"
+    "score": 1.0,
+    "how": "manual"
    }
   ],
-  "humanities-general/academic-skills": [
-   {
-    "mid": "02",
-    "score": 0.0,
-    "how": "group"
-   }
-  ],
+  "humanities-general/academic-skills": [],
   "humanities-general/japanese-lit": [
    {
     "code": "02010",
     "score": 1.0,
-    "how": "match"
-   },
-   {
-    "code": "02070",
-    "score": 0.5,
-    "how": "match"
-   },
-   {
-    "code": "02090",
-    "score": 0.5,
-    "how": "match"
+    "how": "manual"
    }
   ],
   "humanities-general/foreign-lit": [
    {
-    "code": "02020",
-    "score": 0.5,
-    "how": "match"
+    "code": "02040",
+    "score": 1.0,
+    "how": "manual"
    },
    {
-    "code": "02100",
-    "score": 0.5,
-    "how": "match"
+    "code": "02030",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "humanities-general/theatre": [
    {
-    "mid": "02",
-    "score": 0.0,
-    "how": "group"
+    "code": "01070",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "01050",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "humanities-general/media-culture": [
    {
-    "mid": "02",
-    "score": 0.0,
-    "how": "group"
+    "code": "02050",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "90020",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "humanities-general/literary-thought": [
    {
-    "mid": "02",
-    "score": 0.0,
-    "how": "group"
+    "code": "02050",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "01040",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "humanities-general/foreign-language": [
    {
     "code": "02100",
-    "score": 0.5,
-    "how": "match"
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "humanities-general/history": [
    {
-    "mid": "02",
-    "score": 0.0,
-    "how": "group"
+    "code": "03010",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "humanities-general/philosophy": [
    {
-    "mid": "02",
-    "score": 0.0,
-    "how": "group"
+    "code": "01010",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "humanities-general/sociology": [
    {
-    "code": "90020",
+    "code": "08010",
     "score": 1.0,
-    "how": "match"
-   },
-   {
-    "code": "01080",
-    "score": 0.9,
-    "how": "cross"
-   },
-   {
-    "code": "05040",
-    "score": 0.9,
-    "how": "cross"
+    "how": "manual"
    }
   ],
   "humanities-general/psychology": [
    {
+    "code": "10040",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
     "code": "10010",
-    "score": 0.9,
-    "how": "cross"
-   },
-   {
-    "code": "10020",
-    "score": 0.9,
-    "how": "cross"
-   },
-   {
-    "code": "10030",
-    "score": 0.9,
-    "how": "cross"
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "humanities-general/education": [
    {
-    "code": "02090",
-    "score": 1.0,
-    "how": "match"
-   },
-   {
-    "code": "02100",
-    "score": 1.0,
-    "how": "match"
-   },
-   {
     "code": "09010",
-    "score": 0.9,
-    "how": "cross"
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "humanities-general/library-info": [
    {
     "code": "90020",
     "score": 1.0,
-    "how": "match"
-   },
-   {
-    "code": "60010",
-    "score": 0.9,
-    "how": "cross"
+    "how": "manual"
    }
   ],
   "humanities-general/archaeology": [
    {
     "code": "03050",
-    "score": 0.9,
-    "how": "cross"
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "humanities-general/art-history": [
    {
     "code": "01060",
-    "score": 0.9,
-    "how": "cross"
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "01050",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
-  "information-computer/programming": [],
+  "information-computer/programming": [
+   {
+    "code": "60050",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
   "information-computer/algorithms": [
    {
-    "code": "60080",
-    "score": 0.4,
-    "how": "match"
+    "code": "60010",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "information-computer/discrete-math": [
    {
     "code": "60010",
     "score": 1.0,
-    "how": "match"
+    "how": "manual"
    },
    {
-    "code": "60100",
-    "score": 0.5,
-    "how": "match"
+    "code": "60020",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "information-computer/computer-arch": [
    {
-    "code": "61040",
-    "score": 0.36,
-    "how": "match"
+    "code": "60040",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "information-computer/os-systems": [
    {
+    "code": "60040",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
     "code": "60050",
     "score": 1.0,
-    "how": "match"
-   },
-   {
-    "code": "60040",
-    "score": 0.5,
-    "how": "match"
-   },
-   {
-    "code": "62030",
-    "score": 0.5,
-    "how": "match"
+    "how": "manual"
    }
   ],
   "information-computer/network": [
    {
     "code": "60060",
-    "score": 0.83,
-    "how": "match"
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "information-computer/signal": [
    {
-    "mid": "60",
-    "score": 0.0,
-    "how": "group"
+    "code": "21020",
+    "score": 1.0,
+    "how": "manual"
    },
    {
-    "mid": "61",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "62",
-    "score": 0.0,
-    "how": "group"
+    "code": "61010",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "information-computer/software-eng": [
    {
     "code": "60050",
     "score": 1.0,
-    "how": "match"
+    "how": "manual"
    },
    {
     "code": "60080",
     "score": 1.0,
-    "how": "match"
-   },
-   {
-    "code": "02060",
-    "score": 0.9,
-    "how": "cross"
+    "how": "manual"
    }
   ],
   "information-computer/ai-ml": [
    {
-    "code": "60010",
-    "score": 1.0,
-    "how": "match"
-   },
-   {
     "code": "61030",
     "score": 1.0,
-    "how": "match"
+    "how": "manual"
+   },
+   {
+    "code": "61040",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "information-computer/media": [
    {
-    "mid": "60",
-    "score": 0.0,
-    "how": "group"
+    "code": "61010",
+    "score": 1.0,
+    "how": "manual"
    },
    {
-    "mid": "61",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "62",
-    "score": 0.0,
-    "how": "group"
+    "code": "62040",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "information-computer/art-expression": [
    {
-    "mid": "60",
-    "score": 0.0,
-    "how": "group"
+    "code": "61060",
+    "score": 1.0,
+    "how": "manual"
    },
    {
-    "mid": "61",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "62",
-    "score": 0.0,
-    "how": "group"
+    "code": "90010",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "information-computer/hci": [
    {
-    "code": "90030",
+    "code": "61020",
     "score": 1.0,
-    "how": "match"
+    "how": "manual"
    },
    {
-    "code": "61040",
-    "score": 0.36,
-    "how": "match"
+    "code": "90030",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "information-computer/robotics": [
    {
-    "code": "60050",
-    "score": 0.4,
-    "how": "match"
+    "code": "61050",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "20020",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "information-computer/control": [
    {
-    "mid": "60",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "61",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "62",
-    "score": 0.0,
-    "how": "group"
+    "code": "21040",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "information-computer/stats": [
    {
     "code": "60030",
-    "score": 0.5,
-    "how": "match"
-   },
-   {
-    "code": "60080",
-    "score": 0.4,
-    "how": "match"
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "information-computer/modeling": [
    {
-    "code": "12010",
-    "score": 0.9,
-    "how": "cross"
+    "code": "60020",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "60100",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "information-computer/social-info": [
    {
-    "code": "60010",
+    "code": "62020",
     "score": 1.0,
-    "how": "match"
+    "how": "manual"
    },
    {
     "code": "90020",
     "score": 1.0,
-    "how": "match"
-   },
-   {
-    "code": "08010",
-    "score": 0.9,
-    "how": "cross"
+    "how": "manual"
    }
   ],
-  "information-computer/electrical-basics": [],
+  "information-computer/electrical-basics": [
+   {
+    "code": "21010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "21060",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
   "information-computer/math-basics": [
    {
-    "mid": "60",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "61",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "62",
-    "score": 0.0,
-    "how": "group"
+    "code": "12040",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
-  "information-computer/physics-chem-basics": [
-   {
-    "mid": "60",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "61",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "62",
-    "score": 0.0,
-    "how": "group"
-   }
-  ],
+  "information-computer/physics-chem-basics": [],
   "information-computer/info-lab": [],
   "information-computer/pbl": [],
-  "information-computer/intro-overview": [
-   {
-    "mid": "60",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "61",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "62",
-    "score": 0.0,
-    "how": "group"
-   }
-  ],
+  "information-computer/intro-overview": [],
   "information-computer/career": [],
-  "information-computer/tech-writing": [
-   {
-    "mid": "60",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "61",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "62",
-    "score": 0.0,
-    "how": "group"
-   }
-  ],
+  "information-computer/tech-writing": [],
   "information-computer/ethics": [
    {
-    "mid": "60",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "61",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "62",
-    "score": 0.0,
-    "how": "group"
+    "code": "25020",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "information-computer/colloquium": [],
@@ -3130,1260 +2319,883 @@
   "information-computer/research-project": [],
   "japanese/intro-seminar": [],
   "japanese/seminar-thesis": [],
-  "japanese/course-choice": [
-   {
-    "mid": "02",
-    "score": 0.0,
-    "how": "group"
-   }
-  ],
-  "japanese/research-methods": [
-   {
-    "mid": "02",
-    "score": 0.0,
-    "how": "group"
-   }
-  ],
+  "japanese/course-choice": [],
+  "japanese/research-methods": [],
   "japanese/japanese-linguistics": [
    {
     "code": "02070",
     "score": 1.0,
-    "how": "match"
-   },
-   {
-    "code": "02090",
-    "score": 0.67,
-    "how": "match"
-   },
-   {
-    "code": "02010",
-    "score": 0.5,
-    "how": "match"
+    "how": "manual"
    }
   ],
   "japanese/classical-chinese": [
    {
-    "mid": "02",
-    "score": 0.0,
-    "how": "group"
+    "code": "02020",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "japanese/japanese-teaching": [
    {
-    "code": "02070",
-    "score": 1.0,
-    "how": "match"
-   },
-   {
     "code": "02090",
     "score": 1.0,
-    "how": "match"
-   },
-   {
-    "code": "09010",
-    "score": 0.9,
-    "how": "cross"
+    "how": "manual"
    }
   ],
   "japanese/classical-lit": [
    {
-    "mid": "02",
-    "score": 0.0,
-    "how": "group"
+    "code": "02010",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "japanese/modern-lit": [
    {
-    "mid": "02",
-    "score": 0.0,
-    "how": "group"
+    "code": "02010",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "japanese/literary-history": [
    {
     "code": "02010",
     "score": 1.0,
-    "how": "match"
-   },
-   {
-    "code": "02070",
-    "score": 0.5,
-    "how": "match"
+    "how": "manual"
    }
   ],
-  "japanese/english-intensive": [],
-  "japanese/academic-writing": [
+  "japanese/english-intensive": [
    {
-    "mid": "02",
-    "score": 0.0,
-    "how": "group"
+    "code": "02100",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
+  "japanese/academic-writing": [],
   "japanese/ict-literacy": [
    {
-    "mid": "02",
-    "score": 0.0,
-    "how": "group"
+    "code": "60010",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "japanese/creative-writing": [
    {
-    "mid": "02",
-    "score": 0.0,
-    "how": "group"
+    "code": "02050",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "japanese/japanese-lit-survey": [
    {
     "code": "02010",
     "score": 1.0,
-    "how": "match"
-   },
-   {
-    "code": "02070",
-    "score": 0.5,
-    "how": "match"
+    "how": "manual"
    }
   ],
   "japanese/japanese-culture": [
    {
     "code": "02010",
     "score": 1.0,
-    "how": "match"
+    "how": "manual"
    },
    {
-    "code": "02070",
-    "score": 0.5,
-    "how": "match"
+    "code": "04030",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "japanese/comparative-culture": [
    {
-    "mid": "02",
-    "score": 0.0,
-    "how": "group"
+    "code": "02050",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "04030",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "law/legal-intro": [
    {
-    "mid": "05",
-    "score": 0.0,
-    "how": "group"
+    "code": "05010",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "law/constitution": [
    {
-    "mid": "05",
-    "score": 0.0,
-    "how": "group"
+    "code": "05020",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "law/civil-law": [
    {
-    "mid": "05",
-    "score": 0.0,
-    "how": "group"
+    "code": "05060",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "law/criminal-law": [
    {
-    "mid": "05",
-    "score": 0.0,
-    "how": "group"
+    "code": "05050",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "law/commercial-law": [
    {
-    "mid": "05",
-    "score": 0.0,
-    "how": "group"
+    "code": "05060",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "law/procedure": [
    {
-    "mid": "05",
-    "score": 0.0,
-    "how": "group"
+    "code": "05060",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "05050",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "law/intl-law": [
    {
     "code": "05030",
     "score": 1.0,
-    "how": "match"
+    "how": "manual"
    }
   ],
   "law/basic-legal-studies": [
    {
-    "code": "08010",
-    "score": 0.9,
-    "how": "cross"
-   },
-   {
-    "code": "05040",
-    "score": 0.5,
-    "how": "match"
+    "code": "05010",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "law/administrative-law": [
    {
-    "mid": "05",
-    "score": 0.0,
-    "how": "group"
+    "code": "05020",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "law/environmental-law": [
    {
-    "mid": "05",
-    "score": 0.0,
-    "how": "group"
+    "code": "05070",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "64060",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "law/human-rights": [
    {
-    "mid": "05",
-    "score": 0.0,
-    "how": "group"
+    "code": "05020",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "05030",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "law/political-science": [
    {
     "code": "06010",
-    "score": 0.9,
-    "how": "cross"
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "law/economics": [
    {
-    "mid": "05",
-    "score": 0.0,
-    "how": "group"
+    "code": "07010",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "law/social-science-intro": [
    {
     "code": "06010",
-    "score": 0.9,
-    "how": "cross"
+    "score": 1.0,
+    "how": "manual"
    },
    {
-    "code": "08010",
-    "score": 0.9,
-    "how": "cross"
-   },
-   {
-    "code": "05040",
-    "score": 0.5,
-    "how": "match"
+    "code": "07010",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "law/social-research": [
    {
     "code": "08010",
-    "score": 0.9,
-    "how": "cross"
-   },
-   {
-    "code": "05040",
-    "score": 0.5,
-    "how": "match"
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "law/intro-seminar": [],
   "law/seminar-thesis": [],
-  "law/english-intensive": [],
-  "law/course-choice": [
+  "law/english-intensive": [
    {
-    "mid": "05",
-    "score": 0.0,
-    "how": "group"
+    "code": "02100",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
-  "law/legal-writing": [
-   {
-    "code": "02070",
-    "score": 0.9,
-    "how": "cross"
-   }
-  ],
+  "law/course-choice": [],
+  "law/legal-writing": [],
   "law/intl-business-law": [
    {
     "code": "05030",
-    "score": 0.5,
-    "how": "match"
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "05060",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "law/corporate-law": [
    {
-    "mid": "05",
-    "score": 0.0,
-    "how": "group"
-   }
-  ],
-  "liberal-arts-interdisciplinary/english-academic": [],
-  "liberal-arts-interdisciplinary/english-medium": [
+    "code": "05060",
+    "score": 1.0,
+    "how": "manual"
+   },
    {
-    "code": "02080",
-    "score": 0.9,
-    "how": "cross"
+    "code": "05070",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
+  "liberal-arts-interdisciplinary/english-academic": [
+   {
+    "code": "02100",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "liberal-arts-interdisciplinary/english-medium": [],
   "liberal-arts-interdisciplinary/study-abroad-required": [],
-  "liberal-arts-interdisciplinary/asia-study-abroad": [],
+  "liberal-arts-interdisciplinary/asia-study-abroad": [
+   {
+    "code": "80010",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
   "liberal-arts-interdisciplinary/overseas-training": [],
   "liberal-arts-interdisciplinary/global-studies-intro": [
    {
-    "code": "80010",
-    "score": 0.9,
-    "how": "cross"
+    "code": "06020",
+    "score": 1.0,
+    "how": "manual"
    },
    {
-    "code": "06020",
-    "score": 0.9,
-    "how": "cross"
+    "code": "80010",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "liberal-arts-interdisciplinary/thinking-processes": [
    {
-    "mid": "80",
-    "score": 0.0,
-    "how": "group"
+    "code": "01010",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "liberal-arts-interdisciplinary/seminar-thesis": [],
   "liberal-arts-interdisciplinary/seminar-4years": [],
   "liberal-arts-interdisciplinary/tutorial-small": [],
   "liberal-arts-interdisciplinary/leadership": [],
-  "liberal-arts-interdisciplinary/data-literacy": [],
+  "liberal-arts-interdisciplinary/data-literacy": [
+   {
+    "code": "60030",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
   "liberal-arts-interdisciplinary/human-sciences-intro": [
    {
-    "mid": "80",
-    "score": 0.0,
-    "how": "group"
+    "code": "10040",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "08010",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "liberal-arts-interdisciplinary/info-law": [
    {
-    "code": "60010",
-    "score": 0.9,
-    "how": "cross"
+    "code": "05070",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
-  "liberal-arts-interdisciplinary/programming-required": [],
+  "liberal-arts-interdisciplinary/programming-required": [
+   {
+    "code": "60050",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
   "liberal-arts-interdisciplinary/info-tech-basics": [
    {
     "code": "60010",
-    "score": 0.9,
-    "how": "cross"
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "60060",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "liberal-arts-interdisciplinary/science-communication": [
    {
-    "mid": "80",
-    "score": 0.0,
-    "how": "group"
+    "code": "01080",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "liberal-arts-interdisciplinary/science-ethics-elsi": [
    {
-    "code": "08010",
-    "score": 0.9,
-    "how": "cross"
+    "code": "01080",
+    "score": 1.0,
+    "how": "manual"
    },
    {
-    "code": "01080",
-    "score": 0.68,
-    "how": "cross"
+    "code": "01010",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
-  "liberal-arts-interdisciplinary/steam-lab": [
-   {
-    "mid": "80",
-    "score": 0.0,
-    "how": "group"
-   }
-  ],
+  "liberal-arts-interdisciplinary/steam-lab": [],
   "liberal-arts-interdisciplinary/stats-ds": [
    {
-    "mid": "80",
-    "score": 0.0,
-    "how": "group"
-   }
-  ],
-  "liberal-arts-interdisciplinary/christianity": [],
-  "liberal-arts-interdisciplinary/cross-discipline-ge": [
+    "code": "60030",
+    "score": 1.0,
+    "how": "manual"
+   },
    {
-    "code": "08010",
-    "score": 0.9,
-    "how": "cross"
+    "code": "61040",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
-  "liberal-arts-interdisciplinary/major-choice-later": [
+  "liberal-arts-interdisciplinary/christianity": [
    {
-    "mid": "80",
-    "score": 0.0,
-    "how": "group"
+    "code": "01030",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
+  "liberal-arts-interdisciplinary/cross-discipline-ge": [],
+  "liberal-arts-interdisciplinary/major-choice-later": [],
   "liberal-arts-interdisciplinary/econ-issues-world": [
    {
-    "mid": "80",
-    "score": 0.0,
-    "how": "group"
-   }
-  ],
-  "liberal-arts-interdisciplinary/clusters": [
+    "code": "07040",
+    "score": 1.0,
+    "how": "manual"
+   },
    {
-    "mid": "80",
-    "score": 0.0,
-    "how": "group"
+    "code": "06020",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
+  "liberal-arts-interdisciplinary/clusters": [],
   "mathematics/linear-algebra": [
    {
     "code": "11010",
     "score": 1.0,
-    "how": "match"
+    "how": "manual"
+   },
+   {
+    "code": "12040",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "mathematics/calculus": [
    {
     "code": "12010",
     "score": 1.0,
-    "how": "match"
+    "how": "manual"
    }
   ],
   "mathematics/sets-topology": [
    {
-    "mid": "11",
-    "score": 0.0,
-    "how": "group"
+    "code": "12030",
+    "score": 1.0,
+    "how": "manual"
    },
    {
-    "mid": "12",
-    "score": 0.0,
-    "how": "group"
+    "code": "11020",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "mathematics/algebra": [
    {
     "code": "11010",
     "score": 1.0,
-    "how": "match"
+    "how": "manual"
    }
   ],
   "mathematics/geometry": [
    {
     "code": "11020",
     "score": 1.0,
-    "how": "match"
+    "how": "manual"
    }
   ],
   "mathematics/analysis": [
    {
     "code": "12010",
     "score": 1.0,
-    "how": "match"
+    "how": "manual"
+   },
+   {
+    "code": "12020",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "mathematics/stats": [
    {
     "code": "12040",
-    "score": 0.5,
-    "how": "match"
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "mathematics/programming": [
    {
-    "mid": "11",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "12",
-    "score": 0.0,
-    "how": "group"
+    "code": "60050",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "mathematics/numerical": [
    {
-    "code": "12010",
+    "code": "12040",
     "score": 1.0,
-    "how": "match"
+    "how": "manual"
+   },
+   {
+    "code": "60100",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "mathematics/applied-math": [
    {
     "code": "12040",
-    "score": 0.67,
-    "how": "match"
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "mathematics/kokyu": [],
   "mathematics/seminar-thesis": [],
   "mathematics/research-project": [],
   "mathematics/science-lab": [],
-  "mathematics/second-language": [],
-  "mathematics/gatekeeping": [
+  "mathematics/second-language": [
    {
-    "mid": "11",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "12",
-    "score": 0.0,
-    "how": "group"
+    "code": "02100",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
+  "mathematics/gatekeeping": [],
   "mathematics/math-ed": [
    {
-    "code": "09010",
-    "score": 0.9,
-    "how": "cross"
+    "code": "09040",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "mechanical-aerospace/mech-4": [
    {
     "code": "18010",
-    "score": 0.5,
-    "how": "match"
+    "score": 1.0,
+    "how": "manual"
    },
    {
     "code": "19010",
-    "score": 0.5,
-    "how": "match"
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "19020",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "20010",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "mechanical-aerospace/materials": [
    {
     "code": "18010",
     "score": 1.0,
-    "how": "match"
+    "how": "manual"
    }
   ],
   "mechanical-aerospace/design-drawing": [
    {
     "code": "18030",
-    "score": 0.5,
-    "how": "match"
+    "score": 1.0,
+    "how": "manual"
    }
   ],
-  "mechanical-aerospace/machining": [],
-  "mechanical-aerospace/mech-lab": [
+  "mechanical-aerospace/machining": [
    {
-    "mid": "18",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "19",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "20",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "24",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "90",
-    "score": 0.0,
-    "how": "group"
+    "code": "18020",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
+  "mechanical-aerospace/mech-lab": [],
   "mechanical-aerospace/control": [
    {
-    "mid": "18",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "19",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "20",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "24",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "90",
-    "score": 0.0,
-    "how": "group"
+    "code": "21040",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "mechanical-aerospace/mechatronics": [
    {
     "code": "20010",
     "score": 1.0,
-    "how": "match"
+    "how": "manual"
    }
   ],
   "mechanical-aerospace/aero": [
    {
     "code": "24010",
-    "score": 0.75,
-    "how": "match"
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "mechanical-aerospace/precision": [
    {
     "code": "21030",
-    "score": 0.9,
-    "how": "cross"
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "18020",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "mechanical-aerospace/heat-transfer": [
    {
     "code": "19020",
     "score": 1.0,
-    "how": "match"
+    "how": "manual"
    }
   ],
-  "mechanical-aerospace/electrical-basics": [],
+  "mechanical-aerospace/electrical-basics": [
+   {
+    "code": "21010",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
   "mechanical-aerospace/shape-info": [
    {
-    "code": "60010",
-    "score": 0.9,
-    "how": "cross"
+    "code": "18030",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "mechanical-aerospace/pbl": [],
   "mechanical-aerospace/design-thinking": [
    {
     "code": "90010",
-    "score": 0.9,
-    "how": "cross"
+    "score": 1.0,
+    "how": "manual"
    }
   ],
-  "mechanical-aerospace/intro-overview": [
-   {
-    "mid": "18",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "19",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "20",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "24",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "90",
-    "score": 0.0,
-    "how": "group"
-   }
-  ],
+  "mechanical-aerospace/intro-overview": [],
   "mechanical-aerospace/math-basics": [
    {
-    "code": "12010",
-    "score": 0.9,
-    "how": "cross"
+    "code": "12040",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
-  "mechanical-aerospace/physics-chem-basics": [
-   {
-    "mid": "18",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "19",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "20",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "24",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "90",
-    "score": 0.0,
-    "how": "group"
-   }
-  ],
+  "mechanical-aerospace/physics-chem-basics": [],
   "mechanical-aerospace/programming": [
    {
-    "mid": "18",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "19",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "20",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "24",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "90",
-    "score": 0.0,
-    "how": "group"
+    "code": "60050",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "mechanical-aerospace/making": [],
   "mechanical-aerospace/ethics": [
    {
-    "mid": "18",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "19",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "20",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "24",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "90",
-    "score": 0.0,
-    "how": "group"
+    "code": "25020",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "mechanical-aerospace/colloquium": [],
   "mechanical-aerospace/seminar-thesis": [],
   "mechanical-aerospace/research-project": [],
   "medicine/early-exposure": [],
-  "medicine/student-research": [
-   {
-    "mid": "46",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "48",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "49",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "50",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "51",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "52",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "53",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "54",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "55",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "56",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "58",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "90",
-    "score": 0.0,
-    "how": "group"
-   }
-  ],
+  "medicine/student-research": [],
   "medicine/ipe": [
    {
-    "mid": "46",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "48",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "49",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "50",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "51",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "52",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "53",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "54",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "55",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "56",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "58",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "90",
-    "score": 0.0,
-    "how": "group"
+    "code": "58010",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "medicine/professionalism": [
    {
-    "code": "09010",
-    "score": 0.9,
-    "how": "cross"
+    "code": "58010",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
-  "medicine/science-pbl": [
-   {
-    "mid": "46",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "48",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "49",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "50",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "51",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "52",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "53",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "54",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "55",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "56",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "58",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "90",
-    "score": 0.0,
-    "how": "group"
-   }
-  ],
+  "medicine/science-pbl": [],
   "medicine/ai-bigdata": [
    {
-    "mid": "46",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "48",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "49",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "50",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "51",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "52",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "53",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "54",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "55",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "56",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "58",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "90",
-    "score": 0.0,
-    "how": "group"
+    "code": "62010",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
-  "medicine/craft-talk": [
-   {
-    "mid": "46",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "48",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "49",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "50",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "51",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "52",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "53",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "54",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "55",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "56",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "58",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "90",
-    "score": 0.0,
-    "how": "group"
-   }
-  ],
+  "medicine/craft-talk": [],
   "nursing-health/caring": [
    {
-    "mid": "58",
-    "score": 0.0,
-    "how": "group"
+    "code": "58050",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "nursing-health/critical-thinking": [
    {
-    "mid": "58",
-    "score": 0.0,
-    "how": "group"
+    "code": "58050",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "nursing-health/cross-cultural-health": [
    {
-    "mid": "58",
-    "score": 0.0,
-    "how": "group"
+    "code": "58030",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "04030",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
-  "nursing-health/skills-lab": [],
-  "nursing-health/global-health": [
+  "nursing-health/skills-lab": [
    {
     "code": "58050",
     "score": 1.0,
-    "how": "match"
+    "how": "manual"
+   }
+  ],
+  "nursing-health/global-health": [
+   {
+    "code": "58030",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "58080",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "nursing-health/nursing-project": [],
   "nursing-health/ipe": [
    {
-    "mid": "58",
-    "score": 0.0,
-    "how": "group"
+    "code": "58010",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "nursing-health/ai-bigdata": [
    {
-    "mid": "58",
-    "score": 0.0,
-    "how": "group"
+    "code": "62010",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "nursing-health/lab-medicine": [
    {
-    "mid": "58",
-    "score": 0.0,
-    "how": "group"
-   }
-  ],
-  "nursing-health/courses-tracks": [
+    "code": "90130",
+    "score": 1.0,
+    "how": "manual"
+   },
    {
-    "mid": "58",
-    "score": 0.0,
-    "how": "group"
+    "code": "49010",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
+  "nursing-health/courses-tracks": [],
   "nursing-health/env-public-health": [
    {
-    "mid": "58",
-    "score": 0.0,
-    "how": "group"
+    "code": "58030",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "63030",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "pharmacy/organic-chem": [
    {
-    "mid": "47",
-    "score": 0.0,
-    "how": "group"
+    "code": "47010",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "pharmacy/analytical-physchem": [
    {
-    "code": "32010",
-    "score": 0.9,
-    "how": "cross"
-   },
-   {
-    "code": "34020",
-    "score": 0.9,
-    "how": "cross"
-   },
-   {
     "code": "47020",
-    "score": 0.75,
-    "how": "match"
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "pharmacy/biochem-molbio": [
    {
+    "code": "47030",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
     "code": "43010",
-    "score": 0.9,
-    "how": "cross"
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "pharmacy/physiology": [
    {
     "code": "48020",
-    "score": 0.9,
-    "how": "cross"
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "48010",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "pharmacy/pharmacology": [
    {
     "code": "47040",
     "score": 1.0,
-    "how": "match"
-   },
-   {
-    "code": "48030",
-    "score": 0.9,
-    "how": "cross"
+    "how": "manual"
    }
   ],
   "pharmacy/pharmaceutics": [
    {
-    "mid": "47",
-    "score": 0.0,
-    "how": "group"
+    "code": "47060",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "pharmacy/hygiene": [
    {
-    "mid": "47",
-    "score": 0.0,
-    "how": "group"
+    "code": "47030",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "58020",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "pharmacy/pathophysiology": [
    {
-    "mid": "47",
-    "score": 0.0,
-    "how": "group"
+    "code": "47060",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "pharmacy/natural-products": [
    {
-    "mid": "47",
-    "score": 0.0,
-    "how": "group"
+    "code": "47050",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
-  "pharmacy/clinical-practice": [],
+  "pharmacy/clinical-practice": [
+   {
+    "code": "47060",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
   "pharmacy/regulatory": [
    {
-    "mid": "47",
-    "score": 0.0,
-    "how": "group"
+    "code": "47060",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "90140",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "pharmacy/drug-info": [
    {
-    "code": "60010",
-    "score": 0.9,
-    "how": "cross"
+    "code": "47060",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "62010",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "pharmacy/communication": [
    {
     "code": "47060",
-    "score": 0.5,
-    "how": "match"
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "58010",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "pharmacy/self-medication": [
    {
-    "mid": "47",
-    "score": 0.0,
-    "how": "group"
+    "code": "47060",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
-  "pharmacy/early-exposure": [
-   {
-    "mid": "47",
-    "score": 0.0,
-    "how": "group"
-   }
-  ],
+  "pharmacy/early-exposure": [],
   "pharmacy/career": [],
   "pharmacy/pharm-lab": [],
   "pharmacy/seminar-thesis": [],
@@ -4391,492 +3203,217 @@
   "philosophy-religion/seminar-thesis": [],
   "philosophy-religion/christianity-intro": [
    {
-    "mid": "01",
-    "score": 0.0,
-    "how": "group"
+    "code": "01030",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "philosophy-religion/bible": [
    {
-    "mid": "01",
-    "score": 0.0,
-    "how": "group"
+    "code": "01030",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "philosophy-religion/christian-ethics": [
    {
+    "code": "01030",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
     "code": "01010",
-    "score": 0.5,
-    "how": "match"
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "philosophy-religion/church-history": [
    {
-    "mid": "01",
-    "score": 0.0,
-    "how": "group"
+    "code": "01030",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "03040",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "philosophy-religion/academic-skills": [],
-  "philosophy-religion/ministry-practice": [],
+  "philosophy-religion/ministry-practice": [
+   {
+    "code": "01030",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
   "philosophy-religion/philosophy-intro": [
    {
-    "mid": "01",
-    "score": 0.0,
-    "how": "group"
+    "code": "01010",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "philosophy-religion/history-of-philosophy": [
    {
-    "mid": "01",
-    "score": 0.0,
-    "how": "group"
+    "code": "01010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "01040",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "philosophy-religion/metaphysics": [
    {
-    "mid": "01",
-    "score": 0.0,
-    "how": "group"
+    "code": "01010",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "philosophy-religion/ethics": [
    {
     "code": "01010",
     "score": 1.0,
-    "how": "match"
+    "how": "manual"
    }
   ],
   "philosophy-religion/aesthetics": [
    {
-    "mid": "01",
-    "score": 0.0,
-    "how": "group"
+    "code": "01050",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "philosophy-religion/classical-language": [
    {
-    "mid": "01",
-    "score": 0.0,
-    "how": "group"
+    "code": "02040",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "01010",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "philosophy-religion/logic": [
    {
-    "mid": "01",
-    "score": 0.0,
-    "how": "group"
+    "code": "01010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "12030",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "philosophy-religion/history-of-thought": [
    {
     "code": "01040",
     "score": 1.0,
-    "how": "match"
+    "how": "manual"
    }
   ],
   "physics-astronomy-earth/mechanics": [
    {
-    "mid": "13",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "14",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "15",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "16",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "17",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "28",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "29",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "30",
-    "score": 0.0,
-    "how": "group"
+    "code": "13010",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "physics-astronomy-earth/em": [
    {
-    "mid": "13",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "14",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "15",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "16",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "17",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "28",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "29",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "30",
-    "score": 0.0,
-    "how": "group"
+    "code": "13010",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "physics-astronomy-earth/quantum": [
    {
-    "code": "80040",
-    "score": 0.5,
-    "how": "match"
+    "code": "13010",
+    "score": 1.0,
+    "how": "manual"
    },
    {
-    "code": "30020",
-    "score": 0.5,
-    "how": "match"
+    "code": "13020",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "physics-astronomy-earth/stat-mech": [
    {
-    "mid": "13",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "14",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "15",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "16",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "17",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "28",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "29",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "30",
-    "score": 0.0,
-    "how": "group"
+    "code": "13010",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "physics-astronomy-earth/analytical-mech": [
    {
-    "code": "12010",
-    "score": 0.9,
-    "how": "cross"
+    "code": "13010",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "physics-astronomy-earth/math-physics": [
    {
-    "mid": "13",
-    "score": 0.0,
-    "how": "group"
+    "code": "13010",
+    "score": 1.0,
+    "how": "manual"
    },
    {
-    "mid": "14",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "15",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "16",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "17",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "28",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "29",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "30",
-    "score": 0.0,
-    "how": "group"
+    "code": "12010",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "physics-astronomy-earth/waves": [
    {
-    "mid": "13",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "14",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "15",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "16",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "17",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "28",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "29",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "30",
-    "score": 0.0,
-    "how": "group"
+    "code": "13010",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "physics-astronomy-earth/relativity": [
    {
-    "mid": "13",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "14",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "15",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "16",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "17",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "28",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "29",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "30",
-    "score": 0.0,
-    "how": "group"
+    "code": "15010",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "physics-astronomy-earth/optics-solid": [
    {
     "code": "13020",
-    "score": 0.75,
-    "how": "match"
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "13030",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
-  "physics-astronomy-earth/phys-lab": [
-   {
-    "mid": "13",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "14",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "15",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "16",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "17",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "28",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "29",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "30",
-    "score": 0.0,
-    "how": "group"
-   }
-  ],
+  "physics-astronomy-earth/phys-lab": [],
   "physics-astronomy-earth/programming": [
    {
-    "mid": "13",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "14",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "15",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "16",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "17",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "28",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "29",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "30",
-    "score": 0.0,
-    "how": "group"
+    "code": "60050",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "physics-astronomy-earth/electric-circuits": [
    {
-    "mid": "13",
-    "score": 0.0,
-    "how": "group"
+    "code": "21010",
+    "score": 1.0,
+    "how": "manual"
    },
    {
-    "mid": "14",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "15",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "16",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "17",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "28",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "29",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "30",
-    "score": 0.0,
-    "how": "group"
+    "code": "21060",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "physics-astronomy-earth/measurement": [],
@@ -4884,679 +3421,708 @@
   "physics-astronomy-earth/colloquium": [],
   "physics-astronomy-earth/seminar-thesis": [],
   "physics-astronomy-earth/research-project": [],
-  "physics-astronomy-earth/astronomy": [],
+  "physics-astronomy-earth/astronomy": [
+   {
+    "code": "16010",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
   "physics-astronomy-earth/earth-planet": [
    {
+    "code": "17040",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
     "code": "17010",
-    "score": 0.5,
-    "how": "match"
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "17020",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
-  "physics-astronomy-earth/field-work": [],
+  "physics-astronomy-earth/field-work": [
+   {
+    "code": "17040",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
   "physics-astronomy-earth/data-analysis": [
    {
-    "code": "12010",
-    "score": 0.9,
-    "how": "cross"
+    "code": "17010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "60100",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
-  "physics-astronomy-earth/biology-track": [],
+  "physics-astronomy-earth/biology-track": [
+   {
+    "code": "44040",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "45040",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
   "policy-interdisciplinary-social/intro-seminar": [],
   "policy-interdisciplinary-social/writing": [],
   "policy-interdisciplinary-social/stats": [
    {
-    "code": "07030",
-    "score": 0.9,
-    "how": "cross"
-   },
-   {
-    "code": "12040",
-    "score": 0.9,
-    "how": "cross"
-   },
-   {
     "code": "60030",
-    "score": 0.9,
-    "how": "cross"
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "policy-interdisciplinary-social/social-science-intro": [
    {
-    "code": "06010",
-    "score": 0.9,
-    "how": "cross"
-   },
-   {
-    "code": "07080",
-    "score": 0.9,
-    "how": "cross"
-   },
-   {
     "code": "08010",
-    "score": 0.9,
-    "how": "cross"
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "06010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "07010",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "policy-interdisciplinary-social/seminar-thesis": [],
   "policy-interdisciplinary-social/policy-intro": [
    {
-    "code": "07040",
-    "score": 0.9,
-    "how": "cross"
+    "code": "06010",
+    "score": 1.0,
+    "how": "manual"
    },
    {
-    "code": "64060",
-    "score": 0.9,
-    "how": "cross"
+    "code": "07040",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
-  "policy-interdisciplinary-social/community": [],
+  "policy-interdisciplinary-social/community": [
+   {
+    "code": "08010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "08020",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
   "policy-interdisciplinary-social/social-research": [
    {
     "code": "08010",
-    "score": 0.9,
-    "how": "cross"
+    "score": 1.0,
+    "how": "manual"
    }
   ],
-  "policy-interdisciplinary-social/culture-policy": [],
+  "policy-interdisciplinary-social/culture-policy": [
+   {
+    "code": "01050",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "90020",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
   "policy-interdisciplinary-social/info-science": [
    {
     "code": "60010",
-    "score": 0.9,
-    "how": "cross"
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "60030",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "policy-interdisciplinary-social/free-choice": [],
-  "policy-interdisciplinary-social/english-intensive": [],
+  "policy-interdisciplinary-social/english-intensive": [
+   {
+    "code": "02100",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
   "policy-interdisciplinary-social/course-choice": [],
   "politics-ir/political-science": [
    {
     "code": "06010",
     "score": 1.0,
-    "how": "match"
+    "how": "manual"
    }
   ],
   "politics-ir/political-theory": [
    {
     "code": "06010",
     "score": 1.0,
-    "how": "match"
+    "how": "manual"
+   },
+   {
+    "code": "01040",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "politics-ir/comparative-politics": [
    {
-    "code": "80010",
-    "score": 1.0,
-    "how": "match"
-   },
-   {
     "code": "06010",
     "score": 1.0,
-    "how": "match"
+    "how": "manual"
+   },
+   {
+    "code": "80010",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "politics-ir/ir": [
    {
-    "code": "06010",
-    "score": 1.0,
-    "how": "match"
-   },
-   {
     "code": "06020",
     "score": 1.0,
-    "how": "match"
+    "how": "manual"
    }
   ],
   "politics-ir/japanese-politics": [
    {
     "code": "06010",
     "score": 1.0,
-    "how": "match"
+    "how": "manual"
    }
   ],
   "politics-ir/public-admin": [
    {
-    "mid": "06",
-    "score": 0.0,
-    "how": "group"
+    "code": "06010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "05020",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "politics-ir/constitution": [
    {
-    "mid": "06",
-    "score": 0.0,
-    "how": "group"
+    "code": "05020",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "politics-ir/law-basics": [
    {
-    "mid": "06",
-    "score": 0.0,
-    "how": "group"
+    "code": "05010",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "politics-ir/economics": [
    {
-    "mid": "06",
-    "score": 0.0,
-    "how": "group"
+    "code": "07010",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "politics-ir/stats": [
    {
     "code": "07030",
-    "score": 0.9,
-    "how": "cross"
-   },
-   {
-    "code": "12040",
-    "score": 0.9,
-    "how": "cross"
+    "score": 1.0,
+    "how": "manual"
    },
    {
     "code": "60030",
-    "score": 0.9,
-    "how": "cross"
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "politics-ir/sociology": [
    {
     "code": "08010",
-    "score": 0.9,
-    "how": "cross"
+    "score": 1.0,
+    "how": "manual"
    },
    {
     "code": "10010",
-    "score": 0.9,
-    "how": "cross"
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "politics-ir/public-philosophy": [
    {
-    "mid": "06",
-    "score": 0.0,
-    "how": "group"
+    "code": "01010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "06010",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "politics-ir/game-theory": [
    {
-    "mid": "06",
-    "score": 0.0,
-    "how": "group"
+    "code": "07010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "06010",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "politics-ir/math": [
    {
-    "mid": "06",
-    "score": 0.0,
-    "how": "group"
+    "code": "12040",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "politics-ir/intro-seminar": [],
-  "politics-ir/english-intensive": [],
-  "politics-ir/course-choice": [
+  "politics-ir/english-intensive": [
    {
-    "mid": "06",
-    "score": 0.0,
-    "how": "group"
+    "code": "02100",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
-  "politics-ir/writing": [
-   {
-    "mid": "06",
-    "score": 0.0,
-    "how": "group"
-   }
-  ],
-  "politics-ir/field-spread": [
-   {
-    "mid": "06",
-    "score": 0.0,
-    "how": "group"
-   }
-  ],
+  "politics-ir/course-choice": [],
+  "politics-ir/writing": [],
+  "politics-ir/field-spread": [],
   "psychology/intro-seminar": [],
   "psychology/seminar-thesis": [],
-  "psychology/course-choice": [
-   {
-    "mid": "10",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "51",
-    "score": 0.0,
-    "how": "group"
-   }
-  ],
+  "psychology/course-choice": [],
   "psychology/research-methods": [
    {
-    "mid": "10",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "51",
-    "score": 0.0,
-    "how": "group"
+    "code": "10040",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "psychology/psych-intro": [
    {
+    "code": "10040",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
     "code": "10010",
     "score": 1.0,
-    "how": "match"
-   },
-   {
-    "code": "10020",
-    "score": 1.0,
-    "how": "match"
-   },
-   {
-    "code": "10030",
-    "score": 1.0,
-    "how": "match"
+    "how": "manual"
    }
   ],
   "psychology/psych-stats": [
    {
-    "mid": "10",
-    "score": 0.0,
-    "how": "group"
+    "code": "10040",
+    "score": 1.0,
+    "how": "manual"
    },
    {
-    "mid": "51",
-    "score": 0.0,
-    "how": "group"
+    "code": "60030",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
-  "psychology/experiment": [],
+  "psychology/experiment": [
+   {
+    "code": "10040",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
   "psychology/psych-theory": [
    {
-    "mid": "10",
-    "score": 0.0,
-    "how": "group"
+    "code": "10040",
+    "score": 1.0,
+    "how": "manual"
    },
    {
-    "mid": "51",
-    "score": 0.0,
-    "how": "group"
+    "code": "90030",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "psychology/mind-issues": [
    {
-    "mid": "10",
-    "score": 0.0,
-    "how": "group"
+    "code": "10030",
+    "score": 1.0,
+    "how": "manual"
    },
    {
-    "mid": "51",
-    "score": 0.0,
-    "how": "group"
+    "code": "10010",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
-  "psychology/career-psych": [],
+  "psychology/career-psych": [
+   {
+    "code": "10010",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
   "psychology/literature-reading": [
    {
-    "mid": "10",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "51",
-    "score": 0.0,
-    "how": "group"
+    "code": "10040",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "psychology/brain-science": [
    {
-    "mid": "10",
-    "score": 0.0,
-    "how": "group"
+    "code": "51020",
+    "score": 1.0,
+    "how": "manual"
    },
    {
-    "mid": "51",
-    "score": 0.0,
-    "how": "group"
+    "code": "46030",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "psychology/data-science": [
    {
-    "mid": "10",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "51",
-    "score": 0.0,
-    "how": "group"
+    "code": "60030",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "psychology/clinical-psych": [
    {
     "code": "10030",
     "score": 1.0,
-    "how": "match"
+    "how": "manual"
    }
   ],
   "psychology/community-psych": [
    {
-    "mid": "10",
-    "score": 0.0,
-    "how": "group"
+    "code": "10030",
+    "score": 1.0,
+    "how": "manual"
    },
    {
-    "mid": "51",
-    "score": 0.0,
-    "how": "group"
+    "code": "08020",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "psychology/social-work": [
    {
-    "mid": "10",
-    "score": 0.0,
-    "how": "group"
-   },
-   {
-    "mid": "51",
-    "score": 0.0,
-    "how": "group"
+    "code": "08020",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "sociology-media/soc-theory": [
    {
     "code": "08010",
     "score": 1.0,
-    "how": "match"
+    "how": "manual"
    }
   ],
   "sociology-media/social-research": [
    {
     "code": "08010",
     "score": 1.0,
-    "how": "match"
+    "how": "manual"
    }
   ],
   "sociology-media/intro-seminar": [],
   "sociology-media/seminar-thesis": [],
   "sociology-media/communication": [
    {
-    "mid": "08",
-    "score": 0.0,
-    "how": "group"
+    "code": "08010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "10010",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "sociology-media/media": [
    {
     "code": "08010",
     "score": 1.0,
-    "how": "match"
+    "how": "manual"
+   },
+   {
+    "code": "90020",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "sociology-media/info-science": [
    {
     "code": "60010",
-    "score": 0.9,
-    "how": "cross"
-   },
-   {
-    "code": "61040",
-    "score": 0.72,
-    "how": "cross"
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "sociology-media/stats": [
    {
-    "code": "07030",
-    "score": 0.9,
-    "how": "cross"
-   },
-   {
-    "code": "12040",
-    "score": 0.9,
-    "how": "cross"
-   },
-   {
     "code": "60030",
-    "score": 0.9,
-    "how": "cross"
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "sociology-media/human-science": [
    {
-    "mid": "08",
-    "score": 0.0,
-    "how": "group"
+    "code": "10040",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "sociology-media/social-science-intro": [
    {
     "code": "08010",
     "score": 1.0,
-    "how": "match"
+    "how": "manual"
    },
    {
-    "code": "08020",
-    "score": 0.5,
-    "how": "match"
-   }
-  ],
-  "sociology-media/interdisciplinary-intro": [
-   {
-    "mid": "08",
-    "score": 0.0,
-    "how": "group"
-   }
-  ],
-  "sociology-media/field-spread": [
-   {
-    "code": "08010",
+    "code": "06010",
     "score": 1.0,
-    "how": "match"
+    "how": "manual"
+   },
+   {
+    "code": "07010",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
+  "sociology-media/interdisciplinary-intro": [],
+  "sociology-media/field-spread": [],
   "sociology-media/psychology": [
    {
+    "code": "10040",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
     "code": "10010",
-    "score": 0.9,
-    "how": "cross"
-   },
-   {
-    "code": "10020",
-    "score": 0.9,
-    "how": "cross"
-   },
-   {
-    "code": "10030",
-    "score": 0.9,
-    "how": "cross"
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "sociology-media/philosophy": [
    {
-    "mid": "08",
-    "score": 0.0,
-    "how": "group"
+    "code": "01010",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
-  "sociology-media/faculty-intro": [
-   {
-    "mid": "08",
-    "score": 0.0,
-    "how": "group"
-   }
-  ],
-  "sociology-media/course-choice": [
-   {
-    "mid": "08",
-    "score": 0.0,
-    "how": "group"
-   }
-  ],
+  "sociology-media/faculty-intro": [],
+  "sociology-media/course-choice": [],
   "sports-health/sport-science-core": [
    {
     "code": "59020",
     "score": 1.0,
-    "how": "match"
+    "how": "manual"
    },
    {
-    "code": "08010",
-    "score": 0.9,
-    "how": "cross"
-   },
-   {
-    "code": "48010",
-    "score": 0.9,
-    "how": "cross"
+    "code": "59030",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
-  "sports-health/courses-tracks": [
+  "sports-health/courses-tracks": [],
+  "sports-health/sportsmanship-leadership": [
    {
-    "mid": "59",
-    "score": 0.0,
-    "how": "group"
+    "code": "59030",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
-  "sports-health/sportsmanship-leadership": [],
   "sports-health/workshop-practice": [],
   "sports-health/seminar-thesis": [],
   "sports-health/sport-business": [
    {
     "code": "59020",
-    "score": 0.75,
-    "how": "match"
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "07080",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "sports-health/health-design": [
    {
-    "code": "90010",
-    "score": 0.9,
-    "how": "cross"
+    "code": "59040",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
-  "sports-health/sport-practice-intro": [],
+  "sports-health/sport-practice-intro": [
+   {
+    "code": "59030",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
   "sports-health/tutorial-english": [],
   "systems-management-eng/or": [
    {
-    "mid": "25",
-    "score": 0.0,
-    "how": "group"
+    "code": "25010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "12040",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "systems-management-eng/stats": [
    {
-    "code": "12010",
-    "score": 0.9,
-    "how": "cross"
+    "code": "60030",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "12040",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "systems-management-eng/production": [
    {
-    "mid": "25",
-    "score": 0.0,
-    "how": "group"
+    "code": "18020",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "25010",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "systems-management-eng/quality": [
    {
-    "mid": "25",
-    "score": 0.0,
-    "how": "group"
+    "code": "25010",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "systems-management-eng/human-factors": [
    {
-    "mid": "25",
-    "score": 0.0,
-    "how": "group"
+    "code": "61020",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "25020",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "systems-management-eng/info-systems": [
    {
-    "code": "60010",
-    "score": 0.9,
-    "how": "cross"
+    "code": "60050",
+    "score": 1.0,
+    "how": "manual"
    },
    {
-    "code": "25010",
-    "score": 0.5,
-    "how": "match"
+    "code": "62020",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "systems-management-eng/management": [
    {
     "code": "07080",
-    "score": 0.9,
-    "how": "cross"
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "25010",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "systems-management-eng/modeling": [
    {
-    "mid": "25",
-    "score": 0.0,
-    "how": "group"
+    "code": "25010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "60100",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "systems-management-eng/systems": [
    {
     "code": "25010",
     "score": 1.0,
-    "how": "match"
+    "how": "manual"
    },
    {
     "code": "21040",
-    "score": 0.9,
-    "how": "cross"
-   },
-   {
-    "code": "27020",
-    "score": 0.9,
-    "how": "cross"
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "systems-management-eng/cps": [
    {
-    "mid": "25",
-    "score": 0.0,
-    "how": "group"
+    "code": "21040",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "60060",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "systems-management-eng/design": [
    {
     "code": "90010",
-    "score": 0.9,
-    "how": "cross"
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "18030",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "systems-management-eng/math-basics": [
    {
-    "mid": "25",
-    "score": 0.0,
-    "how": "group"
+    "code": "12040",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
-  "systems-management-eng/physics-basics": [
-   {
-    "mid": "25",
-    "score": 0.0,
-    "how": "group"
-   }
-  ],
+  "systems-management-eng/physics-basics": [],
   "systems-management-eng/ie-lab": [],
-  "systems-management-eng/intro-overview": [
-   {
-    "mid": "25",
-    "score": 0.0,
-    "how": "group"
-   }
-  ],
-  "systems-management-eng/gatekeeping": [
-   {
-    "mid": "25",
-    "score": 0.0,
-    "how": "group"
-   }
-  ],
+  "systems-management-eng/intro-overview": [],
+  "systems-management-eng/gatekeeping": [],
   "systems-management-eng/colloquium": [],
   "systems-management-eng/seminar-thesis": [],
   "systems-management-eng/research-project": [],
@@ -5564,76 +4130,81 @@
    {
     "code": "80020",
     "score": 1.0,
-    "how": "match"
+    "how": "manual"
    }
   ],
   "tourism/tourism-business": [
    {
     "code": "80020",
     "score": 1.0,
-    "how": "match"
+    "how": "manual"
    },
    {
     "code": "07080",
-    "score": 0.9,
-    "how": "cross"
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "tourism/tourism-humanities": [
    {
     "code": "80020",
     "score": 1.0,
-    "how": "match"
+    "how": "manual"
    },
    {
-    "code": "08010",
+    "code": "04030",
     "score": 1.0,
-    "how": "match"
+    "how": "manual"
    },
    {
-    "code": "04010",
-    "score": 0.9,
-    "how": "cross"
+    "code": "04020",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "welfare-community/welfare-principles": [
    {
-    "code": "08010",
-    "score": 1.0,
-    "how": "match"
-   },
-   {
     "code": "08020",
     "score": 1.0,
-    "how": "match"
+    "how": "manual"
    }
   ],
   "welfare-community/social-work": [
    {
-    "mid": "08",
-    "score": 0.0,
-    "how": "group"
+    "code": "08020",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "welfare-community/social-security": [
    {
-    "code": "08010",
+    "code": "08020",
     "score": 1.0,
-    "how": "match"
+    "how": "manual"
+   },
+   {
+    "code": "07050",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "welfare-community/community": [
    {
-    "mid": "08",
-    "score": 0.0,
-    "how": "group"
+    "code": "08020",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "08010",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "welfare-community/social-research": [
    {
     "code": "08010",
     "score": 1.0,
-    "how": "match"
+    "how": "manual"
    }
   ],
   "welfare-community/intro-seminar": [],
@@ -5641,36 +4212,35 @@
   "welfare-community/field-practice": [],
   "welfare-community/lifelong-learning": [
    {
-    "code": "08010",
-    "score": 1.0,
-    "how": "match"
-   },
-   {
     "code": "09010",
-    "score": 0.9,
-    "how": "cross"
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "welfare-community/administration": [
    {
-    "mid": "08",
-    "score": 0.0,
-    "how": "group"
+    "code": "06010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "05020",
+    "score": 1.0,
+    "how": "manual"
    }
   ],
   "welfare-community/intersectionality": [
    {
+    "code": "80030",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
     "code": "08010",
     "score": 1.0,
-    "how": "match"
+    "how": "manual"
    }
   ],
-  "welfare-community/faculty-intro": [
-   {
-    "mid": "08",
-    "score": 0.0,
-    "how": "group"
-   }
-  ]
+  "welfare-community/faculty-intro": []
  }
 }
