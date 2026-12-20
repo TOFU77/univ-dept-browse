@@ -1,0 +1,208 @@
+{
+ "_meta": {
+  "group_id": "nursing-health",
+  "group_name": "看護・保健",
+  "description": "学科ごとの『全員が通る科目』（必修・選択必修の中心・入口の仕組み）と、それを概念にそろえたタグ。",
+  "method": "docs/curriculum-concepts.md",
+  "retrieved": "2026-12-20"
+ },
+ "concepts": {
+  "caring": "ケアリング（生と死のケアリング・コロキウム、ケアリング論）",
+  "critical-thinking": "クリティカル・シンキング（Ⅰ〜Ⅲ）",
+  "cross-cultural-health": "異文化理解と医療保健活動",
+  "skills-lab": "スキルズ・ラボ演習（シミュレーション）",
+  "global-health": "国際保健・国際看護（海外での実践）",
+  "nursing-project": "プロジェクト（研究・課題解決）",
+  "ipe": "他の医療職の学生と一緒に学ぶ（多職種連携）",
+  "ai-bigdata": "医療とAI・ビッグデータ",
+  "lab-medicine": "臨床検査学（検査技術学専攻）",
+  "courses-tracks": "専修・専攻に分かれて学ぶ",
+  "env-public-health": "環境生命科学・公共健康科学"
+ },
+ "departments": [
+  {
+   "university": "keio",
+   "faculty": "看護医療学部",
+   "department": "看護学科",
+   "year": 2025,
+   "required": [
+    "4領域16分野: 基盤／看護実践／統合など",
+    "グローバルヘルス: プライマリーヘルスケアと国際保健、国際看護実践Ⅰ（国内）・Ⅱ（海外）",
+    "統合領域: 看護研究Ⅰ・Ⅱ、ナーシングマネジメント、プロジェクトⅠ（基礎）・Ⅱ（応用）",
+    "1〜4年の病院・施設・訪問看護での実習"
+   ],
+   "tags": [],
+   "reference": [],
+   "note": "学部パンフレット（2025年4月現在）は保健師・助産師コースの必修のみ明記。設置科目の構成を弱いタグにした。",
+   "source_url": "https://www.keio.ac.jp/files/2cc4e637a173fc7e26cc2f49c56ab41d54c0ebda36fb826dc60ee445a95a95d1",
+   "weak_tags": [
+    "global-health",
+    "nursing-project",
+    "ipe"
+   ],
+   "features": [],
+   "weak_features": [
+    {
+     "concept": "nursing-project",
+     "label": "プロジェクト（研究・課題解決）",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "global-health",
+     "label": "国際保健・国際看護（海外での実践）",
+     "departments_with_it": 2
+    },
+    {
+     "concept": "ipe",
+     "label": "他の医療職の学生と一緒に学ぶ（多職種連携）",
+     "departments_with_it": 2
+    }
+   ],
+   "standard_type": true,
+   "shared_with_some": []
+  },
+  {
+   "university": "sophia",
+   "faculty": "総合人間科学部",
+   "department": "看護学科",
+   "year": 2026,
+   "required": [
+    "看護専門科目（必修）: 生と死のケアリング・コロキウム、異文化理解と医療保健活動、ケアリング論、クリティカル・シンキングⅠ〜Ⅲ、スキルズ・ラボ演習Ⅰ〜Ⅲ、看護倫理学、看護理論、リーダーシップ・マネジメント、各領域のヘルスケアと実習、統合実習、卒業研究"
+   ],
+   "tags": [
+    "caring",
+    "critical-thinking",
+    "cross-cultural-health",
+    "skills-lab"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://piloti.sophia.ac.jp/assets/uploads/2026/03/af9c1f5d61a41745111a658005a35144.pdf",
+   "features": [
+    {
+     "concept": "caring",
+     "label": "ケアリング（生と死のケアリング・コロキウム、ケアリング論）",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "critical-thinking",
+     "label": "クリティカル・シンキング（Ⅰ〜Ⅲ）",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "cross-cultural-health",
+     "label": "異文化理解と医療保健活動",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "skills-lab",
+     "label": "スキルズ・ラボ演習（シミュレーション）",
+     "departments_with_it": 1
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": []
+  },
+  {
+   "university": "utokyo",
+   "faculty": "医学部",
+   "department": "健康総合科学科",
+   "year": null,
+   "required": [
+    "3年次から環境生命科学・公共健康科学・看護科学の3専修"
+   ],
+   "tags": [],
+   "reference": [],
+   "note": "必修科目は公開資料で確認できず、専修の構成を弱いタグにした。",
+   "source_url": "https://www.c.u-tokyo.ac.jp/info/about/booklet-gazette/bulletin/663/open/663-4-01.html",
+   "weak_tags": [
+    "courses-tracks",
+    "env-public-health"
+   ],
+   "features": [],
+   "weak_features": [
+    {
+     "concept": "env-public-health",
+     "label": "環境生命科学・公共健康科学",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "courses-tracks",
+     "label": "専修・専攻に分かれて学ぶ",
+     "departments_with_it": 2
+    }
+   ],
+   "standard_type": true,
+   "shared_with_some": []
+  },
+  {
+   "university": "isct",
+   "faculty": "医学部",
+   "department": "保健衛生学科",
+   "year": 2026,
+   "required": [
+    "全学科共通（必修）: 英語Ⅰ、人文社会科学概論Ⅰ・Ⅱ、国際地域文化入門、立志プロジェクト、教養基礎セミナーなど",
+    "看護学専攻1年次: 国際保健看護学Ⅰ、看護制度論、人間の健康と看護、基盤看護学実習Ⅰ、看護の統合と実践、多職種連携Ⅰ、医療とAI・ビッグデータ入門",
+    "検査技術学専攻1年次: 病理検査学、分析化学検査学Ⅰ、病原体検査学、臨床検査総合管理学"
+   ],
+   "tags": [
+    "ipe",
+    "ai-bigdata",
+    "global-health",
+    "lab-medicine",
+    "courses-tracks"
+   ],
+   "reference": [],
+   "note": "国府台（1年次）の履修の手引き2026。全学科共通の必修と1年次の専門科目（必修・選択の区別なし）から。2年次以降は未確認。 看護学・検査技術学の2専攻をまとめた。",
+   "source_url": "https://www.tmd.ac.jp/files/user/%E5%9B%BD%E5%BA%9C%E5%8F%B0%E5%B1%A5%E4%BF%AE%E3%81%AE%E6%89%8B%E5%BC%95%E3%81%8D2026.pdf",
+   "features": [
+    {
+     "concept": "ai-bigdata",
+     "label": "医療とAI・ビッグデータ",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "courses-tracks",
+     "label": "専修・専攻に分かれて学ぶ",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "global-health",
+     "label": "国際保健・国際看護（海外での実践）",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "ipe",
+     "label": "他の医療職の学生と一緒に学ぶ（多職種連携）",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "lab-medicine",
+     "label": "臨床検査学（検査技術学専攻）",
+     "departments_with_it": 1
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": []
+  }
+ ],
+ "_analysis": {
+  "departments_with_data": 2,
+  "base_threshold": 0.6,
+  "rare_threshold": 2,
+  "base": [],
+  "concept_counts": {
+   "ai-bigdata": 1,
+   "caring": 1,
+   "courses-tracks": 1,
+   "critical-thinking": 1,
+   "cross-cultural-health": 1,
+   "global-health": 1,
+   "ipe": 1,
+   "lab-medicine": 1,
+   "skills-lab": 1
+  }
+ }
+}

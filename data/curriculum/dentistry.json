@@ -4,31 +4,61 @@
   "group_name": "歯学・口腔保健",
   "description": "学科ごとの『全員が通る科目』（必修・選択必修の中心・入口の仕組み）と、それを概念にそろえたタグ。",
   "method": "docs/curriculum-concepts.md",
-  "retrieved": null
+  "retrieved": "2026-12-20"
  },
- "concepts": {},
+ "concepts": {
+  "early-clinical": "早期臨床体験実習",
+  "research-intro": "研究入門・研究体験実習",
+  "molecular-lab": "生命の分子的基盤実習",
+  "ipe": "他の医療職の学生と一緒に学ぶ（多職種連携）",
+  "science-pbl": "サイエンスPBL（問題基盤型学習）",
+  "dental-hygiene": "歯科衛生学（予防・口腔ケア）",
+  "dental-technology": "歯科技工・口腔保健工学（造形・材料）",
+  "art-modeling": "造形美術概論実習",
+  "externship": "エクスターンシップ（学外実習）"
+ },
  "departments": [
   {
    "university": "isct",
    "faculty": "歯学部",
    "department": "歯学科",
-   "year": null,
-   "required": [],
-   "tags": [],
+   "year": 2026,
+   "required": [
+    "全学科共通（必修）: 英語Ⅰ、人文社会科学概論Ⅰ・Ⅱ、国際地域文化入門、立志プロジェクト、教養基礎セミナーなど",
+    "必修: 数学Ⅰ、物理学Ⅰ、化学、生物学、サイエンスPBL入門、自然科学実験、情報処理",
+    "1年次の専門科目: 歯学入門、早期臨床体験実習、行動科学基礎、生命の分子的基盤実習、人体の構造と機能（歯の解剖）、研究入門Ⅰ・Ⅰα、多職種連携Ⅰ"
+   ],
+   "tags": [
+    "early-clinical",
+    "research-intro",
+    "molecular-lab",
+    "ipe",
+    "science-pbl"
+   ],
    "reference": [],
-   "note": null,
-   "source_url": null
+   "note": "国府台（1年次）の履修の手引き2026。全学科共通の必修と1年次の専門科目（必修・選択の区別なし）から。2年次以降は未確認。",
+   "source_url": "https://www.tmd.ac.jp/files/user/%E5%9B%BD%E5%BA%9C%E5%8F%B0%E5%B1%A5%E4%BF%AE%E3%81%AE%E6%89%8B%E5%BC%95%E3%81%8D2026.pdf"
   },
   {
    "university": "isct",
    "faculty": "歯学部",
    "department": "口腔保健学科",
-   "year": null,
-   "required": [],
-   "tags": [],
+   "year": 2026,
+   "required": [
+    "全学科共通（必修）: 英語Ⅰ、人文社会科学概論Ⅰ・Ⅱ、国際地域文化入門、立志プロジェクト、教養基礎セミナーなど",
+    "口腔保健衛生学専攻: 歯科衛生学総論、公衆衛生学、社会保障、臨床体験実習、卒業研究",
+    "口腔保健工学専攻: 造形美術概論実習、早期臨床体験実習、研究体験実習、口腔保健工学エクスターンシップ、歯の解剖学"
+   ],
+   "tags": [
+    "dental-hygiene",
+    "dental-technology",
+    "art-modeling",
+    "externship",
+    "early-clinical"
+   ],
    "reference": [],
-   "note": null,
-   "source_url": null
+   "note": "国府台（1年次）の履修の手引き2026。全学科共通の必修と1年次の専門科目（必修・選択の区別なし）から。2年次以降は未確認。 2専攻の科目をまとめた。",
+   "source_url": "https://www.tmd.ac.jp/files/user/%E5%9B%BD%E5%BA%9C%E5%8F%B0%E5%B1%A5%E4%BF%AE%E3%81%AE%E6%89%8B%E5%BC%95%E3%81%8D2026.pdf"
   }
  ]
 }
