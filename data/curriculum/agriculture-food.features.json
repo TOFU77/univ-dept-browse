@@ -1,0 +1,300 @@
+{
+ "_meta": {
+  "group_id": "agriculture-food",
+  "group_name": "獣医・農学・食",
+  "description": "学科ごとの『全員が通る科目』（必修・選択必修の中心・入口の仕組み）と、それを概念にそろえたタグ。",
+  "method": "docs/curriculum-concepts.md",
+  "retrieved": "2026-12-20"
+ },
+ "concepts": {
+  "crop-horticulture": "作物・園芸・育種",
+  "animal-science": "動物・畜産",
+  "plant-protection": "植物病理・害虫・雑草（植物保護）",
+  "agri-engineering": "農地工学・水理・農村計画",
+  "landscape-ecology": "ランドスケープ・保全生態",
+  "agri-chem": "農芸化学（化学・生物の両方が必修）",
+  "soil-nutrition": "土壌・植物栄養",
+  "food-science": "食品化学・食品科学",
+  "microbiology": "微生物学",
+  "life-molecular": "分子生物学・生化学",
+  "food-policy": "食料・環境の経済と政策",
+  "farm-stay": "ファームステイ・農場実習",
+  "fieldwork": "フィールドワーク実習",
+  "agri-lab": "農学の実験を積み上げる",
+  "seminar-thesis": "ゼミ・卒業論文（研究）が必修"
+ },
+ "departments": [
+  {
+   "university": "meiji",
+   "faculty": "農学部",
+   "department": "農学科",
+   "year": 2027,
+   "required": [
+    "学科主要科目（1年）: 栽培学入門、アニマルサイエンス入門、ランドスケープ入門、生産環境学入門、数学・化学・地学・物理学概論",
+    "2年: 農地工学、応用力学、水理学、保全生態学、農学実験Ⅰ〜Ⅴ",
+    "3年: 作物・園芸・育種、動物、植物病理・害虫管理などの分野別科目",
+    "文献調査・特別研究（卒論）"
+   ],
+   "tags": [],
+   "reference": [],
+   "note": "ガイドブックに必修の印がなく、学科主要科目の分野を弱いタグにした。",
+   "source_url": "https://www.meiji.ac.jp/koho/guidebook/undergraduate/2027_06_agri.pdf",
+   "weak_tags": [
+    "crop-horticulture",
+    "animal-science",
+    "landscape-ecology",
+    "agri-engineering",
+    "plant-protection",
+    "agri-lab",
+    "seminar-thesis"
+   ],
+   "features": [],
+   "weak_features": [
+    {
+     "concept": "agri-engineering",
+     "label": "農地工学・水理・農村計画",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "animal-science",
+     "label": "動物・畜産",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "crop-horticulture",
+     "label": "作物・園芸・育種",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "landscape-ecology",
+     "label": "ランドスケープ・保全生態",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "plant-protection",
+     "label": "植物病理・害虫・雑草（植物保護）",
+     "departments_with_it": 1
+    }
+   ],
+   "standard_type": true,
+   "shared_with_some": []
+  },
+  {
+   "university": "meiji",
+   "faculty": "農学部",
+   "department": "農芸化学科",
+   "year": 2027,
+   "required": [
+    "1年次の必修科目: 必修化学、必修生物学（2026年度新規開講）",
+    "学科主要科目: 有機化学、環境科学、生物有機化学、微生物学Ⅰ、植物栄養学、食品化学、物理化学、細胞生物学、土壌化学"
+   ],
+   "tags": [
+    "agri-chem"
+   ],
+   "reference": [],
+   "note": "ガイドブックで「必修化学」「必修生物学」が科目名として示されている。他は主要科目の分野を弱いタグにした。",
+   "source_url": "https://www.meiji.ac.jp/koho/guidebook/undergraduate/2027_06_agri.pdf",
+   "weak_tags": [
+    "microbiology",
+    "soil-nutrition",
+    "food-science",
+    "life-molecular"
+   ],
+   "features": [
+    {
+     "concept": "agri-chem",
+     "label": "農芸化学（化学・生物の両方が必修）",
+     "departments_with_it": 1
+    }
+   ],
+   "weak_features": [
+    {
+     "concept": "food-science",
+     "label": "食品化学・食品科学",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "soil-nutrition",
+     "label": "土壌・植物栄養",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "life-molecular",
+     "label": "分子生物学・生化学",
+     "departments_with_it": 2
+    },
+    {
+     "concept": "microbiology",
+     "label": "微生物学",
+     "departments_with_it": 2
+    }
+   ],
+   "standard_type": false,
+   "shared_with_some": []
+  },
+  {
+   "university": "meiji",
+   "faculty": "農学部",
+   "department": "生命科学科",
+   "year": 2027,
+   "required": [
+    "学科主要科目: 生命科学入門、動物生命科学、植物生命科学、分子生物学入門、遺伝学、細胞生物学、基礎生化学、微生物学Ⅰ、生命科学実験Ⅰ〜Ⅲ、キャリア教育"
+   ],
+   "tags": [],
+   "reference": [],
+   "note": "ガイドブックに必修の印がなく、学科主要科目の分野を弱いタグにした。",
+   "source_url": "https://www.meiji.ac.jp/koho/guidebook/undergraduate/2027_06_agri.pdf",
+   "weak_tags": [
+    "life-molecular",
+    "microbiology",
+    "agri-lab"
+   ],
+   "features": [],
+   "weak_features": [
+    {
+     "concept": "agri-lab",
+     "label": "農学の実験を積み上げる",
+     "departments_with_it": 2
+    },
+    {
+     "concept": "life-molecular",
+     "label": "分子生物学・生化学",
+     "departments_with_it": 2
+    },
+    {
+     "concept": "microbiology",
+     "label": "微生物学",
+     "departments_with_it": 2
+    }
+   ],
+   "standard_type": true,
+   "shared_with_some": []
+  },
+  {
+   "university": "meiji",
+   "faculty": "農学部",
+   "department": "食糧環境政策学科",
+   "year": 2027,
+   "required": [
+    "必修: ファームステイ実習（1週間農家に滞在）、フィールドワーク実習、リサーチゼミ・卒論ゼミ（3・4年次継続）",
+    "1年次に基礎ゼミ、農場実習Ⅰ（少人数）",
+    "必修科目は少なく、経済学・政策科学・会計学・統計学・社会学などを選ぶ"
+   ],
+   "tags": [
+    "farm-stay",
+    "fieldwork",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": "ガイドブックの「必」欄と学生の声（必修科目が少ない）から。",
+   "source_url": "https://www.meiji.ac.jp/koho/guidebook/undergraduate/2027_06_agri.pdf",
+   "weak_tags": [
+    "food-policy"
+   ],
+   "features": [
+    {
+     "concept": "farm-stay",
+     "label": "ファームステイ・農場実習",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "fieldwork",
+     "label": "フィールドワーク実習",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "seminar-thesis",
+     "label": "ゼミ・卒業論文（研究）が必修",
+     "departments_with_it": 1
+    }
+   ],
+   "weak_features": [
+    {
+     "concept": "food-policy",
+     "label": "食料・環境の経済と政策",
+     "departments_with_it": 1
+    }
+   ],
+   "standard_type": false,
+   "shared_with_some": []
+  },
+  {
+   "university": "jwu",
+   "faculty": "家政学部",
+   "department": "食物学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "学部のカリキュラムページがJavaScriptで表示され、科目一覧を取得できなかった（食科学部は2025年度に家政学部食物学科から改組）。",
+   "source_url": null
+  },
+  {
+   "university": "jwu",
+   "faculty": "食科学部",
+   "department": "食科学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "学部のカリキュラムページがJavaScriptで表示され、科目一覧を取得できなかった（食科学部は2025年度に家政学部食物学科から改組）。",
+   "source_url": null
+  },
+  {
+   "university": "jwu",
+   "faculty": "食科学部",
+   "department": "栄養学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "学部のカリキュラムページがJavaScriptで表示され、科目一覧を取得できなかった（食科学部は2025年度に家政学部食物学科から改組）。",
+   "source_url": null
+  },
+  {
+   "university": "utokyo",
+   "faculty": "農学部",
+   "department": "応用生命科学課程",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "東大農学部の課程別必修は公開資料で確認できなかった（学部便覧はログイン制）。",
+   "source_url": null
+  },
+  {
+   "university": "utokyo",
+   "faculty": "農学部",
+   "department": "環境資源科学課程",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "東大農学部の課程別必修は公開資料で確認できなかった（学部便覧はログイン制）。",
+   "source_url": null
+  },
+  {
+   "university": "utokyo",
+   "faculty": "農学部",
+   "department": "獣医学課程",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "東大農学部の課程別必修は公開資料で確認できなかった（学部便覧はログイン制）。",
+   "source_url": null
+  }
+ ],
+ "_analysis": {
+  "departments_with_data": 2,
+  "base_threshold": 0.6,
+  "rare_threshold": 2,
+  "base": [],
+  "concept_counts": {
+   "agri-chem": 1,
+   "farm-stay": 1,
+   "fieldwork": 1,
+   "seminar-thesis": 1
+  }
+ }
+}
