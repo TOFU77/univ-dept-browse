@@ -436,6 +436,9 @@ function renderCousins(){
   if(T.S){ ks = T.byS[T.S]||[]; title = `${T.S} ${sNode(T.S).name}${sNode(T.S).parent_ids.length>1?`（親の中区分: ${sNode(T.S).parent_ids.map(midOf).join("・")}）`:""}`; }
   else { ks = [...(T.byM[T.M]||[])]; title = `中区分 ${T.M} 全体（小区分を選ぶと絞り込めます）`; }
   T.lastKs = ks;
+  // 小区分・中区分が変わったら、下部は「全て表示」の状態から始める（折りたたみに気付かず通り過ぎないように）
+  const ctx = T.S? "S"+T.S : "M"+T.M;
+  if(ctx!==T.lastCtx){ T.lastCtx=ctx; T.gClosed.clear(); T.czOpen=new Set(ks); }
   let h = `<div class="bar"><span class="h">${title}　${ks.length}概念</span><span class="tools"><button data-all="open">全て表示</button><button data-all="close">全て折りたたみ</button></span></div>`;
   if(T.focus){ const [g,c]=T.focus.split("/"); if(!(T.links[T.focus]||[]).length) h += `<div class="h">「${labelOf(g,c)}」は学び方の形式なので体系樹にはつなげていません</div>`; }
   const byG = {};
