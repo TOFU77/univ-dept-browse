@@ -1,0 +1,630 @@
+{
+ "_meta": {
+  "group_id": "mechanical-aerospace",
+  "group_name": "機械・航空宇宙",
+  "description": "学科ごとの『全員が通る科目』（必修・選択必修の中心・入口の仕組み）と、それを概念にそろえたタグ。",
+  "method": "docs/curriculum-concepts.md",
+  "retrieved": "2026-12-20"
+ },
+ "concepts": {
+  "mech-4": "4力学（材料・流体・熱・機械力学）",
+  "materials": "機械材料",
+  "design-drawing": "機械設計・製図",
+  "machining": "加工・工作実習",
+  "mech-lab": "機械工学実験を学期ごとに積み上げる",
+  "control": "制御工学",
+  "mechatronics": "メカトロニクス",
+  "aero": "航空宇宙（機械航空宇宙力学）",
+  "precision": "精密計測・計測工学",
+  "heat-transfer": "伝熱工学・熱物質移動",
+  "electrical-basics": "電気工学の基礎も必修",
+  "shape-info": "図形・形状情報処理（CAD）",
+  "pbl": "プロジェクト型学習（PBL）",
+  "design-thinking": "ビジュアルシンキング・デザイン思考",
+  "intro-overview": "学科の概論・通論（入口の科目）",
+  "math-basics": "工学のための数学（微積・線形・応用解析）",
+  "physics-chem-basics": "物理・化学の基礎と実験",
+  "programming": "計算機・プログラミング",
+  "making": "電気計測・ものづくりなど理工共通の実習",
+  "ethics": "技術者倫理・安全",
+  "colloquium": "輪講・ゼミ",
+  "seminar-thesis": "卒業研究が必修",
+  "research-project": "研究プロジェクト（学士課程の研究体験）"
+ },
+ "departments": [
+  {
+   "university": "waseda",
+   "faculty": "基幹理工学部",
+   "department": "機械科学・航空宇宙学科",
+   "year": 2022,
+   "required": [
+    "基幹理工学部1年の共通必修: 基礎の数学、数学A2・B2、基礎物理学A・B、化学C、理工学基礎実験1A・1B、Cプログラミング入門・Cプログラミング",
+    "学科の必修: 工学系の数理1・2、材料の力学1・2、機械材料学、熱力学1・2、ダイナミクス、流体の力学1・2",
+    "加工学・実習F、機械製図法F、機械設計法F、工学系の解析設計演習、理工学基礎実験2A",
+    "機械科学・航空宇宙実験1・2、卒業論文"
+   ],
+   "tags": [
+    "mech-4",
+    "materials",
+    "machining",
+    "design-drawing",
+    "mech-lab",
+    "math-basics",
+    "physics-chem-basics",
+    "programming",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": "公開されている学部要項は2022年度版（最新版はMyWasedaのログインが必要）。",
+   "source_url": "https://www.waseda.jp/fsci/assets/uploads/2022/02/26_Student-Handbook-2022.pdf",
+   "features": [],
+   "weak_features": [],
+   "standard_type": true,
+   "shared_with_some": [
+    {
+     "concept": "materials",
+     "label": "機械材料",
+     "departments_with_it": 5
+    }
+   ]
+  },
+  {
+   "university": "waseda",
+   "faculty": "創造理工学部",
+   "department": "総合機械工学科",
+   "year": 2022,
+   "required": [
+    "ビジュアルシンキング、創造理工リテラシー、デザインエンジニアリング",
+    "エンジニアリングメカニクス、マテリアルメカニクス、アドバンストマテリアルメカニクス、フルードダイナミクスF、エンジニアリング・サーモダイナミクス、マテリアルズエンジニアリング、コントロールエンジニアリング",
+    "メカトロニクスラボF、マシニングラボ、プロダクションプラクティス、エンジニアリング・プラクティス、メカニカルドローイング・デザインF・A",
+    "プロジェクト・ベースド・ラーニングF・A、メカニカルエンジニアリングラボF・A",
+    "ゼミナール、卒業論文・計画（専門必修50単位）"
+   ],
+   "tags": [
+    "design-thinking",
+    "mech-4",
+    "materials",
+    "control",
+    "mechatronics",
+    "machining",
+    "design-drawing",
+    "pbl",
+    "mech-lab",
+    "colloquium",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": "公開されている学部要項は2022年度版（最新版はMyWasedaのログインが必要）。 創造理工学部。",
+   "source_url": "https://www.waseda.jp/fsci/assets/uploads/2022/02/27_Student-Handbook-2022.pdf",
+   "features": [
+    {
+     "concept": "design-thinking",
+     "label": "ビジュアルシンキング・デザイン思考",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "mechatronics",
+     "label": "メカトロニクス",
+     "departments_with_it": 1
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "colloquium",
+     "label": "輪講・ゼミ",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "pbl",
+     "label": "プロジェクト型学習（PBL）",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "control",
+     "label": "制御工学",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "materials",
+     "label": "機械材料",
+     "departments_with_it": 5
+    }
+   ]
+  },
+  {
+   "university": "keio",
+   "faculty": "理工学部",
+   "department": "機械工学科",
+   "year": 2026,
+   "required": [
+    "2年次の学科必修: 応用解析第1、機械力学の基礎、材料力学の基礎、熱力学の基礎、流体力学の基礎",
+    "図形情報処理、形状情報の表現、機械工学創造演習、理工学基礎実験"
+   ],
+   "tags": [
+    "math-basics",
+    "mech-4",
+    "shape-info",
+    "pbl",
+    "physics-chem-basics"
+   ],
+   "reference": [],
+   "note": "日吉（1・2年）の履修案内にある2年次の学科必修だけで判断（3・4年次の必修一覧は公開資料で見つからず）。全学科で基礎教育科目28単位と英語・もう1言語が必修。",
+   "source_url": "https://www.students.keio.ac.jp/hy/class/registration/files/h_rikou.pdf",
+   "features": [
+    {
+     "concept": "shape-info",
+     "label": "図形・形状情報処理（CAD）",
+     "departments_with_it": 1
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "pbl",
+     "label": "プロジェクト型学習（PBL）",
+     "departments_with_it": 3
+    }
+   ]
+  },
+  {
+   "university": "sophia",
+   "faculty": "理工学部",
+   "department": "機能創造理工学科",
+   "year": 2026,
+   "required": [
+    "理工共通Ⅰ群（必修16単位）: 理工学概説、数学AⅠ（線型代数）、数学BⅠ（微分積分）、基礎物理学、基礎化学、基礎生物学、基礎情報学、数学演習Ⅰ、理工基礎実験・演習",
+    "学科コア（必修10単位）: 機能創造理工学1〜3、機能創造理工学実験・演習1・2、卒業研究Ⅰ・Ⅱ",
+    "理工共通Ⅱ群の学科指定から16単位、学科専門は群・系を1つ選んで22単位以上"
+   ],
+   "tags": [
+    "math-basics",
+    "physics-chem-basics",
+    "programming",
+    "intro-overview",
+    "mech-lab",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": "機械・電気電子・物理をまたぐ学科で、専門は群・系の選択で決まる。",
+   "source_url": "https://piloti.sophia.ac.jp/assets/uploads/2026/03/726c373f027a5599252936fa4228a898.pdf",
+   "features": [],
+   "weak_features": [],
+   "standard_type": true,
+   "shared_with_some": [
+    {
+     "concept": "intro-overview",
+     "label": "学科の概論・通論（入口の科目）",
+     "departments_with_it": 5
+    }
+   ]
+  },
+  {
+   "university": "tus",
+   "faculty": "工学部",
+   "department": "機械工学科",
+   "year": 2026,
+   "required": [
+    "微分積分1・2、線形代数1・2、物理学1〜3、化学A・B、一般物理実験、工業数学1及び演習、確率・統計学",
+    "材料力学基礎・応用及び演習、機械材料学、工業力学及び演習、機械力学及び演習、機構学、流体力学及び演習、熱力学及び演習、熱・物質移動学",
+    "機械設計1・2、機械製作学、機械工作実習、機械製図1・2A・2B、機械工学実験A",
+    "機械工学通論A・B、プログラミング基礎、卒業論文1・2"
+   ],
+   "tags": [
+    "math-basics",
+    "physics-chem-basics",
+    "mech-4",
+    "materials",
+    "heat-transfer",
+    "design-drawing",
+    "machining",
+    "mech-lab",
+    "intro-overview",
+    "programming",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": "工学部。科目系統図（画像）から読み取り。",
+   "source_url": "https://www.tus.ac.jp/academics/subject_system/files/ko_mec_fac_system_2026.pdf",
+   "features": [
+    {
+     "concept": "heat-transfer",
+     "label": "伝熱工学・熱物質移動",
+     "departments_with_it": 2
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "intro-overview",
+     "label": "学科の概論・通論（入口の科目）",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "materials",
+     "label": "機械材料",
+     "departments_with_it": 5
+    }
+   ]
+  },
+  {
+   "university": "tus",
+   "faculty": "創域理工学部",
+   "department": "機械航空宇宙工学科",
+   "year": 2026,
+   "required": [
+    "微分積分学1・2、線形代数学1・2（演習つき）、物理学B1・B2、物理学実験A・B、化学1・2、物理数学1・2、プログラミング1",
+    "機械航空宇宙力学1・2（演習つき）、機械航空宇宙材料",
+    "機械力学1・2、熱力学1・2、流体力学1・2、材料力学1・2、制御工学1",
+    "機械設計1・2、機械製図1〜3、機械工作法、機械工作実習1・2、機械航空宇宙工学実験1・2",
+    "卒業研究1・2",
+    "選択必修: 各力学の演習"
+   ],
+   "tags": [
+    "math-basics",
+    "physics-chem-basics",
+    "programming",
+    "aero",
+    "mech-4",
+    "materials",
+    "control",
+    "design-drawing",
+    "machining",
+    "mech-lab",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": "創域理工学部。科目系統図（画像）から読み取り（凡例の色は画像で確認）。",
+   "source_url": "https://www.tus.ac.jp/academics/subject_system/files/riko_mec_fac_system_2026.pdf",
+   "features": [
+    {
+     "concept": "aero",
+     "label": "航空宇宙（機械航空宇宙力学）",
+     "departments_with_it": 1
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "control",
+     "label": "制御工学",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "materials",
+     "label": "機械材料",
+     "departments_with_it": 5
+    }
+   ]
+  },
+  {
+   "university": "meiji",
+   "faculty": "理工学部",
+   "department": "機械工学科",
+   "year": 2027,
+   "required": [
+    "技術者倫理、安全学概論",
+    "線形代数学1・2、微分積分学1・2、応用数理概論1・2",
+    "機械力学・演習、材料力学・演習、応用材料力学・演習、流れ学・演習、流体力学1、熱力学・演習、工業熱力学",
+    "機械要素設計、機械加工学、制御工学1、実験工学・演習",
+    "基礎機械製図、機械設計製図A・B、機械工学実験A・B",
+    "ゼミナール1・2、卒業研究1・2"
+   ],
+   "tags": [
+    "ethics",
+    "math-basics",
+    "mech-4",
+    "design-drawing",
+    "machining",
+    "control",
+    "mech-lab",
+    "colloquium",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": "ガイドブックの科目アイコンを読み取り（2年次以降の表）。",
+   "source_url": "https://www.meiji.ac.jp/koho/guidebook/undergraduate/2027_05_sst.pdf",
+   "features": [
+    {
+     "concept": "ethics",
+     "label": "技術者倫理・安全",
+     "departments_with_it": 1
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "colloquium",
+     "label": "輪講・ゼミ",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "control",
+     "label": "制御工学",
+     "departments_with_it": 4
+    }
+   ]
+  },
+  {
+   "university": "aoyama",
+   "faculty": "理工学部",
+   "department": "機械創造工学科",
+   "year": 2026,
+   "required": [
+    "理工学部共通の必修: 解析学ⅠA・B、線形代数ⅠA・B、物理基礎実験Ⅰ・Ⅱ、化学基礎実験、電気計測実験、ものづくり実習、情報処理実習",
+    "学科の必修: 機械創造工学体験演習、基礎製図、機械要素設計、機械設計製図、計算機実習Ⅰ・Ⅱ",
+    "工業力学、工業動力学、材料力学Ⅰ及び演習、熱力学及び演習、機械力学及び演習、流体力学及び演習",
+    "機械創造工学輪講Ⅰ・Ⅱ、卒業研究Ⅰ・Ⅱ"
+   ],
+   "tags": [
+    "math-basics",
+    "physics-chem-basics",
+    "making",
+    "intro-overview",
+    "design-drawing",
+    "programming",
+    "mech-4",
+    "colloquium",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.aoyama.ac.jp/wp-content/uploads/2026/03/2026授業要覧-理工学部.pdf",
+   "features": [
+    {
+     "concept": "making",
+     "label": "電気計測・ものづくりなど理工共通の実習",
+     "departments_with_it": 1
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "colloquium",
+     "label": "輪講・ゼミ",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "intro-overview",
+     "label": "学科の概論・通論（入口の科目）",
+     "departments_with_it": 5
+    }
+   ]
+  },
+  {
+   "university": "chuo",
+   "faculty": "先進理工学部",
+   "department": "精密機械工学科",
+   "year": 2024,
+   "required": [
+    "数学Ⅰ〜Ⅳ、数学演習Ⅰ、物理学、物理実験、化学Ⅰ・Ⅱ、力学Ⅰ・Ⅱ、情報処理",
+    "精密機械工学概論、精密機械工学特別講義、精密機械工学演習、設計製図通論、機構学",
+    "材料力学Ⅰ、精密機械材料Ⅰ、機械力学Ⅰ、流体力学Ⅰ、工業熱力学、伝熱工学、材料加工学Ⅰ、電気工学、制御工学Ⅰ、計測工学Ⅰ",
+    "精密機械工学プロジェクト、精密機械工学実験、卒業研究Ⅰ・Ⅱ"
+   ],
+   "tags": [
+    "math-basics",
+    "physics-chem-basics",
+    "programming",
+    "intro-overview",
+    "design-drawing",
+    "mech-4",
+    "materials",
+    "heat-transfer",
+    "machining",
+    "electrical-basics",
+    "control",
+    "precision",
+    "pbl",
+    "mech-lab",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": "旧理工学部の2024年度入学生用カリキュラムマップ（画像）から。2026年度の先進理工学部版は未確認。",
+   "source_url": "https://www.chuo-u.ac.jp/uploads/2024/03/academics_faculties_science_guide_curriculum_2024curriculum_05_02.pdf",
+   "features": [
+    {
+     "concept": "electrical-basics",
+     "label": "電気工学の基礎も必修",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "precision",
+     "label": "精密計測・計測工学",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "heat-transfer",
+     "label": "伝熱工学・熱物質移動",
+     "departments_with_it": 2
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "pbl",
+     "label": "プロジェクト型学習（PBL）",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "control",
+     "label": "制御工学",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "intro-overview",
+     "label": "学科の概論・通論（入口の科目）",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "materials",
+     "label": "機械材料",
+     "departments_with_it": 5
+    }
+   ]
+  },
+  {
+   "university": "hosei",
+   "faculty": "理工学部",
+   "department": "機械工学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "法政理工のカリキュラムマップは必修の区分が記号の色だけで示され、機械的に読み取れなかった（要確認）。",
+   "source_url": "https://www.hosei.ac.jp/application/files/3916/2190/1836/11_kikaimap.pdf"
+  },
+  {
+   "university": "utokyo",
+   "faculty": "工学部",
+   "department": "機械工学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "東大工学部の学科別必修は工学部便覧（UTokyo Accountのログインが必要）にあり、公開資料で確認できなかった。",
+   "source_url": null
+  },
+  {
+   "university": "utokyo",
+   "faculty": "工学部",
+   "department": "航空宇宙工学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "東大工学部の学科別必修は工学部便覧（UTokyo Accountのログインが必要）にあり、公開資料で確認できなかった。",
+   "source_url": null
+  },
+  {
+   "university": "utokyo",
+   "faculty": "工学部",
+   "department": "精密工学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "東大工学部の学科別必修は工学部便覧（UTokyo Accountのログインが必要）にあり、公開資料で確認できなかった。",
+   "source_url": null
+  },
+  {
+   "university": "isct",
+   "faculty": "工学院",
+   "department": "機械系",
+   "year": 2025,
+   "required": [
+    "工業力学、機械系リテラシー、情報数理基礎",
+    "材料力学、機械力学、熱力学（機械）、基礎流体力学",
+    "機械要素、機械製図、機械系基礎実験",
+    "研究プロジェクト、学士特定課題研究"
+   ],
+   "tags": [
+    "mech-4",
+    "intro-overview",
+    "programming",
+    "design-drawing",
+    "mech-lab",
+    "research-project",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": "学修案内2025の◎（必修）科目。科学大は全系で「研究プロジェクト」と「学士特定課題研究」が必修。",
+   "source_url": "https://www.titech.ac.jp/guide/guide_2025/gakubu1/pdf/26-05.pdf",
+   "features": [
+    {
+     "concept": "research-project",
+     "label": "研究プロジェクト（学士課程の研究体験）",
+     "departments_with_it": 1
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "intro-overview",
+     "label": "学科の概論・通論（入口の科目）",
+     "departments_with_it": 5
+    }
+   ]
+  }
+ ],
+ "_analysis": {
+  "departments_with_data": 10,
+  "base_threshold": 0.6,
+  "rare_threshold": 2,
+  "base": [
+   {
+    "concept": "mech-4",
+    "label": "4力学（材料・流体・熱・機械力学）",
+    "departments_with_it": 9
+   },
+   {
+    "concept": "seminar-thesis",
+    "label": "卒業研究が必修",
+    "departments_with_it": 9
+   },
+   {
+    "concept": "design-drawing",
+    "label": "機械設計・製図",
+    "departments_with_it": 8
+   },
+   {
+    "concept": "math-basics",
+    "label": "工学のための数学（微積・線形・応用解析）",
+    "departments_with_it": 8
+   },
+   {
+    "concept": "mech-lab",
+    "label": "機械工学実験を学期ごとに積み上げる",
+    "departments_with_it": 8
+   },
+   {
+    "concept": "physics-chem-basics",
+    "label": "物理・化学の基礎と実験",
+    "departments_with_it": 7
+   },
+   {
+    "concept": "programming",
+    "label": "計算機・プログラミング",
+    "departments_with_it": 7
+   },
+   {
+    "concept": "machining",
+    "label": "加工・工作実習",
+    "departments_with_it": 6
+   }
+  ],
+  "concept_counts": {
+   "mech-4": 9,
+   "seminar-thesis": 9,
+   "design-drawing": 8,
+   "math-basics": 8,
+   "mech-lab": 8,
+   "physics-chem-basics": 7,
+   "programming": 7,
+   "machining": 6,
+   "intro-overview": 5,
+   "materials": 5,
+   "control": 4,
+   "colloquium": 3,
+   "pbl": 3,
+   "heat-transfer": 2,
+   "aero": 1,
+   "design-thinking": 1,
+   "electrical-basics": 1,
+   "ethics": 1,
+   "making": 1,
+   "mechatronics": 1,
+   "precision": 1,
+   "research-project": 1,
+   "shape-info": 1
+  }
+ }
+}
