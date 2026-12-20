@@ -444,23 +444,62 @@
    "university": "hosei",
    "faculty": "情報科学部",
    "department": "コンピュータ科学科",
-   "year": null,
-   "required": [],
-   "tags": [],
+   "year": 2026,
+   "required": [
+    "学部共通の必修: 微積分法の基礎、線形代数の基礎、統計学1、数理実験、情報科学入門、コンピュータシステム入門1・2、離散構造1・2、プログラミング入門1〜3、データ構造とアルゴリズム1、人工知能、情報科学特講、情報科学卒業論文",
+    "学科の必修: 論理回路入門",
+    "コース必修（CF: プログラミング1(C/C++)、形式言語とオートマトン、コンピュータ構成と設計入門、情報理論、OS、データベース、ネットワーク／IS: Java プログラミング1〜3、形式言語とオートマトン、HCI、データベース）"
+   ],
+   "tags": [
+    "math-basics",
+    "stats",
+    "intro-overview",
+    "computer-arch",
+    "discrete-math",
+    "programming",
+    "algorithms",
+    "ai-ml",
+    "seminar-thesis"
+   ],
    "reference": [],
-   "note": "法政 情報科学部の資料（cis.hosei.ac.jp）はこの環境から接続できず未取得。",
-   "source_url": null
+   "note": "情報科学部カリキュラム・マップ（2026/2/27版）の必修欄を位置で読み取り。コース必修は弱いタグ。",
+   "source_url": "https://cis.hosei.ac.jp/wp-content/uploads/2026/07/ed015dab6620e6604dfc16259b5c51ee.pdf",
+   "weak_tags": [
+    "os-systems",
+    "network",
+    "software-eng",
+    "hci"
+   ]
   },
   {
    "university": "hosei",
    "faculty": "情報科学部",
    "department": "ディジタルメディア学科",
-   "year": null,
-   "required": [],
-   "tags": [],
+   "year": 2026,
+   "required": [
+    "学部共通の必修: 微積分法の基礎、線形代数の基礎、統計学1、数理実験、情報科学入門、コンピュータシステム入門1・2、離散構造1・2、プログラミング入門1〜3、データ構造とアルゴリズム1、人工知能、情報科学特講、情報科学卒業論文",
+    "学科の必修: 微積分法の応用1、線形代数の応用1、自然科学の基礎",
+    "コース必修（MS）: 線形代数の応用2、統計学2、MATLAB・Python のプログラミング、フーリエ級数と変換、力学の応用、ディジタル信号処理、画像処理か音声情報処理"
+   ],
+   "tags": [
+    "math-basics",
+    "stats",
+    "physics-chem-basics",
+    "intro-overview",
+    "computer-arch",
+    "discrete-math",
+    "programming",
+    "algorithms",
+    "ai-ml",
+    "seminar-thesis"
+   ],
    "reference": [],
-   "note": "法政 情報科学部の資料（cis.hosei.ac.jp）はこの環境から接続できず未取得。",
-   "source_url": null
+   "note": "情報科学部カリキュラム・マップ（2026/2/27版）の必修欄を位置で読み取り。コース必修は弱いタグ。",
+   "source_url": "https://cis.hosei.ac.jp/wp-content/uploads/2026/07/ed015dab6620e6604dfc16259b5c51ee.pdf",
+   "weak_tags": [
+    "signal",
+    "media"
+   ]
   },
   {
    "university": "hosei",
