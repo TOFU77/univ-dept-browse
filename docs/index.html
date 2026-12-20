@@ -321,7 +321,7 @@ function renderList(){
     const cls = d.status==="required"?"":d.status==="weak_only"?"weak":"none";
     const f = (d.features.length? d.features : d.weak_features).slice(0,3).map(c=>labelOf(d.group_id,c)).join("・");
     h += `<button class="tile ${cls} ${state.sel===keyOf(d)?"sel":""}" data-k="${keyOf(d)}">
-      <div class="u">${state.view==="group"?d.faculty:d.faculty}</div><div class="d">${d.department}</div>
+      <div class="u">${d.faculty}${d.basic?.unit_note?"・メジャー":""}</div><div class="d">${d.department}</div>
       ${f?`<div class="f">${f}</div>`:d.standard_type?`<div class="f">標準型</div>`:""}</button>`;
   }
   list.innerHTML = h || `<div class="empty" style="font-size:12px;color:var(--mute);padding:10px">まだありません</div>`;
@@ -382,7 +382,7 @@ function admRows(d){
 
 function renderDetail(d){
   const g = state.gmap[d.group_id]; const fav = state.fav.has(keyOf(d));
-  let h = `<div class="dh">${icon(d.group_id)}<div class="dhm"><div class="u">${d.university_name}　${d.faculty}</div><h2>${d.department}</h2>
+  let h = `<div class="dh">${icon(d.group_id)}<div class="dhm"><div class="u">${d.university_name}　${d.faculty}${d.basic?.unit_note?"（学科ではなくメジャー）":""}</div><h2>${d.department}</h2>
     <div class="g">${g?.major||""} › ${g?.name||""}</div></div>
     <button class="star ${fav?"on":""}" id="favBtn" aria-label="栞">${fav?"★":"☆"}</button>${meters(d)}</div>`;
   // 基本データ（資料集ふうの表）
@@ -390,7 +390,8 @@ function renderDetail(d){
   h += `<div class="blk"><h3>基本データ</h3><table class="spec">` +
     tr("大学", `${d.university_name}（${b.type||""}）`) + tr("学部", d.faculty) + tr("学科", d.department) +
     tr("分野", `${b.major||""} › ${g?.name||""}`) +
-    tr("同じ学部の学科", (b.faculty_departments||[]).filter(x=>x!==d.department).join("、") || (b.faculty_departments? "（この学科のみ）" : "")) +
+    tr("メジャーとは", b.unit_note||"") +
+    tr(b.unit_note?"同じ学部のメジャー":"同じ学部の学科", (b.faculty_departments||[]).filter(x=>x!==d.department).join("、") || (b.faculty_departments? "（この学科のみ）" : "")) +
     tr("新設・改組", (b.reorganizations||[]).map(e=>`${e.year??"年不明"} ${e.kind}：${e.target}`).join("<br>")) +
     tr("カリキュラム資料", d.year? `${d.year}年度` : "") +
     admRows(d) +

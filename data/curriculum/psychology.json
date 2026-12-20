@@ -185,6 +185,27 @@
    "reference": [],
    "note": "2027年度開設予定の新学部で、公式ページにカリキュラムの科目一覧がまだない。",
    "source_url": "https://www.jwu.ac.jp/unv/academics/human_sciences/index.html"
+  },
+  {
+   "university": "icu",
+   "faculty": "教養学部",
+   "department": "心理学メジャー",
+   "year": 2026,
+   "required": [
+    "全学の必修: キリスト教概論を含む一般教育18単位、英語教育プログラム（ELA）、保健体育2単位、卒業研究（シングルメジャーは必修）"
+   ],
+   "tags": [
+    "seminar-thesis"
+   ],
+   "weak_tags": [
+    "psych-intro",
+    "experiment",
+    "psych-stats",
+    "brain-science"
+   ],
+   "reference": [],
+   "note": "ICUの学科はアーツ・サイエンス学科の1つで、これは学科ではなくメジャー（専修分野）。2年次末までに選ぶ。必修は全学共通のものをタグにし、メジャーの分野（メジャー紹介ページ）を弱いタグにした。",
+   "source_url": "https://www.icu.ac.jp/academics/undergraduate/major/major22/index.html"
   }
  ]
 }

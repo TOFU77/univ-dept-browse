@@ -401,6 +401,28 @@
    "reference": [],
    "note": null,
    "source_url": "https://www.hit-u.ac.jp/guide/information/pdf/25_4law.pdf"
+  },
+  {
+   "university": "icu",
+   "faculty": "教養学部",
+   "department": "法学メジャー",
+   "year": 2026,
+   "required": [
+    "全学の必修: キリスト教概論を含む一般教育18単位、英語教育プログラム（ELA）、保健体育2単位、卒業研究（シングルメジャーは必修）"
+   ],
+   "tags": [
+    "seminar-thesis",
+    "english-intensive"
+   ],
+   "weak_tags": [
+    "constitution",
+    "intl-law",
+    "human-rights",
+    "basic-legal-studies"
+   ],
+   "reference": [],
+   "note": "ICUの学科はアーツ・サイエンス学科の1つで、これは学科ではなくメジャー（専修分野）。2年次末までに選ぶ。必修は全学共通のものをタグにし、メジャーの分野（メジャー紹介ページ）を弱いタグにした。",
+   "source_url": "https://www.icu.ac.jp/academics/undergraduate/major/major08/index.html"
   }
  ]
 }

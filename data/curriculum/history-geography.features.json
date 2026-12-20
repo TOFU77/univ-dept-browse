@@ -92,6 +92,11 @@
      "concept": "history-intro",
      "label": "史学概論・歴史学入門",
      "departments_with_it": 3
+    },
+    {
+     "concept": "intro-seminar",
+     "label": "1年次の少人数演習（導入演習・基礎演習）",
+     "departments_with_it": 5
     }
    ]
   },
@@ -133,6 +138,11 @@
      "concept": "course-choice",
      "label": "コース・専攻を選ぶ",
      "departments_with_it": 3
+    },
+    {
+     "concept": "intro-seminar",
+     "label": "1年次の少人数演習（導入演習・基礎演習）",
+     "departments_with_it": 5
     }
    ]
   },
@@ -193,6 +203,11 @@
      "concept": "history-intro",
      "label": "史学概論・歴史学入門",
      "departments_with_it": 3
+    },
+    {
+     "concept": "intro-seminar",
+     "label": "1年次の少人数演習（導入演習・基礎演習）",
+     "departments_with_it": 5
     }
    ]
   },
@@ -214,7 +229,13 @@
    "features": [],
    "weak_features": [],
    "standard_type": true,
-   "shared_with_some": []
+   "shared_with_some": [
+    {
+     "concept": "intro-seminar",
+     "label": "1年次の少人数演習（導入演習・基礎演習）",
+     "departments_with_it": 5
+    }
+   ]
   },
   {
    "university": "hosei",
@@ -318,6 +339,11 @@
      "concept": "history-intro",
      "label": "史学概論・歴史学入門",
      "departments_with_it": 3
+    },
+    {
+     "concept": "intro-seminar",
+     "label": "1年次の少人数演習（導入演習・基礎演習）",
+     "departments_with_it": 5
     }
    ]
   },
@@ -351,26 +377,50 @@
    ],
    "standard_type": true,
    "shared_with_some": []
+  },
+  {
+   "university": "icu",
+   "faculty": "教養学部",
+   "department": "歴史学メジャー",
+   "year": 2026,
+   "required": [
+    "全学の必修: キリスト教概論を含む一般教育18単位、英語教育プログラム（ELA）、保健体育2単位、卒業研究（シングルメジャーは必修）"
+   ],
+   "tags": [
+    "seminar-thesis"
+   ],
+   "weak_tags": [
+    "history-intro",
+    "contemporary-history"
+   ],
+   "reference": [],
+   "note": "ICUの学科はアーツ・サイエンス学科の1つで、これは学科ではなくメジャー（専修分野）。2年次末までに選ぶ。必修は全学共通のものをタグにし、メジャーの分野（メジャー紹介ページ）を弱いタグにした。",
+   "source_url": "https://www.icu.ac.jp/academics/undergraduate/major/major07/index.html",
+   "features": [],
+   "weak_features": [
+    {
+     "concept": "contemporary-history",
+     "label": "現代歴史学の課題",
+     "departments_with_it": 2
+    }
+   ],
+   "standard_type": true,
+   "shared_with_some": []
   }
  ],
  "_analysis": {
-  "departments_with_data": 8,
+  "departments_with_data": 9,
   "base_threshold": 0.6,
   "rare_threshold": 2,
   "base": [
    {
     "concept": "seminar-thesis",
     "label": "ゼミ・卒業論文（研究）が必修",
-    "departments_with_it": 8
-   },
-   {
-    "concept": "intro-seminar",
-    "label": "1年次の少人数演習（導入演習・基礎演習）",
-    "departments_with_it": 5
+    "departments_with_it": 9
    }
   ],
   "concept_counts": {
-   "seminar-thesis": 8,
+   "seminar-thesis": 9,
    "intro-seminar": 5,
    "course-choice": 3,
    "history-intro": 3,

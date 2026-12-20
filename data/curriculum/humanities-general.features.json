@@ -164,11 +164,6 @@
      "concept": "major-choice",
      "label": "入学後に専攻・コース・論系を選ぶ",
      "departments_with_it": 4
-    },
-    {
-     "concept": "seminar-thesis",
-     "label": "ゼミ・卒業論文（研究）が必修",
-     "departments_with_it": 4
     }
    ]
   },
@@ -209,13 +204,7 @@
     }
    ],
    "standard_type": true,
-   "shared_with_some": [
-    {
-     "concept": "seminar-thesis",
-     "label": "ゼミ・卒業論文（研究）が必修",
-     "departments_with_it": 4
-    }
-   ]
+   "shared_with_some": []
   },
   {
    "university": "rikkyo",
@@ -247,7 +236,7 @@
     {
      "concept": "literary-thought",
      "label": "文芸・思想",
-     "departments_with_it": 1
+     "departments_with_it": 2
     }
    ],
    "standard_type": true,
@@ -315,13 +304,7 @@
     }
    ],
    "standard_type": false,
-   "shared_with_some": [
-    {
-     "concept": "seminar-thesis",
-     "label": "ゼミ・卒業論文（研究）が必修",
-     "departments_with_it": 4
-    }
-   ]
+   "shared_with_some": []
   },
   {
    "university": "utokyo",
@@ -384,17 +367,42 @@
      "concept": "major-choice",
      "label": "入学後に専攻・コース・論系を選ぶ",
      "departments_with_it": 4
-    },
-    {
-     "concept": "seminar-thesis",
-     "label": "ゼミ・卒業論文（研究）が必修",
-     "departments_with_it": 4
     }
    ]
+  },
+  {
+   "university": "icu",
+   "faculty": "教養学部",
+   "department": "文学メジャー",
+   "year": 2026,
+   "required": [
+    "全学の必修: キリスト教概論を含む一般教育18単位、英語教育プログラム（ELA）、保健体育2単位、卒業研究（シングルメジャーは必修）"
+   ],
+   "tags": [
+    "seminar-thesis"
+   ],
+   "weak_tags": [
+    "foreign-lit",
+    "japanese-lit",
+    "literary-thought"
+   ],
+   "reference": [],
+   "note": "ICUの学科はアーツ・サイエンス学科の1つで、これは学科ではなくメジャー（専修分野）。2年次末までに選ぶ。必修は全学共通のものをタグにし、メジャーの分野（メジャー紹介ページ）を弱いタグにした。",
+   "source_url": "https://www.icu.ac.jp/academics/undergraduate/major/major03/index.html",
+   "features": [],
+   "weak_features": [
+    {
+     "concept": "literary-thought",
+     "label": "文芸・思想",
+     "departments_with_it": 2
+    }
+   ],
+   "standard_type": true,
+   "shared_with_some": []
   }
  ],
  "_analysis": {
-  "departments_with_data": 7,
+  "departments_with_data": 8,
   "base_threshold": 0.6,
   "rare_threshold": 2,
   "base": [
@@ -402,12 +410,17 @@
     "concept": "intro-seminar",
     "label": "1年次の少人数演習（導入演習・基礎演習）",
     "departments_with_it": 5
+   },
+   {
+    "concept": "seminar-thesis",
+    "label": "ゼミ・卒業論文（研究）が必修",
+    "departments_with_it": 5
    }
   ],
   "concept_counts": {
    "intro-seminar": 5,
+   "seminar-thesis": 5,
    "major-choice": 4,
-   "seminar-thesis": 4,
    "two-languages": 3,
    "academic-writing": 2,
    "intro-lectures": 2,

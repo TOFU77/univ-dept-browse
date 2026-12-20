@@ -973,6 +973,28 @@
    "syllabus": null
   },
   {
+   "group_id": "arts",
+   "university": "icu",
+   "faculty": "教養学部",
+   "department": "美術・文化財研究メジャー",
+   "faculty_page": "https://www.icu.ac.jp/academics/undergraduate/",
+   "university_page": "https://www.icu.ac.jp/",
+   "curriculum": "https://www.icu.ac.jp/academics/undergraduate/major/major01/index.html",
+   "researchers": [],
+   "syllabus": null
+  },
+  {
+   "group_id": "arts",
+   "university": "icu",
+   "faculty": "教養学部",
+   "department": "音楽メジャー",
+   "faculty_page": "https://www.icu.ac.jp/academics/undergraduate/",
+   "university_page": "https://www.icu.ac.jp/",
+   "curriculum": "https://www.icu.ac.jp/academics/undergraduate/major/major02/index.html",
+   "researchers": [],
+   "syllabus": null
+  },
+  {
    "group_id": "biology-life",
    "university": "waseda",
    "faculty": "先進理工学部",
@@ -1227,6 +1249,24 @@
    "syllabus": null
   },
   {
+   "group_id": "biology-life",
+   "university": "icu",
+   "faculty": "教養学部",
+   "department": "生物学メジャー",
+   "faculty_page": "https://www.icu.ac.jp/academics/undergraduate/",
+   "university_page": "https://www.icu.ac.jp/",
+   "curriculum": "https://www.icu.ac.jp/academics/undergraduate/major/major14/index.html",
+   "researchers": [
+    {
+     "concept": "ecology-evolution",
+     "label": "生態学・進化・多様性",
+     "keyword": "生態学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E5%9B%BD%E9%9A%9B%E5%9F%BA%E7%9D%A3%E6%95%99%E5%A4%A7%E5%AD%A6&kw=%E7%94%9F%E6%85%8B%E5%AD%A6"
+    }
+   ],
+   "syllabus": null
+  },
+  {
    "group_id": "business",
    "university": "waseda",
    "faculty": "商学部",
@@ -1246,6 +1286,12 @@
      "label": "数学（微積分・線形代数）",
      "keyword": "数学",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A9%E7%A8%B2%E7%94%B0%E5%A4%A7%E5%AD%A6&kw=%E6%95%B0%E5%AD%A6"
+    },
+    {
+     "concept": "stats",
+     "label": "統計学",
+     "keyword": "統計学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A9%E7%A8%B2%E7%94%B0%E5%A4%A7%E5%AD%A6&kw=%E7%B5%B1%E8%A8%88%E5%AD%A6"
     }
    ],
    "syllabus": null
@@ -1270,6 +1316,12 @@
      "label": "数学（微積分・線形代数）",
      "keyword": "数学",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%85%B6%E6%87%89%E7%BE%A9%E5%A1%BE%E5%A4%A7%E5%AD%A6&kw=%E6%95%B0%E5%AD%A6"
+    },
+    {
+     "concept": "stats",
+     "label": "統計学",
+     "keyword": "統計学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%85%B6%E6%87%89%E7%BE%A9%E5%A1%BE%E5%A4%A7%E5%AD%A6&kw=%E7%B5%B1%E8%A8%88%E5%AD%A6"
     }
    ],
    "syllabus": null
@@ -1323,6 +1375,12 @@
      "label": "数学（微積分・線形代数）",
      "keyword": "数学",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%90%86%E7%A7%91%E5%A4%A7%E5%AD%A6&kw=%E6%95%B0%E5%AD%A6"
+    },
+    {
+     "concept": "stats",
+     "label": "統計学",
+     "keyword": "統計学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%90%86%E7%A7%91%E5%A4%A7%E5%AD%A6&kw=%E7%B5%B1%E8%A8%88%E5%AD%A6"
     }
    ],
    "syllabus": null
@@ -1703,6 +1761,12 @@
      "label": "ゲーム理論",
      "keyword": "ゲーム理論",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E3%82%B2%E3%83%BC%E3%83%A0%E7%90%86%E8%AB%96"
+    },
+    {
+     "concept": "stats",
+     "label": "統計学",
+     "keyword": "統計学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E7%B5%B1%E8%A8%88%E5%AD%A6"
     }
    ],
    "syllabus": null
@@ -1716,6 +1780,24 @@
    "university_page": "https://www.hit-u.ac.jp/",
    "curriculum": "https://www.hit-u.ac.jp/kyomu/newstudents/pdf/R8_BU_guidance.pdf",
    "researchers": [],
+   "syllabus": null
+  },
+  {
+   "group_id": "business",
+   "university": "icu",
+   "faculty": "教養学部",
+   "department": "経営学メジャー",
+   "faculty_page": "https://www.icu.ac.jp/academics/undergraduate/",
+   "university_page": "https://www.icu.ac.jp/",
+   "curriculum": "https://www.icu.ac.jp/academics/undergraduate/major/major06/index.html",
+   "researchers": [
+    {
+     "concept": "strategy",
+     "label": "経営戦略・イノベーション",
+     "keyword": "経営戦略",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E5%9B%BD%E9%9A%9B%E5%9F%BA%E7%9D%A3%E6%95%99%E5%A4%A7%E5%AD%A6&kw=%E7%B5%8C%E5%96%B6%E6%88%A6%E7%95%A5"
+    }
+   ],
    "syllabus": null
   },
   {
@@ -1850,6 +1932,17 @@
    "syllabus": null
   },
   {
+   "group_id": "chemistry",
+   "university": "icu",
+   "faculty": "教養学部",
+   "department": "化学メジャー",
+   "faculty_page": "https://www.icu.ac.jp/academics/undergraduate/",
+   "university_page": "https://www.icu.ac.jp/",
+   "curriculum": "https://www.icu.ac.jp/academics/undergraduate/major/major16/index.html",
+   "researchers": [],
+   "syllabus": null
+  },
+  {
    "group_id": "cultural-studies",
    "university": "waseda",
    "faculty": "教育学部",
@@ -1924,12 +2017,6 @@
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%B3%95%E6%94%BF%E5%A4%A7%E5%AD%A6&kw=%E6%83%85%E5%A0%B1%E6%96%87%E5%8C%96"
     },
     {
-     "concept": "intl-society",
-     "label": "国際社会",
-     "keyword": "国際社会",
-     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%B3%95%E6%94%BF%E5%A4%A7%E5%AD%A6&kw=%E5%9B%BD%E9%9A%9B%E7%A4%BE%E4%BC%9A"
-    },
-    {
      "concept": "language-culture",
      "label": "言語文化",
      "keyword": "言語文化",
@@ -1965,12 +2052,6 @@
    "curriculum": null,
    "researchers": [
     {
-     "concept": "intl-society",
-     "label": "国際社会",
-     "keyword": "国際社会",
-     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A5%E6%9C%AC%E5%A5%B3%E5%AD%90%E5%A4%A7%E5%AD%A6&kw=%E5%9B%BD%E9%9A%9B%E7%A4%BE%E4%BC%9A"
-    },
-    {
      "concept": "language-culture",
      "label": "言語文化",
      "keyword": "言語文化",
@@ -1983,6 +2064,46 @@
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A5%E6%9C%AC%E5%A5%B3%E5%AD%90%E5%A4%A7%E5%AD%A6&kw=%E8%A1%A8%E8%B1%A1%E6%96%87%E5%8C%96"
     }
    ],
+   "syllabus": null
+  },
+  {
+   "group_id": "cultural-studies",
+   "university": "icu",
+   "faculty": "教養学部",
+   "department": "文化人類学メジャー",
+   "faculty_page": "https://www.icu.ac.jp/academics/undergraduate/",
+   "university_page": "https://www.icu.ac.jp/",
+   "curriculum": "https://www.icu.ac.jp/academics/undergraduate/major/major13/index.html",
+   "researchers": [
+    {
+     "concept": "cultural-anthropology",
+     "label": "文化人類学",
+     "keyword": "文化人類学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E5%9B%BD%E9%9A%9B%E5%9F%BA%E7%9D%A3%E6%95%99%E5%A4%A7%E5%AD%A6&kw=%E6%96%87%E5%8C%96%E4%BA%BA%E9%A1%9E%E5%AD%A6"
+    }
+   ],
+   "syllabus": null
+  },
+  {
+   "group_id": "cultural-studies",
+   "university": "icu",
+   "faculty": "教養学部",
+   "department": "アメリカ研究メジャー",
+   "faculty_page": "https://www.icu.ac.jp/academics/undergraduate/",
+   "university_page": "https://www.icu.ac.jp/",
+   "curriculum": "https://www.icu.ac.jp/academics/undergraduate/major/major25/index.html",
+   "researchers": [],
+   "syllabus": null
+  },
+  {
+   "group_id": "cultural-studies",
+   "university": "icu",
+   "faculty": "教養学部",
+   "department": "アジア研究メジャー",
+   "faculty_page": "https://www.icu.ac.jp/academics/undergraduate/",
+   "university_page": "https://www.icu.ac.jp/",
+   "curriculum": "https://www.icu.ac.jp/academics/undergraduate/major/major26/index.html",
+   "researchers": [],
    "syllabus": null
   },
   {
@@ -2471,6 +2592,24 @@
    "syllabus": null
   },
   {
+   "group_id": "economics",
+   "university": "icu",
+   "faculty": "教養学部",
+   "department": "経済学メジャー",
+   "faculty_page": "https://www.icu.ac.jp/academics/undergraduate/",
+   "university_page": "https://www.icu.ac.jp/",
+   "curriculum": "https://www.icu.ac.jp/academics/undergraduate/major/major05/index.html",
+   "researchers": [
+    {
+     "concept": "international",
+     "label": "国際経済・開発",
+     "keyword": "国際経済",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E5%9B%BD%E9%9A%9B%E5%9F%BA%E7%9D%A3%E6%95%99%E5%A4%A7%E5%AD%A6&kw=%E5%9B%BD%E9%9A%9B%E7%B5%8C%E6%B8%88"
+    }
+   ],
+   "syllabus": null
+  },
+  {
    "group_id": "education",
    "university": "waseda",
    "faculty": "教育学部",
@@ -2631,6 +2770,28 @@
    "faculty_page": "https://www.p.u-tokyo.ac.jp/",
    "university_page": "https://www.u-tokyo.ac.jp/",
    "curriculum": "https://www.p.u-tokyo.ac.jp/students/wp/wp-content/uploads/2026/03/2026requiredsubject1.pdf",
+   "researchers": [],
+   "syllabus": null
+  },
+  {
+   "group_id": "education",
+   "university": "icu",
+   "faculty": "教養学部",
+   "department": "言語教育メジャー",
+   "faculty_page": "https://www.icu.ac.jp/academics/undergraduate/",
+   "university_page": "https://www.icu.ac.jp/",
+   "curriculum": "https://www.icu.ac.jp/academics/undergraduate/major/major19/index.html",
+   "researchers": [],
+   "syllabus": null
+  },
+  {
+   "group_id": "education",
+   "university": "icu",
+   "faculty": "教養学部",
+   "department": "教育学メジャー",
+   "faculty_page": "https://www.icu.ac.jp/academics/undergraduate/",
+   "university_page": "https://www.icu.ac.jp/",
+   "curriculum": "https://www.icu.ac.jp/academics/undergraduate/major/major21/index.html",
    "researchers": [],
    "syllabus": null
   },
@@ -2916,6 +3077,30 @@
      "label": "フィールドスタディ",
      "keyword": "フィールドスタディ",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%B3%95%E6%94%BF%E5%A4%A7%E5%AD%A6&kw=%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AB%E3%83%89%E3%82%B9%E3%82%BF%E3%83%87%E3%82%A3"
+    }
+   ],
+   "syllabus": null
+  },
+  {
+   "group_id": "environment",
+   "university": "icu",
+   "faculty": "教養学部",
+   "department": "環境研究メジャー",
+   "faculty_page": "https://www.icu.ac.jp/academics/undergraduate/",
+   "university_page": "https://www.icu.ac.jp/",
+   "curriculum": "https://www.icu.ac.jp/academics/undergraduate/major/major31/index.html",
+   "researchers": [
+    {
+     "concept": "env-principles",
+     "label": "環境学原論（リベラルアーツとしての環境学）",
+     "keyword": "環境学原論",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E5%9B%BD%E9%9A%9B%E5%9F%BA%E7%9D%A3%E6%95%99%E5%A4%A7%E5%AD%A6&kw=%E7%92%B0%E5%A2%83%E5%AD%A6%E5%8E%9F%E8%AB%96"
+    },
+    {
+     "concept": "fieldstudy",
+     "label": "フィールドスタディ",
+     "keyword": "フィールドスタディ",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E5%9B%BD%E9%9A%9B%E5%9F%BA%E7%9D%A3%E6%95%99%E5%A4%A7%E5%AD%A6&kw=%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AB%E3%83%89%E3%82%B9%E3%82%BF%E3%83%87%E3%82%A3"
     }
    ],
    "syllabus": null
@@ -3260,6 +3445,17 @@
    "syllabus": null
   },
   {
+   "group_id": "foreign-languages",
+   "university": "icu",
+   "faculty": "教養学部",
+   "department": "言語学メジャー",
+   "faculty_page": "https://www.icu.ac.jp/academics/undergraduate/",
+   "university_page": "https://www.icu.ac.jp/",
+   "curriculum": "https://www.icu.ac.jp/academics/undergraduate/major/major20/index.html",
+   "researchers": [],
+   "syllabus": null
+  },
+  {
    "group_id": "history-geography",
    "university": "waseda",
    "faculty": "教育学部",
@@ -3414,6 +3610,24 @@
      "label": "民俗学・宗教学・文化人類学の方法",
      "keyword": "民俗学",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A5%E6%9C%AC%E5%A5%B3%E5%AD%90%E5%A4%A7%E5%AD%A6&kw=%E6%B0%91%E4%BF%97%E5%AD%A6"
+    }
+   ],
+   "syllabus": null
+  },
+  {
+   "group_id": "history-geography",
+   "university": "icu",
+   "faculty": "教養学部",
+   "department": "歴史学メジャー",
+   "faculty_page": "https://www.icu.ac.jp/academics/undergraduate/",
+   "university_page": "https://www.icu.ac.jp/",
+   "curriculum": "https://www.icu.ac.jp/academics/undergraduate/major/major07/index.html",
+   "researchers": [
+    {
+     "concept": "contemporary-history",
+     "label": "現代歴史学の課題",
+     "keyword": "現代歴史学の課題",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E5%9B%BD%E9%9A%9B%E5%9F%BA%E7%9D%A3%E6%95%99%E5%A4%A7%E5%AD%A6&kw=%E7%8F%BE%E4%BB%A3%E6%AD%B4%E5%8F%B2%E5%AD%A6%E3%81%AE%E8%AA%B2%E9%A1%8C"
     }
    ],
    "syllabus": null
@@ -3640,6 +3854,24 @@
      "label": "心理学",
      "keyword": "心理学",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E5%BF%83%E7%90%86%E5%AD%A6"
+    }
+   ],
+   "syllabus": null
+  },
+  {
+   "group_id": "humanities-general",
+   "university": "icu",
+   "faculty": "教養学部",
+   "department": "文学メジャー",
+   "faculty_page": "https://www.icu.ac.jp/academics/undergraduate/",
+   "university_page": "https://www.icu.ac.jp/",
+   "curriculum": "https://www.icu.ac.jp/academics/undergraduate/major/major03/index.html",
+   "researchers": [
+    {
+     "concept": "literary-thought",
+     "label": "文芸・思想",
+     "keyword": "文芸",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E5%9B%BD%E9%9A%9B%E5%9F%BA%E7%9D%A3%E6%95%99%E5%A4%A7%E5%AD%A6&kw=%E6%96%87%E8%8A%B8"
     }
    ],
    "syllabus": null
@@ -4110,6 +4342,17 @@
    "syllabus": null
   },
   {
+   "group_id": "information-computer",
+   "university": "icu",
+   "faculty": "教養学部",
+   "department": "情報科学メジャー",
+   "faculty_page": "https://www.icu.ac.jp/academics/undergraduate/",
+   "university_page": "https://www.icu.ac.jp/",
+   "curriculum": "https://www.icu.ac.jp/academics/undergraduate/major/major18/index.html",
+   "researchers": [],
+   "syllabus": null
+  },
+  {
    "group_id": "japanese",
    "university": "waseda",
    "faculty": "教育学部",
@@ -4243,6 +4486,24 @@
    "university_page": "https://www.jwu.ac.jp/",
    "curriculum": null,
    "researchers": [],
+   "syllabus": null
+  },
+  {
+   "group_id": "japanese",
+   "university": "icu",
+   "faculty": "教養学部",
+   "department": "日本研究メジャー",
+   "faculty_page": "https://www.icu.ac.jp/academics/undergraduate/",
+   "university_page": "https://www.icu.ac.jp/",
+   "curriculum": "https://www.icu.ac.jp/academics/undergraduate/major/major24/index.html",
+   "researchers": [
+    {
+     "concept": "comparative-culture",
+     "label": "比較文化",
+     "keyword": "比較文化",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E5%9B%BD%E9%9A%9B%E5%9F%BA%E7%9D%A3%E6%95%99%E5%A4%A7%E5%AD%A6&kw=%E6%AF%94%E8%BC%83%E6%96%87%E5%8C%96"
+    }
+   ],
    "syllabus": null
   },
   {
@@ -4388,7 +4649,14 @@
    "faculty_page": "https://www.rikkyo.ac.jp/undergraduate/lp/index.html",
    "university_page": "https://www.rikkyo.ac.jp/",
    "curriculum": "https://www.rikkyo.ac.jp/about/disclosure/educational_policy/qo9edr000000eq8s-att/lp_department_01.pdf",
-   "researchers": [],
+   "researchers": [
+    {
+     "concept": "commercial-law",
+     "label": "商法・会社法",
+     "keyword": "商法",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E7%AB%8B%E6%95%99%E5%A4%A7%E5%AD%A6&kw=%E5%95%86%E6%B3%95"
+    }
+   ],
    "syllabus": null
   },
   {
@@ -4411,6 +4679,12 @@
      "label": "国際ビジネス法・国際私法",
      "keyword": "国際ビジネス法",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E7%AB%8B%E6%95%99%E5%A4%A7%E5%AD%A6&kw=%E5%9B%BD%E9%9A%9B%E3%83%93%E3%82%B8%E3%83%8D%E3%82%B9%E6%B3%95"
+    },
+    {
+     "concept": "commercial-law",
+     "label": "商法・会社法",
+     "keyword": "商法",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E7%AB%8B%E6%95%99%E5%A4%A7%E5%AD%A6&kw=%E5%95%86%E6%B3%95"
     }
    ],
    "syllabus": null
@@ -4540,6 +4814,30 @@
    "syllabus": null
   },
   {
+   "group_id": "law",
+   "university": "icu",
+   "faculty": "教養学部",
+   "department": "法学メジャー",
+   "faculty_page": "https://www.icu.ac.jp/academics/undergraduate/",
+   "university_page": "https://www.icu.ac.jp/",
+   "curriculum": "https://www.icu.ac.jp/academics/undergraduate/major/major08/index.html",
+   "researchers": [
+    {
+     "concept": "human-rights",
+     "label": "人権（人権法・人権問題の現場）",
+     "keyword": "人権",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E5%9B%BD%E9%9A%9B%E5%9F%BA%E7%9D%A3%E6%95%99%E5%A4%A7%E5%AD%A6&kw=%E4%BA%BA%E6%A8%A9"
+    },
+    {
+     "concept": "intl-law",
+     "label": "国際法",
+     "keyword": "国際法",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E5%9B%BD%E9%9A%9B%E5%9F%BA%E7%9D%A3%E6%95%99%E5%A4%A7%E5%AD%A6&kw=%E5%9B%BD%E9%9A%9B%E6%B3%95"
+    }
+   ],
+   "syllabus": null
+  },
+  {
    "group_id": "liberal-arts-interdisciplinary",
    "university": "waseda",
    "faculty": "人間科学部",
@@ -4631,17 +4929,6 @@
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%90%86%E7%A7%91%E5%A4%A7%E5%AD%A6&kw=%E7%A7%91%E5%AD%A6%E6%8A%80%E8%A1%93%E3%81%A8ELSI"
     }
    ],
-   "syllabus": null
-  },
-  {
-   "group_id": "liberal-arts-interdisciplinary",
-   "university": "icu",
-   "faculty": "教養学部",
-   "department": "アーツ・サイエンス学科（31メジャー制）",
-   "faculty_page": "https://www.icu.ac.jp/academics/undergraduate/",
-   "university_page": "https://www.icu.ac.jp/",
-   "curriculum": "https://office.icu.ac.jp/departments/science/2026-NSBooklet.pdf",
-   "researchers": [],
    "syllabus": null
   },
   {
@@ -4750,6 +5037,17 @@
    "faculty_page": "https://www.c.u-tokyo.ac.jp/",
    "university_page": "https://www.u-tokyo.ac.jp/",
    "curriculum": "https://www.u-tokyo.ac.jp/content/400283147.pdf",
+   "researchers": [],
+   "syllabus": null
+  },
+  {
+   "group_id": "liberal-arts-interdisciplinary",
+   "university": "icu",
+   "faculty": "教養学部",
+   "department": "グローバル研究メジャー",
+   "faculty_page": "https://www.icu.ac.jp/academics/undergraduate/",
+   "university_page": "https://www.icu.ac.jp/",
+   "curriculum": "https://www.icu.ac.jp/academics/undergraduate/major/major29/index.html",
    "researchers": [],
    "syllabus": null
   },
@@ -4929,6 +5227,17 @@
    "faculty_page": "https://www.titech.ac.jp/about/organization/schools/organization01",
    "university_page": "https://www.isct.ac.jp/",
    "curriculum": "https://www.titech.ac.jp/guide/guide_2025/gakubu1/pdf/26-01.pdf",
+   "researchers": [],
+   "syllabus": null
+  },
+  {
+   "group_id": "mathematics",
+   "university": "icu",
+   "faculty": "教養学部",
+   "department": "数学メジャー",
+   "faculty_page": "https://www.icu.ac.jp/academics/undergraduate/",
+   "university_page": "https://www.icu.ac.jp/",
+   "curriculum": "https://www.icu.ac.jp/academics/undergraduate/major/major17/index.html",
    "researchers": [],
    "syllabus": null
   },
@@ -5526,6 +5835,24 @@
    "syllabus": null
   },
   {
+   "group_id": "philosophy-religion",
+   "university": "icu",
+   "faculty": "教養学部",
+   "department": "哲学・宗教学メジャー",
+   "faculty_page": "https://www.icu.ac.jp/academics/undergraduate/",
+   "university_page": "https://www.icu.ac.jp/",
+   "curriculum": "https://www.icu.ac.jp/academics/undergraduate/major/major04/index.html",
+   "researchers": [
+    {
+     "concept": "history-of-thought",
+     "label": "思想史",
+     "keyword": "思想史",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E5%9B%BD%E9%9A%9B%E5%9F%BA%E7%9D%A3%E6%95%99%E5%A4%A7%E5%AD%A6&kw=%E6%80%9D%E6%83%B3%E5%8F%B2"
+    }
+   ],
+   "syllabus": null
+  },
+  {
    "group_id": "physics-astronomy-earth",
    "university": "waseda",
    "faculty": "教育学部",
@@ -5857,6 +6184,17 @@
    "syllabus": null
   },
   {
+   "group_id": "physics-astronomy-earth",
+   "university": "icu",
+   "faculty": "教養学部",
+   "department": "物理学メジャー",
+   "faculty_page": "https://www.icu.ac.jp/academics/undergraduate/",
+   "university_page": "https://www.icu.ac.jp/",
+   "curriculum": "https://www.icu.ac.jp/academics/undergraduate/major/major15/index.html",
+   "researchers": [],
+   "syllabus": null
+  },
+  {
    "group_id": "policy-interdisciplinary-social",
    "university": "waseda",
    "faculty": "社会科学部",
@@ -5988,6 +6326,28 @@
    "syllabus": null
   },
   {
+   "group_id": "policy-interdisciplinary-social",
+   "university": "icu",
+   "faculty": "教養学部",
+   "department": "公共政策メジャー",
+   "faculty_page": "https://www.icu.ac.jp/academics/undergraduate/",
+   "university_page": "https://www.icu.ac.jp/",
+   "curriculum": "https://www.icu.ac.jp/academics/undergraduate/major/major09/index.html",
+   "researchers": [],
+   "syllabus": null
+  },
+  {
+   "group_id": "policy-interdisciplinary-social",
+   "university": "icu",
+   "faculty": "教養学部",
+   "department": "開発研究メジャー",
+   "faculty_page": "https://www.icu.ac.jp/academics/undergraduate/",
+   "university_page": "https://www.icu.ac.jp/",
+   "curriculum": "https://www.icu.ac.jp/academics/undergraduate/major/major28/index.html",
+   "researchers": [],
+   "syllabus": null
+  },
+  {
    "group_id": "politics-ir",
    "university": "waseda",
    "faculty": "政治経済学部",
@@ -6019,6 +6379,12 @@
      "label": "学術的文章の作成",
      "keyword": "学術的文章の作成",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A9%E7%A8%B2%E7%94%B0%E5%A4%A7%E5%AD%A6&kw=%E5%AD%A6%E8%A1%93%E7%9A%84%E6%96%87%E7%AB%A0%E3%81%AE%E4%BD%9C%E6%88%90"
+    },
+    {
+     "concept": "comparative-politics",
+     "label": "比較政治・地域研究",
+     "keyword": "比較政治",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A9%E7%A8%B2%E7%94%B0%E5%A4%A7%E5%AD%A6&kw=%E6%AF%94%E8%BC%83%E6%94%BF%E6%B2%BB"
     }
    ],
    "syllabus": null
@@ -6085,6 +6451,24 @@
      "label": "法学",
      "keyword": "法学",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%85%B6%E6%87%89%E7%BE%A9%E5%A1%BE%E5%A4%A7%E5%AD%A6&kw=%E6%B3%95%E5%AD%A6"
+    },
+    {
+     "concept": "comparative-politics",
+     "label": "比較政治・地域研究",
+     "keyword": "比較政治",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%85%B6%E6%87%89%E7%BE%A9%E5%A1%BE%E5%A4%A7%E5%AD%A6&kw=%E6%AF%94%E8%BC%83%E6%94%BF%E6%B2%BB"
+    },
+    {
+     "concept": "constitution",
+     "label": "憲法",
+     "keyword": "憲法",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%85%B6%E6%87%89%E7%BE%A9%E5%A1%BE%E5%A4%A7%E5%AD%A6&kw=%E6%86%B2%E6%B3%95"
+    },
+    {
+     "concept": "economics",
+     "label": "経済学（ミクロ・マクロ）",
+     "keyword": "経済学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%85%B6%E6%87%89%E7%BE%A9%E5%A1%BE%E5%A4%A7%E5%AD%A6&kw=%E7%B5%8C%E6%B8%88%E5%AD%A6"
     }
    ],
    "syllabus": null
@@ -6097,7 +6481,20 @@
    "faculty_page": "https://www.meiji.ac.jp/seikei/index.html",
    "university_page": "https://www.meiji.ac.jp/",
    "curriculum": "https://www.meiji.ac.jp/seikei/outline/6t5h7p000000l858-att/a1785737306089.pdf",
-   "researchers": [],
+   "researchers": [
+    {
+     "concept": "constitution",
+     "label": "憲法",
+     "keyword": "憲法",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%98%8E%E6%B2%BB%E5%A4%A7%E5%AD%A6&kw=%E6%86%B2%E6%B3%95"
+    },
+    {
+     "concept": "sociology",
+     "label": "社会学・社会心理学",
+     "keyword": "社会学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%98%8E%E6%B2%BB%E5%A4%A7%E5%AD%A6&kw=%E7%A4%BE%E4%BC%9A%E5%AD%A6"
+    }
+   ],
    "syllabus": null
   },
   {
@@ -6125,6 +6522,12 @@
      "label": "日本政治",
      "keyword": "日本政治",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E7%AB%8B%E6%95%99%E5%A4%A7%E5%AD%A6&kw=%E6%97%A5%E6%9C%AC%E6%94%BF%E6%B2%BB"
+    },
+    {
+     "concept": "public-admin",
+     "label": "行政学・公共政策",
+     "keyword": "行政学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E7%AB%8B%E6%95%99%E5%A4%A7%E5%AD%A6&kw=%E8%A1%8C%E6%94%BF%E5%AD%A6"
     }
    ],
    "syllabus": null
@@ -6143,6 +6546,12 @@
      "label": "行政学・公共政策",
      "keyword": "行政学",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%A6&kw=%E8%A1%8C%E6%94%BF%E5%AD%A6"
+    },
+    {
+     "concept": "comparative-politics",
+     "label": "比較政治・地域研究",
+     "keyword": "比較政治",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%A6&kw=%E6%AF%94%E8%BC%83%E6%94%BF%E6%B2%BB"
     }
    ],
    "syllabus": null
@@ -6177,7 +6586,14 @@
    "faculty_page": "https://www.univ.gakushuin.ac.jp/academics/law/",
    "university_page": "https://www.univ.gakushuin.ac.jp/",
    "curriculum": "https://www.univ.gakushuin.ac.jp/life/docs/2026%20%E5%AD%A6%E7%BF%92%E9%99%A2%E5%A4%A7%E5%AD%A6%201%20%E3%80%8C%E6%B3%95%E5%AD%A6%E9%83%A8%20%E5%B1%A5%E4%BF%AE%E8%A6%81%E8%A6%A7%E3%80%8D.pdf",
-   "researchers": [],
+   "researchers": [
+    {
+     "concept": "sociology",
+     "label": "社会学・社会心理学",
+     "keyword": "社会学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E5%AD%A6%E7%BF%92%E9%99%A2%E5%A4%A7%E5%AD%A6&kw=%E7%A4%BE%E4%BC%9A%E5%AD%A6"
+    }
+   ],
    "syllabus": null
   },
   {
@@ -6194,6 +6610,52 @@
      "label": "法学",
      "keyword": "法学",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E6%B3%95%E5%AD%A6"
+    },
+    {
+     "concept": "constitution",
+     "label": "憲法",
+     "keyword": "憲法",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E6%86%B2%E6%B3%95"
+    }
+   ],
+   "syllabus": null
+  },
+  {
+   "group_id": "politics-ir",
+   "university": "icu",
+   "faculty": "教養学部",
+   "department": "政治学メジャー",
+   "faculty_page": "https://www.icu.ac.jp/academics/undergraduate/",
+   "university_page": "https://www.icu.ac.jp/",
+   "curriculum": "https://www.icu.ac.jp/academics/undergraduate/major/major10/index.html",
+   "researchers": [],
+   "syllabus": null
+  },
+  {
+   "group_id": "politics-ir",
+   "university": "icu",
+   "faculty": "教養学部",
+   "department": "国際関係学メジャー",
+   "faculty_page": "https://www.icu.ac.jp/academics/undergraduate/",
+   "university_page": "https://www.icu.ac.jp/",
+   "curriculum": "https://www.icu.ac.jp/academics/undergraduate/major/major11/index.html",
+   "researchers": [],
+   "syllabus": null
+  },
+  {
+   "group_id": "politics-ir",
+   "university": "icu",
+   "faculty": "教養学部",
+   "department": "平和研究メジャー",
+   "faculty_page": "https://www.icu.ac.jp/academics/undergraduate/",
+   "university_page": "https://www.icu.ac.jp/",
+   "curriculum": "https://www.icu.ac.jp/academics/undergraduate/major/major30/index.html",
+   "researchers": [
+    {
+     "concept": "public-philosophy",
+     "label": "公共哲学",
+     "keyword": "公共哲学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E5%9B%BD%E9%9A%9B%E5%9F%BA%E7%9D%A3%E6%95%99%E5%A4%A7%E5%AD%A6&kw=%E5%85%AC%E5%85%B1%E5%93%B2%E5%AD%A6"
     }
    ],
    "syllabus": null
@@ -6255,16 +6717,16 @@
    "curriculum": "https://www.hosei.ac.jp/application/files/4117/7439/7561/12_2026_0325.pdf",
    "researchers": [
     {
-     "concept": "brain-science",
-     "label": "脳科学（ブレインサイエンス）",
-     "keyword": "脳科学",
-     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%B3%95%E6%94%BF%E5%A4%A7%E5%AD%A6&kw=%E8%84%B3%E7%A7%91%E5%AD%A6"
-    },
-    {
      "concept": "data-science",
      "label": "データサイエンス",
      "keyword": "データサイエンス",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%B3%95%E6%94%BF%E5%A4%A7%E5%AD%A6&kw=%E3%83%87%E3%83%BC%E3%82%BF%E3%82%B5%E3%82%A4%E3%82%A8%E3%83%B3%E3%82%B9"
+    },
+    {
+     "concept": "brain-science",
+     "label": "脳科学（ブレインサイエンス）",
+     "keyword": "脳科学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%B3%95%E6%94%BF%E5%A4%A7%E5%AD%A6&kw=%E8%84%B3%E7%A7%91%E5%AD%A6"
     }
    ],
    "syllabus": null
@@ -6337,6 +6799,24 @@
    "university_page": "https://www.jwu.ac.jp/",
    "curriculum": "https://www.jwu.ac.jp/unv/academics/human_sciences/index.html",
    "researchers": [],
+   "syllabus": null
+  },
+  {
+   "group_id": "psychology",
+   "university": "icu",
+   "faculty": "教養学部",
+   "department": "心理学メジャー",
+   "faculty_page": "https://www.icu.ac.jp/academics/undergraduate/",
+   "university_page": "https://www.icu.ac.jp/",
+   "curriculum": "https://www.icu.ac.jp/academics/undergraduate/major/major22/index.html",
+   "researchers": [
+    {
+     "concept": "brain-science",
+     "label": "脳科学（ブレインサイエンス）",
+     "keyword": "脳科学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E5%9B%BD%E9%9A%9B%E5%9F%BA%E7%9D%A3%E6%95%99%E5%A4%A7%E5%AD%A6&kw=%E8%84%B3%E7%A7%91%E5%AD%A6"
+    }
+   ],
    "syllabus": null
   },
   {
@@ -6518,6 +6998,12 @@
      "label": "統計",
      "keyword": "統計",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A5%E6%9C%AC%E5%A5%B3%E5%AD%90%E5%A4%A7%E5%AD%A6&kw=%E7%B5%B1%E8%A8%88"
+    },
+    {
+     "concept": "social-science-intro",
+     "label": "社会科学の概論",
+     "keyword": "社会科学の概論",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A5%E6%9C%AC%E5%A5%B3%E5%AD%90%E5%A4%A7%E5%AD%A6&kw=%E7%A4%BE%E4%BC%9A%E7%A7%91%E5%AD%A6%E3%81%AE%E6%A6%82%E8%AB%96"
     }
    ],
    "syllabus": null
@@ -6538,6 +7024,52 @@
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%80%E6%A9%8B%E5%A4%A7%E5%AD%A6&kw=%E7%A4%BE%E4%BC%9A%E7%A7%91%E5%AD%A6%E3%81%AE%E6%A6%82%E8%AB%96"
     }
    ],
+   "syllabus": null
+  },
+  {
+   "group_id": "sociology-media",
+   "university": "icu",
+   "faculty": "教養学部",
+   "department": "社会学メジャー",
+   "faculty_page": "https://www.icu.ac.jp/academics/undergraduate/",
+   "university_page": "https://www.icu.ac.jp/",
+   "curriculum": "https://www.icu.ac.jp/academics/undergraduate/major/major12/index.html",
+   "researchers": [],
+   "syllabus": null
+  },
+  {
+   "group_id": "sociology-media",
+   "university": "icu",
+   "faculty": "教養学部",
+   "department": "メディア・コミュニケーション・文化メジャー",
+   "faculty_page": "https://www.icu.ac.jp/academics/undergraduate/",
+   "university_page": "https://www.icu.ac.jp/",
+   "curriculum": "https://www.icu.ac.jp/academics/undergraduate/major/major23/index.html",
+   "researchers": [
+    {
+     "concept": "communication",
+     "label": "コミュニケーション論",
+     "keyword": "コミュニケーション論",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E5%9B%BD%E9%9A%9B%E5%9F%BA%E7%9D%A3%E6%95%99%E5%A4%A7%E5%AD%A6&kw=%E3%82%B3%E3%83%9F%E3%83%A5%E3%83%8B%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E8%AB%96"
+    },
+    {
+     "concept": "media",
+     "label": "メディア社会論",
+     "keyword": "メディア社会論",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E5%9B%BD%E9%9A%9B%E5%9F%BA%E7%9D%A3%E6%95%99%E5%A4%A7%E5%AD%A6&kw=%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2%E7%A4%BE%E4%BC%9A%E8%AB%96"
+    }
+   ],
+   "syllabus": null
+  },
+  {
+   "group_id": "sociology-media",
+   "university": "icu",
+   "faculty": "教養学部",
+   "department": "ジェンダー・セクシュアリティ研究メジャー",
+   "faculty_page": "https://www.icu.ac.jp/academics/undergraduate/",
+   "university_page": "https://www.icu.ac.jp/",
+   "curriculum": "https://www.icu.ac.jp/academics/undergraduate/major/major27/index.html",
+   "researchers": [],
    "syllabus": null
   },
   {

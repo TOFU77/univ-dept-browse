@@ -61,11 +61,6 @@
      "departments_with_it": 2
     },
     {
-     "concept": "english-intensive",
-     "label": "英語の集中科目が必修",
-     "departments_with_it": 2
-    },
-    {
      "concept": "stats",
      "label": "統計",
      "departments_with_it": 2
@@ -74,6 +69,11 @@
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": [
+    {
+     "concept": "english-intensive",
+     "label": "英語の集中科目が必修",
+     "departments_with_it": 4
+    },
     {
      "concept": "intro-seminar",
      "label": "1年次の少人数演習",
@@ -103,16 +103,17 @@
      "concept": "free-choice",
      "label": "1年次は科目を自由に選ぶ",
      "departments_with_it": 1
-    },
-    {
-     "concept": "seminar-thesis",
-     "label": "ゼミ・卒業論文（プロジェクト）が必修",
-     "departments_with_it": 2
     }
    ],
    "weak_features": [],
    "standard_type": false,
-   "shared_with_some": []
+   "shared_with_some": [
+    {
+     "concept": "seminar-thesis",
+     "label": "ゼミ・卒業論文（プロジェクト）が必修",
+     "departments_with_it": 4
+    }
+   ]
   },
   {
    "university": "meiji",
@@ -207,11 +208,6 @@
      "departments_with_it": 1
     },
     {
-     "concept": "seminar-thesis",
-     "label": "ゼミ・卒業論文（プロジェクト）が必修",
-     "departments_with_it": 2
-    },
-    {
      "concept": "social-research",
      "label": "社会調査",
      "departments_with_it": 2
@@ -228,6 +224,11 @@
     {
      "concept": "policy-intro",
      "label": "政策学の入門",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "seminar-thesis",
+     "label": "ゼミ・卒業論文（プロジェクト）が必修",
      "departments_with_it": 4
     }
    ]
@@ -259,11 +260,6 @@
      "departments_with_it": 1
     },
     {
-     "concept": "english-intensive",
-     "label": "英語の集中科目が必修",
-     "departments_with_it": 2
-    },
-    {
      "concept": "stats",
      "label": "統計",
      "departments_with_it": 2
@@ -272,6 +268,11 @@
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": [
+    {
+     "concept": "english-intensive",
+     "label": "英語の集中科目が必修",
+     "departments_with_it": 4
+    },
     {
      "concept": "intro-seminar",
      "label": "1年次の少人数演習",
@@ -320,19 +321,89 @@
      "departments_with_it": 4
     }
    ]
+  },
+  {
+   "university": "icu",
+   "faculty": "教養学部",
+   "department": "公共政策メジャー",
+   "year": 2026,
+   "required": [
+    "全学の必修: キリスト教概論を含む一般教育18単位、英語教育プログラム（ELA）、保健体育2単位、卒業研究（シングルメジャーは必修）"
+   ],
+   "tags": [
+    "seminar-thesis",
+    "english-intensive"
+   ],
+   "weak_tags": [
+    "policy-intro",
+    "stats"
+   ],
+   "reference": [],
+   "note": "ICUの学科はアーツ・サイエンス学科の1つで、これは学科ではなくメジャー（専修分野）。2年次末までに選ぶ。必修は全学共通のものをタグにし、メジャーの分野（メジャー紹介ページ）を弱いタグにした。",
+   "source_url": "https://www.icu.ac.jp/academics/undergraduate/major/major09/index.html",
+   "features": [],
+   "weak_features": [],
+   "standard_type": true,
+   "shared_with_some": [
+    {
+     "concept": "english-intensive",
+     "label": "英語の集中科目が必修",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "seminar-thesis",
+     "label": "ゼミ・卒業論文（プロジェクト）が必修",
+     "departments_with_it": 4
+    }
+   ]
+  },
+  {
+   "university": "icu",
+   "faculty": "教養学部",
+   "department": "開発研究メジャー",
+   "year": 2026,
+   "required": [
+    "全学の必修: キリスト教概論を含む一般教育18単位、英語教育プログラム（ELA）、保健体育2単位、卒業研究（シングルメジャーは必修）"
+   ],
+   "tags": [
+    "seminar-thesis",
+    "english-intensive"
+   ],
+   "weak_tags": [
+    "policy-intro",
+    "social-research"
+   ],
+   "reference": [],
+   "note": "ICUの学科はアーツ・サイエンス学科の1つで、これは学科ではなくメジャー（専修分野）。2年次末までに選ぶ。必修は全学共通のものをタグにし、メジャーの分野（メジャー紹介ページ）を弱いタグにした。",
+   "source_url": "https://www.icu.ac.jp/academics/undergraduate/major/major28/index.html",
+   "features": [],
+   "weak_features": [],
+   "standard_type": true,
+   "shared_with_some": [
+    {
+     "concept": "english-intensive",
+     "label": "英語の集中科目が必修",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "seminar-thesis",
+     "label": "ゼミ・卒業論文（プロジェクト）が必修",
+     "departments_with_it": 4
+    }
+   ]
   }
  ],
  "_analysis": {
-  "departments_with_data": 7,
+  "departments_with_data": 9,
   "base_threshold": 0.6,
   "rare_threshold": 2,
   "base": [],
   "concept_counts": {
+   "english-intensive": 4,
    "intro-seminar": 4,
    "policy-intro": 4,
+   "seminar-thesis": 4,
    "course-choice": 2,
-   "english-intensive": 2,
-   "seminar-thesis": 2,
    "social-research": 2,
    "stats": 2,
    "community": 1,

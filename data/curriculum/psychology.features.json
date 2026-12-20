@@ -63,6 +63,11 @@
      "concept": "research-methods",
      "label": "研究法・研究入門の講義",
      "departments_with_it": 3
+    },
+    {
+     "concept": "psych-intro",
+     "label": "心理学概論",
+     "departments_with_it": 4
     }
    ]
   },
@@ -117,6 +122,11 @@
      "concept": "research-methods",
      "label": "研究法・研究入門の講義",
      "departments_with_it": 3
+    },
+    {
+     "concept": "psych-intro",
+     "label": "心理学概論",
+     "departments_with_it": 4
     }
    ]
   },
@@ -162,6 +172,11 @@
      "concept": "psych-stats",
      "label": "心理学統計法",
      "departments_with_it": 3
+    },
+    {
+     "concept": "psych-intro",
+     "label": "心理学概論",
+     "departments_with_it": 4
     }
    ]
   },
@@ -191,14 +206,14 @@
    "features": [],
    "weak_features": [
     {
-     "concept": "brain-science",
-     "label": "脳科学（ブレインサイエンス）",
-     "departments_with_it": 1
-    },
-    {
      "concept": "data-science",
      "label": "データサイエンス",
      "departments_with_it": 1
+    },
+    {
+     "concept": "brain-science",
+     "label": "脳科学（ブレインサイエンス）",
+     "departments_with_it": 2
     }
    ],
    "standard_type": true,
@@ -280,6 +295,11 @@
      "concept": "research-methods",
      "label": "研究法・研究入門の講義",
      "departments_with_it": 3
+    },
+    {
+     "concept": "psych-intro",
+     "label": "心理学概論",
+     "departments_with_it": 4
     }
    ]
   },
@@ -323,10 +343,41 @@
    "reference": [],
    "note": "2027年度開設予定の新学部で、公式ページにカリキュラムの科目一覧がまだない。",
    "source_url": "https://www.jwu.ac.jp/unv/academics/human_sciences/index.html"
+  },
+  {
+   "university": "icu",
+   "faculty": "教養学部",
+   "department": "心理学メジャー",
+   "year": 2026,
+   "required": [
+    "全学の必修: キリスト教概論を含む一般教育18単位、英語教育プログラム（ELA）、保健体育2単位、卒業研究（シングルメジャーは必修）"
+   ],
+   "tags": [
+    "seminar-thesis"
+   ],
+   "weak_tags": [
+    "psych-intro",
+    "experiment",
+    "psych-stats",
+    "brain-science"
+   ],
+   "reference": [],
+   "note": "ICUの学科はアーツ・サイエンス学科の1つで、これは学科ではなくメジャー（専修分野）。2年次末までに選ぶ。必修は全学共通のものをタグにし、メジャーの分野（メジャー紹介ページ）を弱いタグにした。",
+   "source_url": "https://www.icu.ac.jp/academics/undergraduate/major/major22/index.html",
+   "features": [],
+   "weak_features": [
+    {
+     "concept": "brain-science",
+     "label": "脳科学（ブレインサイエンス）",
+     "departments_with_it": 2
+    }
+   ],
+   "standard_type": true,
+   "shared_with_some": []
   }
  ],
  "_analysis": {
-  "departments_with_data": 6,
+  "departments_with_data": 7,
   "base_threshold": 0.6,
   "rare_threshold": 2,
   "base": [
@@ -336,20 +387,15 @@
     "departments_with_it": 5
    },
    {
-    "concept": "psych-intro",
-    "label": "心理学概論",
-    "departments_with_it": 4
-   },
-   {
     "concept": "seminar-thesis",
     "label": "ゼミ・卒業論文（研究）が必修",
-    "departments_with_it": 4
+    "departments_with_it": 5
    }
   ],
   "concept_counts": {
    "intro-seminar": 5,
+   "seminar-thesis": 5,
    "psych-intro": 4,
-   "seminar-thesis": 4,
    "experiment": 3,
    "psych-stats": 3,
    "research-methods": 3,

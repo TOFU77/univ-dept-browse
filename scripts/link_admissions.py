@@ -85,6 +85,11 @@ def dep_match(keys, dep):
     return None
 
 
+# Kei-Netのページの案内リンクが方式名として紛れ込んだもの
+KEINET_NAV = {"HOME", "一緒に見られた大学", "入試お問い合わせ先", "受験対策・勉強法", "大学を探す", "大学入試情報",
+              "学問情報", "所在地", "担当部署", "河合塾グループサイトのご案内", "電話番号"}
+
+
 def main():
     out = {}
     stats = {"border": {}, "students": 0, "progress": 0, "selection": 0}
@@ -188,13 +193,15 @@ def main():
         # --- 選抜型入試（総合型・公募推薦） ---
         sel = {}
         for kind in ("ao", "rec"):
-            items = [x for x in ku[kind] if nfac(x["faculty"]) == nfac(fac)]
+            items = [x for x in ku[kind] if nfac(x["faculty"]) == nfac(fac) and x["program"] not in KEINET_NAV]
             if not items:
                 continue
             named = [x for x in items if x["department"]]
             k = dep_match(sorted({x["department"] for x in named}), dep) if named else None
             if k:
                 pick = [x for x in named if x["department"] == k]
+            elif len({x["department"] for x in named}) == 1 and len(named) == len(items):
+                pick = named  # 学部に学科が1つだけ（ICUのメジャーなど）
             else:
                 pick = [x for x in items if not x["department"]] or []
             sel[kind] = sorted({x["program"] for x in pick})

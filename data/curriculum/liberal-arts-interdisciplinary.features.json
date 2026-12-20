@@ -255,60 +255,6 @@
    ]
   },
   {
-   "university": "icu",
-   "faculty": "教養学部",
-   "department": "アーツ・サイエンス学科（31メジャー制）",
-   "year": 2026,
-   "required": [
-    "一般教育18単位（キリスト教概論3単位を含み、人文・社会・自然科学系から各3単位）",
-    "語学教育（ELA／JLP）",
-    "保健体育2単位",
-    "卒業研究（Senior Thesis）9単位（シングルメジャーは必修）",
-    "入学後に31のメジャーから選ぶ"
-   ],
-   "tags": [
-    "christianity",
-    "cross-discipline-ge",
-    "english-academic",
-    "seminar-thesis",
-    "major-choice-later"
-   ],
-   "reference": [],
-   "note": "卒業要件の内訳は理学系メジャーのブックレット（Part I）による。一般教育は大学公式ページ。",
-   "source_url": "https://office.icu.ac.jp/departments/science/2026-NSBooklet.pdf",
-   "features": [
-    {
-     "concept": "christianity",
-     "label": "キリスト教概論が必修",
-     "departments_with_it": 1
-    },
-    {
-     "concept": "cross-discipline-ge",
-     "label": "人文・社会・自然の各分野から必修（文理横断）",
-     "departments_with_it": 1
-    },
-    {
-     "concept": "major-choice-later",
-     "label": "入学後にメジャー（専攻）を選ぶ",
-     "departments_with_it": 2
-    }
-   ],
-   "weak_features": [],
-   "standard_type": false,
-   "shared_with_some": [
-    {
-     "concept": "english-academic",
-     "label": "英語でのアカデミックスキル（ライティング・プレゼン）が必修",
-     "departments_with_it": 4
-    },
-    {
-     "concept": "seminar-thesis",
-     "label": "ゼミ・卒業論文（研究）が必修",
-     "departments_with_it": 6
-    }
-   ]
-  },
-  {
    "university": "aoyama",
    "faculty": "地球社会共生学部",
    "department": "地球社会共生学科",
@@ -606,6 +552,65 @@
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": []
+  },
+  {
+   "university": "icu",
+   "faculty": "教養学部",
+   "department": "グローバル研究メジャー",
+   "year": 2026,
+   "required": [
+    "全学の必修: キリスト教概論を含む一般教育18単位、英語教育プログラム（ELA）、保健体育2単位、卒業研究（シングルメジャーは必修）"
+   ],
+   "tags": [
+    "christianity",
+    "cross-discipline-ge",
+    "english-academic",
+    "seminar-thesis",
+    "major-choice-later"
+   ],
+   "weak_tags": [
+    "global-studies-intro"
+   ],
+   "reference": [],
+   "note": "ICUの学科はアーツ・サイエンス学科の1つで、これは学科ではなくメジャー（専修分野）。2年次末までに選ぶ。必修は全学共通のものをタグにし、メジャーの分野（メジャー紹介ページ）を弱いタグにした。",
+   "source_url": "https://www.icu.ac.jp/academics/undergraduate/major/major29/index.html",
+   "features": [
+    {
+     "concept": "christianity",
+     "label": "キリスト教概論が必修",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "cross-discipline-ge",
+     "label": "人文・社会・自然の各分野から必修（文理横断）",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "major-choice-later",
+     "label": "入学後にメジャー（専攻）を選ぶ",
+     "departments_with_it": 2
+    }
+   ],
+   "weak_features": [
+    {
+     "concept": "global-studies-intro",
+     "label": "グローバル・スタディーズ入門（国際関係・地域研究）",
+     "departments_with_it": 2
+    }
+   ],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "english-academic",
+     "label": "英語でのアカデミックスキル（ライティング・プレゼン）が必修",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "seminar-thesis",
+     "label": "ゼミ・卒業論文（研究）が必修",
+     "departments_with_it": 6
+    }
+   ]
   }
  ],
  "_analysis": {

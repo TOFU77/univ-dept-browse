@@ -986,10 +986,250 @@
  {
   "univ": "国際基督教大学",
   "faculty": "教養学部",
-  "dept": "アーツ・サイエンス学科（31メジャー制）",
+  "dept": "美術・文化財研究メジャー",
+  "group": "芸術・表現",
+  "major": "芸術",
+  "group_id": "arts"
+ },
+ {
+  "univ": "国際基督教大学",
+  "faculty": "教養学部",
+  "dept": "音楽メジャー",
+  "group": "芸術・表現",
+  "major": "芸術",
+  "group_id": "arts"
+ },
+ {
+  "univ": "国際基督教大学",
+  "faculty": "教養学部",
+  "dept": "文学メジャー",
+  "group": "人文学（総合）",
+  "major": "人文科学",
+  "group_id": "humanities-general"
+ },
+ {
+  "univ": "国際基督教大学",
+  "faculty": "教養学部",
+  "dept": "哲学・宗教学メジャー",
+  "group": "哲学・宗教・思想",
+  "major": "人文科学",
+  "group_id": "philosophy-religion"
+ },
+ {
+  "univ": "国際基督教大学",
+  "faculty": "教養学部",
+  "dept": "経済学メジャー",
+  "group": "経済学",
+  "major": "社会科学",
+  "group_id": "economics"
+ },
+ {
+  "univ": "国際基督教大学",
+  "faculty": "教養学部",
+  "dept": "経営学メジャー",
+  "group": "経営・商学・会計",
+  "major": "社会科学",
+  "group_id": "business"
+ },
+ {
+  "univ": "国際基督教大学",
+  "faculty": "教養学部",
+  "dept": "歴史学メジャー",
+  "group": "歴史・地理・文化財",
+  "major": "人文科学",
+  "group_id": "history-geography"
+ },
+ {
+  "univ": "国際基督教大学",
+  "faculty": "教養学部",
+  "dept": "法学メジャー",
+  "group": "法学",
+  "major": "社会科学",
+  "group_id": "law"
+ },
+ {
+  "univ": "国際基督教大学",
+  "faculty": "教養学部",
+  "dept": "公共政策メジャー",
+  "group": "総合政策・学際社会科学",
+  "major": "社会科学",
+  "group_id": "policy-interdisciplinary-social"
+ },
+ {
+  "univ": "国際基督教大学",
+  "faculty": "教養学部",
+  "dept": "政治学メジャー",
+  "group": "政治学・国際関係",
+  "major": "社会科学",
+  "group_id": "politics-ir"
+ },
+ {
+  "univ": "国際基督教大学",
+  "faculty": "教養学部",
+  "dept": "国際関係学メジャー",
+  "group": "政治学・国際関係",
+  "major": "社会科学",
+  "group_id": "politics-ir"
+ },
+ {
+  "univ": "国際基督教大学",
+  "faculty": "教養学部",
+  "dept": "社会学メジャー",
+  "group": "社会学・メディア",
+  "major": "社会科学",
+  "group_id": "sociology-media"
+ },
+ {
+  "univ": "国際基督教大学",
+  "faculty": "教養学部",
+  "dept": "文化人類学メジャー",
+  "group": "文化・国際文化研究",
+  "major": "人文科学",
+  "group_id": "cultural-studies"
+ },
+ {
+  "univ": "国際基督教大学",
+  "faculty": "教養学部",
+  "dept": "生物学メジャー",
+  "group": "生物・生命科学",
+  "major": "理学",
+  "group_id": "biology-life"
+ },
+ {
+  "univ": "国際基督教大学",
+  "faculty": "教養学部",
+  "dept": "物理学メジャー",
+  "group": "物理・天文・地球",
+  "major": "理学",
+  "group_id": "physics-astronomy-earth"
+ },
+ {
+  "univ": "国際基督教大学",
+  "faculty": "教養学部",
+  "dept": "化学メジャー",
+  "group": "化学",
+  "major": "理学",
+  "group_id": "chemistry"
+ },
+ {
+  "univ": "国際基督教大学",
+  "faculty": "教養学部",
+  "dept": "数学メジャー",
+  "group": "数学・数理",
+  "major": "理学",
+  "group_id": "mathematics"
+ },
+ {
+  "univ": "国際基督教大学",
+  "faculty": "教養学部",
+  "dept": "情報科学メジャー",
+  "group": "情報・コンピュータ",
+  "major": "工学",
+  "group_id": "information-computer"
+ },
+ {
+  "univ": "国際基督教大学",
+  "faculty": "教養学部",
+  "dept": "言語教育メジャー",
+  "group": "教育学",
+  "major": "教育",
+  "group_id": "education"
+ },
+ {
+  "univ": "国際基督教大学",
+  "faculty": "教養学部",
+  "dept": "言語学メジャー",
+  "group": "外国語・外国文学・異文化",
+  "major": "人文科学",
+  "group_id": "foreign-languages"
+ },
+ {
+  "univ": "国際基督教大学",
+  "faculty": "教養学部",
+  "dept": "教育学メジャー",
+  "group": "教育学",
+  "major": "教育",
+  "group_id": "education"
+ },
+ {
+  "univ": "国際基督教大学",
+  "faculty": "教養学部",
+  "dept": "心理学メジャー",
+  "group": "心理学",
+  "major": "人文科学",
+  "group_id": "psychology"
+ },
+ {
+  "univ": "国際基督教大学",
+  "faculty": "教養学部",
+  "dept": "メディア・コミュニケーション・文化メジャー",
+  "group": "社会学・メディア",
+  "major": "社会科学",
+  "group_id": "sociology-media"
+ },
+ {
+  "univ": "国際基督教大学",
+  "faculty": "教養学部",
+  "dept": "日本研究メジャー",
+  "group": "日本語・日本文学・日本文化",
+  "major": "人文科学",
+  "group_id": "japanese"
+ },
+ {
+  "univ": "国際基督教大学",
+  "faculty": "教養学部",
+  "dept": "アメリカ研究メジャー",
+  "group": "文化・国際文化研究",
+  "major": "人文科学",
+  "group_id": "cultural-studies"
+ },
+ {
+  "univ": "国際基督教大学",
+  "faculty": "教養学部",
+  "dept": "アジア研究メジャー",
+  "group": "文化・国際文化研究",
+  "major": "人文科学",
+  "group_id": "cultural-studies"
+ },
+ {
+  "univ": "国際基督教大学",
+  "faculty": "教養学部",
+  "dept": "ジェンダー・セクシュアリティ研究メジャー",
+  "group": "社会学・メディア",
+  "major": "社会科学",
+  "group_id": "sociology-media"
+ },
+ {
+  "univ": "国際基督教大学",
+  "faculty": "教養学部",
+  "dept": "開発研究メジャー",
+  "group": "総合政策・学際社会科学",
+  "major": "社会科学",
+  "group_id": "policy-interdisciplinary-social"
+ },
+ {
+  "univ": "国際基督教大学",
+  "faculty": "教養学部",
+  "dept": "グローバル研究メジャー",
   "group": "教養・学際・グローバル",
   "major": "その他",
   "group_id": "liberal-arts-interdisciplinary"
+ },
+ {
+  "univ": "国際基督教大学",
+  "faculty": "教養学部",
+  "dept": "平和研究メジャー",
+  "group": "政治学・国際関係",
+  "major": "社会科学",
+  "group_id": "politics-ir"
+ },
+ {
+  "univ": "国際基督教大学",
+  "faculty": "教養学部",
+  "dept": "環境研究メジャー",
+  "group": "環境学",
+  "major": "その他",
+  "group_id": "environment"
  },
  {
   "univ": "明治大学",

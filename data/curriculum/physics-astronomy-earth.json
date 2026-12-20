@@ -519,6 +519,27 @@
    "reference": [],
    "note": "学修案内2025の◎（必修）科目。科学大は全系で「研究プロジェクト」と「学士特定課題研究」が必修。 地惑系の必修は少なく、分野は選択で組む。",
    "source_url": "https://www.titech.ac.jp/guide/guide_2025/gakubu1/pdf/26-04.pdf"
+  },
+  {
+   "university": "icu",
+   "faculty": "教養学部",
+   "department": "物理学メジャー",
+   "year": 2026,
+   "required": [
+    "全学の必修: キリスト教概論を含む一般教育18単位、英語教育プログラム（ELA）、保健体育2単位、卒業研究（シングルメジャーは必修）"
+   ],
+   "tags": [
+    "seminar-thesis"
+   ],
+   "weak_tags": [
+    "mechanics",
+    "em",
+    "quantum",
+    "stat-mech"
+   ],
+   "reference": [],
+   "note": "ICUの学科はアーツ・サイエンス学科の1つで、これは学科ではなくメジャー（専修分野）。2年次末までに選ぶ。必修は全学共通のものをタグにし、メジャーの分野（メジャー紹介ページ）を弱いタグにした。",
+   "source_url": "https://www.icu.ac.jp/academics/undergraduate/major/major15/index.html"
   }
  ]
 }

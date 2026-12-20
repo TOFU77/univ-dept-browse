@@ -76,26 +76,16 @@
      "concept": "writing",
      "label": "学術的文章の作成",
      "departments_with_it": 2
+    },
+    {
+     "concept": "comparative-politics",
+     "label": "比較政治・地域研究",
+     "departments_with_it": 3
     }
    ],
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": [
-    {
-     "concept": "comparative-politics",
-     "label": "比較政治・地域研究",
-     "departments_with_it": 3
-    },
-    {
-     "concept": "economics",
-     "label": "経済学（ミクロ・マクロ）",
-     "departments_with_it": 3
-    },
-    {
-     "concept": "english-intensive",
-     "label": "英語の集中科目が必修",
-     "departments_with_it": 4
-    },
     {
      "concept": "intro-seminar",
      "label": "1年次の少人数演習",
@@ -110,6 +100,16 @@
      "concept": "ir",
      "label": "国際政治・国際関係論",
      "departments_with_it": 6
+    },
+    {
+     "concept": "english-intensive",
+     "label": "英語の集中科目が必修",
+     "departments_with_it": 7
+    },
+    {
+     "concept": "political-science",
+     "label": "政治学の入門・原論",
+     "departments_with_it": 7
     }
    ]
   },
@@ -171,16 +171,6 @@
    "standard_type": false,
    "shared_with_some": [
     {
-     "concept": "economics",
-     "label": "経済学（ミクロ・マクロ）",
-     "departments_with_it": 3
-    },
-    {
-     "concept": "english-intensive",
-     "label": "英語の集中科目が必修",
-     "departments_with_it": 4
-    },
-    {
      "concept": "intro-seminar",
      "label": "1年次の少人数演習",
      "departments_with_it": 5
@@ -189,6 +179,16 @@
      "concept": "ir",
      "label": "国際政治・国際関係論",
      "departments_with_it": 6
+    },
+    {
+     "concept": "english-intensive",
+     "label": "英語の集中科目が必修",
+     "departments_with_it": 7
+    },
+    {
+     "concept": "political-science",
+     "label": "政治学の入門・原論",
+     "departments_with_it": 7
     }
    ]
   },
@@ -225,11 +225,7 @@
      "concept": "law-basics",
      "label": "法学",
      "departments_with_it": 2
-    }
-   ],
-   "weak_features": [],
-   "standard_type": false,
-   "shared_with_some": [
+    },
     {
      "concept": "comparative-politics",
      "label": "比較政治・地域研究",
@@ -244,12 +240,11 @@
      "concept": "economics",
      "label": "経済学（ミクロ・マクロ）",
      "departments_with_it": 3
-    },
-    {
-     "concept": "sociology",
-     "label": "社会学・社会心理学",
-     "departments_with_it": 3
-    },
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
     {
      "concept": "political-theory",
      "label": "政治理論・政治思想",
@@ -281,10 +276,7 @@
    "reference": [],
    "note": null,
    "source_url": "https://www.meiji.ac.jp/seikei/outline/6t5h7p000000l858-att/a1785737306089.pdf",
-   "features": [],
-   "weak_features": [],
-   "standard_type": true,
-   "shared_with_some": [
+   "features": [
     {
      "concept": "constitution",
      "label": "憲法",
@@ -294,11 +286,20 @@
      "concept": "sociology",
      "label": "社会学・社会心理学",
      "departments_with_it": 3
-    },
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
     {
      "concept": "political-theory",
      "label": "政治理論・政治思想",
      "departments_with_it": 5
+    },
+    {
+     "concept": "political-science",
+     "label": "政治学の入門・原論",
+     "departments_with_it": 7
     }
    ]
   },
@@ -334,11 +335,6 @@
    "standard_type": false,
    "shared_with_some": [
     {
-     "concept": "english-intensive",
-     "label": "英語の集中科目が必修",
-     "departments_with_it": 4
-    },
-    {
      "concept": "intro-seminar",
      "label": "1年次の少人数演習",
      "departments_with_it": 5
@@ -352,6 +348,11 @@
      "concept": "ir",
      "label": "国際政治・国際関係論",
      "departments_with_it": 6
+    },
+    {
+     "concept": "english-intensive",
+     "label": "英語の集中科目が必修",
+     "departments_with_it": 7
     }
    ]
   },
@@ -383,6 +384,11 @@
      "concept": "japanese-politics",
      "label": "日本政治",
      "departments_with_it": 2
+    },
+    {
+     "concept": "public-admin",
+     "label": "行政学・公共政策",
+     "departments_with_it": 3
     }
    ],
    "standard_type": true,
@@ -426,16 +432,16 @@
      "concept": "public-admin",
      "label": "行政学・公共政策",
      "departments_with_it": 2
+    },
+    {
+     "concept": "comparative-politics",
+     "label": "比較政治・地域研究",
+     "departments_with_it": 3
     }
    ],
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": [
-    {
-     "concept": "comparative-politics",
-     "label": "比較政治・地域研究",
-     "departments_with_it": 3
-    },
     {
      "concept": "political-theory",
      "label": "政治理論・政治思想",
@@ -445,6 +451,11 @@
      "concept": "ir",
      "label": "国際政治・国際関係論",
      "departments_with_it": 6
+    },
+    {
+     "concept": "political-science",
+     "label": "政治学の入門・原論",
+     "departments_with_it": 7
     }
    ]
   },
@@ -466,7 +477,13 @@
    "features": [],
    "weak_features": [],
    "standard_type": true,
-   "shared_with_some": []
+   "shared_with_some": [
+    {
+     "concept": "political-science",
+     "label": "政治学の入門・原論",
+     "departments_with_it": 7
+    }
+   ]
   },
   {
    "university": "hosei",
@@ -491,14 +508,14 @@
    "standard_type": true,
    "shared_with_some": [
     {
-     "concept": "english-intensive",
-     "label": "英語の集中科目が必修",
-     "departments_with_it": 4
-    },
-    {
      "concept": "ir",
      "label": "国際政治・国際関係論",
      "departments_with_it": 6
+    },
+    {
+     "concept": "english-intensive",
+     "label": "英語の集中科目が必修",
+     "departments_with_it": 7
     }
    ]
   },
@@ -525,20 +542,25 @@
      "concept": "field-spread",
      "label": "複数分野にまたがって基礎科目を選ぶ",
      "departments_with_it": 1
+    },
+    {
+     "concept": "sociology",
+     "label": "社会学・社会心理学",
+     "departments_with_it": 3
     }
    ],
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": [
     {
-     "concept": "sociology",
-     "label": "社会学・社会心理学",
-     "departments_with_it": 3
-    },
-    {
      "concept": "intro-seminar",
      "label": "1年次の少人数演習",
      "departments_with_it": 5
+    },
+    {
+     "concept": "political-science",
+     "label": "政治学の入門・原論",
+     "departments_with_it": 7
     }
    ]
   },
@@ -564,36 +586,129 @@
      "concept": "law-basics",
      "label": "法学",
      "departments_with_it": 2
+    },
+    {
+     "concept": "constitution",
+     "label": "憲法",
+     "departments_with_it": 3
     }
    ],
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": [
     {
-     "concept": "constitution",
-     "label": "憲法",
+     "concept": "political-science",
+     "label": "政治学の入門・原論",
+     "departments_with_it": 7
+    }
+   ]
+  },
+  {
+   "university": "icu",
+   "faculty": "教養学部",
+   "department": "政治学メジャー",
+   "year": 2026,
+   "required": [
+    "全学の必修: キリスト教概論を含む一般教育18単位、英語教育プログラム（ELA）、保健体育2単位、卒業研究（シングルメジャーは必修）"
+   ],
+   "tags": [
+    "english-intensive"
+   ],
+   "weak_tags": [
+    "political-theory",
+    "comparative-politics",
+    "ir"
+   ],
+   "reference": [],
+   "note": "ICUの学科はアーツ・サイエンス学科の1つで、これは学科ではなくメジャー（専修分野）。2年次末までに選ぶ。必修は全学共通のものをタグにし、メジャーの分野（メジャー紹介ページ）を弱いタグにした。",
+   "source_url": "https://www.icu.ac.jp/academics/undergraduate/major/major10/index.html",
+   "features": [],
+   "weak_features": [],
+   "standard_type": true,
+   "shared_with_some": [
+    {
+     "concept": "english-intensive",
+     "label": "英語の集中科目が必修",
+     "departments_with_it": 7
+    }
+   ]
+  },
+  {
+   "university": "icu",
+   "faculty": "教養学部",
+   "department": "国際関係学メジャー",
+   "year": 2026,
+   "required": [
+    "全学の必修: キリスト教概論を含む一般教育18単位、英語教育プログラム（ELA）、保健体育2単位、卒業研究（シングルメジャーは必修）"
+   ],
+   "tags": [
+    "english-intensive"
+   ],
+   "weak_tags": [
+    "ir",
+    "comparative-politics"
+   ],
+   "reference": [],
+   "note": "ICUの学科はアーツ・サイエンス学科の1つで、これは学科ではなくメジャー（専修分野）。2年次末までに選ぶ。必修は全学共通のものをタグにし、メジャーの分野（メジャー紹介ページ）を弱いタグにした。",
+   "source_url": "https://www.icu.ac.jp/academics/undergraduate/major/major11/index.html",
+   "features": [],
+   "weak_features": [],
+   "standard_type": true,
+   "shared_with_some": [
+    {
+     "concept": "english-intensive",
+     "label": "英語の集中科目が必修",
+     "departments_with_it": 7
+    }
+   ]
+  },
+  {
+   "university": "icu",
+   "faculty": "教養学部",
+   "department": "平和研究メジャー",
+   "year": 2026,
+   "required": [
+    "全学の必修: キリスト教概論を含む一般教育18単位、英語教育プログラム（ELA）、保健体育2単位、卒業研究（シングルメジャーは必修）"
+   ],
+   "tags": [
+    "english-intensive"
+   ],
+   "weak_tags": [
+    "ir",
+    "public-philosophy"
+   ],
+   "reference": [],
+   "note": "ICUの学科はアーツ・サイエンス学科の1つで、これは学科ではなくメジャー（専修分野）。2年次末までに選ぶ。必修は全学共通のものをタグにし、メジャーの分野（メジャー紹介ページ）を弱いタグにした。",
+   "source_url": "https://www.icu.ac.jp/academics/undergraduate/major/major30/index.html",
+   "features": [],
+   "weak_features": [
+    {
+     "concept": "public-philosophy",
+     "label": "公共哲学",
      "departments_with_it": 3
+    }
+   ],
+   "standard_type": true,
+   "shared_with_some": [
+    {
+     "concept": "english-intensive",
+     "label": "英語の集中科目が必修",
+     "departments_with_it": 7
     }
    ]
   }
  ],
  "_analysis": {
-  "departments_with_data": 11,
+  "departments_with_data": 14,
   "base_threshold": 0.6,
-  "rare_threshold": 2,
-  "base": [
-   {
-    "concept": "political-science",
-    "label": "政治学の入門・原論",
-    "departments_with_it": 7
-   }
-  ],
+  "rare_threshold": 3,
+  "base": [],
   "concept_counts": {
+   "english-intensive": 7,
    "political-science": 7,
    "ir": 6,
    "intro-seminar": 5,
    "political-theory": 5,
-   "english-intensive": 4,
    "comparative-politics": 3,
    "constitution": 3,
    "economics": 3,

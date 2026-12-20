@@ -85,16 +85,16 @@
      "concept": "math",
      "label": "数学（微積分・線形代数）",
      "departments_with_it": 5
+    },
+    {
+     "concept": "stats",
+     "label": "統計学",
+     "departments_with_it": 6
     }
    ],
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": [
-    {
-     "concept": "stats",
-     "label": "統計学",
-     "departments_with_it": 6
-    },
     {
      "concept": "intro-seminar",
      "label": "1年次の少人数演習（基礎演習・導入ゼミ）",
@@ -103,7 +103,7 @@
     {
      "concept": "accounting",
      "label": "簿記・会計学の入門",
-     "departments_with_it": 15
+     "departments_with_it": 16
     }
    ]
   },
@@ -139,16 +139,16 @@
      "concept": "math",
      "label": "数学（微積分・線形代数）",
      "departments_with_it": 5
+    },
+    {
+     "concept": "stats",
+     "label": "統計学",
+     "departments_with_it": 6
     }
    ],
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": [
-    {
-     "concept": "stats",
-     "label": "統計学",
-     "departments_with_it": 6
-    },
     {
      "concept": "field-spread",
      "label": "複数分野にまたがって基幹科目を選ぶ",
@@ -157,12 +157,12 @@
     {
      "concept": "mgmt-intro",
      "label": "経営学の入門・概論",
-     "departments_with_it": 14
+     "departments_with_it": 15
     },
     {
      "concept": "accounting",
      "label": "簿記・会計学の入門",
-     "departments_with_it": 15
+     "departments_with_it": 16
     }
    ]
   },
@@ -204,7 +204,7 @@
     {
      "concept": "mgmt-intro",
      "label": "経営学の入門・概論",
-     "departments_with_it": 14
+     "departments_with_it": 15
     }
    ]
   },
@@ -240,11 +240,6 @@
      "departments_with_it": 1
     },
     {
-     "concept": "seminar-thesis",
-     "label": "ゼミ・卒業論文（研究）が必修",
-     "departments_with_it": 3
-    },
-    {
      "concept": "finance",
      "label": "ファイナンス・金融入門",
      "departments_with_it": 4
@@ -252,6 +247,11 @@
     {
      "concept": "marketing",
      "label": "マーケティング入門",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "seminar-thesis",
+     "label": "ゼミ・卒業論文（研究）が必修",
      "departments_with_it": 4
     },
     {
@@ -264,19 +264,14 @@
    "standard_type": false,
    "shared_with_some": [
     {
-     "concept": "stats",
-     "label": "統計学",
-     "departments_with_it": 6
-    },
-    {
      "concept": "mgmt-intro",
      "label": "経営学の入門・概論",
-     "departments_with_it": 14
+     "departments_with_it": 15
     },
     {
      "concept": "accounting",
      "label": "簿記・会計学の入門",
-     "departments_with_it": 15
+     "departments_with_it": 16
     }
    ]
   },
@@ -312,16 +307,16 @@
      "concept": "math",
      "label": "数学（微積分・線形代数）",
      "departments_with_it": 5
+    },
+    {
+     "concept": "stats",
+     "label": "統計学",
+     "departments_with_it": 6
     }
    ],
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": [
-    {
-     "concept": "stats",
-     "label": "統計学",
-     "departments_with_it": 6
-    },
     {
      "concept": "macro",
      "label": "マクロ経済学",
@@ -330,7 +325,7 @@
     {
      "concept": "accounting",
      "label": "簿記・会計学の入門",
-     "departments_with_it": 15
+     "departments_with_it": 16
     }
    ]
   },
@@ -382,7 +377,7 @@
     {
      "concept": "mgmt-intro",
      "label": "経営学の入門・概論",
-     "departments_with_it": 14
+     "departments_with_it": 15
     }
    ]
   },
@@ -460,7 +455,12 @@
     {
      "concept": "strategy",
      "label": "経営戦略・イノベーション",
-     "departments_with_it": 2
+     "departments_with_it": 3
+    },
+    {
+     "concept": "marketing",
+     "label": "マーケティング入門",
+     "departments_with_it": 6
     }
    ],
    "standard_type": false,
@@ -468,12 +468,12 @@
     {
      "concept": "mgmt-intro",
      "label": "経営学の入門・概論",
-     "departments_with_it": 14
+     "departments_with_it": 15
     },
     {
      "concept": "accounting",
      "label": "簿記・会計学の入門",
-     "departments_with_it": 15
+     "departments_with_it": 16
     }
    ]
   },
@@ -518,12 +518,12 @@
     {
      "concept": "mgmt-intro",
      "label": "経営学の入門・概論",
-     "departments_with_it": 14
+     "departments_with_it": 15
     },
     {
      "concept": "accounting",
      "label": "簿記・会計学の入門",
-     "departments_with_it": 15
+     "departments_with_it": 16
     }
    ]
   },
@@ -568,12 +568,12 @@
     {
      "concept": "mgmt-intro",
      "label": "経営学の入門・概論",
-     "departments_with_it": 14
+     "departments_with_it": 15
     },
     {
      "concept": "accounting",
      "label": "簿記・会計学の入門",
-     "departments_with_it": 15
+     "departments_with_it": 16
     }
    ]
   },
@@ -607,12 +607,12 @@
     {
      "concept": "mgmt-intro",
      "label": "経営学の入門・概論",
-     "departments_with_it": 14
+     "departments_with_it": 15
     },
     {
      "concept": "accounting",
      "label": "簿記・会計学の入門",
-     "departments_with_it": 15
+     "departments_with_it": 16
     }
    ]
   },
@@ -653,7 +653,7 @@
     {
      "concept": "accounting",
      "label": "簿記・会計学の入門",
-     "departments_with_it": 15
+     "departments_with_it": 16
     }
    ]
   },
@@ -693,7 +693,7 @@
     {
      "concept": "accounting",
      "label": "簿記・会計学の入門",
-     "departments_with_it": 15
+     "departments_with_it": 16
     }
    ]
   },
@@ -722,12 +722,12 @@
     {
      "concept": "mgmt-intro",
      "label": "経営学の入門・概論",
-     "departments_with_it": 14
+     "departments_with_it": 15
     },
     {
      "concept": "accounting",
      "label": "簿記・会計学の入門",
-     "departments_with_it": 15
+     "departments_with_it": 16
     }
    ]
   },
@@ -756,12 +756,12 @@
     {
      "concept": "mgmt-intro",
      "label": "経営学の入門・概論",
-     "departments_with_it": 14
+     "departments_with_it": 15
     },
     {
      "concept": "accounting",
      "label": "簿記・会計学の入門",
-     "departments_with_it": 15
+     "departments_with_it": 16
     }
    ]
   },
@@ -807,7 +807,7 @@
     {
      "concept": "mgmt-intro",
      "label": "経営学の入門・概論",
-     "departments_with_it": 14
+     "departments_with_it": 15
     }
    ]
   },
@@ -847,7 +847,7 @@
     {
      "concept": "accounting",
      "label": "簿記・会計学の入門",
-     "departments_with_it": 15
+     "departments_with_it": 16
     }
    ]
   },
@@ -984,11 +984,6 @@
      "departments_with_it": 2
     },
     {
-     "concept": "seminar-thesis",
-     "label": "ゼミ・卒業論文（研究）が必修",
-     "departments_with_it": 3
-    },
-    {
      "concept": "data-science",
      "label": "データサイエンス・プログラミング・データ分析",
      "departments_with_it": 4
@@ -997,20 +992,20 @@
      "concept": "english-medium",
      "label": "英語で学ぶ専門科目が必修",
      "departments_with_it": 4
+    },
+    {
+     "concept": "seminar-thesis",
+     "label": "ゼミ・卒業論文（研究）が必修",
+     "departments_with_it": 4
     }
    ],
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": [
     {
-     "concept": "stats",
-     "label": "統計学",
-     "departments_with_it": 6
-    },
-    {
      "concept": "mgmt-intro",
      "label": "経営学の入門・概論",
-     "departments_with_it": 14
+     "departments_with_it": 15
     }
    ]
   },
@@ -1094,7 +1089,7 @@
     {
      "concept": "strategy",
      "label": "経営戦略・イノベーション",
-     "departments_with_it": 2
+     "departments_with_it": 3
     }
    ],
    "standard_type": true,
@@ -1138,7 +1133,12 @@
     {
      "concept": "finance",
      "label": "ファイナンス・金融入門",
-     "departments_with_it": 5
+     "departments_with_it": 6
+    },
+    {
+     "concept": "marketing",
+     "label": "マーケティング入門",
+     "departments_with_it": 6
     }
    ],
    "standard_type": true,
@@ -1239,16 +1239,16 @@
      "concept": "finance",
      "label": "ファイナンス・金融入門",
      "departments_with_it": 4
+    },
+    {
+     "concept": "stats",
+     "label": "統計学",
+     "departments_with_it": 6
     }
    ],
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": [
-    {
-     "concept": "stats",
-     "label": "統計学",
-     "departments_with_it": 6
-    },
     {
      "concept": "macro",
      "label": "マクロ経済学",
@@ -1257,12 +1257,12 @@
     {
      "concept": "mgmt-intro",
      "label": "経営学の入門・概論",
-     "departments_with_it": 14
+     "departments_with_it": 15
     },
     {
      "concept": "accounting",
      "label": "簿記・会計学の入門",
-     "departments_with_it": 15
+     "departments_with_it": 16
     }
    ]
   },
@@ -1291,11 +1291,6 @@
    "source_url": "https://www.hit-u.ac.jp/kyomu/newstudents/pdf/R8_BU_guidance.pdf",
    "features": [
     {
-     "concept": "seminar-thesis",
-     "label": "ゼミ・卒業論文（研究）が必修",
-     "departments_with_it": 3
-    },
-    {
      "concept": "finance",
      "label": "ファイナンス・金融入門",
      "departments_with_it": 4
@@ -1303,6 +1298,11 @@
     {
      "concept": "marketing",
      "label": "マーケティング入門",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "seminar-thesis",
+     "label": "ゼミ・卒業論文（研究）が必修",
      "departments_with_it": 4
     }
    ],
@@ -1317,20 +1317,74 @@
     {
      "concept": "mgmt-intro",
      "label": "経営学の入門・概論",
-     "departments_with_it": 14
+     "departments_with_it": 15
     },
     {
      "concept": "accounting",
      "label": "簿記・会計学の入門",
+     "departments_with_it": 16
+    }
+   ]
+  },
+  {
+   "university": "icu",
+   "faculty": "教養学部",
+   "department": "経営学メジャー",
+   "year": 2026,
+   "required": [
+    "全学の必修: キリスト教概論を含む一般教育18単位、英語教育プログラム（ELA）、保健体育2単位、卒業研究（シングルメジャーは必修）",
+    "経営学メジャーの必修: 経営学序説、会計学"
+   ],
+   "tags": [
+    "seminar-thesis",
+    "mgmt-intro",
+    "accounting"
+   ],
+   "weak_tags": [
+    "finance",
+    "strategy"
+   ],
+   "reference": [],
+   "note": "ICUの学科はアーツ・サイエンス学科の1つで、これは学科ではなくメジャー（専修分野）。2年次末までに選ぶ。必修は全学共通のものをタグにし、メジャーの分野（メジャー紹介ページ）を弱いタグにした。",
+   "source_url": "https://www.icu.ac.jp/academics/undergraduate/major/major06/index.html",
+   "features": [
+    {
+     "concept": "seminar-thesis",
+     "label": "ゼミ・卒業論文（研究）が必修",
+     "departments_with_it": 4
+    }
+   ],
+   "weak_features": [
+    {
+     "concept": "strategy",
+     "label": "経営戦略・イノベーション",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "finance",
+     "label": "ファイナンス・金融入門",
+     "departments_with_it": 6
+    }
+   ],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "mgmt-intro",
+     "label": "経営学の入門・概論",
      "departments_with_it": 15
+    },
+    {
+     "concept": "accounting",
+     "label": "簿記・会計学の入門",
+     "departments_with_it": 16
     }
    ]
   }
  ],
  "_analysis": {
-  "departments_with_data": 27,
+  "departments_with_data": 28,
   "base_threshold": 0.6,
-  "rare_threshold": 5,
+  "rare_threshold": 6,
   "base": [
    {
     "concept": "micro",
@@ -1340,8 +1394,8 @@
   ],
   "concept_counts": {
    "micro": 17,
-   "accounting": 15,
-   "mgmt-intro": 14,
+   "accounting": 16,
+   "mgmt-intro": 15,
    "intro-seminar": 8,
    "field-spread": 7,
    "macro": 7,
@@ -1351,8 +1405,8 @@
    "english-medium": 4,
    "finance": 4,
    "marketing": 4,
+   "seminar-thesis": 4,
    "public-management": 3,
-   "seminar-thesis": 3,
    "area-studies": 2,
    "commerce": 2,
    "track-choice": 2,

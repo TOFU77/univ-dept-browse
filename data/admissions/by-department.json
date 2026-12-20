@@ -9,16 +9,16 @@
   ],
   "stats": {
    "border": {
-    "department": 289,
-    "faculty": 49,
+    "department": 288,
+    "faculty": 80,
     "科類": 44
    },
-   "students": 375,
-   "progress": 369,
-   "selection": 287,
-   "employment": 236
+   "students": 405,
+   "progress": 399,
+   "selection": 334,
+   "employment": 266
   },
-  "departments": 386
+  "departments": 416
  },
  "departments": {
   "meiji|農学部|農学科": {
@@ -241,18 +241,7 @@
    },
    "selection": {
     "ao": [
-     "HOME",
-     "一緒に見られた大学",
-     "入試お問い合わせ先",
-     "受験対策・勉強法",
-     "大学を探す",
-     "大学入試情報",
-     "学問情報",
-     "所在地",
-     "担当部署",
-     "河合塾グループサイトのご案内",
-     "自己推薦特別（10）",
-     "電話番号"
+     "自己推薦特別（10）"
     ],
     "rec": [],
     "source_url": "https://search.keinet.ne.jp/2286/recommend/exam_ao",
@@ -588,32 +577,10 @@
    },
    "selection": {
     "ao": [
-     "HOME",
-     "一緒に見られた大学",
-     "入試お問い合わせ先",
-     "受験対策・勉強法",
-     "大学を探す",
-     "大学入試情報",
-     "学問情報",
-     "所在地",
-     "担当部署",
-     "河合塾グループサイトのご案内",
-     "総合型（3）",
-     "電話番号"
+     "総合型（3）"
     ],
     "rec": [
-     "HOME",
-     "一緒に見られた大学",
-     "入試お問い合わせ先",
-     "公募制（1）",
-     "受験対策・勉強法",
-     "大学を探す",
-     "大学入試情報",
-     "学問情報",
-     "所在地",
-     "担当部署",
-     "河合塾グループサイトのご案内",
-     "電話番号"
+     "公募制（1）"
     ],
     "source_url": "https://search.keinet.ne.jp/2272/recommend/exam_ao",
     "rec_url": "https://search.keinet.ne.jp/2272/recommend/exam_rec",
@@ -2114,7 +2081,9 @@
     "source_url": "https://search.keinet.ne.jp/2293/outline/admission_employment"
    },
    "selection": {
-    "ao": [],
+    "ao": [
+     "早稲田建築AO(創成入試)（25）"
+    ],
     "rec": [],
     "source_url": "https://search.keinet.ne.jp/2293/recommend/exam_ao",
     "rec_url": "https://search.keinet.ne.jp/2293/recommend/exam_rec",
@@ -2180,7 +2149,9 @@
     "source_url": "https://search.keinet.ne.jp/2293/outline/admission_employment"
    },
    "selection": {
-    "ao": [],
+    "ao": [
+     "早稲田建築AO(創成入試)（25）"
+    ],
     "rec": [],
     "source_url": "https://search.keinet.ne.jp/2293/recommend/exam_ao",
     "rec_url": "https://search.keinet.ne.jp/2293/recommend/exam_rec",
@@ -3223,6 +3194,184 @@
     "ao_url": "https://search.keinet.ne.jp/2290/recommend/exam_ao"
    }
   },
+  "icu|教養学部|美術・文化財研究メジャー": {
+   "border": {
+    "value": 62.5,
+    "level": "faculty",
+    "label": "教養学部（学部全体）",
+    "source_url": "https://search.keinet.ne.jp/2214/general/border_rate"
+   },
+   "students": {
+    "total": 2902.0,
+    "male": 951.0,
+    "female": 1951.0,
+    "level": "faculty",
+    "label": "教養学部",
+    "year": 2025,
+    "source_url": "https://search.keinet.ne.jp/2214/outline/department"
+   },
+   "progress": {
+    "graduates": 642.0,
+    "further_study": 115.0,
+    "employed": 421.0,
+    "rate": 17.9,
+    "level": "faculty",
+    "label": "教養学部（学部全体）",
+    "year": 2024,
+    "source_url": "https://search.keinet.ne.jp/2214/outline/admission_employment"
+   },
+   "selection": {
+    "ao": [
+     "理数探究利用（5）",
+     "英語外部試験利用（60）"
+    ],
+    "rec": [],
+    "source_url": "https://search.keinet.ne.jp/2214/recommend/exam_ao",
+    "rec_url": "https://search.keinet.ne.jp/2214/recommend/exam_rec",
+    "ao_url": "https://search.keinet.ne.jp/2214/recommend/exam_ao"
+   },
+   "employment": {
+    "categories": [
+     {
+      "category": "専門サービス",
+      "share": 22.4
+     },
+     {
+      "category": "情報通信",
+      "share": 20.6
+     },
+     {
+      "category": "メーカー",
+      "share": 12.2
+     },
+     {
+      "category": "その他",
+      "share": 12.2
+     },
+     {
+      "category": "商社・小売",
+      "share": 9.7
+     },
+     {
+      "category": "金融・保険",
+      "share": 9.0
+     },
+     {
+      "category": "運輸・旅行",
+      "share": 5.5
+     },
+     {
+      "category": "教育",
+      "share": 4.2
+     },
+     {
+      "category": "建設・不動産",
+      "share": 2.5
+     },
+     {
+      "category": "公務",
+      "share": 1.6
+     }
+    ],
+    "total": null,
+    "unit": "share",
+    "top5_only": false,
+    "year": 2025,
+    "note": "国際基督教大学 業種別就職状況（円グラフの割合を転記）。",
+    "label": "教養学部",
+    "level": "faculty",
+    "source_url": "https://www.icu.ac.jp/campuslife/career/"
+   }
+  },
+  "icu|教養学部|音楽メジャー": {
+   "border": {
+    "value": 62.5,
+    "level": "faculty",
+    "label": "教養学部（学部全体）",
+    "source_url": "https://search.keinet.ne.jp/2214/general/border_rate"
+   },
+   "students": {
+    "total": 2902.0,
+    "male": 951.0,
+    "female": 1951.0,
+    "level": "faculty",
+    "label": "教養学部",
+    "year": 2025,
+    "source_url": "https://search.keinet.ne.jp/2214/outline/department"
+   },
+   "progress": {
+    "graduates": 642.0,
+    "further_study": 115.0,
+    "employed": 421.0,
+    "rate": 17.9,
+    "level": "faculty",
+    "label": "教養学部（学部全体）",
+    "year": 2024,
+    "source_url": "https://search.keinet.ne.jp/2214/outline/admission_employment"
+   },
+   "selection": {
+    "ao": [
+     "理数探究利用（5）",
+     "英語外部試験利用（60）"
+    ],
+    "rec": [],
+    "source_url": "https://search.keinet.ne.jp/2214/recommend/exam_ao",
+    "rec_url": "https://search.keinet.ne.jp/2214/recommend/exam_rec",
+    "ao_url": "https://search.keinet.ne.jp/2214/recommend/exam_ao"
+   },
+   "employment": {
+    "categories": [
+     {
+      "category": "専門サービス",
+      "share": 22.4
+     },
+     {
+      "category": "情報通信",
+      "share": 20.6
+     },
+     {
+      "category": "メーカー",
+      "share": 12.2
+     },
+     {
+      "category": "その他",
+      "share": 12.2
+     },
+     {
+      "category": "商社・小売",
+      "share": 9.7
+     },
+     {
+      "category": "金融・保険",
+      "share": 9.0
+     },
+     {
+      "category": "運輸・旅行",
+      "share": 5.5
+     },
+     {
+      "category": "教育",
+      "share": 4.2
+     },
+     {
+      "category": "建設・不動産",
+      "share": 2.5
+     },
+     {
+      "category": "公務",
+      "share": 1.6
+     }
+    ],
+    "total": null,
+    "unit": "share",
+    "top5_only": false,
+    "year": 2025,
+    "note": "国際基督教大学 業種別就職状況（円グラフの割合を転記）。",
+    "label": "教養学部",
+    "level": "faculty",
+    "source_url": "https://www.icu.ac.jp/campuslife/career/"
+   }
+  },
   "waseda|先進理工学部|生命医科学科": {
    "border": {
     "value": 67.5,
@@ -3687,18 +3836,7 @@
    "selection": {
     "ao": [],
     "rec": [
-     "HOME",
-     "一緒に見られた大学",
-     "入試お問い合わせ先",
-     "公募制（若干）",
-     "受験対策・勉強法",
-     "大学を探す",
-     "大学入試情報",
-     "学問情報",
-     "所在地",
-     "担当部署",
-     "河合塾グループサイトのご案内",
-     "電話番号"
+     "公募制（若干）"
     ],
     "source_url": "https://search.keinet.ne.jp/2204/recommend/exam_ao",
     "rec_url": "https://search.keinet.ne.jp/2204/recommend/exam_rec",
@@ -3988,6 +4126,95 @@
     "source_url": "https://search.keinet.ne.jp/1150/recommend/exam_ao",
     "rec_url": "https://search.keinet.ne.jp/1150/recommend/exam_rec",
     "ao_url": "https://search.keinet.ne.jp/1150/recommend/exam_ao"
+   }
+  },
+  "icu|教養学部|生物学メジャー": {
+   "border": {
+    "value": 62.5,
+    "level": "faculty",
+    "label": "教養学部（学部全体）",
+    "source_url": "https://search.keinet.ne.jp/2214/general/border_rate"
+   },
+   "students": {
+    "total": 2902.0,
+    "male": 951.0,
+    "female": 1951.0,
+    "level": "faculty",
+    "label": "教養学部",
+    "year": 2025,
+    "source_url": "https://search.keinet.ne.jp/2214/outline/department"
+   },
+   "progress": {
+    "graduates": 642.0,
+    "further_study": 115.0,
+    "employed": 421.0,
+    "rate": 17.9,
+    "level": "faculty",
+    "label": "教養学部（学部全体）",
+    "year": 2024,
+    "source_url": "https://search.keinet.ne.jp/2214/outline/admission_employment"
+   },
+   "selection": {
+    "ao": [
+     "理数探究利用（5）",
+     "英語外部試験利用（60）"
+    ],
+    "rec": [],
+    "source_url": "https://search.keinet.ne.jp/2214/recommend/exam_ao",
+    "rec_url": "https://search.keinet.ne.jp/2214/recommend/exam_rec",
+    "ao_url": "https://search.keinet.ne.jp/2214/recommend/exam_ao"
+   },
+   "employment": {
+    "categories": [
+     {
+      "category": "専門サービス",
+      "share": 22.4
+     },
+     {
+      "category": "情報通信",
+      "share": 20.6
+     },
+     {
+      "category": "メーカー",
+      "share": 12.2
+     },
+     {
+      "category": "その他",
+      "share": 12.2
+     },
+     {
+      "category": "商社・小売",
+      "share": 9.7
+     },
+     {
+      "category": "金融・保険",
+      "share": 9.0
+     },
+     {
+      "category": "運輸・旅行",
+      "share": 5.5
+     },
+     {
+      "category": "教育",
+      "share": 4.2
+     },
+     {
+      "category": "建設・不動産",
+      "share": 2.5
+     },
+     {
+      "category": "公務",
+      "share": 1.6
+     }
+    ],
+    "total": null,
+    "unit": "share",
+    "top5_only": false,
+    "year": 2025,
+    "note": "国際基督教大学 業種別就職状況（円グラフの割合を転記）。",
+    "label": "教養学部",
+    "level": "faculty",
+    "source_url": "https://www.icu.ac.jp/campuslife/career/"
    }
   },
   "waseda|商学部|商学部（学科区分なし）": {
@@ -5625,7 +5852,9 @@
     "source_url": "https://search.keinet.ne.jp/2279/outline/admission_employment"
    },
    "selection": {
-    "ao": [],
+    "ao": [
+     "グローバル体験公募推薦（若干）"
+    ],
     "rec": [],
     "source_url": "https://search.keinet.ne.jp/2279/recommend/exam_ao",
     "rec_url": "https://search.keinet.ne.jp/2279/recommend/exam_rec",
@@ -5876,6 +6105,95 @@
     "label": "商学部",
     "level": "faculty",
     "source_url": "https://portraits.niad.ac.jp/faculty/graduation-employment/0220/0220-1C28-01-01.html"
+   }
+  },
+  "icu|教養学部|経営学メジャー": {
+   "border": {
+    "value": 62.5,
+    "level": "faculty",
+    "label": "教養学部（学部全体）",
+    "source_url": "https://search.keinet.ne.jp/2214/general/border_rate"
+   },
+   "students": {
+    "total": 2902.0,
+    "male": 951.0,
+    "female": 1951.0,
+    "level": "faculty",
+    "label": "教養学部",
+    "year": 2025,
+    "source_url": "https://search.keinet.ne.jp/2214/outline/department"
+   },
+   "progress": {
+    "graduates": 642.0,
+    "further_study": 115.0,
+    "employed": 421.0,
+    "rate": 17.9,
+    "level": "faculty",
+    "label": "教養学部（学部全体）",
+    "year": 2024,
+    "source_url": "https://search.keinet.ne.jp/2214/outline/admission_employment"
+   },
+   "selection": {
+    "ao": [
+     "理数探究利用（5）",
+     "英語外部試験利用（60）"
+    ],
+    "rec": [],
+    "source_url": "https://search.keinet.ne.jp/2214/recommend/exam_ao",
+    "rec_url": "https://search.keinet.ne.jp/2214/recommend/exam_rec",
+    "ao_url": "https://search.keinet.ne.jp/2214/recommend/exam_ao"
+   },
+   "employment": {
+    "categories": [
+     {
+      "category": "専門サービス",
+      "share": 22.4
+     },
+     {
+      "category": "情報通信",
+      "share": 20.6
+     },
+     {
+      "category": "メーカー",
+      "share": 12.2
+     },
+     {
+      "category": "その他",
+      "share": 12.2
+     },
+     {
+      "category": "商社・小売",
+      "share": 9.7
+     },
+     {
+      "category": "金融・保険",
+      "share": 9.0
+     },
+     {
+      "category": "運輸・旅行",
+      "share": 5.5
+     },
+     {
+      "category": "教育",
+      "share": 4.2
+     },
+     {
+      "category": "建設・不動産",
+      "share": 2.5
+     },
+     {
+      "category": "公務",
+      "share": 1.6
+     }
+    ],
+    "total": null,
+    "unit": "share",
+    "top5_only": false,
+    "year": 2025,
+    "note": "国際基督教大学 業種別就職状況（円グラフの割合を転記）。",
+    "label": "教養学部",
+    "level": "faculty",
+    "source_url": "https://www.icu.ac.jp/campuslife/career/"
    }
   },
   "waseda|先進理工学部|化学・生命化学科": {
@@ -6466,11 +6784,103 @@
     "source_url": "https://search.keinet.ne.jp/1150/outline/admission_employment"
    },
    "selection": {
-    "ao": [],
+    "ao": [
+     "総合型(一般枠)（8）",
+     "総合型(女子枠)（15）"
+    ],
     "rec": [],
     "source_url": "https://search.keinet.ne.jp/1150/recommend/exam_ao",
     "rec_url": "https://search.keinet.ne.jp/1150/recommend/exam_rec",
     "ao_url": "https://search.keinet.ne.jp/1150/recommend/exam_ao"
+   }
+  },
+  "icu|教養学部|化学メジャー": {
+   "border": {
+    "value": 62.5,
+    "level": "faculty",
+    "label": "教養学部（学部全体）",
+    "source_url": "https://search.keinet.ne.jp/2214/general/border_rate"
+   },
+   "students": {
+    "total": 2902.0,
+    "male": 951.0,
+    "female": 1951.0,
+    "level": "faculty",
+    "label": "教養学部",
+    "year": 2025,
+    "source_url": "https://search.keinet.ne.jp/2214/outline/department"
+   },
+   "progress": {
+    "graduates": 642.0,
+    "further_study": 115.0,
+    "employed": 421.0,
+    "rate": 17.9,
+    "level": "faculty",
+    "label": "教養学部（学部全体）",
+    "year": 2024,
+    "source_url": "https://search.keinet.ne.jp/2214/outline/admission_employment"
+   },
+   "selection": {
+    "ao": [
+     "理数探究利用（5）",
+     "英語外部試験利用（60）"
+    ],
+    "rec": [],
+    "source_url": "https://search.keinet.ne.jp/2214/recommend/exam_ao",
+    "rec_url": "https://search.keinet.ne.jp/2214/recommend/exam_rec",
+    "ao_url": "https://search.keinet.ne.jp/2214/recommend/exam_ao"
+   },
+   "employment": {
+    "categories": [
+     {
+      "category": "専門サービス",
+      "share": 22.4
+     },
+     {
+      "category": "情報通信",
+      "share": 20.6
+     },
+     {
+      "category": "メーカー",
+      "share": 12.2
+     },
+     {
+      "category": "その他",
+      "share": 12.2
+     },
+     {
+      "category": "商社・小売",
+      "share": 9.7
+     },
+     {
+      "category": "金融・保険",
+      "share": 9.0
+     },
+     {
+      "category": "運輸・旅行",
+      "share": 5.5
+     },
+     {
+      "category": "教育",
+      "share": 4.2
+     },
+     {
+      "category": "建設・不動産",
+      "share": 2.5
+     },
+     {
+      "category": "公務",
+      "share": 1.6
+     }
+    ],
+    "total": null,
+    "unit": "share",
+    "top5_only": false,
+    "year": 2025,
+    "note": "国際基督教大学 業種別就職状況（円グラフの割合を転記）。",
+    "label": "教養学部",
+    "level": "faculty",
+    "source_url": "https://www.icu.ac.jp/campuslife/career/"
    }
   },
   "waseda|教育学部|複合文化学科": {
@@ -6827,6 +7237,273 @@
     "ao_url": "https://search.keinet.ne.jp/2272/recommend/exam_ao"
    }
   },
+  "icu|教養学部|文化人類学メジャー": {
+   "border": {
+    "value": 62.5,
+    "level": "faculty",
+    "label": "教養学部（学部全体）",
+    "source_url": "https://search.keinet.ne.jp/2214/general/border_rate"
+   },
+   "students": {
+    "total": 2902.0,
+    "male": 951.0,
+    "female": 1951.0,
+    "level": "faculty",
+    "label": "教養学部",
+    "year": 2025,
+    "source_url": "https://search.keinet.ne.jp/2214/outline/department"
+   },
+   "progress": {
+    "graduates": 642.0,
+    "further_study": 115.0,
+    "employed": 421.0,
+    "rate": 17.9,
+    "level": "faculty",
+    "label": "教養学部（学部全体）",
+    "year": 2024,
+    "source_url": "https://search.keinet.ne.jp/2214/outline/admission_employment"
+   },
+   "selection": {
+    "ao": [
+     "理数探究利用（5）",
+     "英語外部試験利用（60）"
+    ],
+    "rec": [],
+    "source_url": "https://search.keinet.ne.jp/2214/recommend/exam_ao",
+    "rec_url": "https://search.keinet.ne.jp/2214/recommend/exam_rec",
+    "ao_url": "https://search.keinet.ne.jp/2214/recommend/exam_ao"
+   },
+   "employment": {
+    "categories": [
+     {
+      "category": "専門サービス",
+      "share": 22.4
+     },
+     {
+      "category": "情報通信",
+      "share": 20.6
+     },
+     {
+      "category": "メーカー",
+      "share": 12.2
+     },
+     {
+      "category": "その他",
+      "share": 12.2
+     },
+     {
+      "category": "商社・小売",
+      "share": 9.7
+     },
+     {
+      "category": "金融・保険",
+      "share": 9.0
+     },
+     {
+      "category": "運輸・旅行",
+      "share": 5.5
+     },
+     {
+      "category": "教育",
+      "share": 4.2
+     },
+     {
+      "category": "建設・不動産",
+      "share": 2.5
+     },
+     {
+      "category": "公務",
+      "share": 1.6
+     }
+    ],
+    "total": null,
+    "unit": "share",
+    "top5_only": false,
+    "year": 2025,
+    "note": "国際基督教大学 業種別就職状況（円グラフの割合を転記）。",
+    "label": "教養学部",
+    "level": "faculty",
+    "source_url": "https://www.icu.ac.jp/campuslife/career/"
+   }
+  },
+  "icu|教養学部|アメリカ研究メジャー": {
+   "border": {
+    "value": 62.5,
+    "level": "faculty",
+    "label": "教養学部（学部全体）",
+    "source_url": "https://search.keinet.ne.jp/2214/general/border_rate"
+   },
+   "students": {
+    "total": 2902.0,
+    "male": 951.0,
+    "female": 1951.0,
+    "level": "faculty",
+    "label": "教養学部",
+    "year": 2025,
+    "source_url": "https://search.keinet.ne.jp/2214/outline/department"
+   },
+   "progress": {
+    "graduates": 642.0,
+    "further_study": 115.0,
+    "employed": 421.0,
+    "rate": 17.9,
+    "level": "faculty",
+    "label": "教養学部（学部全体）",
+    "year": 2024,
+    "source_url": "https://search.keinet.ne.jp/2214/outline/admission_employment"
+   },
+   "selection": {
+    "ao": [
+     "理数探究利用（5）",
+     "英語外部試験利用（60）"
+    ],
+    "rec": [],
+    "source_url": "https://search.keinet.ne.jp/2214/recommend/exam_ao",
+    "rec_url": "https://search.keinet.ne.jp/2214/recommend/exam_rec",
+    "ao_url": "https://search.keinet.ne.jp/2214/recommend/exam_ao"
+   },
+   "employment": {
+    "categories": [
+     {
+      "category": "専門サービス",
+      "share": 22.4
+     },
+     {
+      "category": "情報通信",
+      "share": 20.6
+     },
+     {
+      "category": "メーカー",
+      "share": 12.2
+     },
+     {
+      "category": "その他",
+      "share": 12.2
+     },
+     {
+      "category": "商社・小売",
+      "share": 9.7
+     },
+     {
+      "category": "金融・保険",
+      "share": 9.0
+     },
+     {
+      "category": "運輸・旅行",
+      "share": 5.5
+     },
+     {
+      "category": "教育",
+      "share": 4.2
+     },
+     {
+      "category": "建設・不動産",
+      "share": 2.5
+     },
+     {
+      "category": "公務",
+      "share": 1.6
+     }
+    ],
+    "total": null,
+    "unit": "share",
+    "top5_only": false,
+    "year": 2025,
+    "note": "国際基督教大学 業種別就職状況（円グラフの割合を転記）。",
+    "label": "教養学部",
+    "level": "faculty",
+    "source_url": "https://www.icu.ac.jp/campuslife/career/"
+   }
+  },
+  "icu|教養学部|アジア研究メジャー": {
+   "border": {
+    "value": 62.5,
+    "level": "faculty",
+    "label": "教養学部（学部全体）",
+    "source_url": "https://search.keinet.ne.jp/2214/general/border_rate"
+   },
+   "students": {
+    "total": 2902.0,
+    "male": 951.0,
+    "female": 1951.0,
+    "level": "faculty",
+    "label": "教養学部",
+    "year": 2025,
+    "source_url": "https://search.keinet.ne.jp/2214/outline/department"
+   },
+   "progress": {
+    "graduates": 642.0,
+    "further_study": 115.0,
+    "employed": 421.0,
+    "rate": 17.9,
+    "level": "faculty",
+    "label": "教養学部（学部全体）",
+    "year": 2024,
+    "source_url": "https://search.keinet.ne.jp/2214/outline/admission_employment"
+   },
+   "selection": {
+    "ao": [
+     "理数探究利用（5）",
+     "英語外部試験利用（60）"
+    ],
+    "rec": [],
+    "source_url": "https://search.keinet.ne.jp/2214/recommend/exam_ao",
+    "rec_url": "https://search.keinet.ne.jp/2214/recommend/exam_rec",
+    "ao_url": "https://search.keinet.ne.jp/2214/recommend/exam_ao"
+   },
+   "employment": {
+    "categories": [
+     {
+      "category": "専門サービス",
+      "share": 22.4
+     },
+     {
+      "category": "情報通信",
+      "share": 20.6
+     },
+     {
+      "category": "メーカー",
+      "share": 12.2
+     },
+     {
+      "category": "その他",
+      "share": 12.2
+     },
+     {
+      "category": "商社・小売",
+      "share": 9.7
+     },
+     {
+      "category": "金融・保険",
+      "share": 9.0
+     },
+     {
+      "category": "運輸・旅行",
+      "share": 5.5
+     },
+     {
+      "category": "教育",
+      "share": 4.2
+     },
+     {
+      "category": "建設・不動産",
+      "share": 2.5
+     },
+     {
+      "category": "公務",
+      "share": 1.6
+     }
+    ],
+    "total": null,
+    "unit": "share",
+    "top5_only": false,
+    "year": 2025,
+    "note": "国際基督教大学 業種別就職状況（円グラフの割合を転記）。",
+    "label": "教養学部",
+    "level": "faculty",
+    "source_url": "https://www.icu.ac.jp/campuslife/career/"
+   }
+  },
   "meiji|総合数理学部|現象数理統計学科": {
    "border": {
     "value": 57.5,
@@ -7035,18 +7712,7 @@
    "selection": {
     "ao": [],
     "rec": [
-     "HOME",
-     "一緒に見られた大学",
-     "入試お問い合わせ先",
-     "受験対策・勉強法",
-     "大学を探す",
-     "大学入試情報",
-     "学問情報",
-     "学校推薦型（5）",
-     "所在地",
-     "担当部署",
-     "河合塾グループサイトのご案内",
-     "電話番号"
+     "学校推薦型（5）"
     ],
     "source_url": "https://search.keinet.ne.jp/1165/recommend/exam_ao",
     "rec_url": "https://search.keinet.ne.jp/1165/recommend/exam_rec",
@@ -7129,18 +7795,7 @@
    "selection": {
     "ao": [],
     "rec": [
-     "HOME",
-     "一緒に見られた大学",
-     "入試お問い合わせ先",
-     "受験対策・勉強法",
-     "大学を探す",
-     "大学入試情報",
-     "学問情報",
-     "学校推薦型(特別選抜Ⅰ)（2）",
-     "所在地",
-     "担当部署",
-     "河合塾グループサイトのご案内",
-     "電話番号"
+     "学校推薦型(特別選抜Ⅰ)（2）"
     ],
     "source_url": "https://search.keinet.ne.jp/1150/recommend/exam_ao",
     "rec_url": "https://search.keinet.ne.jp/1150/recommend/exam_rec",
@@ -8790,6 +9445,95 @@
     "source_url": "https://www.jwu.ac.jp/unv/seg_student/career_support/employment.html"
    }
   },
+  "icu|教養学部|経済学メジャー": {
+   "border": {
+    "value": 62.5,
+    "level": "faculty",
+    "label": "教養学部（学部全体）",
+    "source_url": "https://search.keinet.ne.jp/2214/general/border_rate"
+   },
+   "students": {
+    "total": 2902.0,
+    "male": 951.0,
+    "female": 1951.0,
+    "level": "faculty",
+    "label": "教養学部",
+    "year": 2025,
+    "source_url": "https://search.keinet.ne.jp/2214/outline/department"
+   },
+   "progress": {
+    "graduates": 642.0,
+    "further_study": 115.0,
+    "employed": 421.0,
+    "rate": 17.9,
+    "level": "faculty",
+    "label": "教養学部（学部全体）",
+    "year": 2024,
+    "source_url": "https://search.keinet.ne.jp/2214/outline/admission_employment"
+   },
+   "selection": {
+    "ao": [
+     "理数探究利用（5）",
+     "英語外部試験利用（60）"
+    ],
+    "rec": [],
+    "source_url": "https://search.keinet.ne.jp/2214/recommend/exam_ao",
+    "rec_url": "https://search.keinet.ne.jp/2214/recommend/exam_rec",
+    "ao_url": "https://search.keinet.ne.jp/2214/recommend/exam_ao"
+   },
+   "employment": {
+    "categories": [
+     {
+      "category": "専門サービス",
+      "share": 22.4
+     },
+     {
+      "category": "情報通信",
+      "share": 20.6
+     },
+     {
+      "category": "メーカー",
+      "share": 12.2
+     },
+     {
+      "category": "その他",
+      "share": 12.2
+     },
+     {
+      "category": "商社・小売",
+      "share": 9.7
+     },
+     {
+      "category": "金融・保険",
+      "share": 9.0
+     },
+     {
+      "category": "運輸・旅行",
+      "share": 5.5
+     },
+     {
+      "category": "教育",
+      "share": 4.2
+     },
+     {
+      "category": "建設・不動産",
+      "share": 2.5
+     },
+     {
+      "category": "公務",
+      "share": 1.6
+     }
+    ],
+    "total": null,
+    "unit": "share",
+    "top5_only": false,
+    "year": 2025,
+    "note": "国際基督教大学 業種別就職状況（円グラフの割合を転記）。",
+    "label": "教養学部",
+    "level": "faculty",
+    "source_url": "https://www.icu.ac.jp/campuslife/career/"
+   }
+  },
   "waseda|教育学部|教育学科": {
    "border": {
     "value": 65.0,
@@ -9143,7 +9887,9 @@
     "source_url": "https://search.keinet.ne.jp/2204/outline/admission_employment"
    },
    "selection": {
-    "ao": [],
+    "ao": [
+     "AO（哲学・思想史系3、美術史系3）"
+    ],
     "rec": [
      "公募制（若干）"
     ],
@@ -9421,6 +10167,184 @@
     "label": "教育学部",
     "level": "faculty",
     "source_url": "https://portraits.niad.ac.jp/faculty/graduation-employment/0172/0172-1S01-01-01.html"
+   }
+  },
+  "icu|教養学部|言語教育メジャー": {
+   "border": {
+    "value": 62.5,
+    "level": "faculty",
+    "label": "教養学部（学部全体）",
+    "source_url": "https://search.keinet.ne.jp/2214/general/border_rate"
+   },
+   "students": {
+    "total": 2902.0,
+    "male": 951.0,
+    "female": 1951.0,
+    "level": "faculty",
+    "label": "教養学部",
+    "year": 2025,
+    "source_url": "https://search.keinet.ne.jp/2214/outline/department"
+   },
+   "progress": {
+    "graduates": 642.0,
+    "further_study": 115.0,
+    "employed": 421.0,
+    "rate": 17.9,
+    "level": "faculty",
+    "label": "教養学部（学部全体）",
+    "year": 2024,
+    "source_url": "https://search.keinet.ne.jp/2214/outline/admission_employment"
+   },
+   "selection": {
+    "ao": [
+     "理数探究利用（5）",
+     "英語外部試験利用（60）"
+    ],
+    "rec": [],
+    "source_url": "https://search.keinet.ne.jp/2214/recommend/exam_ao",
+    "rec_url": "https://search.keinet.ne.jp/2214/recommend/exam_rec",
+    "ao_url": "https://search.keinet.ne.jp/2214/recommend/exam_ao"
+   },
+   "employment": {
+    "categories": [
+     {
+      "category": "専門サービス",
+      "share": 22.4
+     },
+     {
+      "category": "情報通信",
+      "share": 20.6
+     },
+     {
+      "category": "メーカー",
+      "share": 12.2
+     },
+     {
+      "category": "その他",
+      "share": 12.2
+     },
+     {
+      "category": "商社・小売",
+      "share": 9.7
+     },
+     {
+      "category": "金融・保険",
+      "share": 9.0
+     },
+     {
+      "category": "運輸・旅行",
+      "share": 5.5
+     },
+     {
+      "category": "教育",
+      "share": 4.2
+     },
+     {
+      "category": "建設・不動産",
+      "share": 2.5
+     },
+     {
+      "category": "公務",
+      "share": 1.6
+     }
+    ],
+    "total": null,
+    "unit": "share",
+    "top5_only": false,
+    "year": 2025,
+    "note": "国際基督教大学 業種別就職状況（円グラフの割合を転記）。",
+    "label": "教養学部",
+    "level": "faculty",
+    "source_url": "https://www.icu.ac.jp/campuslife/career/"
+   }
+  },
+  "icu|教養学部|教育学メジャー": {
+   "border": {
+    "value": 62.5,
+    "level": "faculty",
+    "label": "教養学部（学部全体）",
+    "source_url": "https://search.keinet.ne.jp/2214/general/border_rate"
+   },
+   "students": {
+    "total": 2902.0,
+    "male": 951.0,
+    "female": 1951.0,
+    "level": "faculty",
+    "label": "教養学部",
+    "year": 2025,
+    "source_url": "https://search.keinet.ne.jp/2214/outline/department"
+   },
+   "progress": {
+    "graduates": 642.0,
+    "further_study": 115.0,
+    "employed": 421.0,
+    "rate": 17.9,
+    "level": "faculty",
+    "label": "教養学部（学部全体）",
+    "year": 2024,
+    "source_url": "https://search.keinet.ne.jp/2214/outline/admission_employment"
+   },
+   "selection": {
+    "ao": [
+     "理数探究利用（5）",
+     "英語外部試験利用（60）"
+    ],
+    "rec": [],
+    "source_url": "https://search.keinet.ne.jp/2214/recommend/exam_ao",
+    "rec_url": "https://search.keinet.ne.jp/2214/recommend/exam_rec",
+    "ao_url": "https://search.keinet.ne.jp/2214/recommend/exam_ao"
+   },
+   "employment": {
+    "categories": [
+     {
+      "category": "専門サービス",
+      "share": 22.4
+     },
+     {
+      "category": "情報通信",
+      "share": 20.6
+     },
+     {
+      "category": "メーカー",
+      "share": 12.2
+     },
+     {
+      "category": "その他",
+      "share": 12.2
+     },
+     {
+      "category": "商社・小売",
+      "share": 9.7
+     },
+     {
+      "category": "金融・保険",
+      "share": 9.0
+     },
+     {
+      "category": "運輸・旅行",
+      "share": 5.5
+     },
+     {
+      "category": "教育",
+      "share": 4.2
+     },
+     {
+      "category": "建設・不動産",
+      "share": 2.5
+     },
+     {
+      "category": "公務",
+      "share": 1.6
+     }
+    ],
+    "total": null,
+    "unit": "share",
+    "top5_only": false,
+    "year": 2025,
+    "note": "国際基督教大学 業種別就職状況（円グラフの割合を転記）。",
+    "label": "教養学部",
+    "level": "faculty",
+    "source_url": "https://www.icu.ac.jp/campuslife/career/"
    }
   },
   "waseda|基幹理工学部|電子物理システム学科": {
@@ -10106,19 +11030,8 @@
    },
    "selection": {
     "ao": [
-     "HOME",
-     "一緒に見られた大学",
-     "入試お問い合わせ先",
-     "受験対策・勉強法",
-     "大学を探す",
-     "大学入試情報",
-     "学問情報",
-     "所在地",
-     "担当部署",
-     "河合塾グループサイトのご案内",
      "自由応募AO〔夏秋〕（150 他方式の募集人員を含む）",
-     "自由応募AO〔春〕（150 AOの合計）",
-     "電話番号"
+     "自由応募AO〔春〕（150 AOの合計）"
     ],
     "rec": [],
     "source_url": "https://search.keinet.ne.jp/2210/recommend/exam_ao",
@@ -10224,23 +11137,101 @@
    },
    "selection": {
     "ao": [
-     "HOME",
-     "一緒に見られた大学",
-     "入試お問い合わせ先",
-     "受験対策・勉強法",
-     "大学を探す",
-     "大学入試情報",
-     "学問情報",
-     "所在地",
-     "担当部署",
-     "河合塾グループサイトのご案内",
-     "自己推薦（20）",
-     "電話番号"
+     "自己推薦（20）"
     ],
     "rec": [],
     "source_url": "https://search.keinet.ne.jp/2279/recommend/exam_ao",
     "rec_url": "https://search.keinet.ne.jp/2279/recommend/exam_rec",
     "ao_url": "https://search.keinet.ne.jp/2279/recommend/exam_ao"
+   }
+  },
+  "icu|教養学部|環境研究メジャー": {
+   "border": {
+    "value": 62.5,
+    "level": "faculty",
+    "label": "教養学部（学部全体）",
+    "source_url": "https://search.keinet.ne.jp/2214/general/border_rate"
+   },
+   "students": {
+    "total": 2902.0,
+    "male": 951.0,
+    "female": 1951.0,
+    "level": "faculty",
+    "label": "教養学部",
+    "year": 2025,
+    "source_url": "https://search.keinet.ne.jp/2214/outline/department"
+   },
+   "progress": {
+    "graduates": 642.0,
+    "further_study": 115.0,
+    "employed": 421.0,
+    "rate": 17.9,
+    "level": "faculty",
+    "label": "教養学部（学部全体）",
+    "year": 2024,
+    "source_url": "https://search.keinet.ne.jp/2214/outline/admission_employment"
+   },
+   "selection": {
+    "ao": [
+     "理数探究利用（5）",
+     "英語外部試験利用（60）"
+    ],
+    "rec": [],
+    "source_url": "https://search.keinet.ne.jp/2214/recommend/exam_ao",
+    "rec_url": "https://search.keinet.ne.jp/2214/recommend/exam_rec",
+    "ao_url": "https://search.keinet.ne.jp/2214/recommend/exam_ao"
+   },
+   "employment": {
+    "categories": [
+     {
+      "category": "専門サービス",
+      "share": 22.4
+     },
+     {
+      "category": "情報通信",
+      "share": 20.6
+     },
+     {
+      "category": "メーカー",
+      "share": 12.2
+     },
+     {
+      "category": "その他",
+      "share": 12.2
+     },
+     {
+      "category": "商社・小売",
+      "share": 9.7
+     },
+     {
+      "category": "金融・保険",
+      "share": 9.0
+     },
+     {
+      "category": "運輸・旅行",
+      "share": 5.5
+     },
+     {
+      "category": "教育",
+      "share": 4.2
+     },
+     {
+      "category": "建設・不動産",
+      "share": 2.5
+     },
+     {
+      "category": "公務",
+      "share": 1.6
+     }
+    ],
+    "total": null,
+    "unit": "share",
+    "top5_only": false,
+    "year": 2025,
+    "note": "国際基督教大学 業種別就職状況（円グラフの割合を転記）。",
+    "label": "教養学部",
+    "level": "faculty",
+    "source_url": "https://www.icu.ac.jp/campuslife/career/"
    }
   },
   "waseda|教育学部|英語英文学科": {
@@ -11488,7 +12479,9 @@
     "source_url": "https://search.keinet.ne.jp/2204/outline/admission_employment"
    },
    "selection": {
-    "ao": [],
+    "ao": [
+     "AO（哲学・思想史系3、美術史系3）"
+    ],
     "rec": [
      "公募制（若干）"
     ],
@@ -11524,7 +12517,9 @@
     "source_url": "https://search.keinet.ne.jp/2204/outline/admission_employment"
    },
    "selection": {
-    "ao": [],
+    "ao": [
+     "AO（哲学・思想史系3、美術史系3）"
+    ],
     "rec": [
      "公募制（若干）"
     ],
@@ -11560,7 +12555,9 @@
     "source_url": "https://search.keinet.ne.jp/2204/outline/admission_employment"
    },
    "selection": {
-    "ao": [],
+    "ao": [
+     "AO（哲学・思想史系3、美術史系3）"
+    ],
     "rec": [
      "公募制（若干）"
     ],
@@ -11577,7 +12574,9 @@
     "source_url": "https://search.keinet.ne.jp/2204/general/border_rate"
    },
    "selection": {
-    "ao": [],
+    "ao": [
+     "AO（若干）"
+    ],
     "rec": [
      "公募制（10）"
     ],
@@ -11595,18 +12594,7 @@
    },
    "selection": {
     "ao": [
-     "AO（若干）",
-     "HOME",
-     "一緒に見られた大学",
-     "入試お問い合わせ先",
-     "受験対策・勉強法",
-     "大学を探す",
-     "大学入試情報",
-     "学問情報",
-     "所在地",
-     "担当部署",
-     "河合塾グループサイトのご案内",
-     "電話番号"
+     "AO（若干）"
     ],
     "rec": [],
     "source_url": "https://search.keinet.ne.jp/2204/recommend/exam_ao",
@@ -11702,6 +12690,95 @@
     "label": "英文学科",
     "level": "department",
     "source_url": "https://www.jwu.ac.jp/unv/seg_student/career_support/employment.html"
+   }
+  },
+  "icu|教養学部|言語学メジャー": {
+   "border": {
+    "value": 62.5,
+    "level": "faculty",
+    "label": "教養学部（学部全体）",
+    "source_url": "https://search.keinet.ne.jp/2214/general/border_rate"
+   },
+   "students": {
+    "total": 2902.0,
+    "male": 951.0,
+    "female": 1951.0,
+    "level": "faculty",
+    "label": "教養学部",
+    "year": 2025,
+    "source_url": "https://search.keinet.ne.jp/2214/outline/department"
+   },
+   "progress": {
+    "graduates": 642.0,
+    "further_study": 115.0,
+    "employed": 421.0,
+    "rate": 17.9,
+    "level": "faculty",
+    "label": "教養学部（学部全体）",
+    "year": 2024,
+    "source_url": "https://search.keinet.ne.jp/2214/outline/admission_employment"
+   },
+   "selection": {
+    "ao": [
+     "理数探究利用（5）",
+     "英語外部試験利用（60）"
+    ],
+    "rec": [],
+    "source_url": "https://search.keinet.ne.jp/2214/recommend/exam_ao",
+    "rec_url": "https://search.keinet.ne.jp/2214/recommend/exam_rec",
+    "ao_url": "https://search.keinet.ne.jp/2214/recommend/exam_ao"
+   },
+   "employment": {
+    "categories": [
+     {
+      "category": "専門サービス",
+      "share": 22.4
+     },
+     {
+      "category": "情報通信",
+      "share": 20.6
+     },
+     {
+      "category": "メーカー",
+      "share": 12.2
+     },
+     {
+      "category": "その他",
+      "share": 12.2
+     },
+     {
+      "category": "商社・小売",
+      "share": 9.7
+     },
+     {
+      "category": "金融・保険",
+      "share": 9.0
+     },
+     {
+      "category": "運輸・旅行",
+      "share": 5.5
+     },
+     {
+      "category": "教育",
+      "share": 4.2
+     },
+     {
+      "category": "建設・不動産",
+      "share": 2.5
+     },
+     {
+      "category": "公務",
+      "share": 1.6
+     }
+    ],
+    "total": null,
+    "unit": "share",
+    "top5_only": false,
+    "year": 2025,
+    "note": "国際基督教大学 業種別就職状況（円グラフの割合を転記）。",
+    "label": "教養学部",
+    "level": "faculty",
+    "source_url": "https://www.icu.ac.jp/campuslife/career/"
    }
   },
   "waseda|教育学部|社会科": {
@@ -12187,7 +13264,9 @@
     "source_url": "https://search.keinet.ne.jp/2204/outline/admission_employment"
    },
    "selection": {
-    "ao": [],
+    "ao": [
+     "AO（哲学・思想史系3、美術史系3）"
+    ],
     "rec": [
      "公募制（若干）"
     ],
@@ -12288,6 +13367,95 @@
     "label": "史学科（改称前）",
     "level": "department",
     "source_url": "https://www.jwu.ac.jp/unv/seg_student/career_support/employment.html"
+   }
+  },
+  "icu|教養学部|歴史学メジャー": {
+   "border": {
+    "value": 62.5,
+    "level": "faculty",
+    "label": "教養学部（学部全体）",
+    "source_url": "https://search.keinet.ne.jp/2214/general/border_rate"
+   },
+   "students": {
+    "total": 2902.0,
+    "male": 951.0,
+    "female": 1951.0,
+    "level": "faculty",
+    "label": "教養学部",
+    "year": 2025,
+    "source_url": "https://search.keinet.ne.jp/2214/outline/department"
+   },
+   "progress": {
+    "graduates": 642.0,
+    "further_study": 115.0,
+    "employed": 421.0,
+    "rate": 17.9,
+    "level": "faculty",
+    "label": "教養学部（学部全体）",
+    "year": 2024,
+    "source_url": "https://search.keinet.ne.jp/2214/outline/admission_employment"
+   },
+   "selection": {
+    "ao": [
+     "理数探究利用（5）",
+     "英語外部試験利用（60）"
+    ],
+    "rec": [],
+    "source_url": "https://search.keinet.ne.jp/2214/recommend/exam_ao",
+    "rec_url": "https://search.keinet.ne.jp/2214/recommend/exam_rec",
+    "ao_url": "https://search.keinet.ne.jp/2214/recommend/exam_ao"
+   },
+   "employment": {
+    "categories": [
+     {
+      "category": "専門サービス",
+      "share": 22.4
+     },
+     {
+      "category": "情報通信",
+      "share": 20.6
+     },
+     {
+      "category": "メーカー",
+      "share": 12.2
+     },
+     {
+      "category": "その他",
+      "share": 12.2
+     },
+     {
+      "category": "商社・小売",
+      "share": 9.7
+     },
+     {
+      "category": "金融・保険",
+      "share": 9.0
+     },
+     {
+      "category": "運輸・旅行",
+      "share": 5.5
+     },
+     {
+      "category": "教育",
+      "share": 4.2
+     },
+     {
+      "category": "建設・不動産",
+      "share": 2.5
+     },
+     {
+      "category": "公務",
+      "share": 1.6
+     }
+    ],
+    "total": null,
+    "unit": "share",
+    "top5_only": false,
+    "year": 2025,
+    "note": "国際基督教大学 業種別就職状況（円グラフの割合を転記）。",
+    "label": "教養学部",
+    "level": "faculty",
+    "source_url": "https://www.icu.ac.jp/campuslife/career/"
    }
   },
   "jwu|家政学部|被服学科": {
@@ -12481,7 +13649,9 @@
     "source_url": "https://search.keinet.ne.jp/2293/outline/admission_employment"
    },
    "selection": {
-    "ao": [],
+    "ao": [
+     "地域探究・貢献入試（若干）"
+    ],
     "rec": [],
     "source_url": "https://search.keinet.ne.jp/2293/recommend/exam_ao",
     "rec_url": "https://search.keinet.ne.jp/2293/recommend/exam_rec",
@@ -12941,6 +14111,95 @@
     "label": "文学部",
     "level": "faculty",
     "source_url": "https://portraits.niad.ac.jp/faculty/graduation-employment/0172/0172-1A01-01-01.html"
+   }
+  },
+  "icu|教養学部|文学メジャー": {
+   "border": {
+    "value": 62.5,
+    "level": "faculty",
+    "label": "教養学部（学部全体）",
+    "source_url": "https://search.keinet.ne.jp/2214/general/border_rate"
+   },
+   "students": {
+    "total": 2902.0,
+    "male": 951.0,
+    "female": 1951.0,
+    "level": "faculty",
+    "label": "教養学部",
+    "year": 2025,
+    "source_url": "https://search.keinet.ne.jp/2214/outline/department"
+   },
+   "progress": {
+    "graduates": 642.0,
+    "further_study": 115.0,
+    "employed": 421.0,
+    "rate": 17.9,
+    "level": "faculty",
+    "label": "教養学部（学部全体）",
+    "year": 2024,
+    "source_url": "https://search.keinet.ne.jp/2214/outline/admission_employment"
+   },
+   "selection": {
+    "ao": [
+     "理数探究利用（5）",
+     "英語外部試験利用（60）"
+    ],
+    "rec": [],
+    "source_url": "https://search.keinet.ne.jp/2214/recommend/exam_ao",
+    "rec_url": "https://search.keinet.ne.jp/2214/recommend/exam_rec",
+    "ao_url": "https://search.keinet.ne.jp/2214/recommend/exam_ao"
+   },
+   "employment": {
+    "categories": [
+     {
+      "category": "専門サービス",
+      "share": 22.4
+     },
+     {
+      "category": "情報通信",
+      "share": 20.6
+     },
+     {
+      "category": "メーカー",
+      "share": 12.2
+     },
+     {
+      "category": "その他",
+      "share": 12.2
+     },
+     {
+      "category": "商社・小売",
+      "share": 9.7
+     },
+     {
+      "category": "金融・保険",
+      "share": 9.0
+     },
+     {
+      "category": "運輸・旅行",
+      "share": 5.5
+     },
+     {
+      "category": "教育",
+      "share": 4.2
+     },
+     {
+      "category": "建設・不動産",
+      "share": 2.5
+     },
+     {
+      "category": "公務",
+      "share": 1.6
+     }
+    ],
+    "total": null,
+    "unit": "share",
+    "top5_only": false,
+    "year": 2025,
+    "note": "国際基督教大学 業種別就職状況（円グラフの割合を転記）。",
+    "label": "教養学部",
+    "level": "faculty",
+    "source_url": "https://www.icu.ac.jp/campuslife/career/"
    }
   },
   "waseda|基幹理工学部|情報理工学科": {
@@ -14783,6 +16042,95 @@
     "ao_url": "https://search.keinet.ne.jp/1150/recommend/exam_ao"
    }
   },
+  "icu|教養学部|情報科学メジャー": {
+   "border": {
+    "value": 62.5,
+    "level": "faculty",
+    "label": "教養学部（学部全体）",
+    "source_url": "https://search.keinet.ne.jp/2214/general/border_rate"
+   },
+   "students": {
+    "total": 2902.0,
+    "male": 951.0,
+    "female": 1951.0,
+    "level": "faculty",
+    "label": "教養学部",
+    "year": 2025,
+    "source_url": "https://search.keinet.ne.jp/2214/outline/department"
+   },
+   "progress": {
+    "graduates": 642.0,
+    "further_study": 115.0,
+    "employed": 421.0,
+    "rate": 17.9,
+    "level": "faculty",
+    "label": "教養学部（学部全体）",
+    "year": 2024,
+    "source_url": "https://search.keinet.ne.jp/2214/outline/admission_employment"
+   },
+   "selection": {
+    "ao": [
+     "理数探究利用（5）",
+     "英語外部試験利用（60）"
+    ],
+    "rec": [],
+    "source_url": "https://search.keinet.ne.jp/2214/recommend/exam_ao",
+    "rec_url": "https://search.keinet.ne.jp/2214/recommend/exam_rec",
+    "ao_url": "https://search.keinet.ne.jp/2214/recommend/exam_ao"
+   },
+   "employment": {
+    "categories": [
+     {
+      "category": "専門サービス",
+      "share": 22.4
+     },
+     {
+      "category": "情報通信",
+      "share": 20.6
+     },
+     {
+      "category": "メーカー",
+      "share": 12.2
+     },
+     {
+      "category": "その他",
+      "share": 12.2
+     },
+     {
+      "category": "商社・小売",
+      "share": 9.7
+     },
+     {
+      "category": "金融・保険",
+      "share": 9.0
+     },
+     {
+      "category": "運輸・旅行",
+      "share": 5.5
+     },
+     {
+      "category": "教育",
+      "share": 4.2
+     },
+     {
+      "category": "建設・不動産",
+      "share": 2.5
+     },
+     {
+      "category": "公務",
+      "share": 1.6
+     }
+    ],
+    "total": null,
+    "unit": "share",
+    "top5_only": false,
+    "year": 2025,
+    "note": "国際基督教大学 業種別就職状況（円グラフの割合を転記）。",
+    "label": "教養学部",
+    "level": "faculty",
+    "source_url": "https://www.icu.ac.jp/campuslife/career/"
+   }
+  },
   "waseda|教育学部|国語国文学科": {
    "border": {
     "value": 65.0,
@@ -15192,7 +16540,9 @@
     "source_url": "https://search.keinet.ne.jp/2204/outline/admission_employment"
    },
    "selection": {
-    "ao": [],
+    "ao": [
+     "AO（哲学・思想史系3、美術史系3）"
+    ],
     "rec": [],
     "source_url": "https://search.keinet.ne.jp/2204/recommend/exam_ao",
     "rec_url": "https://search.keinet.ne.jp/2204/recommend/exam_rec",
@@ -15207,7 +16557,9 @@
     "source_url": "https://search.keinet.ne.jp/2204/general/border_rate"
    },
    "selection": {
-    "ao": [],
+    "ao": [
+     "AO（若干）"
+    ],
     "rec": [
      "公募制（10）"
     ],
@@ -15304,6 +16656,95 @@
     "label": "日本文学科（改称前）",
     "level": "department",
     "source_url": "https://www.jwu.ac.jp/unv/seg_student/career_support/employment.html"
+   }
+  },
+  "icu|教養学部|日本研究メジャー": {
+   "border": {
+    "value": 62.5,
+    "level": "faculty",
+    "label": "教養学部（学部全体）",
+    "source_url": "https://search.keinet.ne.jp/2214/general/border_rate"
+   },
+   "students": {
+    "total": 2902.0,
+    "male": 951.0,
+    "female": 1951.0,
+    "level": "faculty",
+    "label": "教養学部",
+    "year": 2025,
+    "source_url": "https://search.keinet.ne.jp/2214/outline/department"
+   },
+   "progress": {
+    "graduates": 642.0,
+    "further_study": 115.0,
+    "employed": 421.0,
+    "rate": 17.9,
+    "level": "faculty",
+    "label": "教養学部（学部全体）",
+    "year": 2024,
+    "source_url": "https://search.keinet.ne.jp/2214/outline/admission_employment"
+   },
+   "selection": {
+    "ao": [
+     "理数探究利用（5）",
+     "英語外部試験利用（60）"
+    ],
+    "rec": [],
+    "source_url": "https://search.keinet.ne.jp/2214/recommend/exam_ao",
+    "rec_url": "https://search.keinet.ne.jp/2214/recommend/exam_rec",
+    "ao_url": "https://search.keinet.ne.jp/2214/recommend/exam_ao"
+   },
+   "employment": {
+    "categories": [
+     {
+      "category": "専門サービス",
+      "share": 22.4
+     },
+     {
+      "category": "情報通信",
+      "share": 20.6
+     },
+     {
+      "category": "メーカー",
+      "share": 12.2
+     },
+     {
+      "category": "その他",
+      "share": 12.2
+     },
+     {
+      "category": "商社・小売",
+      "share": 9.7
+     },
+     {
+      "category": "金融・保険",
+      "share": 9.0
+     },
+     {
+      "category": "運輸・旅行",
+      "share": 5.5
+     },
+     {
+      "category": "教育",
+      "share": 4.2
+     },
+     {
+      "category": "建設・不動産",
+      "share": 2.5
+     },
+     {
+      "category": "公務",
+      "share": 1.6
+     }
+    ],
+    "total": null,
+    "unit": "share",
+    "top5_only": false,
+    "year": 2025,
+    "note": "国際基督教大学 業種別就職状況（円グラフの割合を転記）。",
+    "label": "教養学部",
+    "level": "faculty",
+    "source_url": "https://www.icu.ac.jp/campuslife/career/"
    }
   },
   "waseda|法学部|法学部（学科区分なし）": {
@@ -16320,7 +17761,9 @@
     "source_url": "https://search.keinet.ne.jp/2279/outline/admission_employment"
    },
    "selection": {
-    "ao": [],
+    "ao": [
+     "英語外部試験利用自己推薦（5）"
+    ],
     "rec": [],
     "source_url": "https://search.keinet.ne.jp/2279/recommend/exam_ao",
     "rec_url": "https://search.keinet.ne.jp/2279/recommend/exam_rec",
@@ -16355,7 +17798,9 @@
    },
    "selection": {
     "ao": [],
-    "rec": [],
+    "rec": [
+     "公募制（5）"
+    ],
     "source_url": "https://search.keinet.ne.jp/2204/recommend/exam_ao",
     "rec_url": "https://search.keinet.ne.jp/2204/recommend/exam_rec",
     "ao_url": "https://search.keinet.ne.jp/2204/recommend/exam_ao"
@@ -16577,7 +18022,9 @@
    },
    "selection": {
     "ao": [],
-    "rec": [],
+    "rec": [
+     "学校推薦型（10）"
+    ],
     "source_url": "https://search.keinet.ne.jp/1165/recommend/exam_ao",
     "rec_url": "https://search.keinet.ne.jp/1165/recommend/exam_rec",
     "ao_url": "https://search.keinet.ne.jp/1165/recommend/exam_ao"
@@ -16637,6 +18084,95 @@
     "label": "法学部",
     "level": "faculty",
     "source_url": "https://portraits.niad.ac.jp/faculty/graduation-employment/0220/0220-1C05-01-01.html"
+   }
+  },
+  "icu|教養学部|法学メジャー": {
+   "border": {
+    "value": 62.5,
+    "level": "faculty",
+    "label": "教養学部（学部全体）",
+    "source_url": "https://search.keinet.ne.jp/2214/general/border_rate"
+   },
+   "students": {
+    "total": 2902.0,
+    "male": 951.0,
+    "female": 1951.0,
+    "level": "faculty",
+    "label": "教養学部",
+    "year": 2025,
+    "source_url": "https://search.keinet.ne.jp/2214/outline/department"
+   },
+   "progress": {
+    "graduates": 642.0,
+    "further_study": 115.0,
+    "employed": 421.0,
+    "rate": 17.9,
+    "level": "faculty",
+    "label": "教養学部（学部全体）",
+    "year": 2024,
+    "source_url": "https://search.keinet.ne.jp/2214/outline/admission_employment"
+   },
+   "selection": {
+    "ao": [
+     "理数探究利用（5）",
+     "英語外部試験利用（60）"
+    ],
+    "rec": [],
+    "source_url": "https://search.keinet.ne.jp/2214/recommend/exam_ao",
+    "rec_url": "https://search.keinet.ne.jp/2214/recommend/exam_rec",
+    "ao_url": "https://search.keinet.ne.jp/2214/recommend/exam_ao"
+   },
+   "employment": {
+    "categories": [
+     {
+      "category": "専門サービス",
+      "share": 22.4
+     },
+     {
+      "category": "情報通信",
+      "share": 20.6
+     },
+     {
+      "category": "メーカー",
+      "share": 12.2
+     },
+     {
+      "category": "その他",
+      "share": 12.2
+     },
+     {
+      "category": "商社・小売",
+      "share": 9.7
+     },
+     {
+      "category": "金融・保険",
+      "share": 9.0
+     },
+     {
+      "category": "運輸・旅行",
+      "share": 5.5
+     },
+     {
+      "category": "教育",
+      "share": 4.2
+     },
+     {
+      "category": "建設・不動産",
+      "share": 2.5
+     },
+     {
+      "category": "公務",
+      "share": 1.6
+     }
+    ],
+    "total": null,
+    "unit": "share",
+    "top5_only": false,
+    "year": 2025,
+    "note": "国際基督教大学 業種別就職状況（円グラフの割合を転記）。",
+    "label": "教養学部",
+    "level": "faculty",
+    "source_url": "https://www.icu.ac.jp/campuslife/career/"
    }
   },
   "waseda|人間科学部|人間科学部（学科区分なし）": {
@@ -16985,106 +18521,6 @@
     "source_url": "https://search.keinet.ne.jp/2262/recommend/exam_ao",
     "rec_url": "https://search.keinet.ne.jp/2262/recommend/exam_rec",
     "ao_url": "https://search.keinet.ne.jp/2262/recommend/exam_ao"
-   }
-  },
-  "icu|教養学部|アーツ・サイエンス学科（31メジャー制）": {
-   "border": {
-    "value": 62.5,
-    "level": "department",
-    "label": "教養学部 アーツ・サイエンス",
-    "source_url": "https://search.keinet.ne.jp/2214/general/border_rate"
-   },
-   "students": {
-    "total": 2902.0,
-    "male": 951.0,
-    "female": 1951.0,
-    "level": "faculty",
-    "label": "教養学部",
-    "year": 2025,
-    "source_url": "https://search.keinet.ne.jp/2214/outline/department"
-   },
-   "progress": {
-    "graduates": 642.0,
-    "further_study": 115.0,
-    "employed": 421.0,
-    "rate": 17.9,
-    "level": "faculty",
-    "label": "教養学部（学部全体）",
-    "year": 2024,
-    "source_url": "https://search.keinet.ne.jp/2214/outline/admission_employment"
-   },
-   "selection": {
-    "ao": [
-     "HOME",
-     "一緒に見られた大学",
-     "入試お問い合わせ先",
-     "受験対策・勉強法",
-     "大学を探す",
-     "大学入試情報",
-     "学問情報",
-     "所在地",
-     "担当部署",
-     "河合塾グループサイトのご案内",
-     "理数探究利用（5）",
-     "英語外部試験利用（60）",
-     "電話番号"
-    ],
-    "rec": [],
-    "source_url": "https://search.keinet.ne.jp/2214/recommend/exam_ao",
-    "rec_url": "https://search.keinet.ne.jp/2214/recommend/exam_rec",
-    "ao_url": "https://search.keinet.ne.jp/2214/recommend/exam_ao"
-   },
-   "employment": {
-    "categories": [
-     {
-      "category": "専門サービス",
-      "share": 22.4
-     },
-     {
-      "category": "情報通信",
-      "share": 20.6
-     },
-     {
-      "category": "メーカー",
-      "share": 12.2
-     },
-     {
-      "category": "その他",
-      "share": 12.2
-     },
-     {
-      "category": "商社・小売",
-      "share": 9.7
-     },
-     {
-      "category": "金融・保険",
-      "share": 9.0
-     },
-     {
-      "category": "運輸・旅行",
-      "share": 5.5
-     },
-     {
-      "category": "教育",
-      "share": 4.2
-     },
-     {
-      "category": "建設・不動産",
-      "share": 2.5
-     },
-     {
-      "category": "公務",
-      "share": 1.6
-     }
-    ],
-    "total": null,
-    "unit": "share",
-    "top5_only": false,
-    "year": 2025,
-    "note": "国際基督教大学 業種別就職状況（円グラフの割合を転記）。",
-    "label": "教養学部",
-    "level": "faculty",
-    "source_url": "https://www.icu.ac.jp/campuslife/career/"
    }
   },
   "aoyama|地球社会共生学部|地球社会共生学科": {
@@ -17632,6 +19068,95 @@
     "label": "教養学部",
     "level": "faculty",
     "source_url": "https://portraits.niad.ac.jp/faculty/graduation-employment/0172/0172-1X01-01-01.html"
+   }
+  },
+  "icu|教養学部|グローバル研究メジャー": {
+   "border": {
+    "value": 62.5,
+    "level": "faculty",
+    "label": "教養学部（学部全体）",
+    "source_url": "https://search.keinet.ne.jp/2214/general/border_rate"
+   },
+   "students": {
+    "total": 2902.0,
+    "male": 951.0,
+    "female": 1951.0,
+    "level": "faculty",
+    "label": "教養学部",
+    "year": 2025,
+    "source_url": "https://search.keinet.ne.jp/2214/outline/department"
+   },
+   "progress": {
+    "graduates": 642.0,
+    "further_study": 115.0,
+    "employed": 421.0,
+    "rate": 17.9,
+    "level": "faculty",
+    "label": "教養学部（学部全体）",
+    "year": 2024,
+    "source_url": "https://search.keinet.ne.jp/2214/outline/admission_employment"
+   },
+   "selection": {
+    "ao": [
+     "理数探究利用（5）",
+     "英語外部試験利用（60）"
+    ],
+    "rec": [],
+    "source_url": "https://search.keinet.ne.jp/2214/recommend/exam_ao",
+    "rec_url": "https://search.keinet.ne.jp/2214/recommend/exam_rec",
+    "ao_url": "https://search.keinet.ne.jp/2214/recommend/exam_ao"
+   },
+   "employment": {
+    "categories": [
+     {
+      "category": "専門サービス",
+      "share": 22.4
+     },
+     {
+      "category": "情報通信",
+      "share": 20.6
+     },
+     {
+      "category": "メーカー",
+      "share": 12.2
+     },
+     {
+      "category": "その他",
+      "share": 12.2
+     },
+     {
+      "category": "商社・小売",
+      "share": 9.7
+     },
+     {
+      "category": "金融・保険",
+      "share": 9.0
+     },
+     {
+      "category": "運輸・旅行",
+      "share": 5.5
+     },
+     {
+      "category": "教育",
+      "share": 4.2
+     },
+     {
+      "category": "建設・不動産",
+      "share": 2.5
+     },
+     {
+      "category": "公務",
+      "share": 1.6
+     }
+    ],
+    "total": null,
+    "unit": "share",
+    "top5_only": false,
+    "year": 2025,
+    "note": "国際基督教大学 業種別就職状況（円グラフの割合を転記）。",
+    "label": "教養学部",
+    "level": "faculty",
+    "source_url": "https://www.icu.ac.jp/campuslife/career/"
    }
   },
   "waseda|教育学部|数学科": {
@@ -18539,11 +20064,103 @@
     "source_url": "https://search.keinet.ne.jp/1150/outline/admission_employment"
    },
    "selection": {
-    "ao": [],
+    "ao": [
+     "総合型(一般枠)（8）",
+     "総合型(女子枠)（15）"
+    ],
     "rec": [],
     "source_url": "https://search.keinet.ne.jp/1150/recommend/exam_ao",
     "rec_url": "https://search.keinet.ne.jp/1150/recommend/exam_rec",
     "ao_url": "https://search.keinet.ne.jp/1150/recommend/exam_ao"
+   }
+  },
+  "icu|教養学部|数学メジャー": {
+   "border": {
+    "value": 62.5,
+    "level": "faculty",
+    "label": "教養学部（学部全体）",
+    "source_url": "https://search.keinet.ne.jp/2214/general/border_rate"
+   },
+   "students": {
+    "total": 2902.0,
+    "male": 951.0,
+    "female": 1951.0,
+    "level": "faculty",
+    "label": "教養学部",
+    "year": 2025,
+    "source_url": "https://search.keinet.ne.jp/2214/outline/department"
+   },
+   "progress": {
+    "graduates": 642.0,
+    "further_study": 115.0,
+    "employed": 421.0,
+    "rate": 17.9,
+    "level": "faculty",
+    "label": "教養学部（学部全体）",
+    "year": 2024,
+    "source_url": "https://search.keinet.ne.jp/2214/outline/admission_employment"
+   },
+   "selection": {
+    "ao": [
+     "理数探究利用（5）",
+     "英語外部試験利用（60）"
+    ],
+    "rec": [],
+    "source_url": "https://search.keinet.ne.jp/2214/recommend/exam_ao",
+    "rec_url": "https://search.keinet.ne.jp/2214/recommend/exam_rec",
+    "ao_url": "https://search.keinet.ne.jp/2214/recommend/exam_ao"
+   },
+   "employment": {
+    "categories": [
+     {
+      "category": "専門サービス",
+      "share": 22.4
+     },
+     {
+      "category": "情報通信",
+      "share": 20.6
+     },
+     {
+      "category": "メーカー",
+      "share": 12.2
+     },
+     {
+      "category": "その他",
+      "share": 12.2
+     },
+     {
+      "category": "商社・小売",
+      "share": 9.7
+     },
+     {
+      "category": "金融・保険",
+      "share": 9.0
+     },
+     {
+      "category": "運輸・旅行",
+      "share": 5.5
+     },
+     {
+      "category": "教育",
+      "share": 4.2
+     },
+     {
+      "category": "建設・不動産",
+      "share": 2.5
+     },
+     {
+      "category": "公務",
+      "share": 1.6
+     }
+    ],
+    "total": null,
+    "unit": "share",
+    "top5_only": false,
+    "year": 2025,
+    "note": "国際基督教大学 業種別就職状況（円グラフの割合を転記）。",
+    "label": "教養学部",
+    "level": "faculty",
+    "source_url": "https://www.icu.ac.jp/campuslife/career/"
    }
   },
   "waseda|基幹理工学部|機械科学・航空宇宙学科": {
@@ -18641,7 +20258,9 @@
     "source_url": "https://search.keinet.ne.jp/2293/outline/admission_employment"
    },
    "selection": {
-    "ao": [],
+    "ao": [
+     "早稲田建築AO(創成入試)（25）"
+    ],
     "rec": [],
     "source_url": "https://search.keinet.ne.jp/2293/recommend/exam_ao",
     "rec_url": "https://search.keinet.ne.jp/2293/recommend/exam_rec",
@@ -19903,18 +21522,7 @@
    "selection": {
     "ao": [],
     "rec": [
-     "HOME",
-     "一緒に見られた大学",
-     "入試お問い合わせ先",
-     "受験対策・勉強法",
-     "大学を探す",
-     "大学入試情報",
-     "学問情報",
-     "学校推薦型（2）",
-     "所在地",
-     "担当部署",
-     "河合塾グループサイトのご案内",
-     "電話番号"
+     "学校推薦型（2）"
     ],
     "source_url": "https://search.keinet.ne.jp/1120/recommend/exam_ao",
     "rec_url": "https://search.keinet.ne.jp/1120/recommend/exam_rec",
@@ -20646,6 +22254,95 @@
     "source_url": "https://search.keinet.ne.jp/2204/recommend/exam_ao",
     "rec_url": "https://search.keinet.ne.jp/2204/recommend/exam_rec",
     "ao_url": "https://search.keinet.ne.jp/2204/recommend/exam_ao"
+   }
+  },
+  "icu|教養学部|哲学・宗教学メジャー": {
+   "border": {
+    "value": 62.5,
+    "level": "faculty",
+    "label": "教養学部（学部全体）",
+    "source_url": "https://search.keinet.ne.jp/2214/general/border_rate"
+   },
+   "students": {
+    "total": 2902.0,
+    "male": 951.0,
+    "female": 1951.0,
+    "level": "faculty",
+    "label": "教養学部",
+    "year": 2025,
+    "source_url": "https://search.keinet.ne.jp/2214/outline/department"
+   },
+   "progress": {
+    "graduates": 642.0,
+    "further_study": 115.0,
+    "employed": 421.0,
+    "rate": 17.9,
+    "level": "faculty",
+    "label": "教養学部（学部全体）",
+    "year": 2024,
+    "source_url": "https://search.keinet.ne.jp/2214/outline/admission_employment"
+   },
+   "selection": {
+    "ao": [
+     "理数探究利用（5）",
+     "英語外部試験利用（60）"
+    ],
+    "rec": [],
+    "source_url": "https://search.keinet.ne.jp/2214/recommend/exam_ao",
+    "rec_url": "https://search.keinet.ne.jp/2214/recommend/exam_rec",
+    "ao_url": "https://search.keinet.ne.jp/2214/recommend/exam_ao"
+   },
+   "employment": {
+    "categories": [
+     {
+      "category": "専門サービス",
+      "share": 22.4
+     },
+     {
+      "category": "情報通信",
+      "share": 20.6
+     },
+     {
+      "category": "メーカー",
+      "share": 12.2
+     },
+     {
+      "category": "その他",
+      "share": 12.2
+     },
+     {
+      "category": "商社・小売",
+      "share": 9.7
+     },
+     {
+      "category": "金融・保険",
+      "share": 9.0
+     },
+     {
+      "category": "運輸・旅行",
+      "share": 5.5
+     },
+     {
+      "category": "教育",
+      "share": 4.2
+     },
+     {
+      "category": "建設・不動産",
+      "share": 2.5
+     },
+     {
+      "category": "公務",
+      "share": 1.6
+     }
+    ],
+    "total": null,
+    "unit": "share",
+    "top5_only": false,
+    "year": 2025,
+    "note": "国際基督教大学 業種別就職状況（円グラフの割合を転記）。",
+    "label": "教養学部",
+    "level": "faculty",
+    "source_url": "https://www.icu.ac.jp/campuslife/career/"
    }
   },
   "waseda|教育学部|理学科": {
@@ -22016,7 +23713,10 @@
     "source_url": "https://search.keinet.ne.jp/1150/outline/admission_employment"
    },
    "selection": {
-    "ao": [],
+    "ao": [
+     "総合型(一般枠)（8）",
+     "総合型(女子枠)（15）"
+    ],
     "rec": [],
     "source_url": "https://search.keinet.ne.jp/1150/recommend/exam_ao",
     "rec_url": "https://search.keinet.ne.jp/1150/recommend/exam_rec",
@@ -22052,11 +23752,103 @@
     "source_url": "https://search.keinet.ne.jp/1150/outline/admission_employment"
    },
    "selection": {
-    "ao": [],
+    "ao": [
+     "総合型(一般枠)（8）",
+     "総合型(女子枠)（15）"
+    ],
     "rec": [],
     "source_url": "https://search.keinet.ne.jp/1150/recommend/exam_ao",
     "rec_url": "https://search.keinet.ne.jp/1150/recommend/exam_rec",
     "ao_url": "https://search.keinet.ne.jp/1150/recommend/exam_ao"
+   }
+  },
+  "icu|教養学部|物理学メジャー": {
+   "border": {
+    "value": 62.5,
+    "level": "faculty",
+    "label": "教養学部（学部全体）",
+    "source_url": "https://search.keinet.ne.jp/2214/general/border_rate"
+   },
+   "students": {
+    "total": 2902.0,
+    "male": 951.0,
+    "female": 1951.0,
+    "level": "faculty",
+    "label": "教養学部",
+    "year": 2025,
+    "source_url": "https://search.keinet.ne.jp/2214/outline/department"
+   },
+   "progress": {
+    "graduates": 642.0,
+    "further_study": 115.0,
+    "employed": 421.0,
+    "rate": 17.9,
+    "level": "faculty",
+    "label": "教養学部（学部全体）",
+    "year": 2024,
+    "source_url": "https://search.keinet.ne.jp/2214/outline/admission_employment"
+   },
+   "selection": {
+    "ao": [
+     "理数探究利用（5）",
+     "英語外部試験利用（60）"
+    ],
+    "rec": [],
+    "source_url": "https://search.keinet.ne.jp/2214/recommend/exam_ao",
+    "rec_url": "https://search.keinet.ne.jp/2214/recommend/exam_rec",
+    "ao_url": "https://search.keinet.ne.jp/2214/recommend/exam_ao"
+   },
+   "employment": {
+    "categories": [
+     {
+      "category": "専門サービス",
+      "share": 22.4
+     },
+     {
+      "category": "情報通信",
+      "share": 20.6
+     },
+     {
+      "category": "メーカー",
+      "share": 12.2
+     },
+     {
+      "category": "その他",
+      "share": 12.2
+     },
+     {
+      "category": "商社・小売",
+      "share": 9.7
+     },
+     {
+      "category": "金融・保険",
+      "share": 9.0
+     },
+     {
+      "category": "運輸・旅行",
+      "share": 5.5
+     },
+     {
+      "category": "教育",
+      "share": 4.2
+     },
+     {
+      "category": "建設・不動産",
+      "share": 2.5
+     },
+     {
+      "category": "公務",
+      "share": 1.6
+     }
+    ],
+    "total": null,
+    "unit": "share",
+    "top5_only": false,
+    "year": 2025,
+    "note": "国際基督教大学 業種別就職状況（円グラフの割合を転記）。",
+    "label": "教養学部",
+    "level": "faculty",
+    "source_url": "https://www.icu.ac.jp/campuslife/career/"
    }
   },
   "waseda|社会科学部|社会科学部（学科区分なし）": {
@@ -22581,6 +24373,184 @@
     "source_url": "https://search.keinet.ne.jp/2279/recommend/exam_ao",
     "rec_url": "https://search.keinet.ne.jp/2279/recommend/exam_rec",
     "ao_url": "https://search.keinet.ne.jp/2279/recommend/exam_ao"
+   }
+  },
+  "icu|教養学部|公共政策メジャー": {
+   "border": {
+    "value": 62.5,
+    "level": "faculty",
+    "label": "教養学部（学部全体）",
+    "source_url": "https://search.keinet.ne.jp/2214/general/border_rate"
+   },
+   "students": {
+    "total": 2902.0,
+    "male": 951.0,
+    "female": 1951.0,
+    "level": "faculty",
+    "label": "教養学部",
+    "year": 2025,
+    "source_url": "https://search.keinet.ne.jp/2214/outline/department"
+   },
+   "progress": {
+    "graduates": 642.0,
+    "further_study": 115.0,
+    "employed": 421.0,
+    "rate": 17.9,
+    "level": "faculty",
+    "label": "教養学部（学部全体）",
+    "year": 2024,
+    "source_url": "https://search.keinet.ne.jp/2214/outline/admission_employment"
+   },
+   "selection": {
+    "ao": [
+     "理数探究利用（5）",
+     "英語外部試験利用（60）"
+    ],
+    "rec": [],
+    "source_url": "https://search.keinet.ne.jp/2214/recommend/exam_ao",
+    "rec_url": "https://search.keinet.ne.jp/2214/recommend/exam_rec",
+    "ao_url": "https://search.keinet.ne.jp/2214/recommend/exam_ao"
+   },
+   "employment": {
+    "categories": [
+     {
+      "category": "専門サービス",
+      "share": 22.4
+     },
+     {
+      "category": "情報通信",
+      "share": 20.6
+     },
+     {
+      "category": "メーカー",
+      "share": 12.2
+     },
+     {
+      "category": "その他",
+      "share": 12.2
+     },
+     {
+      "category": "商社・小売",
+      "share": 9.7
+     },
+     {
+      "category": "金融・保険",
+      "share": 9.0
+     },
+     {
+      "category": "運輸・旅行",
+      "share": 5.5
+     },
+     {
+      "category": "教育",
+      "share": 4.2
+     },
+     {
+      "category": "建設・不動産",
+      "share": 2.5
+     },
+     {
+      "category": "公務",
+      "share": 1.6
+     }
+    ],
+    "total": null,
+    "unit": "share",
+    "top5_only": false,
+    "year": 2025,
+    "note": "国際基督教大学 業種別就職状況（円グラフの割合を転記）。",
+    "label": "教養学部",
+    "level": "faculty",
+    "source_url": "https://www.icu.ac.jp/campuslife/career/"
+   }
+  },
+  "icu|教養学部|開発研究メジャー": {
+   "border": {
+    "value": 62.5,
+    "level": "faculty",
+    "label": "教養学部（学部全体）",
+    "source_url": "https://search.keinet.ne.jp/2214/general/border_rate"
+   },
+   "students": {
+    "total": 2902.0,
+    "male": 951.0,
+    "female": 1951.0,
+    "level": "faculty",
+    "label": "教養学部",
+    "year": 2025,
+    "source_url": "https://search.keinet.ne.jp/2214/outline/department"
+   },
+   "progress": {
+    "graduates": 642.0,
+    "further_study": 115.0,
+    "employed": 421.0,
+    "rate": 17.9,
+    "level": "faculty",
+    "label": "教養学部（学部全体）",
+    "year": 2024,
+    "source_url": "https://search.keinet.ne.jp/2214/outline/admission_employment"
+   },
+   "selection": {
+    "ao": [
+     "理数探究利用（5）",
+     "英語外部試験利用（60）"
+    ],
+    "rec": [],
+    "source_url": "https://search.keinet.ne.jp/2214/recommend/exam_ao",
+    "rec_url": "https://search.keinet.ne.jp/2214/recommend/exam_rec",
+    "ao_url": "https://search.keinet.ne.jp/2214/recommend/exam_ao"
+   },
+   "employment": {
+    "categories": [
+     {
+      "category": "専門サービス",
+      "share": 22.4
+     },
+     {
+      "category": "情報通信",
+      "share": 20.6
+     },
+     {
+      "category": "メーカー",
+      "share": 12.2
+     },
+     {
+      "category": "その他",
+      "share": 12.2
+     },
+     {
+      "category": "商社・小売",
+      "share": 9.7
+     },
+     {
+      "category": "金融・保険",
+      "share": 9.0
+     },
+     {
+      "category": "運輸・旅行",
+      "share": 5.5
+     },
+     {
+      "category": "教育",
+      "share": 4.2
+     },
+     {
+      "category": "建設・不動産",
+      "share": 2.5
+     },
+     {
+      "category": "公務",
+      "share": 1.6
+     }
+    ],
+    "total": null,
+    "unit": "share",
+    "top5_only": false,
+    "year": 2025,
+    "note": "国際基督教大学 業種別就職状況（円グラフの割合を転記）。",
+    "label": "教養学部",
+    "level": "faculty",
+    "source_url": "https://www.icu.ac.jp/campuslife/career/"
    }
   },
   "waseda|政治経済学部|政治学科": {
@@ -23341,6 +25311,273 @@
     "source_url": "https://portraits.niad.ac.jp/faculty/graduation-employment/0172/0172-1C05-01-01.html"
    }
   },
+  "icu|教養学部|政治学メジャー": {
+   "border": {
+    "value": 62.5,
+    "level": "faculty",
+    "label": "教養学部（学部全体）",
+    "source_url": "https://search.keinet.ne.jp/2214/general/border_rate"
+   },
+   "students": {
+    "total": 2902.0,
+    "male": 951.0,
+    "female": 1951.0,
+    "level": "faculty",
+    "label": "教養学部",
+    "year": 2025,
+    "source_url": "https://search.keinet.ne.jp/2214/outline/department"
+   },
+   "progress": {
+    "graduates": 642.0,
+    "further_study": 115.0,
+    "employed": 421.0,
+    "rate": 17.9,
+    "level": "faculty",
+    "label": "教養学部（学部全体）",
+    "year": 2024,
+    "source_url": "https://search.keinet.ne.jp/2214/outline/admission_employment"
+   },
+   "selection": {
+    "ao": [
+     "理数探究利用（5）",
+     "英語外部試験利用（60）"
+    ],
+    "rec": [],
+    "source_url": "https://search.keinet.ne.jp/2214/recommend/exam_ao",
+    "rec_url": "https://search.keinet.ne.jp/2214/recommend/exam_rec",
+    "ao_url": "https://search.keinet.ne.jp/2214/recommend/exam_ao"
+   },
+   "employment": {
+    "categories": [
+     {
+      "category": "専門サービス",
+      "share": 22.4
+     },
+     {
+      "category": "情報通信",
+      "share": 20.6
+     },
+     {
+      "category": "メーカー",
+      "share": 12.2
+     },
+     {
+      "category": "その他",
+      "share": 12.2
+     },
+     {
+      "category": "商社・小売",
+      "share": 9.7
+     },
+     {
+      "category": "金融・保険",
+      "share": 9.0
+     },
+     {
+      "category": "運輸・旅行",
+      "share": 5.5
+     },
+     {
+      "category": "教育",
+      "share": 4.2
+     },
+     {
+      "category": "建設・不動産",
+      "share": 2.5
+     },
+     {
+      "category": "公務",
+      "share": 1.6
+     }
+    ],
+    "total": null,
+    "unit": "share",
+    "top5_only": false,
+    "year": 2025,
+    "note": "国際基督教大学 業種別就職状況（円グラフの割合を転記）。",
+    "label": "教養学部",
+    "level": "faculty",
+    "source_url": "https://www.icu.ac.jp/campuslife/career/"
+   }
+  },
+  "icu|教養学部|国際関係学メジャー": {
+   "border": {
+    "value": 62.5,
+    "level": "faculty",
+    "label": "教養学部（学部全体）",
+    "source_url": "https://search.keinet.ne.jp/2214/general/border_rate"
+   },
+   "students": {
+    "total": 2902.0,
+    "male": 951.0,
+    "female": 1951.0,
+    "level": "faculty",
+    "label": "教養学部",
+    "year": 2025,
+    "source_url": "https://search.keinet.ne.jp/2214/outline/department"
+   },
+   "progress": {
+    "graduates": 642.0,
+    "further_study": 115.0,
+    "employed": 421.0,
+    "rate": 17.9,
+    "level": "faculty",
+    "label": "教養学部（学部全体）",
+    "year": 2024,
+    "source_url": "https://search.keinet.ne.jp/2214/outline/admission_employment"
+   },
+   "selection": {
+    "ao": [
+     "理数探究利用（5）",
+     "英語外部試験利用（60）"
+    ],
+    "rec": [],
+    "source_url": "https://search.keinet.ne.jp/2214/recommend/exam_ao",
+    "rec_url": "https://search.keinet.ne.jp/2214/recommend/exam_rec",
+    "ao_url": "https://search.keinet.ne.jp/2214/recommend/exam_ao"
+   },
+   "employment": {
+    "categories": [
+     {
+      "category": "専門サービス",
+      "share": 22.4
+     },
+     {
+      "category": "情報通信",
+      "share": 20.6
+     },
+     {
+      "category": "メーカー",
+      "share": 12.2
+     },
+     {
+      "category": "その他",
+      "share": 12.2
+     },
+     {
+      "category": "商社・小売",
+      "share": 9.7
+     },
+     {
+      "category": "金融・保険",
+      "share": 9.0
+     },
+     {
+      "category": "運輸・旅行",
+      "share": 5.5
+     },
+     {
+      "category": "教育",
+      "share": 4.2
+     },
+     {
+      "category": "建設・不動産",
+      "share": 2.5
+     },
+     {
+      "category": "公務",
+      "share": 1.6
+     }
+    ],
+    "total": null,
+    "unit": "share",
+    "top5_only": false,
+    "year": 2025,
+    "note": "国際基督教大学 業種別就職状況（円グラフの割合を転記）。",
+    "label": "教養学部",
+    "level": "faculty",
+    "source_url": "https://www.icu.ac.jp/campuslife/career/"
+   }
+  },
+  "icu|教養学部|平和研究メジャー": {
+   "border": {
+    "value": 62.5,
+    "level": "faculty",
+    "label": "教養学部（学部全体）",
+    "source_url": "https://search.keinet.ne.jp/2214/general/border_rate"
+   },
+   "students": {
+    "total": 2902.0,
+    "male": 951.0,
+    "female": 1951.0,
+    "level": "faculty",
+    "label": "教養学部",
+    "year": 2025,
+    "source_url": "https://search.keinet.ne.jp/2214/outline/department"
+   },
+   "progress": {
+    "graduates": 642.0,
+    "further_study": 115.0,
+    "employed": 421.0,
+    "rate": 17.9,
+    "level": "faculty",
+    "label": "教養学部（学部全体）",
+    "year": 2024,
+    "source_url": "https://search.keinet.ne.jp/2214/outline/admission_employment"
+   },
+   "selection": {
+    "ao": [
+     "理数探究利用（5）",
+     "英語外部試験利用（60）"
+    ],
+    "rec": [],
+    "source_url": "https://search.keinet.ne.jp/2214/recommend/exam_ao",
+    "rec_url": "https://search.keinet.ne.jp/2214/recommend/exam_rec",
+    "ao_url": "https://search.keinet.ne.jp/2214/recommend/exam_ao"
+   },
+   "employment": {
+    "categories": [
+     {
+      "category": "専門サービス",
+      "share": 22.4
+     },
+     {
+      "category": "情報通信",
+      "share": 20.6
+     },
+     {
+      "category": "メーカー",
+      "share": 12.2
+     },
+     {
+      "category": "その他",
+      "share": 12.2
+     },
+     {
+      "category": "商社・小売",
+      "share": 9.7
+     },
+     {
+      "category": "金融・保険",
+      "share": 9.0
+     },
+     {
+      "category": "運輸・旅行",
+      "share": 5.5
+     },
+     {
+      "category": "教育",
+      "share": 4.2
+     },
+     {
+      "category": "建設・不動産",
+      "share": 2.5
+     },
+     {
+      "category": "公務",
+      "share": 1.6
+     }
+    ],
+    "total": null,
+    "unit": "share",
+    "top5_only": false,
+    "year": 2025,
+    "note": "国際基督教大学 業種別就職状況（円グラフの割合を転記）。",
+    "label": "教養学部",
+    "level": "faculty",
+    "source_url": "https://www.icu.ac.jp/campuslife/career/"
+   }
+  },
   "sophia|総合人間科学部|心理学科": {
    "border": {
     "value": 65.0,
@@ -23456,7 +25693,9 @@
     "source_url": "https://search.keinet.ne.jp/2200/outline/admission_employment"
    },
    "selection": {
-    "ao": [],
+    "ao": [
+     "スポーツに優れた者（4）"
+    ],
     "rec": [],
     "source_url": "https://search.keinet.ne.jp/2200/recommend/exam_ao",
     "rec_url": "https://search.keinet.ne.jp/2200/recommend/exam_rec",
@@ -23657,7 +25896,9 @@
     "source_url": "https://search.keinet.ne.jp/2204/outline/admission_employment"
    },
    "selection": {
-    "ao": [],
+    "ao": [
+     "AO（哲学・思想史系3、美術史系3）"
+    ],
     "rec": [],
     "source_url": "https://search.keinet.ne.jp/2204/recommend/exam_ao",
     "rec_url": "https://search.keinet.ne.jp/2204/recommend/exam_rec",
@@ -23755,6 +25996,95 @@
     "source_url": "https://search.keinet.ne.jp/2272/recommend/exam_ao",
     "rec_url": "https://search.keinet.ne.jp/2272/recommend/exam_rec",
     "ao_url": "https://search.keinet.ne.jp/2272/recommend/exam_ao"
+   }
+  },
+  "icu|教養学部|心理学メジャー": {
+   "border": {
+    "value": 62.5,
+    "level": "faculty",
+    "label": "教養学部（学部全体）",
+    "source_url": "https://search.keinet.ne.jp/2214/general/border_rate"
+   },
+   "students": {
+    "total": 2902.0,
+    "male": 951.0,
+    "female": 1951.0,
+    "level": "faculty",
+    "label": "教養学部",
+    "year": 2025,
+    "source_url": "https://search.keinet.ne.jp/2214/outline/department"
+   },
+   "progress": {
+    "graduates": 642.0,
+    "further_study": 115.0,
+    "employed": 421.0,
+    "rate": 17.9,
+    "level": "faculty",
+    "label": "教養学部（学部全体）",
+    "year": 2024,
+    "source_url": "https://search.keinet.ne.jp/2214/outline/admission_employment"
+   },
+   "selection": {
+    "ao": [
+     "理数探究利用（5）",
+     "英語外部試験利用（60）"
+    ],
+    "rec": [],
+    "source_url": "https://search.keinet.ne.jp/2214/recommend/exam_ao",
+    "rec_url": "https://search.keinet.ne.jp/2214/recommend/exam_rec",
+    "ao_url": "https://search.keinet.ne.jp/2214/recommend/exam_ao"
+   },
+   "employment": {
+    "categories": [
+     {
+      "category": "専門サービス",
+      "share": 22.4
+     },
+     {
+      "category": "情報通信",
+      "share": 20.6
+     },
+     {
+      "category": "メーカー",
+      "share": 12.2
+     },
+     {
+      "category": "その他",
+      "share": 12.2
+     },
+     {
+      "category": "商社・小売",
+      "share": 9.7
+     },
+     {
+      "category": "金融・保険",
+      "share": 9.0
+     },
+     {
+      "category": "運輸・旅行",
+      "share": 5.5
+     },
+     {
+      "category": "教育",
+      "share": 4.2
+     },
+     {
+      "category": "建設・不動産",
+      "share": 2.5
+     },
+     {
+      "category": "公務",
+      "share": 1.6
+     }
+    ],
+    "total": null,
+    "unit": "share",
+    "top5_only": false,
+    "year": 2025,
+    "note": "国際基督教大学 業種別就職状況（円グラフの割合を転記）。",
+    "label": "教養学部",
+    "level": "faculty",
+    "source_url": "https://www.icu.ac.jp/campuslife/career/"
    }
   },
   "sophia|文学部|新聞学科": {
@@ -24542,6 +26872,273 @@
     "source_url": "https://portraits.niad.ac.jp/faculty/graduation-employment/0220/0220-1C01-01-01.html"
    }
   },
+  "icu|教養学部|社会学メジャー": {
+   "border": {
+    "value": 62.5,
+    "level": "faculty",
+    "label": "教養学部（学部全体）",
+    "source_url": "https://search.keinet.ne.jp/2214/general/border_rate"
+   },
+   "students": {
+    "total": 2902.0,
+    "male": 951.0,
+    "female": 1951.0,
+    "level": "faculty",
+    "label": "教養学部",
+    "year": 2025,
+    "source_url": "https://search.keinet.ne.jp/2214/outline/department"
+   },
+   "progress": {
+    "graduates": 642.0,
+    "further_study": 115.0,
+    "employed": 421.0,
+    "rate": 17.9,
+    "level": "faculty",
+    "label": "教養学部（学部全体）",
+    "year": 2024,
+    "source_url": "https://search.keinet.ne.jp/2214/outline/admission_employment"
+   },
+   "selection": {
+    "ao": [
+     "理数探究利用（5）",
+     "英語外部試験利用（60）"
+    ],
+    "rec": [],
+    "source_url": "https://search.keinet.ne.jp/2214/recommend/exam_ao",
+    "rec_url": "https://search.keinet.ne.jp/2214/recommend/exam_rec",
+    "ao_url": "https://search.keinet.ne.jp/2214/recommend/exam_ao"
+   },
+   "employment": {
+    "categories": [
+     {
+      "category": "専門サービス",
+      "share": 22.4
+     },
+     {
+      "category": "情報通信",
+      "share": 20.6
+     },
+     {
+      "category": "メーカー",
+      "share": 12.2
+     },
+     {
+      "category": "その他",
+      "share": 12.2
+     },
+     {
+      "category": "商社・小売",
+      "share": 9.7
+     },
+     {
+      "category": "金融・保険",
+      "share": 9.0
+     },
+     {
+      "category": "運輸・旅行",
+      "share": 5.5
+     },
+     {
+      "category": "教育",
+      "share": 4.2
+     },
+     {
+      "category": "建設・不動産",
+      "share": 2.5
+     },
+     {
+      "category": "公務",
+      "share": 1.6
+     }
+    ],
+    "total": null,
+    "unit": "share",
+    "top5_only": false,
+    "year": 2025,
+    "note": "国際基督教大学 業種別就職状況（円グラフの割合を転記）。",
+    "label": "教養学部",
+    "level": "faculty",
+    "source_url": "https://www.icu.ac.jp/campuslife/career/"
+   }
+  },
+  "icu|教養学部|メディア・コミュニケーション・文化メジャー": {
+   "border": {
+    "value": 62.5,
+    "level": "faculty",
+    "label": "教養学部（学部全体）",
+    "source_url": "https://search.keinet.ne.jp/2214/general/border_rate"
+   },
+   "students": {
+    "total": 2902.0,
+    "male": 951.0,
+    "female": 1951.0,
+    "level": "faculty",
+    "label": "教養学部",
+    "year": 2025,
+    "source_url": "https://search.keinet.ne.jp/2214/outline/department"
+   },
+   "progress": {
+    "graduates": 642.0,
+    "further_study": 115.0,
+    "employed": 421.0,
+    "rate": 17.9,
+    "level": "faculty",
+    "label": "教養学部（学部全体）",
+    "year": 2024,
+    "source_url": "https://search.keinet.ne.jp/2214/outline/admission_employment"
+   },
+   "selection": {
+    "ao": [
+     "理数探究利用（5）",
+     "英語外部試験利用（60）"
+    ],
+    "rec": [],
+    "source_url": "https://search.keinet.ne.jp/2214/recommend/exam_ao",
+    "rec_url": "https://search.keinet.ne.jp/2214/recommend/exam_rec",
+    "ao_url": "https://search.keinet.ne.jp/2214/recommend/exam_ao"
+   },
+   "employment": {
+    "categories": [
+     {
+      "category": "専門サービス",
+      "share": 22.4
+     },
+     {
+      "category": "情報通信",
+      "share": 20.6
+     },
+     {
+      "category": "メーカー",
+      "share": 12.2
+     },
+     {
+      "category": "その他",
+      "share": 12.2
+     },
+     {
+      "category": "商社・小売",
+      "share": 9.7
+     },
+     {
+      "category": "金融・保険",
+      "share": 9.0
+     },
+     {
+      "category": "運輸・旅行",
+      "share": 5.5
+     },
+     {
+      "category": "教育",
+      "share": 4.2
+     },
+     {
+      "category": "建設・不動産",
+      "share": 2.5
+     },
+     {
+      "category": "公務",
+      "share": 1.6
+     }
+    ],
+    "total": null,
+    "unit": "share",
+    "top5_only": false,
+    "year": 2025,
+    "note": "国際基督教大学 業種別就職状況（円グラフの割合を転記）。",
+    "label": "教養学部",
+    "level": "faculty",
+    "source_url": "https://www.icu.ac.jp/campuslife/career/"
+   }
+  },
+  "icu|教養学部|ジェンダー・セクシュアリティ研究メジャー": {
+   "border": {
+    "value": 62.5,
+    "level": "faculty",
+    "label": "教養学部（学部全体）",
+    "source_url": "https://search.keinet.ne.jp/2214/general/border_rate"
+   },
+   "students": {
+    "total": 2902.0,
+    "male": 951.0,
+    "female": 1951.0,
+    "level": "faculty",
+    "label": "教養学部",
+    "year": 2025,
+    "source_url": "https://search.keinet.ne.jp/2214/outline/department"
+   },
+   "progress": {
+    "graduates": 642.0,
+    "further_study": 115.0,
+    "employed": 421.0,
+    "rate": 17.9,
+    "level": "faculty",
+    "label": "教養学部（学部全体）",
+    "year": 2024,
+    "source_url": "https://search.keinet.ne.jp/2214/outline/admission_employment"
+   },
+   "selection": {
+    "ao": [
+     "理数探究利用（5）",
+     "英語外部試験利用（60）"
+    ],
+    "rec": [],
+    "source_url": "https://search.keinet.ne.jp/2214/recommend/exam_ao",
+    "rec_url": "https://search.keinet.ne.jp/2214/recommend/exam_rec",
+    "ao_url": "https://search.keinet.ne.jp/2214/recommend/exam_ao"
+   },
+   "employment": {
+    "categories": [
+     {
+      "category": "専門サービス",
+      "share": 22.4
+     },
+     {
+      "category": "情報通信",
+      "share": 20.6
+     },
+     {
+      "category": "メーカー",
+      "share": 12.2
+     },
+     {
+      "category": "その他",
+      "share": 12.2
+     },
+     {
+      "category": "商社・小売",
+      "share": 9.7
+     },
+     {
+      "category": "金融・保険",
+      "share": 9.0
+     },
+     {
+      "category": "運輸・旅行",
+      "share": 5.5
+     },
+     {
+      "category": "教育",
+      "share": 4.2
+     },
+     {
+      "category": "建設・不動産",
+      "share": 2.5
+     },
+     {
+      "category": "公務",
+      "share": 1.6
+     }
+    ],
+    "total": null,
+    "unit": "share",
+    "top5_only": false,
+    "year": 2025,
+    "note": "国際基督教大学 業種別就職状況（円グラフの割合を転記）。",
+    "label": "教養学部",
+    "level": "faculty",
+    "source_url": "https://www.icu.ac.jp/campuslife/career/"
+   }
+  },
   "waseda|スポーツ科学部|スポーツ科学部（学科区分なし）": {
    "border": {
     "value": 57.5,
@@ -24647,7 +27244,9 @@
     "source_url": "https://search.keinet.ne.jp/2242/general/border_rate"
    },
    "selection": {
-    "ao": [],
+    "ao": [
+     "スポーツ推薦（25）"
+    ],
     "rec": [],
     "source_url": "https://search.keinet.ne.jp/2242/recommend/exam_ao",
     "rec_url": "https://search.keinet.ne.jp/2242/recommend/exam_rec",
@@ -24718,7 +27317,9 @@
     "source_url": "https://search.keinet.ne.jp/2293/outline/admission_employment"
    },
    "selection": {
-    "ao": [],
+    "ao": [
+     "早稲田建築AO(創成入試)（25）"
+    ],
     "rec": [],
     "source_url": "https://search.keinet.ne.jp/2293/recommend/exam_ao",
     "rec_url": "https://search.keinet.ne.jp/2293/recommend/exam_rec",
@@ -25468,19 +28069,8 @@
    },
    "selection": {
     "ao": [
-     "HOME",
-     "一緒に見られた大学",
-     "入試お問い合わせ先",
-     "受験対策・勉強法",
-     "大学を探す",
-     "大学入試情報",
-     "学問情報",
-     "所在地",
-     "担当部署",
-     "河合塾グループサイトのご案内",
      "総合型(一般枠)（6）",
-     "総合型(女子枠)（3）",
-     "電話番号"
+     "総合型(女子枠)（3）"
     ],
     "rec": [],
     "source_url": "https://search.keinet.ne.jp/1150/recommend/exam_ao",
@@ -25678,19 +28268,8 @@
    },
    "selection": {
     "ao": [
-     "HOME",
      "スポーツに優れた者（8）",
-     "一緒に見られた大学",
-     "入試お問い合わせ先",
-     "受験対策・勉強法",
-     "大学を探す",
-     "大学入試情報",
-     "学問情報",
-     "所在地",
-     "担当部署",
-     "河合塾グループサイトのご案内",
-     "自己推薦（12）",
-     "電話番号"
+     "自己推薦（12）"
     ],
     "rec": [],
     "source_url": "https://search.keinet.ne.jp/2200/recommend/exam_ao",

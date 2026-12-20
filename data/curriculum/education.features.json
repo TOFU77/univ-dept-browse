@@ -94,7 +94,13 @@
    ],
    "weak_features": [],
    "standard_type": false,
-   "shared_with_some": []
+   "shared_with_some": [
+    {
+     "concept": "edu-foundations",
+     "label": "教育学の基礎領域（教育学・教育心理・教育社会・教育史・教育哲学）を全員が学ぶ",
+     "departments_with_it": 3
+    }
+   ]
   },
   {
    "university": "aoyama",
@@ -135,7 +141,13 @@
    ],
    "weak_features": [],
    "standard_type": false,
-   "shared_with_some": []
+   "shared_with_some": [
+    {
+     "concept": "edu-foundations",
+     "label": "教育学の基礎領域（教育学・教育心理・教育社会・教育史・教育哲学）を全員が学ぶ",
+     "departments_with_it": 3
+    }
+   ]
   },
   {
    "university": "rikkyo",
@@ -162,7 +174,13 @@
    ],
    "weak_features": [],
    "standard_type": false,
-   "shared_with_some": []
+   "shared_with_some": [
+    {
+     "concept": "edu-foundations",
+     "label": "教育学の基礎領域（教育学・教育心理・教育社会・教育史・教育哲学）を全員が学ぶ",
+     "departments_with_it": 3
+    }
+   ]
   },
   {
    "university": "hosei",
@@ -353,26 +371,67 @@
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": []
+  },
+  {
+   "university": "icu",
+   "faculty": "教養学部",
+   "department": "言語教育メジャー",
+   "year": 2026,
+   "required": [
+    "全学の必修: キリスト教概論を含む一般教育18単位、英語教育プログラム（ELA）、保健体育2単位、卒業研究（シングルメジャーは必修）"
+   ],
+   "tags": [
+    "seminar-thesis"
+   ],
+   "weak_tags": [
+    "edu-foundations",
+    "intl-education"
+   ],
+   "reference": [],
+   "note": "ICUの学科はアーツ・サイエンス学科の1つで、これは学科ではなくメジャー（専修分野）。2年次末までに選ぶ。必修は全学共通のものをタグにし、メジャーの分野（メジャー紹介ページ）を弱いタグにした。",
+   "source_url": "https://www.icu.ac.jp/academics/undergraduate/major/major19/index.html",
+   "features": [],
+   "weak_features": [],
+   "standard_type": true,
+   "shared_with_some": []
+  },
+  {
+   "university": "icu",
+   "faculty": "教養学部",
+   "department": "教育学メジャー",
+   "year": 2026,
+   "required": [
+    "全学の必修: キリスト教概論を含む一般教育18単位、英語教育プログラム（ELA）、保健体育2単位、卒業研究（シングルメジャーは必修）"
+   ],
+   "tags": [
+    "seminar-thesis"
+   ],
+   "weak_tags": [
+    "edu-foundations",
+    "intl-education"
+   ],
+   "reference": [],
+   "note": "ICUの学科はアーツ・サイエンス学科の1つで、これは学科ではなくメジャー（専修分野）。2年次末までに選ぶ。必修は全学共通のものをタグにし、メジャーの分野（メジャー紹介ページ）を弱いタグにした。",
+   "source_url": "https://www.icu.ac.jp/academics/undergraduate/major/major21/index.html",
+   "features": [],
+   "weak_features": [],
+   "standard_type": true,
+   "shared_with_some": []
   }
  ],
  "_analysis": {
-  "departments_with_data": 5,
+  "departments_with_data": 7,
   "base_threshold": 0.6,
   "rare_threshold": 2,
   "base": [
    {
     "concept": "seminar-thesis",
     "label": "ゼミ・卒業論文（研究）が必修",
-    "departments_with_it": 4
-   },
-   {
-    "concept": "edu-foundations",
-    "label": "教育学の基礎領域（教育学・教育心理・教育社会・教育史・教育哲学）を全員が学ぶ",
-    "departments_with_it": 3
+    "departments_with_it": 6
    }
   ],
   "concept_counts": {
-   "seminar-thesis": 4,
+   "seminar-thesis": 6,
    "edu-foundations": 3,
    "courses-tracks": 2,
    "elementary-teacher": 2,

@@ -268,6 +268,64 @@
    "reference": [],
    "note": "必修の科目名の一覧（法学部規則の別表）は取得できなかった。",
    "source_url": "https://www.u-tokyo.ac.jp/gen01/reiki_int/reiki_pdf/s26112701.pdf"
+  },
+  {
+   "university": "icu",
+   "faculty": "教養学部",
+   "department": "政治学メジャー",
+   "year": 2026,
+   "required": [
+    "全学の必修: キリスト教概論を含む一般教育18単位、英語教育プログラム（ELA）、保健体育2単位、卒業研究（シングルメジャーは必修）"
+   ],
+   "tags": [
+    "english-intensive"
+   ],
+   "weak_tags": [
+    "political-theory",
+    "comparative-politics",
+    "ir"
+   ],
+   "reference": [],
+   "note": "ICUの学科はアーツ・サイエンス学科の1つで、これは学科ではなくメジャー（専修分野）。2年次末までに選ぶ。必修は全学共通のものをタグにし、メジャーの分野（メジャー紹介ページ）を弱いタグにした。",
+   "source_url": "https://www.icu.ac.jp/academics/undergraduate/major/major10/index.html"
+  },
+  {
+   "university": "icu",
+   "faculty": "教養学部",
+   "department": "国際関係学メジャー",
+   "year": 2026,
+   "required": [
+    "全学の必修: キリスト教概論を含む一般教育18単位、英語教育プログラム（ELA）、保健体育2単位、卒業研究（シングルメジャーは必修）"
+   ],
+   "tags": [
+    "english-intensive"
+   ],
+   "weak_tags": [
+    "ir",
+    "comparative-politics"
+   ],
+   "reference": [],
+   "note": "ICUの学科はアーツ・サイエンス学科の1つで、これは学科ではなくメジャー（専修分野）。2年次末までに選ぶ。必修は全学共通のものをタグにし、メジャーの分野（メジャー紹介ページ）を弱いタグにした。",
+   "source_url": "https://www.icu.ac.jp/academics/undergraduate/major/major11/index.html"
+  },
+  {
+   "university": "icu",
+   "faculty": "教養学部",
+   "department": "平和研究メジャー",
+   "year": 2026,
+   "required": [
+    "全学の必修: キリスト教概論を含む一般教育18単位、英語教育プログラム（ELA）、保健体育2単位、卒業研究（シングルメジャーは必修）"
+   ],
+   "tags": [
+    "english-intensive"
+   ],
+   "weak_tags": [
+    "ir",
+    "public-philosophy"
+   ],
+   "reference": [],
+   "note": "ICUの学科はアーツ・サイエンス学科の1つで、これは学科ではなくメジャー（専修分野）。2年次末までに選ぶ。必修は全学共通のものをタグにし、メジャーの分野（メジャー紹介ページ）を弱いタグにした。",
+   "source_url": "https://www.icu.ac.jp/academics/undergraduate/major/major30/index.html"
   }
  ]
 }

@@ -74,7 +74,13 @@
    ],
    "weak_features": [],
    "standard_type": false,
-   "shared_with_some": []
+   "shared_with_some": [
+    {
+     "concept": "christianity-intro",
+     "label": "キリスト教学の入門",
+     "departments_with_it": 3
+    }
+   ]
   },
   {
    "university": "sophia",
@@ -126,7 +132,13 @@
    ],
    "weak_features": [],
    "standard_type": false,
-   "shared_with_some": []
+   "shared_with_some": [
+    {
+     "concept": "history-of-philosophy",
+     "label": "哲学史",
+     "departments_with_it": 3
+    }
+   ]
   },
   {
    "university": "rikkyo",
@@ -143,16 +155,21 @@
    "reference": [],
    "note": null,
    "source_url": "https://www.rikkyo.ac.jp/about/disclosure/educational_policy/qo9edr000000e4pn-att/arts_department_01.pdf",
-   "features": [
+   "features": [],
+   "weak_features": [],
+   "standard_type": true,
+   "shared_with_some": [
     {
      "concept": "christianity-intro",
      "label": "キリスト教学の入門",
-     "departments_with_it": 2
+     "departments_with_it": 3
+    },
+    {
+     "concept": "intro-seminar",
+     "label": "1年次の少人数演習（導入演習・基礎演習）",
+     "departments_with_it": 3
     }
-   ],
-   "weak_features": [],
-   "standard_type": false,
-   "shared_with_some": []
+   ]
   },
   {
    "university": "hosei",
@@ -193,7 +210,18 @@
    ],
    "weak_features": [],
    "standard_type": false,
-   "shared_with_some": []
+   "shared_with_some": [
+    {
+     "concept": "history-of-philosophy",
+     "label": "哲学史",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "intro-seminar",
+     "label": "1年次の少人数演習（導入演習・基礎演習）",
+     "departments_with_it": 3
+    }
+   ]
   },
   {
    "university": "gakushuin",
@@ -223,35 +251,73 @@
    ],
    "weak_features": [],
    "standard_type": false,
-   "shared_with_some": []
+   "shared_with_some": [
+    {
+     "concept": "history-of-philosophy",
+     "label": "哲学史",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "intro-seminar",
+     "label": "1年次の少人数演習（導入演習・基礎演習）",
+     "departments_with_it": 3
+    }
+   ]
+  },
+  {
+   "university": "icu",
+   "faculty": "教養学部",
+   "department": "哲学・宗教学メジャー",
+   "year": 2026,
+   "required": [
+    "全学の必修: キリスト教概論を含む一般教育18単位、英語教育プログラム（ELA）、保健体育2単位、卒業研究（シングルメジャーは必修）"
+   ],
+   "tags": [
+    "seminar-thesis",
+    "christianity-intro"
+   ],
+   "weak_tags": [
+    "philosophy-intro",
+    "ethics",
+    "history-of-thought"
+   ],
+   "reference": [],
+   "note": "ICUの学科はアーツ・サイエンス学科の1つで、これは学科ではなくメジャー（専修分野）。2年次末までに選ぶ。必修は全学共通のものをタグにし、メジャーの分野（メジャー紹介ページ）を弱いタグにした。",
+   "source_url": "https://www.icu.ac.jp/academics/undergraduate/major/major04/index.html",
+   "features": [],
+   "weak_features": [
+    {
+     "concept": "history-of-thought",
+     "label": "思想史",
+     "departments_with_it": 2
+    }
+   ],
+   "standard_type": true,
+   "shared_with_some": [
+    {
+     "concept": "christianity-intro",
+     "label": "キリスト教学の入門",
+     "departments_with_it": 3
+    }
+   ]
   }
  ],
  "_analysis": {
-  "departments_with_data": 5,
+  "departments_with_data": 6,
   "base_threshold": 0.6,
   "rare_threshold": 2,
   "base": [
    {
     "concept": "seminar-thesis",
     "label": "ゼミ・卒業論文（研究）が必修",
-    "departments_with_it": 4
-   },
-   {
-    "concept": "history-of-philosophy",
-    "label": "哲学史",
-    "departments_with_it": 3
-   },
-   {
-    "concept": "intro-seminar",
-    "label": "1年次の少人数演習（導入演習・基礎演習）",
-    "departments_with_it": 3
+    "departments_with_it": 5
    }
   ],
   "concept_counts": {
-   "seminar-thesis": 4,
+   "seminar-thesis": 5,
+   "christianity-intro": 3,
    "history-of-philosophy": 3,
    "intro-seminar": 3,
-   "christianity-intro": 2,
    "ethics": 2,
    "philosophy-intro": 2,
    "academic-skills": 1,

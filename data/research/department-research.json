@@ -4593,7 +4593,544 @@
   {
    "university": "icu",
    "faculty": "教養学部",
-   "department": "アーツ・サイエンス学科（31メジャー制）",
+   "department": "美術・文化財研究メジャー",
+   "group_id": "arts",
+   "university_focus": [],
+   "national_top10": [],
+   "related_fields": [
+    {
+     "mid": "01",
+     "name": "思想、芸術およびその関連分野",
+     "count": 4,
+     "share": 5.6,
+     "lq": 2.68
+    }
+   ]
+  },
+  {
+   "university": "icu",
+   "faculty": "教養学部",
+   "department": "音楽メジャー",
+   "group_id": "arts",
+   "university_focus": [],
+   "national_top10": [],
+   "related_fields": [
+    {
+     "mid": "01",
+     "name": "思想、芸術およびその関連分野",
+     "count": 4,
+     "share": 5.6,
+     "lq": 2.68
+    }
+   ]
+  },
+  {
+   "university": "icu",
+   "faculty": "教養学部",
+   "department": "文学メジャー",
+   "group_id": "humanities-general",
+   "university_focus": [
+    {
+     "mid": "02",
+     "name": "文学、言語学およびその関連分野",
+     "share": 23.9,
+     "lq": 5.53,
+     "count": 17
+    }
+   ],
+   "national_top10": [],
+   "related_fields": [
+    {
+     "mid": "02",
+     "name": "文学、言語学およびその関連分野",
+     "count": 17,
+     "share": 23.9,
+     "lq": 5.53
+    }
+   ]
+  },
+  {
+   "university": "icu",
+   "faculty": "教養学部",
+   "department": "哲学・宗教学メジャー",
+   "group_id": "philosophy-religion",
+   "university_focus": [],
+   "national_top10": [],
+   "related_fields": [
+    {
+     "mid": "01",
+     "name": "思想、芸術およびその関連分野",
+     "count": 4,
+     "share": 5.6,
+     "lq": 2.68
+    }
+   ]
+  },
+  {
+   "university": "icu",
+   "faculty": "教養学部",
+   "department": "経済学メジャー",
+   "group_id": "economics",
+   "university_focus": [],
+   "national_top10": [],
+   "related_fields": [
+    {
+     "mid": "07",
+     "name": "経済学、経営学およびその関連分野",
+     "count": 5,
+     "share": 7.0,
+     "lq": 1.14
+    }
+   ]
+  },
+  {
+   "university": "icu",
+   "faculty": "教養学部",
+   "department": "経営学メジャー",
+   "group_id": "business",
+   "university_focus": [],
+   "national_top10": [],
+   "related_fields": [
+    {
+     "mid": "07",
+     "name": "経済学、経営学およびその関連分野",
+     "count": 5,
+     "share": 7.0,
+     "lq": 1.14
+    }
+   ]
+  },
+  {
+   "university": "icu",
+   "faculty": "教養学部",
+   "department": "歴史学メジャー",
+   "group_id": "history-geography",
+   "university_focus": [],
+   "national_top10": [],
+   "related_fields": [
+    {
+     "mid": "03",
+     "name": "歴史学、考古学、博物館学およびその関連分野",
+     "count": 3,
+     "share": 4.2,
+     "lq": 2.33
+    }
+   ]
+  },
+  {
+   "university": "icu",
+   "faculty": "教養学部",
+   "department": "法学メジャー",
+   "group_id": "law",
+   "university_focus": [],
+   "national_top10": [],
+   "related_fields": []
+  },
+  {
+   "university": "icu",
+   "faculty": "教養学部",
+   "department": "公共政策メジャー",
+   "group_id": "policy-interdisciplinary-social",
+   "university_focus": [],
+   "national_top10": [],
+   "related_fields": []
+  },
+  {
+   "university": "icu",
+   "faculty": "教養学部",
+   "department": "政治学メジャー",
+   "group_id": "politics-ir",
+   "university_focus": [
+    {
+     "mid": "06",
+     "name": "政治学およびその関連分野",
+     "share": 12.7,
+     "lq": 8.45,
+     "count": 9
+    }
+   ],
+   "national_top10": [],
+   "related_fields": [
+    {
+     "mid": "06",
+     "name": "政治学およびその関連分野",
+     "count": 9,
+     "share": 12.7,
+     "lq": 8.45
+    }
+   ]
+  },
+  {
+   "university": "icu",
+   "faculty": "教養学部",
+   "department": "国際関係学メジャー",
+   "group_id": "politics-ir",
+   "university_focus": [
+    {
+     "mid": "06",
+     "name": "政治学およびその関連分野",
+     "share": 12.7,
+     "lq": 8.45,
+     "count": 9
+    }
+   ],
+   "national_top10": [],
+   "related_fields": [
+    {
+     "mid": "06",
+     "name": "政治学およびその関連分野",
+     "count": 9,
+     "share": 12.7,
+     "lq": 8.45
+    }
+   ]
+  },
+  {
+   "university": "icu",
+   "faculty": "教養学部",
+   "department": "社会学メジャー",
+   "group_id": "sociology-media",
+   "university_focus": [],
+   "national_top10": [],
+   "related_fields": [
+    {
+     "mid": "08",
+     "name": "社会学およびその関連分野",
+     "count": 3,
+     "share": 4.2,
+     "lq": 2.36
+    }
+   ]
+  },
+  {
+   "university": "icu",
+   "faculty": "教養学部",
+   "department": "文化人類学メジャー",
+   "group_id": "cultural-studies",
+   "university_focus": [
+    {
+     "mid": "80",
+     "name": "複合領域（地域研究・観光学・ジェンダー等の小区分80xxx）",
+     "share": 8.5,
+     "lq": 6.74,
+     "count": 6
+    }
+   ],
+   "national_top10": [],
+   "related_fields": [
+    {
+     "mid": "80",
+     "name": "複合領域（地域研究・観光学・ジェンダー等の小区分80xxx）",
+     "count": 6,
+     "share": 8.5,
+     "lq": 6.74
+    }
+   ]
+  },
+  {
+   "university": "icu",
+   "faculty": "教養学部",
+   "department": "生物学メジャー",
+   "group_id": "biology-life",
+   "university_focus": [],
+   "national_top10": [],
+   "related_fields": [
+    {
+     "mid": "43",
+     "name": "分子レベルから細胞レベルの生物学およびその関連分野",
+     "count": 1,
+     "share": 1.4,
+     "lq": 0.65
+    },
+    {
+     "mid": "44",
+     "name": "細胞レベルから個体レベルの生物学およびその関連分野",
+     "count": 1,
+     "share": 1.4,
+     "lq": 0.93
+    }
+   ]
+  },
+  {
+   "university": "icu",
+   "faculty": "教養学部",
+   "department": "物理学メジャー",
+   "group_id": "physics-astronomy-earth",
+   "university_focus": [],
+   "national_top10": [],
+   "related_fields": [
+    {
+     "mid": "13",
+     "name": "物性物理学およびその関連分野",
+     "count": 1,
+     "share": 1.4,
+     "lq": 0.58
+    }
+   ]
+  },
+  {
+   "university": "icu",
+   "faculty": "教養学部",
+   "department": "化学メジャー",
+   "group_id": "chemistry",
+   "university_focus": [],
+   "national_top10": [],
+   "related_fields": []
+  },
+  {
+   "university": "icu",
+   "faculty": "教養学部",
+   "department": "数学メジャー",
+   "group_id": "mathematics",
+   "university_focus": [],
+   "national_top10": [],
+   "related_fields": []
+  },
+  {
+   "university": "icu",
+   "faculty": "教養学部",
+   "department": "情報科学メジャー",
+   "group_id": "information-computer",
+   "university_focus": [],
+   "national_top10": [],
+   "related_fields": [
+    {
+     "mid": "60",
+     "name": "情報科学、情報工学およびその関連分野",
+     "count": 2,
+     "share": 2.8,
+     "lq": 1.22
+    },
+    {
+     "mid": "61",
+     "name": "人間情報学およびその関連分野",
+     "count": 1,
+     "share": 1.4,
+     "lq": 0.48
+    },
+    {
+     "mid": "62",
+     "name": "応用情報学およびその関連分野",
+     "count": 1,
+     "share": 1.4,
+     "lq": 1.31
+    }
+   ]
+  },
+  {
+   "university": "icu",
+   "faculty": "教養学部",
+   "department": "言語教育メジャー",
+   "group_id": "education",
+   "university_focus": [
+    {
+     "mid": "09",
+     "name": "教育学およびその関連分野",
+     "share": 11.3,
+     "lq": 5.13,
+     "count": 8
+    }
+   ],
+   "national_top10": [],
+   "related_fields": [
+    {
+     "mid": "09",
+     "name": "教育学およびその関連分野",
+     "count": 8,
+     "share": 11.3,
+     "lq": 5.13
+    }
+   ]
+  },
+  {
+   "university": "icu",
+   "faculty": "教養学部",
+   "department": "言語学メジャー",
+   "group_id": "foreign-languages",
+   "university_focus": [
+    {
+     "mid": "02",
+     "name": "文学、言語学およびその関連分野",
+     "share": 23.9,
+     "lq": 5.53,
+     "count": 17
+    }
+   ],
+   "national_top10": [],
+   "related_fields": [
+    {
+     "mid": "02",
+     "name": "文学、言語学およびその関連分野",
+     "count": 17,
+     "share": 23.9,
+     "lq": 5.53
+    }
+   ]
+  },
+  {
+   "university": "icu",
+   "faculty": "教養学部",
+   "department": "教育学メジャー",
+   "group_id": "education",
+   "university_focus": [
+    {
+     "mid": "09",
+     "name": "教育学およびその関連分野",
+     "share": 11.3,
+     "lq": 5.13,
+     "count": 8
+    }
+   ],
+   "national_top10": [],
+   "related_fields": [
+    {
+     "mid": "09",
+     "name": "教育学およびその関連分野",
+     "count": 8,
+     "share": 11.3,
+     "lq": 5.13
+    }
+   ]
+  },
+  {
+   "university": "icu",
+   "faculty": "教養学部",
+   "department": "心理学メジャー",
+   "group_id": "psychology",
+   "university_focus": [],
+   "national_top10": [],
+   "related_fields": [
+    {
+     "mid": "10",
+     "name": "心理学およびその関連分野",
+     "count": 4,
+     "share": 5.6,
+     "lq": 3.92
+    }
+   ]
+  },
+  {
+   "university": "icu",
+   "faculty": "教養学部",
+   "department": "メディア・コミュニケーション・文化メジャー",
+   "group_id": "sociology-media",
+   "university_focus": [],
+   "national_top10": [],
+   "related_fields": [
+    {
+     "mid": "08",
+     "name": "社会学およびその関連分野",
+     "count": 3,
+     "share": 4.2,
+     "lq": 2.36
+    }
+   ]
+  },
+  {
+   "university": "icu",
+   "faculty": "教養学部",
+   "department": "日本研究メジャー",
+   "group_id": "japanese",
+   "university_focus": [
+    {
+     "mid": "02",
+     "name": "文学、言語学およびその関連分野",
+     "share": 23.9,
+     "lq": 5.53,
+     "count": 17
+    }
+   ],
+   "national_top10": [],
+   "related_fields": [
+    {
+     "mid": "02",
+     "name": "文学、言語学およびその関連分野",
+     "count": 17,
+     "share": 23.9,
+     "lq": 5.53
+    }
+   ]
+  },
+  {
+   "university": "icu",
+   "faculty": "教養学部",
+   "department": "アメリカ研究メジャー",
+   "group_id": "cultural-studies",
+   "university_focus": [
+    {
+     "mid": "80",
+     "name": "複合領域（地域研究・観光学・ジェンダー等の小区分80xxx）",
+     "share": 8.5,
+     "lq": 6.74,
+     "count": 6
+    }
+   ],
+   "national_top10": [],
+   "related_fields": [
+    {
+     "mid": "80",
+     "name": "複合領域（地域研究・観光学・ジェンダー等の小区分80xxx）",
+     "count": 6,
+     "share": 8.5,
+     "lq": 6.74
+    }
+   ]
+  },
+  {
+   "university": "icu",
+   "faculty": "教養学部",
+   "department": "アジア研究メジャー",
+   "group_id": "cultural-studies",
+   "university_focus": [
+    {
+     "mid": "80",
+     "name": "複合領域（地域研究・観光学・ジェンダー等の小区分80xxx）",
+     "share": 8.5,
+     "lq": 6.74,
+     "count": 6
+    }
+   ],
+   "national_top10": [],
+   "related_fields": [
+    {
+     "mid": "80",
+     "name": "複合領域（地域研究・観光学・ジェンダー等の小区分80xxx）",
+     "count": 6,
+     "share": 8.5,
+     "lq": 6.74
+    }
+   ]
+  },
+  {
+   "university": "icu",
+   "faculty": "教養学部",
+   "department": "ジェンダー・セクシュアリティ研究メジャー",
+   "group_id": "sociology-media",
+   "university_focus": [],
+   "national_top10": [],
+   "related_fields": [
+    {
+     "mid": "08",
+     "name": "社会学およびその関連分野",
+     "count": 3,
+     "share": 4.2,
+     "lq": 2.36
+    }
+   ]
+  },
+  {
+   "university": "icu",
+   "faculty": "教養学部",
+   "department": "開発研究メジャー",
+   "group_id": "policy-interdisciplinary-social",
+   "university_focus": [],
+   "national_top10": [],
+   "related_fields": []
+  },
+  {
+   "university": "icu",
+   "faculty": "教養学部",
+   "department": "グローバル研究メジャー",
    "group_id": "liberal-arts-interdisciplinary",
    "university_focus": [
     {
@@ -4612,6 +5149,55 @@
      "count": 6,
      "share": 8.5,
      "lq": 6.74
+    }
+   ]
+  },
+  {
+   "university": "icu",
+   "faculty": "教養学部",
+   "department": "平和研究メジャー",
+   "group_id": "politics-ir",
+   "university_focus": [
+    {
+     "mid": "06",
+     "name": "政治学およびその関連分野",
+     "share": 12.7,
+     "lq": 8.45,
+     "count": 9
+    }
+   ],
+   "national_top10": [],
+   "related_fields": [
+    {
+     "mid": "06",
+     "name": "政治学およびその関連分野",
+     "count": 9,
+     "share": 12.7,
+     "lq": 8.45
+    }
+   ]
+  },
+  {
+   "university": "icu",
+   "faculty": "教養学部",
+   "department": "環境研究メジャー",
+   "group_id": "environment",
+   "university_focus": [],
+   "national_top10": [],
+   "related_fields": [
+    {
+     "mid": "63",
+     "name": "環境解析評価およびその関連分野",
+     "count": 2,
+     "share": 2.8,
+     "lq": 5.06
+    },
+    {
+     "mid": "64",
+     "name": "環境保全対策およびその関連分野",
+     "count": 1,
+     "share": 1.4,
+     "lq": 1.7
     }
    ]
   },

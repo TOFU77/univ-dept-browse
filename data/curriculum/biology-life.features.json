@@ -651,10 +651,42 @@
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": []
+  },
+  {
+   "university": "icu",
+   "faculty": "教養学部",
+   "department": "生物学メジャー",
+   "year": 2026,
+   "required": [
+    "全学の必修: キリスト教概論を含む一般教育18単位、英語教育プログラム（ELA）、保健体育2単位、卒業研究（シングルメジャーは必修）"
+   ],
+   "tags": [
+    "seminar-thesis"
+   ],
+   "weak_tags": [
+    "molecular-bio",
+    "cell-bio",
+    "physiology",
+    "ecology-evolution",
+    "bioinformatics"
+   ],
+   "reference": [],
+   "note": "ICUの学科はアーツ・サイエンス学科の1つで、これは学科ではなくメジャー（専修分野）。2年次末までに選ぶ。必修は全学共通のものをタグにし、メジャーの分野（メジャー紹介ページ）を弱いタグにした。",
+   "source_url": "https://www.icu.ac.jp/academics/undergraduate/major/major14/index.html",
+   "features": [],
+   "weak_features": [
+    {
+     "concept": "ecology-evolution",
+     "label": "生態学・進化・多様性",
+     "departments_with_it": 2
+    }
+   ],
+   "standard_type": true,
+   "shared_with_some": []
   }
  ],
  "_analysis": {
-  "departments_with_data": 11,
+  "departments_with_data": 12,
   "base_threshold": 0.6,
   "rare_threshold": 2,
   "base": [
@@ -666,12 +698,12 @@
    {
     "concept": "seminar-thesis",
     "label": "卒業研究が必修",
-    "departments_with_it": 7
+    "departments_with_it": 8
    }
   ],
   "concept_counts": {
    "bio-lab": 11,
-   "seminar-thesis": 7,
+   "seminar-thesis": 8,
    "cell-bio": 6,
    "molecular-bio": 6,
    "biochem": 5,

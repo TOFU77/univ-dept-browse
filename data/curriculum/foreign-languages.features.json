@@ -59,7 +59,7 @@
     {
      "concept": "seminar-thesis",
      "label": "ゼミ・卒業論文（研究）が必修",
-     "departments_with_it": 10
+     "departments_with_it": 11
     }
    ]
   },
@@ -98,12 +98,12 @@
     {
      "concept": "english-academic",
      "label": "英語のアカデミック・スキル（読む・書く・発表）",
-     "departments_with_it": 5
+     "departments_with_it": 6
     },
     {
      "concept": "seminar-thesis",
      "label": "ゼミ・卒業論文（研究）が必修",
-     "departments_with_it": 10
+     "departments_with_it": 11
     }
    ]
   },
@@ -148,7 +148,7 @@
     {
      "concept": "seminar-thesis",
      "label": "ゼミ・卒業論文（研究）が必修",
-     "departments_with_it": 10
+     "departments_with_it": 11
     }
    ]
   },
@@ -187,7 +187,7 @@
     {
      "concept": "seminar-thesis",
      "label": "ゼミ・卒業論文（研究）が必修",
-     "departments_with_it": 10
+     "departments_with_it": 11
     }
    ]
   },
@@ -214,7 +214,7 @@
     {
      "concept": "english-academic",
      "label": "英語のアカデミック・スキル（読む・書く・発表）",
-     "departments_with_it": 5
+     "departments_with_it": 6
     },
     {
      "concept": "area-studies-intro",
@@ -412,7 +412,7 @@
     {
      "concept": "english-academic",
      "label": "英語のアカデミック・スキル（読む・書く・発表）",
-     "departments_with_it": 5
+     "departments_with_it": 6
     },
     {
      "concept": "intro-seminar",
@@ -574,7 +574,7 @@
     {
      "concept": "seminar-thesis",
      "label": "ゼミ・卒業論文（研究）が必修",
-     "departments_with_it": 10
+     "departments_with_it": 11
     }
    ]
   },
@@ -620,12 +620,12 @@
     {
      "concept": "english-academic",
      "label": "英語のアカデミック・スキル（読む・書く・発表）",
-     "departments_with_it": 5
+     "departments_with_it": 6
     },
     {
      "concept": "seminar-thesis",
      "label": "ゼミ・卒業論文（研究）が必修",
-     "departments_with_it": 10
+     "departments_with_it": 11
     }
    ]
   },
@@ -683,7 +683,7 @@
     {
      "concept": "seminar-thesis",
      "label": "ゼミ・卒業論文（研究）が必修",
-     "departments_with_it": 10
+     "departments_with_it": 11
     }
    ]
   },
@@ -730,7 +730,7 @@
     {
      "concept": "seminar-thesis",
      "label": "ゼミ・卒業論文（研究）が必修",
-     "departments_with_it": 10
+     "departments_with_it": 11
     }
    ]
   },
@@ -779,7 +779,7 @@
     {
      "concept": "seminar-thesis",
      "label": "ゼミ・卒業論文（研究）が必修",
-     "departments_with_it": 10
+     "departments_with_it": 11
     }
    ]
   },
@@ -829,7 +829,7 @@
     {
      "concept": "english-academic",
      "label": "英語のアカデミック・スキル（読む・書く・発表）",
-     "departments_with_it": 5
+     "departments_with_it": 6
     },
     {
      "concept": "intro-seminar",
@@ -839,7 +839,7 @@
     {
      "concept": "seminar-thesis",
      "label": "ゼミ・卒業論文（研究）が必修",
-     "departments_with_it": 10
+     "departments_with_it": 11
     }
    ]
   },
@@ -873,10 +873,44 @@
    ],
    "standard_type": true,
    "shared_with_some": []
+  },
+  {
+   "university": "icu",
+   "faculty": "教養学部",
+   "department": "言語学メジャー",
+   "year": 2026,
+   "required": [
+    "全学の必修: キリスト教概論を含む一般教育18単位、英語教育プログラム（ELA）、保健体育2単位、卒業研究（シングルメジャーは必修）"
+   ],
+   "tags": [
+    "seminar-thesis",
+    "english-academic"
+   ],
+   "weak_tags": [
+    "linguistics-intro"
+   ],
+   "reference": [],
+   "note": "ICUの学科はアーツ・サイエンス学科の1つで、これは学科ではなくメジャー（専修分野）。2年次末までに選ぶ。必修は全学共通のものをタグにし、メジャーの分野（メジャー紹介ページ）を弱いタグにした。",
+   "source_url": "https://www.icu.ac.jp/academics/undergraduate/major/major20/index.html",
+   "features": [],
+   "weak_features": [],
+   "standard_type": true,
+   "shared_with_some": [
+    {
+     "concept": "english-academic",
+     "label": "英語のアカデミック・スキル（読む・書く・発表）",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "seminar-thesis",
+     "label": "ゼミ・卒業論文（研究）が必修",
+     "departments_with_it": 11
+    }
+   ]
   }
  ],
  "_analysis": {
-  "departments_with_data": 20,
+  "departments_with_data": 21,
   "base_threshold": 0.6,
   "rare_threshold": 4,
   "base": [
@@ -888,10 +922,10 @@
   ],
   "concept_counts": {
    "lang-intensive": 14,
-   "seminar-thesis": 10,
+   "seminar-thesis": 11,
    "area-studies-intro": 7,
    "intro-seminar": 7,
-   "english-academic": 5,
+   "english-academic": 6,
    "course-choice": 4,
    "lit-culture-intro": 3,
    "lit-history": 3,

@@ -142,16 +142,16 @@
      "concept": "ict-literacy",
      "label": "ICTリテラシー",
      "departments_with_it": 1
-    },
-    {
-     "concept": "english-intensive",
-     "label": "英語の集中科目が必修",
-     "departments_with_it": 2
     }
    ],
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": [
+    {
+     "concept": "english-intensive",
+     "label": "英語の集中科目が必修",
+     "departments_with_it": 3
+    },
     {
      "concept": "intro-seminar",
      "label": "1年次の少人数演習（導入演習・基礎演習）",
@@ -336,11 +336,6 @@
      "concept": "japanese-culture",
      "label": "日本文化の基礎科目",
      "departments_with_it": 1
-    },
-    {
-     "concept": "english-intensive",
-     "label": "英語の集中科目が必修",
-     "departments_with_it": 2
     }
    ],
    "weak_features": [],
@@ -349,6 +344,11 @@
     {
      "concept": "course-choice",
      "label": "コース・専攻を選ぶ",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "english-intensive",
+     "label": "英語の集中科目が必修",
      "departments_with_it": 3
     },
     {
@@ -394,26 +394,67 @@
    ],
    "standard_type": true,
    "shared_with_some": []
+  },
+  {
+   "university": "icu",
+   "faculty": "教養学部",
+   "department": "日本研究メジャー",
+   "year": 2026,
+   "required": [
+    "全学の必修: キリスト教概論を含む一般教育18単位、英語教育プログラム（ELA）、保健体育2単位、卒業研究（シングルメジャーは必修）"
+   ],
+   "tags": [
+    "seminar-thesis",
+    "english-intensive"
+   ],
+   "weak_tags": [
+    "japanese-culture",
+    "comparative-culture"
+   ],
+   "reference": [],
+   "note": "ICUの学科はアーツ・サイエンス学科の1つで、これは学科ではなくメジャー（専修分野）。2年次末までに選ぶ。必修は全学共通のものをタグにし、メジャーの分野（メジャー紹介ページ）を弱いタグにした。",
+   "source_url": "https://www.icu.ac.jp/academics/undergraduate/major/major24/index.html",
+   "features": [],
+   "weak_features": [
+    {
+     "concept": "comparative-culture",
+     "label": "比較文化",
+     "departments_with_it": 2
+    },
+    {
+     "concept": "japanese-culture",
+     "label": "日本文化の基礎科目",
+     "departments_with_it": 2
+    }
+   ],
+   "standard_type": true,
+   "shared_with_some": [
+    {
+     "concept": "english-intensive",
+     "label": "英語の集中科目が必修",
+     "departments_with_it": 3
+    }
+   ]
   }
  ],
  "_analysis": {
-  "departments_with_data": 7,
+  "departments_with_data": 8,
   "base_threshold": 0.6,
   "rare_threshold": 2,
   "base": [
    {
     "concept": "seminar-thesis",
     "label": "ゼミ・卒業論文（研究）が必修",
-    "departments_with_it": 6
+    "departments_with_it": 7
    }
   ],
   "concept_counts": {
-   "seminar-thesis": 6,
+   "seminar-thesis": 7,
    "literary-history": 4,
    "course-choice": 3,
+   "english-intensive": 3,
    "intro-seminar": 3,
    "japanese-linguistics": 3,
-   "english-intensive": 2,
    "research-methods": 2,
    "academic-writing": 1,
    "classical-chinese": 1,

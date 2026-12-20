@@ -150,7 +150,7 @@
     {
      "concept": "seminar-thesis",
      "label": "ゼミ・卒業論文（研究）が必修",
-     "departments_with_it": 5
+     "departments_with_it": 6
     },
     {
      "concept": "criminal-law",
@@ -192,14 +192,14 @@
    "source_url": "https://piloti.sophia.ac.jp/assets/uploads/2026/03/79020339924f083988544186f7d18ab4.pdf",
    "features": [
     {
-     "concept": "english-intensive",
-     "label": "英語の集中科目が必修",
-     "departments_with_it": 2
-    },
-    {
      "concept": "intl-law",
      "label": "国際法",
      "departments_with_it": 2
+    },
+    {
+     "concept": "english-intensive",
+     "label": "英語の集中科目が必修",
+     "departments_with_it": 3
     }
    ],
    "weak_features": [],
@@ -208,7 +208,7 @@
     {
      "concept": "seminar-thesis",
      "label": "ゼミ・卒業論文（研究）が必修",
-     "departments_with_it": 5
+     "departments_with_it": 6
     },
     {
      "concept": "legal-intro",
@@ -261,7 +261,7 @@
     {
      "concept": "seminar-thesis",
      "label": "ゼミ・卒業論文（研究）が必修",
-     "departments_with_it": 5
+     "departments_with_it": 6
     },
     {
      "concept": "legal-intro",
@@ -302,20 +302,20 @@
      "concept": "legal-writing",
      "label": "法律文章・日本語表現の訓練",
      "departments_with_it": 1
+    },
+    {
+     "concept": "course-choice",
+     "label": "コースを選ぶ",
+     "departments_with_it": 4
     }
    ],
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": [
     {
-     "concept": "course-choice",
-     "label": "コースを選ぶ",
-     "departments_with_it": 4
-    },
-    {
      "concept": "seminar-thesis",
      "label": "ゼミ・卒業論文（研究）が必修",
-     "departments_with_it": 5
+     "departments_with_it": 6
     },
     {
      "concept": "criminal-law",
@@ -461,7 +461,18 @@
     "basic-legal-studies"
    ],
    "features": [],
-   "weak_features": [],
+   "weak_features": [
+    {
+     "concept": "commercial-law",
+     "label": "商法・会社法",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "procedure",
+     "label": "訴訟法・裁判の入門",
+     "departments_with_it": 4
+    }
+   ],
    "standard_type": true,
    "shared_with_some": [
     {
@@ -502,6 +513,11 @@
      "concept": "intl-business-law",
      "label": "国際ビジネス法・国際私法",
      "departments_with_it": 1
+    },
+    {
+     "concept": "commercial-law",
+     "label": "商法・会社法",
+     "departments_with_it": 4
     }
    ],
    "standard_type": true,
@@ -533,15 +549,16 @@
    "reference": [],
    "note": "「2023年度以降」入学者向けの授業科目一覧表（企業コース版）。基本科目Aは3コース共通。",
    "source_url": "https://www.chuo-u.ac.jp/uploads/2024/09/academics_faculties_law_guide_curriculum_law_04.pdf",
-   "features": [],
-   "weak_features": [],
-   "standard_type": true,
-   "shared_with_some": [
+   "features": [
     {
      "concept": "course-choice",
      "label": "コースを選ぶ",
      "departments_with_it": 4
-    },
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
     {
      "concept": "criminal-law",
      "label": "刑法",
@@ -583,14 +600,14 @@
      "departments_with_it": 2
     },
     {
-     "concept": "english-intensive",
-     "label": "英語の集中科目が必修",
-     "departments_with_it": 2
-    },
-    {
      "concept": "intl-law",
      "label": "国際法",
      "departments_with_it": 2
+    },
+    {
+     "concept": "english-intensive",
+     "label": "英語の集中科目が必修",
+     "departments_with_it": 3
     }
    ],
    "weak_features": [],
@@ -623,16 +640,22 @@
     "criminal-law",
     "procedure"
    ],
-   "features": [],
-   "weak_features": [],
-   "standard_type": true,
-   "shared_with_some": [
+   "features": [
     {
      "concept": "course-choice",
      "label": "コースを選ぶ",
      "departments_with_it": 4
     }
-   ]
+   ],
+   "weak_features": [
+    {
+     "concept": "procedure",
+     "label": "訴訟法・裁判の入門",
+     "departments_with_it": 4
+    }
+   ],
+   "standard_type": false,
+   "shared_with_some": []
   },
   {
    "university": "gakushuin",
@@ -776,20 +799,20 @@
      "concept": "political-science",
      "label": "政治学",
      "departments_with_it": 3
+    },
+    {
+     "concept": "course-choice",
+     "label": "コースを選ぶ",
+     "departments_with_it": 4
     }
    ],
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": [
     {
-     "concept": "course-choice",
-     "label": "コースを選ぶ",
-     "departments_with_it": 4
-    },
-    {
      "concept": "seminar-thesis",
      "label": "ゼミ・卒業論文（研究）が必修",
-     "departments_with_it": 5
+     "departments_with_it": 6
     },
     {
      "concept": "legal-intro",
@@ -802,12 +825,61 @@
      "departments_with_it": 10
     }
    ]
+  },
+  {
+   "university": "icu",
+   "faculty": "教養学部",
+   "department": "法学メジャー",
+   "year": 2026,
+   "required": [
+    "全学の必修: キリスト教概論を含む一般教育18単位、英語教育プログラム（ELA）、保健体育2単位、卒業研究（シングルメジャーは必修）"
+   ],
+   "tags": [
+    "seminar-thesis",
+    "english-intensive"
+   ],
+   "weak_tags": [
+    "constitution",
+    "intl-law",
+    "human-rights",
+    "basic-legal-studies"
+   ],
+   "reference": [],
+   "note": "ICUの学科はアーツ・サイエンス学科の1つで、これは学科ではなくメジャー（専修分野）。2年次末までに選ぶ。必修は全学共通のものをタグにし、メジャーの分野（メジャー紹介ページ）を弱いタグにした。",
+   "source_url": "https://www.icu.ac.jp/academics/undergraduate/major/major08/index.html",
+   "features": [
+    {
+     "concept": "english-intensive",
+     "label": "英語の集中科目が必修",
+     "departments_with_it": 3
+    }
+   ],
+   "weak_features": [
+    {
+     "concept": "human-rights",
+     "label": "人権（人権法・人権問題の現場）",
+     "departments_with_it": 2
+    },
+    {
+     "concept": "intl-law",
+     "label": "国際法",
+     "departments_with_it": 3
+    }
+   ],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "seminar-thesis",
+     "label": "ゼミ・卒業論文（研究）が必修",
+     "departments_with_it": 6
+    }
+   ]
   }
  ],
  "_analysis": {
-  "departments_with_data": 17,
+  "departments_with_data": 18,
   "base_threshold": 0.6,
-  "rare_threshold": 3,
+  "rare_threshold": 4,
   "base": [
    {
     "concept": "civil-law",
@@ -826,13 +898,13 @@
    "intro-seminar": 10,
    "criminal-law": 9,
    "legal-intro": 9,
-   "seminar-thesis": 5,
+   "seminar-thesis": 6,
    "course-choice": 4,
    "basic-legal-studies": 3,
+   "english-intensive": 3,
    "political-science": 3,
    "commercial-law": 2,
    "economics": 2,
-   "english-intensive": 2,
    "intl-law": 2,
    "procedure": 2,
    "administrative-law": 1,

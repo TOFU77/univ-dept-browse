@@ -41,6 +41,8 @@ def basic(uid, faculty, department, gid):
         "major": gmajor.get(gid),
         "faculty_departments": (fac or {}).get("departments"),
         "faculty_url": (fac or {}).get("url"),
+        # ICUのように「学科」ではなく専修分野（メジャー）を並べている場合の一言
+        "unit_note": (fac or {}).get("unit_note"),
         "faculty_list_source": u.get("faculty_list_source"),
         "retrieved": u.get("retrieved"),
         "reorganizations": [{k: e.get(k) for k in ("year", "kind", "target", "source_url")} for e in ev],
@@ -71,9 +73,12 @@ for f in sorted(glob.glob(os.path.join(ROOT, "data/curriculum/*.features.json"))
             "features": [x["concept"] for x in ft.get("features", [])],
             "weak_features": [x["concept"] for x in ft.get("weak_features", [])],
             "standard_type": ft.get("standard_type", False) if d.get("tags") else None,
-            "shared_with_some": [x["concept"] for x in ft.get("shared_with_some", [])] or (
-                [t for t in d.get("weak_tags", []) if t not in {x["concept"] for x in base}
-                 and t not in {x["concept"] for x in ft.get("weak_features", [])}] if not d.get("tags") else []),
+            # 弱いタグのうち土台・弱い特色に出ないものは「一部と共通」に出す（必修タグがある学科も同様。ICUのメジャーなど）
+            "shared_with_some": [x["concept"] for x in ft.get("shared_with_some", [])] + [
+                t for t in d.get("weak_tags", []) if t not in {x["concept"] for x in base}
+                and t not in {x["concept"] for x in ft.get("weak_features", [])}
+                and t not in {x["concept"] for x in ft.get("shared_with_some", [])}
+                and t not in (d.get("tags") or [])],
             "required": d.get("required", []),
             "research_focus": [x["name"] for x in rs.get("university_focus", [])],
             "national_top10": [f'{x["name"]}（{x["rank"]}位）' for x in rs.get("national_top10", [])],

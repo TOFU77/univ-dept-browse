@@ -53,11 +53,6 @@
    "standard_type": false,
    "shared_with_some": [
     {
-     "concept": "seminar-thesis",
-     "label": "ゼミ・卒業論文（研究）が必修",
-     "departments_with_it": 5
-    },
-    {
      "concept": "social-research",
      "label": "社会調査法",
      "departments_with_it": 5
@@ -104,11 +99,6 @@
      "departments_with_it": 5
     },
     {
-     "concept": "seminar-thesis",
-     "label": "ゼミ・卒業論文（研究）が必修",
-     "departments_with_it": 5
-    },
-    {
      "concept": "social-research",
      "label": "社会調査法",
      "departments_with_it": 5
@@ -143,6 +133,11 @@
      "concept": "interdisciplinary-intro",
      "label": "学際的な入門科目",
      "departments_with_it": 2
+    },
+    {
+     "concept": "course-choice",
+     "label": "コース・専攻を選ぶ",
+     "departments_with_it": 3
     }
    ],
    "weak_features": [
@@ -159,11 +154,6 @@
    ],
    "standard_type": false,
    "shared_with_some": [
-    {
-     "concept": "course-choice",
-     "label": "コース・専攻を選ぶ",
-     "departments_with_it": 3
-    },
     {
      "concept": "intro-seminar",
      "label": "1年次の少人数演習",
@@ -248,13 +238,7 @@
    ],
    "weak_features": [],
    "standard_type": false,
-   "shared_with_some": [
-    {
-     "concept": "seminar-thesis",
-     "label": "ゼミ・卒業論文（研究）が必修",
-     "departments_with_it": 5
-    }
-   ]
+   "shared_with_some": []
   },
   {
    "university": "rikkyo",
@@ -287,11 +271,6 @@
     {
      "concept": "intro-seminar",
      "label": "1年次の少人数演習",
-     "departments_with_it": 5
-    },
-    {
-     "concept": "seminar-thesis",
-     "label": "ゼミ・卒業論文（研究）が必修",
      "departments_with_it": 5
     },
     {
@@ -328,7 +307,7 @@
     {
      "concept": "media",
      "label": "メディア社会論",
-     "departments_with_it": 2
+     "departments_with_it": 3
     }
    ],
    "standard_type": true,
@@ -341,11 +320,6 @@
     {
      "concept": "intro-seminar",
      "label": "1年次の少人数演習",
-     "departments_with_it": 5
-    },
-    {
-     "concept": "seminar-thesis",
-     "label": "ゼミ・卒業論文（研究）が必修",
      "departments_with_it": 5
     },
     {
@@ -374,15 +348,16 @@
    "reference": [],
    "note": "カリキュラム・ツリー（2024年度以降入学生用）の表から読んだ。必修と選択必修の区別は表の配置から判断。",
    "source_url": "https://www.hosei.ac.jp/application/files/5117/1192/7528/WEB2024.pdf",
-   "features": [],
-   "weak_features": [],
-   "standard_type": true,
-   "shared_with_some": [
+   "features": [
     {
      "concept": "course-choice",
      "label": "コース・専攻を選ぶ",
      "departments_with_it": 3
-    },
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
     {
      "concept": "soc-theory",
      "label": "社会学理論・社会学原論",
@@ -417,17 +392,16 @@
      "concept": "media",
      "label": "メディア社会論",
      "departments_with_it": 1
-    }
-   ],
-   "weak_features": [],
-   "standard_type": false,
-   "shared_with_some": [
+    },
     {
      "concept": "course-choice",
      "label": "コース・専攻を選ぶ",
      "departments_with_it": 3
     }
-   ]
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": []
   },
   {
    "university": "jwu",
@@ -456,6 +430,11 @@
      "concept": "stats",
      "label": "統計",
      "departments_with_it": 2
+    },
+    {
+     "concept": "social-science-intro",
+     "label": "社会科学の概論",
+     "departments_with_it": 3
     }
    ],
    "standard_type": true,
@@ -493,16 +472,108 @@
      "departments_with_it": 5
     }
    ]
+  },
+  {
+   "university": "icu",
+   "faculty": "教養学部",
+   "department": "社会学メジャー",
+   "year": 2026,
+   "required": [
+    "全学の必修: キリスト教概論を含む一般教育18単位、英語教育プログラム（ELA）、保健体育2単位、卒業研究（シングルメジャーは必修）"
+   ],
+   "tags": [
+    "seminar-thesis"
+   ],
+   "weak_tags": [
+    "soc-theory",
+    "social-research"
+   ],
+   "reference": [],
+   "note": "ICUの学科はアーツ・サイエンス学科の1つで、これは学科ではなくメジャー（専修分野）。2年次末までに選ぶ。必修は全学共通のものをタグにし、メジャーの分野（メジャー紹介ページ）を弱いタグにした。",
+   "source_url": "https://www.icu.ac.jp/academics/undergraduate/major/major12/index.html",
+   "features": [],
+   "weak_features": [],
+   "standard_type": true,
+   "shared_with_some": []
+  },
+  {
+   "university": "icu",
+   "faculty": "教養学部",
+   "department": "メディア・コミュニケーション・文化メジャー",
+   "year": 2026,
+   "required": [
+    "全学の必修: キリスト教概論を含む一般教育18単位、英語教育プログラム（ELA）、保健体育2単位、卒業研究（シングルメジャーは必修）"
+   ],
+   "tags": [
+    "seminar-thesis"
+   ],
+   "weak_tags": [
+    "communication",
+    "media"
+   ],
+   "reference": [],
+   "note": "ICUの学科はアーツ・サイエンス学科の1つで、これは学科ではなくメジャー（専修分野）。2年次末までに選ぶ。必修は全学共通のものをタグにし、メジャーの分野（メジャー紹介ページ）を弱いタグにした。",
+   "source_url": "https://www.icu.ac.jp/academics/undergraduate/major/major23/index.html",
+   "features": [],
+   "weak_features": [
+    {
+     "concept": "communication",
+     "label": "コミュニケーション論",
+     "departments_with_it": 2
+    },
+    {
+     "concept": "media",
+     "label": "メディア社会論",
+     "departments_with_it": 3
+    }
+   ],
+   "standard_type": true,
+   "shared_with_some": []
+  },
+  {
+   "university": "icu",
+   "faculty": "教養学部",
+   "department": "ジェンダー・セクシュアリティ研究メジャー",
+   "year": 2026,
+   "required": [
+    "全学の必修: キリスト教概論を含む一般教育18単位、英語教育プログラム（ELA）、保健体育2単位、卒業研究（シングルメジャーは必修）"
+   ],
+   "tags": [
+    "seminar-thesis"
+   ],
+   "weak_tags": [
+    "interdisciplinary-intro",
+    "soc-theory"
+   ],
+   "reference": [],
+   "note": "ICUの学科はアーツ・サイエンス学科の1つで、これは学科ではなくメジャー（専修分野）。2年次末までに選ぶ。必修は全学共通のものをタグにし、メジャーの分野（メジャー紹介ページ）を弱いタグにした。",
+   "source_url": "https://www.icu.ac.jp/academics/undergraduate/major/major27/index.html",
+   "features": [],
+   "weak_features": [
+    {
+     "concept": "interdisciplinary-intro",
+     "label": "学際的な入門科目",
+     "departments_with_it": 3
+    }
+   ],
+   "standard_type": true,
+   "shared_with_some": []
   }
  ],
  "_analysis": {
-  "departments_with_data": 10,
+  "departments_with_data": 13,
   "base_threshold": 0.6,
-  "rare_threshold": 2,
-  "base": [],
+  "rare_threshold": 3,
+  "base": [
+   {
+    "concept": "seminar-thesis",
+    "label": "ゼミ・卒業論文（研究）が必修",
+    "departments_with_it": 8
+   }
+  ],
   "concept_counts": {
+   "seminar-thesis": 8,
    "intro-seminar": 5,
-   "seminar-thesis": 5,
    "social-research": 5,
    "soc-theory": 4,
    "course-choice": 3,
