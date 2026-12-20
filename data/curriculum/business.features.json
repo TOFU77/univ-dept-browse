@@ -88,6 +88,7 @@
     }
    ],
    "weak_features": [],
+   "standard_type": false,
    "shared_with_some": [
     {
      "concept": "stats",
@@ -141,6 +142,7 @@
     }
    ],
    "weak_features": [],
+   "standard_type": false,
    "shared_with_some": [
     {
      "concept": "stats",
@@ -192,6 +194,7 @@
     }
    ],
    "weak_features": [],
+   "standard_type": false,
    "shared_with_some": [
     {
      "concept": "field-spread",
@@ -258,6 +261,7 @@
     }
    ],
    "weak_features": [],
+   "standard_type": false,
    "shared_with_some": [
     {
      "concept": "stats",
@@ -311,6 +315,7 @@
     }
    ],
    "weak_features": [],
+   "standard_type": false,
    "shared_with_some": [
     {
      "concept": "stats",
@@ -372,6 +377,7 @@
     }
    ],
    "weak_features": [],
+   "standard_type": false,
    "shared_with_some": [
     {
      "concept": "mgmt-intro",
@@ -405,6 +411,7 @@
     }
    ],
    "weak_features": [],
+   "standard_type": false,
    "shared_with_some": [
     {
      "concept": "intro-seminar",
@@ -456,6 +463,7 @@
      "departments_with_it": 2
     }
    ],
+   "standard_type": false,
    "shared_with_some": [
     {
      "concept": "mgmt-intro",
@@ -505,6 +513,7 @@
      "departments_with_it": 2
     }
    ],
+   "standard_type": false,
    "shared_with_some": [
     {
      "concept": "mgmt-intro",
@@ -554,6 +563,7 @@
      "departments_with_it": 1
     }
    ],
+   "standard_type": false,
    "shared_with_some": [
     {
      "concept": "mgmt-intro",
@@ -592,6 +602,7 @@
     }
    ],
    "weak_features": [],
+   "standard_type": false,
    "shared_with_some": [
     {
      "concept": "mgmt-intro",
@@ -637,6 +648,7 @@
     }
    ],
    "weak_features": [],
+   "standard_type": false,
    "shared_with_some": [
     {
      "concept": "accounting",
@@ -671,6 +683,7 @@
     }
    ],
    "weak_features": [],
+   "standard_type": false,
    "shared_with_some": [
     {
      "concept": "macro",
@@ -704,6 +717,7 @@
    "source_url": "https://www.rikkyo.ac.jp/about/disclosure/educational_policy/qo9edr000000eeim-att/business_department_01.pdf",
    "features": [],
    "weak_features": [],
+   "standard_type": true,
    "shared_with_some": [
     {
      "concept": "mgmt-intro",
@@ -737,6 +751,7 @@
    "source_url": "https://www.rikkyo.ac.jp/about/disclosure/educational_policy/qo9edr000000eeim-att/business_department_02.pdf",
    "features": [],
    "weak_features": [],
+   "standard_type": true,
    "shared_with_some": [
     {
      "concept": "mgmt-intro",
@@ -772,6 +787,7 @@
    "source_url": "https://www.chuo-u.ac.jp/uploads/2026/04/academics_faculties_commerce_guide_curriculum_01.pdf",
    "features": [],
    "weak_features": [],
+   "standard_type": true,
    "shared_with_some": [
     {
      "concept": "field-spread",
@@ -816,6 +832,7 @@
    "source_url": "https://www.chuo-u.ac.jp/uploads/2026/04/academics_faculties_commerce_guide_curriculum_02.pdf",
    "features": [],
    "weak_features": [],
+   "standard_type": true,
    "shared_with_some": [
     {
      "concept": "macro",
@@ -874,6 +891,7 @@
     }
    ],
    "weak_features": [],
+   "standard_type": false,
    "shared_with_some": [
     {
      "concept": "macro",
@@ -914,6 +932,7 @@
     }
    ],
    "weak_features": [],
+   "standard_type": false,
    "shared_with_some": [
     {
      "concept": "macro",
@@ -981,6 +1000,7 @@
     }
    ],
    "weak_features": [],
+   "standard_type": false,
    "shared_with_some": [
     {
      "concept": "stats",
@@ -1028,6 +1048,7 @@
      "departments_with_it": 2
     }
    ],
+   "standard_type": true,
    "shared_with_some": [
     {
      "concept": "field-spread",
@@ -1076,6 +1097,7 @@
      "departments_with_it": 2
     }
    ],
+   "standard_type": true,
    "shared_with_some": [
     {
      "concept": "field-spread",
@@ -1119,6 +1141,7 @@
      "departments_with_it": 5
     }
    ],
+   "standard_type": true,
    "shared_with_some": [
     {
      "concept": "field-spread",
@@ -1144,6 +1167,7 @@
    "source_url": "https://www.hosei.ac.jp/application/files/7317/7494/6884/2026.pdf",
    "features": [],
    "weak_features": [],
+   "standard_type": true,
    "shared_with_some": [
     {
      "concept": "intro-seminar",
@@ -1169,6 +1193,7 @@
    "source_url": "https://www.univ.gakushuin.ac.jp/eco/about/management/curriculum/",
    "features": [],
    "weak_features": [],
+   "standard_type": true,
    "shared_with_some": [
     {
      "concept": "field-spread",
@@ -1217,6 +1242,7 @@
     }
    ],
    "weak_features": [],
+   "standard_type": false,
    "shared_with_some": [
     {
      "concept": "stats",
@@ -1281,6 +1307,7 @@
     }
    ],
    "weak_features": [],
+   "standard_type": false,
    "shared_with_some": [
     {
      "concept": "intro-seminar",
@@ -1322,8 +1349,8 @@
    "math": 5,
    "data-science": 4,
    "english-medium": 4,
-   "marketing": 4,
    "finance": 4,
+   "marketing": 4,
    "seminar-thesis": 3,
    "public-management": 3,
    "track-choice": 2,

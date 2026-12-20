@@ -60,6 +60,8 @@
      "departments_with_it": 4
     }
    ],
+   "weak_features": [],
+   "standard_type": false,
    "shared_with_some": [
     {
      "concept": "econ-history",
@@ -109,6 +111,8 @@
      "departments_with_it": 4
     }
    ],
+   "weak_features": [],
+   "standard_type": false,
    "shared_with_some": [
     {
      "concept": "ict",
@@ -154,6 +158,8 @@
      "departments_with_it": 1
     }
    ],
+   "weak_features": [],
+   "standard_type": false,
    "shared_with_some": [
     {
      "concept": "math",
@@ -201,6 +207,8 @@
      "departments_with_it": 1
     }
    ],
+   "weak_features": [],
+   "standard_type": false,
    "shared_with_some": [
     {
      "concept": "math",
@@ -258,6 +266,8 @@
      "departments_with_it": 4
     }
    ],
+   "weak_features": [],
+   "standard_type": false,
    "shared_with_some": [
     {
      "concept": "math",
@@ -287,6 +297,8 @@
      "departments_with_it": 4
     }
    ],
+   "weak_features": [],
+   "standard_type": false,
    "shared_with_some": []
   },
   {
@@ -315,6 +327,8 @@
      "departments_with_it": 4
     }
    ],
+   "weak_features": [],
+   "standard_type": false,
    "shared_with_some": []
   },
   {
@@ -342,6 +356,8 @@
      "departments_with_it": 4
     }
    ],
+   "weak_features": [],
+   "standard_type": false,
    "shared_with_some": [
     {
      "concept": "econ-history",
@@ -378,6 +394,8 @@
      "departments_with_it": 4
     }
    ],
+   "weak_features": [],
+   "standard_type": false,
    "shared_with_some": [
     {
      "concept": "ict",
@@ -408,6 +426,8 @@
      "departments_with_it": 3
     }
    ],
+   "weak_features": [],
+   "standard_type": false,
    "shared_with_some": []
   },
   {
@@ -444,6 +464,8 @@
      "departments_with_it": 2
     }
    ],
+   "weak_features": [],
+   "standard_type": false,
    "shared_with_some": []
   },
   {
@@ -487,6 +509,8 @@
      "departments_with_it": 4
     }
    ],
+   "weak_features": [],
+   "standard_type": false,
    "shared_with_some": [
     {
      "concept": "math",
@@ -524,6 +548,8 @@
      "departments_with_it": 2
     }
    ],
+   "weak_features": [],
+   "standard_type": false,
    "shared_with_some": [
     {
      "concept": "track-choice",
@@ -557,6 +583,8 @@
    ],
    "source_url": "https://www.aoyama.ac.jp/wp-content/uploads/2026/03/2026授業要覧-経済学部.pdf",
    "features": [],
+   "weak_features": [],
+   "standard_type": true,
    "shared_with_some": [
     {
      "concept": "track-choice",
@@ -610,6 +638,8 @@
      "departments_with_it": 2
     }
    ],
+   "weak_features": [],
+   "standard_type": false,
    "shared_with_some": [
     {
      "concept": "ict",
@@ -655,6 +685,8 @@
      "departments_with_it": 3
     }
    ],
+   "weak_features": [],
+   "standard_type": false,
    "shared_with_some": [
     {
      "concept": "track-choice",
@@ -701,6 +733,8 @@
      "departments_with_it": 4
     }
    ],
+   "weak_features": [],
+   "standard_type": false,
    "shared_with_some": [
     {
      "concept": "ict",
@@ -750,6 +784,8 @@
      "departments_with_it": 3
     }
    ],
+   "weak_features": [],
+   "standard_type": false,
    "shared_with_some": []
   },
   {
@@ -770,6 +806,8 @@
    "note": "2018年度入学者用の履修要覧。最新版で要確認。",
    "source_url": "https://www.univ.gakushuin.ac.jp/life/685cbb95cf7a3a703d65b533b83bec57cdec098d.pdf",
    "features": [],
+   "weak_features": [],
+   "standard_type": true,
    "shared_with_some": [
     {
      "concept": "ict",
@@ -840,8 +878,8 @@
    "politics": 2,
    "comprehensive-lecture": 2,
    "actuarial": 1,
-   "seminar-thesis": 1,
    "econometrics": 1,
+   "seminar-thesis": 1,
    "two-entrances": 1,
    "environment": 1,
    "writing": 1

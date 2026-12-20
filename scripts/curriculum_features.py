@@ -17,6 +17,7 @@ for x in deps:
   x["features"]=[{"concept":t,"label":C[t],"departments_with_it":cnt[t]} for t in feats[:5]]
   wf=sorted([t for t in x.get("weak_tags",[]) if t not in x["tags"] and t not in base and cnt_all[t]<=RARE],key=lambda t:(cnt_all[t],t))
   x["weak_features"]=[{"concept":t,"label":C[t],"departments_with_it":cnt_all[t]} for t in wf[:5]]
+  x["standard_type"]=not x["features"]  # 特色が無い学科は「標準型」と明示する（2026-12-20 ユーザー決定）
   x["shared_with_some"]=[{"concept":t,"label":C[t],"departments_with_it":cnt[t]} for t in semi]
 d["_analysis"]={"departments_with_data":n,"base_threshold":BASE,"rare_threshold":RARE,"base":[{"concept":t,"label":C[t],"departments_with_it":cnt[t]} for t in sorted(base,key=lambda t:-cnt[t])],"concept_counts":{t:cnt[t] for t in sorted(cnt,key=lambda t:-cnt[t])}}
 json.dump(d,open(os.path.join(REPO,f"data/curriculum/{g}.features.json"),"w"),ensure_ascii=False,indent=1)

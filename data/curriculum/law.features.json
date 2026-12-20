@@ -68,6 +68,7 @@
     }
    ],
    "weak_features": [],
+   "standard_type": false,
    "shared_with_some": [
     {
      "concept": "criminal-law",
@@ -108,6 +109,7 @@
    "source_url": "https://www.students.keio.ac.jp/hy/class/registration/files/webup_hou_rishuannai_2026.pdf",
    "features": [],
    "weak_features": [],
+   "standard_type": true,
    "shared_with_some": [
     {
      "concept": "criminal-law",
@@ -143,6 +145,7 @@
    "source_url": "https://piloti.sophia.ac.jp/assets/uploads/2026/03/79020339924f083988544186f7d18ab4.pdf",
    "features": [],
    "weak_features": [],
+   "standard_type": true,
    "shared_with_some": [
     {
      "concept": "seminar-thesis",
@@ -200,6 +203,7 @@
     }
    ],
    "weak_features": [],
+   "standard_type": false,
    "shared_with_some": [
     {
      "concept": "seminar-thesis",
@@ -252,6 +256,7 @@
     }
    ],
    "weak_features": [],
+   "standard_type": false,
    "shared_with_some": [
     {
      "concept": "seminar-thesis",
@@ -300,6 +305,7 @@
     }
    ],
    "weak_features": [],
+   "standard_type": false,
    "shared_with_some": [
     {
      "concept": "course-choice",
@@ -347,6 +353,7 @@
     }
    ],
    "weak_features": [],
+   "standard_type": false,
    "shared_with_some": [
     {
      "concept": "criminal-law",
@@ -411,6 +418,7 @@
     }
    ],
    "weak_features": [],
+   "standard_type": false,
    "shared_with_some": [
     {
      "concept": "criminal-law",
@@ -454,6 +462,7 @@
    ],
    "features": [],
    "weak_features": [],
+   "standard_type": true,
    "shared_with_some": [
     {
      "concept": "intro-seminar",
@@ -495,6 +504,7 @@
      "departments_with_it": 1
     }
    ],
+   "standard_type": true,
    "shared_with_some": [
     {
      "concept": "intro-seminar",
@@ -525,6 +535,7 @@
    "source_url": "https://www.chuo-u.ac.jp/uploads/2024/09/academics_faculties_law_guide_curriculum_law_04.pdf",
    "features": [],
    "weak_features": [],
+   "standard_type": true,
    "shared_with_some": [
     {
      "concept": "course-choice",
@@ -583,6 +594,7 @@
     }
    ],
    "weak_features": [],
+   "standard_type": false,
    "shared_with_some": [
     {
      "concept": "criminal-law",
@@ -613,6 +625,7 @@
    ],
    "features": [],
    "weak_features": [],
+   "standard_type": true,
    "shared_with_some": [
     {
      "concept": "course-choice",
@@ -647,6 +660,7 @@
     }
    ],
    "weak_features": [],
+   "standard_type": false,
    "shared_with_some": [
     {
      "concept": "criminal-law",
@@ -692,6 +706,7 @@
     }
    ],
    "weak_features": [],
+   "standard_type": false,
    "shared_with_some": []
   },
   {
@@ -726,6 +741,7 @@
     }
    ],
    "weak_features": [],
+   "standard_type": false,
    "shared_with_some": [
     {
      "concept": "intro-seminar",
@@ -763,6 +779,7 @@
     }
    ],
    "weak_features": [],
+   "standard_type": false,
    "shared_with_some": [
     {
      "concept": "course-choice",
@@ -821,9 +838,9 @@
    "environmental-law": 1,
    "administrative-law": 1,
    "legal-writing": 1,
+   "human-rights": 1,
    "social-research": 1,
-   "social-science-intro": 1,
-   "human-rights": 1
+   "social-science-intro": 1
   }
  }
 }

@@ -1,0 +1,89 @@
+{
+ "_meta": {
+  "group_id": "policy-interdisciplinary-social",
+  "group_name": "総合政策・学際社会科学",
+  "description": "学科ごとの『全員が通る科目』（必修・選択必修の中心・入口の仕組み）と、それを概念にそろえたタグ。",
+  "method": "docs/curriculum-concepts.md",
+  "retrieved": null
+ },
+ "concepts": {},
+ "departments": [
+  {
+   "university": "waseda",
+   "faculty": "社会科学部",
+   "department": "社会科学部（学科区分なし）",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": null,
+   "source_url": null
+  },
+  {
+   "university": "keio",
+   "faculty": "総合政策学部",
+   "department": "総合政策学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": null,
+   "source_url": null
+  },
+  {
+   "university": "meiji",
+   "faculty": "政治経済学部",
+   "department": "政策学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": null,
+   "source_url": null
+  },
+  {
+   "university": "aoyama",
+   "faculty": "総合文化政策学部",
+   "department": "総合文化政策学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": null,
+   "source_url": null
+  },
+  {
+   "university": "rikkyo",
+   "faculty": "コミュニティ福祉学部",
+   "department": "コミュニティ政策学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": null,
+   "source_url": null
+  },
+  {
+   "university": "chuo",
+   "faculty": "総合政策学部",
+   "department": "政策科学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": null,
+   "source_url": null
+  },
+  {
+   "university": "hosei",
+   "faculty": "社会学部",
+   "department": "社会政策科学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": null,
+   "source_url": null
+  }
+ ]
+}

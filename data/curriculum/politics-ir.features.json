@@ -79,6 +79,7 @@
     }
    ],
    "weak_features": [],
+   "standard_type": false,
    "shared_with_some": [
     {
      "concept": "comparative-politics",
@@ -167,6 +168,7 @@
     }
    ],
    "weak_features": [],
+   "standard_type": false,
    "shared_with_some": [
     {
      "concept": "economics",
@@ -226,6 +228,7 @@
     }
    ],
    "weak_features": [],
+   "standard_type": false,
    "shared_with_some": [
     {
      "concept": "comparative-politics",
@@ -280,6 +283,7 @@
    "source_url": "https://www.meiji.ac.jp/seikei/outline/6t5h7p000000l858-att/a1785737306089.pdf",
    "features": [],
    "weak_features": [],
+   "standard_type": true,
    "shared_with_some": [
     {
      "concept": "constitution",
@@ -327,6 +331,7 @@
     }
    ],
    "weak_features": [],
+   "standard_type": false,
    "shared_with_some": [
     {
      "concept": "english-intensive",
@@ -380,6 +385,7 @@
      "departments_with_it": 2
     }
    ],
+   "standard_type": true,
    "shared_with_some": [
     {
      "concept": "intro-seminar",
@@ -423,6 +429,7 @@
     }
    ],
    "weak_features": [],
+   "standard_type": false,
    "shared_with_some": [
     {
      "concept": "comparative-politics",
@@ -458,6 +465,7 @@
    "source_url": "https://gakububbs.hosei.ac.jp/wp-content/uploads/zaigakusei_gaidansu_law.pdf",
    "features": [],
    "weak_features": [],
+   "standard_type": true,
    "shared_with_some": []
   },
   {
@@ -480,6 +488,7 @@
    "source_url": "https://gakububbs.hosei.ac.jp/wp-content/uploads/zaigakusei_gaidansu_law.pdf",
    "features": [],
    "weak_features": [],
+   "standard_type": true,
    "shared_with_some": [
     {
      "concept": "english-intensive",
@@ -519,6 +528,7 @@
     }
    ],
    "weak_features": [],
+   "standard_type": false,
    "shared_with_some": [
     {
      "concept": "sociology",
@@ -557,6 +567,7 @@
     }
    ],
    "weak_features": [],
+   "standard_type": false,
    "shared_with_some": [
     {
      "concept": "constitution",
@@ -580,17 +591,17 @@
   "concept_counts": {
    "political-science": 7,
    "ir": 6,
-   "intro-seminar": 5,
    "political-theory": 5,
+   "intro-seminar": 5,
    "english-intensive": 4,
-   "economics": 3,
    "comparative-politics": 3,
+   "economics": 3,
    "sociology": 3,
    "constitution": 3,
-   "public-philosophy": 2,
-   "stats": 2,
-   "public-admin": 2,
    "writing": 2,
+   "public-admin": 2,
+   "stats": 2,
+   "public-philosophy": 2,
    "law-basics": 2,
    "course-choice": 2,
    "math": 1,

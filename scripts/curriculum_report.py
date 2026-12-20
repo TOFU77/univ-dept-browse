@@ -17,7 +17,7 @@ for x in d["departments"]:
   if not x["tags"]:
     L.append(f"- データ未取得: {x.get('note','')}"); L.append(""); continue
   f=x.get("features",[]); s=x.get("shared_with_some",[])
-  L.append("- 特色: "+("、".join(f"{a['label']}（{a['departments_with_it']}）" for a in f) if f else "なし（グループの標準的な構成）"))
+  L.append("- 特色: "+("、".join(f"{a['label']}（{a['departments_with_it']}）" for a in f) if f else "標準型（この分野の王道の構成。下の「一部と共通」と研究の厚みで違いを見る）"))
   w=x.get("weak_features",[])
   if w: L.append("- 特色（選択必修・弱）: "+"、".join(f"{a['label']}（{a['departments_with_it']}）" for a in w))
   if s: L.append("- 一部と共通: "+"、".join(f"{a['label']}（{a['departments_with_it']}）" for a in s))
