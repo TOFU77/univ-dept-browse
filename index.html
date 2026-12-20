@@ -73,7 +73,22 @@ main{display:grid;grid-template-columns:minmax(118px,38%) 1fr;min-height:0}
 .spec{border-collapse:collapse;font-size:12px;width:100%}
 .spec th{text-align:left;font-weight:400;color:var(--fg2);white-space:nowrap;padding:3px 10px 3px 0;vertical-align:top;width:1%}
 .spec td{padding:3px 0;border-bottom:1px dotted var(--line)}
-.spec tr:last-child td{color:var(--mute)}
+.spec tr.pend td{color:var(--mute)}
+.spec small{color:var(--mute)} .spec a{color:var(--aqua)}
+/* 見出しの計器: 学科を次々切り替えても同じ位置で見比べられるよう、常に同じ並び・同じ幅で出す */
+.dhm{flex:1;min-width:0}
+.dh{flex-wrap:wrap}
+.meters{order:-1;flex:0 0 100%;display:grid;grid-template-columns:1fr 1fr;gap:3px 14px;padding-bottom:6px;margin-bottom:2px;border-bottom:1px dotted var(--line);font-size:10px;color:var(--fg2)}
+@media (max-width:899px){.meters{grid-template-columns:1fr}}
+.mt{display:grid;grid-template-columns:4.2em 1fr 4.6em;align-items:center;gap:6px;min-width:0}
+.mt .v{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--fg)}
+.mt .v.na{color:var(--ink2)}
+.bar{height:7px;background:var(--ink);border-radius:2px;overflow:hidden;display:flex}
+.bar i{display:block;height:100%}
+.steps{display:grid;grid-template-columns:repeat(7,1fr);gap:2px}
+.steps i{height:7px;border-radius:1px;background:var(--ink)}
+.steps i.on{background:var(--tan)} .steps i.rg{background:#8a6a52}
+.mt .lv{color:var(--mute);font-size:9px;margin-left:2px}
 .dh img{width:40px;height:40px;flex:none}
 .dh .u{font-size:12px;color:var(--fg2)} .dh h2{margin:0;font-size:18px;line-height:1.3}
 .dh .g{font-size:11px;color:var(--fg2)}
@@ -308,11 +323,48 @@ function renderList(){
   if(!R.some(d=>keyOf(d)===state.sel)) { state.sel=null; $("#detail").innerHTML='<div class="empty">学科を選んでください</div>'; }
 }
 
+// 難易度は数字を大きく出さず、2.5刻みの7段階で見せる（Kei-Net ボーダー偏差値）
+const STEP = v => Math.max(1, Math.min(7, Math.round((v - 52.5) / 2.5) + 1));   // ≤52.5→1 … ≥67.5→7
+const MAXSTU = 6000;
+function meters(d){
+  const a = d.admissions||{}, b=a.border, st=a.students, pr=a.progress;
+  const na = `<span class="v na">—</span>`;
+  const lv = x => x && x.level!=="department" ? `<span class="lv">${x.level==="科類"?"科類":"学部"}</span>` : "";
+  let diff = `<div class="steps">${"<i></i>".repeat(7)}</div>${na}`;
+  if(b){ const hi=STEP(b.max??b.value), lo=STEP(b.min??b.value);
+    diff = `<div class="steps" title="${b.label}">${[1,2,3,4,5,6,7].map(i=>`<i class="${i<=lo?"on":i<=hi?"rg":""}"></i>`).join("")}</div>
+      <span class="v">${lo===hi?`${hi}/7`:`${lo}〜${hi}`}${lv(b)}</span>`; }
+  let stu = `<div class="bar"></div>${na}`, sex = `<div class="bar"></div>${na}`;
+  if(st){ stu = `<div class="bar" title="${st.label}（${st.year}年度）"><i style="width:${Math.min(100,100*st.total/MAXSTU)}%;background:var(--aqua)"></i></div><span class="v">${st.total.toLocaleString()}${lv(st)}</span>`;
+    if(st.male!=null){ const m=100*st.male/st.total;
+      sex = `<div class="bar" title="男 ${st.male.toLocaleString()}／女 ${st.female.toLocaleString()}"><i style="width:${m}%;background:var(--blue)"></i><i style="width:${100-m}%;background:var(--coral)"></i></div><span class="v">${Math.round(m)}:${Math.round(100-m)}</span>`; } }
+  let prg = `<div class="bar"></div>${na}`;
+  if(pr) prg = `<div class="bar" title="${pr.label}（${pr.year}年度卒業者）"><i style="width:${pr.rate}%;background:var(--lime)"></i></div><span class="v">${pr.rate}%${lv(pr)}</span>`;
+  return `<div class="meters">
+    <div class="mt"><span>難易度</span>${diff}</div>
+    <div class="mt"><span>進学率</span>${prg}</div>
+    <div class="mt"><span>学部生数</span>${stu}</div>
+    <div class="mt"><span>男:女</span>${sex}</div></div>`;
+}
+function admRows(d){
+  const a = d.admissions; const tr=(k,v)=>v?`<tr><th>${k}</th><td>${v}</td></tr>`:"";
+  if(!a) return `<tr class="pend"><th>未収集</th><td>入試・学生数・進路</td></tr>`;
+  const src = (u,t)=>u?` <small><a href="${u}" target="_blank" rel="noopener">${t}</a></small>`:"";
+  const b=a.border, st=a.students, pr=a.progress, se=a.selection||{};
+  const sel = [se.ao?.length?`総合型：${se.ao.join("、")}`:"", se.rec?.length?`公募推薦：${se.rec.join("、")}`:""].filter(Boolean).join("<br>")
+    || "総合型・公募推薦は掲載なし";
+  return tr("難易度", b? `ボーダー偏差値 ${b.min!=null&&b.min!==b.max?`${b.min}〜${b.max}`:b.value} <small>${b.label}</small>${src(b.source_url,"Kei-Net")}` : "—") +
+    tr("選抜型入試", sel + `<br><small>指定校推薦は含みません</small>${src(se.ao_url||se.rec_url,"Kei-Net")}`) +
+    tr("学部生数", st? `${st.total.toLocaleString()}人` + (st.male!=null?`（男 ${st.male.toLocaleString()}・女 ${st.female.toLocaleString()}）`:"（男女別は未掲載）") + ` <small>${st.label}・${st.year}年度</small>${src(st.source_url,"Kei-Net／大学ポートレート")}` : "—") +
+    tr("大学院等への進学", pr? `${pr.rate}%（卒業 ${pr.graduates.toLocaleString()}人中 ${pr.further_study.toLocaleString()}人）<small> ${pr.label}・${pr.year}年度卒</small>${src(pr.source_url,"Kei-Net／大学ポートレート")}` : "—") +
+    `<tr class="pend"><th>就職先の業種</th><td>収集中</td></tr>`;
+}
+
 function renderDetail(d){
   const g = state.gmap[d.group_id]; const fav = state.fav.has(keyOf(d));
-  let h = `<div class="dh">${icon(d.group_id)}<div><div class="u">${d.university_name}　${d.faculty}</div><h2>${d.department}</h2>
+  let h = `<div class="dh">${icon(d.group_id)}<div class="dhm"><div class="u">${d.university_name}　${d.faculty}</div><h2>${d.department}</h2>
     <div class="g">${g?.major||""} › ${g?.name||""}${d.year?`　（${d.year}年度資料）`:""}</div></div>
-    <button class="star ${fav?"on":""}" id="favBtn" aria-label="栞">${fav?"★":"☆"}</button></div>`;
+    <button class="star ${fav?"on":""}" id="favBtn" aria-label="栞">${fav?"★":"☆"}</button>${meters(d)}</div>`;
   // 基本データ（資料集ふうの表）
   const b = d.basic||{}; const tr=(k,v)=>v?`<tr><th>${k}</th><td>${v}</td></tr>`:"";
   h += `<div class="blk"><h3>基本データ</h3><table class="spec">` +
@@ -321,7 +373,7 @@ function renderDetail(d){
     tr("同じ学部の学科", (b.faculty_departments||[]).filter(x=>x!==d.department).join("、") || (b.faculty_departments? "（この学科のみ）" : "")) +
     tr("新設・改組", (b.reorganizations||[]).map(e=>`${e.year??"年不明"} ${e.kind}：${e.target}`).join("<br>")) +
     tr("カリキュラム資料", d.year? `${d.year}年度` : "") +
-    tr("未収集", "選抜型入試・合格偏差値・男女比・修士進学率・新卒年収（推計）") +
+    admRows(d) +
     `</table></div>`;
   if(d.standard_type) h += `<div class="blk"><span class="std">標準型（王道の構成）</span></div>`;
   for(const [k,[title,cls]] of Object.entries(KIND)){

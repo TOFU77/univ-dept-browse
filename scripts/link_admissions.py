@@ -1,0 +1,193 @@
+"""Kei-Net から集めた入試・学生・進路データ（data/admissions/keinet.json）を学科に結びつける。
+
+出力: data/admissions/by-department.json
+  {"<university>|<faculty>|<department>": {
+     "border":    {"value", "min", "max", "level", "label", "source_url"},
+     "students":  {"total", "male", "female", "level", "label", "year", "source_url"},
+     "progress":  {"graduates", "further_study", "employed", "rate", "level", "label", "year", "source_url"},
+     "selection": {"ao": [方式], "rec": [方式], "level", "source_url"}}}
+level は値がどの単位のものか（department / faculty / 科類 / 旧学部）。学科単位の値がなければ学部の値を使い、その旨を label に書く。
+"""
+import json
+import os
+import re
+import unicodedata
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+K = json.load(open(os.path.join(ROOT, "data/admissions/keinet.json"), encoding="utf-8"))
+CAT = json.load(open(os.path.join(ROOT, "data/export/catalog.json"), encoding="utf-8"))["departments"]
+
+# 東大は一般選抜を科類で募集する。学部ごとの主な進学元の科類（進学選択の指定科類）を使う。
+UTOKYO_KARUI = {
+    "法学部": "文科一類", "経済学部": "文科二類", "文学部": "文科三類", "教育学部": "文科三類",
+    "教養学部": None, "理学部": "理科一類", "工学部": "理科一類", "農学部": "理科二類",
+    "薬学部": "理科二類", "医学部": "理科二類",
+}
+# 学部を改組した大学で、学生数・進路が旧学部でしか出ていないもの
+OLD_FACULTY = {("chuo", "基幹理工"): "理工", ("chuo", "社会理工"): "理工", ("chuo", "先進理工"): "理工"}
+
+
+def nfac(s):
+    s = unicodedata.normalize("NFKC", s or "").replace(" ", "")
+    s = re.sub(r"\(([^)]*第二部[^)]*)\)", r"\1", s)        # 理(第二部)学部 → 理第二部学部
+    s = re.sub(r"\([^)]*\)", "", s)                          # (フレックス)(GIS)(仮称) など
+    s = s.replace("第一部", "")
+    s = re.sub(r"学部(第二部)$", r"\1", s)
+    return re.sub(r"(学部|学院|学環)$", "", s)
+
+
+def ndep(s):
+    s = unicodedata.normalize("NFKC", s or "").replace(" ", "")
+    s = re.sub(r"\([^)]*\)", "", s)
+    return re.sub(r"(学科|専攻|課程|コース|専修|学系|学類|類)$", "", s)
+
+
+def find_fac(d, fac):
+    t = nfac(fac)
+    for k in d:
+        if nfac(k) == t:
+            return k
+    return None
+
+
+def dep_match(keys, dep):
+    """学科名の一致。Kei-Net は「教育－教育学」のように学科－専攻で書くことがある。"""
+    t = ndep(dep)
+    if not t:
+        return None
+    for k in keys:
+        if ndep(k) == t:
+            return k
+    for k in keys:
+        parts = [ndep(p) for p in re.split(r"[－-]", unicodedata.normalize("NFKC", k))]
+        if t in parts or parts[-1] == t:
+            return k
+    for k in keys:
+        n = ndep(k)
+        if len(n) >= 2 and (n in t or t in n):
+            return k
+    return None
+
+
+def main():
+    out = {}
+    stats = {"border": {}, "students": 0, "progress": 0, "selection": 0}
+    for d in CAT:
+        u, fac, dep = d["university"], d["faculty"], d["department"]
+        ku = K["universities"].get(u)
+        if not ku:
+            continue
+        rec = {}
+        # --- 偏差値 ---
+        bf = find_fac(ku["border"], fac)
+        b = None
+        if bf:
+            deps = ku["border"][bf]["departments"]
+            k = dep_match([x for x in deps if deps[x] is not None], dep)
+            # 「保健－看護学」「保健－検査技術学」のように専攻で分かれ、学科名（保健衛生学科）と一致しない場合は幅
+            pre = [x for x in deps if deps[x] is not None and "－" in x
+                   and len(ndep(x.split("－")[0])) >= 2 and ndep(dep).startswith(ndep(x.split("－")[0]))]
+            if k:
+                b = {"value": deps[k], "level": "department", "label": f"{bf} {k}"}
+            elif pre:
+                vals = [deps[x] for x in pre]
+                b = {"value": max(vals), "min": min(vals), "max": max(vals), "level": "department",
+                     "label": f"{bf} " + "・".join(pre)}
+            elif ku["border"][bf]["faculty"] is not None:
+                b = {"value": ku["border"][bf]["faculty"], "level": "faculty", "label": f"{bf}（学部全体）"}
+            else:
+                vals = [v for v in deps.values() if v is not None]
+                if vals:
+                    b = {"value": max(vals), "min": min(vals), "max": max(vals), "level": "faculty",
+                         "label": f"{bf}（学部内の学科の幅）"}
+        if b is None:
+            mf = find_fac(ku["border_by_method"], fac)
+            if u == "utokyo" and UTOKYO_KARUI.get(fac):
+                mf = UTOKYO_KARUI[fac]
+                if fac == "医学部" and "医学科" in dep:
+                    mf = "理科三類"
+            if u == "utokyo" and fac == "教養学部":  # 全科類から進学できる
+                vals = [ku["border_by_method"][x] for x in ("文科一類", "文科二類", "文科三類", "理科一類", "理科二類")]
+                b = {"value": max(v["max"] for v in vals), "min": min(v["min"] for v in vals),
+                     "max": max(v["max"] for v in vals), "level": "科類", "label": "文科一〜三類・理科一〜二類（入学時の科類）"}
+            elif mf and mf in ku["border_by_method"]:
+                r = ku["border_by_method"][mf]
+                lv = "科類" if u == "utokyo" else "faculty"
+                lab = f"{mf}（入学時の科類）" if lv == "科類" else f"{mf}（入試方式別の幅）"
+                b = {"value": r["max"], "min": r["min"], "max": r["max"], "level": lv, "label": lab}
+        if b:
+            b["source_url"] = ku["border_url"]
+            rec["border"] = b
+            stats["border"][b["level"]] = stats["border"].get(b["level"], 0) + 1
+        # --- 学生数・男女 ---
+        sf = find_fac(ku["students"], fac)
+        lv = "faculty"
+        if not sf and (u, nfac(fac)) in OLD_FACULTY:
+            sf = find_fac(ku["students"], OLD_FACULTY[(u, nfac(fac))] + "学部")
+            lv = "旧学部"
+        if sf:
+            s = ku["students"][sf]
+            rec["students"] = {**s, "level": lv, "label": sf + ("（改組前）" if lv == "旧学部" else ""),
+                               "year": ku["students_year"], "source_url": ku["students_url"]}
+            stats["students"] += 1
+        # --- 進路（大学院等への進学） ---
+        pk = [k for k in ku["progress"] if nfac(k) == nfac(fac)]
+        sub = [k for k in ku["progress"] if k.startswith(fac + "（")]
+        row, label, lv = None, None, "faculty"
+        if sub:  # 東大・科学大のように学部（学科）で分かれている
+            k = dep_match([re.search(r"（(.*)）", x).group(1) for x in sub], dep)
+            if k:
+                key = f"{fac}（{k}）"
+                row, label, lv = ku["progress"][key][0], key, "department"
+        if row is None and pk:
+            rows = ku["progress"][pk[0]]
+            named = [r for r in rows if r["department"]]
+            k = dep_match([r["department"] for r in named], dep) if named else None
+            if k:
+                row = next(r for r in named if r["department"] == k)
+                label, lv = f"{pk[0]} {k}", "department"
+            else:
+                tot = {f: sum((r[f] or 0) for r in rows) for f in ("graduates", "further_study", "employed", "other")}
+                row, label = tot, pk[0] + "（学部全体）"
+        if row is None and (u, nfac(fac)) in OLD_FACULTY:
+            o = OLD_FACULTY[(u, nfac(fac))]
+            pk = [k for k in ku["progress"] if nfac(k) == o]
+            if pk:
+                rows = ku["progress"][pk[0]]
+                row = {f: sum((r[f] or 0) for r in rows) for f in ("graduates", "further_study", "employed", "other")}
+                label, lv = pk[0] + "（改組前）", "旧学部"
+        if row and row.get("graduates"):
+            rec["progress"] = {
+                "graduates": row["graduates"], "further_study": row["further_study"], "employed": row["employed"],
+                "rate": round(100 * (row["further_study"] or 0) / row["graduates"], 1),
+                "level": lv, "label": label, "year": ku["progress_year"], "source_url": ku["progress_url"]}
+            stats["progress"] += 1
+        # --- 選抜型入試（総合型・公募推薦） ---
+        sel = {}
+        for kind in ("ao", "rec"):
+            items = [x for x in ku[kind] if nfac(x["faculty"]) == nfac(fac)]
+            if not items:
+                continue
+            named = [x for x in items if x["department"]]
+            k = dep_match(sorted({x["department"] for x in named}), dep) if named else None
+            if k:
+                pick = [x for x in named if x["department"] == k]
+            else:
+                pick = [x for x in items if not x["department"]] or []
+            sel[kind] = sorted({x["program"] for x in pick})
+        rec["selection"] = {"ao": sel.get("ao", []), "rec": sel.get("rec", []),
+                            "source_url": ku.get("ao_url") or ku.get("rec_url"),
+                            "rec_url": ku.get("rec_url"), "ao_url": ku.get("ao_url")}
+        if sel.get("ao") or sel.get("rec"):
+            stats["selection"] += 1
+        out[f"{u}|{fac}|{dep}"] = rec
+    meta = {"source": K["_meta"]["source"], "retrieved": K["_meta"]["retrieved"], "notes": K["_meta"]["notes"],
+            "stats": stats, "departments": len(out)}
+    json.dump({"_meta": meta, "departments": out},
+              open(os.path.join(ROOT, "data/admissions/by-department.json"), "w", encoding="utf-8"),
+              ensure_ascii=False, indent=1)
+    print(json.dumps(stats, ensure_ascii=False), len(out))
+
+
+if __name__ == "__main__":
+    main()

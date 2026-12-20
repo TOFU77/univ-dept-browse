@@ -46,6 +46,10 @@ def basic(uid, faculty, department, gid):
         "reorganizations": [{k: e.get(k) for k in ("year", "kind", "target", "source_url")} for e in ev],
     }
 
+# 入試・学生・進路（Kei-Net、scripts/keinet_fetch.py → link_admissions.py）
+_adm_path = os.path.join(ROOT, "data/admissions/by-department.json")
+adm = J("data/admissions/by-department.json")["departments"] if os.path.exists(_adm_path) else {}
+
 rows = []
 for f in sorted(glob.glob(os.path.join(ROOT, "data/curriculum/*.features.json"))):
     gid = os.path.basename(f)[: -len(".features.json")]
@@ -74,6 +78,7 @@ for f in sorted(glob.glob(os.path.join(ROOT, "data/curriculum/*.features.json"))
             "faculty_page": links.get(key, {}).get("faculty_page"),
             "researcher_search": [f'{r["keyword"]} {r["url"]}' for r in links.get(key, {}).get("researchers", [])],
             "basic": basic(d["university"], d["faculty"], d["department"], gid),
+            "admissions": adm.get(f'{d["university"]}|{d["faculty"]}|{d["department"]}'),
         })
 
 os.makedirs(os.path.join(ROOT, "data/export"), exist_ok=True)
@@ -87,7 +92,7 @@ CONCEPT_COLS = {"group_base": "グループ共通の土台", "features": "特色
 HEAD = {"group_id": "グループID", "group_name": "グループ", "university": "大学ID", "university_name": "大学", "faculty": "学部",
         "department": "学科", "year": "資料年度", "status": "データ状況", "standard_type": "標準型", "required": "根拠（必修科目）",
         "research_focus": "大学内の重点研究分野", "national_top10": "全国上位10", "note": "注記", "source_url": "出典",
-        "faculty_page": "学部ページ", "researcher_search": "研究者検索（KAKEN）", **CONCEPT_COLS}
+        "faculty_page": "学部ページ", "researcher_search": "研究者検索（KAKEN）", "admissions": "入試・学生・進路（Kei-Net）", "basic": "基礎データ", **CONCEPT_COLS}
 STATUS = {"required": "必修から抽出", "weak_only": "弱い特色のみ", "no_data": "未取得"}
 with open(os.path.join(ROOT, "data/export/catalog.csv"), "w", encoding="utf-8-sig", newline="") as fp:
     cols = list(rows[0].keys())
@@ -100,6 +105,14 @@ with open(os.path.join(ROOT, "data/export/catalog.csv"), "w", encoding="utf-8-si
             if c in CONCEPT_COLS: v = [g.get(x, {}).get("label", x) for x in v]
             if c == "status": v = STATUS.get(v, v)
             if c == "standard_type": v = {True: "標準型", False: "", None: ""}[v]
+            if c == "admissions":
+                a = v or {}; b = a.get("border") or {}; st = a.get("students") or {}; pr = a.get("progress") or {}; se = a.get("selection") or {}
+                v = " / ".join(x for x in [
+                    f'偏差値 {b["value"]}（{b["label"]}）' if b else "",
+                    f'学生数 {int(st["total"])}' + (f'（男{int(st["male"])}・女{int(st["female"])}）' if st.get("male") is not None else "") if st else "",
+                    f'進学率 {pr["rate"]}%（{pr["label"]}）' if pr else "",
+                    "総合型: " + "、".join(se.get("ao") or []) if se.get("ao") else "",
+                    "公募推薦: " + "、".join(se.get("rec") or []) if se.get("rec") else ""] if x)
             out.append(" / ".join(v) if isinstance(v, list) else v)
         w.writerow(out)
 print(len(rows), "rows ->", "data/export/catalog.json, data/export/catalog.csv")
