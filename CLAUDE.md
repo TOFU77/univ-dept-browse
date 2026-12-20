@@ -51,6 +51,7 @@ data/department-groups.json 学科 → グループの対応
 data/curriculum/          大学ごとのカリキュラムと抽出した概念
 data/research/            科研費の分野別上位機関、新設・改組の履歴
 assets/icons/             グループのアイコン
+assets/palette/           アイコンのカラーパレット（rampy16、UIの配色に使う）
 docs/architecture.md      置き場とアクセス設計（集めるのは大学ごと、見るのはグループごと）
 docs/curriculum-concepts.md 学科ならではの概念の抽出方法
 ```
