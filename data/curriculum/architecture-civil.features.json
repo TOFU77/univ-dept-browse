@@ -34,7 +34,8 @@
   "career-ethics": "キャリア・技術者倫理",
   "colloquium": "ゼミ・セミナー",
   "seminar-thesis": "卒業研究・卒業設計が必修",
-  "research-project": "研究プロジェクト（学士課程の研究体験）"
+  "research-project": "研究プロジェクト（学士課程の研究体験）",
+  "housing-life": "住居学・住生活学"
  },
  "departments": [
   {
@@ -623,23 +624,64 @@
    "university": "jwu",
    "faculty": "建築デザイン学部",
    "department": "建築デザイン学科",
-   "year": null,
-   "required": [],
+   "year": 2026,
+   "required": [
+    "（必修の区別なし）科目一覧から: （旧 住居学科 建築デザイン専攻の科目一覧）住居計画、日本住居史・西洋住居史、構造力学",
+    "図学、基礎製図、設計製図、コンピュータデザイン"
+   ],
    "tags": [],
    "reference": [],
-   "note": "学部のカリキュラムページがJavaScriptで表示され、科目一覧を取得できなかった。",
-   "source_url": null
+   "note": "科目ナンバリングの授業科目一覧から読んだ（必修の区別は載っていない）。一覧の先頭に並ぶ学科の基礎科目と、科目コードの分野の多さから分野を弱いタグにした。",
+   "source_url": null,
+   "weak_tags": [
+    "design-studio",
+    "arch-history",
+    "structure",
+    "housing-life"
+   ],
+   "source_note": "日本女子大学 科目ナンバリング（学科別の授業科目一覧、2026年度、ユーザー提供）",
+   "features": [],
+   "weak_features": [
+    {
+     "concept": "housing-life",
+     "label": "住居学・住生活学",
+     "departments_with_it": 2
+    }
+   ],
+   "standard_type": true,
+   "shared_with_some": []
   },
   {
    "university": "jwu",
    "faculty": "家政学部",
    "department": "住居学科",
-   "year": null,
-   "required": [],
+   "year": 2026,
+   "required": [
+    "（必修の区別なし）科目一覧から: 住居計画、住生活学、住居環境、日本住居史・西洋住居史",
+    "建築数学基礎、建築物理基礎、構造力学、建築材料、建築構法、建築法規",
+    "図学、基礎製図、設計製図"
+   ],
    "tags": [],
    "reference": [],
-   "note": "2024年度に建築デザイン学部へ改組（住居学科は募集停止）とみられ要確認。",
-   "source_url": null
+   "note": "科目ナンバリングの授業科目一覧から読んだ（必修の区別は載っていない）。一覧の先頭に並ぶ学科の基礎科目と、科目コードの分野の多さから分野を弱いタグにした。",
+   "source_url": null,
+   "weak_tags": [
+    "housing-life",
+    "design-studio",
+    "arch-history",
+    "structure"
+   ],
+   "source_note": "日本女子大学 科目ナンバリング（学科別の授業科目一覧、2026年度、ユーザー提供）",
+   "features": [],
+   "weak_features": [
+    {
+     "concept": "housing-life",
+     "label": "住居学・住生活学",
+     "departments_with_it": 2
+    }
+   ],
+   "standard_type": true,
+   "shared_with_some": []
   },
   {
    "university": "utokyo",

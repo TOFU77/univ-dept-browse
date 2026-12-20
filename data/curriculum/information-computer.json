@@ -516,12 +516,22 @@
    "university": "jwu",
    "faculty": "理学部",
    "department": "数物情報科学科",
-   "year": null,
-   "required": [],
+   "year": 2026,
+   "required": [
+    "（必修の区別なし）科目一覧から: 理学部共通: 基礎数理、物理学概論、化学概論・実験、情報科学概論、プログラミング実習",
+    "学科: 線形代数学、解析学、幾何学、代数学、物理学、情報科学"
+   ],
    "tags": [],
    "reference": [],
-   "note": "学科のカリキュラムページがJavaScriptで表示され、科目一覧を取得できなかった。",
-   "source_url": null
+   "note": "科目ナンバリングの授業科目一覧から読んだ（必修の区別は載っていない）。一覧の先頭に並ぶ学科の基礎科目と、科目コードの分野の多さから分野を弱いタグにした。",
+   "source_url": null,
+   "weak_tags": [
+    "math-basics",
+    "physics-chem-basics",
+    "programming",
+    "discrete-math"
+   ],
+   "source_note": "日本女子大学 科目ナンバリング（学科別の授業科目一覧、2026年度、ユーザー提供）"
   },
   {
    "university": "utokyo",

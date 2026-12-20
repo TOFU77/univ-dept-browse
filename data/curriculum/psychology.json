@@ -159,12 +159,21 @@
    "university": "jwu",
    "faculty": "人間社会学部",
    "department": "心理学科",
-   "year": null,
-   "required": [],
+   "year": 2026,
+   "required": [
+    "（必修の区別なし）科目一覧から: 心理学研究法、心理学実験、心理学中級演習、特別演習",
+    "臨床・実験・教育・社会心理学の科目"
+   ],
    "tags": [],
    "reference": [],
-   "note": "公式サイトのカリキュラムのページは学科名だけを表示し、科目の一覧を取得できなかった。",
-   "source_url": "https://www.jwu.ac.jp/unv/academics/integrated_arts_and_social_sciences/curriculum/curriculum.html"
+   "note": "科目ナンバリングの授業科目一覧から読んだ（必修の区別は載っていない）。一覧の先頭に並ぶ学科の基礎科目と、科目コードの分野の多さから分野を弱いタグにした。",
+   "source_url": null,
+   "weak_tags": [
+    "research-methods",
+    "experiment",
+    "clinical-psych"
+   ],
+   "source_note": "日本女子大学 科目ナンバリング（学科別の授業科目一覧、2026年度、ユーザー提供）"
   },
   {
    "university": "jwu",

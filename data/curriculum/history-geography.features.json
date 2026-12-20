@@ -19,7 +19,8 @@
   "field-trip": "調査研究旅行",
   "geography-intro": "地理学概論",
   "field-practice": "地理実習・現地研究",
-  "civics-intro": "法・政治・経済・社会・哲学の概論"
+  "civics-intro": "法・政治・経済・社会・哲学の概論",
+  "folklore-religion": "民俗学・宗教学・文化人類学の方法"
  },
  "departments": [
   {
@@ -324,12 +325,32 @@
    "university": "jwu",
    "faculty": "文学部",
    "department": "歴史文化学科",
-   "year": null,
-   "required": [],
+   "year": 2026,
+   "required": [
+    "（必修の区別なし）科目一覧から: 日本史・東洋史・西洋史の概説、世界史の方法",
+    "地理学・考古学・民俗学・宗教学・文化人類学の方法"
+   ],
    "tags": [],
    "reference": [],
-   "note": "公式サイトのカリキュラムのページは学科名だけを表示し、科目の一覧を取得できなかった。",
-   "source_url": "https://www.jwu.ac.jp/unv/academics/humanities/curriculum/curriculum.html"
+   "note": "科目ナンバリングの授業科目一覧から読んだ（必修の区別は載っていない）。一覧の先頭に並ぶ学科の基礎科目と、科目コードの分野の多さから分野を弱いタグにした。",
+   "source_url": null,
+   "weak_tags": [
+    "survey-all-regions",
+    "geography-intro",
+    "archaeology",
+    "folklore-religion"
+   ],
+   "source_note": "日本女子大学 科目ナンバリング（学科別の授業科目一覧、2026年度、ユーザー提供）",
+   "features": [],
+   "weak_features": [
+    {
+     "concept": "folklore-religion",
+     "label": "民俗学・宗教学・文化人類学の方法",
+     "departments_with_it": 1
+    }
+   ],
+   "standard_type": true,
+   "shared_with_some": []
   }
  ],
  "_analysis": {

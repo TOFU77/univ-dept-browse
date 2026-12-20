@@ -19,7 +19,10 @@
   "career-studies": "キャリア（生き方）を学問として学ぶ",
   "experiential-learning": "就業・海外などの体験学習",
   "edu-psych-lab": "心理学実験演習",
-  "courses-tracks": "専修・コースに分かれて学ぶ"
+  "courses-tracks": "専修・コースに分かれて学ぶ",
+  "child-studies": "児童学（発達・社会臨床・創造文化）",
+  "childcare-training": "保育士・幼稚園教諭の養成（保育実習）",
+  "children-culture": "児童文化・児童文学・絵本"
  },
  "departments": [
   {
@@ -190,7 +193,7 @@
     {
      "concept": "experiential-learning",
      "label": "就業・海外などの体験学習",
-     "departments_with_it": 1
+     "departments_with_it": 2
     },
     {
      "concept": "lifelong-learning",
@@ -237,23 +240,80 @@
    "university": "jwu",
    "faculty": "人間社会学部",
    "department": "教育学科",
-   "year": null,
-   "required": [],
+   "year": 2026,
+   "required": [
+    "（必修の区別なし）科目一覧から: 教育学基礎演習、文献・量的・質的研究基礎演習、教育学演習、卒業論文",
+    "学校インターンシップ、教育フィールドワーク実践演習",
+    "教育哲学、日本教育史、教育思想史"
+   ],
    "tags": [],
    "reference": [],
-   "note": "学部のカリキュラムページがJavaScriptで表示され、科目一覧を取得できなかった。人間科学部（仮称）は設置予定で未公開。",
-   "source_url": null
+   "note": "科目ナンバリングの授業科目一覧から読んだ（必修の区別は載っていない）。一覧の先頭に並ぶ学科の基礎科目と、科目コードの分野の多さから分野を弱いタグにした。",
+   "source_url": null,
+   "weak_tags": [
+    "research-methods-edu",
+    "edu-foundations",
+    "experiential-learning",
+    "seminar-thesis"
+   ],
+   "source_note": "日本女子大学 科目ナンバリング（学科別の授業科目一覧、2026年度、ユーザー提供）",
+   "features": [],
+   "weak_features": [
+    {
+     "concept": "experiential-learning",
+     "label": "就業・海外などの体験学習",
+     "departments_with_it": 2
+    },
+    {
+     "concept": "research-methods-edu",
+     "label": "教育学研究法・調査実習",
+     "departments_with_it": 2
+    }
+   ],
+   "standard_type": true,
+   "shared_with_some": []
   },
   {
    "university": "jwu",
    "faculty": "家政学部",
    "department": "児童学科",
-   "year": null,
-   "required": [],
+   "year": 2026,
+   "required": [
+    "（必修の区別なし）科目一覧から: 先端児童学序説、児童学総論、フィールドワーク演習（創造・文化／社会・臨床）",
+    "発達心理学、子どもの保健、保育内容演習、乳児保育、保育実習",
+    "児童文化、児童文学、絵本学概論",
+    "卒業論文"
+   ],
    "tags": [],
    "reference": [],
-   "note": "学部のカリキュラムページがJavaScriptで表示され、科目一覧を取得できなかった。人間科学部（仮称）は設置予定で未公開。",
-   "source_url": null
+   "note": "科目ナンバリングの授業科目一覧から読んだ（必修の区別は載っていない）。一覧の先頭に並ぶ学科の基礎科目と、科目コードの分野の多さから分野を弱いタグにした。",
+   "source_url": null,
+   "weak_tags": [
+    "child-studies",
+    "childcare-training",
+    "children-culture"
+   ],
+   "source_note": "日本女子大学 科目ナンバリング（学科別の授業科目一覧、2026年度、ユーザー提供）",
+   "features": [],
+   "weak_features": [
+    {
+     "concept": "child-studies",
+     "label": "児童学（発達・社会臨床・創造文化）",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "childcare-training",
+     "label": "保育士・幼稚園教諭の養成（保育実習）",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "children-culture",
+     "label": "児童文化・児童文学・絵本",
+     "departments_with_it": 1
+    }
+   ],
+   "standard_type": true,
+   "shared_with_some": []
   },
   {
    "university": "jwu",

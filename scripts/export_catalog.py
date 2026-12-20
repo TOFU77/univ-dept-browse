@@ -66,11 +66,14 @@ for f in sorted(glob.glob(os.path.join(ROOT, "data/curriculum/*.features.json"))
             "university": d["university"], "university_name": unis.get(d["university"], {}).get("name"),
             "faculty": d["faculty"], "department": d["department"], "year": d.get("year"),
             "status": "required" if d.get("tags") else ("weak_only" if d.get("weak_tags") else "no_data"),
-            "group_base": [x["concept"] for x in base if x["concept"] in (d.get("tags") or [])],
+            # 必修のない学科（weak_tags のみ）も、土台にあたる分野は「グループ共通の土台」に出す
+            "group_base": [x["concept"] for x in base if x["concept"] in (d.get("tags") or d.get("weak_tags") or [])],
             "features": [x["concept"] for x in ft.get("features", [])],
             "weak_features": [x["concept"] for x in ft.get("weak_features", [])],
             "standard_type": ft.get("standard_type", False) if d.get("tags") else None,
-            "shared_with_some": [x["concept"] for x in ft.get("shared_with_some", [])],
+            "shared_with_some": [x["concept"] for x in ft.get("shared_with_some", [])] or (
+                [t for t in d.get("weak_tags", []) if t not in {x["concept"] for x in base}
+                 and t not in {x["concept"] for x in ft.get("weak_features", [])}] if not d.get("tags") else []),
             "required": d.get("required", []),
             "research_focus": [x["name"] for x in rs.get("university_focus", [])],
             "national_top10": [f'{x["name"]}（{x["rank"]}位）' for x in rs.get("national_top10", [])],

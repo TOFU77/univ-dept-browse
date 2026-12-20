@@ -21,7 +21,10 @@
   "farm-stay": "ファームステイ・農場実習",
   "fieldwork": "フィールドワーク実習",
   "agri-lab": "農学の実験を積み上げる",
-  "seminar-thesis": "ゼミ・卒業論文（研究）が必修"
+  "seminar-thesis": "ゼミ・卒業論文（研究）が必修",
+  "food-development": "食品開発",
+  "dietitian": "管理栄養士の養成（臨床・公衆栄養）",
+  "human-physiology": "解剖生理学・生化学（人の体の仕組み）"
  },
  "departments": [
   {
@@ -115,34 +118,62 @@
    "university": "jwu",
    "faculty": "家政学部",
    "department": "食物学科",
-   "year": null,
-   "required": [],
+   "year": 2026,
+   "required": [
+    "（必修の区別なし）科目一覧から: 食物学専攻: 基礎化学、食品学、食品加工・貯蔵学、食品衛生学、食品開発学特論、食品栄養学基礎実験",
+    "管理栄養士専攻: 生化学、解剖生理学、病理学、臨床医学概論、社会・環境と健康"
+   ],
    "tags": [],
    "reference": [],
-   "note": "学部のカリキュラムページがJavaScriptで表示され、科目一覧を取得できなかった（食科学部は2025年度に家政学部食物学科から改組）。",
-   "source_url": null
+   "note": "科目ナンバリングの授業科目一覧から読んだ（必修の区別は載っていない）。一覧の先頭に並ぶ学科の基礎科目と、科目コードの分野の多さから分野を弱いタグにした。",
+   "source_url": null,
+   "weak_tags": [
+    "food-science",
+    "food-development",
+    "dietitian",
+    "human-physiology"
+   ],
+   "source_note": "日本女子大学 科目ナンバリング（学科別の授業科目一覧、2026年度、ユーザー提供）"
   },
   {
    "university": "jwu",
    "faculty": "食科学部",
    "department": "食科学科",
-   "year": null,
-   "required": [],
+   "year": 2026,
+   "required": [
+    "（必修の区別なし）科目一覧から: 食科学入門、基礎化学、食品学、食品工学、食品加工・貯蔵学、食品衛生学、微生物学",
+    "食品開発学特論・実践演習、食品栄養学基礎実験"
+   ],
    "tags": [],
    "reference": [],
-   "note": "学部のカリキュラムページがJavaScriptで表示され、科目一覧を取得できなかった（食科学部は2025年度に家政学部食物学科から改組）。",
-   "source_url": null
+   "note": "科目ナンバリングの授業科目一覧から読んだ（必修の区別は載っていない）。一覧の先頭に並ぶ学科の基礎科目と、科目コードの分野の多さから分野を弱いタグにした。",
+   "source_url": null,
+   "weak_tags": [
+    "food-science",
+    "food-development",
+    "microbiology"
+   ],
+   "source_note": "日本女子大学 科目ナンバリング（学科別の授業科目一覧、2026年度、ユーザー提供）"
   },
   {
    "university": "jwu",
    "faculty": "食科学部",
    "department": "栄養学科",
-   "year": null,
-   "required": [],
+   "year": 2026,
+   "required": [
+    "（必修の区別なし）科目一覧から: 基礎栄養生理学、生化学、栄養生化学実験、解剖生理学、解剖学実験、生理学実験",
+    "臨床医学概論・各論、社会・環境と健康、運動生理学"
+   ],
    "tags": [],
    "reference": [],
-   "note": "学部のカリキュラムページがJavaScriptで表示され、科目一覧を取得できなかった（食科学部は2025年度に家政学部食物学科から改組）。",
-   "source_url": null
+   "note": "科目ナンバリングの授業科目一覧から読んだ（必修の区別は載っていない）。一覧の先頭に並ぶ学科の基礎科目と、科目コードの分野の多さから分野を弱いタグにした。",
+   "source_url": null,
+   "weak_tags": [
+    "dietitian",
+    "human-physiology",
+    "life-molecular"
+   ],
+   "source_note": "日本女子大学 科目ナンバリング（学科別の授業科目一覧、2026年度、ユーザー提供）"
   },
   {
    "university": "utokyo",

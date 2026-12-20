@@ -6,18 +6,34 @@
   "method": "docs/curriculum-concepts.md",
   "retrieved": "2026-12-20"
  },
- "concepts": {},
+ "concepts": {
+  "textile-materials": "衣材料学・繊維材料",
+  "apparel-design": "アパレル設計・生産・企画",
+  "clothing-culture": "衣生活文化論",
+  "kansei-ergonomics": "被服人間工学・感性工学"
+ },
  "departments": [
   {
    "university": "jwu",
    "faculty": "家政学部",
    "department": "被服学科",
-   "year": null,
-   "required": [],
+   "year": 2026,
+   "required": [
+    "（必修の区別なし）科目一覧から: 被服科学基礎論、衣生活文化論、衣服基礎実験・実習",
+    "衣材料学・繊維材料学と実験、高分子分析法",
+    "アパレル設計・生産論、アパレルデザイン論、アパレル企画論、被服人間工学、感性工学"
+   ],
    "tags": [],
    "reference": [],
-   "note": "学部のカリキュラムページがJavaScriptで表示され、科目一覧を取得できなかった。ファッションデザイン学部（仮称）は設置予定で未公開。",
-   "source_url": null
+   "note": "科目ナンバリングの授業科目一覧から読んだ（必修の区別は載っていない）。一覧の先頭に並ぶ学科の基礎科目と、科目コードの分野の多さから分野を弱いタグにした。",
+   "source_url": null,
+   "weak_tags": [
+    "textile-materials",
+    "apparel-design",
+    "clothing-culture",
+    "kansei-ergonomics"
+   ],
+   "source_note": "日本女子大学 科目ナンバリング（学科別の授業科目一覧、2026年度、ユーザー提供）"
   },
   {
    "university": "jwu",

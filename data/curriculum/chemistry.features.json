@@ -312,12 +312,27 @@
    "university": "jwu",
    "faculty": "理学部",
    "department": "化学生命科学科",
-   "year": null,
-   "required": [],
+   "year": 2026,
+   "required": [
+    "（必修の区別なし）科目一覧から: 理学部共通: 基礎数理、物理学概論・実験、化学概論・実験、生物学概論・実験、情報科学概論",
+    "学科: 物理化学、有機化学、分析化学、生命科学系の科目"
+   ],
    "tags": [],
    "reference": [],
-   "note": "学科のカリキュラムページがJavaScriptで表示され、科目一覧を取得できなかった。",
-   "source_url": "https://www.jwu.ac.jp/unv/academics/science/curriculum/curriculum.html"
+   "note": "科目ナンバリングの授業科目一覧から読んだ（必修の区別は載っていない）。一覧の先頭に並ぶ学科の基礎科目と、科目コードの分野の多さから分野を弱いタグにした。",
+   "source_url": null,
+   "weak_tags": [
+    "physical-chem",
+    "organic-chem",
+    "analytical-chem",
+    "biochem",
+    "math-physics-basics"
+   ],
+   "source_note": "日本女子大学 科目ナンバリング（学科別の授業科目一覧、2026年度、ユーザー提供）",
+   "features": [],
+   "weak_features": [],
+   "standard_type": true,
+   "shared_with_some": []
   },
   {
    "university": "utokyo",

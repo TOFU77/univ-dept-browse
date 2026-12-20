@@ -4,7 +4,7 @@
   "generated_by": "scripts/concept_kaken_map.py",
   "retrieved": "2026-12-20",
   "stats": {
-   "override": 622,
+   "override": 635,
    "match": 0,
    "cross": 0,
    "fallback": 0,
@@ -4241,6 +4241,122 @@
     "how": "manual"
    }
   ],
-  "welfare-community/faculty-intro": []
+  "welfare-community/faculty-intro": [],
+  "agriculture-food/food-development": [
+   {
+    "code": "38050",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "agriculture-food/dietitian": [
+   {
+    "code": "59040",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "agriculture-food/human-physiology": [
+   {
+    "code": "59040",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "home-economics/textile-materials": [
+   {
+    "code": "08030",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "home-economics/apparel-design": [
+   {
+    "code": "08030",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "90010",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "home-economics/clothing-culture": [
+   {
+    "code": "08030",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "home-economics/kansei-ergonomics": [
+   {
+    "code": "08030",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "economics/household-economics": [
+   {
+    "code": "08030",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "07040",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "education/child-studies": [
+   {
+    "code": "09030",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "education/childcare-training": [
+   {
+    "code": "09030",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "education/children-culture": [
+   {
+    "code": "09030",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "02050",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "architecture-civil/housing-life": [
+   {
+    "code": "08030",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "23030",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "history-geography/folklore-religion": [
+   {
+    "code": "04030",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "01030",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ]
  }
 }
