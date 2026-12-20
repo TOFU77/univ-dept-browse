@@ -1,0 +1,825 @@
+{
+ "_meta": {
+  "group_id": "architecture-civil",
+  "group_name": "建築・都市・土木",
+  "description": "学科ごとの『全員が通る科目』（必修・選択必修の中心・入口の仕組み）と、それを概念にそろえたタグ。",
+  "method": "docs/curriculum-concepts.md",
+  "retrieved": "2026-12-20"
+ },
+ "concepts": {
+  "design-studio": "設計製図（スタジオ）",
+  "arch-history": "建築史・意匠",
+  "arch-planning": "建築計画・都市計画",
+  "structure": "構造力学・建築構造",
+  "materials-construction": "建築材料・施工",
+  "environment-equip": "建築環境・設備（熱・光・音・空気）",
+  "law": "建築法規",
+  "disaster": "防災",
+  "structural-mech": "構造力学（土木）",
+  "hydraulics": "水理学",
+  "soil": "土質・地盤",
+  "concrete": "コンクリート工学",
+  "survey": "測量",
+  "civil-planning": "土木計画・交通・景観",
+  "water-env": "水環境・環境工学",
+  "earth-resources": "地球科学・資源",
+  "field-practice": "現場実習・プロジェクト演習",
+  "civil-lab": "土木の実験（構造・水理・土質・コンクリート）",
+  "arch-lab": "建築の実験",
+  "drawing-intro": "図学・設計基礎",
+  "digital-design": "デジタルデザイン・CAD・BIM",
+  "programming": "プログラミング",
+  "math-physics-basics": "数学・物理の基礎も必修",
+  "intro-overview": "学科の概論・入門（入口の科目）",
+  "career-ethics": "キャリア・技術者倫理",
+  "colloquium": "ゼミ・セミナー",
+  "seminar-thesis": "卒業研究・卒業設計が必修",
+  "research-project": "研究プロジェクト（学士課程の研究体験）"
+ },
+ "departments": [
+  {
+   "university": "waseda",
+   "faculty": "創造理工学部",
+   "department": "建築学科",
+   "year": 2022,
+   "required": [
+    "創造理工リテラシー、建築と社会、建築意匠と歴史、建築と建築工学、建築設計原論",
+    "建築表現Ⅰ〜Ⅲ、設計製図Ⅰ・Ⅱ、建築構造製図、建築環境設備製図",
+    "建築静力学1・2、建築構造法Ⅰ、構造計画、建築材料Ⅰ、建築施工法Ⅰ、建築生産マネジメント",
+    "都市計画、景観設計、建築・都市と環境、建築環境学、設備防災計画、建築法規",
+    "卒業論文、卒業計画"
+   ],
+   "tags": [
+    "intro-overview",
+    "arch-history",
+    "design-studio",
+    "structure",
+    "materials-construction",
+    "arch-planning",
+    "environment-equip",
+    "disaster",
+    "law",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": "公開されている学部要項は2022年度版（最新版はMyWasedaのログインが必要）。 創造理工学部。",
+   "source_url": "https://www.waseda.jp/fsci/assets/uploads/2022/02/27_Student-Handbook-2022.pdf",
+   "features": [
+    {
+     "concept": "disaster",
+     "label": "防災",
+     "departments_with_it": 2
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "arch-history",
+     "label": "建築史・意匠",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "arch-planning",
+     "label": "建築計画・都市計画",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "environment-equip",
+     "label": "建築環境・設備（熱・光・音・空気）",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "materials-construction",
+     "label": "建築材料・施工",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "structure",
+     "label": "構造力学・建築構造",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "design-studio",
+     "label": "設計製図（スタジオ）",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "law",
+     "label": "建築法規",
+     "departments_with_it": 4
+    }
+   ]
+  },
+  {
+   "university": "waseda",
+   "faculty": "創造理工学部",
+   "department": "社会環境工学科",
+   "year": 2022,
+   "required": [
+    "創造理工リテラシー、空間デザイン、構造デザイン、計画基礎手法、計画システム",
+    "構造力学A〜D、水理学A・B、土質力学A・B、環境材料学、コンクリート構造学A、水環境工学",
+    "社会環境工学実験、コンクリート実験、水理・水質実験、構造実験、土質実験",
+    "卒業論文又は計画"
+   ],
+   "tags": [
+    "intro-overview",
+    "structural-mech",
+    "hydraulics",
+    "soil",
+    "concrete",
+    "civil-planning",
+    "water-env",
+    "civil-lab",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": "公開されている学部要項は2022年度版（最新版はMyWasedaのログインが必要）。 創造理工学部。",
+   "source_url": "https://www.waseda.jp/fsci/assets/uploads/2022/02/27_Student-Handbook-2022.pdf",
+   "features": [
+    {
+     "concept": "concrete",
+     "label": "コンクリート工学",
+     "departments_with_it": 2
+    },
+    {
+     "concept": "soil",
+     "label": "土質・地盤",
+     "departments_with_it": 2
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "civil-planning",
+     "label": "土木計画・交通・景観",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "hydraulics",
+     "label": "水理学",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "structural-mech",
+     "label": "構造力学（土木）",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "water-env",
+     "label": "水環境・環境工学",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "civil-lab",
+     "label": "土木の実験（構造・水理・土質・コンクリート）",
+     "departments_with_it": 5
+    }
+   ]
+  },
+  {
+   "university": "waseda",
+   "faculty": "創造理工学部",
+   "department": "環境資源工学科",
+   "year": 2022,
+   "required": [
+    "創造理工リテラシー、環境資源工学の展望、環境資源と社会、環境資源経済論",
+    "地球科学A・B、地球物質科学、地殻情報工学概論、地球科学実験A・B",
+    "化学熱力学、応用物理化学及び演習A、無機分析化学実験、材料力学B、電磁気学A・B、応用数学及び演習",
+    "環境保全工学概論、資源循環工学概論、開発環境工学概論、素材プロセス工学概論",
+    "環境資源工学実験A・B、卒業論文"
+   ],
+   "tags": [
+    "intro-overview",
+    "earth-resources",
+    "water-env",
+    "math-physics-basics",
+    "civil-lab",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": "公開されている学部要項は2022年度版（最新版はMyWasedaのログインが必要）。 創造理工学部。資源・地球科学と化学をまたぐ学科。",
+   "source_url": "https://www.waseda.jp/fsci/assets/uploads/2022/02/27_Student-Handbook-2022.pdf",
+   "features": [
+    {
+     "concept": "earth-resources",
+     "label": "地球科学・資源",
+     "departments_with_it": 1
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "math-physics-basics",
+     "label": "数学・物理の基礎も必修",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "water-env",
+     "label": "水環境・環境工学",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "civil-lab",
+     "label": "土木の実験（構造・水理・土質・コンクリート）",
+     "departments_with_it": 5
+    }
+   ]
+  },
+  {
+   "university": "tus",
+   "faculty": "工学部",
+   "department": "建築学科",
+   "year": 2026,
+   "required": [
+    "線形代数1・2、微分積分1・2、物理学1・2、デジタルデザイン、プログラミング概論",
+    "設計基礎1・2、図学、建築概論、設計製図1・2",
+    "建築計画1・2、日本建築史、世界建築史、構法計画A、建築施工、建築法規",
+    "建築音・光環境1、建築熱・空気環境1・2、建築設備概論",
+    "力学基礎及び同演習、材料力学及び同演習、建築材料1、金属系構造1、コンクリート系構造、建築振動1",
+    "卒業研究及び卒業制作1・2"
+   ],
+   "tags": [
+    "math-physics-basics",
+    "digital-design",
+    "programming",
+    "drawing-intro",
+    "intro-overview",
+    "design-studio",
+    "arch-planning",
+    "arch-history",
+    "materials-construction",
+    "law",
+    "environment-equip",
+    "structure",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": "工学部。科目系統図（画像）から読み取り。",
+   "source_url": "https://www.tus.ac.jp/academics/subject_system/files/ko_arc_fac_system_2026.pdf",
+   "features": [
+    {
+     "concept": "digital-design",
+     "label": "デジタルデザイン・CAD・BIM",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "drawing-intro",
+     "label": "図学・設計基礎",
+     "departments_with_it": 2
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "arch-history",
+     "label": "建築史・意匠",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "arch-planning",
+     "label": "建築計画・都市計画",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "environment-equip",
+     "label": "建築環境・設備（熱・光・音・空気）",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "materials-construction",
+     "label": "建築材料・施工",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "math-physics-basics",
+     "label": "数学・物理の基礎も必修",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "programming",
+     "label": "プログラミング",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "structure",
+     "label": "構造力学・建築構造",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "design-studio",
+     "label": "設計製図（スタジオ）",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "law",
+     "label": "建築法規",
+     "departments_with_it": 4
+    }
+   ]
+  },
+  {
+   "university": "tus",
+   "faculty": "創域理工学部",
+   "department": "建築学科",
+   "year": 2026,
+   "required": [
+    "建築学入門、建築学研究入門、近現代建築史、建築計画1・2、都市デザイン、設計製図1〜3、建築法規",
+    "建築構造力学1・2、構造設計法概論、鉄骨構造、鉄筋コンクリート構造",
+    "建築環境工学1、建築設備、建築環境実験1、建築材料1、建築材料実験、建築防災概論、建築防災設計、建築施工1",
+    "卒業研究1・2"
+   ],
+   "tags": [
+    "intro-overview",
+    "arch-history",
+    "arch-planning",
+    "design-studio",
+    "law",
+    "structure",
+    "environment-equip",
+    "materials-construction",
+    "disaster",
+    "arch-lab",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": "創域理工学部。科目系統図の赤字（必修）を読み取り。防災が必修に入る。",
+   "source_url": "https://www.tus.ac.jp/academics/subject_system/files/riko_arc_fac_system_2026.pdf",
+   "features": [
+    {
+     "concept": "arch-lab",
+     "label": "建築の実験",
+     "departments_with_it": 2
+    },
+    {
+     "concept": "disaster",
+     "label": "防災",
+     "departments_with_it": 2
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "arch-history",
+     "label": "建築史・意匠",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "arch-planning",
+     "label": "建築計画・都市計画",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "environment-equip",
+     "label": "建築環境・設備（熱・光・音・空気）",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "materials-construction",
+     "label": "建築材料・施工",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "structure",
+     "label": "構造力学・建築構造",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "design-studio",
+     "label": "設計製図（スタジオ）",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "law",
+     "label": "建築法規",
+     "departments_with_it": 4
+    }
+   ]
+  },
+  {
+   "university": "tus",
+   "faculty": "創域理工学部",
+   "department": "社会基盤工学科",
+   "year": 2026,
+   "required": [
+    "微分積分学1・2、代数学1・2、コンピュータ概論、プログラミング演習（基礎）・（応用）、図学",
+    "土木工学概論、現代における土木建設技術の役割と展望",
+    "材料力学1、土質力学1、水理学1、コンクリート工学、コンクリート構造物の設計、測量学、環境工学概論、土木計画学",
+    "構造力学実験、コンクリート工学実験、土質工学実験、水理学実験、測量学実習、環境工学実験、土木計画学実習",
+    "卒業研究1・2"
+   ],
+   "tags": [
+    "math-physics-basics",
+    "programming",
+    "drawing-intro",
+    "intro-overview",
+    "structural-mech",
+    "soil",
+    "hydraulics",
+    "concrete",
+    "survey",
+    "water-env",
+    "civil-planning",
+    "civil-lab",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": "創域理工学部。授業科目の流れ表の赤字（必修）を読み取り。",
+   "source_url": "https://www.tus.ac.jp/academics/subject_system/files/riko_civ_fac_system_2026.pdf",
+   "features": [
+    {
+     "concept": "concrete",
+     "label": "コンクリート工学",
+     "departments_with_it": 2
+    },
+    {
+     "concept": "drawing-intro",
+     "label": "図学・設計基礎",
+     "departments_with_it": 2
+    },
+    {
+     "concept": "soil",
+     "label": "土質・地盤",
+     "departments_with_it": 2
+    },
+    {
+     "concept": "survey",
+     "label": "測量",
+     "departments_with_it": 2
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "civil-planning",
+     "label": "土木計画・交通・景観",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "hydraulics",
+     "label": "水理学",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "math-physics-basics",
+     "label": "数学・物理の基礎も必修",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "programming",
+     "label": "プログラミング",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "structural-mech",
+     "label": "構造力学（土木）",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "water-env",
+     "label": "水環境・環境工学",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "civil-lab",
+     "label": "土木の実験（構造・水理・土質・コンクリート）",
+     "departments_with_it": 5
+    }
+   ]
+  },
+  {
+   "university": "meiji",
+   "faculty": "理工学部",
+   "department": "建築学科",
+   "year": 2027,
+   "required": [
+    "必修（2年次以降の表）: 建築法規と社会、卒業研究・卒業設計1・2",
+    "選択必修（分野ごと）: ゼミナール、建築設計総合、建築意匠論、建築史、地域・都市デザイン、鉄筋コンクリート・鋼・木質構造、構造解析、建築材料、建築生産、音・空気環境、設備"
+   ],
+   "tags": [
+    "law",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": "ガイドブックの科目アイコンを読み取り。多くが分野ごとの選択必修。",
+   "source_url": "https://www.meiji.ac.jp/koho/guidebook/undergraduate/2027_05_sst.pdf",
+   "weak_tags": [
+    "design-studio",
+    "arch-history",
+    "arch-planning",
+    "structure",
+    "materials-construction",
+    "environment-equip"
+   ],
+   "features": [],
+   "weak_features": [],
+   "standard_type": true,
+   "shared_with_some": [
+    {
+     "concept": "law",
+     "label": "建築法規",
+     "departments_with_it": 4
+    }
+   ]
+  },
+  {
+   "university": "chuo",
+   "faculty": "社会理工学部",
+   "department": "都市環境学科",
+   "year": 2024,
+   "required": [
+    "フレッシュマンセミナー、固体・流体の科学、情報科学",
+    "水理学1、構造力学1、力学実験、現場実習、キャリアデザインと倫理",
+    "卒業研究Ⅰ・Ⅱ",
+    "選択必修: 流体力学、材料力学、構造力学2、地盤工学、コンクリート、鉄筋コンクリート構造、空間デザイン演習ほか"
+   ],
+   "tags": [
+    "colloquium",
+    "programming",
+    "hydraulics",
+    "structural-mech",
+    "civil-lab",
+    "field-practice",
+    "career-ethics",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": "中央 社会理工学部（2026年度改組）。旧理工学部の2024年度入学生用マップ（画像）から。 環境クリエイターコース版。",
+   "source_url": "https://www.chuo-u.ac.jp/uploads/2024/03/academics_faculties_science_guide_curriculum_2024curriculum_03_02.pdf",
+   "weak_tags": [
+    "soil",
+    "concrete"
+   ],
+   "features": [
+    {
+     "concept": "colloquium",
+     "label": "ゼミ・セミナー",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "career-ethics",
+     "label": "キャリア・技術者倫理",
+     "departments_with_it": 2
+    },
+    {
+     "concept": "field-practice",
+     "label": "現場実習・プロジェクト演習",
+     "departments_with_it": 2
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "hydraulics",
+     "label": "水理学",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "programming",
+     "label": "プログラミング",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "structural-mech",
+     "label": "構造力学（土木）",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "civil-lab",
+     "label": "土木の実験（構造・水理・土質・コンクリート）",
+     "departments_with_it": 5
+    }
+   ]
+  },
+  {
+   "university": "hosei",
+   "faculty": "デザイン工学部",
+   "department": "建築学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "法政のカリキュラムマップは必修区分が記号の色だけで示され、機械的に読み取れなかった（要確認）。",
+   "source_url": null
+  },
+  {
+   "university": "hosei",
+   "faculty": "デザイン工学部",
+   "department": "都市環境デザイン工学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "法政のカリキュラムマップは必修区分が記号の色だけで示され、機械的に読み取れなかった（要確認）。",
+   "source_url": null
+  },
+  {
+   "university": "jwu",
+   "faculty": "建築デザイン学部",
+   "department": "建築デザイン学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "学部のカリキュラムページがJavaScriptで表示され、科目一覧を取得できなかった。",
+   "source_url": null
+  },
+  {
+   "university": "jwu",
+   "faculty": "家政学部",
+   "department": "住居学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "2024年度に建築デザイン学部へ改組（住居学科は募集停止）とみられ要確認。",
+   "source_url": null
+  },
+  {
+   "university": "utokyo",
+   "faculty": "工学部",
+   "department": "社会基盤学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "東大工学部の学科別必修は工学部便覧（UTokyo Accountのログインが必要）にあり、公開資料で確認できなかった。",
+   "source_url": null
+  },
+  {
+   "university": "utokyo",
+   "faculty": "工学部",
+   "department": "建築学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "東大工学部の学科別必修は工学部便覧（UTokyo Accountのログインが必要）にあり、公開資料で確認できなかった。",
+   "source_url": null
+  },
+  {
+   "university": "utokyo",
+   "faculty": "工学部",
+   "department": "都市工学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "東大工学部の学科別必修は工学部便覧（UTokyo Accountのログインが必要）にあり、公開資料で確認できなかった。",
+   "source_url": null
+  },
+  {
+   "university": "isct",
+   "faculty": "環境・社会理工学院",
+   "department": "建築学系",
+   "year": 2025,
+   "required": [
+    "建築設計製図第一〜第三、建築学実験第一・第二",
+    "研究プロジェクト、学士特定課題研究"
+   ],
+   "tags": [
+    "design-studio",
+    "arch-lab",
+    "research-project",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": "学修案内2025の◎（必修）科目。科学大は全系で「研究プロジェクト」と「学士特定課題研究」が必修。",
+   "source_url": "https://www.titech.ac.jp/guide/guide_2025/gakubu1/pdf/26-15.pdf",
+   "features": [
+    {
+     "concept": "arch-lab",
+     "label": "建築の実験",
+     "departments_with_it": 2
+    },
+    {
+     "concept": "research-project",
+     "label": "研究プロジェクト（学士課程の研究体験）",
+     "departments_with_it": 2
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "design-studio",
+     "label": "設計製図（スタジオ）",
+     "departments_with_it": 4
+    }
+   ]
+  },
+  {
+   "university": "isct",
+   "faculty": "環境・社会理工学院",
+   "department": "土木・環境工学系",
+   "year": 2025,
+   "required": [
+    "都市・交通計画プロジェクト演習、景観設計演習、測量学実習",
+    "構造力学・水理学実験第一、コンクリート・地盤工学実験第一",
+    "土木史・土木技術者倫理",
+    "研究プロジェクト、学士特定課題研究"
+   ],
+   "tags": [
+    "civil-planning",
+    "field-practice",
+    "survey",
+    "civil-lab",
+    "career-ethics",
+    "research-project",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": "学修案内2025の◎（必修）科目。科学大は全系で「研究プロジェクト」と「学士特定課題研究」が必修。",
+   "source_url": "https://www.titech.ac.jp/guide/guide_2025/gakubu1/pdf/26-16.pdf",
+   "features": [
+    {
+     "concept": "career-ethics",
+     "label": "キャリア・技術者倫理",
+     "departments_with_it": 2
+    },
+    {
+     "concept": "field-practice",
+     "label": "現場実習・プロジェクト演習",
+     "departments_with_it": 2
+    },
+    {
+     "concept": "research-project",
+     "label": "研究プロジェクト（学士課程の研究体験）",
+     "departments_with_it": 2
+    },
+    {
+     "concept": "survey",
+     "label": "測量",
+     "departments_with_it": 2
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "civil-planning",
+     "label": "土木計画・交通・景観",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "civil-lab",
+     "label": "土木の実験（構造・水理・土質・コンクリート）",
+     "departments_with_it": 5
+    }
+   ]
+  }
+ ],
+ "_analysis": {
+  "departments_with_data": 10,
+  "base_threshold": 0.6,
+  "rare_threshold": 2,
+  "base": [
+   {
+    "concept": "seminar-thesis",
+    "label": "卒業研究・卒業設計が必修",
+    "departments_with_it": 10
+   },
+   {
+    "concept": "intro-overview",
+    "label": "学科の概論・入門（入口の科目）",
+    "departments_with_it": 6
+   }
+  ],
+  "concept_counts": {
+   "seminar-thesis": 10,
+   "intro-overview": 6,
+   "civil-lab": 5,
+   "design-studio": 4,
+   "law": 4,
+   "arch-history": 3,
+   "arch-planning": 3,
+   "civil-planning": 3,
+   "environment-equip": 3,
+   "hydraulics": 3,
+   "materials-construction": 3,
+   "math-physics-basics": 3,
+   "programming": 3,
+   "structural-mech": 3,
+   "structure": 3,
+   "water-env": 3,
+   "arch-lab": 2,
+   "career-ethics": 2,
+   "concrete": 2,
+   "disaster": 2,
+   "drawing-intro": 2,
+   "field-practice": 2,
+   "research-project": 2,
+   "soil": 2,
+   "survey": 2,
+   "colloquium": 1,
+   "digital-design": 1,
+   "earth-resources": 1
+  }
+ }
+}

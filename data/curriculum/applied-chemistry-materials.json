@@ -1,0 +1,395 @@
+{
+ "_meta": {
+  "group_id": "applied-chemistry-materials",
+  "group_name": "応用化学・材料",
+  "description": "学科ごとの『全員が通る科目』（必修・選択必修の中心・入口の仕組み）と、それを概念にそろえたタグ。",
+  "method": "docs/curriculum-concepts.md",
+  "retrieved": "2026-12-20"
+ },
+ "concepts": {
+  "physical-chem": "物理化学",
+  "organic-chem": "有機化学",
+  "inorganic-chem": "無機化学",
+  "analytical-chem": "分析化学",
+  "polymer": "高分子化学",
+  "biochem": "生化学・生体物質",
+  "chem-eng": "化学工学（プロセス・反応工学）",
+  "materials-sci": "材料科学（材料の力学・物理・熱力学）",
+  "quantum-materials": "量子力学・量子化学",
+  "chem-info": "化学情報処理・計算化学",
+  "chem-lab": "化学実験を学期ごとに積み上げる",
+  "materials-lab": "材料工学実験",
+  "math-physics-basics": "数学・物理の基礎も必修",
+  "bio-basics": "生物学の基礎も必修",
+  "design-thinking": "デザイン思考",
+  "medical-eng": "医療・生体の工学（生理学・バイオマテリアル）",
+  "mechanics-basics": "力学（質点・剛体）",
+  "green-env": "環境化学・グリーンケミストリ",
+  "intro-overview": "学科の概論・フロンティア（入口の科目）",
+  "colloquium": "輪講・ゼミ",
+  "seminar-thesis": "卒業研究が必修",
+  "research-project": "研究プロジェクト（学士課程の研究体験）"
+ },
+ "departments": [
+  {
+   "university": "waseda",
+   "faculty": "先進理工学部",
+   "department": "応用化学科",
+   "year": 2022,
+   "required": [
+    "応用化学入門、応用化学総論、化学数学A・B、応用化学基礎演習A〜D",
+    "無機化学A・B、有機化学A・B、物理化学A・B、分析化学A・B、化学工学A・B、生物化学",
+    "無機・分析化学実験Ⅰ・Ⅱ、有機化学基礎実験・実験、化学工学基礎実験、物理化学実験、応用化学実験Ⅰ・Ⅱ、工業化学実験Ⅰ、化学工学実験Ⅰ",
+    "応用化学専門演習、卒業論文"
+   ],
+   "tags": [
+    "intro-overview",
+    "math-physics-basics",
+    "inorganic-chem",
+    "organic-chem",
+    "physical-chem",
+    "analytical-chem",
+    "chem-eng",
+    "biochem",
+    "chem-lab",
+    "colloquium",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": "公開されている学部要項は2022年度版（最新版はMyWasedaのログインが必要）。",
+   "source_url": "https://www.waseda.jp/fsci/assets/uploads/2022/02/28_Student-Handbook-2022.pdf"
+  },
+  {
+   "university": "keio",
+   "faculty": "理工学部",
+   "department": "応用化学科",
+   "year": 2026,
+   "required": [
+    "2年次の学科必修: 物理化学基礎1〜3、分析化学基礎、無機化学基礎、有機化学基礎、高分子化学基礎、生体物質化学基礎",
+    "理工学基礎実験、基礎化学実験"
+   ],
+   "tags": [
+    "physical-chem",
+    "analytical-chem",
+    "inorganic-chem",
+    "organic-chem",
+    "polymer",
+    "biochem",
+    "chem-lab"
+   ],
+   "reference": [],
+   "note": "日吉（1・2年）の履修案内にある2年次の学科必修だけで判断（3・4年次の必修一覧は公開資料で見つからず）。全学科で基礎教育科目28単位と英語・もう1言語が必修。",
+   "source_url": "https://www.students.keio.ac.jp/hy/class/registration/files/h_rikou.pdf"
+  },
+  {
+   "university": "sophia",
+   "faculty": "理工学部",
+   "department": "物質生命理工学科",
+   "year": 2026,
+   "required": [
+    "理工共通Ⅰ群（必修）: 理工学概説、数学AⅠ・BⅠ、基礎物理学、基礎化学、基礎生物学、基礎情報学、数学演習Ⅰ、理工基礎実験・演習",
+    "学科コア（必修13単位）: 物質生命理工学（物理）・（化学）・（生物）、物質生命理工学実験A〜C、ゼミナールⅠ・Ⅱ、卒業研究Ⅰ・Ⅱ",
+    "選択必修: 化学実験・生物科学実験・物理学実験演習から各段階1科目"
+   ],
+   "tags": [
+    "math-physics-basics",
+    "bio-basics",
+    "intro-overview",
+    "chem-lab",
+    "colloquium",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": "物理・化学・生物をまたぐ学科で、講義の専門は選択。",
+   "source_url": "https://piloti.sophia.ac.jp/assets/uploads/2026/03/726c373f027a5599252936fa4228a898.pdf"
+  },
+  {
+   "university": "tus",
+   "faculty": "理学部第一部",
+   "department": "応用化学科",
+   "year": 2026,
+   "required": [
+    "物理化学1A・1B及び演習・2A・2B・3A・3B、無機化学1A・1B・2A・2B、理論無機化学、分析化学1・2、有機化学1A・1B・2〜4、生化学1",
+    "1年次化学実験、一般化学実験、無機及分析化学実験、物理化学実験、有機化学実験",
+    "数学1A〜2B及び演習、物理学1・2、化学1・2、化学のフロンティア",
+    "選択必修: 卒業研究、物理学実験・生物学実験ほか"
+   ],
+   "tags": [
+    "physical-chem",
+    "inorganic-chem",
+    "analytical-chem",
+    "organic-chem",
+    "biochem",
+    "chem-lab",
+    "math-physics-basics",
+    "intro-overview"
+   ],
+   "reference": [],
+   "note": "理学部第一部。科目系統図の色分けを読み取り。",
+   "source_url": "https://www.tus.ac.jp/academics/subject_system/files/ri1_app_che_fac_system_2026.pdf",
+   "weak_tags": [
+    "seminar-thesis"
+   ]
+  },
+  {
+   "university": "tus",
+   "faculty": "工学部",
+   "department": "工業化学科",
+   "year": 2026,
+   "required": [
+    "微分積分1・2、線形代数1・2、化学数学、物理学1・2、物理学実験1・2、化学1・2",
+    "基礎工業化学及び演習、工業化学通論、工業化学演習、物理化学基礎・物理化学1、無機化学1、分析化学、有機化学1・2、化学工学1・2",
+    "物理化学実験、無機・分析化学実験、有機工業化学実験1・2、化学工学実験1・2、工業化学実験1・2、工業化学特別実験",
+    "卒業研究1・2"
+   ],
+   "tags": [
+    "math-physics-basics",
+    "intro-overview",
+    "physical-chem",
+    "inorganic-chem",
+    "analytical-chem",
+    "organic-chem",
+    "chem-eng",
+    "chem-lab",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": "工学部。科目系統図の色分けを読み取り。",
+   "source_url": "https://www.tus.ac.jp/academics/subject_system/files/ko_ind_fac_system_2026.pdf"
+  },
+  {
+   "university": "tus",
+   "faculty": "創域理工学部",
+   "department": "先端化学科",
+   "year": 2026,
+   "required": [
+    "化学1A・1B・2A・2B及び演習、線形代数学1・2、微分積分学1・2、物理学A1・A2・B1・B2",
+    "化学実験、分析化学実験、無機化学実験、有機化学実験、物理化学実験",
+    "卒業研究",
+    "選択必修: 無機・有機・物理化学、量子化学、高分子化学など講義の中核"
+   ],
+   "tags": [
+    "math-physics-basics",
+    "chem-lab",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": "創域理工学部。科目系統図（画像）から読み取り。講義の中核は選択必修。",
+   "source_url": "https://www.tus.ac.jp/academics/subject_system/files/riko_app_che_fac_system_2026.pdf",
+   "weak_tags": [
+    "inorganic-chem",
+    "organic-chem",
+    "physical-chem",
+    "quantum-materials"
+   ]
+  },
+  {
+   "university": "tus",
+   "faculty": "先進工学部",
+   "department": "マテリアル創成工学科",
+   "year": 2026,
+   "required": [
+    "微分積分学1・2、線形代数学1・2、力学1・2、化学1・2、情報基礎、デザイン思考入門",
+    "マテリアル工学実験0〜4、材料のプロセスと機能",
+    "卒業研究、文献講読",
+    "選択必修: 材料の力学・物理・化学、熱力学、量子力学、固体構造解析ほか"
+   ],
+   "tags": [
+    "math-physics-basics",
+    "mechanics-basics",
+    "design-thinking",
+    "materials-lab",
+    "colloquium",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": "先進工学部。科目系統図（画像）から読み取り。",
+   "source_url": "https://www.tus.ac.jp/academics/subject_system/files/senshin_mat_fac_system_2026.pdf",
+   "weak_tags": [
+    "materials-sci",
+    "quantum-materials"
+   ]
+  },
+  {
+   "university": "tus",
+   "faculty": "先進工学部",
+   "department": "機能デザイン工学科",
+   "year": 2026,
+   "required": [
+    "微分積分学1・2、線形代数学1・2、応用数学、質点力学・剛体力学、電磁気学、物質化学、有機・無機化学、基礎生物学、生化学、プログラミング1・2",
+    "デザイン思考入門・基礎・応用・実践、機能デザイン実習、機能デザイン工学概論1〜3、機能デザイン工学実験1〜3",
+    "卒業研究",
+    "コース必修: メディカル機能工学（生理学、細胞工学、バイオマテリアル、ドラッグデリバリーほか）／運動機能工学（筋肉と神経の機能ほか）"
+   ],
+   "tags": [
+    "math-physics-basics",
+    "mechanics-basics",
+    "bio-basics",
+    "biochem",
+    "design-thinking",
+    "intro-overview",
+    "materials-lab",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": "先進工学部。科目系統図の色分けを読み取り。コース別の必修は弱いタグ。",
+   "source_url": "https://www.tus.ac.jp/academics/subject_system/files/senshin_kinoden_fac_system_2026.pdf",
+   "weak_tags": [
+    "medical-eng"
+   ]
+  },
+  {
+   "university": "meiji",
+   "faculty": "理工学部",
+   "department": "応用化学科",
+   "year": 2027,
+   "required": [
+    "必修（2年次以降の表）: 応用化学概論2、化学情報実験B〜D・2〜4、応用化学実験2〜4、ゼミナール1・2、卒業研究1・2",
+    "選択必修: 機器分析学、生物化学、高分子化学、化学統計熱力学、界面物理化学、化学工学2、固体化学2、構造化学、有機合成化学、物理有機化学ほか"
+   ],
+   "tags": [
+    "intro-overview",
+    "chem-info",
+    "chem-lab",
+    "colloquium",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": "ガイドブックの科目アイコンを読み取り。化学情報実験が特徴。",
+   "source_url": "https://www.meiji.ac.jp/koho/guidebook/undergraduate/2027_05_sst.pdf",
+   "weak_tags": [
+    "analytical-chem",
+    "polymer",
+    "physical-chem",
+    "chem-eng",
+    "organic-chem"
+   ]
+  },
+  {
+   "university": "chuo",
+   "faculty": "基幹理工学部",
+   "department": "応用化学科",
+   "year": 2026,
+   "required": [
+    "基礎（20単位必修）: 微分・積分1・2、物理1・2、物理実験、基礎物理化学、物理化学1",
+    "コア（32単位必修）: 基礎無機化学、無機化学1、基礎有機化学、有機化学1、化学情報処理、基礎化学工学、応用化学実験1〜4、卒業研究Ⅰ・Ⅱ",
+    "コア選択（30単位）: 物理化学2〜5、無機化学2・3、有機化学2〜4、分析化学、高分子化学、化学工学1・2ほか"
+   ],
+   "tags": [
+    "math-physics-basics",
+    "physical-chem",
+    "inorganic-chem",
+    "organic-chem",
+    "chem-info",
+    "chem-eng",
+    "chem-lab",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": "基幹理工学部。カリキュラム表（画像PDF）から読み取り。",
+   "source_url": "https://www.chuo-u.ac.jp/uploads/2026/03/academics_faculties_fundamental_guide_curriculum_2026hyou_03.pdf"
+  },
+  {
+   "university": "hosei",
+   "faculty": "生命科学部",
+   "department": "環境応用化学科",
+   "year": null,
+   "required": [
+    "学科の関連科目: グリーンケミストリ、環境安全化学、分析化学、機器分析学、物質構造化学、高分子化学、物質機能化学ほか"
+   ],
+   "tags": [],
+   "reference": [],
+   "note": "公開のカリキュラムマップには必修の印がない。学科のディプロマ・ポリシーと学科専用科目の分野を弱いタグにした。",
+   "source_url": "https://www.hosei.ac.jp/application/files/4215/7353/5609/curriculum_map_seimei.pdf",
+   "weak_tags": [
+    "green-env",
+    "analytical-chem",
+    "polymer"
+   ]
+  },
+  {
+   "university": "utokyo",
+   "faculty": "工学部",
+   "department": "マテリアル工学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "東大工学部の学科別必修は工学部便覧（UTokyo Accountのログインが必要）にあり、公開資料で確認できなかった。",
+   "source_url": null
+  },
+  {
+   "university": "utokyo",
+   "faculty": "工学部",
+   "department": "応用化学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "東大工学部の学科別必修は工学部便覧（UTokyo Accountのログインが必要）にあり、公開資料で確認できなかった。",
+   "source_url": null
+  },
+  {
+   "university": "utokyo",
+   "faculty": "工学部",
+   "department": "化学システム工学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "東大工学部の学科別必修は工学部便覧（UTokyo Accountのログインが必要）にあり、公開資料で確認できなかった。",
+   "source_url": null
+  },
+  {
+   "university": "utokyo",
+   "faculty": "工学部",
+   "department": "化学生命工学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "東大工学部の学科別必修は工学部便覧（UTokyo Accountのログインが必要）にあり、公開資料で確認できなかった。",
+   "source_url": null
+  },
+  {
+   "university": "isct",
+   "faculty": "物質理工学院",
+   "department": "材料系",
+   "year": 2025,
+   "required": [
+    "材料量子力学、材料熱力学、情報処理概論演習",
+    "材料科学実験（M, P, C）第一〜第三",
+    "研究プロジェクト、学士特定課題研究"
+   ],
+   "tags": [
+    "quantum-materials",
+    "materials-sci",
+    "chem-info",
+    "materials-lab",
+    "research-project",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": "学修案内2025の◎（必修）科目。科学大は全系で「研究プロジェクト」と「学士特定課題研究」が必修。",
+   "source_url": "https://www.titech.ac.jp/guide/guide_2025/gakubu1/pdf/26-10.pdf"
+  },
+  {
+   "university": "isct",
+   "faculty": "物質理工学院",
+   "department": "応用化学系",
+   "year": 2025,
+   "required": [
+    "応用化学実験第一〜第四",
+    "研究プロジェクト、学士特定課題研究"
+   ],
+   "tags": [
+    "chem-lab",
+    "research-project",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": "学修案内2025の◎（必修）科目。科学大は全系で「研究プロジェクト」と「学士特定課題研究」が必修。 講義はすべて選択（必修は実験と研究のみ）。",
+   "source_url": "https://www.titech.ac.jp/guide/guide_2025/gakubu1/pdf/26-11.pdf"
+  }
+ ]
+}

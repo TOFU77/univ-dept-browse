@@ -1,0 +1,486 @@
+{
+ "_meta": {
+  "group_id": "systems-management-eng",
+  "group_name": "経営工学・システム",
+  "description": "学科ごとの『全員が通る科目』（必修・選択必修の中心・入口の仕組み）と、それを概念にそろえたタグ。",
+  "method": "docs/curriculum-concepts.md",
+  "retrieved": "2026-12-20"
+ },
+ "concepts": {
+  "or": "オペレーションズ・リサーチ・最適化",
+  "stats": "統計解析・確率",
+  "production": "生産管理・生産工学",
+  "quality": "品質管理",
+  "human-factors": "人間工学",
+  "info-systems": "情報システム・プログラミング",
+  "management": "経営管理・経済性工学",
+  "modeling": "モデル化・分析・最適化の技術",
+  "systems": "システム工学・システム基礎",
+  "cps": "サイバーフィジカル・制御",
+  "design": "デザイン・ものづくり（機械・電気をまたぐ）",
+  "math-basics": "数学の基礎",
+  "physics-basics": "物理・化学の基礎と実験",
+  "ie-lab": "経営工学の実験・演習",
+  "intro-overview": "学科の概論（入口の科目）",
+  "gatekeeping": "指定科目の単位で進級を判定",
+  "colloquium": "輪講・ゼミ",
+  "seminar-thesis": "卒業研究が必修",
+  "research-project": "研究プロジェクト（学士課程の研究体験）"
+ },
+ "departments": [
+  {
+   "university": "waseda",
+   "faculty": "創造理工学部",
+   "department": "経営システム工学科",
+   "year": 2022,
+   "required": [
+    "創造理工リテラシー、経営システム工学総論、経営システム工学入門実験、システム基礎、情報数理基礎",
+    "統計解析法・演習、確率とその応用、基礎オペレーションズ・リサーチ・演習、品質マネジメント、生産管理学、生産工学基礎、人間工学概論、プロフィットマネジメント",
+    "情報処理基礎演習、情報システム開発演習、コンピュータ工学、メソッドエンジニアリング演習、生産システム工学実験、経営システム工学演習A・B",
+    "卒業研究演習、卒業研究"
+   ],
+   "tags": [
+    "intro-overview",
+    "systems",
+    "stats",
+    "or",
+    "quality",
+    "production",
+    "human-factors",
+    "management",
+    "info-systems",
+    "ie-lab",
+    "colloquium",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": "公開されている学部要項は2022年度版（最新版はMyWasedaのログインが必要）。 創造理工学部。",
+   "source_url": "https://www.waseda.jp/fsci/assets/uploads/2022/02/27_Student-Handbook-2022.pdf",
+   "features": [
+    {
+     "concept": "human-factors",
+     "label": "人間工学",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "management",
+     "label": "経営管理・経済性工学",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "production",
+     "label": "生産管理・生産工学",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "quality",
+     "label": "品質管理",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "colloquium",
+     "label": "輪講・ゼミ",
+     "departments_with_it": 2
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "info-systems",
+     "label": "情報システム・プログラミング",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "ie-lab",
+     "label": "経営工学の実験・演習",
+     "departments_with_it": 4
+    }
+   ]
+  },
+  {
+   "university": "keio",
+   "faculty": "理工学部",
+   "department": "管理工学科",
+   "year": 2026,
+   "required": [
+    "2年次の学科必修: 管理工学基礎演習Ⅰ・Ⅱ、理工学基礎実験",
+    "特別に指定された選択科目（12科目中20単位以上が卒業要件、進級判定にも使う）: インダストリアル・エンジニアリング、確率、管理工学用数学、経営管理論、プログラミング言語、アルゴリズム論、オペレーションズ・リサーチ第1、経済性工学、ソフトウェア工学、統計解析、人間工学Ⅰ、ビジネスエコノミクス第1"
+   ],
+   "tags": [
+    "ie-lab",
+    "physics-basics",
+    "gatekeeping"
+   ],
+   "reference": [],
+   "note": "日吉（1・2年）の履修案内にある2年次の学科必修だけで判断（3・4年次の必修一覧は公開資料で見つからず）。全学科で基礎教育科目28単位と英語・もう1言語が必修。",
+   "source_url": "https://www.students.keio.ac.jp/hy/class/registration/files/h_rikou.pdf",
+   "weak_tags": [
+    "or",
+    "stats",
+    "management",
+    "human-factors",
+    "info-systems",
+    "production"
+   ],
+   "features": [
+    {
+     "concept": "gatekeeping",
+     "label": "指定科目の単位で進級を判定",
+     "departments_with_it": 1
+    }
+   ],
+   "weak_features": [
+    {
+     "concept": "human-factors",
+     "label": "人間工学",
+     "departments_with_it": 2
+    },
+    {
+     "concept": "management",
+     "label": "経営管理・経済性工学",
+     "departments_with_it": 2
+    },
+    {
+     "concept": "production",
+     "label": "生産管理・生産工学",
+     "departments_with_it": 2
+    }
+   ],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "physics-basics",
+     "label": "物理・化学の基礎と実験",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "ie-lab",
+     "label": "経営工学の実験・演習",
+     "departments_with_it": 4
+    }
+   ]
+  },
+  {
+   "university": "keio",
+   "faculty": "理工学部",
+   "department": "システムデザイン工学科",
+   "year": 2026,
+   "required": [
+    "2年次の学科必修: システムデザイン工学概論、デザインリテラシー演習、システムデザイン工学基礎演習",
+    "回路とシステム第1、電磁気工学、熱流体システム第1、力学的モデリング、工学数学",
+    "プログラミング演習、理工学基礎実験"
+   ],
+   "tags": [
+    "intro-overview",
+    "design",
+    "systems",
+    "math-basics",
+    "info-systems",
+    "physics-basics",
+    "ie-lab"
+   ],
+   "reference": [],
+   "note": "日吉（1・2年）の履修案内にある2年次の学科必修だけで判断（3・4年次の必修一覧は公開資料で見つからず）。全学科で基礎教育科目28単位と英語・もう1言語が必修。",
+   "source_url": "https://www.students.keio.ac.jp/hy/class/registration/files/h_rikou.pdf",
+   "features": [
+    {
+     "concept": "design",
+     "label": "デザイン・ものづくり（機械・電気をまたぐ）",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "intro-overview",
+     "label": "学科の概論（入口の科目）",
+     "departments_with_it": 2
+    },
+    {
+     "concept": "math-basics",
+     "label": "数学の基礎",
+     "departments_with_it": 2
+    },
+    {
+     "concept": "systems",
+     "label": "システム工学・システム基礎",
+     "departments_with_it": 2
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "info-systems",
+     "label": "情報システム・プログラミング",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "physics-basics",
+     "label": "物理・化学の基礎と実験",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "ie-lab",
+     "label": "経営工学の実験・演習",
+     "departments_with_it": 4
+    }
+   ]
+  },
+  {
+   "university": "tus",
+   "faculty": "創域理工学部",
+   "department": "経営システム工学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "2026年度の科目系統図一覧に創域理工学部 経営システム工学科が見当たらない（改組の可能性）。要確認。",
+   "source_url": null
+  },
+  {
+   "university": "aoyama",
+   "faculty": "理工学部",
+   "department": "経営システム工学科",
+   "year": 2026,
+   "required": [
+    "理工学部共通の必修: 解析学ⅠA・B、線形代数ⅠA・B、物理基礎実験Ⅰ・Ⅱ、化学基礎実験、電気計測実験、ものづくり実習、情報処理実習",
+    "学科の必修: 分析技術入門、最適化技術入門、モデル化技術入門",
+    "計算機実習Ⅰ〜Ⅲ、モデル化技術実験、分析技術実験、最適化技術実験",
+    "経営システム工学輪講Ⅰ・Ⅱ、卒業研究Ⅰ・Ⅱ"
+   ],
+   "tags": [
+    "math-basics",
+    "physics-basics",
+    "modeling",
+    "or",
+    "stats",
+    "info-systems",
+    "ie-lab",
+    "colloquium",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": "分析・最適化・モデル化の3技術を入門・実験の両方で必修にしている。",
+   "source_url": "https://www.aoyama.ac.jp/wp-content/uploads/2026/03/2026授業要覧-理工学部.pdf",
+   "features": [
+    {
+     "concept": "modeling",
+     "label": "モデル化・分析・最適化の技術",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "colloquium",
+     "label": "輪講・ゼミ",
+     "departments_with_it": 2
+    },
+    {
+     "concept": "math-basics",
+     "label": "数学の基礎",
+     "departments_with_it": 2
+    },
+    {
+     "concept": "or",
+     "label": "オペレーションズ・リサーチ・最適化",
+     "departments_with_it": 2
+    },
+    {
+     "concept": "stats",
+     "label": "統計解析・確率",
+     "departments_with_it": 2
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "info-systems",
+     "label": "情報システム・プログラミング",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "physics-basics",
+     "label": "物理・化学の基礎と実験",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "ie-lab",
+     "label": "経営工学の実験・演習",
+     "departments_with_it": 4
+    }
+   ]
+  },
+  {
+   "university": "chuo",
+   "faculty": "社会理工学部",
+   "department": "人間総合理工学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "2024年度入学生用マップのURLが見つからず未取得。",
+   "source_url": null
+  },
+  {
+   "university": "hosei",
+   "faculty": "デザイン工学部",
+   "department": "システムデザイン学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "法政のカリキュラムマップは必修区分が記号の色だけで示され、機械的に読み取れなかった（要確認）。",
+   "source_url": null
+  },
+  {
+   "university": "hosei",
+   "faculty": "理工学部",
+   "department": "経営システム工学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "法政のカリキュラムマップは必修区分が記号の色だけで示され、機械的に読み取れなかった（要確認）。",
+   "source_url": null
+  },
+  {
+   "university": "hosei",
+   "faculty": "理工学部",
+   "department": "創生科学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "法政のカリキュラムマップは必修区分が記号の色だけで示され、機械的に読み取れなかった（要確認）。",
+   "source_url": null
+  },
+  {
+   "university": "utokyo",
+   "faculty": "工学部",
+   "department": "システム創成学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "東大工学部の学科別必修は工学部便覧（UTokyo Accountのログインが必要）にあり、公開資料で確認できなかった。",
+   "source_url": null
+  },
+  {
+   "university": "isct",
+   "faculty": "工学院",
+   "department": "システム制御系",
+   "year": 2025,
+   "required": [
+    "サイバーフィジカルソリューション",
+    "研究プロジェクト、学士特定課題研究"
+   ],
+   "tags": [
+    "cps",
+    "research-project",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": "学修案内2025の◎（必修）科目。科学大は全系で「研究プロジェクト」と「学士特定課題研究」が必修。",
+   "source_url": "https://www.titech.ac.jp/guide/guide_2025/gakubu1/pdf/26-06.pdf",
+   "features": [
+    {
+     "concept": "cps",
+     "label": "サイバーフィジカル・制御",
+     "departments_with_it": 1
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "research-project",
+     "label": "研究プロジェクト（学士課程の研究体験）",
+     "departments_with_it": 3
+    }
+   ]
+  },
+  {
+   "university": "isct",
+   "faculty": "工学院",
+   "department": "経営工学系",
+   "year": 2025,
+   "required": [
+    "研究プロジェクト（経営工学系）、学士特定課題研究"
+   ],
+   "tags": [
+    "research-project",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": "学修案内2025の◎（必修）科目。科学大は全系で「研究プロジェクト」と「学士特定課題研究」が必修。 系専門は選択必修。",
+   "source_url": "https://www.titech.ac.jp/guide/guide_2025/gakubu1/pdf/26-09.pdf",
+   "features": [],
+   "weak_features": [],
+   "standard_type": true,
+   "shared_with_some": [
+    {
+     "concept": "research-project",
+     "label": "研究プロジェクト（学士課程の研究体験）",
+     "departments_with_it": 3
+    }
+   ]
+  },
+  {
+   "university": "isct",
+   "faculty": "環境・社会理工学院",
+   "department": "融合理工学系",
+   "year": 2025,
+   "required": [
+    "研究プロジェクト、学士特定課題研究（全系共通の必修）"
+   ],
+   "tags": [
+    "research-project",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": "学修案内2025の◎（必修）科目。科学大は全系で「研究プロジェクト」と「学士特定課題研究」が必修。 融合理工学系の付表は文字化けで◎科目を読み取れず、全系共通の必修だけ記入。",
+   "source_url": "https://www.titech.ac.jp/guide/guide_2025/gakubu1/pdf/26-17.pdf",
+   "features": [],
+   "weak_features": [],
+   "standard_type": true,
+   "shared_with_some": [
+    {
+     "concept": "research-project",
+     "label": "研究プロジェクト（学士課程の研究体験）",
+     "departments_with_it": 3
+    }
+   ]
+  }
+ ],
+ "_analysis": {
+  "departments_with_data": 7,
+  "base_threshold": 0.6,
+  "rare_threshold": 2,
+  "base": [
+   {
+    "concept": "seminar-thesis",
+    "label": "卒業研究が必修",
+    "departments_with_it": 5
+   }
+  ],
+  "concept_counts": {
+   "seminar-thesis": 5,
+   "ie-lab": 4,
+   "info-systems": 3,
+   "physics-basics": 3,
+   "research-project": 3,
+   "colloquium": 2,
+   "intro-overview": 2,
+   "math-basics": 2,
+   "or": 2,
+   "stats": 2,
+   "systems": 2,
+   "cps": 1,
+   "design": 1,
+   "gatekeeping": 1,
+   "human-factors": 1,
+   "management": 1,
+   "modeling": 1,
+   "production": 1,
+   "quality": 1
+  }
+ }
+}
