@@ -124,3 +124,8 @@
 ### 2026-12-20 一覧の書き出し
 - ユーザー依頼で、全386学科の特色・研究の厚み・出典を data/export/catalog.json と catalog.csv に書き出した（scripts/export_catalog.py）。データを直したら再実行する。
 - 一行概説（summary列）の枠を追加（12/20 ユーザー依頼、言い換えは後回し）。`data/curriculum/concept-phrases.csv` の phrase 列（622概念、いまは空）に高校生向けの言い換えを書けば、`python3 scripts/export_catalog.py` で summary に反映される。概念が増えたら `scripts/concept_phrases_init.py` で行を足す（既存の phrase は残る）。
+
+### 2026-12-20 学科の入口リンク
+- data/links/department-links.json（scripts/build_links.py、Pythonのみ）。全386学科に学部公式ページ、339学科に必修を確認した資料、197学科にKAKENの研究者検索リンク（大学名＋特色の概念を検索語）。ゼミ・留学など学び方の概念は検索語にしない。
+- universities.json の上智・理科大・ICU・青学・科学大の学部URLを各校の学部一覧から補完。
+- シラバス検索の入口は未設定（大学ごとに要確認）。著名教授の個別リンクは公平な基準がないため、KAKEN検索で代える案。

@@ -40,6 +40,11 @@ def summarize(gid, base, ft, has_tags):
         parts.append(f"選んで学ぶ専門は{P(ft['weak_features'])}。")
     return "".join(parts) or None
 
+links = {}
+_lp = os.path.join(ROOT, "data/links/department-links.json")
+if os.path.exists(_lp):
+    links = {(d["university"], d["faculty"], d["department"]): d for d in J("data/links/department-links.json")["departments"]}
+
 rows = []
 for f in sorted(glob.glob(os.path.join(ROOT, "data/curriculum/*.features.json"))):
     gid = os.path.basename(f)[: -len(".features.json")]
@@ -65,6 +70,8 @@ for f in sorted(glob.glob(os.path.join(ROOT, "data/curriculum/*.features.json"))
             "research_focus": [x["name"] for x in rs.get("university_focus", [])],
             "national_top10": [f'{x["name"]}（{x["rank"]}位）' for x in rs.get("national_top10", [])],
             "note": d.get("note"), "source_url": d.get("source_url"),
+            "faculty_page": links.get(key, {}).get("faculty_page"),
+            "researcher_search": [f'{r["keyword"]} {r["url"]}' for r in links.get(key, {}).get("researchers", [])],
         })
 
 os.makedirs(os.path.join(ROOT, "data/export"), exist_ok=True)

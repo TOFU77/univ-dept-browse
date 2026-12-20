@@ -228,14 +228,14 @@
       "faculties": [
         {
           "name": "神学部",
-          "url": null,
+          "url": "https://www.sophia.ac.jp/jpn/academics/ug/ug_theo/",
           "departments": [
             "神学科"
           ]
         },
         {
           "name": "文学部",
-          "url": null,
+          "url": "https://www.sophia.ac.jp/jpn/academics/ug/ug_human/",
           "departments": [
             "哲学科",
             "史学科",
@@ -248,7 +248,7 @@
         },
         {
           "name": "総合人間科学部",
-          "url": null,
+          "url": "https://www.sophia.ac.jp/jpn/academics/ug/ug_hs/",
           "departments": [
             "教育学科",
             "心理学科",
@@ -259,7 +259,7 @@
         },
         {
           "name": "法学部",
-          "url": null,
+          "url": "https://www.sophia.ac.jp/jpn/academics/ug/ug_law/",
           "departments": [
             "法律学科",
             "国際関係法学科",
@@ -268,7 +268,7 @@
         },
         {
           "name": "経済学部",
-          "url": null,
+          "url": "https://www.sophia.ac.jp/jpn/academics/ug/ug_econ/",
           "departments": [
             "経済学科",
             "経営学科"
@@ -276,7 +276,7 @@
         },
         {
           "name": "外国語学部",
-          "url": null,
+          "url": "https://www.sophia.ac.jp/jpn/academics/ug/ug_fs/",
           "departments": [
             "英語学科",
             "ドイツ語学科",
@@ -288,21 +288,21 @@
         },
         {
           "name": "総合グローバル学部",
-          "url": null,
+          "url": "https://www.sophia.ac.jp/jpn/academics/ug/ug_gs/",
           "departments": [
             "総合グローバル学科"
           ]
         },
         {
           "name": "国際教養学部",
-          "url": null,
+          "url": "https://www.sophia.ac.jp/jpn/academics/ug/ug_la/",
           "departments": [
             "国際教養学科"
           ]
         },
         {
           "name": "理工学部",
-          "url": null,
+          "url": "https://www.sophia.ac.jp/jpn/academics/ug/ug_st/",
           "departments": [
             "物質生命理工学科",
             "機能創造理工学科",
@@ -322,7 +322,7 @@
       "faculties": [
         {
           "name": "理学部第一部",
-          "url": null,
+          "url": "https://www.tus.ac.jp/academics/faculty/sciencedivision1/",
           "departments": [
             "数学科",
             "物理学科",
@@ -335,7 +335,7 @@
         },
         {
           "name": "薬学部",
-          "url": null,
+          "url": "https://www.tus.ac.jp/academics/faculty/pharmaceuticalsciences/",
           "departments": [
             "薬学科",
             "生命創薬科学科"
@@ -343,14 +343,14 @@
         },
         {
           "name": "創域情報学部",
-          "url": null,
+          "url": "https://www.tus.ac.jp/academics/faculty/informationsciencetechnology/",
           "departments": [
             "情報理工学科"
           ]
         },
         {
           "name": "経営学部",
-          "url": null,
+          "url": "https://www.tus.ac.jp/academics/faculty/management/",
           "departments": [
             "経営学科",
             "ビジネスエコノミクス学科",
@@ -359,7 +359,7 @@
         },
         {
           "name": "工学部",
-          "url": null,
+          "url": "https://www.tus.ac.jp/academics/faculty/engineering/",
           "departments": [
             "建築学科",
             "工業化学科",
@@ -370,7 +370,7 @@
         },
         {
           "name": "創域理工学部",
-          "url": null,
+          "url": "https://www.tus.ac.jp/academics/faculty/sciencetechnology/",
           "departments": [
             "数理科学科",
             "先端物理学科",
@@ -386,7 +386,7 @@
         },
         {
           "name": "先進工学部",
-          "url": null,
+          "url": "https://www.tus.ac.jp/academics/faculty/industrialscience_technology/",
           "departments": [
             "電子システム工学科",
             "マテリアル創成工学科",
@@ -397,7 +397,7 @@
         },
         {
           "name": "理学部第二部",
-          "url": null,
+          "url": "https://www.tus.ac.jp/academics/faculty/sciencedivision2/",
           "departments": [
             "数学科",
             "物理学科",
@@ -417,7 +417,7 @@
       "faculties": [
         {
           "name": "教養学部",
-          "url": null,
+          "url": "https://www.icu.ac.jp/academics/undergraduate/",
           "departments": [
             "アーツ・サイエンス学科（31メジャー制）"
           ]
@@ -544,7 +544,7 @@
       "faculties": [
         {
           "name": "文学部",
-          "url": null,
+          "url": "https://www.aoyama.ac.jp/faculty/literature/",
           "departments": [
             "英米文学科",
             "フランス文学科",
@@ -555,7 +555,7 @@
         },
         {
           "name": "教育人間科学部",
-          "url": null,
+          "url": "https://www.aoyama.ac.jp/faculty/ephs/",
           "departments": [
             "教育学科",
             "心理学科"
@@ -563,7 +563,7 @@
         },
         {
           "name": "経済学部",
-          "url": null,
+          "url": "https://www.aoyama.ac.jp/faculty/economics/",
           "departments": [
             "経済学科",
             "現代経済デザイン学科"
@@ -571,7 +571,7 @@
         },
         {
           "name": "法学部",
-          "url": null,
+          "url": "https://www.aoyama.ac.jp/faculty/law/",
           "departments": [
             "法学科",
             "ヒューマンライツ学科"
@@ -579,7 +579,7 @@
         },
         {
           "name": "経営学部",
-          "url": null,
+          "url": "https://www.aoyama.ac.jp/faculty/business/",
           "departments": [
             "経営学科",
             "マーケティング学科"
@@ -587,7 +587,7 @@
         },
         {
           "name": "国際政治経済学部",
-          "url": null,
+          "url": "https://www.aoyama.ac.jp/faculty/sipec/",
           "departments": [
             "国際政治学科",
             "国際経済学科",
@@ -596,14 +596,14 @@
         },
         {
           "name": "総合文化政策学部",
-          "url": null,
+          "url": "https://www.aoyama.ac.jp/faculty/sccs/",
           "departments": [
             "総合文化政策学科"
           ]
         },
         {
           "name": "理工学部",
-          "url": null,
+          "url": "https://www.aoyama.ac.jp/faculty/science/",
           "departments": [
             "物理科学科",
             "数理サイエンス学科",
@@ -616,21 +616,21 @@
         },
         {
           "name": "社会情報学部",
-          "url": null,
+          "url": "https://www.aoyama.ac.jp/faculty/ssi/",
           "departments": [
             "社会情報学科"
           ]
         },
         {
           "name": "地球社会共生学部",
-          "url": null,
+          "url": "https://www.aoyama.ac.jp/faculty/gsc/",
           "departments": [
             "地球社会共生学科"
           ]
         },
         {
           "name": "コミュニティ人間科学部",
-          "url": null,
+          "url": "https://www.aoyama.ac.jp/faculty/ccs/",
           "departments": [
             "コミュニティ人間科学科"
           ]
@@ -1348,7 +1348,7 @@
       "faculties": [
         {
           "name": "理学院",
-          "url": null,
+          "url": "https://www.titech.ac.jp/about/organization/schools/organization01",
           "departments": [
             "数学系",
             "物理学系",
@@ -1358,7 +1358,7 @@
         },
         {
           "name": "工学院",
-          "url": null,
+          "url": "https://www.titech.ac.jp/about/organization/schools/organization02",
           "departments": [
             "機械系",
             "システム制御系",
@@ -1369,7 +1369,7 @@
         },
         {
           "name": "物質理工学院",
-          "url": null,
+          "url": "https://www.titech.ac.jp/about/organization/schools/organization03",
           "departments": [
             "材料系",
             "応用化学系"
@@ -1377,7 +1377,7 @@
         },
         {
           "name": "情報理工学院",
-          "url": null,
+          "url": "https://www.titech.ac.jp/about/organization/schools/organization04",
           "departments": [
             "数理・計算科学系",
             "情報工学系"
@@ -1385,14 +1385,14 @@
         },
         {
           "name": "生命理工学院",
-          "url": null,
+          "url": "https://www.titech.ac.jp/about/organization/schools/organization05",
           "departments": [
             "生命理工学系"
           ]
         },
         {
           "name": "環境・社会理工学院",
-          "url": null,
+          "url": "https://www.titech.ac.jp/about/organization/schools/organization06",
           "departments": [
             "建築学系",
             "土木・環境工学系",
@@ -1401,7 +1401,7 @@
         },
         {
           "name": "医学部",
-          "url": null,
+          "url": "https://www.med.tmd.ac.jp/",
           "departments": [
             "医学科",
             "保健衛生学科"
@@ -1409,7 +1409,7 @@
         },
         {
           "name": "歯学部",
-          "url": null,
+          "url": "https://www.dent.tmd.ac.jp/index.html",
           "departments": [
             "歯学科",
             "口腔保健学科"
