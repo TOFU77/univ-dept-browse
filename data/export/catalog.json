@@ -1451,6 +1451,62 @@
      "source_url": "https://search.keinet.ne.jp/2210/recommend/exam_ao",
      "rec_url": "https://search.keinet.ne.jp/2210/recommend/exam_rec",
      "ao_url": "https://search.keinet.ne.jp/2210/recommend/exam_ao"
+    },
+    "employment": {
+     "categories": [
+      {
+       "category": "情報通信",
+       "share": 28.1
+      },
+      {
+       "category": "専門サービス",
+       "share": 22.8
+      },
+      {
+       "category": "メーカー",
+       "share": 12.3
+      },
+      {
+       "category": "金融・保険",
+       "share": 9.4
+      },
+      {
+       "category": "建設・不動産",
+       "share": 5.8
+      },
+      {
+       "category": "その他",
+       "share": 5.3
+      },
+      {
+       "category": "商社・小売",
+       "share": 5.3
+      },
+      {
+       "category": "公務",
+       "share": 5.3
+      },
+      {
+       "category": "運輸・旅行",
+       "share": 2.9
+      },
+      {
+       "category": "教育",
+       "share": 2.3
+      },
+      {
+       "category": "インフラ",
+       "share": 0.6
+      }
+     ],
+     "total": 171.0,
+     "unit": "count",
+     "top5_only": false,
+     "year": 2025,
+     "note": "慶應義塾大学 業種別就職および進学等状況（塾生サイト、Googleドライブ配布）。",
+     "label": "理工学部",
+     "level": "faculty",
+     "source_url": "https://www.students.keio.ac.jp/com/career/service/date.html"
     }
    }
   },
@@ -5201,6 +5257,66 @@
      "source_url": "https://search.keinet.ne.jp/2200/recommend/exam_ao",
      "rec_url": "https://search.keinet.ne.jp/2200/recommend/exam_rec",
      "ao_url": "https://search.keinet.ne.jp/2200/recommend/exam_ao"
+    },
+    "employment": {
+     "categories": [
+      {
+       "category": "情報通信",
+       "share": 19.5
+      },
+      {
+       "category": "その他",
+       "share": 13.2
+      },
+      {
+       "category": "商社・小売",
+       "share": 11.3
+      },
+      {
+       "category": "金融・保険",
+       "share": 10.8
+      },
+      {
+       "category": "メーカー",
+       "share": 10.0
+      },
+      {
+       "category": "運輸・旅行",
+       "share": 9.5
+      },
+      {
+       "category": "建設・不動産",
+       "share": 6.9
+      },
+      {
+       "category": "専門サービス",
+       "share": 6.3
+      },
+      {
+       "category": "公務",
+       "share": 5.8
+      },
+      {
+       "category": "教育",
+       "share": 5.6
+      },
+      {
+       "category": "インフラ",
+       "share": 0.6
+      },
+      {
+       "category": "医療・福祉",
+       "share": 0.3
+      }
+     ],
+     "total": 620.0,
+     "unit": "count",
+     "top5_only": false,
+     "year": 2025,
+     "note": "青山学院大学 就職決定者数【業種別】（学部）。日本標準産業分類の大分類に集計。",
+     "label": "文学部",
+     "level": "faculty",
+     "source_url": "https://ac.cdn-aoyamagakuin.com/wp-content/uploads/2026/07/cp_houkokusyo2025_5.pdf"
     }
    }
   },
@@ -5505,6 +5621,62 @@
      "source_url": "https://search.keinet.ne.jp/2210/recommend/exam_ao",
      "rec_url": "https://search.keinet.ne.jp/2210/recommend/exam_rec",
      "ao_url": "https://search.keinet.ne.jp/2210/recommend/exam_ao"
+    },
+    "employment": {
+     "categories": [
+      {
+       "category": "情報通信",
+       "share": 28.1
+      },
+      {
+       "category": "専門サービス",
+       "share": 22.8
+      },
+      {
+       "category": "メーカー",
+       "share": 12.3
+      },
+      {
+       "category": "金融・保険",
+       "share": 9.4
+      },
+      {
+       "category": "建設・不動産",
+       "share": 5.8
+      },
+      {
+       "category": "その他",
+       "share": 5.3
+      },
+      {
+       "category": "商社・小売",
+       "share": 5.3
+      },
+      {
+       "category": "公務",
+       "share": 5.3
+      },
+      {
+       "category": "運輸・旅行",
+       "share": 2.9
+      },
+      {
+       "category": "教育",
+       "share": 2.3
+      },
+      {
+       "category": "インフラ",
+       "share": 0.6
+      }
+     ],
+     "total": 171.0,
+     "unit": "count",
+     "top5_only": false,
+     "year": 2025,
+     "note": "慶應義塾大学 業種別就職および進学等状況（塾生サイト、Googleドライブ配布）。",
+     "label": "理工学部",
+     "level": "faculty",
+     "source_url": "https://www.students.keio.ac.jp/com/career/service/date.html"
     }
    }
   },
@@ -6908,6 +7080,66 @@
      "source_url": "https://search.keinet.ne.jp/2210/recommend/exam_ao",
      "rec_url": "https://search.keinet.ne.jp/2210/recommend/exam_rec",
      "ao_url": "https://search.keinet.ne.jp/2210/recommend/exam_ao"
+    },
+    "employment": {
+     "categories": [
+      {
+       "category": "金融・保険",
+       "share": 25.3
+      },
+      {
+       "category": "専門サービス",
+       "share": 24.3
+      },
+      {
+       "category": "情報通信",
+       "share": 15.8
+      },
+      {
+       "category": "メーカー",
+       "share": 9.1
+      },
+      {
+       "category": "建設・不動産",
+       "share": 6.4
+      },
+      {
+       "category": "商社・小売",
+       "share": 6.0
+      },
+      {
+       "category": "その他",
+       "share": 4.4
+      },
+      {
+       "category": "運輸・旅行",
+       "share": 4.3
+      },
+      {
+       "category": "教育",
+       "share": 1.6
+      },
+      {
+       "category": "公務",
+       "share": 1.4
+      },
+      {
+       "category": "インフラ",
+       "share": 1.2
+      },
+      {
+       "category": "医療・福祉",
+       "share": 0.2
+      }
+     ],
+     "total": 865.0,
+     "unit": "count",
+     "top5_only": false,
+     "year": 2025,
+     "note": "慶應義塾大学 業種別就職および進学等状況（塾生サイト、Googleドライブ配布）。",
+     "label": "商学部",
+     "level": "faculty",
+     "source_url": "https://www.students.keio.ac.jp/com/career/service/date.html"
     }
    }
   },
@@ -7964,6 +8196,62 @@
      "source_url": "https://search.keinet.ne.jp/2200/recommend/exam_ao",
      "rec_url": "https://search.keinet.ne.jp/2200/recommend/exam_rec",
      "ao_url": "https://search.keinet.ne.jp/2200/recommend/exam_ao"
+    },
+    "employment": {
+     "categories": [
+      {
+       "category": "情報通信",
+       "share": 25.1
+      },
+      {
+       "category": "メーカー",
+       "share": 14.8
+      },
+      {
+       "category": "専門サービス",
+       "share": 14.6
+      },
+      {
+       "category": "金融・保険",
+       "share": 14.3
+      },
+      {
+       "category": "商社・小売",
+       "share": 9.9
+      },
+      {
+       "category": "建設・不動産",
+       "share": 8.6
+      },
+      {
+       "category": "その他",
+       "share": 8.4
+      },
+      {
+       "category": "運輸・旅行",
+       "share": 2.1
+      },
+      {
+       "category": "公務",
+       "share": 1.1
+      },
+      {
+       "category": "教育",
+       "share": 0.9
+      },
+      {
+       "category": "インフラ",
+       "share": 0.4
+      }
+     ],
+     "total": 467.0,
+     "unit": "count",
+     "top5_only": false,
+     "year": 2025,
+     "note": "青山学院大学 就職決定者数【業種別】（学部）。日本標準産業分類の大分類に集計。",
+     "label": "経営学部",
+     "level": "faculty",
+     "source_url": "https://ac.cdn-aoyamagakuin.com/wp-content/uploads/2026/07/cp_houkokusyo2025_5.pdf"
     }
    }
   },
@@ -8047,6 +8335,62 @@
      "source_url": "https://search.keinet.ne.jp/2200/recommend/exam_ao",
      "rec_url": "https://search.keinet.ne.jp/2200/recommend/exam_rec",
      "ao_url": "https://search.keinet.ne.jp/2200/recommend/exam_ao"
+    },
+    "employment": {
+     "categories": [
+      {
+       "category": "情報通信",
+       "share": 25.1
+      },
+      {
+       "category": "メーカー",
+       "share": 14.8
+      },
+      {
+       "category": "専門サービス",
+       "share": 14.6
+      },
+      {
+       "category": "金融・保険",
+       "share": 14.3
+      },
+      {
+       "category": "商社・小売",
+       "share": 9.9
+      },
+      {
+       "category": "建設・不動産",
+       "share": 8.6
+      },
+      {
+       "category": "その他",
+       "share": 8.4
+      },
+      {
+       "category": "運輸・旅行",
+       "share": 2.1
+      },
+      {
+       "category": "公務",
+       "share": 1.1
+      },
+      {
+       "category": "教育",
+       "share": 0.9
+      },
+      {
+       "category": "インフラ",
+       "share": 0.4
+      }
+     ],
+     "total": 467.0,
+     "unit": "count",
+     "top5_only": false,
+     "year": 2025,
+     "note": "青山学院大学 就職決定者数【業種別】（学部）。日本標準産業分類の大分類に集計。",
+     "label": "経営学部",
+     "level": "faculty",
+     "source_url": "https://ac.cdn-aoyamagakuin.com/wp-content/uploads/2026/07/cp_houkokusyo2025_5.pdf"
     }
    }
   },
@@ -9963,6 +10307,62 @@
      "source_url": "https://search.keinet.ne.jp/2210/recommend/exam_ao",
      "rec_url": "https://search.keinet.ne.jp/2210/recommend/exam_rec",
      "ao_url": "https://search.keinet.ne.jp/2210/recommend/exam_ao"
+    },
+    "employment": {
+     "categories": [
+      {
+       "category": "情報通信",
+       "share": 28.1
+      },
+      {
+       "category": "専門サービス",
+       "share": 22.8
+      },
+      {
+       "category": "メーカー",
+       "share": 12.3
+      },
+      {
+       "category": "金融・保険",
+       "share": 9.4
+      },
+      {
+       "category": "建設・不動産",
+       "share": 5.8
+      },
+      {
+       "category": "その他",
+       "share": 5.3
+      },
+      {
+       "category": "商社・小売",
+       "share": 5.3
+      },
+      {
+       "category": "公務",
+       "share": 5.3
+      },
+      {
+       "category": "運輸・旅行",
+       "share": 2.9
+      },
+      {
+       "category": "教育",
+       "share": 2.3
+      },
+      {
+       "category": "インフラ",
+       "share": 0.6
+      }
+     ],
+     "total": 171.0,
+     "unit": "count",
+     "top5_only": false,
+     "year": 2025,
+     "note": "慶應義塾大学 業種別就職および進学等状況（塾生サイト、Googleドライブ配布）。",
+     "label": "理工学部",
+     "level": "faculty",
+     "source_url": "https://www.students.keio.ac.jp/com/career/service/date.html"
     }
    }
   },
@@ -10239,6 +10639,62 @@
      "source_url": "https://search.keinet.ne.jp/2200/recommend/exam_ao",
      "rec_url": "https://search.keinet.ne.jp/2200/recommend/exam_rec",
      "ao_url": "https://search.keinet.ne.jp/2200/recommend/exam_ao"
+    },
+    "employment": {
+     "categories": [
+      {
+       "category": "情報通信",
+       "share": 40.2
+      },
+      {
+       "category": "メーカー",
+       "share": 19.2
+      },
+      {
+       "category": "専門サービス",
+       "share": 12.4
+      },
+      {
+       "category": "金融・保険",
+       "share": 5.2
+      },
+      {
+       "category": "その他",
+       "share": 5.2
+      },
+      {
+       "category": "商社・小売",
+       "share": 4.8
+      },
+      {
+       "category": "建設・不動産",
+       "share": 3.8
+      },
+      {
+       "category": "運輸・旅行",
+       "share": 3.4
+      },
+      {
+       "category": "教育",
+       "share": 3.4
+      },
+      {
+       "category": "インフラ",
+       "share": 1.4
+      },
+      {
+       "category": "公務",
+       "share": 1.0
+      }
+     ],
+     "total": 291.0,
+     "unit": "count",
+     "top5_only": false,
+     "year": 2025,
+     "note": "青山学院大学 就職決定者数【業種別】（学部）。日本標準産業分類の大分類に集計。",
+     "label": "理工学部",
+     "level": "faculty",
+     "source_url": "https://ac.cdn-aoyamagakuin.com/wp-content/uploads/2026/07/cp_houkokusyo2025_5.pdf"
     }
    }
   },
@@ -12406,6 +12862,66 @@
      "source_url": "https://search.keinet.ne.jp/2210/recommend/exam_ao",
      "rec_url": "https://search.keinet.ne.jp/2210/recommend/exam_rec",
      "ao_url": "https://search.keinet.ne.jp/2210/recommend/exam_ao"
+    },
+    "employment": {
+     "categories": [
+      {
+       "category": "金融・保険",
+       "share": 28.3
+      },
+      {
+       "category": "専門サービス",
+       "share": 26.6
+      },
+      {
+       "category": "情報通信",
+       "share": 14.0
+      },
+      {
+       "category": "メーカー",
+       "share": 8.4
+      },
+      {
+       "category": "商社・小売",
+       "share": 8.0
+      },
+      {
+       "category": "その他",
+       "share": 4.3
+      },
+      {
+       "category": "運輸・旅行",
+       "share": 3.9
+      },
+      {
+       "category": "建設・不動産",
+       "share": 3.6
+      },
+      {
+       "category": "公務",
+       "share": 1.2
+      },
+      {
+       "category": "教育",
+       "share": 0.8
+      },
+      {
+       "category": "インフラ",
+       "share": 0.6
+      },
+      {
+       "category": "医療・福祉",
+       "share": 0.2
+      }
+     ],
+     "total": 964.0,
+     "unit": "count",
+     "top5_only": false,
+     "year": 2025,
+     "note": "慶應義塾大学 業種別就職および進学等状況（塾生サイト、Googleドライブ配布）。",
+     "label": "経済学部",
+     "level": "faculty",
+     "source_url": "https://www.students.keio.ac.jp/com/career/service/date.html"
     }
    }
   },
@@ -13684,6 +14200,66 @@
      "source_url": "https://search.keinet.ne.jp/2200/recommend/exam_ao",
      "rec_url": "https://search.keinet.ne.jp/2200/recommend/exam_rec",
      "ao_url": "https://search.keinet.ne.jp/2200/recommend/exam_ao"
+    },
+    "employment": {
+     "categories": [
+      {
+       "category": "情報通信",
+       "share": 27.4
+      },
+      {
+       "category": "金融・保険",
+       "share": 20.3
+      },
+      {
+       "category": "メーカー",
+       "share": 10.7
+      },
+      {
+       "category": "建設・不動産",
+       "share": 9.6
+      },
+      {
+       "category": "商社・小売",
+       "share": 9.6
+      },
+      {
+       "category": "専門サービス",
+       "share": 8.5
+      },
+      {
+       "category": "その他",
+       "share": 7.1
+      },
+      {
+       "category": "運輸・旅行",
+       "share": 3.1
+      },
+      {
+       "category": "公務",
+       "share": 2.7
+      },
+      {
+       "category": "教育",
+       "share": 0.7
+      },
+      {
+       "category": "インフラ",
+       "share": 0.2
+      },
+      {
+       "category": "医療・福祉",
+       "share": 0.2
+      }
+     ],
+     "total": 449.0,
+     "unit": "count",
+     "top5_only": false,
+     "year": 2025,
+     "note": "青山学院大学 就職決定者数【業種別】（学部）。日本標準産業分類の大分類に集計。",
+     "label": "経済学部",
+     "level": "faculty",
+     "source_url": "https://ac.cdn-aoyamagakuin.com/wp-content/uploads/2026/07/cp_houkokusyo2025_5.pdf"
     }
    }
   },
@@ -13768,6 +14344,66 @@
      "source_url": "https://search.keinet.ne.jp/2200/recommend/exam_ao",
      "rec_url": "https://search.keinet.ne.jp/2200/recommend/exam_rec",
      "ao_url": "https://search.keinet.ne.jp/2200/recommend/exam_ao"
+    },
+    "employment": {
+     "categories": [
+      {
+       "category": "情報通信",
+       "share": 27.4
+      },
+      {
+       "category": "金融・保険",
+       "share": 20.3
+      },
+      {
+       "category": "メーカー",
+       "share": 10.7
+      },
+      {
+       "category": "建設・不動産",
+       "share": 9.6
+      },
+      {
+       "category": "商社・小売",
+       "share": 9.6
+      },
+      {
+       "category": "専門サービス",
+       "share": 8.5
+      },
+      {
+       "category": "その他",
+       "share": 7.1
+      },
+      {
+       "category": "運輸・旅行",
+       "share": 3.1
+      },
+      {
+       "category": "公務",
+       "share": 2.7
+      },
+      {
+       "category": "教育",
+       "share": 0.7
+      },
+      {
+       "category": "インフラ",
+       "share": 0.2
+      },
+      {
+       "category": "医療・福祉",
+       "share": 0.2
+      }
+     ],
+     "total": 449.0,
+     "unit": "count",
+     "top5_only": false,
+     "year": 2025,
+     "note": "青山学院大学 就職決定者数【業種別】（学部）。日本標準産業分類の大分類に集計。",
+     "label": "経済学部",
+     "level": "faculty",
+     "source_url": "https://ac.cdn-aoyamagakuin.com/wp-content/uploads/2026/07/cp_houkokusyo2025_5.pdf"
     }
    }
   },
@@ -13856,6 +14492,62 @@
      "source_url": "https://search.keinet.ne.jp/2200/recommend/exam_ao",
      "rec_url": "https://search.keinet.ne.jp/2200/recommend/exam_rec",
      "ao_url": "https://search.keinet.ne.jp/2200/recommend/exam_ao"
+    },
+    "employment": {
+     "categories": [
+      {
+       "category": "情報通信",
+       "share": 22.3
+      },
+      {
+       "category": "金融・保険",
+       "share": 18.9
+      },
+      {
+       "category": "専門サービス",
+       "share": 12.8
+      },
+      {
+       "category": "メーカー",
+       "share": 10.6
+      },
+      {
+       "category": "商社・小売",
+       "share": 10.6
+      },
+      {
+       "category": "運輸・旅行",
+       "share": 7.9
+      },
+      {
+       "category": "その他",
+       "share": 6.0
+      },
+      {
+       "category": "建設・不動産",
+       "share": 4.5
+      },
+      {
+       "category": "公務",
+       "share": 4.2
+      },
+      {
+       "category": "インフラ",
+       "share": 1.1
+      },
+      {
+       "category": "教育",
+       "share": 1.1
+      }
+     ],
+     "total": 265.0,
+     "unit": "count",
+     "top5_only": false,
+     "year": 2025,
+     "note": "青山学院大学 就職決定者数【業種別】（学部）。日本標準産業分類の大分類に集計。",
+     "label": "国際政治経済学部",
+     "level": "faculty",
+     "source_url": "https://ac.cdn-aoyamagakuin.com/wp-content/uploads/2026/07/cp_houkokusyo2025_5.pdf"
     }
    }
   },
@@ -14581,6 +15273,66 @@
      "source_url": "https://search.keinet.ne.jp/2200/recommend/exam_ao",
      "rec_url": "https://search.keinet.ne.jp/2200/recommend/exam_rec",
      "ao_url": "https://search.keinet.ne.jp/2200/recommend/exam_ao"
+    },
+    "employment": {
+     "categories": [
+      {
+       "category": "教育",
+       "share": 23.8
+      },
+      {
+       "category": "情報通信",
+       "share": 17.7
+      },
+      {
+       "category": "金融・保険",
+       "share": 11.7
+      },
+      {
+       "category": "その他",
+       "share": 9.7
+      },
+      {
+       "category": "メーカー",
+       "share": 8.1
+      },
+      {
+       "category": "建設・不動産",
+       "share": 7.3
+      },
+      {
+       "category": "商社・小売",
+       "share": 6.5
+      },
+      {
+       "category": "専門サービス",
+       "share": 6.0
+      },
+      {
+       "category": "公務",
+       "share": 4.8
+      },
+      {
+       "category": "運輸・旅行",
+       "share": 3.2
+      },
+      {
+       "category": "医療・福祉",
+       "share": 0.8
+      },
+      {
+       "category": "インフラ",
+       "share": 0.4
+      }
+     ],
+     "total": 248.0,
+     "unit": "count",
+     "top5_only": false,
+     "year": 2025,
+     "note": "青山学院大学 就職決定者数【業種別】（学部）。日本標準産業分類の大分類に集計。",
+     "label": "教育人間科学部",
+     "level": "faculty",
+     "source_url": "https://ac.cdn-aoyamagakuin.com/wp-content/uploads/2026/07/cp_houkokusyo2025_5.pdf"
     }
    }
   },
@@ -15518,6 +16270,62 @@
      "source_url": "https://search.keinet.ne.jp/2210/recommend/exam_ao",
      "rec_url": "https://search.keinet.ne.jp/2210/recommend/exam_rec",
      "ao_url": "https://search.keinet.ne.jp/2210/recommend/exam_ao"
+    },
+    "employment": {
+     "categories": [
+      {
+       "category": "情報通信",
+       "share": 28.1
+      },
+      {
+       "category": "専門サービス",
+       "share": 22.8
+      },
+      {
+       "category": "メーカー",
+       "share": 12.3
+      },
+      {
+       "category": "金融・保険",
+       "share": 9.4
+      },
+      {
+       "category": "建設・不動産",
+       "share": 5.8
+      },
+      {
+       "category": "その他",
+       "share": 5.3
+      },
+      {
+       "category": "商社・小売",
+       "share": 5.3
+      },
+      {
+       "category": "公務",
+       "share": 5.3
+      },
+      {
+       "category": "運輸・旅行",
+       "share": 2.9
+      },
+      {
+       "category": "教育",
+       "share": 2.3
+      },
+      {
+       "category": "インフラ",
+       "share": 0.6
+      }
+     ],
+     "total": 171.0,
+     "unit": "count",
+     "top5_only": false,
+     "year": 2025,
+     "note": "慶應義塾大学 業種別就職および進学等状況（塾生サイト、Googleドライブ配布）。",
+     "label": "理工学部",
+     "level": "faculty",
+     "source_url": "https://www.students.keio.ac.jp/com/career/service/date.html"
     }
    }
   },
@@ -15972,6 +16780,62 @@
      "source_url": "https://search.keinet.ne.jp/2200/recommend/exam_ao",
      "rec_url": "https://search.keinet.ne.jp/2200/recommend/exam_rec",
      "ao_url": "https://search.keinet.ne.jp/2200/recommend/exam_ao"
+    },
+    "employment": {
+     "categories": [
+      {
+       "category": "情報通信",
+       "share": 40.2
+      },
+      {
+       "category": "メーカー",
+       "share": 19.2
+      },
+      {
+       "category": "専門サービス",
+       "share": 12.4
+      },
+      {
+       "category": "金融・保険",
+       "share": 5.2
+      },
+      {
+       "category": "その他",
+       "share": 5.2
+      },
+      {
+       "category": "商社・小売",
+       "share": 4.8
+      },
+      {
+       "category": "建設・不動産",
+       "share": 3.8
+      },
+      {
+       "category": "運輸・旅行",
+       "share": 3.4
+      },
+      {
+       "category": "教育",
+       "share": 3.4
+      },
+      {
+       "category": "インフラ",
+       "share": 1.4
+      },
+      {
+       "category": "公務",
+       "share": 1.0
+      }
+     ],
+     "total": 291.0,
+     "unit": "count",
+     "top5_only": false,
+     "year": 2025,
+     "note": "青山学院大学 就職決定者数【業種別】（学部）。日本標準産業分類の大分類に集計。",
+     "label": "理工学部",
+     "level": "faculty",
+     "source_url": "https://ac.cdn-aoyamagakuin.com/wp-content/uploads/2026/07/cp_houkokusyo2025_5.pdf"
     }
    }
   },
@@ -16376,6 +17240,58 @@
      "source_url": "https://search.keinet.ne.jp/2210/recommend/exam_ao",
      "rec_url": "https://search.keinet.ne.jp/2210/recommend/exam_rec",
      "ao_url": "https://search.keinet.ne.jp/2210/recommend/exam_ao"
+    },
+    "employment": {
+     "categories": [
+      {
+       "category": "情報通信",
+       "share": 27.0
+      },
+      {
+       "category": "専門サービス",
+       "share": 24.8
+      },
+      {
+       "category": "商社・小売",
+       "share": 11.6
+      },
+      {
+       "category": "その他",
+       "share": 9.7
+      },
+      {
+       "category": "金融・保険",
+       "share": 9.4
+      },
+      {
+       "category": "メーカー",
+       "share": 8.2
+      },
+      {
+       "category": "建設・不動産",
+       "share": 4.1
+      },
+      {
+       "category": "運輸・旅行",
+       "share": 2.2
+      },
+      {
+       "category": "教育",
+       "share": 1.6
+      },
+      {
+       "category": "公務",
+       "share": 1.3
+      }
+     ],
+     "total": 318.0,
+     "unit": "count",
+     "top5_only": false,
+     "year": 2025,
+     "note": "慶應義塾大学 業種別就職および進学等状況（塾生サイト、Googleドライブ配布）。",
+     "label": "環境情報学部",
+     "level": "faculty",
+     "source_url": "https://www.students.keio.ac.jp/com/career/service/date.html"
     }
    }
   },
@@ -17970,6 +18886,66 @@
      "source_url": "https://search.keinet.ne.jp/2200/recommend/exam_ao",
      "rec_url": "https://search.keinet.ne.jp/2200/recommend/exam_rec",
      "ao_url": "https://search.keinet.ne.jp/2200/recommend/exam_ao"
+    },
+    "employment": {
+     "categories": [
+      {
+       "category": "情報通信",
+       "share": 19.5
+      },
+      {
+       "category": "その他",
+       "share": 13.2
+      },
+      {
+       "category": "商社・小売",
+       "share": 11.3
+      },
+      {
+       "category": "金融・保険",
+       "share": 10.8
+      },
+      {
+       "category": "メーカー",
+       "share": 10.0
+      },
+      {
+       "category": "運輸・旅行",
+       "share": 9.5
+      },
+      {
+       "category": "建設・不動産",
+       "share": 6.9
+      },
+      {
+       "category": "専門サービス",
+       "share": 6.3
+      },
+      {
+       "category": "公務",
+       "share": 5.8
+      },
+      {
+       "category": "教育",
+       "share": 5.6
+      },
+      {
+       "category": "インフラ",
+       "share": 0.6
+      },
+      {
+       "category": "医療・福祉",
+       "share": 0.3
+      }
+     ],
+     "total": 620.0,
+     "unit": "count",
+     "top5_only": false,
+     "year": 2025,
+     "note": "青山学院大学 就職決定者数【業種別】（学部）。日本標準産業分類の大分類に集計。",
+     "label": "文学部",
+     "level": "faculty",
+     "source_url": "https://ac.cdn-aoyamagakuin.com/wp-content/uploads/2026/07/cp_houkokusyo2025_5.pdf"
     }
    }
   },
@@ -18054,6 +19030,66 @@
      "source_url": "https://search.keinet.ne.jp/2200/recommend/exam_ao",
      "rec_url": "https://search.keinet.ne.jp/2200/recommend/exam_rec",
      "ao_url": "https://search.keinet.ne.jp/2200/recommend/exam_ao"
+    },
+    "employment": {
+     "categories": [
+      {
+       "category": "情報通信",
+       "share": 19.5
+      },
+      {
+       "category": "その他",
+       "share": 13.2
+      },
+      {
+       "category": "商社・小売",
+       "share": 11.3
+      },
+      {
+       "category": "金融・保険",
+       "share": 10.8
+      },
+      {
+       "category": "メーカー",
+       "share": 10.0
+      },
+      {
+       "category": "運輸・旅行",
+       "share": 9.5
+      },
+      {
+       "category": "建設・不動産",
+       "share": 6.9
+      },
+      {
+       "category": "専門サービス",
+       "share": 6.3
+      },
+      {
+       "category": "公務",
+       "share": 5.8
+      },
+      {
+       "category": "教育",
+       "share": 5.6
+      },
+      {
+       "category": "インフラ",
+       "share": 0.6
+      },
+      {
+       "category": "医療・福祉",
+       "share": 0.3
+      }
+     ],
+     "total": 620.0,
+     "unit": "count",
+     "top5_only": false,
+     "year": 2025,
+     "note": "青山学院大学 就職決定者数【業種別】（学部）。日本標準産業分類の大分類に集計。",
+     "label": "文学部",
+     "level": "faculty",
+     "source_url": "https://ac.cdn-aoyamagakuin.com/wp-content/uploads/2026/07/cp_houkokusyo2025_5.pdf"
     }
    }
   },
@@ -18136,6 +19172,62 @@
      "source_url": "https://search.keinet.ne.jp/2200/recommend/exam_ao",
      "rec_url": "https://search.keinet.ne.jp/2200/recommend/exam_rec",
      "ao_url": "https://search.keinet.ne.jp/2200/recommend/exam_ao"
+    },
+    "employment": {
+     "categories": [
+      {
+       "category": "情報通信",
+       "share": 22.3
+      },
+      {
+       "category": "金融・保険",
+       "share": 18.9
+      },
+      {
+       "category": "専門サービス",
+       "share": 12.8
+      },
+      {
+       "category": "メーカー",
+       "share": 10.6
+      },
+      {
+       "category": "商社・小売",
+       "share": 10.6
+      },
+      {
+       "category": "運輸・旅行",
+       "share": 7.9
+      },
+      {
+       "category": "その他",
+       "share": 6.0
+      },
+      {
+       "category": "建設・不動産",
+       "share": 4.5
+      },
+      {
+       "category": "公務",
+       "share": 4.2
+      },
+      {
+       "category": "インフラ",
+       "share": 1.1
+      },
+      {
+       "category": "教育",
+       "share": 1.1
+      }
+     ],
+     "total": 265.0,
+     "unit": "count",
+     "top5_only": false,
+     "year": 2025,
+     "note": "青山学院大学 就職決定者数【業種別】（学部）。日本標準産業分類の大分類に集計。",
+     "label": "国際政治経済学部",
+     "level": "faculty",
+     "source_url": "https://ac.cdn-aoyamagakuin.com/wp-content/uploads/2026/07/cp_houkokusyo2025_5.pdf"
     }
    }
   },
@@ -19325,6 +20417,66 @@
      "source_url": "https://search.keinet.ne.jp/2200/recommend/exam_ao",
      "rec_url": "https://search.keinet.ne.jp/2200/recommend/exam_rec",
      "ao_url": "https://search.keinet.ne.jp/2200/recommend/exam_ao"
+    },
+    "employment": {
+     "categories": [
+      {
+       "category": "情報通信",
+       "share": 19.5
+      },
+      {
+       "category": "その他",
+       "share": 13.2
+      },
+      {
+       "category": "商社・小売",
+       "share": 11.3
+      },
+      {
+       "category": "金融・保険",
+       "share": 10.8
+      },
+      {
+       "category": "メーカー",
+       "share": 10.0
+      },
+      {
+       "category": "運輸・旅行",
+       "share": 9.5
+      },
+      {
+       "category": "建設・不動産",
+       "share": 6.9
+      },
+      {
+       "category": "専門サービス",
+       "share": 6.3
+      },
+      {
+       "category": "公務",
+       "share": 5.8
+      },
+      {
+       "category": "教育",
+       "share": 5.6
+      },
+      {
+       "category": "インフラ",
+       "share": 0.6
+      },
+      {
+       "category": "医療・福祉",
+       "share": 0.3
+      }
+     ],
+     "total": 620.0,
+     "unit": "count",
+     "top5_only": false,
+     "year": 2025,
+     "note": "青山学院大学 就職決定者数【業種別】（学部）。日本標準産業分類の大分類に集計。",
+     "label": "文学部",
+     "level": "faculty",
+     "source_url": "https://ac.cdn-aoyamagakuin.com/wp-content/uploads/2026/07/cp_houkokusyo2025_5.pdf"
     }
    }
   },
@@ -20174,6 +21326,66 @@
      "source_url": "https://search.keinet.ne.jp/2210/recommend/exam_ao",
      "rec_url": "https://search.keinet.ne.jp/2210/recommend/exam_rec",
      "ao_url": "https://search.keinet.ne.jp/2210/recommend/exam_ao"
+    },
+    "employment": {
+     "categories": [
+      {
+       "category": "情報通信",
+       "share": 23.4
+      },
+      {
+       "category": "金融・保険",
+       "share": 17.4
+      },
+      {
+       "category": "専門サービス",
+       "share": 14.4
+      },
+      {
+       "category": "メーカー",
+       "share": 11.0
+      },
+      {
+       "category": "その他",
+       "share": 8.6
+      },
+      {
+       "category": "商社・小売",
+       "share": 8.2
+      },
+      {
+       "category": "建設・不動産",
+       "share": 4.5
+      },
+      {
+       "category": "運輸・旅行",
+       "share": 4.4
+      },
+      {
+       "category": "公務",
+       "share": 4.2
+      },
+      {
+       "category": "教育",
+       "share": 2.7
+      },
+      {
+       "category": "インフラ",
+       "share": 0.9
+      },
+      {
+       "category": "医療・福祉",
+       "share": 0.3
+      }
+     ],
+     "total": 638.0,
+     "unit": "count",
+     "top5_only": false,
+     "year": 2025,
+     "note": "慶應義塾大学 業種別就職および進学等状況（塾生サイト、Googleドライブ配布）。",
+     "label": "文学部",
+     "level": "faculty",
+     "source_url": "https://www.students.keio.ac.jp/com/career/service/date.html"
     }
    }
   },
@@ -21197,6 +22409,62 @@
      "source_url": "https://search.keinet.ne.jp/2210/recommend/exam_ao",
      "rec_url": "https://search.keinet.ne.jp/2210/recommend/exam_rec",
      "ao_url": "https://search.keinet.ne.jp/2210/recommend/exam_ao"
+    },
+    "employment": {
+     "categories": [
+      {
+       "category": "情報通信",
+       "share": 28.1
+      },
+      {
+       "category": "専門サービス",
+       "share": 22.8
+      },
+      {
+       "category": "メーカー",
+       "share": 12.3
+      },
+      {
+       "category": "金融・保険",
+       "share": 9.4
+      },
+      {
+       "category": "建設・不動産",
+       "share": 5.8
+      },
+      {
+       "category": "その他",
+       "share": 5.3
+      },
+      {
+       "category": "商社・小売",
+       "share": 5.3
+      },
+      {
+       "category": "公務",
+       "share": 5.3
+      },
+      {
+       "category": "運輸・旅行",
+       "share": 2.9
+      },
+      {
+       "category": "教育",
+       "share": 2.3
+      },
+      {
+       "category": "インフラ",
+       "share": 0.6
+      }
+     ],
+     "total": 171.0,
+     "unit": "count",
+     "top5_only": false,
+     "year": 2025,
+     "note": "慶應義塾大学 業種別就職および進学等状況（塾生サイト、Googleドライブ配布）。",
+     "label": "理工学部",
+     "level": "faculty",
+     "source_url": "https://www.students.keio.ac.jp/com/career/service/date.html"
     }
    }
   },
@@ -22399,6 +23667,62 @@
      "source_url": "https://search.keinet.ne.jp/2200/recommend/exam_ao",
      "rec_url": "https://search.keinet.ne.jp/2200/recommend/exam_rec",
      "ao_url": "https://search.keinet.ne.jp/2200/recommend/exam_ao"
+    },
+    "employment": {
+     "categories": [
+      {
+       "category": "情報通信",
+       "share": 40.2
+      },
+      {
+       "category": "メーカー",
+       "share": 19.2
+      },
+      {
+       "category": "専門サービス",
+       "share": 12.4
+      },
+      {
+       "category": "金融・保険",
+       "share": 5.2
+      },
+      {
+       "category": "その他",
+       "share": 5.2
+      },
+      {
+       "category": "商社・小売",
+       "share": 4.8
+      },
+      {
+       "category": "建設・不動産",
+       "share": 3.8
+      },
+      {
+       "category": "運輸・旅行",
+       "share": 3.4
+      },
+      {
+       "category": "教育",
+       "share": 3.4
+      },
+      {
+       "category": "インフラ",
+       "share": 1.4
+      },
+      {
+       "category": "公務",
+       "share": 1.0
+      }
+     ],
+     "total": 291.0,
+     "unit": "count",
+     "top5_only": false,
+     "year": 2025,
+     "note": "青山学院大学 就職決定者数【業種別】（学部）。日本標準産業分類の大分類に集計。",
+     "label": "理工学部",
+     "level": "faculty",
+     "source_url": "https://ac.cdn-aoyamagakuin.com/wp-content/uploads/2026/07/cp_houkokusyo2025_5.pdf"
     }
    }
   },
@@ -24377,6 +25701,66 @@
      "source_url": "https://search.keinet.ne.jp/2200/recommend/exam_ao",
      "rec_url": "https://search.keinet.ne.jp/2200/recommend/exam_rec",
      "ao_url": "https://search.keinet.ne.jp/2200/recommend/exam_ao"
+    },
+    "employment": {
+     "categories": [
+      {
+       "category": "情報通信",
+       "share": 19.5
+      },
+      {
+       "category": "その他",
+       "share": 13.2
+      },
+      {
+       "category": "商社・小売",
+       "share": 11.3
+      },
+      {
+       "category": "金融・保険",
+       "share": 10.8
+      },
+      {
+       "category": "メーカー",
+       "share": 10.0
+      },
+      {
+       "category": "運輸・旅行",
+       "share": 9.5
+      },
+      {
+       "category": "建設・不動産",
+       "share": 6.9
+      },
+      {
+       "category": "専門サービス",
+       "share": 6.3
+      },
+      {
+       "category": "公務",
+       "share": 5.8
+      },
+      {
+       "category": "教育",
+       "share": 5.6
+      },
+      {
+       "category": "インフラ",
+       "share": 0.6
+      },
+      {
+       "category": "医療・福祉",
+       "share": 0.3
+      }
+     ],
+     "total": 620.0,
+     "unit": "count",
+     "top5_only": false,
+     "year": 2025,
+     "note": "青山学院大学 就職決定者数【業種別】（学部）。日本標準産業分類の大分類に集計。",
+     "label": "文学部",
+     "level": "faculty",
+     "source_url": "https://ac.cdn-aoyamagakuin.com/wp-content/uploads/2026/07/cp_houkokusyo2025_5.pdf"
     }
    }
   },
@@ -24908,6 +26292,66 @@
      "source_url": "https://search.keinet.ne.jp/2210/recommend/exam_ao",
      "rec_url": "https://search.keinet.ne.jp/2210/recommend/exam_rec",
      "ao_url": "https://search.keinet.ne.jp/2210/recommend/exam_ao"
+    },
+    "employment": {
+     "categories": [
+      {
+       "category": "金融・保険",
+       "share": 28.3
+      },
+      {
+       "category": "専門サービス",
+       "share": 22.1
+      },
+      {
+       "category": "情報通信",
+       "share": 13.0
+      },
+      {
+       "category": "商社・小売",
+       "share": 8.4
+      },
+      {
+       "category": "メーカー",
+       "share": 7.9
+      },
+      {
+       "category": "建設・不動産",
+       "share": 6.1
+      },
+      {
+       "category": "公務",
+       "share": 4.8
+      },
+      {
+       "category": "その他",
+       "share": 4.4
+      },
+      {
+       "category": "運輸・旅行",
+       "share": 3.6
+      },
+      {
+       "category": "インフラ",
+       "share": 0.9
+      },
+      {
+       "category": "教育",
+       "share": 0.4
+      },
+      {
+       "category": "医療・福祉",
+       "share": 0.1
+      }
+     ],
+     "total": 933.0,
+     "unit": "count",
+     "top5_only": false,
+     "year": 2025,
+     "note": "慶應義塾大学 業種別就職および進学等状況（塾生サイト、Googleドライブ配布）。",
+     "label": "法学部",
+     "level": "faculty",
+     "source_url": "https://www.students.keio.ac.jp/com/career/service/date.html"
     }
    }
   },
@@ -25560,6 +27004,62 @@
      "source_url": "https://search.keinet.ne.jp/2200/recommend/exam_ao",
      "rec_url": "https://search.keinet.ne.jp/2200/recommend/exam_rec",
      "ao_url": "https://search.keinet.ne.jp/2200/recommend/exam_ao"
+    },
+    "employment": {
+     "categories": [
+      {
+       "category": "情報通信",
+       "share": 22.8
+      },
+      {
+       "category": "金融・保険",
+       "share": 20.3
+      },
+      {
+       "category": "専門サービス",
+       "share": 12.9
+      },
+      {
+       "category": "建設・不動産",
+       "share": 9.7
+      },
+      {
+       "category": "その他",
+       "share": 8.2
+      },
+      {
+       "category": "公務",
+       "share": 8.2
+      },
+      {
+       "category": "メーカー",
+       "share": 7.9
+      },
+      {
+       "category": "商社・小売",
+       "share": 4.2
+      },
+      {
+       "category": "運輸・旅行",
+       "share": 3.5
+      },
+      {
+       "category": "教育",
+       "share": 1.2
+      },
+      {
+       "category": "インフラ",
+       "share": 1.0
+      }
+     ],
+     "total": 403.0,
+     "unit": "count",
+     "top5_only": false,
+     "year": 2025,
+     "note": "青山学院大学 就職決定者数【業種別】（学部）。日本標準産業分類の大分類に集計。",
+     "label": "法学部",
+     "level": "faculty",
+     "source_url": "https://ac.cdn-aoyamagakuin.com/wp-content/uploads/2026/07/cp_houkokusyo2025_5.pdf"
     }
    }
   },
@@ -25655,6 +27155,62 @@
      "source_url": "https://search.keinet.ne.jp/2200/recommend/exam_ao",
      "rec_url": "https://search.keinet.ne.jp/2200/recommend/exam_rec",
      "ao_url": "https://search.keinet.ne.jp/2200/recommend/exam_ao"
+    },
+    "employment": {
+     "categories": [
+      {
+       "category": "情報通信",
+       "share": 22.8
+      },
+      {
+       "category": "金融・保険",
+       "share": 20.3
+      },
+      {
+       "category": "専門サービス",
+       "share": 12.9
+      },
+      {
+       "category": "建設・不動産",
+       "share": 9.7
+      },
+      {
+       "category": "その他",
+       "share": 8.2
+      },
+      {
+       "category": "公務",
+       "share": 8.2
+      },
+      {
+       "category": "メーカー",
+       "share": 7.9
+      },
+      {
+       "category": "商社・小売",
+       "share": 4.2
+      },
+      {
+       "category": "運輸・旅行",
+       "share": 3.5
+      },
+      {
+       "category": "教育",
+       "share": 1.2
+      },
+      {
+       "category": "インフラ",
+       "share": 1.0
+      }
+     ],
+     "total": 403.0,
+     "unit": "count",
+     "top5_only": false,
+     "year": 2025,
+     "note": "青山学院大学 就職決定者数【業種別】（学部）。日本標準産業分類の大分類に集計。",
+     "label": "法学部",
+     "level": "faculty",
+     "source_url": "https://ac.cdn-aoyamagakuin.com/wp-content/uploads/2026/07/cp_houkokusyo2025_5.pdf"
     }
    }
   },
@@ -27471,6 +29027,62 @@
      "source_url": "https://search.keinet.ne.jp/2200/recommend/exam_ao",
      "rec_url": "https://search.keinet.ne.jp/2200/recommend/exam_rec",
      "ao_url": "https://search.keinet.ne.jp/2200/recommend/exam_ao"
+    },
+    "employment": {
+     "categories": [
+      {
+       "category": "情報通信",
+       "share": 25.7
+      },
+      {
+       "category": "その他",
+       "share": 13.5
+      },
+      {
+       "category": "メーカー",
+       "share": 12.3
+      },
+      {
+       "category": "運輸・旅行",
+       "share": 10.5
+      },
+      {
+       "category": "商社・小売",
+       "share": 9.9
+      },
+      {
+       "category": "専門サービス",
+       "share": 8.8
+      },
+      {
+       "category": "金融・保険",
+       "share": 6.4
+      },
+      {
+       "category": "建設・不動産",
+       "share": 5.3
+      },
+      {
+       "category": "教育",
+       "share": 4.1
+      },
+      {
+       "category": "公務",
+       "share": 2.9
+      },
+      {
+       "category": "医療・福祉",
+       "share": 0.6
+      }
+     ],
+     "total": 171.0,
+     "unit": "count",
+     "top5_only": false,
+     "year": 2025,
+     "note": "青山学院大学 就職決定者数【業種別】（学部）。日本標準産業分類の大分類に集計。",
+     "label": "地球社会共生学部",
+     "level": "faculty",
+     "source_url": "https://ac.cdn-aoyamagakuin.com/wp-content/uploads/2026/07/cp_houkokusyo2025_5.pdf"
     }
    }
   },
@@ -28660,6 +30272,62 @@
      "source_url": "https://search.keinet.ne.jp/2210/recommend/exam_ao",
      "rec_url": "https://search.keinet.ne.jp/2210/recommend/exam_rec",
      "ao_url": "https://search.keinet.ne.jp/2210/recommend/exam_ao"
+    },
+    "employment": {
+     "categories": [
+      {
+       "category": "情報通信",
+       "share": 28.1
+      },
+      {
+       "category": "専門サービス",
+       "share": 22.8
+      },
+      {
+       "category": "メーカー",
+       "share": 12.3
+      },
+      {
+       "category": "金融・保険",
+       "share": 9.4
+      },
+      {
+       "category": "建設・不動産",
+       "share": 5.8
+      },
+      {
+       "category": "その他",
+       "share": 5.3
+      },
+      {
+       "category": "商社・小売",
+       "share": 5.3
+      },
+      {
+       "category": "公務",
+       "share": 5.3
+      },
+      {
+       "category": "運輸・旅行",
+       "share": 2.9
+      },
+      {
+       "category": "教育",
+       "share": 2.3
+      },
+      {
+       "category": "インフラ",
+       "share": 0.6
+      }
+     ],
+     "total": 171.0,
+     "unit": "count",
+     "top5_only": false,
+     "year": 2025,
+     "note": "慶應義塾大学 業種別就職および進学等状況（塾生サイト、Googleドライブ配布）。",
+     "label": "理工学部",
+     "level": "faculty",
+     "source_url": "https://www.students.keio.ac.jp/com/career/service/date.html"
     }
    }
   },
@@ -29286,6 +30954,62 @@
      "source_url": "https://search.keinet.ne.jp/2200/recommend/exam_ao",
      "rec_url": "https://search.keinet.ne.jp/2200/recommend/exam_rec",
      "ao_url": "https://search.keinet.ne.jp/2200/recommend/exam_ao"
+    },
+    "employment": {
+     "categories": [
+      {
+       "category": "情報通信",
+       "share": 40.2
+      },
+      {
+       "category": "メーカー",
+       "share": 19.2
+      },
+      {
+       "category": "専門サービス",
+       "share": 12.4
+      },
+      {
+       "category": "金融・保険",
+       "share": 5.2
+      },
+      {
+       "category": "その他",
+       "share": 5.2
+      },
+      {
+       "category": "商社・小売",
+       "share": 4.8
+      },
+      {
+       "category": "建設・不動産",
+       "share": 3.8
+      },
+      {
+       "category": "運輸・旅行",
+       "share": 3.4
+      },
+      {
+       "category": "教育",
+       "share": 3.4
+      },
+      {
+       "category": "インフラ",
+       "share": 1.4
+      },
+      {
+       "category": "公務",
+       "share": 1.0
+      }
+     ],
+     "total": 291.0,
+     "unit": "count",
+     "top5_only": false,
+     "year": 2025,
+     "note": "青山学院大学 就職決定者数【業種別】（学部）。日本標準産業分類の大分類に集計。",
+     "label": "理工学部",
+     "level": "faculty",
+     "source_url": "https://ac.cdn-aoyamagakuin.com/wp-content/uploads/2026/07/cp_houkokusyo2025_5.pdf"
     }
    }
   },
@@ -30183,6 +31907,62 @@
      "source_url": "https://search.keinet.ne.jp/2210/recommend/exam_ao",
      "rec_url": "https://search.keinet.ne.jp/2210/recommend/exam_rec",
      "ao_url": "https://search.keinet.ne.jp/2210/recommend/exam_ao"
+    },
+    "employment": {
+     "categories": [
+      {
+       "category": "情報通信",
+       "share": 28.1
+      },
+      {
+       "category": "専門サービス",
+       "share": 22.8
+      },
+      {
+       "category": "メーカー",
+       "share": 12.3
+      },
+      {
+       "category": "金融・保険",
+       "share": 9.4
+      },
+      {
+       "category": "建設・不動産",
+       "share": 5.8
+      },
+      {
+       "category": "その他",
+       "share": 5.3
+      },
+      {
+       "category": "商社・小売",
+       "share": 5.3
+      },
+      {
+       "category": "公務",
+       "share": 5.3
+      },
+      {
+       "category": "運輸・旅行",
+       "share": 2.9
+      },
+      {
+       "category": "教育",
+       "share": 2.3
+      },
+      {
+       "category": "インフラ",
+       "share": 0.6
+      }
+     ],
+     "total": 171.0,
+     "unit": "count",
+     "top5_only": false,
+     "year": 2025,
+     "note": "慶應義塾大学 業種別就職および進学等状況（塾生サイト、Googleドライブ配布）。",
+     "label": "理工学部",
+     "level": "faculty",
+     "source_url": "https://www.students.keio.ac.jp/com/career/service/date.html"
     }
    }
   },
@@ -30786,6 +32566,62 @@
      "source_url": "https://search.keinet.ne.jp/2200/recommend/exam_ao",
      "rec_url": "https://search.keinet.ne.jp/2200/recommend/exam_rec",
      "ao_url": "https://search.keinet.ne.jp/2200/recommend/exam_ao"
+    },
+    "employment": {
+     "categories": [
+      {
+       "category": "情報通信",
+       "share": 40.2
+      },
+      {
+       "category": "メーカー",
+       "share": 19.2
+      },
+      {
+       "category": "専門サービス",
+       "share": 12.4
+      },
+      {
+       "category": "金融・保険",
+       "share": 5.2
+      },
+      {
+       "category": "その他",
+       "share": 5.2
+      },
+      {
+       "category": "商社・小売",
+       "share": 4.8
+      },
+      {
+       "category": "建設・不動産",
+       "share": 3.8
+      },
+      {
+       "category": "運輸・旅行",
+       "share": 3.4
+      },
+      {
+       "category": "教育",
+       "share": 3.4
+      },
+      {
+       "category": "インフラ",
+       "share": 1.4
+      },
+      {
+       "category": "公務",
+       "share": 1.0
+      }
+     ],
+     "total": 291.0,
+     "unit": "count",
+     "top5_only": false,
+     "year": 2025,
+     "note": "青山学院大学 就職決定者数【業種別】（学部）。日本標準産業分類の大分類に集計。",
+     "label": "理工学部",
+     "level": "faculty",
+     "source_url": "https://ac.cdn-aoyamagakuin.com/wp-content/uploads/2026/07/cp_houkokusyo2025_5.pdf"
     }
    }
   },
@@ -31958,6 +33794,46 @@
      "source_url": "https://search.keinet.ne.jp/2210/recommend/exam_ao",
      "rec_url": "https://search.keinet.ne.jp/2210/recommend/exam_rec",
      "ao_url": "https://search.keinet.ne.jp/2210/recommend/exam_ao"
+    },
+    "employment": {
+     "categories": [
+      {
+       "category": "医療・福祉",
+       "share": 90.3
+      },
+      {
+       "category": "情報通信",
+       "share": 3.2
+      },
+      {
+       "category": "専門サービス",
+       "share": 2.2
+      },
+      {
+       "category": "メーカー",
+       "share": 1.1
+      },
+      {
+       "category": "運輸・旅行",
+       "share": 1.1
+      },
+      {
+       "category": "金融・保険",
+       "share": 1.1
+      },
+      {
+       "category": "教育",
+       "share": 1.1
+      }
+     ],
+     "total": 93.0,
+     "unit": "count",
+     "top5_only": false,
+     "year": 2025,
+     "note": "慶應義塾大学 業種別就職および進学等状況（塾生サイト、Googleドライブ配布）。",
+     "label": "看護医療学部",
+     "level": "faculty",
+     "source_url": "https://www.students.keio.ac.jp/com/career/service/date.html"
     }
    }
   },
@@ -32400,6 +34276,62 @@
      "source_url": "https://search.keinet.ne.jp/2210/recommend/exam_ao",
      "rec_url": "https://search.keinet.ne.jp/2210/recommend/exam_rec",
      "ao_url": "https://search.keinet.ne.jp/2210/recommend/exam_ao"
+    },
+    "employment": {
+     "categories": [
+      {
+       "category": "メーカー",
+       "share": 33.8
+      },
+      {
+       "category": "商社・小売",
+       "share": 20.8
+      },
+      {
+       "category": "医療・福祉",
+       "share": 17.7
+      },
+      {
+       "category": "専門サービス",
+       "share": 8.5
+      },
+      {
+       "category": "情報通信",
+       "share": 6.9
+      },
+      {
+       "category": "その他",
+       "share": 5.4
+      },
+      {
+       "category": "公務",
+       "share": 2.3
+      },
+      {
+       "category": "運輸・旅行",
+       "share": 1.5
+      },
+      {
+       "category": "教育",
+       "share": 1.5
+      },
+      {
+       "category": "金融・保険",
+       "share": 0.8
+      },
+      {
+       "category": "建設・不動産",
+       "share": 0.8
+      }
+     ],
+     "total": 130.0,
+     "unit": "count",
+     "top5_only": false,
+     "year": 2025,
+     "note": "慶應義塾大学 業種別就職および進学等状況（塾生サイト、Googleドライブ配布）。",
+     "label": "薬学部",
+     "level": "faculty",
+     "source_url": "https://www.students.keio.ac.jp/com/career/service/date.html"
     }
    }
   },
@@ -32472,6 +34404,62 @@
      "source_url": "https://search.keinet.ne.jp/2210/recommend/exam_ao",
      "rec_url": "https://search.keinet.ne.jp/2210/recommend/exam_rec",
      "ao_url": "https://search.keinet.ne.jp/2210/recommend/exam_ao"
+    },
+    "employment": {
+     "categories": [
+      {
+       "category": "メーカー",
+       "share": 33.8
+      },
+      {
+       "category": "商社・小売",
+       "share": 20.8
+      },
+      {
+       "category": "医療・福祉",
+       "share": 17.7
+      },
+      {
+       "category": "専門サービス",
+       "share": 8.5
+      },
+      {
+       "category": "情報通信",
+       "share": 6.9
+      },
+      {
+       "category": "その他",
+       "share": 5.4
+      },
+      {
+       "category": "公務",
+       "share": 2.3
+      },
+      {
+       "category": "運輸・旅行",
+       "share": 1.5
+      },
+      {
+       "category": "教育",
+       "share": 1.5
+      },
+      {
+       "category": "金融・保険",
+       "share": 0.8
+      },
+      {
+       "category": "建設・不動産",
+       "share": 0.8
+      }
+     ],
+     "total": 130.0,
+     "unit": "count",
+     "top5_only": false,
+     "year": 2025,
+     "note": "慶應義塾大学 業種別就職および進学等状況（塾生サイト、Googleドライブ配布）。",
+     "label": "薬学部",
+     "level": "faculty",
+     "source_url": "https://www.students.keio.ac.jp/com/career/service/date.html"
     }
    }
   },
@@ -33853,6 +35841,62 @@
      "source_url": "https://search.keinet.ne.jp/2210/recommend/exam_ao",
      "rec_url": "https://search.keinet.ne.jp/2210/recommend/exam_rec",
      "ao_url": "https://search.keinet.ne.jp/2210/recommend/exam_ao"
+    },
+    "employment": {
+     "categories": [
+      {
+       "category": "情報通信",
+       "share": 28.1
+      },
+      {
+       "category": "専門サービス",
+       "share": 22.8
+      },
+      {
+       "category": "メーカー",
+       "share": 12.3
+      },
+      {
+       "category": "金融・保険",
+       "share": 9.4
+      },
+      {
+       "category": "建設・不動産",
+       "share": 5.8
+      },
+      {
+       "category": "その他",
+       "share": 5.3
+      },
+      {
+       "category": "商社・小売",
+       "share": 5.3
+      },
+      {
+       "category": "公務",
+       "share": 5.3
+      },
+      {
+       "category": "運輸・旅行",
+       "share": 2.9
+      },
+      {
+       "category": "教育",
+       "share": 2.3
+      },
+      {
+       "category": "インフラ",
+       "share": 0.6
+      }
+     ],
+     "total": 171.0,
+     "unit": "count",
+     "top5_only": false,
+     "year": 2025,
+     "note": "慶應義塾大学 業種別就職および進学等状況（塾生サイト、Googleドライブ配布）。",
+     "label": "理工学部",
+     "level": "faculty",
+     "source_url": "https://www.students.keio.ac.jp/com/career/service/date.html"
     }
    }
   },
@@ -33944,6 +35988,62 @@
      "source_url": "https://search.keinet.ne.jp/2210/recommend/exam_ao",
      "rec_url": "https://search.keinet.ne.jp/2210/recommend/exam_rec",
      "ao_url": "https://search.keinet.ne.jp/2210/recommend/exam_ao"
+    },
+    "employment": {
+     "categories": [
+      {
+       "category": "情報通信",
+       "share": 28.1
+      },
+      {
+       "category": "専門サービス",
+       "share": 22.8
+      },
+      {
+       "category": "メーカー",
+       "share": 12.3
+      },
+      {
+       "category": "金融・保険",
+       "share": 9.4
+      },
+      {
+       "category": "建設・不動産",
+       "share": 5.8
+      },
+      {
+       "category": "その他",
+       "share": 5.3
+      },
+      {
+       "category": "商社・小売",
+       "share": 5.3
+      },
+      {
+       "category": "公務",
+       "share": 5.3
+      },
+      {
+       "category": "運輸・旅行",
+       "share": 2.9
+      },
+      {
+       "category": "教育",
+       "share": 2.3
+      },
+      {
+       "category": "インフラ",
+       "share": 0.6
+      }
+     ],
+     "total": 171.0,
+     "unit": "count",
+     "top5_only": false,
+     "year": 2025,
+     "note": "慶應義塾大学 業種別就職および進学等状況（塾生サイト、Googleドライブ配布）。",
+     "label": "理工学部",
+     "level": "faculty",
+     "source_url": "https://www.students.keio.ac.jp/com/career/service/date.html"
     }
    }
   },
@@ -34634,6 +36734,62 @@
      "source_url": "https://search.keinet.ne.jp/2200/recommend/exam_ao",
      "rec_url": "https://search.keinet.ne.jp/2200/recommend/exam_rec",
      "ao_url": "https://search.keinet.ne.jp/2200/recommend/exam_ao"
+    },
+    "employment": {
+     "categories": [
+      {
+       "category": "情報通信",
+       "share": 40.2
+      },
+      {
+       "category": "メーカー",
+       "share": 19.2
+      },
+      {
+       "category": "専門サービス",
+       "share": 12.4
+      },
+      {
+       "category": "金融・保険",
+       "share": 5.2
+      },
+      {
+       "category": "その他",
+       "share": 5.2
+      },
+      {
+       "category": "商社・小売",
+       "share": 4.8
+      },
+      {
+       "category": "建設・不動産",
+       "share": 3.8
+      },
+      {
+       "category": "運輸・旅行",
+       "share": 3.4
+      },
+      {
+       "category": "教育",
+       "share": 3.4
+      },
+      {
+       "category": "インフラ",
+       "share": 1.4
+      },
+      {
+       "category": "公務",
+       "share": 1.0
+      }
+     ],
+     "total": 291.0,
+     "unit": "count",
+     "top5_only": false,
+     "year": 2025,
+     "note": "青山学院大学 就職決定者数【業種別】（学部）。日本標準産業分類の大分類に集計。",
+     "label": "理工学部",
+     "level": "faculty",
+     "source_url": "https://ac.cdn-aoyamagakuin.com/wp-content/uploads/2026/07/cp_houkokusyo2025_5.pdf"
     }
    }
   },
@@ -36079,6 +38235,66 @@
      "source_url": "https://search.keinet.ne.jp/2210/recommend/exam_ao",
      "rec_url": "https://search.keinet.ne.jp/2210/recommend/exam_rec",
      "ao_url": "https://search.keinet.ne.jp/2210/recommend/exam_ao"
+    },
+    "employment": {
+     "categories": [
+      {
+       "category": "専門サービス",
+       "share": 28.7
+      },
+      {
+       "category": "情報通信",
+       "share": 18.6
+      },
+      {
+       "category": "金融・保険",
+       "share": 13.7
+      },
+      {
+       "category": "商社・小売",
+       "share": 11.0
+      },
+      {
+       "category": "その他",
+       "share": 7.6
+      },
+      {
+       "category": "メーカー",
+       "share": 6.4
+      },
+      {
+       "category": "建設・不動産",
+       "share": 4.3
+      },
+      {
+       "category": "運輸・旅行",
+       "share": 4.3
+      },
+      {
+       "category": "公務",
+       "share": 2.7
+      },
+      {
+       "category": "インフラ",
+       "share": 1.2
+      },
+      {
+       "category": "教育",
+       "share": 1.2
+      },
+      {
+       "category": "医療・福祉",
+       "share": 0.3
+      }
+     ],
+     "total": 328.0,
+     "unit": "count",
+     "top5_only": false,
+     "year": 2025,
+     "note": "慶應義塾大学 業種別就職および進学等状況（塾生サイト、Googleドライブ配布）。",
+     "label": "総合政策学部",
+     "level": "faculty",
+     "source_url": "https://www.students.keio.ac.jp/com/career/service/date.html"
     }
    }
   },
@@ -36296,6 +38512,62 @@
      "source_url": "https://search.keinet.ne.jp/2200/recommend/exam_ao",
      "rec_url": "https://search.keinet.ne.jp/2200/recommend/exam_rec",
      "ao_url": "https://search.keinet.ne.jp/2200/recommend/exam_ao"
+    },
+    "employment": {
+     "categories": [
+      {
+       "category": "情報通信",
+       "share": 34.7
+      },
+      {
+       "category": "専門サービス",
+       "share": 15.1
+      },
+      {
+       "category": "金融・保険",
+       "share": 10.7
+      },
+      {
+       "category": "その他",
+       "share": 8.4
+      },
+      {
+       "category": "メーカー",
+       "share": 7.6
+      },
+      {
+       "category": "商社・小売",
+       "share": 7.6
+      },
+      {
+       "category": "建設・不動産",
+       "share": 6.7
+      },
+      {
+       "category": "運輸・旅行",
+       "share": 5.3
+      },
+      {
+       "category": "公務",
+       "share": 2.7
+      },
+      {
+       "category": "教育",
+       "share": 0.9
+      },
+      {
+       "category": "医療・福祉",
+       "share": 0.4
+      }
+     ],
+     "total": 225.0,
+     "unit": "count",
+     "top5_only": false,
+     "year": 2025,
+     "note": "青山学院大学 就職決定者数【業種別】（学部）。日本標準産業分類の大分類に集計。",
+     "label": "総合文化政策学部",
+     "level": "faculty",
+     "source_url": "https://ac.cdn-aoyamagakuin.com/wp-content/uploads/2026/07/cp_houkokusyo2025_5.pdf"
     }
    }
   },
@@ -36959,6 +39231,66 @@
      "source_url": "https://search.keinet.ne.jp/2210/recommend/exam_ao",
      "rec_url": "https://search.keinet.ne.jp/2210/recommend/exam_rec",
      "ao_url": "https://search.keinet.ne.jp/2210/recommend/exam_ao"
+    },
+    "employment": {
+     "categories": [
+      {
+       "category": "金融・保険",
+       "share": 28.3
+      },
+      {
+       "category": "専門サービス",
+       "share": 22.1
+      },
+      {
+       "category": "情報通信",
+       "share": 13.0
+      },
+      {
+       "category": "商社・小売",
+       "share": 8.4
+      },
+      {
+       "category": "メーカー",
+       "share": 7.9
+      },
+      {
+       "category": "建設・不動産",
+       "share": 6.1
+      },
+      {
+       "category": "公務",
+       "share": 4.8
+      },
+      {
+       "category": "その他",
+       "share": 4.4
+      },
+      {
+       "category": "運輸・旅行",
+       "share": 3.6
+      },
+      {
+       "category": "インフラ",
+       "share": 0.9
+      },
+      {
+       "category": "教育",
+       "share": 0.4
+      },
+      {
+       "category": "医療・福祉",
+       "share": 0.1
+      }
+     ],
+     "total": 933.0,
+     "unit": "count",
+     "top5_only": false,
+     "year": 2025,
+     "note": "慶應義塾大学 業種別就職および進学等状況（塾生サイト、Googleドライブ配布）。",
+     "label": "法学部",
+     "level": "faculty",
+     "source_url": "https://www.students.keio.ac.jp/com/career/service/date.html"
     }
    }
   },
@@ -37187,6 +39519,62 @@
      "source_url": "https://search.keinet.ne.jp/2200/recommend/exam_ao",
      "rec_url": "https://search.keinet.ne.jp/2200/recommend/exam_rec",
      "ao_url": "https://search.keinet.ne.jp/2200/recommend/exam_ao"
+    },
+    "employment": {
+     "categories": [
+      {
+       "category": "情報通信",
+       "share": 22.3
+      },
+      {
+       "category": "金融・保険",
+       "share": 18.9
+      },
+      {
+       "category": "専門サービス",
+       "share": 12.8
+      },
+      {
+       "category": "メーカー",
+       "share": 10.6
+      },
+      {
+       "category": "商社・小売",
+       "share": 10.6
+      },
+      {
+       "category": "運輸・旅行",
+       "share": 7.9
+      },
+      {
+       "category": "その他",
+       "share": 6.0
+      },
+      {
+       "category": "建設・不動産",
+       "share": 4.5
+      },
+      {
+       "category": "公務",
+       "share": 4.2
+      },
+      {
+       "category": "インフラ",
+       "share": 1.1
+      },
+      {
+       "category": "教育",
+       "share": 1.1
+      }
+     ],
+     "total": 265.0,
+     "unit": "count",
+     "top5_only": false,
+     "year": 2025,
+     "note": "青山学院大学 就職決定者数【業種別】（学部）。日本標準産業分類の大分類に集計。",
+     "label": "国際政治経済学部",
+     "level": "faculty",
+     "source_url": "https://ac.cdn-aoyamagakuin.com/wp-content/uploads/2026/07/cp_houkokusyo2025_5.pdf"
     }
    }
   },
@@ -38028,6 +40416,66 @@
      "source_url": "https://search.keinet.ne.jp/2200/recommend/exam_ao",
      "rec_url": "https://search.keinet.ne.jp/2200/recommend/exam_rec",
      "ao_url": "https://search.keinet.ne.jp/2200/recommend/exam_ao"
+    },
+    "employment": {
+     "categories": [
+      {
+       "category": "教育",
+       "share": 23.8
+      },
+      {
+       "category": "情報通信",
+       "share": 17.7
+      },
+      {
+       "category": "金融・保険",
+       "share": 11.7
+      },
+      {
+       "category": "その他",
+       "share": 9.7
+      },
+      {
+       "category": "メーカー",
+       "share": 8.1
+      },
+      {
+       "category": "建設・不動産",
+       "share": 7.3
+      },
+      {
+       "category": "商社・小売",
+       "share": 6.5
+      },
+      {
+       "category": "専門サービス",
+       "share": 6.0
+      },
+      {
+       "category": "公務",
+       "share": 4.8
+      },
+      {
+       "category": "運輸・旅行",
+       "share": 3.2
+      },
+      {
+       "category": "医療・福祉",
+       "share": 0.8
+      },
+      {
+       "category": "インフラ",
+       "share": 0.4
+      }
+     ],
+     "total": 248.0,
+     "unit": "count",
+     "top5_only": false,
+     "year": 2025,
+     "note": "青山学院大学 就職決定者数【業種別】（学部）。日本標準産業分類の大分類に集計。",
+     "label": "教育人間科学部",
+     "level": "faculty",
+     "source_url": "https://ac.cdn-aoyamagakuin.com/wp-content/uploads/2026/07/cp_houkokusyo2025_5.pdf"
     }
    }
   },
@@ -39144,6 +41592,62 @@
      "source_url": "https://search.keinet.ne.jp/2200/recommend/exam_ao",
      "rec_url": "https://search.keinet.ne.jp/2200/recommend/exam_rec",
      "ao_url": "https://search.keinet.ne.jp/2200/recommend/exam_ao"
+    },
+    "employment": {
+     "categories": [
+      {
+       "category": "情報通信",
+       "share": 48.6
+      },
+      {
+       "category": "専門サービス",
+       "share": 10.6
+      },
+      {
+       "category": "金融・保険",
+       "share": 9.5
+      },
+      {
+       "category": "メーカー",
+       "share": 8.9
+      },
+      {
+       "category": "建設・不動産",
+       "share": 5.6
+      },
+      {
+       "category": "商社・小売",
+       "share": 5.0
+      },
+      {
+       "category": "運輸・旅行",
+       "share": 3.9
+      },
+      {
+       "category": "その他",
+       "share": 3.9
+      },
+      {
+       "category": "医療・福祉",
+       "share": 2.2
+      },
+      {
+       "category": "公務",
+       "share": 1.1
+      },
+      {
+       "category": "教育",
+       "share": 0.6
+      }
+     ],
+     "total": 179.0,
+     "unit": "count",
+     "top5_only": false,
+     "year": 2025,
+     "note": "青山学院大学 就職決定者数【業種別】（学部）。日本標準産業分類の大分類に集計。",
+     "label": "社会情報学部",
+     "level": "faculty",
+     "source_url": "https://ac.cdn-aoyamagakuin.com/wp-content/uploads/2026/07/cp_houkokusyo2025_5.pdf"
     }
    }
   },
@@ -40227,6 +42731,62 @@
      "source_url": "https://search.keinet.ne.jp/2210/recommend/exam_ao",
      "rec_url": "https://search.keinet.ne.jp/2210/recommend/exam_rec",
      "ao_url": "https://search.keinet.ne.jp/2210/recommend/exam_ao"
+    },
+    "employment": {
+     "categories": [
+      {
+       "category": "情報通信",
+       "share": 28.1
+      },
+      {
+       "category": "専門サービス",
+       "share": 22.8
+      },
+      {
+       "category": "メーカー",
+       "share": 12.3
+      },
+      {
+       "category": "金融・保険",
+       "share": 9.4
+      },
+      {
+       "category": "建設・不動産",
+       "share": 5.8
+      },
+      {
+       "category": "その他",
+       "share": 5.3
+      },
+      {
+       "category": "商社・小売",
+       "share": 5.3
+      },
+      {
+       "category": "公務",
+       "share": 5.3
+      },
+      {
+       "category": "運輸・旅行",
+       "share": 2.9
+      },
+      {
+       "category": "教育",
+       "share": 2.3
+      },
+      {
+       "category": "インフラ",
+       "share": 0.6
+      }
+     ],
+     "total": 171.0,
+     "unit": "count",
+     "top5_only": false,
+     "year": 2025,
+     "note": "慶應義塾大学 業種別就職および進学等状況（塾生サイト、Googleドライブ配布）。",
+     "label": "理工学部",
+     "level": "faculty",
+     "source_url": "https://www.students.keio.ac.jp/com/career/service/date.html"
     }
    }
   },
@@ -40324,6 +42884,62 @@
      "source_url": "https://search.keinet.ne.jp/2210/recommend/exam_ao",
      "rec_url": "https://search.keinet.ne.jp/2210/recommend/exam_rec",
      "ao_url": "https://search.keinet.ne.jp/2210/recommend/exam_ao"
+    },
+    "employment": {
+     "categories": [
+      {
+       "category": "情報通信",
+       "share": 28.1
+      },
+      {
+       "category": "専門サービス",
+       "share": 22.8
+      },
+      {
+       "category": "メーカー",
+       "share": 12.3
+      },
+      {
+       "category": "金融・保険",
+       "share": 9.4
+      },
+      {
+       "category": "建設・不動産",
+       "share": 5.8
+      },
+      {
+       "category": "その他",
+       "share": 5.3
+      },
+      {
+       "category": "商社・小売",
+       "share": 5.3
+      },
+      {
+       "category": "公務",
+       "share": 5.3
+      },
+      {
+       "category": "運輸・旅行",
+       "share": 2.9
+      },
+      {
+       "category": "教育",
+       "share": 2.3
+      },
+      {
+       "category": "インフラ",
+       "share": 0.6
+      }
+     ],
+     "total": 171.0,
+     "unit": "count",
+     "top5_only": false,
+     "year": 2025,
+     "note": "慶應義塾大学 業種別就職および進学等状況（塾生サイト、Googleドライブ配布）。",
+     "label": "理工学部",
+     "level": "faculty",
+     "source_url": "https://www.students.keio.ac.jp/com/career/service/date.html"
     }
    }
   },
@@ -40505,6 +43121,62 @@
      "source_url": "https://search.keinet.ne.jp/2200/recommend/exam_ao",
      "rec_url": "https://search.keinet.ne.jp/2200/recommend/exam_rec",
      "ao_url": "https://search.keinet.ne.jp/2200/recommend/exam_ao"
+    },
+    "employment": {
+     "categories": [
+      {
+       "category": "情報通信",
+       "share": 40.2
+      },
+      {
+       "category": "メーカー",
+       "share": 19.2
+      },
+      {
+       "category": "専門サービス",
+       "share": 12.4
+      },
+      {
+       "category": "金融・保険",
+       "share": 5.2
+      },
+      {
+       "category": "その他",
+       "share": 5.2
+      },
+      {
+       "category": "商社・小売",
+       "share": 4.8
+      },
+      {
+       "category": "建設・不動産",
+       "share": 3.8
+      },
+      {
+       "category": "運輸・旅行",
+       "share": 3.4
+      },
+      {
+       "category": "教育",
+       "share": 3.4
+      },
+      {
+       "category": "インフラ",
+       "share": 1.4
+      },
+      {
+       "category": "公務",
+       "share": 1.0
+      }
+     ],
+     "total": 291.0,
+     "unit": "count",
+     "top5_only": false,
+     "year": 2025,
+     "note": "青山学院大学 就職決定者数【業種別】（学部）。日本標準産業分類の大分類に集計。",
+     "label": "理工学部",
+     "level": "faculty",
+     "source_url": "https://ac.cdn-aoyamagakuin.com/wp-content/uploads/2026/07/cp_houkokusyo2025_5.pdf"
     }
    }
   },
@@ -41688,6 +44360,66 @@
      "source_url": "https://search.keinet.ne.jp/2200/recommend/exam_ao",
      "rec_url": "https://search.keinet.ne.jp/2200/recommend/exam_rec",
      "ao_url": "https://search.keinet.ne.jp/2200/recommend/exam_ao"
+    },
+    "employment": {
+     "categories": [
+      {
+       "category": "情報通信",
+       "share": 19.6
+      },
+      {
+       "category": "その他",
+       "share": 13.8
+      },
+      {
+       "category": "金融・保険",
+       "share": 12.5
+      },
+      {
+       "category": "公務",
+       "share": 11.2
+      },
+      {
+       "category": "メーカー",
+       "share": 10.7
+      },
+      {
+       "category": "建設・不動産",
+       "share": 8.5
+      },
+      {
+       "category": "商社・小売",
+       "share": 8.0
+      },
+      {
+       "category": "運輸・旅行",
+       "share": 5.4
+      },
+      {
+       "category": "専門サービス",
+       "share": 4.9
+      },
+      {
+       "category": "教育",
+       "share": 2.7
+      },
+      {
+       "category": "医療・福祉",
+       "share": 2.2
+      },
+      {
+       "category": "インフラ",
+       "share": 0.4
+      }
+     ],
+     "total": 224.0,
+     "unit": "count",
+     "top5_only": false,
+     "year": 2025,
+     "note": "青山学院大学 就職決定者数【業種別】（学部）。日本標準産業分類の大分類に集計。",
+     "label": "コミュニティ人間科学部",
+     "level": "faculty",
+     "source_url": "https://ac.cdn-aoyamagakuin.com/wp-content/uploads/2026/07/cp_houkokusyo2025_5.pdf"
     }
    }
   },

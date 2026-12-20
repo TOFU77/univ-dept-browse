@@ -3,7 +3,7 @@
 情報源
 - 国立（東大・一橋）: 大学ポートレート（portraits.niad.ac.jp）の学部ページ「卒業・修了者の構成（産業別、男女別）」。
 - 明治: 就職キャリア支援センター「業種別就職状況 学部別」PDF（日本標準産業分類）。
-- 上智・中央・早稲田: 大学公式の資料を data/employment/industries-official.csv に転記。
+- 上智・中央・早稲田・青学・慶應: 大学公式の資料を data/employment/industries-official.csv に転記。
   中央は円グラフの割合（％）、早稲田は学部ごと上位5業種のみ。
 業種の分け方は大学ごとに違うので、元の業種名（raw）を残したうえで、共通の13区分（category）にまとめる。
 
@@ -125,7 +125,9 @@ def main():
             "unit": "count" if r["count"] else "share",
             "note": {"sophia": "上智大学 卒業・修了者進路状況報告書（業種別進路状況）。",
                      "chuo": "中央大学 業種別就職状況（円グラフの割合を転記）。",
-                     "waseda": "早稲田大学 学部別進路状況（各学部の上位5業種のみ）。"}.get(r["university"])})
+                     "waseda": "早稲田大学 学部別進路状況（各学部の上位5業種のみ）。",
+                     "aoyama": "青山学院大学 就職決定者数【業種別】（学部）。日本標準産業分類の大分類に集計。",
+                     "keio": "慶應義塾大学 業種別就職および進学等状況（塾生サイト、Googleドライブ配布）。"}.get(r["university"])})
         e["items"][r["industry"]] = float(r["count"] or r["share_pct"])
     # 共通区分にまとめ、割合（％）を付ける
     for uid, facs in res.items():
