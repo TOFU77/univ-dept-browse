@@ -88,6 +88,38 @@ details li{margin:3px 0;line-height:1.45}
 #pop .who{font-size:12px;color:var(--ink2)}
 #pop button{margin-top:8px;width:100%;border:0;background:var(--ink);color:var(--paper);border-radius:6px;padding:8px;cursor:pointer}
 
+
+/* カリキュラム体系樹（科研費の審査区分）のオーバーレイ。画面上部に重ね、下の学科タイルはその下でスクロールできる */
+#tree{position:fixed;left:0;right:0;top:var(--hdr,48px);height:var(--treeH);background:rgba(37,41,69,.97);color:var(--paper);z-index:5;display:none;flex-direction:column;box-shadow:0 6px 12px rgba(37,41,69,.35)}
+body.tree-on #tree{display:flex}
+body.tree-on #list, body.tree-on #detail{padding-top:calc(var(--treeH) + 8px)}
+:root{--treeH:46dvh}
+#tree .row{display:flex;gap:5px;overflow-x:auto;padding:5px 8px;scrollbar-width:none;flex:none}
+#tree .row::-webkit-scrollbar{display:none}
+#tree .lbl{font-size:10px;color:var(--mute);padding:4px 8px 0;flex:none;display:flex;justify-content:space-between}
+.tn{flex:none;border:1px solid var(--ink2);background:transparent;color:var(--paper);border-radius:6px;padding:4px 8px;font-size:12px;cursor:pointer;white-space:nowrap;position:relative}
+.tn.on{background:var(--paper);color:var(--ink)}
+.tn.hit{border-color:var(--coral)} .tn.hit::after{content:attr(data-n);position:absolute;top:-6px;right:-4px;background:var(--coral);color:#fff;border-radius:999px;font-size:9px;padding:0 4px;line-height:14px}
+.tn.L{font-weight:700;min-width:32px}
+.sm{flex:none;width:64px;border:0;background:transparent;color:var(--paper);cursor:pointer;padding:2px;border-radius:6px;opacity:.45;position:relative}
+.sm .ki{width:44px;height:44px;margin:0 auto;background-size:352px 220px;image-rendering:pixelated;border-radius:4px}
+.sm span{display:block;font-size:9px;line-height:1.2;margin-top:2px;max-height:2.4em;overflow:hidden}
+.sm.hit{opacity:1} .sm.hit .ki{outline:2px solid var(--coral)}
+.sm.on{opacity:1;background:var(--ink2)} .sm.on .ki{outline:3px solid var(--lime)}
+.sm .n{position:absolute;top:0;right:4px;background:var(--coral);color:#fff;border-radius:999px;font-size:9px;padding:0 4px;line-height:14px}
+#cousins{flex:1;overflow-y:auto;padding:4px 8px 8px;border-top:1px solid var(--ink2);font-size:12px}
+#cousins .h{font-size:10px;color:var(--mute);margin:2px 0 4px}
+.cz{display:inline-flex;align-items:center;gap:3px;border:0;border-radius:4px;padding:3px 6px;margin:0 4px 4px 0;font-size:12px;background:var(--paper);color:var(--ink);cursor:pointer}
+.cz.x{background:var(--aqua)} .cz img{width:16px;height:16px;image-rendering:pixelated}
+.cz.on{outline:2px solid var(--lime)}
+.cz .n{font-size:9px;opacity:.7}
+#cousins .dep{display:block;width:100%;text-align:left;border:0;background:transparent;color:var(--paper);font-size:12px;padding:3px 0;cursor:pointer;border-bottom:1px dotted var(--ink2)}
+#treeClose{border:0;background:none;color:var(--mute);font-size:11px;cursor:pointer}
+.lab.focus-on{outline:3px solid var(--lime);outline-offset:1px}
+#wire{position:fixed;inset:0;pointer-events:none;z-index:6;width:100%;height:100%}
+.views button.tree[aria-pressed=true]{background:var(--lime);color:var(--ink);font-weight:700}
+#pop .totree{background:var(--indigo)}
+
 /* 下の固定フレーム */
 footer{background:var(--ink);padding:0 8px;padding-bottom:max(6px,env(safe-area-inset-bottom))}
 
@@ -112,11 +144,21 @@ footer{background:var(--ink);padding:0 8px;padding-bottom:max(6px,env(safe-area-
     <button role="tab" data-v="group" aria-selected="true">分野で見る</button>
     <button role="tab" data-v="univ" aria-selected="false">大学で見る</button>
     <button role="tab" data-v="fav" aria-selected="false">栞</button>
+    <button class="tree" data-t="tree" aria-pressed="false" title="カリキュラム体系樹を画面上部に重ねる">体系樹</button>
   </div>
 </footer>
+<section id="tree" aria-label="カリキュラム体系樹（科研費の審査区分）">
+  <div class="lbl"><span id="treePath">大区分</span><button id="treeClose">閉じる ×</button></div>
+  <div class="row" id="tL"></div>
+  <div class="row" id="tM"></div>
+  <div class="row" id="tS"></div>
+  <div id="cousins"></div>
+</section>
+<svg id="wire" aria-hidden="true"></svg>
 <div id="pop" role="dialog" aria-modal="true"><div class="box">
   <div class="kind" id="popKind"></div><h4 id="popTitle"></h4>
   <p id="popText"></p><div class="who" id="popWho"></div>
+  <button id="popTree" class="totree">体系樹でつながりを見る</button>
   <button id="popClose">閉じる</button>
 </div></div>
 
@@ -221,6 +263,7 @@ function renderDetail(d){
 }
 
 function showPop(gid,c,kind){
+  state.popKey = [gid,c];
   const e = state.data.glossary[gid]?.[c] || {};
   $("#popKind").textContent = `${state.gmap[gid]?.name||""}　${kind}`;
   $("#popTitle").textContent = e.label || c;
@@ -230,9 +273,132 @@ function showPop(gid,c,kind){
   $("#pop").classList.add("show");
 }
 
+// ---- カリキュラム体系樹（科研費 審査区分 大区分→中区分→小区分）----
+// 概念→小区分の対応は data/taxonomy/concept-kaken.json（scripts/concept_kaken_map.py の自動対応、要レビュー）
+const T = {on:false, L:null, M:null, S:null, focus:null, cz:null};
+let treeP = null; const ensureTree = ()=> treeP ??= loadTree();
+async function loadTree(){
+  const [tree, map, csv] = await Promise.all([
+    fetch("data/taxonomy/kakenhi_full_tree.json").then(r=>r.json()),
+    fetch("data/taxonomy/concept-kaken.json").then(r=>r.json()),
+    fetch("assets/kaken-icons/kakenhi_icons_index.csv").then(r=>r.text())]);
+  const N = tree.nodes; T.N = N;
+  T.large = N[tree.root_id].children_ids.map(id=>N[id]);
+  T.icon = {};
+  for(const line of csv.trim().split(/\r?\n/).slice(1)){ const c=line.split(","); T.icon[c[2]]={sheet:c[4],x:+c[7],y:+c[8]}; }
+  T.links = map.links;  // "group/concept" → [{code}|{mid}]
+  T.byS = {}; T.byM = {};
+  for(const [k,ls] of Object.entries(T.links)) for(const l of ls){
+    if(l.code){ (T.byS[l.code] ??= []).push(k); for(const p of N["S_"+l.code].parent_ids) (T.byM[p.slice(2)] ??= new Set()).add(k); }
+    else (T.byM[l.mid] ??= new Set()).add(k);
+  }
+}
+const midOf = id => id.slice(2);
+const sNode = code => T.N["S_"+code];
+function keysOfDept(d){ return Object.keys(KIND).flatMap(k=>(d[k]||[]).map(c=>d.group_id+"/"+c)); }
+function curDept(){ return state.data.departments.find(d=>keyOf(d)===state.sel); }
+// いま光らせる概念: 焦点の概念があればそれ、なければ選択中の学科の全概念
+function litKeys(){ if(T.focus) return [T.focus]; const d=curDept(); return d? keysOfDept(d):[]; }
+function litCounts(){
+  const S={}, M={}, L={};
+  for(const k of litKeys()) for(const l of T.links[k]||[]){
+    const mids = l.code? sNode(l.code).parent_ids.map(midOf) : [l.mid];
+    if(l.code) S[l.code]=(S[l.code]||0)+1;
+    for(const m of mids){ M[m]=(M[m]||0)+1; for(const p of T.N["M_"+m].parent_ids) L[p]=(L[p]||0)+1; }
+  }
+  return {S,M,L};
+}
+function iconStyle(code){ const i=T.icon[code]; if(!i) return ""; const k=44/96;
+  return `background-image:url(assets/kaken-icons/${i.sheet});background-position:-${i.x*k}px -${i.y*k}px`; }
+function renderTree(){
+  if(!T.on || !T.N) return;
+  const c = litCounts();
+  if(!T.L) T.L = Object.keys(c.L)[0] || T.large[0].id;
+  const Lnode = T.N[T.L];
+  if(!T.M || !Lnode.children_ids.includes("M_"+T.M)) T.M = (Lnode.children_ids.map(midOf).find(m=>c.M[m]) || midOf(Lnode.children_ids[0]));
+  $("#tL").innerHTML = T.large.map(n=>`<button class="tn L ${n.id===T.L?"on":""} ${c.L[n.id]?"hit":""}" data-n="${c.L[n.id]||""}" data-l="${n.id}" title="${n.name}">${n.code}</button>`).join("");
+  $("#tM").innerHTML = Lnode.children_ids.map(id=>{const n=T.N[id], m=midOf(id);
+    return `<button class="tn ${m===T.M?"on":""} ${c.M[m]?"hit":""}" data-n="${c.M[m]||""}" data-m="${m}">${m} ${n.name.replace(/およびその関連分野|およびその関連分野、/,"")}</button>`}).join("");
+  const Mnode = T.N["M_"+T.M];
+  $("#tS").innerHTML = Mnode.children_ids.map(id=>{const n=T.N[id], s=n.code, k=(T.byS[s]||[]).length;
+    return `<button class="sm ${c.S[s]?"hit":""} ${s===T.S?"on":""}" data-s="${s}" title="${n.code} ${n.name}"><div class="ki" style="${iconStyle(s)}"></div>${k?`<i class="n">${k}</i>`:""}<span>${n.name.replace(/関連$/,"")}</span></button>`}).join("");
+  $("#treePath").textContent = `${Lnode.code} ${Lnode.name} › ${T.M} ${Mnode.name}`;
+  for(const r of ["#tL .on","#tM .on","#tS .on, #tS .hit"]){ const el=$(r); if(el){ const row=el.parentElement; row.scrollLeft = el.offsetLeft - row.clientWidth/2 + el.offsetWidth/2; } }
+  renderCousins(); requestAnimationFrame(drawWire);
+}
+// 従兄弟: 同じ小区分につながる、別の学科・別のグループの概念。グループが違うもの（枝を跨ぐもの）を水色で先に出す
+function renderCousins(){
+  const box = $("#cousins"); const [fg] = (T.focus||"").split("/");
+  let codes = T.S ? [T.S] : T.focus ? (T.links[T.focus]||[]).filter(l=>l.code).map(l=>l.code) : [];
+  if(!T.focus && !T.S){ box.innerHTML = `<div class="h">学科の特色・共通のラベルをタップすると、体系樹のどこにつながるかと、枝を跨いだ従兄弟が出ます。</div>`; return; }
+  let h = "";
+  if(T.focus){ const [g,c]=T.focus.split("/"); const ls=T.links[T.focus]||[];
+    h += `<div class="h">「${labelOf(g,c)}」→ ${ls.length? ls.map(l=>l.code? `${l.code} ${sNode(l.code).name}`+(sNode(l.code).parent_ids.length>1?`（親が${sNode(l.code).parent_ids.length}つ: ${sNode(l.code).parent_ids.map(midOf).join("・")}）`:"") : `中区分${l.mid}（小区分は未対応）`).join(" / ") : "分野ではなく学び方の形式なので、体系樹にはつなげていません"}</div>`;
+    if(!codes.length && ls.length){ // 中区分までしか分からない概念は、その中区分の他グループの概念を出す
+      const ks=[...new Set(ls.flatMap(l=>[...(T.byM[l.mid]||[])]))].filter(k=>k!==T.focus);
+      return box.innerHTML = h + czList(ks, fg, "同じ中区分の概念");
+    }
+  } else h += `<div class="h">${T.S} ${sNode(T.S).name}</div>`;
+  const ks = [...new Set(codes.flatMap(s=>T.byS[s]||[]))].filter(k=>k!==T.focus);
+  box.innerHTML = h + (ks.length? czList(ks, fg, "従兄弟（同じ小区分につながる概念）") : `<div class="h">まだ他の概念はつながっていません</div>`);
+}
+function czList(ks, fg, title){
+  ks.sort((a,b)=> (a.split("/")[0]===fg) - (b.split("/")[0]===fg) || (state.gmap[a.split("/")[0]]?.kaken_order??99)-(state.gmap[b.split("/")[0]]?.kaken_order??99));
+  let h = `<div class="h">${title}　水色＝別のグループ</div>` + ks.slice(0,40).map(k=>{const [g,c]=k.split("/"); const n=(state.holders[g+"|"+c]||[]).length;
+    return `<button class="cz ${g!==fg?"x":""} ${T.cz===k?"on":""}" data-k="${k}">${icon(g)}${labelOf(g,c)}<span class="n">${n}</span></button>`}).join("");
+  if(T.cz){ const [g,c]=T.cz.split("/");
+    h += `<div class="h" style="margin-top:6px">「${labelOf(g,c)}」を全員が学ぶ学科（${state.gmap[g]?.name}）</div>` +
+      (state.holders[g+"|"+c]||[]).map(d=>`<button class="dep" data-k="${keyOf(d)}">${d.university_name}　${d.department}</button>`).join(""); }
+  return h;
+}
+// タップしたラベルと体系樹の小区分（なければ中区分）を線で結ぶ
+function drawWire(){
+  const svg = $("#wire"); svg.innerHTML = "";
+  if(!T.on || !T.focus) return;
+  const [g,c] = T.focus.split("/");
+  const lab = document.querySelector(`#detail .lab[data-g="${g}"][data-c="${c}"]`);
+  const node = document.querySelector("#tS .sm.on") || document.querySelector("#tS .sm.hit") || document.querySelector("#tM .tn.on.hit");
+  if(!lab || !node) return;
+  const a = lab.getBoundingClientRect(), b = node.getBoundingClientRect(), tr = $("#tree").getBoundingClientRect();
+  if(a.bottom < tr.bottom || a.top > innerHeight) return;  // ラベルが体系樹の裏に隠れているときは描かない
+  const x1=a.left+a.width/2, y1=a.top, x2=b.left+b.width/2, y2=b.bottom, my=(y1+y2)/2;
+  svg.innerHTML = `<path d="M${x1},${y1} C${x1},${my} ${x2},${my} ${x2},${y2}" fill="none" stroke="#a7d950" stroke-width="3" stroke-dasharray="6 4"/><circle cx="${x2}" cy="${y2}" r="4" fill="#a7d950"/><circle cx="${x1}" cy="${y1}" r="4" fill="#a7d950"/>`;
+}
+function focusConcept(g,c){
+  T.focus = g+"/"+c; T.S = null; T.cz = null;
+  const l = (T.links[T.focus]||[])[0];
+  if(l){ const m = l.code? midOf(sNode(l.code).parent_ids[0]) : l.mid; T.M = m; T.L = T.N["M_"+m].parent_ids[0]; if(l.code) T.S = l.code; }
+  document.querySelectorAll("#detail .lab").forEach(x=>x.classList.toggle("focus-on", x.dataset.g===g && x.dataset.c===c));
+  renderTree();
+}
+function setTree(on){
+  T.on = on; document.body.classList.toggle("tree-on", on);
+  document.querySelector(".views .tree").setAttribute("aria-pressed", on);
+  document.documentElement.style.setProperty("--hdr", $("header").offsetHeight+"px");
+  if(on){ ensureTree().then(renderTree).catch(e=>$("#cousins").textContent="体系樹を読み込めませんでした: "+e); }
+  else { $("#wire").innerHTML=""; T.focus=null; document.querySelectorAll(".lab.focus-on").forEach(x=>x.classList.remove("focus-on")); }
+}
+$("#treeClose").onclick = ()=>setTree(false);
+$("#tL").addEventListener("click", e=>{ const b=e.target.closest(".tn"); if(!b) return; T.L=b.dataset.l; T.M=null; T.S=null; renderTree(); });
+$("#tM").addEventListener("click", e=>{ const b=e.target.closest(".tn"); if(!b) return; T.M=b.dataset.m; T.S=null; renderTree(); });
+$("#tS").addEventListener("click", e=>{ const b=e.target.closest(".sm"); if(!b) return; T.S = T.S===b.dataset.s? null : b.dataset.s; T.cz=null; renderTree(); });
+$("#cousins").addEventListener("click", e=>{
+  const z=e.target.closest(".cz"); if(z){ T.cz = T.cz===z.dataset.k? null : z.dataset.k; renderCousins(); return; }
+  const d=e.target.closest(".dep"); if(d) jumpTo(d.dataset.k);
+});
+// 従兄弟の学科へ移る（分野で見るに切り替えて、その学科を選ぶ）
+function jumpTo(k){
+  const d = state.data.departments.find(x=>keyOf(x)===k); if(!d) return;
+  state.sel = k; switchView("group"); T.focus=null; T.S=null; T.cz=null; renderTree();
+}
+for(const el of ["#detail","#list","#tS"]) $(el).addEventListener("scroll", ()=>requestAnimationFrame(drawWire), {passive:true});
+addEventListener("resize", ()=>{ document.documentElement.style.setProperty("--hdr", $("header").offsetHeight+"px"); drawWire(); });
+
 // 操作
 document.querySelector(".views").addEventListener("click", e=>{
-  const b=e.target.closest("button"); if(!b) return; switchView(b.dataset.v);
+  const b=e.target.closest("button"); if(!b) return;
+  if(b.dataset.t==="tree") return setTree(!T.on);
+  switchView(b.dataset.v);
 });
 function switchView(v){
   state.view=v; document.querySelectorAll(".views button").forEach(x=>x.setAttribute("aria-selected", x.dataset.v===v));
@@ -248,12 +414,17 @@ $("#list").addEventListener("click", e=>{
   const t=e.target.closest(".tile"); if(!t) return; state.sel=t.dataset.k;
   document.querySelectorAll(".tile").forEach(x=>x.classList.toggle("sel", x===t));
   renderDetail(state.data.departments.find(d=>keyOf(d)===state.sel));
+  if(T.on){ T.focus=null; T.S=null; T.cz=null; T.L=null; renderTree(); }
 });
 $("#detail").addEventListener("click", e=>{
-  const l=e.target.closest(".lab"); if(l) return showPop(l.dataset.g,l.dataset.c,l.dataset.kind);
+  const l=e.target.closest(".lab");
+  // 体系樹を開いているときは、ラベルのタップで体系樹とつなぐ（もう一度タップで用語解説）
+  if(l && T.on){ if(T.focus===l.dataset.g+"/"+l.dataset.c) return showPop(l.dataset.g,l.dataset.c,l.dataset.kind); return focusConcept(l.dataset.g,l.dataset.c); }
+  if(l) return showPop(l.dataset.g,l.dataset.c,l.dataset.kind);
   if(e.target.id==="favBtn"){ const k=state.sel; state.fav.has(k)?state.fav.delete(k):state.fav.add(k);
     localStorage.setItem("fav",JSON.stringify([...state.fav])); renderDetail(state.data.departments.find(d=>keyOf(d)===k)); }
 });
+$("#popTree").onclick = ()=>{ $("#pop").classList.remove("show"); const [g,c]=state.popKey; setTree(true); ensureTree().then(()=>focusConcept(g,c)); };
 $("#popClose").onclick = ()=>$("#pop").classList.remove("show");
 $("#pop").addEventListener("click", e=>{ if(e.target.id==="pop") $("#pop").classList.remove("show"); });
 // 横スワイプで観点を切り替え

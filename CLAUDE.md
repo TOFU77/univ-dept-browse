@@ -56,6 +56,9 @@ data/export/              全学科の一覧（catalog.json / catalog.csv、scri
 data/links/               学科ごとの入口リンク（学部公式ページ、カリキュラム資料、KAKENの研究者検索。scripts/build_links.py）
 data/curriculum/concept-glossary.csv 概念の用語解説（ポップアップ用の口語解説。空欄は未記入）
 assets/icons/             グループのアイコン
+assets/kaken-icons/        科研費 小区分のアイコン（体系樹用、ユーザー提供）
+data/taxonomy/            科研費 審査区分DAG（kakenhi_full_tree.json）と概念→小区分の対応（concept-kaken.json）
+docs/tree-design.md       カリキュラム体系樹タブの設計
 assets/palette/           アイコンのカラーパレット（rampy16、UIの配色に使う）
 docs/architecture.md      置き場とアクセス設計（集めるのは大学ごと、見るのはグループごと）
 docs/curriculum-concepts.md 学科ならではの概念の抽出方法
