@@ -4,31 +4,58 @@
   "group_name": "スポーツ・健康",
   "description": "学科ごとの『全員が通る科目』（必修・選択必修の中心・入口の仕組み）と、それを概念にそろえたタグ。",
   "method": "docs/curriculum-concepts.md",
-  "retrieved": null
+  "retrieved": "2026-12-20"
  },
- "concepts": {},
+ "concepts": {
+  "sport-science-core": "スポーツ科学の基礎（生理学・解剖学・心理学・社会学など）を全員が学ぶ",
+  "courses-tracks": "コースに分かれて学ぶ",
+  "sportsmanship-leadership": "スポーツマンシップ論・リーダーシップ論",
+  "workshop-practice": "少人数のワークショップ（実践）を3学期続ける",
+  "seminar-thesis": "ゼミ・卒業論文（研究）が必修",
+  "sport-business": "スポーツビジネス・マネジメント",
+  "health-design": "ヘルスデザイン（健康づくり）",
+  "sport-practice-intro": "スポーツ実習入門（実技）",
+  "tutorial-english": "チュートリアル・イングリッシュ（少人数英語）"
+ },
  "departments": [
   {
    "university": "waseda",
    "faculty": "スポーツ科学部",
    "department": "スポーツ科学部（学科区分なし）",
-   "year": null,
-   "required": [],
-   "tags": [],
+   "year": 2026,
+   "required": [
+    "必修と明記: チュートリアルイングリッシュ（チューター1人に学生4人）",
+    "学部コア科目: スポーツ教養演習Ⅰ〜Ⅲ、スポーツ科学概論、演習Ⅰ〜Ⅳ、卒業研究（8単位）",
+    "2年次から6コース（スポーツ医科学、健康スポーツ、トレーナー、スポーツ文化、スポーツビジネス、スポーツコーチング）"
+   ],
+   "tags": [
+    "tutorial-english"
+   ],
    "reference": [],
-   "note": null,
-   "source_url": null
+   "note": "公開ページで必修と明記されているのは英語のみ。学部コア科目とコース制を弱いタグにした。",
+   "source_url": "https://www.waseda.jp/fsps/sps/about/curriculum/",
+   "weak_tags": [
+    "sport-science-core",
+    "courses-tracks",
+    "seminar-thesis"
+   ]
   },
   {
    "university": "rikkyo",
    "faculty": "スポーツウエルネス学部",
    "department": "スポーツウエルネス学科",
-   "year": null,
-   "required": [],
-   "tags": [],
+   "year": 2026,
+   "required": [
+    "専門必修: 基礎演習（学びの技法を含む）、スポーツウエルネス学入門、スポーツマンシップ論、スポーツリーダーシップ論、スポーツウエルネスワークショップA・B・C、卒業研究指導演習、卒業研究（ベイシック／アドバンスト）"
+   ],
+   "tags": [
+    "sportsmanship-leadership",
+    "workshop-practice",
+    "seminar-thesis"
+   ],
    "reference": [],
    "note": null,
-   "source_url": null
+   "source_url": "https://www.rikkyo.ac.jp/about/disclosure/educational_policy/mknpps0000024x98-att/sw_department_01.pdf"
   },
   {
    "university": "chuo",
@@ -38,19 +65,31 @@
    "required": [],
    "tags": [],
    "reference": [],
-   "note": null,
-   "source_url": null
+   "note": "2027年4月設置予定（届出）。公開資料で教育課程の必修科目を確認できなかった。",
+   "source_url": "https://www.chuo-u.ac.jp/media/public_info/public_info11_2025_11.pdf"
   },
   {
    "university": "hosei",
    "faculty": "スポーツ健康学部",
    "department": "スポーツ健康学科",
-   "year": null,
-   "required": [],
-   "tags": [],
+   "year": 2023,
+   "required": [
+    "総合教育の必修: スポーツ健康学入門、スポーツとキャリア形成",
+    "専門基礎の必修（22単位）: 生理学、機能解剖学A、スポーツ哲学、スポーツ社会学、ヘルスデザイン論、スポーツ心理学A、スポーツ史、スポーツビジネス論Ⅰ、スポーツコーチング論A、運動生理学概論、スポーツマネジメント論",
+    "実技の必修: スポーツ実習入門",
+    "ヘルスデザイン／スポーツビジネス／スポーツコーチングの3コースから20単位以上",
+    "専門演習（ゼミ）は選択"
+   ],
+   "tags": [
+    "sport-science-core",
+    "health-design",
+    "sport-business",
+    "sport-practice-intro",
+    "courses-tracks"
+   ],
    "reference": [],
-   "note": null,
-   "source_url": null
+   "note": "カリキュラム・ツリー（2023年度以降入学者）。",
+   "source_url": "https://www.hosei.ac.jp/application/files/8516/8421/5017/2023_curriculumtree.pdf"
   }
  ]
 }

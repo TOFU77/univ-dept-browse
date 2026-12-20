@@ -4,42 +4,73 @@
   "group_name": "環境学",
   "description": "学科ごとの『全員が通る科目』（必修・選択必修の中心・入口の仕組み）と、それを概念にそろえたタグ。",
   "method": "docs/curriculum-concepts.md",
-  "retrieved": null
+  "retrieved": "2026-12-20"
  },
- "concepts": {},
+ "concepts": {
+  "env-principles": "環境学原論（リベラルアーツとしての環境学）",
+  "env-science-intro": "環境科学入門（自然科学の基礎）",
+  "env-fieldstudy": "環境フィールドスタディ（現場で学ぶ）",
+  "programming-required": "プログラミング（情報基礎）が必修",
+  "data-science-required": "データサイエンス（統計・確率・微積・線形代数）が必修",
+  "graduation-project": "卒業プロジェクト（研究会で研究を形にする）",
+  "fieldstudy": "フィールドスタディ",
+  "sustainability-policy": "持続可能な社会のための政策",
+  "courses-tracks": "コースに分かれて学ぶ"
+ },
  "departments": [
   {
    "university": "keio",
    "faculty": "環境情報学部",
    "department": "環境情報学科",
-   "year": null,
-   "required": [],
-   "tags": [],
+   "year": 2026,
+   "required": [
+    "必修: 環境情報学、慶應義塾入門、SFC実践英語入門、外国語8単位、データサイエンス1（統計基礎・確率・微分積分・線形代数から）、情報基礎1、体育1",
+    "卒業プロジェクト1・2（研究会での研究を論文・作品にまとめる）"
+   ],
+   "tags": [
+    "programming-required",
+    "data-science-required",
+    "graduation-project"
+   ],
    "reference": [],
-   "note": null,
-   "source_url": null
+   "note": "SFCガイド2026。必修が少なく、研究会（ゼミ）を1年から選べる。",
+   "source_url": "https://www.students.keio.ac.jp/sfc/pmei/files/sfcguide2026.pdf"
   },
   {
    "university": "rikkyo",
    "faculty": "環境学部",
    "department": "環境学科",
-   "year": null,
-   "required": [],
-   "tags": [],
+   "year": 2026,
+   "required": [
+    "必修: リベラルアーツとしての環境学原論1・2、環境科学入門1・2、環境フィールドスタディ1"
+   ],
+   "tags": [
+    "env-principles",
+    "env-science-intro",
+    "env-fieldstudy"
+   ],
    "reference": [],
-   "note": null,
-   "source_url": null
+   "note": "環境学部は2026年度新設。",
+   "source_url": "https://www.rikkyo.ac.jp/about/disclosure/educational_policy/mknpps000003a4ca-att/env_department_01.pdf"
   },
   {
    "university": "hosei",
    "faculty": "人間環境学部",
    "department": "人間環境学科",
-   "year": null,
-   "required": [],
+   "year": 2026,
+   "required": [
+    "カリキュラム・ツリー: コース共通科目（1〜2年）→コースコア科目、政策科目・基幹科目",
+    "フィールドスタディ、人間環境セミナー、キャリアチャレンジ、研究会（ゼミ）、卒業論文"
+   ],
    "tags": [],
    "reference": [],
-   "note": null,
-   "source_url": null
+   "note": "公開のカリキュラム・ツリーに必修の区分がなく、科目群の構成を弱いタグにした。",
+   "source_url": "https://gakububbs.hosei.ac.jp/wp-content/uploads/2026jinkancurrivulumtree.pdf",
+   "weak_tags": [
+    "fieldstudy",
+    "sustainability-policy",
+    "courses-tracks"
+   ]
   }
  ]
 }

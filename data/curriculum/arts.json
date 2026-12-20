@@ -4,31 +4,53 @@
   "group_name": "芸術・表現",
   "description": "学科ごとの『全員が通る科目』（必修・選択必修の中心・入口の仕組み）と、それを概念にそろえたタグ。",
   "method": "docs/curriculum-concepts.md",
-  "retrieved": null
+  "retrieved": "2026-12-20"
  },
- "concepts": {},
+ "concepts": {
+  "compare-arts": "美術・音楽・演劇映像を西洋と日本・東洋で比べる",
+  "art-and-law": "芸術と法・芸術と文学",
+  "seminar-thesis": "ゼミ・卒業論文（研究）が必修",
+  "body-image": "映像と身体を一つの学問として学ぶ",
+  "psych-intro": "現代心理学入門（学部共通）",
+  "career-link": "学びとキャリアをつなぐ科目"
+ },
  "departments": [
   {
    "university": "aoyama",
    "faculty": "文学部",
    "department": "比較芸術学科",
-   "year": null,
-   "required": [],
-   "tags": [],
+   "year": 2026,
+   "required": [
+    "必修（専門基礎20単位）: 比較芸術学入門A・B、西洋／日本・東洋の文芸と美術A、同 音楽A、同 演劇映像A、芸術と文学、芸術と法",
+    "選択必修: 美術・音楽・演劇映像の2領域以上にわたって履修、比較芸術学演習（3・4年）、特別演習・卒業論文"
+   ],
+   "tags": [
+    "compare-arts",
+    "art-and-law"
+   ],
    "reference": [],
    "note": null,
-   "source_url": null
+   "source_url": "https://www.aoyama.ac.jp/wp-content/uploads/2026/03/2026授業要覧-文学部.pdf",
+   "weak_tags": [
+    "seminar-thesis"
+   ]
   },
   {
    "university": "rikkyo",
    "faculty": "現代心理学部",
    "department": "映像身体学科",
-   "year": null,
-   "required": [],
-   "tags": [],
+   "year": 2026,
+   "required": [
+    "必修: 現代心理学入門、映像身体学入門1・2、入門演習1・2、映像身体学とキャリア"
+   ],
+   "tags": [
+    "body-image",
+    "psych-intro",
+    "career-link"
+   ],
    "reference": [],
    "note": null,
-   "source_url": null
+   "source_url": "https://www.rikkyo.ac.jp/about/disclosure/educational_policy/qo9edr000000et2n-att/cp_department_02.pdf"
   }
  ]
 }

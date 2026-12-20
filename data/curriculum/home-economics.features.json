@@ -1,0 +1,41 @@
+{
+ "_meta": {
+  "group_id": "home-economics",
+  "group_name": "家政・生活・デザイン",
+  "description": "学科ごとの『全員が通る科目』（必修・選択必修の中心・入口の仕組み）と、それを概念にそろえたタグ。",
+  "method": "docs/curriculum-concepts.md",
+  "retrieved": "2026-12-20"
+ },
+ "concepts": {},
+ "departments": [
+  {
+   "university": "jwu",
+   "faculty": "家政学部",
+   "department": "被服学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "学部のカリキュラムページがJavaScriptで表示され、科目一覧を取得できなかった。ファッションデザイン学部（仮称）は設置予定で未公開。",
+   "source_url": null
+  },
+  {
+   "university": "jwu",
+   "faculty": "ファッションデザイン学部（仮称）",
+   "department": "ファッションデザイン学科（仮称）",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "学部のカリキュラムページがJavaScriptで表示され、科目一覧を取得できなかった。ファッションデザイン学部（仮称）は設置予定で未公開。",
+   "source_url": null
+  }
+ ],
+ "_analysis": {
+  "departments_with_data": 0,
+  "base_threshold": 0.6,
+  "rare_threshold": 2,
+  "base": [],
+  "concept_counts": {}
+ }
+}
