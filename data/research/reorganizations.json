@@ -1,0 +1,185 @@
+{
+ "_meta": {
+  "description": "新設・改組の履歴（2015年以降、予定を含む）。出典は大学公式の発表・ページ。year が null は年を公式に確認できていないもの。",
+  "retrieved": "2026-12-20",
+  "not_found": "早稲田・慶應・法政・ICU は2015年以降の学部新設を今回の調査で確認できず（要追加調査）。"
+ },
+ "events": [
+  {
+   "university": "aoyama",
+   "year": 2015,
+   "kind": "新設",
+   "target": "地球社会共生学部",
+   "source_url": "https://www.aoyama.ac.jp/outline/effort/reorganization.html",
+   "note": null
+  },
+  {
+   "university": "aoyama",
+   "year": 2019,
+   "kind": "新設",
+   "target": "コミュニティ人間科学部",
+   "source_url": "https://www.aoyama.ac.jp/outline/effort/reorganization.html",
+   "note": null
+  },
+  {
+   "university": "aoyama",
+   "year": 2021,
+   "kind": "学科新設",
+   "target": "理工学部 物理科学科・数理サイエンス学科",
+   "source_url": "https://www.aoyama.ac.jp/outline/effort/reorganization.html",
+   "note": null
+  },
+  {
+   "university": "aoyama",
+   "year": 2022,
+   "kind": "学科新設",
+   "target": "法学部 ヒューマンライツ学科",
+   "source_url": "https://www.aoyama.ac.jp/outline/effort/reorganization.html",
+   "note": null
+  },
+  {
+   "university": "aoyama",
+   "year": 2027,
+   "kind": "新設（予定）",
+   "target": "統計データサイエンス学環",
+   "source_url": "https://www.aoyama.ac.jp/outline/effort/reorganization.html",
+   "note": "学部等連係課程（学環）"
+  },
+  {
+   "university": "tus",
+   "year": 2026,
+   "kind": "新設",
+   "target": "創域情報学部 情報理工学科",
+   "source_url": "https://www.tus.ac.jp/reorganization/2026/",
+   "note": null
+  },
+  {
+   "university": "tus",
+   "year": 2026,
+   "kind": "学科新設",
+   "target": "理学部第一部 科学コミュニケーション学科",
+   "source_url": "https://www.tus.ac.jp/reorganization/2026/",
+   "note": null
+  },
+  {
+   "university": "rikkyo",
+   "year": 2026,
+   "kind": "新設",
+   "target": "環境学部 環境学科",
+   "source_url": "https://kyodonewsprwire.jp/release/202404270094",
+   "note": "立教大学のプレスリリース（2024年5月8日）"
+  },
+  {
+   "university": "jwu",
+   "year": 2023,
+   "kind": "新設",
+   "target": "国際文化学部",
+   "source_url": "https://www.jwu.ac.jp/unv/academics/index.html",
+   "note": null
+  },
+  {
+   "university": "jwu",
+   "year": 2024,
+   "kind": "新設",
+   "target": "建築デザイン学部",
+   "source_url": "https://www.jwu.ac.jp/unv/academics/index.html",
+   "note": null
+  },
+  {
+   "university": "jwu",
+   "year": 2025,
+   "kind": "新設",
+   "target": "食科学部",
+   "source_url": "https://www.jwu.ac.jp/unv/academics/index.html",
+   "note": null
+  },
+  {
+   "university": "jwu",
+   "year": 2027,
+   "kind": "新設（予定）",
+   "target": "経済学部（家政学部家政経済学科を独立）",
+   "source_url": "https://www.jwu.ac.jp/unv/academics/index.html",
+   "note": null
+  },
+  {
+   "university": "jwu",
+   "year": null,
+   "kind": "設置構想中",
+   "target": "ファッションデザイン学部（仮称）、人間科学部（仮称）",
+   "source_url": "https://www.jwu.ac.jp/unv/academics/index.html",
+   "note": "開設年は公式ページに記載なし"
+  },
+  {
+   "university": "gakushuin",
+   "year": 2026,
+   "kind": "新設",
+   "target": "国際文化交流学部",
+   "source_url": "https://www.univ.gakushuin.ac.jp/",
+   "note": null
+  },
+  {
+   "university": "chuo",
+   "year": 2026,
+   "kind": "改組",
+   "target": "理工学部を基幹理工学部・社会理工学部・先進理工学部に再編（理工学部は募集停止）",
+   "source_url": "https://www.chuo-u.ac.jp/media/gaiyo/gaiyo26-27_56.pdf",
+   "note": null
+  },
+  {
+   "university": "chuo",
+   "year": null,
+   "kind": "新設",
+   "target": "スポーツ情報学部",
+   "source_url": "https://www.chuo-u.ac.jp/academics/faculties/sdb/",
+   "note": "開設年は公式ページで要確認（報道では2027年度）"
+  },
+  {
+   "university": "chuo",
+   "year": null,
+   "kind": "設置構想中",
+   "target": "情報農学部（仮称）",
+   "source_url": "https://www.chuo-u.ac.jp/academics/faculties/iagri/",
+   "note": null
+  },
+  {
+   "university": "hitotsubashi",
+   "year": 2023,
+   "kind": "新設",
+   "target": "ソーシャル・データサイエンス学部",
+   "source_url": "https://www.sds.hit-u.ac.jp/",
+   "note": null
+  },
+  {
+   "university": "sophia",
+   "year": 2027,
+   "kind": "学科新設（予定）",
+   "target": "理工学部 デジタルグリーンテクノロジー学科（全授業英語）",
+   "source_url": "https://www.sophia.ac.jp/assets/uploads/2026/07/20260708press_DGTech.pdf",
+   "note": null
+  },
+  {
+   "university": "utokyo",
+   "year": 2027,
+   "kind": "新課程（予定）",
+   "target": "College of Design（5年制、文理融合）",
+   "source_url": "https://www.u-tokyo.ac.jp/content/400267527.pdf",
+   "note": "2027年秋の創設方針"
+  },
+  {
+   "university": "isct",
+   "year": 2024,
+   "kind": "統合",
+   "target": "東京工業大学と東京医科歯科大学が統合し東京科学大学に",
+   "source_url": "https://www.isct.ac.jp/ja/",
+   "note": null
+  },
+  {
+   "university": "meiji",
+   "year": 2026,
+   "kind": "学科名称変更",
+   "target": "総合数理学部 現象数理学科 → 現象数理統計学科",
+   "source_url": "https://www.meiji.ac.jp/koho/guidebook/univ/guide2027_01INTRODUCTION.pdf",
+   "note": null
+  }
+ ]
+}
