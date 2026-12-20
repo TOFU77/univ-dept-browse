@@ -794,13 +794,13 @@
     "source_url": "https://search.keinet.ne.jp/2293/general/border_rate"
    },
    "students": {
-    "total": 2311.0,
-    "male": null,
-    "female": null,
+    "total": 2330,
+    "male": 1655,
+    "female": 675,
+    "year": 2026,
+    "source_url": "https://waseda.app.box.com/s/3z2lxlcf4ql1za6wgj86syhlvnhvt2ky",
     "level": "faculty",
-    "label": "先進理工学部",
-    "year": 2025,
-    "source_url": "https://search.keinet.ne.jp/2293/outline/department"
+    "label": "先進理工学部（大学公式）"
    },
    "progress": {
     "graduates": 483.0,
@@ -1891,13 +1891,13 @@
     "source_url": "https://search.keinet.ne.jp/2293/general/border_rate"
    },
    "students": {
-    "total": 2553.0,
-    "male": null,
-    "female": null,
+    "total": 2516,
+    "male": 1753,
+    "female": 763,
+    "year": 2026,
+    "source_url": "https://waseda.app.box.com/s/3z2lxlcf4ql1za6wgj86syhlvnhvt2ky",
     "level": "faculty",
-    "label": "創造理工学部",
-    "year": 2025,
-    "source_url": "https://search.keinet.ne.jp/2293/outline/department"
+    "label": "創造理工学部（大学公式）"
    },
    "progress": {
     "graduates": 537.0,
@@ -1959,13 +1959,13 @@
     "source_url": "https://search.keinet.ne.jp/2293/general/border_rate"
    },
    "students": {
-    "total": 2553.0,
-    "male": null,
-    "female": null,
+    "total": 2516,
+    "male": 1753,
+    "female": 763,
+    "year": 2026,
+    "source_url": "https://waseda.app.box.com/s/3z2lxlcf4ql1za6wgj86syhlvnhvt2ky",
     "level": "faculty",
-    "label": "創造理工学部",
-    "year": 2025,
-    "source_url": "https://search.keinet.ne.jp/2293/outline/department"
+    "label": "創造理工学部（大学公式）"
    },
    "progress": {
     "graduates": 537.0,
@@ -2025,13 +2025,13 @@
     "source_url": "https://search.keinet.ne.jp/2293/general/border_rate"
    },
    "students": {
-    "total": 2553.0,
-    "male": null,
-    "female": null,
+    "total": 2516,
+    "male": 1753,
+    "female": 763,
+    "year": 2026,
+    "source_url": "https://waseda.app.box.com/s/3z2lxlcf4ql1za6wgj86syhlvnhvt2ky",
     "level": "faculty",
-    "label": "創造理工学部",
-    "year": 2025,
-    "source_url": "https://search.keinet.ne.jp/2293/outline/department"
+    "label": "創造理工学部（大学公式）"
    },
    "progress": {
     "graduates": 537.0,
@@ -3007,13 +3007,13 @@
     "source_url": "https://search.keinet.ne.jp/2293/general/border_rate"
    },
    "students": {
-    "total": 2311.0,
-    "male": null,
-    "female": null,
+    "total": 2330,
+    "male": 1655,
+    "female": 675,
+    "year": 2026,
+    "source_url": "https://waseda.app.box.com/s/3z2lxlcf4ql1za6wgj86syhlvnhvt2ky",
     "level": "faculty",
-    "label": "先進理工学部",
-    "year": 2025,
-    "source_url": "https://search.keinet.ne.jp/2293/outline/department"
+    "label": "先進理工学部（大学公式）"
    },
    "progress": {
     "graduates": 483.0,
@@ -3774,13 +3774,13 @@
     "source_url": "https://search.keinet.ne.jp/2293/general/border_rate"
    },
    "students": {
-    "total": 3861.0,
-    "male": null,
-    "female": null,
+    "total": 3838,
+    "male": 2661,
+    "female": 1177,
+    "year": 2026,
+    "source_url": "https://waseda.app.box.com/s/3z2lxlcf4ql1za6wgj86syhlvnhvt2ky",
     "level": "faculty",
-    "label": "商学部",
-    "year": 2025,
-    "source_url": "https://search.keinet.ne.jp/2293/outline/department"
+    "label": "商学部（大学公式）"
    },
    "progress": {
     "graduates": 859.0,
@@ -5662,13 +5662,13 @@
     "source_url": "https://search.keinet.ne.jp/2293/general/border_rate"
    },
    "students": {
-    "total": 2311.0,
-    "male": null,
-    "female": null,
+    "total": 2330,
+    "male": 1655,
+    "female": 675,
+    "year": 2026,
+    "source_url": "https://waseda.app.box.com/s/3z2lxlcf4ql1za6wgj86syhlvnhvt2ky",
     "level": "faculty",
-    "label": "先進理工学部",
-    "year": 2025,
-    "source_url": "https://search.keinet.ne.jp/2293/outline/department"
+    "label": "先進理工学部（大学公式）"
    },
    "progress": {
     "graduates": 483.0,
@@ -6213,13 +6213,13 @@
     "source_url": "https://search.keinet.ne.jp/2293/general/border_rate"
    },
    "students": {
-    "total": 4182.0,
-    "male": null,
-    "female": null,
+    "total": 4215,
+    "male": 2601,
+    "female": 1614,
+    "year": 2026,
+    "source_url": "https://waseda.app.box.com/s/3z2lxlcf4ql1za6wgj86syhlvnhvt2ky",
     "level": "faculty",
-    "label": "教育学部",
-    "year": 2025,
-    "source_url": "https://search.keinet.ne.jp/2293/outline/department"
+    "label": "教育学部（大学公式）"
    },
    "progress": {
     "graduates": 904.0,
@@ -7775,13 +7775,13 @@
     "source_url": "https://search.keinet.ne.jp/2293/general/border_rate"
    },
    "students": {
-    "total": 3834.0,
-    "male": null,
-    "female": null,
+    "total": 3827,
+    "male": 2493,
+    "female": 1334,
+    "year": 2026,
+    "source_url": "https://waseda.app.box.com/s/3z2lxlcf4ql1za6wgj86syhlvnhvt2ky",
     "level": "faculty",
-    "label": "政治経済学部",
-    "year": 2025,
-    "source_url": "https://search.keinet.ne.jp/2293/outline/department"
+    "label": "政治経済学部（大学公式）"
    },
    "progress": {
     "graduates": 926.0,
@@ -8374,13 +8374,13 @@
     "source_url": "https://search.keinet.ne.jp/2293/general/border_rate"
    },
    "students": {
-    "total": 4182.0,
-    "male": null,
-    "female": null,
+    "total": 4215,
+    "male": 2601,
+    "female": 1614,
+    "year": 2026,
+    "source_url": "https://waseda.app.box.com/s/3z2lxlcf4ql1za6wgj86syhlvnhvt2ky",
     "level": "faculty",
-    "label": "教育学部",
-    "year": 2025,
-    "source_url": "https://search.keinet.ne.jp/2293/outline/department"
+    "label": "教育学部（大学公式）"
    },
    "progress": {
     "graduates": 904.0,
@@ -8901,13 +8901,13 @@
     "source_url": "https://search.keinet.ne.jp/2293/general/border_rate"
    },
    "students": {
-    "total": 2495.0,
-    "male": null,
-    "female": null,
+    "total": 2496,
+    "male": 2044,
+    "female": 452,
+    "year": 2026,
+    "source_url": "https://waseda.app.box.com/s/3z2lxlcf4ql1za6wgj86syhlvnhvt2ky",
     "level": "faculty",
-    "label": "基幹理工学部",
-    "year": 2025,
-    "source_url": "https://search.keinet.ne.jp/2293/outline/department"
+    "label": "基幹理工学部（大学公式）"
    },
    "progress": {
     "graduates": 545.0,
@@ -8967,13 +8967,13 @@
     "source_url": "https://search.keinet.ne.jp/2293/general/border_rate"
    },
    "students": {
-    "total": 2311.0,
-    "male": null,
-    "female": null,
+    "total": 2330,
+    "male": 1655,
+    "female": 675,
+    "year": 2026,
+    "source_url": "https://waseda.app.box.com/s/3z2lxlcf4ql1za6wgj86syhlvnhvt2ky",
     "level": "faculty",
-    "label": "先進理工学部",
-    "year": 2025,
-    "source_url": "https://search.keinet.ne.jp/2293/outline/department"
+    "label": "先進理工学部（大学公式）"
    },
    "progress": {
     "graduates": 483.0,
@@ -9719,13 +9719,13 @@
     "source_url": "https://search.keinet.ne.jp/2293/general/border_rate"
    },
    "students": {
-    "total": 4182.0,
-    "male": null,
-    "female": null,
+    "total": 4215,
+    "male": 2601,
+    "female": 1614,
+    "year": 2026,
+    "source_url": "https://waseda.app.box.com/s/3z2lxlcf4ql1za6wgj86syhlvnhvt2ky",
     "level": "faculty",
-    "label": "教育学部",
-    "year": 2025,
-    "source_url": "https://search.keinet.ne.jp/2293/outline/department"
+    "label": "教育学部（大学公式）"
    },
    "progress": {
     "graduates": 904.0,
@@ -11130,13 +11130,13 @@
     "source_url": "https://search.keinet.ne.jp/2293/general/border_rate"
    },
    "students": {
-    "total": 4182.0,
-    "male": null,
-    "female": null,
+    "total": 4215,
+    "male": 2601,
+    "female": 1614,
+    "year": 2026,
+    "source_url": "https://waseda.app.box.com/s/3z2lxlcf4ql1za6wgj86syhlvnhvt2ky",
     "level": "faculty",
-    "label": "教育学部",
-    "year": 2025,
-    "source_url": "https://search.keinet.ne.jp/2293/outline/department"
+    "label": "教育学部（大学公式）"
    },
    "progress": {
     "graduates": 904.0,
@@ -11705,13 +11705,13 @@
     "source_url": "https://search.keinet.ne.jp/2293/general/border_rate"
    },
    "students": {
-    "total": 3728.0,
-    "male": null,
-    "female": null,
+    "total": 3713,
+    "male": 1580,
+    "female": 2133,
+    "year": 2026,
+    "source_url": "https://waseda.app.box.com/s/3z2lxlcf4ql1za6wgj86syhlvnhvt2ky",
     "level": "faculty",
-    "label": "文化構想学部",
-    "year": 2025,
-    "source_url": "https://search.keinet.ne.jp/2293/outline/department"
+    "label": "文化構想学部（大学公式）"
    },
    "progress": {
     "graduates": 856.0,
@@ -11774,13 +11774,13 @@
     "source_url": "https://search.keinet.ne.jp/2293/general/border_rate"
    },
    "students": {
-    "total": 2881.0,
-    "male": null,
-    "female": null,
+    "total": 2933,
+    "male": 1402,
+    "female": 1531,
+    "year": 2026,
+    "source_url": "https://waseda.app.box.com/s/3z2lxlcf4ql1za6wgj86syhlvnhvt2ky",
     "level": "faculty",
-    "label": "文学部",
-    "year": 2025,
-    "source_url": "https://search.keinet.ne.jp/2293/outline/department"
+    "label": "文学部（大学公式）"
    },
    "progress": {
     "graduates": 627.0,
@@ -12265,13 +12265,13 @@
     "source_url": "https://search.keinet.ne.jp/2293/general/border_rate"
    },
    "students": {
-    "total": 2495.0,
-    "male": null,
-    "female": null,
+    "total": 2496,
+    "male": 2044,
+    "female": 452,
+    "year": 2026,
+    "source_url": "https://waseda.app.box.com/s/3z2lxlcf4ql1za6wgj86syhlvnhvt2ky",
     "level": "faculty",
-    "label": "基幹理工学部",
-    "year": 2025,
-    "source_url": "https://search.keinet.ne.jp/2293/outline/department"
+    "label": "基幹理工学部（大学公式）"
    },
    "progress": {
     "graduates": 545.0,
@@ -12333,13 +12333,13 @@
     "source_url": "https://search.keinet.ne.jp/2293/general/border_rate"
    },
    "students": {
-    "total": 2495.0,
-    "male": null,
-    "female": null,
+    "total": 2496,
+    "male": 2044,
+    "female": 452,
+    "year": 2026,
+    "source_url": "https://waseda.app.box.com/s/3z2lxlcf4ql1za6wgj86syhlvnhvt2ky",
     "level": "faculty",
-    "label": "基幹理工学部",
-    "year": 2025,
-    "source_url": "https://search.keinet.ne.jp/2293/outline/department"
+    "label": "基幹理工学部（大学公式）"
    },
    "progress": {
     "graduates": 545.0,
@@ -12401,13 +12401,13 @@
     "source_url": "https://search.keinet.ne.jp/2293/general/border_rate"
    },
    "students": {
-    "total": 2495.0,
-    "male": null,
-    "female": null,
+    "total": 2496,
+    "male": 2044,
+    "female": 452,
+    "year": 2026,
+    "source_url": "https://waseda.app.box.com/s/3z2lxlcf4ql1za6wgj86syhlvnhvt2ky",
     "level": "faculty",
-    "label": "基幹理工学部",
-    "year": 2025,
-    "source_url": "https://search.keinet.ne.jp/2293/outline/department"
+    "label": "基幹理工学部（大学公式）"
    },
    "progress": {
     "graduates": 545.0,
@@ -14047,13 +14047,13 @@
     "source_url": "https://search.keinet.ne.jp/2293/general/border_rate"
    },
    "students": {
-    "total": 4182.0,
-    "male": null,
-    "female": null,
+    "total": 4215,
+    "male": 2601,
+    "female": 1614,
+    "year": 2026,
+    "source_url": "https://waseda.app.box.com/s/3z2lxlcf4ql1za6wgj86syhlvnhvt2ky",
     "level": "faculty",
-    "label": "教育学部",
-    "year": 2025,
-    "source_url": "https://search.keinet.ne.jp/2293/outline/department"
+    "label": "教育学部（大学公式）"
    },
    "progress": {
     "graduates": 904.0,
@@ -14518,13 +14518,13 @@
     "source_url": "https://search.keinet.ne.jp/2293/general/border_rate"
    },
    "students": {
-    "total": 3188.0,
-    "male": null,
-    "female": null,
+    "total": 3184,
+    "male": 1877,
+    "female": 1307,
+    "year": 2026,
+    "source_url": "https://waseda.app.box.com/s/3z2lxlcf4ql1za6wgj86syhlvnhvt2ky",
     "level": "faculty",
-    "label": "法学部",
-    "year": 2025,
-    "source_url": "https://search.keinet.ne.jp/2293/outline/department"
+    "label": "法学部（大学公式）"
    },
    "progress": {
     "graduates": 725.0,
@@ -15853,13 +15853,13 @@
     "source_url": "https://search.keinet.ne.jp/2293/general/border_rate"
    },
    "students": {
-    "total": 2316.0,
-    "male": null,
-    "female": null,
+    "total": 2316,
+    "male": 1354,
+    "female": 962,
+    "year": 2026,
+    "source_url": "https://waseda.app.box.com/s/3z2lxlcf4ql1za6wgj86syhlvnhvt2ky",
     "level": "faculty",
-    "label": "人間科学部",
-    "year": 2025,
-    "source_url": "https://search.keinet.ne.jp/2293/outline/department"
+    "label": "人間科学部（大学公式）"
    },
    "progress": {
     "graduates": 550.0,
@@ -15919,13 +15919,13 @@
     "source_url": "https://search.keinet.ne.jp/2293/general/border_rate"
    },
    "students": {
-    "total": 2510.0,
-    "male": null,
-    "female": null,
+    "total": 2493,
+    "male": 974,
+    "female": 1519,
+    "year": 2026,
+    "source_url": "https://waseda.app.box.com/s/3z2lxlcf4ql1za6wgj86syhlvnhvt2ky",
     "level": "faculty",
-    "label": "国際教養学部",
-    "year": 2025,
-    "source_url": "https://search.keinet.ne.jp/2293/outline/department"
+    "label": "国際教養学部（大学公式）"
    },
    "progress": {
     "graduates": 551.0,
@@ -16794,13 +16794,13 @@
     "source_url": "https://search.keinet.ne.jp/2293/general/border_rate"
    },
    "students": {
-    "total": 4182.0,
-    "male": null,
-    "female": null,
+    "total": 4215,
+    "male": 2601,
+    "female": 1614,
+    "year": 2026,
+    "source_url": "https://waseda.app.box.com/s/3z2lxlcf4ql1za6wgj86syhlvnhvt2ky",
     "level": "faculty",
-    "label": "教育学部",
-    "year": 2025,
-    "source_url": "https://search.keinet.ne.jp/2293/outline/department"
+    "label": "教育学部（大学公式）"
    },
    "progress": {
     "graduates": 904.0,
@@ -16862,13 +16862,13 @@
     "source_url": "https://search.keinet.ne.jp/2293/general/border_rate"
    },
    "students": {
-    "total": 2495.0,
-    "male": null,
-    "female": null,
+    "total": 2496,
+    "male": 2044,
+    "female": 452,
+    "year": 2026,
+    "source_url": "https://waseda.app.box.com/s/3z2lxlcf4ql1za6wgj86syhlvnhvt2ky",
     "level": "faculty",
-    "label": "基幹理工学部",
-    "year": 2025,
-    "source_url": "https://search.keinet.ne.jp/2293/outline/department"
+    "label": "基幹理工学部（大学公式）"
    },
    "progress": {
     "graduates": 545.0,
@@ -16930,13 +16930,13 @@
     "source_url": "https://search.keinet.ne.jp/2293/general/border_rate"
    },
    "students": {
-    "total": 2495.0,
-    "male": null,
-    "female": null,
+    "total": 2496,
+    "male": 2044,
+    "female": 452,
+    "year": 2026,
+    "source_url": "https://waseda.app.box.com/s/3z2lxlcf4ql1za6wgj86syhlvnhvt2ky",
     "level": "faculty",
-    "label": "基幹理工学部",
-    "year": 2025,
-    "source_url": "https://search.keinet.ne.jp/2293/outline/department"
+    "label": "基幹理工学部（大学公式）"
    },
    "progress": {
     "graduates": 545.0,
@@ -17708,13 +17708,13 @@
     "source_url": "https://search.keinet.ne.jp/2293/general/border_rate"
    },
    "students": {
-    "total": 2495.0,
-    "male": null,
-    "female": null,
+    "total": 2496,
+    "male": 2044,
+    "female": 452,
+    "year": 2026,
+    "source_url": "https://waseda.app.box.com/s/3z2lxlcf4ql1za6wgj86syhlvnhvt2ky",
     "level": "faculty",
-    "label": "基幹理工学部",
-    "year": 2025,
-    "source_url": "https://search.keinet.ne.jp/2293/outline/department"
+    "label": "基幹理工学部（大学公式）"
    },
    "progress": {
     "graduates": 545.0,
@@ -17774,13 +17774,13 @@
     "source_url": "https://search.keinet.ne.jp/2293/general/border_rate"
    },
    "students": {
-    "total": 2553.0,
-    "male": null,
-    "female": null,
+    "total": 2516,
+    "male": 1753,
+    "female": 763,
+    "year": 2026,
+    "source_url": "https://waseda.app.box.com/s/3z2lxlcf4ql1za6wgj86syhlvnhvt2ky",
     "level": "faculty",
-    "label": "創造理工学部",
-    "year": 2025,
-    "source_url": "https://search.keinet.ne.jp/2293/outline/department"
+    "label": "創造理工学部（大学公式）"
    },
    "progress": {
     "graduates": 537.0,
@@ -19808,13 +19808,13 @@
     "source_url": "https://search.keinet.ne.jp/2293/general/border_rate"
    },
    "students": {
-    "total": 4182.0,
-    "male": null,
-    "female": null,
+    "total": 4215,
+    "male": 2601,
+    "female": 1614,
+    "year": 2026,
+    "source_url": "https://waseda.app.box.com/s/3z2lxlcf4ql1za6wgj86syhlvnhvt2ky",
     "level": "faculty",
-    "label": "教育学部",
-    "year": 2025,
-    "source_url": "https://search.keinet.ne.jp/2293/outline/department"
+    "label": "教育学部（大学公式）"
    },
    "progress": {
     "graduates": 904.0,
@@ -19876,13 +19876,13 @@
     "source_url": "https://search.keinet.ne.jp/2293/general/border_rate"
    },
    "students": {
-    "total": 2311.0,
-    "male": null,
-    "female": null,
+    "total": 2330,
+    "male": 1655,
+    "female": 675,
+    "year": 2026,
+    "source_url": "https://waseda.app.box.com/s/3z2lxlcf4ql1za6wgj86syhlvnhvt2ky",
     "level": "faculty",
-    "label": "先進理工学部",
-    "year": 2025,
-    "source_url": "https://search.keinet.ne.jp/2293/outline/department"
+    "label": "先進理工学部（大学公式）"
    },
    "progress": {
     "graduates": 483.0,
@@ -19942,13 +19942,13 @@
     "source_url": "https://search.keinet.ne.jp/2293/general/border_rate"
    },
    "students": {
-    "total": 2311.0,
-    "male": null,
-    "female": null,
+    "total": 2330,
+    "male": 1655,
+    "female": 675,
+    "year": 2026,
+    "source_url": "https://waseda.app.box.com/s/3z2lxlcf4ql1za6wgj86syhlvnhvt2ky",
     "level": "faculty",
-    "label": "先進理工学部",
-    "year": 2025,
-    "source_url": "https://search.keinet.ne.jp/2293/outline/department"
+    "label": "先進理工学部（大学公式）"
    },
    "progress": {
     "graduates": 483.0,
@@ -21219,13 +21219,13 @@
     "source_url": "https://search.keinet.ne.jp/2293/general/border_rate"
    },
    "students": {
-    "total": 2747.0,
-    "male": null,
-    "female": null,
+    "total": 2711,
+    "male": 1753,
+    "female": 958,
+    "year": 2026,
+    "source_url": "https://waseda.app.box.com/s/3z2lxlcf4ql1za6wgj86syhlvnhvt2ky",
     "level": "faculty",
-    "label": "社会科学部",
-    "year": 2025,
-    "source_url": "https://search.keinet.ne.jp/2293/outline/department"
+    "label": "社会科学部（大学公式）"
    },
    "progress": {
     "graduates": 634.0,
@@ -21743,13 +21743,13 @@
     "source_url": "https://search.keinet.ne.jp/2293/general/border_rate"
    },
    "students": {
-    "total": 3834.0,
-    "male": null,
-    "female": null,
+    "total": 3827,
+    "male": 2493,
+    "female": 1334,
+    "year": 2026,
+    "source_url": "https://waseda.app.box.com/s/3z2lxlcf4ql1za6wgj86syhlvnhvt2ky",
     "level": "faculty",
-    "label": "政治経済学部",
-    "year": 2025,
-    "source_url": "https://search.keinet.ne.jp/2293/outline/department"
+    "label": "政治経済学部（大学公式）"
    },
    "progress": {
     "graduates": 926.0,
@@ -21809,13 +21809,13 @@
     "source_url": "https://search.keinet.ne.jp/2293/general/border_rate"
    },
    "students": {
-    "total": 3834.0,
-    "male": null,
-    "female": null,
+    "total": 3827,
+    "male": 2493,
+    "female": 1334,
+    "year": 2026,
+    "source_url": "https://waseda.app.box.com/s/3z2lxlcf4ql1za6wgj86syhlvnhvt2ky",
     "level": "faculty",
-    "label": "政治経済学部",
-    "year": 2025,
-    "source_url": "https://search.keinet.ne.jp/2293/outline/department"
+    "label": "政治経済学部（大学公式）"
    },
    "progress": {
     "graduates": 926.0,
@@ -23602,13 +23602,13 @@
     "source_url": "https://search.keinet.ne.jp/2293/general/border_rate"
    },
    "students": {
-    "total": 1684.0,
-    "male": null,
-    "female": null,
+    "total": 1725,
+    "male": 1084,
+    "female": 641,
+    "year": 2026,
+    "source_url": "https://waseda.app.box.com/s/3z2lxlcf4ql1za6wgj86syhlvnhvt2ky",
     "level": "faculty",
-    "label": "スポーツ科学部",
-    "year": 2025,
-    "source_url": "https://search.keinet.ne.jp/2293/outline/department"
+    "label": "スポーツ科学部（大学公式）"
    },
    "progress": {
     "graduates": 396.0,
@@ -23751,13 +23751,13 @@
     "source_url": "https://search.keinet.ne.jp/2293/general/border_rate"
    },
    "students": {
-    "total": 2553.0,
-    "male": null,
-    "female": null,
+    "total": 2516,
+    "male": 1753,
+    "female": 763,
+    "year": 2026,
+    "source_url": "https://waseda.app.box.com/s/3z2lxlcf4ql1za6wgj86syhlvnhvt2ky",
     "level": "faculty",
-    "label": "創造理工学部",
-    "year": 2025,
-    "source_url": "https://search.keinet.ne.jp/2293/outline/department"
+    "label": "創造理工学部（大学公式）"
    },
    "progress": {
     "graduates": 537.0,
