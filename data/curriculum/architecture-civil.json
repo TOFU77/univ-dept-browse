@@ -266,22 +266,52 @@
    "faculty": "デザイン工学部",
    "department": "建築学科",
    "year": null,
-   "required": [],
-   "tags": [],
+   "required": [
+    "導入ゼミナール（建築）、造形スタジオ",
+    "デザインスタジオ1〜4",
+    "建築気候、建築のしくみ、骨組の力学、材料の力学、部材の力学、構法スタジオ",
+    "卒業研究1・2、卒業設計1・2"
+   ],
+   "tags": [
+    "intro-overview",
+    "drawing-intro",
+    "design-studio",
+    "environment-equip",
+    "structure",
+    "materials-construction",
+    "seminar-thesis"
+   ],
    "reference": [],
-   "note": "法政のカリキュラムマップは必修区分が記号の色だけで示され、機械的に読み取れなかった（要確認）。",
-   "source_url": null
+   "note": "法政大学学則の別表（デザイン工学部設置科目、公開版）の「必修」欄から読んだ。",
+   "source_url": "https://www.hosei.ac.jp/documents/gaiyo/johokokai/gakusoku/daigaku/18_dekou.pdf"
   },
   {
    "university": "hosei",
    "faculty": "デザイン工学部",
    "department": "都市環境デザイン工学科",
    "year": null,
-   "required": [],
-   "tags": [],
+   "required": [
+    "導入ゼミナール（都市）、国土・地域概論、都市計画法と政策、都市調査解析",
+    "測量学・測量実習、構造力学1及演習、コンクリート工学、鋼構造デザイン、RC構造デザイン",
+    "河川環境工学、地盤力学及演習、地盤と環境1、水理学1及演習、工業英語",
+    "デザインスタジオ2（都市）、工学実験1・2、ゼミナール、卒業研究1・2"
+   ],
+   "tags": [
+    "intro-overview",
+    "survey",
+    "civil-planning",
+    "structural-mech",
+    "concrete",
+    "soil",
+    "hydraulics",
+    "water-env",
+    "design-studio",
+    "civil-lab",
+    "seminar-thesis"
+   ],
    "reference": [],
-   "note": "法政のカリキュラムマップは必修区分が記号の色だけで示され、機械的に読み取れなかった（要確認）。",
-   "source_url": null
+   "note": "法政大学学則の別表（デザイン工学部設置科目、公開版）の「必修」欄から読んだ。",
+   "source_url": "https://www.hosei.ac.jp/documents/gaiyo/johokokai/gakusoku/daigaku/18_dekou.pdf"
   },
   {
    "university": "jwu",

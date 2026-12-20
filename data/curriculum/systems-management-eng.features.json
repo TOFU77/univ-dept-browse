@@ -64,11 +64,6 @@
      "departments_with_it": 1
     },
     {
-     "concept": "management",
-     "label": "経営管理・経済性工学",
-     "departments_with_it": 1
-    },
-    {
      "concept": "production",
      "label": "生産管理・生産工学",
      "departments_with_it": 1
@@ -79,8 +74,8 @@
      "departments_with_it": 1
     },
     {
-     "concept": "colloquium",
-     "label": "輪講・ゼミ",
+     "concept": "management",
+     "label": "経営管理・経済性工学",
      "departments_with_it": 2
     }
    ],
@@ -88,14 +83,39 @@
    "standard_type": false,
    "shared_with_some": [
     {
+     "concept": "colloquium",
+     "label": "輪講・ゼミ",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "or",
+     "label": "オペレーションズ・リサーチ・最適化",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "systems",
+     "label": "システム工学・システム基礎",
+     "departments_with_it": 3
+    },
+    {
      "concept": "info-systems",
      "label": "情報システム・プログラミング",
-     "departments_with_it": 3
+     "departments_with_it": 4
+    },
+    {
+     "concept": "intro-overview",
+     "label": "学科の概論（入口の科目）",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "stats",
+     "label": "統計解析・確率",
+     "departments_with_it": 4
     },
     {
      "concept": "ie-lab",
      "label": "経営工学の実験・演習",
-     "departments_with_it": 4
+     "departments_with_it": 5
     }
    ]
   },
@@ -138,11 +158,6 @@
      "departments_with_it": 2
     },
     {
-     "concept": "management",
-     "label": "経営管理・経済性工学",
-     "departments_with_it": 2
-    },
-    {
      "concept": "production",
      "label": "生産管理・生産工学",
      "departments_with_it": 2
@@ -153,12 +168,12 @@
     {
      "concept": "physics-basics",
      "label": "物理・化学の基礎と実験",
-     "departments_with_it": 3
+     "departments_with_it": 4
     },
     {
      "concept": "ie-lab",
      "label": "経営工学の実験・演習",
-     "departments_with_it": 4
+     "departments_with_it": 5
     }
    ]
   },
@@ -188,21 +203,6 @@
     {
      "concept": "design",
      "label": "デザイン・ものづくり（機械・電気をまたぐ）",
-     "departments_with_it": 1
-    },
-    {
-     "concept": "intro-overview",
-     "label": "学科の概論（入口の科目）",
-     "departments_with_it": 2
-    },
-    {
-     "concept": "math-basics",
-     "label": "数学の基礎",
-     "departments_with_it": 2
-    },
-    {
-     "concept": "systems",
-     "label": "システム工学・システム基礎",
      "departments_with_it": 2
     }
    ],
@@ -210,19 +210,34 @@
    "standard_type": false,
    "shared_with_some": [
     {
+     "concept": "systems",
+     "label": "システム工学・システム基礎",
+     "departments_with_it": 3
+    },
+    {
      "concept": "info-systems",
      "label": "情報システム・プログラミング",
-     "departments_with_it": 3
+     "departments_with_it": 4
+    },
+    {
+     "concept": "intro-overview",
+     "label": "学科の概論（入口の科目）",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "math-basics",
+     "label": "数学の基礎",
+     "departments_with_it": 4
     },
     {
      "concept": "physics-basics",
      "label": "物理・化学の基礎と実験",
-     "departments_with_it": 3
+     "departments_with_it": 4
     },
     {
      "concept": "ie-lab",
      "label": "経営工学の実験・演習",
-     "departments_with_it": 4
+     "departments_with_it": 5
     }
    ]
   },
@@ -266,26 +281,6 @@
     {
      "concept": "modeling",
      "label": "モデル化・分析・最適化の技術",
-     "departments_with_it": 1
-    },
-    {
-     "concept": "colloquium",
-     "label": "輪講・ゼミ",
-     "departments_with_it": 2
-    },
-    {
-     "concept": "math-basics",
-     "label": "数学の基礎",
-     "departments_with_it": 2
-    },
-    {
-     "concept": "or",
-     "label": "オペレーションズ・リサーチ・最適化",
-     "departments_with_it": 2
-    },
-    {
-     "concept": "stats",
-     "label": "統計解析・確率",
      "departments_with_it": 2
     }
    ],
@@ -293,19 +288,39 @@
    "standard_type": false,
    "shared_with_some": [
     {
+     "concept": "colloquium",
+     "label": "輪講・ゼミ",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "or",
+     "label": "オペレーションズ・リサーチ・最適化",
+     "departments_with_it": 3
+    },
+    {
      "concept": "info-systems",
      "label": "情報システム・プログラミング",
-     "departments_with_it": 3
+     "departments_with_it": 4
+    },
+    {
+     "concept": "math-basics",
+     "label": "数学の基礎",
+     "departments_with_it": 4
     },
     {
      "concept": "physics-basics",
      "label": "物理・化学の基礎と実験",
-     "departments_with_it": 3
+     "departments_with_it": 4
+    },
+    {
+     "concept": "stats",
+     "label": "統計解析・確率",
+     "departments_with_it": 4
     },
     {
      "concept": "ie-lab",
      "label": "経営工学の実験・演習",
-     "departments_with_it": 4
+     "departments_with_it": 5
     }
    ]
   },
@@ -325,33 +340,173 @@
    "faculty": "デザイン工学部",
    "department": "システムデザイン学科",
    "year": null,
-   "required": [],
-   "tags": [],
+   "required": [
+    "導入ゼミナール（SD）、システムデザイン入門",
+    "デザインスタジオ1・2（SD）",
+    "テクノロジー基礎論、マネジメント基礎論、クリエーション基礎論",
+    "ゼミナール1・2、プロジェクト実習・制作1・2、卒業研究・卒業制作1・2"
+   ],
+   "tags": [
+    "intro-overview",
+    "design",
+    "management",
+    "systems",
+    "project-ladder",
+    "colloquium",
+    "seminar-thesis"
+   ],
    "reference": [],
-   "note": "法政のカリキュラムマップは必修区分が記号の色だけで示され、機械的に読み取れなかった（要確認）。",
-   "source_url": null
+   "note": "法政大学学則の別表（デザイン工学部設置科目、公開版）の「必修」欄から読んだ。",
+   "source_url": "https://www.hosei.ac.jp/documents/gaiyo/johokokai/gakusoku/daigaku/18_dekou.pdf",
+   "features": [
+    {
+     "concept": "design",
+     "label": "デザイン・ものづくり（機械・電気をまたぐ）",
+     "departments_with_it": 2
+    },
+    {
+     "concept": "management",
+     "label": "経営管理・経済性工学",
+     "departments_with_it": 2
+    },
+    {
+     "concept": "project-ladder",
+     "label": "プロジェクト科目を学年ごとに積み上げる",
+     "departments_with_it": 2
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "colloquium",
+     "label": "輪講・ゼミ",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "systems",
+     "label": "システム工学・システム基礎",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "intro-overview",
+     "label": "学科の概論（入口の科目）",
+     "departments_with_it": 4
+    }
+   ]
   },
   {
    "university": "hosei",
    "faculty": "理工学部",
    "department": "経営システム工学科",
    "year": null,
-   "required": [],
-   "tags": [],
+   "required": [
+    "基礎数学、確率統計、数理統計学",
+    "計算機実習A・B、プログラミング言語C・演習",
+    "オペレーションズリサーチA・B、経営工学計算演習A・B、ＰＢＬ",
+    "経営工学ゼミナールⅠ・Ⅱ、卒業研究（2020年度の手引きで◎）"
+   ],
+   "tags": [
+    "math-basics",
+    "stats",
+    "info-systems",
+    "or",
+    "ie-lab",
+    "seminar-thesis"
+   ],
    "reference": [],
-   "note": "法政のカリキュラムマップは必修区分が記号の色だけで示され、機械的に読み取れなかった（要確認）。",
-   "source_url": null
+   "note": "法政大学学則の別表（理工学部設置科目、公開版）の「必修」欄から読んだ。卒業研究・ゼミは2020年度「理工学部生のための履修の手引き」の専門科目一覧（◎必修）でも確認。",
+   "source_url": "https://www.hosei.ac.jp/documents/gaiyo/johokokai/gakusoku/daigaku/19_rikou.pdf",
+   "features": [],
+   "weak_features": [],
+   "standard_type": true,
+   "shared_with_some": [
+    {
+     "concept": "or",
+     "label": "オペレーションズ・リサーチ・最適化",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "info-systems",
+     "label": "情報システム・プログラミング",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "math-basics",
+     "label": "数学の基礎",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "stats",
+     "label": "統計解析・確率",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "ie-lab",
+     "label": "経営工学の実験・演習",
+     "departments_with_it": 5
+    }
+   ]
   },
   {
    "university": "hosei",
    "faculty": "理工学部",
    "department": "創生科学科",
    "year": null,
-   "required": [],
-   "tags": [],
+   "required": [
+    "創生科学入門、科学哲学、社会と知能、創生科学特別講義",
+    "数学基礎演習Ⅰ、離散構造、統計技法、多変量解析",
+    "科学実験リテラシー、創生科学実験Ⅰ・Ⅱ、ＰＢＬ",
+    "卒業研究プロジェクトⅠ〜Ⅲ、卒業論文"
+   ],
+   "tags": [
+    "intro-overview",
+    "math-basics",
+    "stats",
+    "modeling",
+    "physics-basics",
+    "research-project",
+    "seminar-thesis"
+   ],
    "reference": [],
-   "note": "法政のカリキュラムマップは必修区分が記号の色だけで示され、機械的に読み取れなかった（要確認）。",
-   "source_url": null
+   "note": "法政大学学則の別表（理工学部設置科目、公開版）の「必修」欄から読んだ。卒業研究・ゼミは2020年度「理工学部生のための履修の手引き」の専門科目一覧（◎必修）でも確認。",
+   "source_url": "https://www.hosei.ac.jp/documents/gaiyo/johokokai/gakusoku/daigaku/19_rikou.pdf",
+   "features": [
+    {
+     "concept": "modeling",
+     "label": "モデル化・分析・最適化の技術",
+     "departments_with_it": 2
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "intro-overview",
+     "label": "学科の概論（入口の科目）",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "math-basics",
+     "label": "数学の基礎",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "physics-basics",
+     "label": "物理・化学の基礎と実験",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "research-project",
+     "label": "研究プロジェクト（学士課程の研究体験）",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "stats",
+     "label": "統計解析・確率",
+     "departments_with_it": 4
+    }
+   ]
   },
   {
    "university": "utokyo",
@@ -374,7 +529,7 @@
     {
      "concept": "project-ladder",
      "label": "プロジェクト科目を学年ごとに積み上げる",
-     "departments_with_it": 1
+     "departments_with_it": 2
     }
    ],
    "weak_features": [],
@@ -411,7 +566,7 @@
     {
      "concept": "research-project",
      "label": "研究プロジェクト（学士課程の研究体験）",
-     "departments_with_it": 3
+     "departments_with_it": 4
     }
    ]
   },
@@ -437,7 +592,7 @@
     {
      "concept": "research-project",
      "label": "研究プロジェクト（学士課程の研究体験）",
-     "departments_with_it": 3
+     "departments_with_it": 4
     }
    ]
   },
@@ -463,42 +618,42 @@
     {
      "concept": "research-project",
      "label": "研究プロジェクト（学士課程の研究体験）",
-     "departments_with_it": 3
+     "departments_with_it": 4
     }
    ]
   }
  ],
  "_analysis": {
-  "departments_with_data": 8,
+  "departments_with_data": 11,
   "base_threshold": 0.6,
   "rare_threshold": 2,
   "base": [
    {
     "concept": "seminar-thesis",
     "label": "卒業研究が必修",
-    "departments_with_it": 6
+    "departments_with_it": 9
    }
   ],
   "concept_counts": {
-   "seminar-thesis": 6,
-   "ie-lab": 4,
-   "info-systems": 3,
-   "physics-basics": 3,
-   "research-project": 3,
-   "colloquium": 2,
-   "intro-overview": 2,
-   "math-basics": 2,
-   "or": 2,
-   "stats": 2,
-   "systems": 2,
+   "seminar-thesis": 9,
+   "ie-lab": 5,
+   "info-systems": 4,
+   "intro-overview": 4,
+   "math-basics": 4,
+   "physics-basics": 4,
+   "research-project": 4,
+   "stats": 4,
+   "colloquium": 3,
+   "or": 3,
+   "systems": 3,
+   "design": 2,
+   "management": 2,
+   "modeling": 2,
+   "project-ladder": 2,
    "cps": 1,
-   "design": 1,
    "gatekeeping": 1,
    "human-factors": 1,
-   "management": 1,
-   "modeling": 1,
    "production": 1,
-   "project-ladder": 1,
    "quality": 1
   }
  }

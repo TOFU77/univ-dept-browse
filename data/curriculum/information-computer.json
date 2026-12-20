@@ -506,11 +506,27 @@
    "faculty": "理工学部",
    "department": "応用情報工学科",
    "year": null,
-   "required": [],
-   "tags": [],
+   "required": [
+    "離散数学、確率統計、集合と命題論理、情報理論、論理回路",
+    "プログラミング言語C・演習、C++、JAVA、データ構造とアルゴリズム、計算機アーキテクチャ・演習",
+    "情報工学入門、情報ネットワーク概論、情報工学実験Ⅰ〜Ⅲ、情報工学ゼミナール、ＰＢＬ、卒業研究ゼミナール、卒業研究"
+   ],
+   "tags": [
+    "discrete-math",
+    "stats",
+    "programming",
+    "algorithms",
+    "computer-arch",
+    "network",
+    "info-lab",
+    "intro-overview",
+    "pbl",
+    "colloquium",
+    "seminar-thesis"
+   ],
    "reference": [],
-   "note": "法政理工のカリキュラムマップは必修の区分が記号の色だけで示され、機械的に読み取れなかった（要確認）。",
-   "source_url": null
+   "note": "法政大学学則の別表（理工学部設置科目、公開版）の「必修」欄から読んだ。卒業研究・ゼミは2020年度「理工学部生のための履修の手引き」の専門科目一覧（◎必修）でも確認。",
+   "source_url": "https://www.hosei.ac.jp/documents/gaiyo/johokokai/gakusoku/daigaku/19_rikou.pdf"
   },
   {
    "university": "jwu",

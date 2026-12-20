@@ -278,11 +278,25 @@
    "faculty": "理工学部",
    "department": "機械工学科",
    "year": null,
-   "required": [],
-   "tags": [],
+   "required": [
+    "機械工学専修: 機械要素、機械プラクティス、機械製図、機械設計製図、機械工学実験Ⅰ〜Ⅲ、機械工学ゼミナールⅠ、ＰＢＬ、卒業研究",
+    "材料力学、機械力学Ⅰ、流体力学Ⅰ、工業熱力学Ⅰ、伝熱工学、流体工学、制御工学Ⅰ、マテリアルサイエンス、マテリアルプロセッシングⅠ",
+    "航空操縦学専修: 航空力学、航空法、航空気象、航法、航空英語、初等操縦実習Ⅰ・Ⅱ など"
+   ],
+   "tags": [
+    "mech-4",
+    "design-drawing",
+    "mech-lab",
+    "materials",
+    "control",
+    "heat-transfer",
+    "pbl",
+    "seminar-thesis",
+    "aero"
+   ],
    "reference": [],
-   "note": "法政理工のカリキュラムマップは必修の区分が記号の色だけで示され、機械的に読み取れなかった（要確認）。",
-   "source_url": "https://www.hosei.ac.jp/application/files/3916/2190/1836/11_kikaimap.pdf"
+   "note": "法政大学学則の別表（理工学部設置科目、公開版）の「必修」欄から読んだ。卒業研究・ゼミは2020年度「理工学部生のための履修の手引き」の専門科目一覧（◎必修）でも確認。",
+   "source_url": "https://www.hosei.ac.jp/documents/gaiyo/johokokai/gakusoku/daigaku/19_rikou.pdf"
   },
   {
    "university": "utokyo",

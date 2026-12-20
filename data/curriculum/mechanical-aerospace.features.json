@@ -62,13 +62,13 @@
    "standard_type": true,
    "shared_with_some": [
     {
-     "concept": "materials",
-     "label": "機械材料",
-     "departments_with_it": 5
-    },
-    {
      "concept": "machining",
      "label": "加工・工作実習",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "materials",
+     "label": "機械材料",
      "departments_with_it": 6
     },
     {
@@ -80,6 +80,11 @@
      "concept": "programming",
      "label": "計算機・プログラミング",
      "departments_with_it": 7
+    },
+    {
+     "concept": "math-basics",
+     "label": "工学のための数学（微積・線形・応用解析）",
+     "departments_with_it": 8
     }
    ]
   },
@@ -134,21 +139,21 @@
     {
      "concept": "control",
      "label": "制御工学",
-     "departments_with_it": 4
+     "departments_with_it": 5
     },
     {
      "concept": "pbl",
      "label": "プロジェクト型学習（PBL）",
-     "departments_with_it": 4
-    },
-    {
-     "concept": "materials",
-     "label": "機械材料",
      "departments_with_it": 5
     },
     {
      "concept": "machining",
      "label": "加工・工作実習",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "materials",
+     "label": "機械材料",
      "departments_with_it": 6
     }
    ]
@@ -185,12 +190,17 @@
     {
      "concept": "pbl",
      "label": "プロジェクト型学習（PBL）",
-     "departments_with_it": 4
+     "departments_with_it": 5
     },
     {
      "concept": "physics-chem-basics",
      "label": "物理・化学の基礎と実験",
      "departments_with_it": 7
+    },
+    {
+     "concept": "math-basics",
+     "label": "工学のための数学（微積・線形・応用解析）",
+     "departments_with_it": 8
     }
    ]
   },
@@ -233,6 +243,11 @@
      "concept": "programming",
      "label": "計算機・プログラミング",
      "departments_with_it": 7
+    },
+    {
+     "concept": "math-basics",
+     "label": "工学のための数学（微積・線形・応用解析）",
+     "departments_with_it": 8
     }
    ]
   },
@@ -267,7 +282,7 @@
     {
      "concept": "heat-transfer",
      "label": "伝熱工学・熱物質移動",
-     "departments_with_it": 2
+     "departments_with_it": 3
     }
    ],
    "weak_features": [],
@@ -279,13 +294,13 @@
      "departments_with_it": 5
     },
     {
-     "concept": "materials",
-     "label": "機械材料",
-     "departments_with_it": 5
-    },
-    {
      "concept": "machining",
      "label": "加工・工作実習",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "materials",
+     "label": "機械材料",
      "departments_with_it": 6
     },
     {
@@ -297,6 +312,11 @@
      "concept": "programming",
      "label": "計算機・プログラミング",
      "departments_with_it": 7
+    },
+    {
+     "concept": "math-basics",
+     "label": "工学のための数学（微積・線形・応用解析）",
+     "departments_with_it": 8
     }
    ]
   },
@@ -333,7 +353,7 @@
     {
      "concept": "aero",
      "label": "航空宇宙（機械航空宇宙力学）",
-     "departments_with_it": 2
+     "departments_with_it": 3
     }
    ],
    "weak_features": [],
@@ -342,16 +362,16 @@
     {
      "concept": "control",
      "label": "制御工学",
-     "departments_with_it": 4
-    },
-    {
-     "concept": "materials",
-     "label": "機械材料",
      "departments_with_it": 5
     },
     {
      "concept": "machining",
      "label": "加工・工作実習",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "materials",
+     "label": "機械材料",
      "departments_with_it": 6
     },
     {
@@ -363,6 +383,11 @@
      "concept": "programming",
      "label": "計算機・プログラミング",
      "departments_with_it": 7
+    },
+    {
+     "concept": "math-basics",
+     "label": "工学のための数学（微積・線形・応用解析）",
+     "departments_with_it": 8
     }
    ]
   },
@@ -411,12 +436,17 @@
     {
      "concept": "control",
      "label": "制御工学",
-     "departments_with_it": 4
+     "departments_with_it": 5
     },
     {
      "concept": "machining",
      "label": "加工・工作実習",
      "departments_with_it": 6
+    },
+    {
+     "concept": "math-basics",
+     "label": "工学のための数学（微積・線形・応用解析）",
+     "departments_with_it": 8
     }
    ]
   },
@@ -474,6 +504,11 @@
      "concept": "programming",
      "label": "計算機・プログラミング",
      "departments_with_it": 7
+    },
+    {
+     "concept": "math-basics",
+     "label": "工学のための数学（微積・線形・応用解析）",
+     "departments_with_it": 8
     }
    ]
   },
@@ -515,14 +550,14 @@
      "departments_with_it": 1
     },
     {
-     "concept": "heat-transfer",
-     "label": "伝熱工学・熱物質移動",
-     "departments_with_it": 2
-    },
-    {
      "concept": "precision",
      "label": "精密計測・計測工学",
      "departments_with_it": 2
+    },
+    {
+     "concept": "heat-transfer",
+     "label": "伝熱工学・熱物質移動",
+     "departments_with_it": 3
     }
    ],
    "weak_features": [],
@@ -531,12 +566,7 @@
     {
      "concept": "control",
      "label": "制御工学",
-     "departments_with_it": 4
-    },
-    {
-     "concept": "pbl",
-     "label": "プロジェクト型学習（PBL）",
-     "departments_with_it": 4
+     "departments_with_it": 5
     },
     {
      "concept": "intro-overview",
@@ -544,13 +574,18 @@
      "departments_with_it": 5
     },
     {
-     "concept": "materials",
-     "label": "機械材料",
+     "concept": "pbl",
+     "label": "プロジェクト型学習（PBL）",
      "departments_with_it": 5
     },
     {
      "concept": "machining",
      "label": "加工・工作実習",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "materials",
+     "label": "機械材料",
      "departments_with_it": 6
     },
     {
@@ -562,6 +597,11 @@
      "concept": "programming",
      "label": "計算機・プログラミング",
      "departments_with_it": 7
+    },
+    {
+     "concept": "math-basics",
+     "label": "工学のための数学（微積・線形・応用解析）",
+     "departments_with_it": 8
     }
    ]
   },
@@ -570,11 +610,56 @@
    "faculty": "理工学部",
    "department": "機械工学科",
    "year": null,
-   "required": [],
-   "tags": [],
+   "required": [
+    "機械工学専修: 機械要素、機械プラクティス、機械製図、機械設計製図、機械工学実験Ⅰ〜Ⅲ、機械工学ゼミナールⅠ、ＰＢＬ、卒業研究",
+    "材料力学、機械力学Ⅰ、流体力学Ⅰ、工業熱力学Ⅰ、伝熱工学、流体工学、制御工学Ⅰ、マテリアルサイエンス、マテリアルプロセッシングⅠ",
+    "航空操縦学専修: 航空力学、航空法、航空気象、航法、航空英語、初等操縦実習Ⅰ・Ⅱ など"
+   ],
+   "tags": [
+    "mech-4",
+    "design-drawing",
+    "mech-lab",
+    "materials",
+    "control",
+    "heat-transfer",
+    "pbl",
+    "seminar-thesis",
+    "aero"
+   ],
    "reference": [],
-   "note": "法政理工のカリキュラムマップは必修の区分が記号の色だけで示され、機械的に読み取れなかった（要確認）。",
-   "source_url": "https://www.hosei.ac.jp/application/files/3916/2190/1836/11_kikaimap.pdf"
+   "note": "法政大学学則の別表（理工学部設置科目、公開版）の「必修」欄から読んだ。卒業研究・ゼミは2020年度「理工学部生のための履修の手引き」の専門科目一覧（◎必修）でも確認。",
+   "source_url": "https://www.hosei.ac.jp/documents/gaiyo/johokokai/gakusoku/daigaku/19_rikou.pdf",
+   "features": [
+    {
+     "concept": "aero",
+     "label": "航空宇宙（機械航空宇宙力学）",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "heat-transfer",
+     "label": "伝熱工学・熱物質移動",
+     "departments_with_it": 3
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "control",
+     "label": "制御工学",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "pbl",
+     "label": "プロジェクト型学習（PBL）",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "materials",
+     "label": "機械材料",
+     "departments_with_it": 6
+    }
+   ]
   },
   {
    "university": "utokyo",
@@ -600,7 +685,7 @@
     {
      "concept": "pbl",
      "label": "プロジェクト型学習（PBL）",
-     "departments_with_it": 4
+     "departments_with_it": 5
     }
    ]
   },
@@ -628,14 +713,14 @@
    "source_url": "https://www.u-tokyo.ac.jp/content/400283135.pdf",
    "features": [
     {
-     "concept": "aero",
-     "label": "航空宇宙（機械航空宇宙力学）",
-     "departments_with_it": 2
-    },
-    {
      "concept": "ethics",
      "label": "技術者倫理・安全",
      "departments_with_it": 2
+    },
+    {
+     "concept": "aero",
+     "label": "航空宇宙（機械航空宇宙力学）",
+     "departments_with_it": 3
     }
    ],
    "weak_features": [],
@@ -737,54 +822,49 @@
   }
  ],
  "_analysis": {
-  "departments_with_data": 13,
+  "departments_with_data": 14,
   "base_threshold": 0.6,
   "rare_threshold": 3,
   "base": [
    {
     "concept": "seminar-thesis",
     "label": "卒業研究が必修",
-    "departments_with_it": 12
+    "departments_with_it": 13
    },
    {
     "concept": "design-drawing",
     "label": "機械設計・製図",
-    "departments_with_it": 10
+    "departments_with_it": 11
    },
    {
     "concept": "mech-4",
     "label": "4力学（材料・流体・熱・機械力学）",
-    "departments_with_it": 9
+    "departments_with_it": 10
    },
    {
     "concept": "mech-lab",
     "label": "機械工学実験を学期ごとに積み上げる",
-    "departments_with_it": 9
-   },
-   {
-    "concept": "math-basics",
-    "label": "工学のための数学（微積・線形・応用解析）",
-    "departments_with_it": 8
+    "departments_with_it": 10
    }
   ],
   "concept_counts": {
-   "seminar-thesis": 12,
-   "design-drawing": 10,
-   "mech-4": 9,
-   "mech-lab": 9,
+   "seminar-thesis": 13,
+   "design-drawing": 11,
+   "mech-4": 10,
+   "mech-lab": 10,
    "math-basics": 8,
    "physics-chem-basics": 7,
    "programming": 7,
    "machining": 6,
+   "materials": 6,
+   "control": 5,
    "intro-overview": 5,
-   "materials": 5,
+   "pbl": 5,
    "colloquium": 4,
-   "control": 4,
-   "pbl": 4,
-   "aero": 2,
+   "aero": 3,
+   "heat-transfer": 3,
    "design-thinking": 2,
    "ethics": 2,
-   "heat-transfer": 2,
    "precision": 2,
    "shape-info": 2,
    "electrical-basics": 1,

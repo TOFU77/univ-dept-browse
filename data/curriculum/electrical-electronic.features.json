@@ -73,16 +73,16 @@
      "concept": "logic-computer",
      "label": "論理回路・コンピュータの仕組み",
      "departments_with_it": 2
-    },
-    {
-     "concept": "quantum",
-     "label": "量子力学",
-     "departments_with_it": 2
     }
    ],
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": [
+    {
+     "concept": "quantum",
+     "label": "量子力学",
+     "departments_with_it": 3
+    },
     {
      "concept": "semiconductor",
      "label": "半導体・電子デバイス・電気物性",
@@ -142,16 +142,16 @@
      "concept": "ethics",
      "label": "技術者倫理",
      "departments_with_it": 2
-    },
-    {
-     "concept": "intro-overview",
-     "label": "学科の概論・フロンティア（入口の科目）",
-     "departments_with_it": 2
     }
    ],
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": [
+    {
+     "concept": "intro-overview",
+     "label": "学科の概論・フロンティア（入口の科目）",
+     "departments_with_it": 3
+    },
     {
      "concept": "math-basics",
      "label": "工学のための数学（微積・線形）",
@@ -179,20 +179,14 @@
    "reference": [],
    "note": "日吉（1・2年）の履修案内にある2年次の学科必修だけで判断（3・4年次の必修一覧は公開資料で見つからず）。全学科で基礎教育科目28単位と英語・もう1言語が必修。",
    "source_url": "https://www.students.keio.ac.jp/hy/class/registration/files/h_rikou.pdf",
-   "features": [
+   "features": [],
+   "weak_features": [],
+   "standard_type": true,
+   "shared_with_some": [
     {
      "concept": "quantum",
      "label": "量子力学",
-     "departments_with_it": 2
-    }
-   ],
-   "weak_features": [],
-   "standard_type": false,
-   "shared_with_some": [
-    {
-     "concept": "colloquium",
-     "label": "輪講・セミナー",
-     "departments_with_it": 5
+     "departments_with_it": 3
     },
     {
      "concept": "physics-chem-basics",
@@ -234,25 +228,20 @@
      "concept": "info-comm",
      "label": "情報理論・通信",
      "departments_with_it": 1
-    },
-    {
-     "concept": "control",
-     "label": "制御工学",
-     "departments_with_it": 2
     }
    ],
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": [
     {
-     "concept": "semiconductor",
-     "label": "半導体・電子デバイス・電気物性",
+     "concept": "control",
+     "label": "制御工学",
      "departments_with_it": 3
     },
     {
-     "concept": "colloquium",
-     "label": "輪講・セミナー",
-     "departments_with_it": 5
+     "concept": "semiconductor",
+     "label": "半導体・電子デバイス・電気物性",
+     "departments_with_it": 3
     },
     {
      "concept": "math-basics",
@@ -316,11 +305,6 @@
    "standard_type": false,
    "shared_with_some": [
     {
-     "concept": "colloquium",
-     "label": "輪講・セミナー",
-     "departments_with_it": 5
-    },
-    {
      "concept": "math-basics",
      "label": "工学のための数学（微積・線形）",
      "departments_with_it": 5
@@ -363,13 +347,7 @@
     }
    ],
    "standard_type": true,
-   "shared_with_some": [
-    {
-     "concept": "colloquium",
-     "label": "輪講・セミナー",
-     "departments_with_it": 5
-    }
-   ]
+   "shared_with_some": []
   },
   {
    "university": "aoyama",
@@ -407,11 +385,6 @@
      "departments_with_it": 1
     },
     {
-     "concept": "intro-overview",
-     "label": "学科の概論・フロンティア（入口の科目）",
-     "departments_with_it": 2
-    },
-    {
      "concept": "measurement",
      "label": "電気電子計測",
      "departments_with_it": 2
@@ -421,14 +394,14 @@
    "standard_type": false,
    "shared_with_some": [
     {
-     "concept": "semiconductor",
-     "label": "半導体・電子デバイス・電気物性",
+     "concept": "intro-overview",
+     "label": "学科の概論・フロンティア（入口の科目）",
      "departments_with_it": 3
     },
     {
-     "concept": "colloquium",
-     "label": "輪講・セミナー",
-     "departments_with_it": 5
+     "concept": "semiconductor",
+     "label": "半導体・電子デバイス・電気物性",
+     "departments_with_it": 3
     },
     {
      "concept": "math-basics",
@@ -445,13 +418,55 @@
   {
    "university": "hosei",
    "faculty": "理工学部",
-   "department": "電気電子学科",
+   "department": "電気電子工学科",
    "year": null,
-   "required": [],
-   "tags": [],
+   "required": [
+    "基礎電磁気学・演習、基礎電気回路・演習、電磁気学・演習、電気回路・演習、応用電磁気学、分布定数回路論",
+    "基礎・応用アナログ電子回路、量子力学入門、制御工学入門、電気電子工学入門",
+    "プログラミング言語C演習、電気電子工学基礎実験、電気電子工学実験Ⅰ・Ⅱ、電気電子演習ゼミナール、ＰＢＬ、卒業論文"
+   ],
+   "tags": [
+    "circuits",
+    "em",
+    "electronic-circuits",
+    "quantum",
+    "control",
+    "wave-eng",
+    "ee-lab",
+    "programming",
+    "intro-overview",
+    "colloquium",
+    "seminar-thesis"
+   ],
    "reference": [],
-   "note": "法政理工のカリキュラムマップは必修の区分が記号の色だけで示され、機械的に読み取れなかった（要確認）。",
-   "source_url": null
+   "note": "法政大学学則の別表（理工学部設置科目、公開版）の「必修」欄から読んだ。卒業研究・ゼミは2020年度「理工学部生のための履修の手引き」の専門科目一覧（◎必修）でも確認。",
+   "source_url": "https://www.hosei.ac.jp/documents/gaiyo/johokokai/gakusoku/daigaku/19_rikou.pdf",
+   "features": [
+    {
+     "concept": "wave-eng",
+     "label": "波動工学",
+     "departments_with_it": 2
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "control",
+     "label": "制御工学",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "intro-overview",
+     "label": "学科の概論・フロンティア（入口の科目）",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "quantum",
+     "label": "量子力学",
+     "departments_with_it": 3
+    }
+   ]
   },
   {
    "university": "utokyo",
@@ -519,16 +534,6 @@
      "departments_with_it": 1
     },
     {
-     "concept": "wave-eng",
-     "label": "波動工学",
-     "departments_with_it": 1
-    },
-    {
-     "concept": "control",
-     "label": "制御工学",
-     "departments_with_it": 2
-    },
-    {
      "concept": "ethics",
      "label": "技術者倫理",
      "departments_with_it": 2
@@ -537,75 +542,91 @@
      "concept": "signal-math",
      "label": "信号とシステムの数学（フーリエ・ラプラス・確率）",
      "departments_with_it": 2
+    },
+    {
+     "concept": "wave-eng",
+     "label": "波動工学",
+     "departments_with_it": 2
     }
    ],
    "weak_features": [],
    "standard_type": false,
-   "shared_with_some": []
+   "shared_with_some": [
+    {
+     "concept": "control",
+     "label": "制御工学",
+     "departments_with_it": 3
+    }
+   ]
   }
  ],
  "_analysis": {
-  "departments_with_data": 9,
+  "departments_with_data": 10,
   "base_threshold": 0.6,
   "rare_threshold": 2,
   "base": [
    {
     "concept": "circuits",
     "label": "電気回路",
-    "departments_with_it": 8
+    "departments_with_it": 9
    },
    {
     "concept": "ee-lab",
     "label": "電気電子の実験を学期ごとに積み上げる",
-    "departments_with_it": 8
+    "departments_with_it": 9
    },
    {
     "concept": "seminar-thesis",
     "label": "卒業研究が必修",
-    "departments_with_it": 8
+    "departments_with_it": 9
    },
    {
     "concept": "electronic-circuits",
     "label": "電子回路（アナログ・デジタル）",
-    "departments_with_it": 6
+    "departments_with_it": 7
    },
    {
     "concept": "em",
     "label": "電磁気学",
-    "departments_with_it": 6
+    "departments_with_it": 7
    },
    {
     "concept": "programming",
     "label": "計算機・プログラミング",
+    "departments_with_it": 7
+   },
+   {
+    "concept": "colloquium",
+    "label": "輪講・セミナー",
     "departments_with_it": 6
    }
   ],
   "concept_counts": {
-   "circuits": 8,
-   "ee-lab": 8,
-   "seminar-thesis": 8,
-   "electronic-circuits": 6,
-   "em": 6,
-   "programming": 6,
-   "colloquium": 5,
+   "circuits": 9,
+   "ee-lab": 9,
+   "seminar-thesis": 9,
+   "electronic-circuits": 7,
+   "em": 7,
+   "programming": 7,
+   "colloquium": 6,
    "math-basics": 5,
    "physics-chem-basics": 5,
+   "control": 3,
+   "intro-overview": 3,
+   "quantum": 3,
    "semiconductor": 3,
-   "control": 2,
    "ethics": 2,
-   "intro-overview": 2,
    "logic-computer": 2,
    "measurement": 2,
-   "quantum": 2,
    "signal-math": 2,
+   "wave-eng": 2,
    "bio-life": 1,
    "design-thinking": 1,
    "info-comm": 1,
    "making": 1,
    "optics": 1,
    "project": 1,
-   "research-project": 1,
-   "wave-eng": 1
+   "research-project": 1
   }
  }
 }

@@ -228,13 +228,29 @@
   {
    "university": "hosei",
    "faculty": "理工学部",
-   "department": "電気電子学科",
+   "department": "電気電子工学科",
    "year": null,
-   "required": [],
-   "tags": [],
+   "required": [
+    "基礎電磁気学・演習、基礎電気回路・演習、電磁気学・演習、電気回路・演習、応用電磁気学、分布定数回路論",
+    "基礎・応用アナログ電子回路、量子力学入門、制御工学入門、電気電子工学入門",
+    "プログラミング言語C演習、電気電子工学基礎実験、電気電子工学実験Ⅰ・Ⅱ、電気電子演習ゼミナール、ＰＢＬ、卒業論文"
+   ],
+   "tags": [
+    "circuits",
+    "em",
+    "electronic-circuits",
+    "quantum",
+    "control",
+    "wave-eng",
+    "ee-lab",
+    "programming",
+    "intro-overview",
+    "colloquium",
+    "seminar-thesis"
+   ],
    "reference": [],
-   "note": "法政理工のカリキュラムマップは必修の区分が記号の色だけで示され、機械的に読み取れなかった（要確認）。",
-   "source_url": null
+   "note": "法政大学学則の別表（理工学部設置科目、公開版）の「必修」欄から読んだ。卒業研究・ゼミは2020年度「理工学部生のための履修の手引き」の専門科目一覧（◎必修）でも確認。",
+   "source_url": "https://www.hosei.ac.jp/documents/gaiyo/johokokai/gakusoku/daigaku/19_rikou.pdf"
   },
   {
    "university": "utokyo",

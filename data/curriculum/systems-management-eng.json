@@ -160,33 +160,71 @@
    "faculty": "デザイン工学部",
    "department": "システムデザイン学科",
    "year": null,
-   "required": [],
-   "tags": [],
+   "required": [
+    "導入ゼミナール（SD）、システムデザイン入門",
+    "デザインスタジオ1・2（SD）",
+    "テクノロジー基礎論、マネジメント基礎論、クリエーション基礎論",
+    "ゼミナール1・2、プロジェクト実習・制作1・2、卒業研究・卒業制作1・2"
+   ],
+   "tags": [
+    "intro-overview",
+    "design",
+    "management",
+    "systems",
+    "project-ladder",
+    "colloquium",
+    "seminar-thesis"
+   ],
    "reference": [],
-   "note": "法政のカリキュラムマップは必修区分が記号の色だけで示され、機械的に読み取れなかった（要確認）。",
-   "source_url": null
+   "note": "法政大学学則の別表（デザイン工学部設置科目、公開版）の「必修」欄から読んだ。",
+   "source_url": "https://www.hosei.ac.jp/documents/gaiyo/johokokai/gakusoku/daigaku/18_dekou.pdf"
   },
   {
    "university": "hosei",
    "faculty": "理工学部",
    "department": "経営システム工学科",
    "year": null,
-   "required": [],
-   "tags": [],
+   "required": [
+    "基礎数学、確率統計、数理統計学",
+    "計算機実習A・B、プログラミング言語C・演習",
+    "オペレーションズリサーチA・B、経営工学計算演習A・B、ＰＢＬ",
+    "経営工学ゼミナールⅠ・Ⅱ、卒業研究（2020年度の手引きで◎）"
+   ],
+   "tags": [
+    "math-basics",
+    "stats",
+    "info-systems",
+    "or",
+    "ie-lab",
+    "seminar-thesis"
+   ],
    "reference": [],
-   "note": "法政のカリキュラムマップは必修区分が記号の色だけで示され、機械的に読み取れなかった（要確認）。",
-   "source_url": null
+   "note": "法政大学学則の別表（理工学部設置科目、公開版）の「必修」欄から読んだ。卒業研究・ゼミは2020年度「理工学部生のための履修の手引き」の専門科目一覧（◎必修）でも確認。",
+   "source_url": "https://www.hosei.ac.jp/documents/gaiyo/johokokai/gakusoku/daigaku/19_rikou.pdf"
   },
   {
    "university": "hosei",
    "faculty": "理工学部",
    "department": "創生科学科",
    "year": null,
-   "required": [],
-   "tags": [],
+   "required": [
+    "創生科学入門、科学哲学、社会と知能、創生科学特別講義",
+    "数学基礎演習Ⅰ、離散構造、統計技法、多変量解析",
+    "科学実験リテラシー、創生科学実験Ⅰ・Ⅱ、ＰＢＬ",
+    "卒業研究プロジェクトⅠ〜Ⅲ、卒業論文"
+   ],
+   "tags": [
+    "intro-overview",
+    "math-basics",
+    "stats",
+    "modeling",
+    "physics-basics",
+    "research-project",
+    "seminar-thesis"
+   ],
    "reference": [],
-   "note": "法政のカリキュラムマップは必修区分が記号の色だけで示され、機械的に読み取れなかった（要確認）。",
-   "source_url": null
+   "note": "法政大学学則の別表（理工学部設置科目、公開版）の「必修」欄から読んだ。卒業研究・ゼミは2020年度「理工学部生のための履修の手引き」の専門科目一覧（◎必修）でも確認。",
+   "source_url": "https://www.hosei.ac.jp/documents/gaiyo/johokokai/gakusoku/daigaku/19_rikou.pdf"
   },
   {
    "university": "utokyo",
