@@ -16,29 +16,12 @@ groups = groups.get("groups", groups) if isinstance(groups, dict) else groups
 gname = {g["id"]: g.get("name") for g in groups}
 research = {(d["university"], d["faculty"], d["department"]): d for d in J("data/research/department-research.json")["departments"]}
 
-# 高校生向けの言い換え（data/curriculum/concept-phrases.csv、空なら label を使う）
-phr = {}
-_pp = os.path.join(ROOT, "data/curriculum/concept-phrases.csv")
-if os.path.exists(_pp):
-    for r in csv.DictReader(open(_pp, encoding="utf-8-sig")):
-        if r.get("phrase"):
-            phr[(r["group_id"], r["concept"])] = r["phrase"]
-
-def summarize(gid, base, ft, has_tags):
-    """学科の一行概説。型に概念の言い換えを差し込むだけ（文章生成はしない）。"""
-    P = lambda xs: "、".join(phr.get((gid, x["concept"]), x["label"]) for x in xs)
-    parts = []
-    if base:
-        parts.append(f"どの大学でも学ぶ土台は{P(base)}。")
-    if ft.get("features"):
-        parts.append(f"ここならではは{P(ft['features'])}。")
-    elif has_tags:
-        parts.append("王道の構成（標準型）。")
-    if ft.get("shared_with_some"):
-        parts.append(f"一部の大学と共通して{P(ft['shared_with_some'])}。")
-    if ft.get("weak_features"):
-        parts.append(f"選んで学ぶ専門は{P(ft['weak_features'])}。")
-    return "".join(parts) or None
+# 用語解説（ポップアップ用、data/curriculum/concept-glossary.csv。未記入は null）
+glossary = {}
+_gp = os.path.join(ROOT, "data/curriculum/concept-glossary.csv")
+if os.path.exists(_gp):
+    for r in csv.DictReader(open(_gp, encoding="utf-8-sig")):
+        glossary.setdefault(r["group_id"], {})[r["concept"]] = {"label": r["label"], "explanation": r.get("explanation") or None}
 
 links = {}
 _lp = os.path.join(ROOT, "data/links/department-links.json")
@@ -61,11 +44,11 @@ for f in sorted(glob.glob(os.path.join(ROOT, "data/curriculum/*.features.json"))
             "university": d["university"], "university_name": unis.get(d["university"], {}).get("name"),
             "faculty": d["faculty"], "department": d["department"], "year": d.get("year"),
             "status": "required" if d.get("tags") else ("weak_only" if d.get("weak_tags") else "no_data"),
-            "summary": summarize(gid, base, ft, bool(d.get("tags"))) if (d.get("tags") or d.get("weak_tags")) else None,
-            "features": [x["label"] for x in ft.get("features", [])],
-            "weak_features": [x["label"] for x in ft.get("weak_features", [])],
+            "group_base": [x["concept"] for x in base if x["concept"] in (d.get("tags") or [])],
+            "features": [x["concept"] for x in ft.get("features", [])],
+            "weak_features": [x["concept"] for x in ft.get("weak_features", [])],
             "standard_type": ft.get("standard_type", False) if d.get("tags") else None,
-            "shared_with_some": [x["label"] for x in ft.get("shared_with_some", [])],
+            "shared_with_some": [x["concept"] for x in ft.get("shared_with_some", [])],
             "required": d.get("required", []),
             "research_focus": [x["name"] for x in rs.get("university_focus", [])],
             "national_top10": [f'{x["name"]}（{x["rank"]}位）' for x in rs.get("national_top10", [])],
@@ -77,10 +60,27 @@ for f in sorted(glob.glob(os.path.join(ROOT, "data/curriculum/*.features.json"))
 os.makedirs(os.path.join(ROOT, "data/export"), exist_ok=True)
 meta = {"generated": datetime.date.today().isoformat(), "count": len(rows),
         "description": "学科ごとのカリキュラム特色と研究の厚みの一覧（scripts/export_catalog.py で生成）。"}
-json.dump({"_meta": meta, "departments": rows}, open(os.path.join(ROOT, "data/export/catalog.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-cols = list(rows[0].keys())
+meta["note"] = "group_base/features/weak_features/shared_with_some は概念ID。表示名と用語解説は glossary[group_id][概念ID]（label, explanation）を引く。"
+json.dump({"_meta": meta, "departments": rows, "glossary": glossary}, open(os.path.join(ROOT, "data/export/catalog.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+
+# CSV は資料集の形: 属性ごとの列に、概念の表示名（ラベル）を並べる
+CONCEPT_COLS = {"group_base": "グループ共通の土台", "features": "特色", "weak_features": "特色（選択必修・弱）", "shared_with_some": "一部と共通"}
+HEAD = {"group_id": "グループID", "group_name": "グループ", "university": "大学ID", "university_name": "大学", "faculty": "学部",
+        "department": "学科", "year": "資料年度", "status": "データ状況", "standard_type": "標準型", "required": "根拠（必修科目）",
+        "research_focus": "大学内の重点研究分野", "national_top10": "全国上位10", "note": "注記", "source_url": "出典",
+        "faculty_page": "学部ページ", "researcher_search": "研究者検索（KAKEN）", **CONCEPT_COLS}
+STATUS = {"required": "必修から抽出", "weak_only": "弱い特色のみ", "no_data": "未取得"}
 with open(os.path.join(ROOT, "data/export/catalog.csv"), "w", encoding="utf-8-sig", newline="") as fp:
-    w = csv.DictWriter(fp, fieldnames=cols); w.writeheader()
+    cols = list(rows[0].keys())
+    w = csv.writer(fp); w.writerow([HEAD.get(c, c) for c in cols])
     for r in rows:
-        w.writerow({k: (" / ".join(v) if isinstance(v, list) else v) for k, v in r.items()})
+        g = glossary.get(r["group_id"], {})
+        out = []
+        for c in cols:
+            v = r[c]
+            if c in CONCEPT_COLS: v = [g.get(x, {}).get("label", x) for x in v]
+            if c == "status": v = STATUS.get(v, v)
+            if c == "standard_type": v = {True: "標準型", False: "", None: ""}[v]
+            out.append(" / ".join(v) if isinstance(v, list) else v)
+        w.writerow(out)
 print(len(rows), "rows ->", "data/export/catalog.json, data/export/catalog.csv")
