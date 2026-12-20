@@ -29,12 +29,19 @@ img.px{image-rendering:pixelated}
 button{font:inherit;color:inherit}
 
 /* 上の固定フレーム */
-header{background:var(--ink);color:var(--paper);padding:6px 12px;padding-top:max(6px,env(safe-area-inset-top))}
-header .here{font-size:11px;color:var(--sky);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-header h1{font-size:15px;margin:0 0 2px;letter-spacing:.05em;display:flex;justify-content:space-between;align-items:baseline}
-header h1 small.cr{display:flex;align-items:center;gap:5px}
-header h1 small.cr img{width:22px;height:22px;border-radius:5px}
-header h1 small{font-weight:400;color:var(--mute);font-size:11px}
+/* 上端は1行（現在地＋著作表記）で空間を節約 */
+header{background:var(--ink);color:var(--paper);padding:4px 10px;padding-top:max(4px,env(safe-area-inset-top));display:flex;align-items:center;gap:8px}
+header .here{flex:1;min-width:0;font-size:12px;color:var(--sky);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+header .cr{flex:none;display:flex;align-items:center;gap:4px;color:var(--mute);font-size:10px;border:0;background:none;cursor:pointer;padding:0}
+header .cr img{width:20px;height:20px;border-radius:5px}
+/* 初回の使い方 */
+#help{position:fixed;inset:0;z-index:20;background:rgba(18,20,34,.92);display:none;align-items:center;justify-content:center;padding:16px;cursor:pointer}
+#help.show{display:flex}
+#help .box{max-width:460px;color:var(--fg);font-size:14px;line-height:1.6}
+#help .box h2{display:flex;align-items:center;gap:8px;font-size:17px;margin:0 0 8px;color:var(--paper)}
+#help .box h2 img{width:44px;height:44px;border-radius:10px}
+#help ul{padding-left:1.2em;margin:6px 0} #help li{margin:6px 0}
+#help b{color:var(--lime)} #help .tap{margin-top:12px;color:var(--mute);font-size:12px;text-align:center}
 .views{display:flex;gap:4px}
 .views button{flex:1;border:0;border-radius:0 0 8px 8px;padding:12px 0;background:var(--ink2);color:var(--paper);font-size:14px;cursor:pointer}
 .views button[aria-selected=true]{background:var(--bg);color:var(--fg);font-weight:700}
@@ -172,9 +179,20 @@ footer{background:var(--ink);padding:0 8px;padding-bottom:max(6px,env(safe-area-
 </head>
 <body>
 <header>
-  <h1>学部カタログ <small class="cr" title="試作・データ閲覧"><img src="assets/mascot/mascot-64.png" alt="">© 2026 TOFU77</small></h1>
   <div class="here" id="here">読み込み中…</div>
+  <button class="cr" id="crBtn" title="使い方を表示"><img src="assets/mascot/mascot-64.png" alt="">© 2026 TOFU77</button>
 </header>
+<div id="help" role="dialog" aria-modal="true"><div class="box">
+  <h2><img src="assets/mascot/mascot-64.png" alt="">学部カタログの使い方</h2>
+  <ul>
+    <li>左の<b>学科タイル</b>をタップすると、右にその学科の特色が出ます。</li>
+    <li>下のタブで<b>分野で見る／大学で見る</b>を切り替えます（横スワイプでも可）。選んだ学科を軸に並びが変わり、別の分野や大学を押すと<b>似た学科</b>が選ばれた状態で移ります。</li>
+    <li>「共通」「特色」の<b>ラベル</b>をタップすると用語の解説。そこから<b>体系樹</b>へ飛べます。</li>
+    <li><b>体系樹</b>は学問の分類（科研費の審査区分）。小区分を選ぶと、分野を跨いで同じテーマを学ぶ学科が見つかります。</li>
+    <li>☆で<b>栞</b>をはさむと、栞タブにまとまります（この端末に保存）。</li>
+  </ul>
+  <div class="tap">タップして閉じる（右上のマスコットからもう一度見られます）</div>
+</div></div>
 <main>
   <div class="split" id="split2" title="ドラッグで幅を変える"></div>
   <div id="list" aria-label="学科の一覧"></div>
@@ -448,7 +466,7 @@ $("#cousins").addEventListener("click", e=>{
 // 学科へ移る（大学で見るに切り替えて、その学科を選び、たどってきた概念のラベルを光らせる）
 function jumpTo(k, concept){
   const d = state.data.departments.find(x=>keyOf(x)===k); if(!d) return;
-  state.sel = k; state.hl = concept||null; switchView("univ");
+  state.sel = k; state.anchor = k; state.hl = concept||null; switchView("univ");
   const el = concept && document.querySelector(`#detail .lab[data-g="${concept.split("/")[0]}"][data-c="${concept.split("/")[1]}"]`);
   if(el){ el.classList.add("focus-on"); el.scrollIntoView({block:"center"}); }
 }
@@ -473,11 +491,31 @@ function switchView(v){
   if(cur) state.filter = v==="group"? cur.group_id : v==="univ"? cur.university : null;
   else if(v==="group") state.filter = state.groups[0].id;
   renderFilters(); renderList();
+  if(!cur || !rows().includes(cur)){ const pick=pickSimilar(); if(pick){ state.sel=keyOf(pick); renderList(); renderDetail(pick); document.querySelector(".tile.sel")?.scrollIntoView({block:"center"}); } }
   if(cur && rows().includes(cur)){ state.sel=keyOf(cur); renderList(); renderDetail(cur); document.querySelector(".tile.sel")?.scrollIntoView({block:"center"}); }
 }
-$("#filters").addEventListener("click", e=>{ const b=e.target.closest(".chip"); if(!b) return; state.filter=b.dataset.f; renderFilters(); renderList(); });
+// 選んでいた学科（軸）に一番似た学科を、移った先で選んでおく。
+// 似ている度合い: 同じグループ5点、同じ概念3点、同じ科研費小区分2点、同じ中区分1点、同じ大学0.5点
+function feats(d){
+  if(d._f) return d._f; const keys=new Set(keysOfDept(d)), codes=new Set(), mids=new Set();
+  if(T.links) for(const k of keys) for(const l of T.links[k]||[]){ if(l.code){ codes.add(l.code); sNode(l.code).parent_ids.forEach(p=>mids.add(midOf(p))); } else mids.add(l.mid); }
+  const f={keys,codes,mids}; if(T.links) d._f=f; return f;
+}
+const inter=(a,b)=>{ let n=0; for(const x of a) if(b.has(x)) n++; return n; };
+function similarity(a,b){ const fa=feats(a), fb=feats(b);
+  return (a.group_id===b.group_id?5:0) + 3*inter(fa.keys,fb.keys) + 2*inter(fa.codes,fb.codes) + inter(fa.mids,fb.mids) + (a.university===b.university?.5:0); }
+function pickSimilar(){
+  const a = state.anchor && state.data.departments.find(d=>keyOf(d)===state.anchor); if(!a) return null;
+  let best=null, bs=0.99;
+  for(const d of rows()){ const sc = keyOf(d)===state.anchor ? 1e9 : similarity(a,d); if(sc>bs){ bs=sc; best=d; } }
+  return best;
+}
+$("#filters").addEventListener("click", e=>{ const b=e.target.closest(".chip"); if(!b) return; state.filter=b.dataset.f; renderFilters();
+  const pick = pickSimilar(); state.sel = pick? keyOf(pick) : null; renderList();
+  if(pick){ renderDetail(pick); document.querySelector(".tile.sel")?.scrollIntoView({block:"center"}); if(PC.matches){ T.focus=null; T.S=null; T.czOpen.clear(); T.L=null; T.M=null; renderTree(); } }
+});
 $("#list").addEventListener("click", e=>{
-  const t=e.target.closest(".tile"); if(!t) return; state.sel=t.dataset.k;
+  const t=e.target.closest(".tile"); if(!t) return; state.sel=t.dataset.k; state.anchor=state.sel;
   document.querySelectorAll(".tile").forEach(x=>x.classList.toggle("sel", x===t));
   renderDetail(state.data.departments.find(d=>keyOf(d)===state.sel));
   if(PC.matches){ T.focus=null; T.S=null; T.czOpen.clear(); T.L=null; T.M=null; T.noAuto=false; renderTree(); }  // 選んだ学科の足跡を体系樹に出す
@@ -510,9 +548,13 @@ for(const [id,key] of [["#split1","tree"],["#split2","list"]]){
   el.addEventListener("pointerup", ()=>{ el.classList.remove("drag"); localStorage.setItem("widths", JSON.stringify(W)); });
   el.addEventListener("dblclick", ()=>{ delete W[key]; document.documentElement.style.removeProperty(key==="tree"?"--treeW":"--listW"); localStorage.setItem("widths", JSON.stringify(W)); });
 }
+// 初回だけ使い方を出す（閉じたらもう出さない）
+$("#help").addEventListener("click", ()=>{ $("#help").classList.remove("show"); localStorage.setItem("helpSeen","1"); });
+$("#crBtn").addEventListener("click", ()=>$("#help").classList.add("show"));
+if(!localStorage.getItem("helpSeen")) $("#help").classList.add("show");
 function syncPC(){ document.documentElement.style.setProperty("--hdr", $("header").offsetHeight+"px"); if(PC.matches){ if(state.view==="tree") switchView("group"); T.on=true; ensureTree().then(renderTree); } else if(state.view!=="tree") T.on=false; }
 PC.addEventListener("change", syncPC);
-load().then(syncPC).catch(err=>{ $("#here").textContent="データを読み込めませんでした: "+err; });
+load().then(()=>{ ensureTree().catch(()=>{}); syncPC(); }).catch(err=>{ $("#here").textContent="データを読み込めませんでした: "+err; });
 </script>
 </body>
 </html>
