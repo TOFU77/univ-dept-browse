@@ -362,7 +362,8 @@ function showPop(gid,c,kind){
 
 // ---- カリキュラム体系樹（科研費 審査区分 大区分→中区分→小区分）----
 // 概念→小区分の対応は data/taxonomy/concept-kaken.json（scripts/concept_kaken_map.py の自動対応、要レビュー）
-const T = {on:false, L:null, M:null, S:null, focus:null, czOpen:new Set(), gClosed:new Set(), rowClosed:new Set()};
+// PCは体系樹が左に常設されるので、大区分・中区分は選択中だけに絞った状態で始める（小区分は展開）
+const T = {on:false, L:null, M:null, S:null, focus:null, czOpen:new Set(), gClosed:new Set(), rowClosed:new Set(matchMedia("(min-width:900px)").matches?["L","M"]:[])};
 let treeP = null; const ensureTree = ()=> treeP ??= loadTree();
 async function loadTree(){
   const [tree, map, csv, k2g] = await Promise.all([
