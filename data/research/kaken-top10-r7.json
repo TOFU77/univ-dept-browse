@@ -1,0 +1,5694 @@
+{
+ "_meta": {
+  "description": "科研費 中区分別採択件数上位10機関（過去5年間の新規採択の累計数）。令和7年度公表。同順位等で10件を超える区分あり。",
+  "publisher": "日本学術振興会",
+  "source_page": "https://www.jsps.go.jp/j-grantsinaid/27_kdata/kohyo/r07_01.html",
+  "source_url": "https://www.jsps.go.jp/file/storage/kaken_27_kohyo7-1/4-2_r7.xlsx",
+  "retrieved": "2026-12-20",
+  "units": {
+   "new_awards_5y": "件（分担による按分を含むため小数）",
+   "direct_cost_kyen": "千円（直接経費）",
+   "applications_5y": "件"
+  }
+ },
+ "categories": [
+  {
+   "id": "01",
+   "name": "思想、芸術およびその関連分野",
+   "top": [
+    {
+     "rank": 1,
+     "type": "国立大学",
+     "institution": "東京大学",
+     "new_awards_5y": 114.3,
+     "direct_cost_kyen": 222500000,
+     "applications_5y": 210.7
+    },
+    {
+     "rank": 2,
+     "type": "国立大学",
+     "institution": "東京藝術大学",
+     "new_awards_5y": 83.3,
+     "direct_cost_kyen": 114533333,
+     "applications_5y": 219.3
+    },
+    {
+     "rank": 3,
+     "type": "私立大学",
+     "institution": "早稲田大学",
+     "new_awards_5y": 78.0,
+     "direct_cost_kyen": 103666667,
+     "applications_5y": 176.7
+    },
+    {
+     "rank": 4,
+     "type": "国立大学",
+     "institution": "京都大学",
+     "new_awards_5y": 63.7,
+     "direct_cost_kyen": 98200000,
+     "applications_5y": 126.3
+    },
+    {
+     "rank": 5,
+     "type": "国立大学",
+     "institution": "大阪大学",
+     "new_awards_5y": 58.7,
+     "direct_cost_kyen": 130700000,
+     "applications_5y": 145.0
+    },
+    {
+     "rank": 6,
+     "type": "国立大学",
+     "institution": "九州大学",
+     "new_awards_5y": 57.7,
+     "direct_cost_kyen": 121233334,
+     "applications_5y": 182.3
+    },
+    {
+     "rank": 7,
+     "type": "国立大学",
+     "institution": "筑波大学",
+     "new_awards_5y": 54.3,
+     "direct_cost_kyen": 91033333,
+     "applications_5y": 172.0
+    },
+    {
+     "rank": 8,
+     "type": "私立大学",
+     "institution": "立命館大学",
+     "new_awards_5y": 53.0,
+     "direct_cost_kyen": 103233333,
+     "applications_5y": 157.0
+    },
+    {
+     "rank": 9,
+     "type": "国立大学",
+     "institution": "東北大学",
+     "new_awards_5y": 44,
+     "direct_cost_kyen": 56000000,
+     "applications_5y": 123.7
+    },
+    {
+     "rank": 10,
+     "type": "国立大学",
+     "institution": "神戸大学",
+     "new_awards_5y": 42,
+     "direct_cost_kyen": 64800000,
+     "applications_5y": 101.0
+    }
+   ]
+  },
+  {
+   "id": "02",
+   "name": "文学、言語学およびその関連分野",
+   "top": [
+    {
+     "rank": 1,
+     "type": "私立大学",
+     "institution": "早稲田大学",
+     "new_awards_5y": 122.5,
+     "direct_cost_kyen": 146800000,
+     "applications_5y": 269.5
+    },
+    {
+     "rank": 2,
+     "type": "国立大学",
+     "institution": "大阪大学",
+     "new_awards_5y": 110,
+     "direct_cost_kyen": 114550000,
+     "applications_5y": 244
+    },
+    {
+     "rank": 3,
+     "type": "国立大学",
+     "institution": "東京大学",
+     "new_awards_5y": 105,
+     "direct_cost_kyen": 129700000,
+     "applications_5y": 169
+    },
+    {
+     "rank": 4,
+     "type": "私立大学",
+     "institution": "立命館大学",
+     "new_awards_5y": 73,
+     "direct_cost_kyen": 80450000,
+     "applications_5y": 220
+    },
+    {
+     "rank": 5,
+     "type": "私立大学",
+     "institution": "慶應義塾大学",
+     "new_awards_5y": 68,
+     "direct_cost_kyen": 85550000,
+     "applications_5y": 116.5
+    },
+    {
+     "rank": 6,
+     "type": "国立大学",
+     "institution": "筑波大学",
+     "new_awards_5y": 65,
+     "direct_cost_kyen": 96800000,
+     "applications_5y": 162
+    },
+    {
+     "rank": 7,
+     "type": "国立大学",
+     "institution": "九州大学",
+     "new_awards_5y": 61,
+     "direct_cost_kyen": 83100000,
+     "applications_5y": 178.5
+    },
+    {
+     "rank": 8,
+     "type": "国立大学",
+     "institution": "京都大学",
+     "new_awards_5y": 59,
+     "direct_cost_kyen": 100150000,
+     "applications_5y": 107.5
+    },
+    {
+     "rank": 9,
+     "type": "国立大学",
+     "institution": "名古屋大学",
+     "new_awards_5y": 54.5,
+     "direct_cost_kyen": 76300000,
+     "applications_5y": 140.5
+    },
+    {
+     "rank": 10,
+     "type": "国立大学",
+     "institution": "東北大学",
+     "new_awards_5y": 53,
+     "direct_cost_kyen": 68500000,
+     "applications_5y": 138
+    },
+    {
+     "rank": 10,
+     "type": "国立大学",
+     "institution": "東京外国語大学",
+     "new_awards_5y": 53,
+     "direct_cost_kyen": 86150000,
+     "applications_5y": 122
+    },
+    {
+     "rank": 10,
+     "type": "大学共同利用機関法人",
+     "institution": "大学共同利用機関法人人間文化研究機構国立国語研究所",
+     "new_awards_5y": 53,
+     "direct_cost_kyen": 115450000,
+     "applications_5y": 82.5
+    }
+   ]
+  },
+  {
+   "id": "03",
+   "name": "歴史学、考古学、博物館学およびその関連分野",
+   "top": [
+    {
+     "rank": 1,
+     "type": "国立大学",
+     "institution": "東京大学",
+     "new_awards_5y": 118,
+     "direct_cost_kyen": 511300000,
+     "applications_5y": 259
+    },
+    {
+     "rank": 2,
+     "type": "国立大学",
+     "institution": "京都大学",
+     "new_awards_5y": 62,
+     "direct_cost_kyen": 119600000,
+     "applications_5y": 143
+    },
+    {
+     "rank": 3,
+     "type": "国立大学",
+     "institution": "金沢大学",
+     "new_awards_5y": 47,
+     "direct_cost_kyen": 233600000,
+     "applications_5y": 139
+    },
+    {
+     "rank": 4,
+     "type": "私立大学",
+     "institution": "早稲田大学",
+     "new_awards_5y": 45,
+     "direct_cost_kyen": 78400000,
+     "applications_5y": 129
+    },
+    {
+     "rank": 4,
+     "type": "特殊法人・独立行政法人等",
+     "institution": "独立行政法人国立文化財機構奈良文化財研究所",
+     "new_awards_5y": 45,
+     "direct_cost_kyen": 102000000,
+     "applications_5y": 169
+    },
+    {
+     "rank": 6,
+     "type": "国立大学",
+     "institution": "北海道大学",
+     "new_awards_5y": 43,
+     "direct_cost_kyen": 128900000,
+     "applications_5y": 134
+    },
+    {
+     "rank": 7,
+     "type": "国立大学",
+     "institution": "大阪大学",
+     "new_awards_5y": 42,
+     "direct_cost_kyen": 93800000,
+     "applications_5y": 134
+    },
+    {
+     "rank": 7,
+     "type": "国立大学",
+     "institution": "九州大学",
+     "new_awards_5y": 42,
+     "direct_cost_kyen": 82900000,
+     "applications_5y": 152
+    },
+    {
+     "rank": 9,
+     "type": "私立大学",
+     "institution": "明治大学",
+     "new_awards_5y": 40,
+     "direct_cost_kyen": 64300000,
+     "applications_5y": 139
+    },
+    {
+     "rank": 10,
+     "type": "国立大学",
+     "institution": "名古屋大学",
+     "new_awards_5y": 37,
+     "direct_cost_kyen": 119400000,
+     "applications_5y": 94
+    }
+   ]
+  },
+  {
+   "id": "04",
+   "name": "地理学、文化人類学、民俗学およびその関連分野",
+   "top": [
+    {
+     "rank": 1,
+     "type": "国立大学",
+     "institution": "京都大学",
+     "new_awards_5y": 73.2,
+     "direct_cost_kyen": 260150000,
+     "applications_5y": 145.5
+    },
+    {
+     "rank": 2,
+     "type": "国立大学",
+     "institution": "東京大学",
+     "new_awards_5y": 48.5,
+     "direct_cost_kyen": 100933333,
+     "applications_5y": 101.3
+    },
+    {
+     "rank": 3,
+     "type": "公立大学",
+     "institution": "東京都立大学",
+     "new_awards_5y": 39.3,
+     "direct_cost_kyen": 124250000,
+     "applications_5y": 79.8
+    },
+    {
+     "rank": 4,
+     "type": "私立大学",
+     "institution": "立命館大学",
+     "new_awards_5y": 36.5,
+     "direct_cost_kyen": 67250000,
+     "applications_5y": 109.7
+    },
+    {
+     "rank": 5,
+     "type": "国立大学",
+     "institution": "東京外国語大学",
+     "new_awards_5y": 29.3,
+     "direct_cost_kyen": 64433333,
+     "applications_5y": 70.3
+    },
+    {
+     "rank": 6,
+     "type": "私立大学",
+     "institution": "早稲田大学",
+     "new_awards_5y": 29.3,
+     "direct_cost_kyen": 59150000,
+     "applications_5y": 87.0
+    },
+    {
+     "rank": 7,
+     "type": "国立大学",
+     "institution": "筑波大学",
+     "new_awards_5y": 28.5,
+     "direct_cost_kyen": 86666667,
+     "applications_5y": 119.3
+    },
+    {
+     "rank": 8,
+     "type": "国立大学",
+     "institution": "東北大学",
+     "new_awards_5y": 27.3,
+     "direct_cost_kyen": 61100000,
+     "applications_5y": 72.5
+    },
+    {
+     "rank": 9,
+     "type": "国立大学",
+     "institution": "九州大学",
+     "new_awards_5y": 26.2,
+     "direct_cost_kyen": 67766667,
+     "applications_5y": 67.0
+    },
+    {
+     "rank": 10,
+     "type": "国立大学",
+     "institution": "北海道大学",
+     "new_awards_5y": 26.0,
+     "direct_cost_kyen": 59566666,
+     "applications_5y": 91.2
+    }
+   ]
+  },
+  {
+   "id": "05",
+   "name": "法学およびその関連分野",
+   "top": [
+    {
+     "rank": 1,
+     "type": "私立大学",
+     "institution": "早稲田大学",
+     "new_awards_5y": 76,
+     "direct_cost_kyen": 101400000,
+     "applications_5y": 145
+    },
+    {
+     "rank": 2,
+     "type": "国立大学",
+     "institution": "北海道大学",
+     "new_awards_5y": 59,
+     "direct_cost_kyen": 81600000,
+     "applications_5y": 81
+    },
+    {
+     "rank": 2,
+     "type": "国立大学",
+     "institution": "東京大学",
+     "new_awards_5y": 59,
+     "direct_cost_kyen": 100500000,
+     "applications_5y": 91
+    },
+    {
+     "rank": 4,
+     "type": "国立大学",
+     "institution": "大阪大学",
+     "new_awards_5y": 56,
+     "direct_cost_kyen": 66800000,
+     "applications_5y": 116
+    },
+    {
+     "rank": 5,
+     "type": "国立大学",
+     "institution": "京都大学",
+     "new_awards_5y": 54,
+     "direct_cost_kyen": 131300000,
+     "applications_5y": 81
+    },
+    {
+     "rank": 6,
+     "type": "国立大学",
+     "institution": "一橋大学",
+     "new_awards_5y": 48,
+     "direct_cost_kyen": 56700000,
+     "applications_5y": 75
+    },
+    {
+     "rank": 7,
+     "type": "国立大学",
+     "institution": "名古屋大学",
+     "new_awards_5y": 47,
+     "direct_cost_kyen": 48100000,
+     "applications_5y": 124
+    },
+    {
+     "rank": 8,
+     "type": "国立大学",
+     "institution": "九州大学",
+     "new_awards_5y": 44,
+     "direct_cost_kyen": 48300000,
+     "applications_5y": 136
+    },
+    {
+     "rank": 9,
+     "type": "国立大学",
+     "institution": "神戸大学",
+     "new_awards_5y": 43,
+     "direct_cost_kyen": 76200000,
+     "applications_5y": 79
+    },
+    {
+     "rank": 10,
+     "type": "国立大学",
+     "institution": "東北大学",
+     "new_awards_5y": 38,
+     "direct_cost_kyen": 45900000,
+     "applications_5y": 59
+    }
+   ]
+  },
+  {
+   "id": "06",
+   "name": "政治学およびその関連分野",
+   "top": [
+    {
+     "rank": 1,
+     "type": "国立大学",
+     "institution": "東京大学",
+     "new_awards_5y": 85.5,
+     "direct_cost_kyen": 192033333,
+     "applications_5y": 155.3
+    },
+    {
+     "rank": 2,
+     "type": "私立大学",
+     "institution": "早稲田大学",
+     "new_awards_5y": 59.0,
+     "direct_cost_kyen": 149283333,
+     "applications_5y": 162.0
+    },
+    {
+     "rank": 3,
+     "type": "国立大学",
+     "institution": "京都大学",
+     "new_awards_5y": 50.2,
+     "direct_cost_kyen": 122916667,
+     "applications_5y": 86.2
+    },
+    {
+     "rank": 4,
+     "type": "私立大学",
+     "institution": "立命館大学",
+     "new_awards_5y": 46.2,
+     "direct_cost_kyen": 84916667,
+     "applications_5y": 175.0
+    },
+    {
+     "rank": 5,
+     "type": "国立大学",
+     "institution": "神戸大学",
+     "new_awards_5y": 35.3,
+     "direct_cost_kyen": 59950000,
+     "applications_5y": 92.2
+    },
+    {
+     "rank": 6,
+     "type": "私立大学",
+     "institution": "同志社大学",
+     "new_awards_5y": 32.8,
+     "direct_cost_kyen": 82066667,
+     "applications_5y": 66.2
+    },
+    {
+     "rank": 7,
+     "type": "国立大学",
+     "institution": "大阪大学",
+     "new_awards_5y": 30.0,
+     "direct_cost_kyen": 37266667,
+     "applications_5y": 72.5
+    },
+    {
+     "rank": 8,
+     "type": "特殊法人・独立行政法人等",
+     "institution": "独立行政法人日本貿易振興機構アジア経済研究所",
+     "new_awards_5y": 25.5,
+     "direct_cost_kyen": 28600000,
+     "applications_5y": 50.5
+    },
+    {
+     "rank": 9,
+     "type": "国立大学",
+     "institution": "名古屋大学",
+     "new_awards_5y": 23.3,
+     "direct_cost_kyen": 47083333,
+     "applications_5y": 58.2
+    },
+    {
+     "rank": 10,
+     "type": "私立大学",
+     "institution": "慶應義塾大学",
+     "new_awards_5y": 22.5,
+     "direct_cost_kyen": 37150000,
+     "applications_5y": 36.8
+    }
+   ]
+  },
+  {
+   "id": "07",
+   "name": "経済学、経営学およびその関連分野",
+   "top": [
+    {
+     "rank": 1,
+     "type": "国立大学",
+     "institution": "一橋大学",
+     "new_awards_5y": 181.0,
+     "direct_cost_kyen": 433433333,
+     "applications_5y": 272.0
+    },
+    {
+     "rank": 2,
+     "type": "私立大学",
+     "institution": "早稲田大学",
+     "new_awards_5y": 171.3,
+     "direct_cost_kyen": 390566667,
+     "applications_5y": 337.0
+    },
+    {
+     "rank": 3,
+     "type": "国立大学",
+     "institution": "東京大学",
+     "new_awards_5y": 134.0,
+     "direct_cost_kyen": 558600000,
+     "applications_5y": 213.0
+    },
+    {
+     "rank": 4,
+     "type": "国立大学",
+     "institution": "神戸大学",
+     "new_awards_5y": 131,
+     "direct_cost_kyen": 223700000,
+     "applications_5y": 321
+    },
+    {
+     "rank": 5,
+     "type": "私立大学",
+     "institution": "慶應義塾大学",
+     "new_awards_5y": 93,
+     "direct_cost_kyen": 332900000,
+     "applications_5y": 146.3
+    },
+    {
+     "rank": 6,
+     "type": "国立大学",
+     "institution": "大阪大学",
+     "new_awards_5y": 87,
+     "direct_cost_kyen": 220700000,
+     "applications_5y": 168.0
+    },
+    {
+     "rank": 7,
+     "type": "国立大学",
+     "institution": "京都大学",
+     "new_awards_5y": 82.0,
+     "direct_cost_kyen": 191533333,
+     "applications_5y": 139.3
+    },
+    {
+     "rank": 8,
+     "type": "私立大学",
+     "institution": "立命館大学",
+     "new_awards_5y": 73.3,
+     "direct_cost_kyen": 86333333,
+     "applications_5y": 232.7
+    },
+    {
+     "rank": 9,
+     "type": "私立大学",
+     "institution": "中央大学",
+     "new_awards_5y": 67.3,
+     "direct_cost_kyen": 93533333,
+     "applications_5y": 163.0
+    },
+    {
+     "rank": 10,
+     "type": "私立大学",
+     "institution": "関西学院大学",
+     "new_awards_5y": 61,
+     "direct_cost_kyen": 92700000,
+     "applications_5y": 113.3
+    }
+   ]
+  },
+  {
+   "id": "08",
+   "name": "社会学およびその関連分野",
+   "top": [
+    {
+     "rank": 1,
+     "type": "国立大学",
+     "institution": "東京大学",
+     "new_awards_5y": 69.0,
+     "direct_cost_kyen": 231333333,
+     "applications_5y": 144.3
+    },
+    {
+     "rank": 2,
+     "type": "私立大学",
+     "institution": "立命館大学",
+     "new_awards_5y": 57.0,
+     "direct_cost_kyen": 80800000,
+     "applications_5y": 160.7
+    },
+    {
+     "rank": 3,
+     "type": "私立大学",
+     "institution": "早稲田大学",
+     "new_awards_5y": 47.3,
+     "direct_cost_kyen": 81900000,
+     "applications_5y": 105.0
+    },
+    {
+     "rank": 4,
+     "type": "公立大学",
+     "institution": "東京都立大学",
+     "new_awards_5y": 36.3,
+     "direct_cost_kyen": 102400000,
+     "applications_5y": 66.3
+    },
+    {
+     "rank": 5,
+     "type": "国立大学",
+     "institution": "筑波大学",
+     "new_awards_5y": 35.0,
+     "direct_cost_kyen": 64866667,
+     "applications_5y": 77.3
+    },
+    {
+     "rank": 6,
+     "type": "私立大学",
+     "institution": "立教大学",
+     "new_awards_5y": 34.3,
+     "direct_cost_kyen": 39400000,
+     "applications_5y": 68.0
+    },
+    {
+     "rank": 7,
+     "type": "公立大学",
+     "institution": "大阪公立大学",
+     "new_awards_5y": 31.7,
+     "direct_cost_kyen": 44600000,
+     "applications_5y": 89.3
+    },
+    {
+     "rank": 7,
+     "type": "私立大学",
+     "institution": "日本大学",
+     "new_awards_5y": 31.7,
+     "direct_cost_kyen": 47066667,
+     "applications_5y": 83.7
+    },
+    {
+     "rank": 9,
+     "type": "私立大学",
+     "institution": "日本福祉大学",
+     "new_awards_5y": 31,
+     "direct_cost_kyen": 50200000,
+     "applications_5y": 62
+    },
+    {
+     "rank": 10,
+     "type": "私立大学",
+     "institution": "同志社大学",
+     "new_awards_5y": 30.0,
+     "direct_cost_kyen": 27500000,
+     "applications_5y": 57.0
+    }
+   ]
+  },
+  {
+   "id": "09",
+   "name": "教育学およびその関連分野",
+   "top": [
+    {
+     "rank": 1,
+     "type": "国立大学",
+     "institution": "広島大学",
+     "new_awards_5y": 159.5,
+     "direct_cost_kyen": 332950000,
+     "applications_5y": 368.5
+    },
+    {
+     "rank": 2,
+     "type": "国立大学",
+     "institution": "筑波大学",
+     "new_awards_5y": 123.5,
+     "direct_cost_kyen": 244650000,
+     "applications_5y": 266
+    },
+    {
+     "rank": 3,
+     "type": "国立大学",
+     "institution": "東京大学",
+     "new_awards_5y": 99.5,
+     "direct_cost_kyen": 220800000,
+     "applications_5y": 200.5
+    },
+    {
+     "rank": 4,
+     "type": "私立大学",
+     "institution": "早稲田大学",
+     "new_awards_5y": 94.5,
+     "direct_cost_kyen": 148150000,
+     "applications_5y": 212.5
+    },
+    {
+     "rank": 5,
+     "type": "国立大学",
+     "institution": "大阪大学",
+     "new_awards_5y": 94,
+     "direct_cost_kyen": 157200000,
+     "applications_5y": 183.5
+    },
+    {
+     "rank": 6,
+     "type": "国立大学",
+     "institution": "東京学芸大学",
+     "new_awards_5y": 83.5,
+     "direct_cost_kyen": 121350000,
+     "applications_5y": 195.5
+    },
+    {
+     "rank": 7,
+     "type": "国立大学",
+     "institution": "北海道教育大学",
+     "new_awards_5y": 79.5,
+     "direct_cost_kyen": 109400000,
+     "applications_5y": 333
+    },
+    {
+     "rank": 8,
+     "type": "国立大学",
+     "institution": "信州大学",
+     "new_awards_5y": 75.5,
+     "direct_cost_kyen": 115650000,
+     "applications_5y": 218
+    },
+    {
+     "rank": 9,
+     "type": "国立大学",
+     "institution": "東北大学",
+     "new_awards_5y": 75,
+     "direct_cost_kyen": 128650000,
+     "applications_5y": 196.5
+    },
+    {
+     "rank": 9,
+     "type": "国立大学",
+     "institution": "九州大学",
+     "new_awards_5y": 75,
+     "direct_cost_kyen": 131250000,
+     "applications_5y": 210
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "name": "心理学およびその関連分野",
+   "top": [
+    {
+     "rank": 1,
+     "type": "国立大学",
+     "institution": "京都大学",
+     "new_awards_5y": 79,
+     "direct_cost_kyen": 309600000,
+     "applications_5y": 173
+    },
+    {
+     "rank": 2,
+     "type": "国立大学",
+     "institution": "東京大学",
+     "new_awards_5y": 77.5,
+     "direct_cost_kyen": 256400000,
+     "applications_5y": 151.5
+    },
+    {
+     "rank": 3,
+     "type": "私立大学",
+     "institution": "早稲田大学",
+     "new_awards_5y": 49,
+     "direct_cost_kyen": 116150000,
+     "applications_5y": 118.5
+    },
+    {
+     "rank": 3,
+     "type": "特殊法人・独立行政法人等",
+     "institution": "国立研究開発法人国立精神・神経医療研究センター",
+     "new_awards_5y": 49,
+     "direct_cost_kyen": 138900000,
+     "applications_5y": 78
+    },
+    {
+     "rank": 5,
+     "type": "国立大学",
+     "institution": "広島大学",
+     "new_awards_5y": 42,
+     "direct_cost_kyen": 53550000,
+     "applications_5y": 120.5
+    },
+    {
+     "rank": 6,
+     "type": "国立大学",
+     "institution": "東北大学",
+     "new_awards_5y": 40.5,
+     "direct_cost_kyen": 99950000,
+     "applications_5y": 128
+    },
+    {
+     "rank": 7,
+     "type": "国立大学",
+     "institution": "名古屋大学",
+     "new_awards_5y": 39.5,
+     "direct_cost_kyen": 101000000,
+     "applications_5y": 77.5
+    },
+    {
+     "rank": 8,
+     "type": "国立大学",
+     "institution": "千葉大学",
+     "new_awards_5y": 39,
+     "direct_cost_kyen": 61100000,
+     "applications_5y": 99
+    },
+    {
+     "rank": 9,
+     "type": "国立大学",
+     "institution": "大阪大学",
+     "new_awards_5y": 38.5,
+     "direct_cost_kyen": 99500000,
+     "applications_5y": 90
+    },
+    {
+     "rank": 10,
+     "type": "私立大学",
+     "institution": "立命館大学",
+     "new_awards_5y": 36,
+     "direct_cost_kyen": 105000000,
+     "applications_5y": 170.5
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "name": "代数学、幾何学およびその関連分野",
+   "top": [
+    {
+     "rank": 1,
+     "type": "国立大学",
+     "institution": "京都大学",
+     "new_awards_5y": 48,
+     "direct_cost_kyen": 80300000,
+     "applications_5y": 67
+    },
+    {
+     "rank": 2,
+     "type": "国立大学",
+     "institution": "東京大学",
+     "new_awards_5y": 47,
+     "direct_cost_kyen": 77100000,
+     "applications_5y": 89
+    },
+    {
+     "rank": 3,
+     "type": "国立大学",
+     "institution": "名古屋大学",
+     "new_awards_5y": 34,
+     "direct_cost_kyen": 39000000,
+     "applications_5y": 57
+    },
+    {
+     "rank": 3,
+     "type": "国立大学",
+     "institution": "大阪大学",
+     "new_awards_5y": 34,
+     "direct_cost_kyen": 58100000,
+     "applications_5y": 67
+    },
+    {
+     "rank": 5,
+     "type": "国立大学",
+     "institution": "東北大学",
+     "new_awards_5y": 32,
+     "direct_cost_kyen": 45000000,
+     "applications_5y": 73
+    },
+    {
+     "rank": 6,
+     "type": "国立大学",
+     "institution": "九州大学",
+     "new_awards_5y": 29,
+     "direct_cost_kyen": 54000000,
+     "applications_5y": 83
+    },
+    {
+     "rank": 7,
+     "type": "私立大学",
+     "institution": "東京理科大学",
+     "new_awards_5y": 28,
+     "direct_cost_kyen": 24000000,
+     "applications_5y": 67
+    },
+    {
+     "rank": 8,
+     "type": "国立大学",
+     "institution": "東京科学大学",
+     "new_awards_5y": 24,
+     "direct_cost_kyen": 25300000,
+     "applications_5y": 40
+    },
+    {
+     "rank": 9,
+     "type": "国立大学",
+     "institution": "北海道大学",
+     "new_awards_5y": 22,
+     "direct_cost_kyen": 19800000,
+     "applications_5y": 41
+    },
+    {
+     "rank": 9,
+     "type": "国立大学",
+     "institution": "筑波大学",
+     "new_awards_5y": 22,
+     "direct_cost_kyen": 19300000,
+     "applications_5y": 41
+    }
+   ]
+  },
+  {
+   "id": "12",
+   "name": "解析学、応用数学およびその関連分野",
+   "top": [
+    {
+     "rank": 1,
+     "type": "国立大学",
+     "institution": "京都大学",
+     "new_awards_5y": 57,
+     "direct_cost_kyen": 189900000,
+     "applications_5y": 118
+    },
+    {
+     "rank": 2,
+     "type": "私立大学",
+     "institution": "早稲田大学",
+     "new_awards_5y": 41,
+     "direct_cost_kyen": 81800000,
+     "applications_5y": 82
+    },
+    {
+     "rank": 3,
+     "type": "国立大学",
+     "institution": "東京大学",
+     "new_awards_5y": 38,
+     "direct_cost_kyen": 72900000,
+     "applications_5y": 72
+    },
+    {
+     "rank": 4,
+     "type": "国立大学",
+     "institution": "東北大学",
+     "new_awards_5y": 35,
+     "direct_cost_kyen": 71800000,
+     "applications_5y": 118
+    },
+    {
+     "rank": 5,
+     "type": "国立大学",
+     "institution": "九州大学",
+     "new_awards_5y": 34,
+     "direct_cost_kyen": 82000000,
+     "applications_5y": 91
+    },
+    {
+     "rank": 6,
+     "type": "国立大学",
+     "institution": "大阪大学",
+     "new_awards_5y": 31,
+     "direct_cost_kyen": 36700000,
+     "applications_5y": 94
+    },
+    {
+     "rank": 7,
+     "type": "国立大学",
+     "institution": "北海道大学",
+     "new_awards_5y": 30,
+     "direct_cost_kyen": 71200000,
+     "applications_5y": 63
+    },
+    {
+     "rank": 8,
+     "type": "私立大学",
+     "institution": "東京理科大学",
+     "new_awards_5y": 29,
+     "direct_cost_kyen": 23100000,
+     "applications_5y": 113
+    },
+    {
+     "rank": 9,
+     "type": "国立大学",
+     "institution": "広島大学",
+     "new_awards_5y": 24,
+     "direct_cost_kyen": 21300000,
+     "applications_5y": 50
+    },
+    {
+     "rank": 10,
+     "type": "国立大学",
+     "institution": "筑波大学",
+     "new_awards_5y": 22,
+     "direct_cost_kyen": 21800000,
+     "applications_5y": 40
+    }
+   ]
+  },
+  {
+   "id": "13",
+   "name": "物性物理学およびその関連分野",
+   "top": [
+    {
+     "rank": 1,
+     "type": "国立大学",
+     "institution": "東京大学",
+     "new_awards_5y": 270,
+     "direct_cost_kyen": 1345500000,
+     "applications_5y": 669
+    },
+    {
+     "rank": 2,
+     "type": "国立大学",
+     "institution": "東北大学",
+     "new_awards_5y": 119,
+     "direct_cost_kyen": 675400000,
+     "applications_5y": 312
+    },
+    {
+     "rank": 3,
+     "type": "国立大学",
+     "institution": "京都大学",
+     "new_awards_5y": 109,
+     "direct_cost_kyen": 536100000,
+     "applications_5y": 281
+    },
+    {
+     "rank": 4,
+     "type": "特殊法人・独立行政法人等",
+     "institution": "国立研究開発法人理化学研究所",
+     "new_awards_5y": 82,
+     "direct_cost_kyen": 294400000,
+     "applications_5y": 207
+    },
+    {
+     "rank": 5,
+     "type": "国立大学",
+     "institution": "大阪大学",
+     "new_awards_5y": 80,
+     "direct_cost_kyen": 305700000,
+     "applications_5y": 261
+    },
+    {
+     "rank": 6,
+     "type": "国立大学",
+     "institution": "名古屋大学",
+     "new_awards_5y": 45,
+     "direct_cost_kyen": 137800000,
+     "applications_5y": 172
+    },
+    {
+     "rank": 7,
+     "type": "国立大学",
+     "institution": "東京科学大学",
+     "new_awards_5y": 39,
+     "direct_cost_kyen": 127600000,
+     "applications_5y": 117
+    },
+    {
+     "rank": 7,
+     "type": "国立大学",
+     "institution": "広島大学",
+     "new_awards_5y": 39,
+     "direct_cost_kyen": 218200000,
+     "applications_5y": 171
+    },
+    {
+     "rank": 9,
+     "type": "国立大学",
+     "institution": "北海道大学",
+     "new_awards_5y": 37,
+     "direct_cost_kyen": 182400000,
+     "applications_5y": 136
+    },
+    {
+     "rank": 10,
+     "type": "国立大学",
+     "institution": "九州大学",
+     "new_awards_5y": 35,
+     "direct_cost_kyen": 113500000,
+     "applications_5y": 118
+    }
+   ]
+  },
+  {
+   "id": "14",
+   "name": "プラズマ学およびその関連分野",
+   "top": [
+    {
+     "rank": 1,
+     "type": "大学共同利用機関法人",
+     "institution": "核融合科学研究所",
+     "new_awards_5y": 66,
+     "direct_cost_kyen": 370000000,
+     "applications_5y": 338.5
+    },
+    {
+     "rank": 2,
+     "type": "特殊法人・独立行政法人等",
+     "institution": "国立研究開発法人量子科学技術研究開発機構",
+     "new_awards_5y": 45.5,
+     "direct_cost_kyen": 155000000,
+     "applications_5y": 158
+    },
+    {
+     "rank": 3,
+     "type": "国立大学",
+     "institution": "九州大学",
+     "new_awards_5y": 39.5,
+     "direct_cost_kyen": 241250000,
+     "applications_5y": 130.5
+    },
+    {
+     "rank": 4,
+     "type": "国立大学",
+     "institution": "東北大学",
+     "new_awards_5y": 35,
+     "direct_cost_kyen": 217200000,
+     "applications_5y": 111.5
+    },
+    {
+     "rank": 5,
+     "type": "国立大学",
+     "institution": "大阪大学",
+     "new_awards_5y": 33.5,
+     "direct_cost_kyen": 200800000,
+     "applications_5y": 173
+    },
+    {
+     "rank": 6,
+     "type": "国立大学",
+     "institution": "京都大学",
+     "new_awards_5y": 32,
+     "direct_cost_kyen": 199500000,
+     "applications_5y": 112
+    },
+    {
+     "rank": 7,
+     "type": "国立大学",
+     "institution": "名古屋大学",
+     "new_awards_5y": 27.5,
+     "direct_cost_kyen": 197250000,
+     "applications_5y": 105.5
+    },
+    {
+     "rank": 8,
+     "type": "国立大学",
+     "institution": "東京大学",
+     "new_awards_5y": 18.5,
+     "direct_cost_kyen": 161400000,
+     "applications_5y": 86
+    },
+    {
+     "rank": 9,
+     "type": "大学共同利用機関法人",
+     "institution": "大学共同利用機関法人高エネルギー加速器研究機構",
+     "new_awards_5y": 17.5,
+     "direct_cost_kyen": 103200000,
+     "applications_5y": 110
+    },
+    {
+     "rank": 10,
+     "type": "特殊法人・独立行政法人等",
+     "institution": "国立研究開発法人日本原子力研究開発機構",
+     "new_awards_5y": 15.5,
+     "direct_cost_kyen": 50000000,
+     "applications_5y": 51
+    }
+   ]
+  },
+  {
+   "id": "15",
+   "name": "素粒子、原子核、宇宙物理学およびその関連分野",
+   "top": [
+    {
+     "rank": 1,
+     "type": "国立大学",
+     "institution": "東京大学",
+     "new_awards_5y": 169.5,
+     "direct_cost_kyen": 987900000,
+     "applications_5y": 590
+    },
+    {
+     "rank": 2,
+     "type": "大学共同利用機関法人",
+     "institution": "大学共同利用機関法人高エネルギー加速器研究機構",
+     "new_awards_5y": 164.5,
+     "direct_cost_kyen": 1247500000,
+     "applications_5y": 685
+    },
+    {
+     "rank": 3,
+     "type": "国立大学",
+     "institution": "京都大学",
+     "new_awards_5y": 102,
+     "direct_cost_kyen": 539100000,
+     "applications_5y": 248
+    },
+    {
+     "rank": 4,
+     "type": "国立大学",
+     "institution": "名古屋大学",
+     "new_awards_5y": 84.5,
+     "direct_cost_kyen": 476150000,
+     "applications_5y": 265.5
+    },
+    {
+     "rank": 5,
+     "type": "国立大学",
+     "institution": "東北大学",
+     "new_awards_5y": 77,
+     "direct_cost_kyen": 582900000,
+     "applications_5y": 234.5
+    },
+    {
+     "rank": 6,
+     "type": "国立大学",
+     "institution": "大阪大学",
+     "new_awards_5y": 70.5,
+     "direct_cost_kyen": 461400000,
+     "applications_5y": 262
+    },
+    {
+     "rank": 7,
+     "type": "特殊法人・独立行政法人等",
+     "institution": "国立研究開発法人理化学研究所",
+     "new_awards_5y": 61.5,
+     "direct_cost_kyen": 705150000,
+     "applications_5y": 251
+    },
+    {
+     "rank": 8,
+     "type": "特殊法人・独立行政法人等",
+     "institution": "国立研究開発法人日本原子力研究開発機構",
+     "new_awards_5y": 40.5,
+     "direct_cost_kyen": 223000000,
+     "applications_5y": 153
+    },
+    {
+     "rank": 9,
+     "type": "国立大学",
+     "institution": "九州大学",
+     "new_awards_5y": 36.5,
+     "direct_cost_kyen": 126550000,
+     "applications_5y": 132.5
+    },
+    {
+     "rank": 10,
+     "type": "国立大学",
+     "institution": "筑波大学",
+     "new_awards_5y": 33,
+     "direct_cost_kyen": 250000000,
+     "applications_5y": 123
+    }
+   ]
+  },
+  {
+   "id": "16",
+   "name": "天文学およびその関連分野",
+   "top": [
+    {
+     "rank": 1,
+     "type": "大学共同利用機関法人",
+     "institution": "国立天文台",
+     "new_awards_5y": 88,
+     "direct_cost_kyen": 471200000,
+     "applications_5y": 297
+    },
+    {
+     "rank": 2,
+     "type": "国立大学",
+     "institution": "東京大学",
+     "new_awards_5y": 79,
+     "direct_cost_kyen": 699100000,
+     "applications_5y": 212
+    },
+    {
+     "rank": 3,
+     "type": "国立大学",
+     "institution": "名古屋大学",
+     "new_awards_5y": 29,
+     "direct_cost_kyen": 231700000,
+     "applications_5y": 93
+    },
+    {
+     "rank": 4,
+     "type": "国立大学",
+     "institution": "京都大学",
+     "new_awards_5y": 26,
+     "direct_cost_kyen": 79500000,
+     "applications_5y": 85
+    },
+    {
+     "rank": 5,
+     "type": "国立大学",
+     "institution": "東北大学",
+     "new_awards_5y": 21,
+     "direct_cost_kyen": 142700000,
+     "applications_5y": 59
+    },
+    {
+     "rank": 6,
+     "type": "特殊法人・独立行政法人等",
+     "institution": "国立研究開発法人宇宙航空研究開発機構",
+     "new_awards_5y": 20,
+     "direct_cost_kyen": 85300000,
+     "applications_5y": 68
+    },
+    {
+     "rank": 7,
+     "type": "国立大学",
+     "institution": "大阪大学",
+     "new_awards_5y": 10,
+     "direct_cost_kyen": 45400000,
+     "applications_5y": 45
+    },
+    {
+     "rank": 7,
+     "type": "国立大学",
+     "institution": "鹿児島大学",
+     "new_awards_5y": 10,
+     "direct_cost_kyen": 41100000,
+     "applications_5y": 57
+    },
+    {
+     "rank": 7,
+     "type": "特殊法人・独立行政法人等",
+     "institution": "国立研究開発法人理化学研究所",
+     "new_awards_5y": 10,
+     "direct_cost_kyen": 68800000,
+     "applications_5y": 37
+    },
+    {
+     "rank": 10,
+     "type": "国立大学",
+     "institution": "筑波大学",
+     "new_awards_5y": 8,
+     "direct_cost_kyen": 40700000,
+     "applications_5y": 27
+    }
+   ]
+  },
+  {
+   "id": "17",
+   "name": "地球惑星科学およびその関連分野",
+   "top": [
+    {
+     "rank": 1,
+     "type": "国立大学",
+     "institution": "東京大学",
+     "new_awards_5y": 194,
+     "direct_cost_kyen": 1476800000,
+     "applications_5y": 606
+    },
+    {
+     "rank": 2,
+     "type": "特殊法人・独立行政法人等",
+     "institution": "国立研究開発法人海洋研究開発機構",
+     "new_awards_5y": 118,
+     "direct_cost_kyen": 526800000,
+     "applications_5y": 377
+    },
+    {
+     "rank": 3,
+     "type": "国立大学",
+     "institution": "東北大学",
+     "new_awards_5y": 97,
+     "direct_cost_kyen": 545100000,
+     "applications_5y": 298
+    },
+    {
+     "rank": 4,
+     "type": "国立大学",
+     "institution": "京都大学",
+     "new_awards_5y": 91,
+     "direct_cost_kyen": 400400000,
+     "applications_5y": 341
+    },
+    {
+     "rank": 5,
+     "type": "国立大学",
+     "institution": "北海道大学",
+     "new_awards_5y": 84,
+     "direct_cost_kyen": 528500000,
+     "applications_5y": 238
+    },
+    {
+     "rank": 6,
+     "type": "国立大学",
+     "institution": "九州大学",
+     "new_awards_5y": 63,
+     "direct_cost_kyen": 261300000,
+     "applications_5y": 258
+    },
+    {
+     "rank": 7,
+     "type": "国立大学",
+     "institution": "東京科学大学",
+     "new_awards_5y": 59,
+     "direct_cost_kyen": 427500000,
+     "applications_5y": 126
+    },
+    {
+     "rank": 7,
+     "type": "特殊法人・独立行政法人等",
+     "institution": "国立研究開発法人産業技術総合研究所",
+     "new_awards_5y": 59,
+     "direct_cost_kyen": 139200000,
+     "applications_5y": 164
+    },
+    {
+     "rank": 9,
+     "type": "国立大学",
+     "institution": "名古屋大学",
+     "new_awards_5y": 58,
+     "direct_cost_kyen": 401200000,
+     "applications_5y": 295
+    },
+    {
+     "rank": 10,
+     "type": "国公立試験研究機関",
+     "institution": "気象庁気象研究所",
+     "new_awards_5y": 45,
+     "direct_cost_kyen": 200900000,
+     "applications_5y": 147
+    }
+   ]
+  },
+  {
+   "id": "18",
+   "name": "材料力学、生産工学、設計工学およびその関連分野",
+   "top": [
+    {
+     "rank": 1,
+     "type": "国立大学",
+     "institution": "大阪大学",
+     "new_awards_5y": 58,
+     "direct_cost_kyen": 304200000,
+     "applications_5y": 149
+    },
+    {
+     "rank": 2,
+     "type": "国立大学",
+     "institution": "東北大学",
+     "new_awards_5y": 46,
+     "direct_cost_kyen": 195000000,
+     "applications_5y": 141
+    },
+    {
+     "rank": 3,
+     "type": "国立大学",
+     "institution": "京都大学",
+     "new_awards_5y": 44,
+     "direct_cost_kyen": 266100000,
+     "applications_5y": 64
+    },
+    {
+     "rank": 4,
+     "type": "国立大学",
+     "institution": "東京大学",
+     "new_awards_5y": 43,
+     "direct_cost_kyen": 203100000,
+     "applications_5y": 139
+    },
+    {
+     "rank": 5,
+     "type": "国立大学",
+     "institution": "名古屋大学",
+     "new_awards_5y": 42,
+     "direct_cost_kyen": 282600000,
+     "applications_5y": 107
+    },
+    {
+     "rank": 6,
+     "type": "国立大学",
+     "institution": "金沢大学",
+     "new_awards_5y": 23,
+     "direct_cost_kyen": 65300000,
+     "applications_5y": 46
+    },
+    {
+     "rank": 7,
+     "type": "国立大学",
+     "institution": "東京科学大学",
+     "new_awards_5y": 22,
+     "direct_cost_kyen": 97500000,
+     "applications_5y": 65
+    },
+    {
+     "rank": 8,
+     "type": "国立大学",
+     "institution": "九州大学",
+     "new_awards_5y": 21,
+     "direct_cost_kyen": 109600000,
+     "applications_5y": 90
+    },
+    {
+     "rank": 9,
+     "type": "特殊法人・独立行政法人等",
+     "institution": "国立研究開発法人産業技術総合研究所",
+     "new_awards_5y": 19,
+     "direct_cost_kyen": 49800000,
+     "applications_5y": 68
+    },
+    {
+     "rank": 10,
+     "type": "国立大学",
+     "institution": "岡山大学",
+     "new_awards_5y": 18,
+     "direct_cost_kyen": 62100000,
+     "applications_5y": 59
+    }
+   ]
+  },
+  {
+   "id": "19",
+   "name": "流体工学、熱工学およびその関連分野",
+   "top": [
+    {
+     "rank": 1,
+     "type": "国立大学",
+     "institution": "東北大学",
+     "new_awards_5y": 61,
+     "direct_cost_kyen": 436600000,
+     "applications_5y": 170
+    },
+    {
+     "rank": 2,
+     "type": "国立大学",
+     "institution": "東京大学",
+     "new_awards_5y": 41,
+     "direct_cost_kyen": 299900000,
+     "applications_5y": 100
+    },
+    {
+     "rank": 3,
+     "type": "国立大学",
+     "institution": "京都大学",
+     "new_awards_5y": 36,
+     "direct_cost_kyen": 158000000,
+     "applications_5y": 72
+    },
+    {
+     "rank": 4,
+     "type": "国立大学",
+     "institution": "大阪大学",
+     "new_awards_5y": 32,
+     "direct_cost_kyen": 138300000,
+     "applications_5y": 96
+    },
+    {
+     "rank": 5,
+     "type": "国立大学",
+     "institution": "九州大学",
+     "new_awards_5y": 30,
+     "direct_cost_kyen": 101500000,
+     "applications_5y": 102
+    },
+    {
+     "rank": 6,
+     "type": "特殊法人・独立行政法人等",
+     "institution": "国立研究開発法人産業技術総合研究所",
+     "new_awards_5y": 28,
+     "direct_cost_kyen": 85100000,
+     "applications_5y": 64
+    },
+    {
+     "rank": 7,
+     "type": "国立大学",
+     "institution": "北海道大学",
+     "new_awards_5y": 22,
+     "direct_cost_kyen": 100200000,
+     "applications_5y": 70
+    },
+    {
+     "rank": 8,
+     "type": "国立大学",
+     "institution": "東京科学大学",
+     "new_awards_5y": 19,
+     "direct_cost_kyen": 109700000,
+     "applications_5y": 58
+    },
+    {
+     "rank": 9,
+     "type": "国立大学",
+     "institution": "名古屋大学",
+     "new_awards_5y": 18,
+     "direct_cost_kyen": 62000000,
+     "applications_5y": 68
+    },
+    {
+     "rank": 10,
+     "type": "国立大学",
+     "institution": "東京農工大学",
+     "new_awards_5y": 14,
+     "direct_cost_kyen": 59400000,
+     "applications_5y": 42
+    },
+    {
+     "rank": 10,
+     "type": "国立大学",
+     "institution": "九州工業大学",
+     "new_awards_5y": 14,
+     "direct_cost_kyen": 104700000,
+     "applications_5y": 37
+    }
+   ]
+  },
+  {
+   "id": "20",
+   "name": "機械力学、ロボティクスおよびその関連分野",
+   "top": [
+    {
+     "rank": 1,
+     "type": "国立大学",
+     "institution": "東京大学",
+     "new_awards_5y": 36,
+     "direct_cost_kyen": 202000000,
+     "applications_5y": 128
+    },
+    {
+     "rank": 2,
+     "type": "国立大学",
+     "institution": "東京科学大学",
+     "new_awards_5y": 30,
+     "direct_cost_kyen": 174900000,
+     "applications_5y": 75
+    },
+    {
+     "rank": 3,
+     "type": "国立大学",
+     "institution": "大阪大学",
+     "new_awards_5y": 28,
+     "direct_cost_kyen": 239700000,
+     "applications_5y": 80
+    },
+    {
+     "rank": 4,
+     "type": "国立大学",
+     "institution": "東北大学",
+     "new_awards_5y": 18,
+     "direct_cost_kyen": 65400000,
+     "applications_5y": 57
+    },
+    {
+     "rank": 5,
+     "type": "国立大学",
+     "institution": "電気通信大学",
+     "new_awards_5y": 17,
+     "direct_cost_kyen": 57600000,
+     "applications_5y": 47
+    },
+    {
+     "rank": 5,
+     "type": "国立大学",
+     "institution": "九州大学",
+     "new_awards_5y": 17,
+     "direct_cost_kyen": 112000000,
+     "applications_5y": 68
+    },
+    {
+     "rank": 7,
+     "type": "国立大学",
+     "institution": "名古屋大学",
+     "new_awards_5y": 16,
+     "direct_cost_kyen": 50800000,
+     "applications_5y": 45
+    },
+    {
+     "rank": 7,
+     "type": "私立大学",
+     "institution": "早稲田大学",
+     "new_awards_5y": 16,
+     "direct_cost_kyen": 110700000,
+     "applications_5y": 42
+    },
+    {
+     "rank": 9,
+     "type": "国立大学",
+     "institution": "金沢大学",
+     "new_awards_5y": 14,
+     "direct_cost_kyen": 57200000,
+     "applications_5y": 33
+    },
+    {
+     "rank": 9,
+     "type": "私立大学",
+     "institution": "芝浦工業大学",
+     "new_awards_5y": 14,
+     "direct_cost_kyen": 42700000,
+     "applications_5y": 35
+    }
+   ]
+  },
+  {
+   "id": "21",
+   "name": "電気電子工学およびその関連分野",
+   "top": [
+    {
+     "rank": 1,
+     "type": "国立大学",
+     "institution": "東京大学",
+     "new_awards_5y": 120,
+     "direct_cost_kyen": 827900000,
+     "applications_5y": 295
+    },
+    {
+     "rank": 2,
+     "type": "特殊法人・独立行政法人等",
+     "institution": "国立研究開発法人産業技術総合研究所",
+     "new_awards_5y": 108,
+     "direct_cost_kyen": 340600000,
+     "applications_5y": 281
+    },
+    {
+     "rank": 3,
+     "type": "国立大学",
+     "institution": "東北大学",
+     "new_awards_5y": 90,
+     "direct_cost_kyen": 494100000,
+     "applications_5y": 260
+    },
+    {
+     "rank": 4,
+     "type": "国立大学",
+     "institution": "大阪大学",
+     "new_awards_5y": 83,
+     "direct_cost_kyen": 464400000,
+     "applications_5y": 242
+    },
+    {
+     "rank": 5,
+     "type": "国立大学",
+     "institution": "東京科学大学",
+     "new_awards_5y": 69,
+     "direct_cost_kyen": 347100000,
+     "applications_5y": 202
+    },
+    {
+     "rank": 6,
+     "type": "国立大学",
+     "institution": "九州大学",
+     "new_awards_5y": 64,
+     "direct_cost_kyen": 310400000,
+     "applications_5y": 185
+    },
+    {
+     "rank": 7,
+     "type": "国立大学",
+     "institution": "京都大学",
+     "new_awards_5y": 53,
+     "direct_cost_kyen": 290900000,
+     "applications_5y": 126
+    },
+    {
+     "rank": 8,
+     "type": "国立大学",
+     "institution": "名古屋大学",
+     "new_awards_5y": 46,
+     "direct_cost_kyen": 262900000,
+     "applications_5y": 203
+    },
+    {
+     "rank": 9,
+     "type": "国立大学",
+     "institution": "静岡大学",
+     "new_awards_5y": 42,
+     "direct_cost_kyen": 152300000,
+     "applications_5y": 98
+    },
+    {
+     "rank": 10,
+     "type": "国立大学",
+     "institution": "北海道大学",
+     "new_awards_5y": 41,
+     "direct_cost_kyen": 177000000,
+     "applications_5y": 103
+    }
+   ]
+  },
+  {
+   "id": "22",
+   "name": "土木工学およびその関連分野",
+   "top": [
+    {
+     "rank": 1,
+     "type": "国立大学",
+     "institution": "京都大学",
+     "new_awards_5y": 108,
+     "direct_cost_kyen": 440400000,
+     "applications_5y": 308
+    },
+    {
+     "rank": 2,
+     "type": "国立大学",
+     "institution": "東京大学",
+     "new_awards_5y": 92,
+     "direct_cost_kyen": 365800000,
+     "applications_5y": 242
+    },
+    {
+     "rank": 3,
+     "type": "国立大学",
+     "institution": "北海道大学",
+     "new_awards_5y": 56,
+     "direct_cost_kyen": 285700000,
+     "applications_5y": 161
+    },
+    {
+     "rank": 4,
+     "type": "国立大学",
+     "institution": "東北大学",
+     "new_awards_5y": 48,
+     "direct_cost_kyen": 170400000,
+     "applications_5y": 134
+    },
+    {
+     "rank": 5,
+     "type": "国立大学",
+     "institution": "広島大学",
+     "new_awards_5y": 34,
+     "direct_cost_kyen": 136500000,
+     "applications_5y": 111
+    },
+    {
+     "rank": 6,
+     "type": "国立大学",
+     "institution": "東京科学大学",
+     "new_awards_5y": 31,
+     "direct_cost_kyen": 103800000,
+     "applications_5y": 80
+    },
+    {
+     "rank": 6,
+     "type": "国立大学",
+     "institution": "名古屋大学",
+     "new_awards_5y": 31,
+     "direct_cost_kyen": 158700000,
+     "applications_5y": 101
+    },
+    {
+     "rank": 8,
+     "type": "私立大学",
+     "institution": "日本大学",
+     "new_awards_5y": 29,
+     "direct_cost_kyen": 44300000,
+     "applications_5y": 147
+    },
+    {
+     "rank": 9,
+     "type": "国立大学",
+     "institution": "九州大学",
+     "new_awards_5y": 27,
+     "direct_cost_kyen": 88200000,
+     "applications_5y": 128
+    },
+    {
+     "rank": 10,
+     "type": "国立大学",
+     "institution": "神戸大学",
+     "new_awards_5y": 25,
+     "direct_cost_kyen": 150000000,
+     "applications_5y": 83
+    }
+   ]
+  },
+  {
+   "id": "23",
+   "name": "建築学およびその関連分野",
+   "top": [
+    {
+     "rank": 1,
+     "type": "国立大学",
+     "institution": "東京大学",
+     "new_awards_5y": 95.3,
+     "direct_cost_kyen": 301900000,
+     "applications_5y": 213.7
+    },
+    {
+     "rank": 2,
+     "type": "国立大学",
+     "institution": "九州大学",
+     "new_awards_5y": 57.7,
+     "direct_cost_kyen": 173233334,
+     "applications_5y": 180.3
+    },
+    {
+     "rank": 3,
+     "type": "国立大学",
+     "institution": "東京科学大学",
+     "new_awards_5y": 43.3,
+     "direct_cost_kyen": 172433333,
+     "applications_5y": 91.7
+    },
+    {
+     "rank": 4,
+     "type": "私立大学",
+     "institution": "早稲田大学",
+     "new_awards_5y": 38.0,
+     "direct_cost_kyen": 87066667,
+     "applications_5y": 96.7
+    },
+    {
+     "rank": 5,
+     "type": "国立大学",
+     "institution": "京都大学",
+     "new_awards_5y": 36.7,
+     "direct_cost_kyen": 121500000,
+     "applications_5y": 81.3
+    },
+    {
+     "rank": 6,
+     "type": "国立大学",
+     "institution": "千葉大学",
+     "new_awards_5y": 30.7,
+     "direct_cost_kyen": 79500000,
+     "applications_5y": 102.0
+    },
+    {
+     "rank": 7,
+     "type": "国立大学",
+     "institution": "神戸大学",
+     "new_awards_5y": 27,
+     "direct_cost_kyen": 72100000,
+     "applications_5y": 88.0
+    },
+    {
+     "rank": 8,
+     "type": "私立大学",
+     "institution": "日本大学",
+     "new_awards_5y": 26.7,
+     "direct_cost_kyen": 32266667,
+     "applications_5y": 108.7
+    },
+    {
+     "rank": 9,
+     "type": "私立大学",
+     "institution": "東京理科大学",
+     "new_awards_5y": 26,
+     "direct_cost_kyen": 51700000,
+     "applications_5y": 102.7
+    },
+    {
+     "rank": 10,
+     "type": "国立大学",
+     "institution": "東北大学",
+     "new_awards_5y": 25,
+     "direct_cost_kyen": 84800000,
+     "applications_5y": 73.7
+    }
+   ]
+  },
+  {
+   "id": "24",
+   "name": "航空宇宙工学、船舶海洋工学およびその関連分野",
+   "top": [
+    {
+     "rank": 1,
+     "type": "特殊法人・独立行政法人等",
+     "institution": "国立研究開発法人海上・港湾・航空技術研究所",
+     "new_awards_5y": 83,
+     "direct_cost_kyen": 218000000,
+     "applications_5y": 323
+    },
+    {
+     "rank": 2,
+     "type": "特殊法人・独立行政法人等",
+     "institution": "国立研究開発法人宇宙航空研究開発機構",
+     "new_awards_5y": 60,
+     "direct_cost_kyen": 201400000,
+     "applications_5y": 207
+    },
+    {
+     "rank": 3,
+     "type": "国立大学",
+     "institution": "東京大学",
+     "new_awards_5y": 50,
+     "direct_cost_kyen": 318300000,
+     "applications_5y": 155
+    },
+    {
+     "rank": 4,
+     "type": "国立大学",
+     "institution": "東北大学",
+     "new_awards_5y": 26,
+     "direct_cost_kyen": 127500000,
+     "applications_5y": 64
+    },
+    {
+     "rank": 5,
+     "type": "国立大学",
+     "institution": "九州大学",
+     "new_awards_5y": 24,
+     "direct_cost_kyen": 112900000,
+     "applications_5y": 120
+    },
+    {
+     "rank": 6,
+     "type": "国立大学",
+     "institution": "名古屋大学",
+     "new_awards_5y": 23,
+     "direct_cost_kyen": 223000000,
+     "applications_5y": 47
+    },
+    {
+     "rank": 7,
+     "type": "国立大学",
+     "institution": "東京海洋大学",
+     "new_awards_5y": 19,
+     "direct_cost_kyen": 37800000,
+     "applications_5y": 100
+    },
+    {
+     "rank": 8,
+     "type": "国立大学",
+     "institution": "横浜国立大学",
+     "new_awards_5y": 18,
+     "direct_cost_kyen": 67000000,
+     "applications_5y": 43
+    },
+    {
+     "rank": 8,
+     "type": "国立大学",
+     "institution": "大阪大学",
+     "new_awards_5y": 18,
+     "direct_cost_kyen": 56500000,
+     "applications_5y": 43
+    },
+    {
+     "rank": 8,
+     "type": "国立大学",
+     "institution": "神戸大学",
+     "new_awards_5y": 18,
+     "direct_cost_kyen": 76100000,
+     "applications_5y": 62
+    }
+   ]
+  },
+  {
+   "id": "25",
+   "name": "社会システム工学、安全工学、防災工学およびその関連分野",
+   "top": [
+    {
+     "rank": 1,
+     "type": "国立大学",
+     "institution": "東京大学",
+     "new_awards_5y": 42,
+     "direct_cost_kyen": 170000000,
+     "applications_5y": 122
+    },
+    {
+     "rank": 2,
+     "type": "国立大学",
+     "institution": "京都大学",
+     "new_awards_5y": 31,
+     "direct_cost_kyen": 107400000,
+     "applications_5y": 88
+    },
+    {
+     "rank": 3,
+     "type": "国立大学",
+     "institution": "東北大学",
+     "new_awards_5y": 24,
+     "direct_cost_kyen": 105400000,
+     "applications_5y": 85
+    },
+    {
+     "rank": 3,
+     "type": "国立大学",
+     "institution": "筑波大学",
+     "new_awards_5y": 24,
+     "direct_cost_kyen": 88200000,
+     "applications_5y": 76
+    },
+    {
+     "rank": 5,
+     "type": "国立大学",
+     "institution": "東京科学大学",
+     "new_awards_5y": 23,
+     "direct_cost_kyen": 87200000,
+     "applications_5y": 45
+    },
+    {
+     "rank": 6,
+     "type": "特殊法人・独立行政法人等",
+     "institution": "国立研究開発法人防災科学技術研究所",
+     "new_awards_5y": 20,
+     "direct_cost_kyen": 68000000,
+     "applications_5y": 56
+    },
+    {
+     "rank": 7,
+     "type": "私立大学",
+     "institution": "早稲田大学",
+     "new_awards_5y": 18,
+     "direct_cost_kyen": 48400000,
+     "applications_5y": 58
+    },
+    {
+     "rank": 8,
+     "type": "国立大学",
+     "institution": "群馬大学",
+     "new_awards_5y": 14,
+     "direct_cost_kyen": 64700000,
+     "applications_5y": 27
+    },
+    {
+     "rank": 8,
+     "type": "国立大学",
+     "institution": "広島大学",
+     "new_awards_5y": 14,
+     "direct_cost_kyen": 40200000,
+     "applications_5y": 39
+    },
+    {
+     "rank": 8,
+     "type": "私立大学",
+     "institution": "慶應義塾大学",
+     "new_awards_5y": 14,
+     "direct_cost_kyen": 31700000,
+     "applications_5y": 37
+    }
+   ]
+  },
+  {
+   "id": "26",
+   "name": "材料工学およびその関連分野",
+   "top": [
+    {
+     "rank": 1,
+     "type": "国立大学",
+     "institution": "東北大学",
+     "new_awards_5y": 183,
+     "direct_cost_kyen": 1121300000,
+     "applications_5y": 553
+    },
+    {
+     "rank": 2,
+     "type": "国立大学",
+     "institution": "大阪大学",
+     "new_awards_5y": 104,
+     "direct_cost_kyen": 596600000,
+     "applications_5y": 325
+    },
+    {
+     "rank": 3,
+     "type": "特殊法人・独立行政法人等",
+     "institution": "国立研究開発法人物質・材料研究機構",
+     "new_awards_5y": 88,
+     "direct_cost_kyen": 358300000,
+     "applications_5y": 302
+    },
+    {
+     "rank": 4,
+     "type": "国立大学",
+     "institution": "京都大学",
+     "new_awards_5y": 81,
+     "direct_cost_kyen": 554900000,
+     "applications_5y": 222
+    },
+    {
+     "rank": 5,
+     "type": "国立大学",
+     "institution": "東京科学大学",
+     "new_awards_5y": 75,
+     "direct_cost_kyen": 368500000,
+     "applications_5y": 218
+    },
+    {
+     "rank": 6,
+     "type": "国立大学",
+     "institution": "九州大学",
+     "new_awards_5y": 74,
+     "direct_cost_kyen": 384100000,
+     "applications_5y": 306
+    },
+    {
+     "rank": 7,
+     "type": "特殊法人・独立行政法人等",
+     "institution": "国立研究開発法人産業技術総合研究所",
+     "new_awards_5y": 72,
+     "direct_cost_kyen": 278600000,
+     "applications_5y": 277
+    },
+    {
+     "rank": 8,
+     "type": "国立大学",
+     "institution": "東京大学",
+     "new_awards_5y": 60,
+     "direct_cost_kyen": 350200000,
+     "applications_5y": 186
+    },
+    {
+     "rank": 8,
+     "type": "国立大学",
+     "institution": "名古屋大学",
+     "new_awards_5y": 60,
+     "direct_cost_kyen": 360000000,
+     "applications_5y": 177
+    },
+    {
+     "rank": 10,
+     "type": "国立大学",
+     "institution": "名古屋工業大学",
+     "new_awards_5y": 33,
+     "direct_cost_kyen": 90700000,
+     "applications_5y": 124
+    }
+   ]
+  },
+  {
+   "id": "27",
+   "name": "化学工学およびその関連分野",
+   "top": [
+    {
+     "rank": 1,
+     "type": "国立大学",
+     "institution": "東京大学",
+     "new_awards_5y": 50,
+     "direct_cost_kyen": 236200000,
+     "applications_5y": 150
+    },
+    {
+     "rank": 1,
+     "type": "国立大学",
+     "institution": "東京科学大学",
+     "new_awards_5y": 50,
+     "direct_cost_kyen": 205100000,
+     "applications_5y": 175
+    },
+    {
+     "rank": 1,
+     "type": "国立大学",
+     "institution": "九州大学",
+     "new_awards_5y": 50,
+     "direct_cost_kyen": 291900000,
+     "applications_5y": 166
+    },
+    {
+     "rank": 4,
+     "type": "国立大学",
+     "institution": "東北大学",
+     "new_awards_5y": 40,
+     "direct_cost_kyen": 457900000,
+     "applications_5y": 158
+    },
+    {
+     "rank": 5,
+     "type": "国立大学",
+     "institution": "大阪大学",
+     "new_awards_5y": 37,
+     "direct_cost_kyen": 198500000,
+     "applications_5y": 133
+    },
+    {
+     "rank": 6,
+     "type": "国立大学",
+     "institution": "神戸大学",
+     "new_awards_5y": 36,
+     "direct_cost_kyen": 159600000,
+     "applications_5y": 138
+    },
+    {
+     "rank": 7,
+     "type": "国立大学",
+     "institution": "名古屋大学",
+     "new_awards_5y": 33,
+     "direct_cost_kyen": 239900000,
+     "applications_5y": 142
+    },
+    {
+     "rank": 8,
+     "type": "国立大学",
+     "institution": "京都大学",
+     "new_awards_5y": 31,
+     "direct_cost_kyen": 163400000,
+     "applications_5y": 100
+    },
+    {
+     "rank": 9,
+     "type": "国立大学",
+     "institution": "北海道大学",
+     "new_awards_5y": 29,
+     "direct_cost_kyen": 110600000,
+     "applications_5y": 85
+    },
+    {
+     "rank": 10,
+     "type": "特殊法人・独立行政法人等",
+     "institution": "国立研究開発法人産業技術総合研究所",
+     "new_awards_5y": 27,
+     "direct_cost_kyen": 60300000,
+     "applications_5y": 119
+    }
+   ]
+  },
+  {
+   "id": "28",
+   "name": "ナノマイクロ科学およびその関連分野",
+   "top": [
+    {
+     "rank": 1,
+     "type": "国立大学",
+     "institution": "東京大学",
+     "new_awards_5y": 83,
+     "direct_cost_kyen": 505200000,
+     "applications_5y": 275
+    },
+    {
+     "rank": 2,
+     "type": "国立大学",
+     "institution": "東北大学",
+     "new_awards_5y": 63,
+     "direct_cost_kyen": 327300000,
+     "applications_5y": 261
+    },
+    {
+     "rank": 3,
+     "type": "国立大学",
+     "institution": "大阪大学",
+     "new_awards_5y": 60,
+     "direct_cost_kyen": 473000000,
+     "applications_5y": 237
+    },
+    {
+     "rank": 4,
+     "type": "国立大学",
+     "institution": "京都大学",
+     "new_awards_5y": 46,
+     "direct_cost_kyen": 493200000,
+     "applications_5y": 144
+    },
+    {
+     "rank": 5,
+     "type": "特殊法人・独立行政法人等",
+     "institution": "国立研究開発法人産業技術総合研究所",
+     "new_awards_5y": 43,
+     "direct_cost_kyen": 154400000,
+     "applications_5y": 183
+    },
+    {
+     "rank": 6,
+     "type": "国立大学",
+     "institution": "北海道大学",
+     "new_awards_5y": 39,
+     "direct_cost_kyen": 347800000,
+     "applications_5y": 149
+    },
+    {
+     "rank": 6,
+     "type": "特殊法人・独立行政法人等",
+     "institution": "国立研究開発法人物質・材料研究機構",
+     "new_awards_5y": 39,
+     "direct_cost_kyen": 253900000,
+     "applications_5y": 147
+    },
+    {
+     "rank": 8,
+     "type": "特殊法人・独立行政法人等",
+     "institution": "国立研究開発法人理化学研究所",
+     "new_awards_5y": 38,
+     "direct_cost_kyen": 373700000,
+     "applications_5y": 113
+    },
+    {
+     "rank": 9,
+     "type": "国立大学",
+     "institution": "東京科学大学",
+     "new_awards_5y": 35,
+     "direct_cost_kyen": 185500000,
+     "applications_5y": 134
+    },
+    {
+     "rank": 10,
+     "type": "国立大学",
+     "institution": "名古屋大学",
+     "new_awards_5y": 34,
+     "direct_cost_kyen": 257800000,
+     "applications_5y": 162
+    }
+   ]
+  },
+  {
+   "id": "29",
+   "name": "応用物理物性およびその関連分野",
+   "top": [
+    {
+     "rank": 1,
+     "type": "国立大学",
+     "institution": "東京大学",
+     "new_awards_5y": 74,
+     "direct_cost_kyen": 662800000,
+     "applications_5y": 203
+    },
+    {
+     "rank": 2,
+     "type": "国立大学",
+     "institution": "東北大学",
+     "new_awards_5y": 69,
+     "direct_cost_kyen": 530500000,
+     "applications_5y": 249
+    },
+    {
+     "rank": 3,
+     "type": "国立大学",
+     "institution": "東京科学大学",
+     "new_awards_5y": 42,
+     "direct_cost_kyen": 174800000,
+     "applications_5y": 96
+    },
+    {
+     "rank": 4,
+     "type": "国立大学",
+     "institution": "大阪大学",
+     "new_awards_5y": 39,
+     "direct_cost_kyen": 190200000,
+     "applications_5y": 173
+    },
+    {
+     "rank": 5,
+     "type": "特殊法人・独立行政法人等",
+     "institution": "国立研究開発法人物質・材料研究機構",
+     "new_awards_5y": 37,
+     "direct_cost_kyen": 255300000,
+     "applications_5y": 155
+    },
+    {
+     "rank": 5,
+     "type": "特殊法人・独立行政法人等",
+     "institution": "国立研究開発法人産業技術総合研究所",
+     "new_awards_5y": 37,
+     "direct_cost_kyen": 112800000,
+     "applications_5y": 165
+    },
+    {
+     "rank": 7,
+     "type": "国立大学",
+     "institution": "名古屋大学",
+     "new_awards_5y": 29,
+     "direct_cost_kyen": 169800000,
+     "applications_5y": 117
+    },
+    {
+     "rank": 8,
+     "type": "国立大学",
+     "institution": "京都大学",
+     "new_awards_5y": 28,
+     "direct_cost_kyen": 185000000,
+     "applications_5y": 101
+    },
+    {
+     "rank": 9,
+     "type": "国立大学",
+     "institution": "金沢大学",
+     "new_awards_5y": 20,
+     "direct_cost_kyen": 85900000,
+     "applications_5y": 63
+    },
+    {
+     "rank": 10,
+     "type": "国立大学",
+     "institution": "筑波大学",
+     "new_awards_5y": 18,
+     "direct_cost_kyen": 116900000,
+     "applications_5y": 73
+    }
+   ]
+  },
+  {
+   "id": "30",
+   "name": "応用物理工学およびその関連分野",
+   "top": [
+    {
+     "rank": 1,
+     "type": "国立大学",
+     "institution": "大阪大学",
+     "new_awards_5y": 48,
+     "direct_cost_kyen": 285000000,
+     "applications_5y": 164
+    },
+    {
+     "rank": 2,
+     "type": "国立大学",
+     "institution": "東京大学",
+     "new_awards_5y": 34,
+     "direct_cost_kyen": 186200000,
+     "applications_5y": 112
+    },
+    {
+     "rank": 3,
+     "type": "特殊法人・独立行政法人等",
+     "institution": "国立研究開発法人産業技術総合研究所",
+     "new_awards_5y": 28,
+     "direct_cost_kyen": 106400000,
+     "applications_5y": 113
+    },
+    {
+     "rank": 4,
+     "type": "国立大学",
+     "institution": "京都大学",
+     "new_awards_5y": 25,
+     "direct_cost_kyen": 245800000,
+     "applications_5y": 62
+    },
+    {
+     "rank": 5,
+     "type": "国立大学",
+     "institution": "東北大学",
+     "new_awards_5y": 22,
+     "direct_cost_kyen": 204800000,
+     "applications_5y": 92
+    },
+    {
+     "rank": 6,
+     "type": "特殊法人・独立行政法人等",
+     "institution": "国立研究開発法人理化学研究所",
+     "new_awards_5y": 18,
+     "direct_cost_kyen": 92100000,
+     "applications_5y": 81
+    },
+    {
+     "rank": 7,
+     "type": "国立大学",
+     "institution": "北海道大学",
+     "new_awards_5y": 17,
+     "direct_cost_kyen": 90300000,
+     "applications_5y": 51
+    },
+    {
+     "rank": 7,
+     "type": "国立大学",
+     "institution": "電気通信大学",
+     "new_awards_5y": 17,
+     "direct_cost_kyen": 84100000,
+     "applications_5y": 38
+    },
+    {
+     "rank": 9,
+     "type": "国立大学",
+     "institution": "千葉大学",
+     "new_awards_5y": 14,
+     "direct_cost_kyen": 124300000,
+     "applications_5y": 45
+    },
+    {
+     "rank": 10,
+     "type": "国立大学",
+     "institution": "筑波大学",
+     "new_awards_5y": 12,
+     "direct_cost_kyen": 71200000,
+     "applications_5y": 57
+    },
+    {
+     "rank": 10,
+     "type": "国立大学",
+     "institution": "徳島大学",
+     "new_awards_5y": 12,
+     "direct_cost_kyen": 57800000,
+     "applications_5y": 37
+    },
+    {
+     "rank": 10,
+     "type": "私立大学",
+     "institution": "慶應義塾大学",
+     "new_awards_5y": 12,
+     "direct_cost_kyen": 41800000,
+     "applications_5y": 26
+    }
+   ]
+  },
+  {
+   "id": "31",
+   "name": "原子力工学、地球資源工学、エネルギー学およびその関連分野",
+   "top": [
+    {
+     "rank": 1,
+     "type": "特殊法人・独立行政法人等",
+     "institution": "国立研究開発法人日本原子力研究開発機構",
+     "new_awards_5y": 62,
+     "direct_cost_kyen": 181600000,
+     "applications_5y": 202
+    },
+    {
+     "rank": 2,
+     "type": "国立大学",
+     "institution": "東京大学",
+     "new_awards_5y": 41,
+     "direct_cost_kyen": 393800000,
+     "applications_5y": 132
+    },
+    {
+     "rank": 3,
+     "type": "国立大学",
+     "institution": "東北大学",
+     "new_awards_5y": 40,
+     "direct_cost_kyen": 166300000,
+     "applications_5y": 123
+    },
+    {
+     "rank": 4,
+     "type": "国立大学",
+     "institution": "九州大学",
+     "new_awards_5y": 37,
+     "direct_cost_kyen": 149800000,
+     "applications_5y": 152
+    },
+    {
+     "rank": 5,
+     "type": "国立大学",
+     "institution": "京都大学",
+     "new_awards_5y": 29,
+     "direct_cost_kyen": 146800000,
+     "applications_5y": 96
+    },
+    {
+     "rank": 6,
+     "type": "特殊法人・独立行政法人等",
+     "institution": "国立研究開発法人産業技術総合研究所",
+     "new_awards_5y": 21,
+     "direct_cost_kyen": 67200000,
+     "applications_5y": 57
+    },
+    {
+     "rank": 7,
+     "type": "国立大学",
+     "institution": "北海道大学",
+     "new_awards_5y": 19,
+     "direct_cost_kyen": 80700000,
+     "applications_5y": 79
+    },
+    {
+     "rank": 7,
+     "type": "国立大学",
+     "institution": "大阪大学",
+     "new_awards_5y": 19,
+     "direct_cost_kyen": 84700000,
+     "applications_5y": 74
+    },
+    {
+     "rank": 9,
+     "type": "国立大学",
+     "institution": "東京科学大学",
+     "new_awards_5y": 12,
+     "direct_cost_kyen": 63700000,
+     "applications_5y": 62
+    },
+    {
+     "rank": 10,
+     "type": "国立大学",
+     "institution": "名古屋大学",
+     "new_awards_5y": 11,
+     "direct_cost_kyen": 36100000,
+     "applications_5y": 51
+    }
+   ]
+  },
+  {
+   "id": "32",
+   "name": "物理化学、機能物性化学およびその関連分野",
+   "top": [
+    {
+     "rank": 1,
+     "type": "国立大学",
+     "institution": "東京大学",
+     "new_awards_5y": 50,
+     "direct_cost_kyen": 299900000,
+     "applications_5y": 151
+    },
+    {
+     "rank": 2,
+     "type": "国立大学",
+     "institution": "京都大学",
+     "new_awards_5y": 42,
+     "direct_cost_kyen": 319800000,
+     "applications_5y": 124
+    },
+    {
+     "rank": 3,
+     "type": "国立大学",
+     "institution": "大阪大学",
+     "new_awards_5y": 41,
+     "direct_cost_kyen": 174800000,
+     "applications_5y": 178
+    },
+    {
+     "rank": 4,
+     "type": "国立大学",
+     "institution": "北海道大学",
+     "new_awards_5y": 36,
+     "direct_cost_kyen": 244300000,
+     "applications_5y": 145
+    },
+    {
+     "rank": 4,
+     "type": "国立大学",
+     "institution": "東北大学",
+     "new_awards_5y": 36,
+     "direct_cost_kyen": 202800000,
+     "applications_5y": 121
+    },
+    {
+     "rank": 6,
+     "type": "国立大学",
+     "institution": "名古屋大学",
+     "new_awards_5y": 27,
+     "direct_cost_kyen": 136100000,
+     "applications_5y": 88
+    },
+    {
+     "rank": 6,
+     "type": "特殊法人・独立行政法人等",
+     "institution": "国立研究開発法人理化学研究所",
+     "new_awards_5y": 27,
+     "direct_cost_kyen": 109300000,
+     "applications_5y": 67
+    },
+    {
+     "rank": 8,
+     "type": "国立大学",
+     "institution": "九州大学",
+     "new_awards_5y": 26,
+     "direct_cost_kyen": 118200000,
+     "applications_5y": 96
+    },
+    {
+     "rank": 9,
+     "type": "国立大学",
+     "institution": "東京科学大学",
+     "new_awards_5y": 25,
+     "direct_cost_kyen": 140000000,
+     "applications_5y": 81
+    },
+    {
+     "rank": 10,
+     "type": "大学共同利用機関法人",
+     "institution": "分子科学研究所",
+     "new_awards_5y": 22,
+     "direct_cost_kyen": 120000000,
+     "applications_5y": 73
+    }
+   ]
+  },
+  {
+   "id": "33",
+   "name": "有機化学およびその関連分野",
+   "top": [
+    {
+     "rank": 1,
+     "type": "国立大学",
+     "institution": "大阪大学",
+     "new_awards_5y": 76,
+     "direct_cost_kyen": 454900000,
+     "applications_5y": 260
+    },
+    {
+     "rank": 2,
+     "type": "国立大学",
+     "institution": "北海道大学",
+     "new_awards_5y": 71,
+     "direct_cost_kyen": 282700000,
+     "applications_5y": 208
+    },
+    {
+     "rank": 2,
+     "type": "国立大学",
+     "institution": "京都大学",
+     "new_awards_5y": 71,
+     "direct_cost_kyen": 333000000,
+     "applications_5y": 225
+    },
+    {
+     "rank": 4,
+     "type": "国立大学",
+     "institution": "名古屋大学",
+     "new_awards_5y": 63,
+     "direct_cost_kyen": 401600000,
+     "applications_5y": 129
+    },
+    {
+     "rank": 5,
+     "type": "国立大学",
+     "institution": "東京大学",
+     "new_awards_5y": 51,
+     "direct_cost_kyen": 379100000,
+     "applications_5y": 154
+    },
+    {
+     "rank": 6,
+     "type": "国立大学",
+     "institution": "東京科学大学",
+     "new_awards_5y": 42,
+     "direct_cost_kyen": 213300000,
+     "applications_5y": 127
+    },
+    {
+     "rank": 7,
+     "type": "国立大学",
+     "institution": "九州大学",
+     "new_awards_5y": 30,
+     "direct_cost_kyen": 187000000,
+     "applications_5y": 116
+    },
+    {
+     "rank": 8,
+     "type": "国立大学",
+     "institution": "東北大学",
+     "new_awards_5y": 27,
+     "direct_cost_kyen": 197400000,
+     "applications_5y": 122
+    },
+    {
+     "rank": 9,
+     "type": "国立大学",
+     "institution": "岡山大学",
+     "new_awards_5y": 19,
+     "direct_cost_kyen": 53900000,
+     "applications_5y": 66
+    },
+    {
+     "rank": 9,
+     "type": "私立大学",
+     "institution": "慶應義塾大学",
+     "new_awards_5y": 19,
+     "direct_cost_kyen": 92000000,
+     "applications_5y": 60
+    }
+   ]
+  },
+  {
+   "id": "34",
+   "name": "無機・錯体化学、分析化学およびその関連分野",
+   "top": [
+    {
+     "rank": 1,
+     "type": "国立大学",
+     "institution": "東京大学",
+     "new_awards_5y": 55,
+     "direct_cost_kyen": 385600000,
+     "applications_5y": 156
+    },
+    {
+     "rank": 2,
+     "type": "国立大学",
+     "institution": "東京科学大学",
+     "new_awards_5y": 47,
+     "direct_cost_kyen": 346800000,
+     "applications_5y": 163
+    },
+    {
+     "rank": 3,
+     "type": "国立大学",
+     "institution": "京都大学",
+     "new_awards_5y": 44,
+     "direct_cost_kyen": 349700000,
+     "applications_5y": 141
+    },
+    {
+     "rank": 4,
+     "type": "国立大学",
+     "institution": "九州大学",
+     "new_awards_5y": 43,
+     "direct_cost_kyen": 201200000,
+     "applications_5y": 144
+    },
+    {
+     "rank": 5,
+     "type": "国立大学",
+     "institution": "東北大学",
+     "new_awards_5y": 42,
+     "direct_cost_kyen": 181700000,
+     "applications_5y": 140
+    },
+    {
+     "rank": 6,
+     "type": "国立大学",
+     "institution": "大阪大学",
+     "new_awards_5y": 37,
+     "direct_cost_kyen": 155300000,
+     "applications_5y": 175
+    },
+    {
+     "rank": 7,
+     "type": "特殊法人・独立行政法人等",
+     "institution": "国立研究開発法人産業技術総合研究所",
+     "new_awards_5y": 34,
+     "direct_cost_kyen": 85200000,
+     "applications_5y": 141
+    },
+    {
+     "rank": 8,
+     "type": "国立大学",
+     "institution": "北海道大学",
+     "new_awards_5y": 23,
+     "direct_cost_kyen": 87100000,
+     "applications_5y": 86
+    },
+    {
+     "rank": 8,
+     "type": "国立大学",
+     "institution": "名古屋大学",
+     "new_awards_5y": 23,
+     "direct_cost_kyen": 124600000,
+     "applications_5y": 71
+    },
+    {
+     "rank": 10,
+     "type": "国立大学",
+     "institution": "金沢大学",
+     "new_awards_5y": 22,
+     "direct_cost_kyen": 57500000,
+     "applications_5y": 55
+    }
+   ]
+  },
+  {
+   "id": "35",
+   "name": "高分子、有機材料およびその関連分野",
+   "top": [
+    {
+     "rank": 1,
+     "type": "国立大学",
+     "institution": "京都大学",
+     "new_awards_5y": 63,
+     "direct_cost_kyen": 454400000,
+     "applications_5y": 201
+    },
+    {
+     "rank": 2,
+     "type": "国立大学",
+     "institution": "九州大学",
+     "new_awards_5y": 50,
+     "direct_cost_kyen": 592500000,
+     "applications_5y": 148
+    },
+    {
+     "rank": 3,
+     "type": "国立大学",
+     "institution": "東京科学大学",
+     "new_awards_5y": 45,
+     "direct_cost_kyen": 331600000,
+     "applications_5y": 132
+    },
+    {
+     "rank": 4,
+     "type": "国立大学",
+     "institution": "東京大学",
+     "new_awards_5y": 39,
+     "direct_cost_kyen": 226400000,
+     "applications_5y": 117
+    },
+    {
+     "rank": 5,
+     "type": "国立大学",
+     "institution": "大阪大学",
+     "new_awards_5y": 36,
+     "direct_cost_kyen": 170200000,
+     "applications_5y": 131
+    },
+    {
+     "rank": 6,
+     "type": "国立大学",
+     "institution": "北海道大学",
+     "new_awards_5y": 30,
+     "direct_cost_kyen": 170700000,
+     "applications_5y": 121
+    },
+    {
+     "rank": 7,
+     "type": "国立大学",
+     "institution": "名古屋大学",
+     "new_awards_5y": 29,
+     "direct_cost_kyen": 130000000,
+     "applications_5y": 97
+    },
+    {
+     "rank": 8,
+     "type": "特殊法人・独立行政法人等",
+     "institution": "国立研究開発法人物質・材料研究機構",
+     "new_awards_5y": 27,
+     "direct_cost_kyen": 137900000,
+     "applications_5y": 77
+    },
+    {
+     "rank": 9,
+     "type": "国立大学",
+     "institution": "山形大学",
+     "new_awards_5y": 23,
+     "direct_cost_kyen": 90600000,
+     "applications_5y": 118
+    },
+    {
+     "rank": 10,
+     "type": "国立大学",
+     "institution": "東北大学",
+     "new_awards_5y": 22,
+     "direct_cost_kyen": 167600000,
+     "applications_5y": 85
+    }
+   ]
+  },
+  {
+   "id": "36",
+   "name": "無機材料化学、エネルギー関連化学およびその関連分野",
+   "top": [
+    {
+     "rank": 1,
+     "type": "国立大学",
+     "institution": "京都大学",
+     "new_awards_5y": 52,
+     "direct_cost_kyen": 284900000,
+     "applications_5y": 152
+    },
+    {
+     "rank": 2,
+     "type": "国立大学",
+     "institution": "東京科学大学",
+     "new_awards_5y": 47,
+     "direct_cost_kyen": 317700000,
+     "applications_5y": 132
+    },
+    {
+     "rank": 3,
+     "type": "特殊法人・独立行政法人等",
+     "institution": "国立研究開発法人産業技術総合研究所",
+     "new_awards_5y": 41,
+     "direct_cost_kyen": 158900000,
+     "applications_5y": 155
+    },
+    {
+     "rank": 4,
+     "type": "国立大学",
+     "institution": "東北大学",
+     "new_awards_5y": 37,
+     "direct_cost_kyen": 244600000,
+     "applications_5y": 145
+    },
+    {
+     "rank": 5,
+     "type": "国立大学",
+     "institution": "大阪大学",
+     "new_awards_5y": 31,
+     "direct_cost_kyen": 180900000,
+     "applications_5y": 99
+    },
+    {
+     "rank": 6,
+     "type": "国立大学",
+     "institution": "九州大学",
+     "new_awards_5y": 27,
+     "direct_cost_kyen": 124500000,
+     "applications_5y": 124
+    },
+    {
+     "rank": 7,
+     "type": "特殊法人・独立行政法人等",
+     "institution": "国立研究開発法人物質・材料研究機構",
+     "new_awards_5y": 25,
+     "direct_cost_kyen": 100300000,
+     "applications_5y": 106
+    },
+    {
+     "rank": 8,
+     "type": "国立大学",
+     "institution": "北海道大学",
+     "new_awards_5y": 23,
+     "direct_cost_kyen": 120400000,
+     "applications_5y": 78
+    },
+    {
+     "rank": 9,
+     "type": "国立大学",
+     "institution": "東京大学",
+     "new_awards_5y": 22,
+     "direct_cost_kyen": 98700000,
+     "applications_5y": 69
+    },
+    {
+     "rank": 10,
+     "type": "国立大学",
+     "institution": "名古屋大学",
+     "new_awards_5y": 20,
+     "direct_cost_kyen": 104100000,
+     "applications_5y": 83
+    }
+   ]
+  },
+  {
+   "id": "37",
+   "name": "生体分子化学およびその関連分野",
+   "top": [
+    {
+     "rank": 1,
+     "type": "国立大学",
+     "institution": "東京大学",
+     "new_awards_5y": 96,
+     "direct_cost_kyen": 626000000,
+     "applications_5y": 240
+    },
+    {
+     "rank": 2,
+     "type": "国立大学",
+     "institution": "京都大学",
+     "new_awards_5y": 77,
+     "direct_cost_kyen": 550800000,
+     "applications_5y": 199
+    },
+    {
+     "rank": 3,
+     "type": "国立大学",
+     "institution": "大阪大学",
+     "new_awards_5y": 62,
+     "direct_cost_kyen": 515500000,
+     "applications_5y": 199
+    },
+    {
+     "rank": 4,
+     "type": "国立大学",
+     "institution": "東京科学大学",
+     "new_awards_5y": 54,
+     "direct_cost_kyen": 310800000,
+     "applications_5y": 204
+    },
+    {
+     "rank": 5,
+     "type": "国立大学",
+     "institution": "名古屋大学",
+     "new_awards_5y": 44,
+     "direct_cost_kyen": 267000000,
+     "applications_5y": 124
+    },
+    {
+     "rank": 6,
+     "type": "国立大学",
+     "institution": "東北大学",
+     "new_awards_5y": 43,
+     "direct_cost_kyen": 226700000,
+     "applications_5y": 109
+    },
+    {
+     "rank": 7,
+     "type": "特殊法人・独立行政法人等",
+     "institution": "国立研究開発法人理化学研究所",
+     "new_awards_5y": 39,
+     "direct_cost_kyen": 182500000,
+     "applications_5y": 117
+    },
+    {
+     "rank": 8,
+     "type": "国立大学",
+     "institution": "北海道大学",
+     "new_awards_5y": 23,
+     "direct_cost_kyen": 94400000,
+     "applications_5y": 96
+    },
+    {
+     "rank": 8,
+     "type": "国立大学",
+     "institution": "九州大学",
+     "new_awards_5y": 23,
+     "direct_cost_kyen": 120700000,
+     "applications_5y": 95
+    },
+    {
+     "rank": 10,
+     "type": "私立大学",
+     "institution": "慶應義塾大学",
+     "new_awards_5y": 20,
+     "direct_cost_kyen": 133200000,
+     "applications_5y": 76
+    }
+   ]
+  },
+  {
+   "id": "38",
+   "name": "農芸化学およびその関連分野",
+   "top": [
+    {
+     "rank": 1,
+     "type": "国立大学",
+     "institution": "東京大学",
+     "new_awards_5y": 123,
+     "direct_cost_kyen": 615600000,
+     "applications_5y": 361
+    },
+    {
+     "rank": 1,
+     "type": "国立大学",
+     "institution": "京都大学",
+     "new_awards_5y": 123,
+     "direct_cost_kyen": 465200000,
+     "applications_5y": 354
+    },
+    {
+     "rank": 3,
+     "type": "国立大学",
+     "institution": "東北大学",
+     "new_awards_5y": 79,
+     "direct_cost_kyen": 310400000,
+     "applications_5y": 238
+    },
+    {
+     "rank": 4,
+     "type": "国立大学",
+     "institution": "名古屋大学",
+     "new_awards_5y": 71,
+     "direct_cost_kyen": 223400000,
+     "applications_5y": 190
+    },
+    {
+     "rank": 5,
+     "type": "国立大学",
+     "institution": "九州大学",
+     "new_awards_5y": 49,
+     "direct_cost_kyen": 172500000,
+     "applications_5y": 181
+    },
+    {
+     "rank": 6,
+     "type": "国立大学",
+     "institution": "筑波大学",
+     "new_awards_5y": 48,
+     "direct_cost_kyen": 193100000,
+     "applications_5y": 182
+    },
+    {
+     "rank": 6,
+     "type": "特殊法人・独立行政法人等",
+     "institution": "国立研究開発法人農業・食品産業技術総合研究機構",
+     "new_awards_5y": 48,
+     "direct_cost_kyen": 82200000,
+     "applications_5y": 196
+    },
+    {
+     "rank": 8,
+     "type": "国立大学",
+     "institution": "広島大学",
+     "new_awards_5y": 46,
+     "direct_cost_kyen": 149000000,
+     "applications_5y": 183
+    },
+    {
+     "rank": 9,
+     "type": "国立大学",
+     "institution": "北海道大学",
+     "new_awards_5y": 45,
+     "direct_cost_kyen": 175600000,
+     "applications_5y": 163
+    },
+    {
+     "rank": 9,
+     "type": "私立大学",
+     "institution": "東京農業大学",
+     "new_awards_5y": 45,
+     "direct_cost_kyen": 95800000,
+     "applications_5y": 157
+    }
+   ]
+  },
+  {
+   "id": "39",
+   "name": "生産環境農学およびその関連分野",
+   "top": [
+    {
+     "rank": 1,
+     "type": "特殊法人・独立行政法人等",
+     "institution": "国立研究開発法人農業・食品産業技術総合研究機構",
+     "new_awards_5y": 208,
+     "direct_cost_kyen": 485400000,
+     "applications_5y": 742
+    },
+    {
+     "rank": 2,
+     "type": "国立大学",
+     "institution": "東京大学",
+     "new_awards_5y": 79,
+     "direct_cost_kyen": 331200000,
+     "applications_5y": 187
+    },
+    {
+     "rank": 3,
+     "type": "国立大学",
+     "institution": "京都大学",
+     "new_awards_5y": 78,
+     "direct_cost_kyen": 556400000,
+     "applications_5y": 196
+    },
+    {
+     "rank": 4,
+     "type": "国立大学",
+     "institution": "岡山大学",
+     "new_awards_5y": 54,
+     "direct_cost_kyen": 222300000,
+     "applications_5y": 148
+    },
+    {
+     "rank": 5,
+     "type": "国立大学",
+     "institution": "名古屋大学",
+     "new_awards_5y": 50,
+     "direct_cost_kyen": 294800000,
+     "applications_5y": 147
+    },
+    {
+     "rank": 6,
+     "type": "国立大学",
+     "institution": "九州大学",
+     "new_awards_5y": 42,
+     "direct_cost_kyen": 118400000,
+     "applications_5y": 198
+    },
+    {
+     "rank": 7,
+     "type": "国立大学",
+     "institution": "東北大学",
+     "new_awards_5y": 36,
+     "direct_cost_kyen": 102100000,
+     "applications_5y": 115
+    },
+    {
+     "rank": 8,
+     "type": "国立大学",
+     "institution": "北海道大学",
+     "new_awards_5y": 34,
+     "direct_cost_kyen": 124000000,
+     "applications_5y": 135
+    },
+    {
+     "rank": 9,
+     "type": "国立大学",
+     "institution": "千葉大学",
+     "new_awards_5y": 30,
+     "direct_cost_kyen": 78800000,
+     "applications_5y": 119
+    },
+    {
+     "rank": 9,
+     "type": "国立大学",
+     "institution": "東京農工大学",
+     "new_awards_5y": 30,
+     "direct_cost_kyen": 120000000,
+     "applications_5y": 120
+    }
+   ]
+  },
+  {
+   "id": "40",
+   "name": "森林圏科学、水圏応用科学およびその関連分野",
+   "top": [
+    {
+     "rank": 1,
+     "type": "特殊法人・独立行政法人等",
+     "institution": "国立研究開発法人森林研究・整備機構",
+     "new_awards_5y": 181,
+     "direct_cost_kyen": 533500000,
+     "applications_5y": 654
+    },
+    {
+     "rank": 2,
+     "type": "国立大学",
+     "institution": "東京大学",
+     "new_awards_5y": 104,
+     "direct_cost_kyen": 544900000,
+     "applications_5y": 290
+    },
+    {
+     "rank": 3,
+     "type": "特殊法人・独立行政法人等",
+     "institution": "国立研究開発法人水産研究・教育機構",
+     "new_awards_5y": 84,
+     "direct_cost_kyen": 211500000,
+     "applications_5y": 231
+    },
+    {
+     "rank": 4,
+     "type": "国立大学",
+     "institution": "京都大学",
+     "new_awards_5y": 81,
+     "direct_cost_kyen": 339300000,
+     "applications_5y": 283
+    },
+    {
+     "rank": 5,
+     "type": "国立大学",
+     "institution": "北海道大学",
+     "new_awards_5y": 73,
+     "direct_cost_kyen": 265800000,
+     "applications_5y": 260
+    },
+    {
+     "rank": 6,
+     "type": "国立大学",
+     "institution": "東京海洋大学",
+     "new_awards_5y": 43,
+     "direct_cost_kyen": 175400000,
+     "applications_5y": 216
+    },
+    {
+     "rank": 7,
+     "type": "国立大学",
+     "institution": "九州大学",
+     "new_awards_5y": 40,
+     "direct_cost_kyen": 150000000,
+     "applications_5y": 178
+    },
+    {
+     "rank": 8,
+     "type": "国立大学",
+     "institution": "東京農工大学",
+     "new_awards_5y": 30,
+     "direct_cost_kyen": 132000000,
+     "applications_5y": 98
+    },
+    {
+     "rank": 8,
+     "type": "国立大学",
+     "institution": "高知大学",
+     "new_awards_5y": 30,
+     "direct_cost_kyen": 91400000,
+     "applications_5y": 80
+    },
+    {
+     "rank": 10,
+     "type": "国立大学",
+     "institution": "三重大学",
+     "new_awards_5y": 27,
+     "direct_cost_kyen": 74100000,
+     "applications_5y": 131
+    },
+    {
+     "rank": 10,
+     "type": "国立大学",
+     "institution": "長崎大学",
+     "new_awards_5y": 27,
+     "direct_cost_kyen": 66500000,
+     "applications_5y": 92
+    }
+   ]
+  },
+  {
+   "id": "41",
+   "name": "社会経済農学、農業工学およびその関連分野",
+   "top": [
+    {
+     "rank": 1,
+     "type": "特殊法人・独立行政法人等",
+     "institution": "国立研究開発法人農業・食品産業技術総合研究機構",
+     "new_awards_5y": 145,
+     "direct_cost_kyen": 303400000,
+     "applications_5y": 436
+    },
+    {
+     "rank": 2,
+     "type": "国立大学",
+     "institution": "京都大学",
+     "new_awards_5y": 54,
+     "direct_cost_kyen": 260700000,
+     "applications_5y": 134
+    },
+    {
+     "rank": 3,
+     "type": "国立大学",
+     "institution": "東京大学",
+     "new_awards_5y": 39,
+     "direct_cost_kyen": 127300000,
+     "applications_5y": 104
+    },
+    {
+     "rank": 4,
+     "type": "国立大学",
+     "institution": "九州大学",
+     "new_awards_5y": 33,
+     "direct_cost_kyen": 92300000,
+     "applications_5y": 136
+    },
+    {
+     "rank": 5,
+     "type": "国立大学",
+     "institution": "神戸大学",
+     "new_awards_5y": 28,
+     "direct_cost_kyen": 115500000,
+     "applications_5y": 72
+    },
+    {
+     "rank": 6,
+     "type": "国立大学",
+     "institution": "東京農工大学",
+     "new_awards_5y": 26,
+     "direct_cost_kyen": 88000000,
+     "applications_5y": 81
+    },
+    {
+     "rank": 6,
+     "type": "国立大学",
+     "institution": "岡山大学",
+     "new_awards_5y": 26,
+     "direct_cost_kyen": 136700000,
+     "applications_5y": 73
+    },
+    {
+     "rank": 8,
+     "type": "国立大学",
+     "institution": "筑波大学",
+     "new_awards_5y": 24,
+     "direct_cost_kyen": 88200000,
+     "applications_5y": 68
+    },
+    {
+     "rank": 9,
+     "type": "国立大学",
+     "institution": "北海道大学",
+     "new_awards_5y": 23,
+     "direct_cost_kyen": 88600000,
+     "applications_5y": 79
+    },
+    {
+     "rank": 10,
+     "type": "私立大学",
+     "institution": "東京農業大学",
+     "new_awards_5y": 22,
+     "direct_cost_kyen": 35700000,
+     "applications_5y": 72
+    }
+   ]
+  },
+  {
+   "id": "42",
+   "name": "獣医学、畜産学およびその関連分野",
+   "top": [
+    {
+     "rank": 1,
+     "type": "国立大学",
+     "institution": "北海道大学",
+     "new_awards_5y": 90,
+     "direct_cost_kyen": 291200000,
+     "applications_5y": 241
+    },
+    {
+     "rank": 1,
+     "type": "国立大学",
+     "institution": "東京大学",
+     "new_awards_5y": 90,
+     "direct_cost_kyen": 344100000,
+     "applications_5y": 327
+    },
+    {
+     "rank": 3,
+     "type": "特殊法人・独立行政法人等",
+     "institution": "国立研究開発法人農業・食品産業技術総合研究機構",
+     "new_awards_5y": 60,
+     "direct_cost_kyen": 89800000,
+     "applications_5y": 176
+    },
+    {
+     "rank": 4,
+     "type": "私立大学",
+     "institution": "北里大学",
+     "new_awards_5y": 48,
+     "direct_cost_kyen": 81300000,
+     "applications_5y": 158
+    },
+    {
+     "rank": 5,
+     "type": "国立大学",
+     "institution": "帯広畜産大学",
+     "new_awards_5y": 39,
+     "direct_cost_kyen": 92700000,
+     "applications_5y": 136
+    },
+    {
+     "rank": 5,
+     "type": "私立大学",
+     "institution": "日本獣医生命科学大学",
+     "new_awards_5y": 39,
+     "direct_cost_kyen": 76900000,
+     "applications_5y": 194
+    },
+    {
+     "rank": 7,
+     "type": "国立大学",
+     "institution": "山口大学",
+     "new_awards_5y": 37,
+     "direct_cost_kyen": 120900000,
+     "applications_5y": 116
+    },
+    {
+     "rank": 8,
+     "type": "国立大学",
+     "institution": "岐阜大学",
+     "new_awards_5y": 35,
+     "direct_cost_kyen": 95600000,
+     "applications_5y": 125
+    },
+    {
+     "rank": 9,
+     "type": "国立大学",
+     "institution": "岩手大学",
+     "new_awards_5y": 34,
+     "direct_cost_kyen": 78300000,
+     "applications_5y": 123
+    },
+    {
+     "rank": 9,
+     "type": "国立大学",
+     "institution": "東北大学",
+     "new_awards_5y": 34,
+     "direct_cost_kyen": 148200000,
+     "applications_5y": 102
+    },
+    {
+     "rank": 9,
+     "type": "国立大学",
+     "institution": "宮崎大学",
+     "new_awards_5y": 34,
+     "direct_cost_kyen": 71600000,
+     "applications_5y": 128
+    }
+   ]
+  },
+  {
+   "id": "43",
+   "name": "分子レベルから細胞レベルの生物学およびその関連分野",
+   "top": [
+    {
+     "rank": 1,
+     "type": "国立大学",
+     "institution": "東京大学",
+     "new_awards_5y": 295,
+     "direct_cost_kyen": 1427600000,
+     "applications_5y": 766
+    },
+    {
+     "rank": 2,
+     "type": "国立大学",
+     "institution": "大阪大学",
+     "new_awards_5y": 145,
+     "direct_cost_kyen": 772200000,
+     "applications_5y": 526
+    },
+    {
+     "rank": 2,
+     "type": "特殊法人・独立行政法人等",
+     "institution": "国立研究開発法人理化学研究所",
+     "new_awards_5y": 145,
+     "direct_cost_kyen": 663200000,
+     "applications_5y": 473
+    },
+    {
+     "rank": 4,
+     "type": "国立大学",
+     "institution": "京都大学",
+     "new_awards_5y": 136,
+     "direct_cost_kyen": 571700000,
+     "applications_5y": 498
+    },
+    {
+     "rank": 5,
+     "type": "国立大学",
+     "institution": "九州大学",
+     "new_awards_5y": 73,
+     "direct_cost_kyen": 272600000,
+     "applications_5y": 269
+    },
+    {
+     "rank": 6,
+     "type": "国立大学",
+     "institution": "東京科学大学",
+     "new_awards_5y": 60,
+     "direct_cost_kyen": 355000000,
+     "applications_5y": 194
+    },
+    {
+     "rank": 7,
+     "type": "国立大学",
+     "institution": "東北大学",
+     "new_awards_5y": 56,
+     "direct_cost_kyen": 256500000,
+     "applications_5y": 213
+    },
+    {
+     "rank": 8,
+     "type": "国立大学",
+     "institution": "名古屋大学",
+     "new_awards_5y": 51,
+     "direct_cost_kyen": 220900000,
+     "applications_5y": 232
+    },
+    {
+     "rank": 9,
+     "type": "国立大学",
+     "institution": "北海道大学",
+     "new_awards_5y": 42,
+     "direct_cost_kyen": 193500000,
+     "applications_5y": 166
+    },
+    {
+     "rank": 9,
+     "type": "公立大学",
+     "institution": "横浜市立大学",
+     "new_awards_5y": 42,
+     "direct_cost_kyen": 209000000,
+     "applications_5y": 124
+    }
+   ]
+  },
+  {
+   "id": "44",
+   "name": "細胞レベルから個体レベルの生物学およびその関連分野",
+   "top": [
+    {
+     "rank": 1,
+     "type": "国立大学",
+     "institution": "東京大学",
+     "new_awards_5y": 146,
+     "direct_cost_kyen": 702400000,
+     "applications_5y": 477
+    },
+    {
+     "rank": 2,
+     "type": "国立大学",
+     "institution": "京都大学",
+     "new_awards_5y": 131,
+     "direct_cost_kyen": 1048800000,
+     "applications_5y": 373
+    },
+    {
+     "rank": 3,
+     "type": "国立大学",
+     "institution": "名古屋大学",
+     "new_awards_5y": 122,
+     "direct_cost_kyen": 501200000,
+     "applications_5y": 337
+    },
+    {
+     "rank": 4,
+     "type": "国立大学",
+     "institution": "大阪大学",
+     "new_awards_5y": 105,
+     "direct_cost_kyen": 525600000,
+     "applications_5y": 302
+    },
+    {
+     "rank": 5,
+     "type": "特殊法人・独立行政法人等",
+     "institution": "国立研究開発法人理化学研究所",
+     "new_awards_5y": 85,
+     "direct_cost_kyen": 465600000,
+     "applications_5y": 308
+    },
+    {
+     "rank": 6,
+     "type": "国立大学",
+     "institution": "東北大学",
+     "new_awards_5y": 68,
+     "direct_cost_kyen": 441000000,
+     "applications_5y": 223
+    },
+    {
+     "rank": 7,
+     "type": "国立大学",
+     "institution": "北海道大学",
+     "new_awards_5y": 63,
+     "direct_cost_kyen": 385500000,
+     "applications_5y": 200
+    },
+    {
+     "rank": 8,
+     "type": "国立大学",
+     "institution": "九州大学",
+     "new_awards_5y": 60,
+     "direct_cost_kyen": 215400000,
+     "applications_5y": 212
+    },
+    {
+     "rank": 9,
+     "type": "大学共同利用機関法人",
+     "institution": "基礎生物学研究所",
+     "new_awards_5y": 57,
+     "direct_cost_kyen": 334800000,
+     "applications_5y": 166
+    },
+    {
+     "rank": 10,
+     "type": "国立大学",
+     "institution": "東京科学大学",
+     "new_awards_5y": 51,
+     "direct_cost_kyen": 174800000,
+     "applications_5y": 162
+    }
+   ]
+  },
+  {
+   "id": "45",
+   "name": "個体レベルから集団レベルの生物学と人類学およびその関連分野",
+   "top": [
+    {
+     "rank": 1,
+     "type": "国立大学",
+     "institution": "東京大学",
+     "new_awards_5y": 100,
+     "direct_cost_kyen": 484800000,
+     "applications_5y": 272
+    },
+    {
+     "rank": 2,
+     "type": "国立大学",
+     "institution": "京都大学",
+     "new_awards_5y": 87,
+     "direct_cost_kyen": 457400000,
+     "applications_5y": 313
+    },
+    {
+     "rank": 3,
+     "type": "国立大学",
+     "institution": "北海道大学",
+     "new_awards_5y": 41,
+     "direct_cost_kyen": 130800000,
+     "applications_5y": 155
+    },
+    {
+     "rank": 4,
+     "type": "国立大学",
+     "institution": "東北大学",
+     "new_awards_5y": 37,
+     "direct_cost_kyen": 121600000,
+     "applications_5y": 100
+    },
+    {
+     "rank": 5,
+     "type": "国立大学",
+     "institution": "筑波大学",
+     "new_awards_5y": 31,
+     "direct_cost_kyen": 69600000,
+     "applications_5y": 114
+    },
+    {
+     "rank": 6,
+     "type": "国立大学",
+     "institution": "琉球大学",
+     "new_awards_5y": 25,
+     "direct_cost_kyen": 104600000,
+     "applications_5y": 97
+    },
+    {
+     "rank": 7,
+     "type": "特殊法人・独立行政法人等",
+     "institution": "独立行政法人国立科学博物館",
+     "new_awards_5y": 24,
+     "direct_cost_kyen": 56900000,
+     "applications_5y": 88
+    },
+    {
+     "rank": 8,
+     "type": "国立大学",
+     "institution": "東京科学大学",
+     "new_awards_5y": 23,
+     "direct_cost_kyen": 63600000,
+     "applications_5y": 54
+    },
+    {
+     "rank": 8,
+     "type": "公立大学",
+     "institution": "東京都立大学",
+     "new_awards_5y": 23,
+     "direct_cost_kyen": 77800000,
+     "applications_5y": 72
+    },
+    {
+     "rank": 8,
+     "type": "大学共同利用機関法人",
+     "institution": "国立遺伝学研究所",
+     "new_awards_5y": 23,
+     "direct_cost_kyen": 121300000,
+     "applications_5y": 57
+    }
+   ]
+  },
+  {
+   "id": "46",
+   "name": "神経科学およびその関連分野",
+   "top": [
+    {
+     "rank": 1,
+     "type": "国立大学",
+     "institution": "東京大学",
+     "new_awards_5y": 97,
+     "direct_cost_kyen": 746700000,
+     "applications_5y": 283
+    },
+    {
+     "rank": 2,
+     "type": "特殊法人・独立行政法人等",
+     "institution": "国立研究開発法人理化学研究所",
+     "new_awards_5y": 70,
+     "direct_cost_kyen": 284900000,
+     "applications_5y": 197
+    },
+    {
+     "rank": 3,
+     "type": "国立大学",
+     "institution": "京都大学",
+     "new_awards_5y": 49,
+     "direct_cost_kyen": 306200000,
+     "applications_5y": 178
+    },
+    {
+     "rank": 4,
+     "type": "国立大学",
+     "institution": "名古屋大学",
+     "new_awards_5y": 38,
+     "direct_cost_kyen": 152300000,
+     "applications_5y": 129
+    },
+    {
+     "rank": 5,
+     "type": "国立大学",
+     "institution": "筑波大学",
+     "new_awards_5y": 37,
+     "direct_cost_kyen": 248300000,
+     "applications_5y": 125
+    },
+    {
+     "rank": 6,
+     "type": "国立大学",
+     "institution": "新潟大学",
+     "new_awards_5y": 34,
+     "direct_cost_kyen": 93700000,
+     "applications_5y": 123
+    },
+    {
+     "rank": 7,
+     "type": "大学共同利用機関法人",
+     "institution": "生理学研究所",
+     "new_awards_5y": 32,
+     "direct_cost_kyen": 138300000,
+     "applications_5y": 92
+    },
+    {
+     "rank": 8,
+     "type": "国立大学",
+     "institution": "大阪大学",
+     "new_awards_5y": 29,
+     "direct_cost_kyen": 87500000,
+     "applications_5y": 140
+    },
+    {
+     "rank": 9,
+     "type": "国立大学",
+     "institution": "東京科学大学",
+     "new_awards_5y": 27,
+     "direct_cost_kyen": 181000000,
+     "applications_5y": 103
+    },
+    {
+     "rank": 9,
+     "type": "私立大学",
+     "institution": "慶應義塾大学",
+     "new_awards_5y": 27,
+     "direct_cost_kyen": 56700000,
+     "applications_5y": 102
+    }
+   ]
+  },
+  {
+   "id": "47",
+   "name": "薬学およびその関連分野",
+   "top": [
+    {
+     "rank": 1,
+     "type": "国立大学",
+     "institution": "東京大学",
+     "new_awards_5y": 94,
+     "direct_cost_kyen": 353000000,
+     "applications_5y": 245
+    },
+    {
+     "rank": 2,
+     "type": "国立大学",
+     "institution": "東北大学",
+     "new_awards_5y": 91,
+     "direct_cost_kyen": 307800000,
+     "applications_5y": 213
+    },
+    {
+     "rank": 3,
+     "type": "国立大学",
+     "institution": "京都大学",
+     "new_awards_5y": 69,
+     "direct_cost_kyen": 274300000,
+     "applications_5y": 179
+    },
+    {
+     "rank": 3,
+     "type": "国立大学",
+     "institution": "大阪大学",
+     "new_awards_5y": 69,
+     "direct_cost_kyen": 220700000,
+     "applications_5y": 198
+    },
+    {
+     "rank": 5,
+     "type": "国立大学",
+     "institution": "九州大学",
+     "new_awards_5y": 64,
+     "direct_cost_kyen": 226400000,
+     "applications_5y": 156
+    },
+    {
+     "rank": 6,
+     "type": "公立大学",
+     "institution": "名古屋市立大学",
+     "new_awards_5y": 62,
+     "direct_cost_kyen": 136700000,
+     "applications_5y": 141
+    },
+    {
+     "rank": 7,
+     "type": "国立大学",
+     "institution": "金沢大学",
+     "new_awards_5y": 60,
+     "direct_cost_kyen": 130600000,
+     "applications_5y": 134
+    },
+    {
+     "rank": 8,
+     "type": "公立大学",
+     "institution": "静岡県立大学",
+     "new_awards_5y": 58,
+     "direct_cost_kyen": 112100000,
+     "applications_5y": 138
+    },
+    {
+     "rank": 9,
+     "type": "国立大学",
+     "institution": "北海道大学",
+     "new_awards_5y": 57,
+     "direct_cost_kyen": 171200000,
+     "applications_5y": 122
+    },
+    {
+     "rank": 9,
+     "type": "国立大学",
+     "institution": "熊本大学",
+     "new_awards_5y": 57,
+     "direct_cost_kyen": 140200000,
+     "applications_5y": 166
+    }
+   ]
+  },
+  {
+   "id": "48",
+   "name": "生体の構造と機能およびその関連分野",
+   "top": [
+    {
+     "rank": 1,
+     "type": "国立大学",
+     "institution": "京都大学",
+     "new_awards_5y": 51,
+     "direct_cost_kyen": 350700000,
+     "applications_5y": 142
+    },
+    {
+     "rank": 2,
+     "type": "国立大学",
+     "institution": "東北大学",
+     "new_awards_5y": 47,
+     "direct_cost_kyen": 329200000,
+     "applications_5y": 128
+    },
+    {
+     "rank": 3,
+     "type": "国立大学",
+     "institution": "大阪大学",
+     "new_awards_5y": 42,
+     "direct_cost_kyen": 120000000,
+     "applications_5y": 130
+    },
+    {
+     "rank": 4,
+     "type": "国立大学",
+     "institution": "東京大学",
+     "new_awards_5y": 31,
+     "direct_cost_kyen": 85100000,
+     "applications_5y": 95
+    },
+    {
+     "rank": 5,
+     "type": "国立大学",
+     "institution": "名古屋大学",
+     "new_awards_5y": 29,
+     "direct_cost_kyen": 94300000,
+     "applications_5y": 71
+    },
+    {
+     "rank": 6,
+     "type": "国立大学",
+     "institution": "北海道大学",
+     "new_awards_5y": 26,
+     "direct_cost_kyen": 78300000,
+     "applications_5y": 68
+    },
+    {
+     "rank": 7,
+     "type": "私立大学",
+     "institution": "順天堂大学",
+     "new_awards_5y": 25,
+     "direct_cost_kyen": 102200000,
+     "applications_5y": 70
+    },
+    {
+     "rank": 8,
+     "type": "国立大学",
+     "institution": "筑波大学",
+     "new_awards_5y": 24,
+     "direct_cost_kyen": 110700000,
+     "applications_5y": 64
+    },
+    {
+     "rank": 9,
+     "type": "国立大学",
+     "institution": "東京科学大学",
+     "new_awards_5y": 21,
+     "direct_cost_kyen": 58500000,
+     "applications_5y": 78
+    },
+    {
+     "rank": 9,
+     "type": "国立大学",
+     "institution": "神戸大学",
+     "new_awards_5y": 21,
+     "direct_cost_kyen": 44700000,
+     "applications_5y": 68
+    }
+   ]
+  },
+  {
+   "id": "49",
+   "name": "病理病態学、感染・免疫学およびその関連分野",
+   "top": [
+    {
+     "rank": 1,
+     "type": "国立大学",
+     "institution": "大阪大学",
+     "new_awards_5y": 151,
+     "direct_cost_kyen": 742700000,
+     "applications_5y": 401
+    },
+    {
+     "rank": 2,
+     "type": "国立大学",
+     "institution": "東京大学",
+     "new_awards_5y": 131,
+     "direct_cost_kyen": 510300000,
+     "applications_5y": 373
+    },
+    {
+     "rank": 3,
+     "type": "国立大学",
+     "institution": "京都大学",
+     "new_awards_5y": 95,
+     "direct_cost_kyen": 291000000,
+     "applications_5y": 244
+    },
+    {
+     "rank": 4,
+     "type": "国公立試験研究機関",
+     "institution": "国立健康危機管理研究機構",
+     "new_awards_5y": 93,
+     "direct_cost_kyen": 174700000,
+     "applications_5y": 305
+    },
+    {
+     "rank": 5,
+     "type": "国立大学",
+     "institution": "東京科学大学",
+     "new_awards_5y": 58,
+     "direct_cost_kyen": 201100000,
+     "applications_5y": 144
+    },
+    {
+     "rank": 6,
+     "type": "国立大学",
+     "institution": "北海道大学",
+     "new_awards_5y": 56,
+     "direct_cost_kyen": 146000000,
+     "applications_5y": 181
+    },
+    {
+     "rank": 7,
+     "type": "私立大学",
+     "institution": "慶應義塾大学",
+     "new_awards_5y": 55,
+     "direct_cost_kyen": 184400000,
+     "applications_5y": 109
+    },
+    {
+     "rank": 8,
+     "type": "国立大学",
+     "institution": "九州大学",
+     "new_awards_5y": 52,
+     "direct_cost_kyen": 127800000,
+     "applications_5y": 136
+    },
+    {
+     "rank": 9,
+     "type": "国立大学",
+     "institution": "長崎大学",
+     "new_awards_5y": 46,
+     "direct_cost_kyen": 105300000,
+     "applications_5y": 214
+    },
+    {
+     "rank": 10,
+     "type": "国立大学",
+     "institution": "千葉大学",
+     "new_awards_5y": 44,
+     "direct_cost_kyen": 105300000,
+     "applications_5y": 145
+    },
+    {
+     "rank": 10,
+     "type": "国立大学",
+     "institution": "金沢大学",
+     "new_awards_5y": 44,
+     "direct_cost_kyen": 106300000,
+     "applications_5y": 158
+    }
+   ]
+  },
+  {
+   "id": "50",
+   "name": "腫瘍学およびその関連分野",
+   "top": [
+    {
+     "rank": 1,
+     "type": "国立大学",
+     "institution": "東京大学",
+     "new_awards_5y": 94,
+     "direct_cost_kyen": 370900000,
+     "applications_5y": 242
+    },
+    {
+     "rank": 2,
+     "type": "国立大学",
+     "institution": "大阪大学",
+     "new_awards_5y": 83,
+     "direct_cost_kyen": 243900000,
+     "applications_5y": 265
+    },
+    {
+     "rank": 3,
+     "type": "国立大学",
+     "institution": "京都大学",
+     "new_awards_5y": 73,
+     "direct_cost_kyen": 306900000,
+     "applications_5y": 154
+    },
+    {
+     "rank": 4,
+     "type": "特殊法人・独立行政法人等",
+     "institution": "国立研究開発法人国立がん研究センター",
+     "new_awards_5y": 70,
+     "direct_cost_kyen": 152600000,
+     "applications_5y": 204
+    },
+    {
+     "rank": 5,
+     "type": "一般社団法人・一般財団法人",
+     "institution": "公益財団法人がん研究会",
+     "new_awards_5y": 65,
+     "direct_cost_kyen": 215500000,
+     "applications_5y": 162
+    },
+    {
+     "rank": 6,
+     "type": "国立大学",
+     "institution": "九州大学",
+     "new_awards_5y": 63,
+     "direct_cost_kyen": 122200000,
+     "applications_5y": 159
+    },
+    {
+     "rank": 7,
+     "type": "国立大学",
+     "institution": "金沢大学",
+     "new_awards_5y": 60,
+     "direct_cost_kyen": 105500000,
+     "applications_5y": 150
+    },
+    {
+     "rank": 8,
+     "type": "私立大学",
+     "institution": "慶應義塾大学",
+     "new_awards_5y": 49,
+     "direct_cost_kyen": 99200000,
+     "applications_5y": 117
+    },
+    {
+     "rank": 9,
+     "type": "国立大学",
+     "institution": "東北大学",
+     "new_awards_5y": 47,
+     "direct_cost_kyen": 100900000,
+     "applications_5y": 126
+    },
+    {
+     "rank": 10,
+     "type": "国立大学",
+     "institution": "名古屋大学",
+     "new_awards_5y": 43,
+     "direct_cost_kyen": 145600000,
+     "applications_5y": 109
+    },
+    {
+     "rank": 10,
+     "type": "国立大学",
+     "institution": "熊本大学",
+     "new_awards_5y": 43,
+     "direct_cost_kyen": 76300000,
+     "applications_5y": 170
+    }
+   ]
+  },
+  {
+   "id": "51",
+   "name": "ブレインサイエンスおよびその関連分野",
+   "top": [
+    {
+     "rank": 1,
+     "type": "国立大学",
+     "institution": "京都大学",
+     "new_awards_5y": 62,
+     "direct_cost_kyen": 288500000,
+     "applications_5y": 155
+    },
+    {
+     "rank": 2,
+     "type": "私立大学",
+     "institution": "順天堂大学",
+     "new_awards_5y": 35,
+     "direct_cost_kyen": 74000000,
+     "applications_5y": 93
+    },
+    {
+     "rank": 3,
+     "type": "国立大学",
+     "institution": "東京大学",
+     "new_awards_5y": 29,
+     "direct_cost_kyen": 98200000,
+     "applications_5y": 87
+    },
+    {
+     "rank": 4,
+     "type": "国立大学",
+     "institution": "名古屋大学",
+     "new_awards_5y": 27,
+     "direct_cost_kyen": 60300000,
+     "applications_5y": 73
+    },
+    {
+     "rank": 4,
+     "type": "国立大学",
+     "institution": "大阪大学",
+     "new_awards_5y": 27,
+     "direct_cost_kyen": 133100000,
+     "applications_5y": 111
+    },
+    {
+     "rank": 6,
+     "type": "国立大学",
+     "institution": "筑波大学",
+     "new_awards_5y": 24,
+     "direct_cost_kyen": 80800000,
+     "applications_5y": 73
+    },
+    {
+     "rank": 6,
+     "type": "国立大学",
+     "institution": "新潟大学",
+     "new_awards_5y": 24,
+     "direct_cost_kyen": 54100000,
+     "applications_5y": 70
+    },
+    {
+     "rank": 6,
+     "type": "特殊法人・独立行政法人等",
+     "institution": "国立研究開発法人理化学研究所",
+     "new_awards_5y": 24,
+     "direct_cost_kyen": 69000000,
+     "applications_5y": 72
+    },
+    {
+     "rank": 9,
+     "type": "国立大学",
+     "institution": "北海道大学",
+     "new_awards_5y": 23,
+     "direct_cost_kyen": 105900000,
+     "applications_5y": 67
+    },
+    {
+     "rank": 10,
+     "type": "国立大学",
+     "institution": "神戸大学",
+     "new_awards_5y": 20,
+     "direct_cost_kyen": 86400000,
+     "applications_5y": 45
+    }
+   ]
+  },
+  {
+   "id": "52",
+   "name": "内科学一般およびその関連分野",
+   "top": [
+    {
+     "rank": 1,
+     "type": "国立大学",
+     "institution": "大阪大学",
+     "new_awards_5y": 161,
+     "direct_cost_kyen": 293100000,
+     "applications_5y": 431
+    },
+    {
+     "rank": 2,
+     "type": "国立大学",
+     "institution": "京都大学",
+     "new_awards_5y": 158,
+     "direct_cost_kyen": 388500000,
+     "applications_5y": 352
+    },
+    {
+     "rank": 3,
+     "type": "国立大学",
+     "institution": "名古屋大学",
+     "new_awards_5y": 143,
+     "direct_cost_kyen": 291200000,
+     "applications_5y": 372
+    },
+    {
+     "rank": 4,
+     "type": "国立大学",
+     "institution": "東北大学",
+     "new_awards_5y": 136,
+     "direct_cost_kyen": 298900000,
+     "applications_5y": 369
+    },
+    {
+     "rank": 5,
+     "type": "私立大学",
+     "institution": "順天堂大学",
+     "new_awards_5y": 132,
+     "direct_cost_kyen": 276000000,
+     "applications_5y": 394
+    },
+    {
+     "rank": 6,
+     "type": "国立大学",
+     "institution": "東京大学",
+     "new_awards_5y": 126,
+     "direct_cost_kyen": 257000000,
+     "applications_5y": 269
+    },
+    {
+     "rank": 7,
+     "type": "特殊法人・独立行政法人等",
+     "institution": "国立研究開発法人量子科学技術研究開発機構",
+     "new_awards_5y": 108,
+     "direct_cost_kyen": 206700000,
+     "applications_5y": 231
+    },
+    {
+     "rank": 8,
+     "type": "国立大学",
+     "institution": "九州大学",
+     "new_awards_5y": 98,
+     "direct_cost_kyen": 155300000,
+     "applications_5y": 283
+    },
+    {
+     "rank": 9,
+     "type": "国立大学",
+     "institution": "金沢大学",
+     "new_awards_5y": 93,
+     "direct_cost_kyen": 220000000,
+     "applications_5y": 247
+    },
+    {
+     "rank": 10,
+     "type": "国立大学",
+     "institution": "千葉大学",
+     "new_awards_5y": 89,
+     "direct_cost_kyen": 177800000,
+     "applications_5y": 264
+    },
+    {
+     "rank": 10,
+     "type": "国立大学",
+     "institution": "神戸大学",
+     "new_awards_5y": 89,
+     "direct_cost_kyen": 154400000,
+     "applications_5y": 207
+    }
+   ]
+  },
+  {
+   "id": "53",
+   "name": "器官システム内科学およびその関連分野",
+   "top": [
+    {
+     "rank": 1,
+     "type": "国立大学",
+     "institution": "東京大学",
+     "new_awards_5y": 247,
+     "direct_cost_kyen": 599800000,
+     "applications_5y": 429
+    },
+    {
+     "rank": 2,
+     "type": "国立大学",
+     "institution": "大阪大学",
+     "new_awards_5y": 177,
+     "direct_cost_kyen": 386600000,
+     "applications_5y": 319
+    },
+    {
+     "rank": 3,
+     "type": "国立大学",
+     "institution": "京都大学",
+     "new_awards_5y": 149,
+     "direct_cost_kyen": 318000000,
+     "applications_5y": 262
+    },
+    {
+     "rank": 4,
+     "type": "私立大学",
+     "institution": "順天堂大学",
+     "new_awards_5y": 136,
+     "direct_cost_kyen": 248400000,
+     "applications_5y": 471
+    },
+    {
+     "rank": 5,
+     "type": "国立大学",
+     "institution": "東京科学大学",
+     "new_awards_5y": 119,
+     "direct_cost_kyen": 289000000,
+     "applications_5y": 212
+    },
+    {
+     "rank": 6,
+     "type": "国立大学",
+     "institution": "東北大学",
+     "new_awards_5y": 116,
+     "direct_cost_kyen": 168100000,
+     "applications_5y": 261
+    },
+    {
+     "rank": 7,
+     "type": "国立大学",
+     "institution": "名古屋大学",
+     "new_awards_5y": 111,
+     "direct_cost_kyen": 248900000,
+     "applications_5y": 228
+    },
+    {
+     "rank": 8,
+     "type": "国立大学",
+     "institution": "熊本大学",
+     "new_awards_5y": 104,
+     "direct_cost_kyen": 249200000,
+     "applications_5y": 268
+    },
+    {
+     "rank": 9,
+     "type": "国立大学",
+     "institution": "千葉大学",
+     "new_awards_5y": 98,
+     "direct_cost_kyen": 198900000,
+     "applications_5y": 246
+    },
+    {
+     "rank": 10,
+     "type": "私立大学",
+     "institution": "慶應義塾大学",
+     "new_awards_5y": 93,
+     "direct_cost_kyen": 298600000,
+     "applications_5y": 194
+    }
+   ]
+  },
+  {
+   "id": "54",
+   "name": "生体情報内科学およびその関連分野",
+   "top": [
+    {
+     "rank": 1,
+     "type": "国立大学",
+     "institution": "東京大学",
+     "new_awards_5y": 104,
+     "direct_cost_kyen": 258800000,
+     "applications_5y": 259
+    },
+    {
+     "rank": 2,
+     "type": "国立大学",
+     "institution": "熊本大学",
+     "new_awards_5y": 97,
+     "direct_cost_kyen": 202100000,
+     "applications_5y": 229
+    },
+    {
+     "rank": 3,
+     "type": "国立大学",
+     "institution": "京都大学",
+     "new_awards_5y": 86,
+     "direct_cost_kyen": 162600000,
+     "applications_5y": 170
+    },
+    {
+     "rank": 4,
+     "type": "国立大学",
+     "institution": "大阪大学",
+     "new_awards_5y": 75,
+     "direct_cost_kyen": 147600000,
+     "applications_5y": 239
+    },
+    {
+     "rank": 5,
+     "type": "国立大学",
+     "institution": "神戸大学",
+     "new_awards_5y": 63,
+     "direct_cost_kyen": 119100000,
+     "applications_5y": 144
+    },
+    {
+     "rank": 6,
+     "type": "国立大学",
+     "institution": "九州大学",
+     "new_awards_5y": 61,
+     "direct_cost_kyen": 184200000,
+     "applications_5y": 138
+    },
+    {
+     "rank": 7,
+     "type": "国立大学",
+     "institution": "長崎大学",
+     "new_awards_5y": 54,
+     "direct_cost_kyen": 85000000,
+     "applications_5y": 151
+    },
+    {
+     "rank": 8,
+     "type": "国立大学",
+     "institution": "東京科学大学",
+     "new_awards_5y": 52,
+     "direct_cost_kyen": 103500000,
+     "applications_5y": 112
+    },
+    {
+     "rank": 9,
+     "type": "国立大学",
+     "institution": "千葉大学",
+     "new_awards_5y": 50,
+     "direct_cost_kyen": 96000000,
+     "applications_5y": 117
+    },
+    {
+     "rank": 10,
+     "type": "国立大学",
+     "institution": "金沢大学",
+     "new_awards_5y": 48,
+     "direct_cost_kyen": 88300000,
+     "applications_5y": 117
+    }
+   ]
+  },
+  {
+   "id": "55",
+   "name": "恒常性維持器官の外科学およびその関連分野",
+   "top": [
+    {
+     "rank": 1,
+     "type": "国立大学",
+     "institution": "大阪大学",
+     "new_awards_5y": 194,
+     "direct_cost_kyen": 359500000,
+     "applications_5y": 513
+    },
+    {
+     "rank": 2,
+     "type": "国立大学",
+     "institution": "九州大学",
+     "new_awards_5y": 147,
+     "direct_cost_kyen": 280700000,
+     "applications_5y": 348
+    },
+    {
+     "rank": 3,
+     "type": "国立大学",
+     "institution": "東北大学",
+     "new_awards_5y": 125,
+     "direct_cost_kyen": 187700000,
+     "applications_5y": 266
+    },
+    {
+     "rank": 4,
+     "type": "国立大学",
+     "institution": "岡山大学",
+     "new_awards_5y": 110,
+     "direct_cost_kyen": 183600000,
+     "applications_5y": 223
+    },
+    {
+     "rank": 5,
+     "type": "国立大学",
+     "institution": "京都大学",
+     "new_awards_5y": 93,
+     "direct_cost_kyen": 162100000,
+     "applications_5y": 198
+    },
+    {
+     "rank": 6,
+     "type": "国立大学",
+     "institution": "名古屋大学",
+     "new_awards_5y": 84,
+     "direct_cost_kyen": 151900000,
+     "applications_5y": 257
+    },
+    {
+     "rank": 7,
+     "type": "国立大学",
+     "institution": "神戸大学",
+     "new_awards_5y": 83,
+     "direct_cost_kyen": 126700000,
+     "applications_5y": 228
+    },
+    {
+     "rank": 8,
+     "type": "国立大学",
+     "institution": "千葉大学",
+     "new_awards_5y": 82,
+     "direct_cost_kyen": 142000000,
+     "applications_5y": 306
+    },
+    {
+     "rank": 9,
+     "type": "私立大学",
+     "institution": "東京慈恵会医科大学",
+     "new_awards_5y": 78,
+     "direct_cost_kyen": 100600000,
+     "applications_5y": 166
+    },
+    {
+     "rank": 10,
+     "type": "国立大学",
+     "institution": "東京大学",
+     "new_awards_5y": 75,
+     "direct_cost_kyen": 161300000,
+     "applications_5y": 196
+    }
+   ]
+  },
+  {
+   "id": "56",
+   "name": "生体機能および感覚に関する外科学およびその関連分野",
+   "top": [
+    {
+     "rank": 1,
+     "type": "国立大学",
+     "institution": "大阪大学",
+     "new_awards_5y": 251,
+     "direct_cost_kyen": 440900000,
+     "applications_5y": 452
+    },
+    {
+     "rank": 2,
+     "type": "国立大学",
+     "institution": "東京大学",
+     "new_awards_5y": 203,
+     "direct_cost_kyen": 499800000,
+     "applications_5y": 373
+    },
+    {
+     "rank": 2,
+     "type": "私立大学",
+     "institution": "慶應義塾大学",
+     "new_awards_5y": 203,
+     "direct_cost_kyen": 408400000,
+     "applications_5y": 513
+    },
+    {
+     "rank": 4,
+     "type": "国立大学",
+     "institution": "京都大学",
+     "new_awards_5y": 166,
+     "direct_cost_kyen": 336700000,
+     "applications_5y": 285
+    },
+    {
+     "rank": 5,
+     "type": "国立大学",
+     "institution": "東北大学",
+     "new_awards_5y": 150,
+     "direct_cost_kyen": 281100000,
+     "applications_5y": 329
+    },
+    {
+     "rank": 6,
+     "type": "国立大学",
+     "institution": "名古屋大学",
+     "new_awards_5y": 143,
+     "direct_cost_kyen": 237700000,
+     "applications_5y": 311
+    },
+    {
+     "rank": 7,
+     "type": "国立大学",
+     "institution": "岡山大学",
+     "new_awards_5y": 134,
+     "direct_cost_kyen": 186200000,
+     "applications_5y": 308
+    },
+    {
+     "rank": 8,
+     "type": "私立大学",
+     "institution": "順天堂大学",
+     "new_awards_5y": 129,
+     "direct_cost_kyen": 192400000,
+     "applications_5y": 416
+    },
+    {
+     "rank": 9,
+     "type": "国立大学",
+     "institution": "北海道大学",
+     "new_awards_5y": 120,
+     "direct_cost_kyen": 178600000,
+     "applications_5y": 306
+    },
+    {
+     "rank": 10,
+     "type": "国立大学",
+     "institution": "金沢大学",
+     "new_awards_5y": 107,
+     "direct_cost_kyen": 190100000,
+     "applications_5y": 261
+    }
+   ]
+  },
+  {
+   "id": "57",
+   "name": "口腔科学およびその関連分野",
+   "top": [
+    {
+     "rank": 1,
+     "type": "国立大学",
+     "institution": "東京科学大学",
+     "new_awards_5y": 272,
+     "direct_cost_kyen": 451800000,
+     "applications_5y": 824
+    },
+    {
+     "rank": 2,
+     "type": "国立大学",
+     "institution": "大阪大学",
+     "new_awards_5y": 265,
+     "direct_cost_kyen": 580200000,
+     "applications_5y": 593
+    },
+    {
+     "rank": 3,
+     "type": "国立大学",
+     "institution": "東北大学",
+     "new_awards_5y": 224,
+     "direct_cost_kyen": 427300000,
+     "applications_5y": 482
+    },
+    {
+     "rank": 4,
+     "type": "国立大学",
+     "institution": "新潟大学",
+     "new_awards_5y": 213,
+     "direct_cost_kyen": 393100000,
+     "applications_5y": 458
+    },
+    {
+     "rank": 5,
+     "type": "国立大学",
+     "institution": "広島大学",
+     "new_awards_5y": 197,
+     "direct_cost_kyen": 331800000,
+     "applications_5y": 448
+    },
+    {
+     "rank": 6,
+     "type": "国立大学",
+     "institution": "岡山大学",
+     "new_awards_5y": 193,
+     "direct_cost_kyen": 398400000,
+     "applications_5y": 480
+    },
+    {
+     "rank": 7,
+     "type": "国立大学",
+     "institution": "九州大学",
+     "new_awards_5y": 183,
+     "direct_cost_kyen": 373500000,
+     "applications_5y": 405
+    },
+    {
+     "rank": 8,
+     "type": "私立大学",
+     "institution": "日本大学",
+     "new_awards_5y": 170,
+     "direct_cost_kyen": 225500000,
+     "applications_5y": 816
+    },
+    {
+     "rank": 9,
+     "type": "国立大学",
+     "institution": "長崎大学",
+     "new_awards_5y": 151,
+     "direct_cost_kyen": 292700000,
+     "applications_5y": 373
+    },
+    {
+     "rank": 10,
+     "type": "国立大学",
+     "institution": "徳島大学",
+     "new_awards_5y": 130,
+     "direct_cost_kyen": 248800000,
+     "applications_5y": 320
+    }
+   ]
+  },
+  {
+   "id": "58",
+   "name": "社会医学、看護学およびその関連分野",
+   "top": [
+    {
+     "rank": 1,
+     "type": "国立大学",
+     "institution": "東京大学",
+     "new_awards_5y": 139,
+     "direct_cost_kyen": 333700000,
+     "applications_5y": 282
+    },
+    {
+     "rank": 2,
+     "type": "私立大学",
+     "institution": "順天堂大学",
+     "new_awards_5y": 126,
+     "direct_cost_kyen": 244100000,
+     "applications_5y": 416
+    },
+    {
+     "rank": 3,
+     "type": "国立大学",
+     "institution": "京都大学",
+     "new_awards_5y": 119,
+     "direct_cost_kyen": 250500000,
+     "applications_5y": 269
+    },
+    {
+     "rank": 4,
+     "type": "国立大学",
+     "institution": "千葉大学",
+     "new_awards_5y": 116,
+     "direct_cost_kyen": 217400000,
+     "applications_5y": 292
+    },
+    {
+     "rank": 5,
+     "type": "国立大学",
+     "institution": "東北大学",
+     "new_awards_5y": 106,
+     "direct_cost_kyen": 228700000,
+     "applications_5y": 249
+    },
+    {
+     "rank": 6,
+     "type": "私立大学",
+     "institution": "国際医療福祉大学",
+     "new_awards_5y": 103,
+     "direct_cost_kyen": 147000000,
+     "applications_5y": 304
+    },
+    {
+     "rank": 7,
+     "type": "国立大学",
+     "institution": "大阪大学",
+     "new_awards_5y": 98,
+     "direct_cost_kyen": 205300000,
+     "applications_5y": 242
+    },
+    {
+     "rank": 8,
+     "type": "国立大学",
+     "institution": "長崎大学",
+     "new_awards_5y": 85,
+     "direct_cost_kyen": 166600000,
+     "applications_5y": 223
+    },
+    {
+     "rank": 9,
+     "type": "国立大学",
+     "institution": "筑波大学",
+     "new_awards_5y": 79,
+     "direct_cost_kyen": 136400000,
+     "applications_5y": 247
+    },
+    {
+     "rank": 9,
+     "type": "国立大学",
+     "institution": "東京科学大学",
+     "new_awards_5y": 79,
+     "direct_cost_kyen": 188900000,
+     "applications_5y": 183
+    },
+    {
+     "rank": 9,
+     "type": "国立大学",
+     "institution": "九州大学",
+     "new_awards_5y": 79,
+     "direct_cost_kyen": 178500000,
+     "applications_5y": 238
+    }
+   ]
+  },
+  {
+   "id": "59",
+   "name": "スポーツ科学、体育、健康科学およびその関連分野",
+   "top": [
+    {
+     "rank": 1,
+     "type": "私立大学",
+     "institution": "順天堂大学",
+     "new_awards_5y": 170,
+     "direct_cost_kyen": 310200000,
+     "applications_5y": 437
+    },
+    {
+     "rank": 2,
+     "type": "国立大学",
+     "institution": "筑波大学",
+     "new_awards_5y": 163,
+     "direct_cost_kyen": 395400000,
+     "applications_5y": 557
+    },
+    {
+     "rank": 3,
+     "type": "私立大学",
+     "institution": "新潟医療福祉大学",
+     "new_awards_5y": 109,
+     "direct_cost_kyen": 269300000,
+     "applications_5y": 252
+    },
+    {
+     "rank": 4,
+     "type": "国立大学",
+     "institution": "京都大学",
+     "new_awards_5y": 104,
+     "direct_cost_kyen": 296000000,
+     "applications_5y": 211
+    },
+    {
+     "rank": 5,
+     "type": "国立大学",
+     "institution": "東京大学",
+     "new_awards_5y": 89,
+     "direct_cost_kyen": 258900000,
+     "applications_5y": 220
+    },
+    {
+     "rank": 6,
+     "type": "私立大学",
+     "institution": "早稲田大学",
+     "new_awards_5y": 84,
+     "direct_cost_kyen": 168000000,
+     "applications_5y": 190
+    },
+    {
+     "rank": 7,
+     "type": "国立大学",
+     "institution": "広島大学",
+     "new_awards_5y": 75,
+     "direct_cost_kyen": 172100000,
+     "applications_5y": 185
+    },
+    {
+     "rank": 8,
+     "type": "国立大学",
+     "institution": "名古屋大学",
+     "new_awards_5y": 72,
+     "direct_cost_kyen": 200600000,
+     "applications_5y": 150
+    },
+    {
+     "rank": 9,
+     "type": "国立大学",
+     "institution": "東北大学",
+     "new_awards_5y": 66,
+     "direct_cost_kyen": 160500000,
+     "applications_5y": 146
+    },
+    {
+     "rank": 9,
+     "type": "国立大学",
+     "institution": "大阪大学",
+     "new_awards_5y": 66,
+     "direct_cost_kyen": 168800000,
+     "applications_5y": 169
+    }
+   ]
+  },
+  {
+   "id": "60",
+   "name": "情報科学、情報工学およびその関連分野",
+   "top": [
+    {
+     "rank": 1,
+     "type": "国立大学",
+     "institution": "東京大学",
+     "new_awards_5y": 93,
+     "direct_cost_kyen": 285700000,
+     "applications_5y": 229
+    },
+    {
+     "rank": 2,
+     "type": "国立大学",
+     "institution": "大阪大学",
+     "new_awards_5y": 92,
+     "direct_cost_kyen": 293700000,
+     "applications_5y": 227
+    },
+    {
+     "rank": 3,
+     "type": "国立大学",
+     "institution": "東京科学大学",
+     "new_awards_5y": 70,
+     "direct_cost_kyen": 208600000,
+     "applications_5y": 159
+    },
+    {
+     "rank": 4,
+     "type": "国立大学",
+     "institution": "筑波大学",
+     "new_awards_5y": 60,
+     "direct_cost_kyen": 162100000,
+     "applications_5y": 179
+    },
+    {
+     "rank": 5,
+     "type": "国立大学",
+     "institution": "東北大学",
+     "new_awards_5y": 58,
+     "direct_cost_kyen": 171900000,
+     "applications_5y": 148
+    },
+    {
+     "rank": 5,
+     "type": "国立大学",
+     "institution": "京都大学",
+     "new_awards_5y": 58,
+     "direct_cost_kyen": 183100000,
+     "applications_5y": 126
+    },
+    {
+     "rank": 5,
+     "type": "国立大学",
+     "institution": "九州大学",
+     "new_awards_5y": 58,
+     "direct_cost_kyen": 203800000,
+     "applications_5y": 163
+    },
+    {
+     "rank": 8,
+     "type": "国立大学",
+     "institution": "名古屋大学",
+     "new_awards_5y": 42,
+     "direct_cost_kyen": 203700000,
+     "applications_5y": 141
+    },
+    {
+     "rank": 9,
+     "type": "私立大学",
+     "institution": "早稲田大学",
+     "new_awards_5y": 41,
+     "direct_cost_kyen": 103200000,
+     "applications_5y": 140
+    },
+    {
+     "rank": 10,
+     "type": "国立大学",
+     "institution": "電気通信大学",
+     "new_awards_5y": 37,
+     "direct_cost_kyen": 72800000,
+     "applications_5y": 110
+    }
+   ]
+  },
+  {
+   "id": "61",
+   "name": "人間情報学およびその関連分野",
+   "top": [
+    {
+     "rank": 1,
+     "type": "国立大学",
+     "institution": "東京大学",
+     "new_awards_5y": 227.8,
+     "direct_cost_kyen": 1079000000,
+     "applications_5y": 522.2
+    },
+    {
+     "rank": 2,
+     "type": "国立大学",
+     "institution": "大阪大学",
+     "new_awards_5y": 83.2,
+     "direct_cost_kyen": 379300000,
+     "applications_5y": 240.0
+    },
+    {
+     "rank": 3,
+     "type": "特殊法人・独立行政法人等",
+     "institution": "国立研究開発法人産業技術総合研究所",
+     "new_awards_5y": 78.0,
+     "direct_cost_kyen": 308916667,
+     "applications_5y": 214.8
+    },
+    {
+     "rank": 4,
+     "type": "国立大学",
+     "institution": "京都大学",
+     "new_awards_5y": 72.7,
+     "direct_cost_kyen": 373200000,
+     "applications_5y": 195.3
+    },
+    {
+     "rank": 5,
+     "type": "国立大学",
+     "institution": "筑波大学",
+     "new_awards_5y": 67.8,
+     "direct_cost_kyen": 230683333,
+     "applications_5y": 241.5
+    },
+    {
+     "rank": 6,
+     "type": "国立大学",
+     "institution": "東京科学大学",
+     "new_awards_5y": 60.8,
+     "direct_cost_kyen": 259583333,
+     "applications_5y": 174.7
+    },
+    {
+     "rank": 7,
+     "type": "私立大学",
+     "institution": "立命館大学",
+     "new_awards_5y": 57.0,
+     "direct_cost_kyen": 172233333,
+     "applications_5y": 191.5
+    },
+    {
+     "rank": 8,
+     "type": "私立大学",
+     "institution": "早稲田大学",
+     "new_awards_5y": 54.0,
+     "direct_cost_kyen": 246016667,
+     "applications_5y": 148.2
+    },
+    {
+     "rank": 9,
+     "type": "国立大学",
+     "institution": "九州大学",
+     "new_awards_5y": 52.7,
+     "direct_cost_kyen": 256933334,
+     "applications_5y": 216.3
+    },
+    {
+     "rank": 10,
+     "type": "国立大学",
+     "institution": "東北大学",
+     "new_awards_5y": 50.5,
+     "direct_cost_kyen": 240250000,
+     "applications_5y": 163.7
+    }
+   ]
+  },
+  {
+   "id": "62",
+   "name": "応用情報学およびその関連分野",
+   "top": [
+    {
+     "rank": 1,
+     "type": "国立大学",
+     "institution": "東京大学",
+     "new_awards_5y": 62.5,
+     "direct_cost_kyen": 291600000,
+     "applications_5y": 166.5
+    },
+    {
+     "rank": 2,
+     "type": "国立大学",
+     "institution": "筑波大学",
+     "new_awards_5y": 38.5,
+     "direct_cost_kyen": 83850000,
+     "applications_5y": 116
+    },
+    {
+     "rank": 3,
+     "type": "国立大学",
+     "institution": "東北大学",
+     "new_awards_5y": 35,
+     "direct_cost_kyen": 131450000,
+     "applications_5y": 103.5
+    },
+    {
+     "rank": 4,
+     "type": "国立大学",
+     "institution": "京都大学",
+     "new_awards_5y": 33,
+     "direct_cost_kyen": 121350000,
+     "applications_5y": 83.5
+    },
+    {
+     "rank": 5,
+     "type": "国立大学",
+     "institution": "東京科学大学",
+     "new_awards_5y": 32,
+     "direct_cost_kyen": 148800000,
+     "applications_5y": 89
+    },
+    {
+     "rank": 5,
+     "type": "国立大学",
+     "institution": "名古屋大学",
+     "new_awards_5y": 32,
+     "direct_cost_kyen": 113850000,
+     "applications_5y": 94.5
+    },
+    {
+     "rank": 7,
+     "type": "国立大学",
+     "institution": "大阪大学",
+     "new_awards_5y": 31,
+     "direct_cost_kyen": 90450000,
+     "applications_5y": 100.5
+    },
+    {
+     "rank": 8,
+     "type": "国立大学",
+     "institution": "九州大学",
+     "new_awards_5y": 28,
+     "direct_cost_kyen": 82250000,
+     "applications_5y": 100.5
+    },
+    {
+     "rank": 9,
+     "type": "私立大学",
+     "institution": "早稲田大学",
+     "new_awards_5y": 21,
+     "direct_cost_kyen": 71950000,
+     "applications_5y": 49
+    },
+    {
+     "rank": 10,
+     "type": "国立大学",
+     "institution": "電気通信大学",
+     "new_awards_5y": 20.5,
+     "direct_cost_kyen": 69350000,
+     "applications_5y": 59.5
+    }
+   ]
+  },
+  {
+   "id": "63",
+   "name": "環境解析評価およびその関連分野",
+   "top": [
+    {
+     "rank": 1,
+     "type": "国立大学",
+     "institution": "北海道大学",
+     "new_awards_5y": 53,
+     "direct_cost_kyen": 416100000,
+     "applications_5y": 141
+    },
+    {
+     "rank": 2,
+     "type": "国立大学",
+     "institution": "東京大学",
+     "new_awards_5y": 52,
+     "direct_cost_kyen": 477800000,
+     "applications_5y": 162
+    },
+    {
+     "rank": 3,
+     "type": "特殊法人・独立行政法人等",
+     "institution": "国立研究開発法人海洋研究開発機構",
+     "new_awards_5y": 46,
+     "direct_cost_kyen": 196900000,
+     "applications_5y": 127
+    },
+    {
+     "rank": 4,
+     "type": "特殊法人・独立行政法人等",
+     "institution": "国立研究開発法人量子科学技術研究開発機構",
+     "new_awards_5y": 38,
+     "direct_cost_kyen": 97000000,
+     "applications_5y": 129
+    },
+    {
+     "rank": 5,
+     "type": "国立大学",
+     "institution": "京都大学",
+     "new_awards_5y": 33,
+     "direct_cost_kyen": 232600000,
+     "applications_5y": 133
+    },
+    {
+     "rank": 6,
+     "type": "特殊法人・独立行政法人等",
+     "institution": "国立研究開発法人国立環境研究所",
+     "new_awards_5y": 28,
+     "direct_cost_kyen": 127400000,
+     "applications_5y": 103
+    },
+    {
+     "rank": 7,
+     "type": "大学共同利用機関法人",
+     "institution": "国立極地研究所",
+     "new_awards_5y": 27,
+     "direct_cost_kyen": 311600000,
+     "applications_5y": 61
+    },
+    {
+     "rank": 8,
+     "type": "国立大学",
+     "institution": "名古屋大学",
+     "new_awards_5y": 24,
+     "direct_cost_kyen": 139600000,
+     "applications_5y": 109
+    },
+    {
+     "rank": 9,
+     "type": "国立大学",
+     "institution": "広島大学",
+     "new_awards_5y": 23,
+     "direct_cost_kyen": 62200000,
+     "applications_5y": 104
+    },
+    {
+     "rank": 10,
+     "type": "特殊法人・独立行政法人等",
+     "institution": "国立研究開発法人産業技術総合研究所",
+     "new_awards_5y": 22,
+     "direct_cost_kyen": 165600000,
+     "applications_5y": 57
+    }
+   ]
+  },
+  {
+   "id": "64",
+   "name": "環境保全対策およびその関連分野",
+   "top": [
+    {
+     "rank": 1,
+     "type": "国立大学",
+     "institution": "東京大学",
+     "new_awards_5y": 61,
+     "direct_cost_kyen": 313400000,
+     "applications_5y": 183
+    },
+    {
+     "rank": 2,
+     "type": "国立大学",
+     "institution": "京都大学",
+     "new_awards_5y": 46,
+     "direct_cost_kyen": 215800000,
+     "applications_5y": 144
+    },
+    {
+     "rank": 2,
+     "type": "特殊法人・独立行政法人等",
+     "institution": "国立研究開発法人国立環境研究所",
+     "new_awards_5y": 46,
+     "direct_cost_kyen": 129400000,
+     "applications_5y": 101
+    },
+    {
+     "rank": 4,
+     "type": "国立大学",
+     "institution": "東北大学",
+     "new_awards_5y": 39,
+     "direct_cost_kyen": 207500000,
+     "applications_5y": 143
+    },
+    {
+     "rank": 4,
+     "type": "特殊法人・独立行政法人等",
+     "institution": "国立研究開発法人産業技術総合研究所",
+     "new_awards_5y": 39,
+     "direct_cost_kyen": 175400000,
+     "applications_5y": 134
+    },
+    {
+     "rank": 6,
+     "type": "国立大学",
+     "institution": "九州大学",
+     "new_awards_5y": 36,
+     "direct_cost_kyen": 365200000,
+     "applications_5y": 141
+    },
+    {
+     "rank": 7,
+     "type": "国立大学",
+     "institution": "北海道大学",
+     "new_awards_5y": 29,
+     "direct_cost_kyen": 140700000,
+     "applications_5y": 89
+    },
+    {
+     "rank": 8,
+     "type": "特殊法人・独立行政法人等",
+     "institution": "国立研究開発法人森林研究・整備機構",
+     "new_awards_5y": 26,
+     "direct_cost_kyen": 63700000,
+     "applications_5y": 67
+    },
+    {
+     "rank": 9,
+     "type": "国立大学",
+     "institution": "広島大学",
+     "new_awards_5y": 21,
+     "direct_cost_kyen": 65700000,
+     "applications_5y": 83
+    },
+    {
+     "rank": 10,
+     "type": "国立大学",
+     "institution": "金沢大学",
+     "new_awards_5y": 20,
+     "direct_cost_kyen": 68700000,
+     "applications_5y": 55
+    }
+   ]
+  },
+  {
+   "id": "90",
+   "name": "人間医工学およびその関連分野",
+   "top": [
+    {
+     "rank": 1,
+     "type": "国立大学",
+     "institution": "東京大学",
+     "new_awards_5y": 110,
+     "direct_cost_kyen": 410300000,
+     "applications_5y": 338
+    },
+    {
+     "rank": 2,
+     "type": "国立大学",
+     "institution": "東北大学",
+     "new_awards_5y": 77,
+     "direct_cost_kyen": 337000000,
+     "applications_5y": 300
+    },
+    {
+     "rank": 2,
+     "type": "国立大学",
+     "institution": "大阪大学",
+     "new_awards_5y": 77,
+     "direct_cost_kyen": 337900000,
+     "applications_5y": 283
+    },
+    {
+     "rank": 4,
+     "type": "国立大学",
+     "institution": "九州大学",
+     "new_awards_5y": 76,
+     "direct_cost_kyen": 322800000,
+     "applications_5y": 263
+    },
+    {
+     "rank": 5,
+     "type": "国立大学",
+     "institution": "東京科学大学",
+     "new_awards_5y": 73,
+     "direct_cost_kyen": 286700000,
+     "applications_5y": 250
+    },
+    {
+     "rank": 6,
+     "type": "国立大学",
+     "institution": "北海道大学",
+     "new_awards_5y": 58,
+     "direct_cost_kyen": 262700000,
+     "applications_5y": 148
+    },
+    {
+     "rank": 6,
+     "type": "国立大学",
+     "institution": "京都大学",
+     "new_awards_5y": 58,
+     "direct_cost_kyen": 221900000,
+     "applications_5y": 186
+    },
+    {
+     "rank": 8,
+     "type": "特殊法人・独立行政法人等",
+     "institution": "国立研究開発法人産業技術総合研究所",
+     "new_awards_5y": 50,
+     "direct_cost_kyen": 148900000,
+     "applications_5y": 138
+    },
+    {
+     "rank": 9,
+     "type": "国立大学",
+     "institution": "千葉大学",
+     "new_awards_5y": 44,
+     "direct_cost_kyen": 136900000,
+     "applications_5y": 161
+    },
+    {
+     "rank": 10,
+     "type": "国立大学",
+     "institution": "名古屋大学",
+     "new_awards_5y": 35,
+     "direct_cost_kyen": 119800000,
+     "applications_5y": 124
+    }
+   ]
+  }
+ ]
+}
