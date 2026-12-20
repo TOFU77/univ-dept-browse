@@ -1,0 +1,591 @@
+{
+ "_meta": {
+  "group_id": "business",
+  "group_name": "経営・商学・会計",
+  "description": "学科ごとの『全員が通る科目』（必修・選択必修の中心・入口の仕組み）と、それを概念にそろえたタグ。",
+  "method": "docs/curriculum-concepts.md",
+  "retrieved": "2026-12-20",
+  "note": "明治・経営学部と法政・経営学部は学部共通の必修のみで、学科別の必修がない（学科は学科専門科目の単位要件で分かれる）。そのため同じ学部の3学科は同じタグになる。"
+ },
+ "concepts": {
+  "mgmt-intro": "経営学の入門・概論",
+  "accounting": "簿記・会計学の入門",
+  "marketing": "マーケティング入門",
+  "finance": "ファイナンス・金融入門",
+  "micro": "ミクロ経済学（経済学入門を含む）",
+  "macro": "マクロ経済学",
+  "stats": "統計学",
+  "math": "数学（微積分・線形代数）",
+  "data-science": "データサイエンス・プログラミング・データ分析",
+  "business-law": "ビジネス法・法学入門",
+  "intro-seminar": "1年次の少人数演習（基礎演習・導入ゼミ）",
+  "seminar-thesis": "ゼミ・卒業論文（研究）が必修",
+  "commerce": "商業学・流通論",
+  "public-management": "公共経営学",
+  "international-business": "国際経営論",
+  "area-studies": "地域研究（どこか1地域を選ぶ）",
+  "english-medium": "英語で学ぶ専門科目が必修",
+  "design": "デザイン経営・協働デザインプロジェクト",
+  "tech": "テクノロジー基礎",
+  "political-economy": "社会経済学（政治経済学）",
+  "track-choice": "トラック・コース・領域を選ぶ",
+  "econ-history": "経済史・経営史",
+  "game-theory": "ゲーム理論",
+  "career": "キャリアデザイン科目が必修",
+  "field-spread": "複数分野にまたがって基幹科目を選ぶ"
+ },
+ "departments": [
+  {
+   "university": "waseda",
+   "faculty": "商学部",
+   "department": "商学部（学科区分なし）",
+   "year": 2024,
+   "required": [
+    "専門基礎科目28単位: 9つの必修と5科目中2科目の選択必修（基礎数学、基礎会計学、基礎経済学、ビジネス法入門、統計リテラシーα・β・γ、ビジネス概論、Pythonによるデータ解析／経営学、マーケティング論、金融入門、保険入門、基礎統計学）",
+    "基礎演習（1年春）",
+    "専門教育科目52単位: 経営・会計・マーケティング・ファイナンス・保険リスクマネジメント・ビジネスエコノミクスの6トラック"
+   ],
+   "tags": [
+    "math",
+    "accounting",
+    "micro",
+    "business-law",
+    "stats",
+    "data-science",
+    "intro-seminar",
+    "track-choice"
+   ],
+   "reference": [],
+   "note": "概要図では必修9科目と選択必修5科目の区別が科目ごとに明示されていない。選択必修側（経営学・マーケティング論・金融入門・保険入門）はタグにしていない。2024年度入学者からの新カリキュラム。",
+   "source_url": "https://www.waseda.jp/fcom/soc/assets/uploads/2024/03/11a714eef30cdf3f9eadd1db4dbef5d1-1.pdf"
+  },
+  {
+   "university": "keio",
+   "faculty": "商学部",
+   "department": "商学科",
+   "year": 2026,
+   "required": [
+    "基礎科目Ⅰ類（必修14単位）: 経済学基礎Ⅰ・Ⅱ、経営学基礎、商業学基礎、会計学基礎（基本簿記と財務諸表の見方）、微積分基礎、統計学基礎",
+    "基礎科目Ⅱ類（2単位以上）: 微積分、線形代数、確率論、ゲーム理論基礎",
+    "専攻科目Ⅰ類（選択必修8単位、2分野以上）: 経営学・商業学・会計学・経済学の各フィールド"
+   ],
+   "tags": [
+    "micro",
+    "mgmt-intro",
+    "commerce",
+    "accounting",
+    "math",
+    "stats",
+    "field-spread"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.students.keio.ac.jp/hy/class/registration/files/h_sho.pdf"
+  },
+  {
+   "university": "sophia",
+   "faculty": "経済学部",
+   "department": "経営学科",
+   "year": 2026,
+   "required": [
+    "A群必修: 経営学概論Ⅰ・Ⅱ",
+    "B群選択必修46単位: 経営英語・演習・戦略/組織/人事・ファイナンス・データ分析（経営データ分析入門、定量的データ分析、経営統計学）・マーケティング・会計（簿記会計学入門、会計データサイエンス論）ほか英語科目多数"
+   ],
+   "tags": [
+    "mgmt-intro",
+    "english-medium",
+    "field-spread"
+   ],
+   "reference": [
+    "経営学英語特修プログラム",
+    "SPSF（英語学位プログラム）"
+   ],
+   "note": "B群は範囲が広く、どの科目も全員必修ではないので、分野ごとのタグにしていない。",
+   "source_url": "https://piloti.sophia.ac.jp/assets/uploads/2026/03/b64b684a4ff8b1697f889eb826cae6d2.pdf"
+  },
+  {
+   "university": "tus",
+   "faculty": "経営学部",
+   "department": "経営学科",
+   "year": 2026,
+   "required": [
+    "専門基礎（必修）: 経営学入門および演習、マーケティング入門および演習、会計学入門および演習、ファイナンス入門および演習",
+    "基幹基礎（選択必修）: 統計学および演習、線形代数学および演習、微分積分学および演習",
+    "キャリアデザインA（必修）",
+    "ゼミナールA・B、卒業研究A・B（3〜4年）",
+    "経営戦略・マーケティング・会計ファイナンスなどの履修モデル（領域）"
+   ],
+   "tags": [
+    "mgmt-intro",
+    "marketing",
+    "accounting",
+    "finance",
+    "math",
+    "stats",
+    "career",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.tus.ac.jp/academics/faculty/firstyear_experience/pdf/keiei_man_2026.pdf"
+  },
+  {
+   "university": "tus",
+   "faculty": "経営学部",
+   "department": "ビジネスエコノミクス学科",
+   "year": 2026,
+   "required": [
+    "必修: ミクロ経済学1、マクロ経済学1、会計学概論",
+    "必修: 微分積分および演習1、線形代数および演習1、確率・統計および演習1",
+    "必修: データサイエンスの基礎1",
+    "選択必修: 経営学概論1、情報処理概論、データ処理法、マーケティング概論1"
+   ],
+   "tags": [
+    "micro",
+    "macro",
+    "accounting",
+    "math",
+    "stats",
+    "data-science"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.tus.ac.jp/academics/faculty/firstyear_experience/pdf/keiei_biz_2026.pdf"
+  },
+  {
+   "university": "tus",
+   "faculty": "経営学部",
+   "department": "国際デザイン経営学科",
+   "year": 2026,
+   "required": [
+    "必修: 国際デザイン経営概論、コ・デザインプロジェクト、テック基礎、経営学入門",
+    "必修: 線形代数学および演習1・2、微分積分学および演習1・2",
+    "必修: 情報基礎および演習1"
+   ],
+   "tags": [
+    "design",
+    "tech",
+    "mgmt-intro",
+    "math",
+    "data-science"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.tus.ac.jp/academics/faculty/firstyear_experience/pdf/keiei_idm_2026.pdf"
+  },
+  {
+   "university": "meiji",
+   "faculty": "商学部",
+   "department": "商学科",
+   "year": 2027,
+   "required": [
+    "基礎演習（1年、必修）",
+    "基本科目: ミクロ経済学、マクロ経済学、商業総論、経営学総論、簿記学、会計学総論、統計学、金融総論、貿易総論、商学研究入門ほか",
+    "2年次から7コースに分かれる。ダブル・コア（2つのゼミを同時に履修できる）"
+   ],
+   "tags": [
+    "intro-seminar",
+    "track-choice"
+   ],
+   "reference": [],
+   "note": "ガイドブックの体系図では必修・選択必修を記号で示しているが、PDFから記号を読み取れなかった。本文で必修と明記された基礎演習とコース制のみタグにした。",
+   "source_url": "https://www.meiji.ac.jp/koho/guidebook/undergraduate/2027_02_shogaku.pdf"
+  },
+  {
+   "university": "meiji",
+   "faculty": "経営学部",
+   "department": "経営学科",
+   "year": 2026,
+   "required": [
+    "学部必修（3学科共通）: 経営総論、経営学、会計学、公共経営学、近代経済学A・B",
+    "学科別の必修科目はない（2年次から学科に分かれる）"
+   ],
+   "tags": [
+    "mgmt-intro",
+    "accounting",
+    "public-management",
+    "micro"
+   ],
+   "reference": [],
+   "note": "学部共通の必修のみ。3学科とも同じタグ。",
+   "source_url": "https://www.meiji.ac.jp/keiei/6t5h7p00003aht05-att/20260401_Curriculum_map_2026.pdf"
+  },
+  {
+   "university": "meiji",
+   "faculty": "経営学部",
+   "department": "会計学科",
+   "year": 2026,
+   "required": [
+    "学部必修（3学科共通）: 経営総論、経営学、会計学、公共経営学、近代経済学A・B",
+    "学科別の必修科目はない（2年次から学科に分かれる）"
+   ],
+   "tags": [
+    "mgmt-intro",
+    "accounting",
+    "public-management",
+    "micro"
+   ],
+   "reference": [],
+   "note": "学部共通の必修のみ。3学科とも同じタグ。",
+   "source_url": "https://www.meiji.ac.jp/keiei/6t5h7p00003aht05-att/20260401_Curriculum_map_2026.pdf"
+  },
+  {
+   "university": "meiji",
+   "faculty": "経営学部",
+   "department": "公共経営学科",
+   "year": 2026,
+   "required": [
+    "学部必修（3学科共通）: 経営総論、経営学、会計学、公共経営学、近代経済学A・B",
+    "学科別の必修科目はない（2年次から学科に分かれる）"
+   ],
+   "tags": [
+    "mgmt-intro",
+    "accounting",
+    "public-management",
+    "micro"
+   ],
+   "reference": [],
+   "note": "学部共通の必修のみ。3学科とも同じタグ。",
+   "source_url": "https://www.meiji.ac.jp/keiei/6t5h7p00003aht05-att/20260401_Curriculum_map_2026.pdf"
+  },
+  {
+   "university": "aoyama",
+   "faculty": "経営学部",
+   "department": "経営学科",
+   "year": 2026,
+   "required": [
+    "A群必修8単位: マネジメント基礎A・B、アカウンティング基礎Ⅰ・Ⅱ",
+    "選択必修: B群基幹科目16単位、C群グローバル関連科目6単位（International Business English ほか英語講義）、D群経営学科専門科目28単位"
+   ],
+   "tags": [
+    "mgmt-intro",
+    "accounting",
+    "english-medium"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.aoyama.ac.jp/wp-content/uploads/2026/03/2026授業要覧-経営学部.pdf"
+  },
+  {
+   "university": "aoyama",
+   "faculty": "経営学部",
+   "department": "マーケティング学科",
+   "year": 2026,
+   "required": [
+    "A群必修8単位: マーケティング・ベーシックスA・B、マーケティング論Ⅰ・Ⅱ",
+    "B群の準必修: アカウンティング基礎Ⅰ・Ⅱ、ミクロ経済学基礎Ⅰ・Ⅱ",
+    "選択必修: B群16単位、C群グローバル関連科目6単位、D群8単位、E群マーケティング学科専門科目24単位"
+   ],
+   "tags": [
+    "marketing",
+    "accounting",
+    "micro",
+    "english-medium"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.aoyama.ac.jp/wp-content/uploads/2026/03/2026授業要覧-経営学部.pdf"
+  },
+  {
+   "university": "rikkyo",
+   "faculty": "経済学部",
+   "department": "会計ファイナンス学科",
+   "year": 2026,
+   "required": [
+    "必修: 簿記1・2、会計学1・2、社会経済学入門、ミクロ経済学入門、マクロ経済学入門",
+    "基本選択: 社会経済学1・2"
+   ],
+   "tags": [
+    "accounting",
+    "political-economy",
+    "micro",
+    "macro"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.rikkyo.ac.jp/about/disclosure/educational_policy/qo9edr000000ebml-att/economics_department_03.pdf"
+  },
+  {
+   "university": "rikkyo",
+   "faculty": "経営学部",
+   "department": "経営学科",
+   "year": 2026,
+   "required": [
+    "必修: 経営学入門、経済学入門、会計学入門"
+   ],
+   "tags": [
+    "mgmt-intro",
+    "micro",
+    "accounting"
+   ],
+   "reference": [
+    "BLP（ビジネス・リーダーシップ・プログラム）BL1〜BL4: 経営学科の基幹科目（他学科では自由科目）。カリキュラム・マップ上の区分は選択"
+   ],
+   "note": "学科の看板であるBLPは、マップ上は必修ではないためタグにしていない。",
+   "source_url": "https://www.rikkyo.ac.jp/about/disclosure/educational_policy/qo9edr000000eeim-att/business_department_01.pdf"
+  },
+  {
+   "university": "rikkyo",
+   "faculty": "経営学部",
+   "department": "国際経営学科",
+   "year": 2026,
+   "required": [
+    "必修: 経営学入門、経済学入門、会計学入門"
+   ],
+   "tags": [
+    "mgmt-intro",
+    "micro",
+    "accounting"
+   ],
+   "reference": [
+    "BBL（バイリンガル・ビジネスリーダー・プログラム）: Overseas EAP、Introduction to BBL、ESP-A・B、Business Project。国際経営学科の基幹科目。マップ上の区分は選択"
+   ],
+   "note": "学科の看板であるBBLは、マップ上は必修ではないためタグにしていない。",
+   "source_url": "https://www.rikkyo.ac.jp/about/disclosure/educational_policy/qo9edr000000eeim-att/business_department_02.pdf"
+  },
+  {
+   "university": "chuo",
+   "faculty": "商学部",
+   "department": "経営学科",
+   "year": 2026,
+   "required": [
+    "商学部スタンダード科目22単位必修: ミクロ経済学・マクロ経済学（4単位）、マネジメント入門（4単位）、ほかの入門3つのうち（4単位）、統計入門/社会調査入門/数学入門（2単位）、ベーシック演習Ⅰ・Ⅱ",
+    "経営系32単位必修: 経営学（市場・戦略）/（組織・情報）/（社会・環境）から8単位ほか",
+    "演習論文"
+   ],
+   "tags": [
+    "micro",
+    "macro",
+    "mgmt-intro",
+    "intro-seminar",
+    "field-spread"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.chuo-u.ac.jp/uploads/2026/04/academics_faculties_commerce_guide_curriculum_01.pdf"
+  },
+  {
+   "university": "chuo",
+   "faculty": "商学部",
+   "department": "会計学科",
+   "year": 2026,
+   "required": [
+    "商学部スタンダード科目22単位必修: ミクロ経済学・マクロ経済学（4単位）、アカウンティング入門（4単位）、ほかの入門3つのうち（4単位）、統計入門/社会調査入門/数学入門（2単位）、ベーシック演習Ⅰ・Ⅱ",
+    "会計系32単位必修: 財務会計論・原価計算論（8単位）ほか",
+    "演習論文"
+   ],
+   "tags": [
+    "micro",
+    "macro",
+    "accounting",
+    "intro-seminar"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.chuo-u.ac.jp/uploads/2026/04/academics_faculties_commerce_guide_curriculum_02.pdf"
+  },
+  {
+   "university": "chuo",
+   "faculty": "商学部",
+   "department": "国際マーケティング学科",
+   "year": 2026,
+   "required": [
+    "商学部スタンダード科目22単位必修: ミクロ経済学・マクロ経済学（4単位）、マーケティング入門（4単位）、ほかの入門3つのうち（4単位）、統計入門/社会調査入門/数学入門（2単位）、ベーシック演習Ⅰ・Ⅱ",
+    "国際マーケティング系32単位必修: 流通論・貿易論（8単位）ほか",
+    "地域経済論（アメリカ・ヨーロッパ・中国・東南アジア）から4単位",
+    "演習論文"
+   ],
+   "tags": [
+    "micro",
+    "macro",
+    "marketing",
+    "commerce",
+    "area-studies",
+    "intro-seminar"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.chuo-u.ac.jp/uploads/2026/04/academics_faculties_commerce_guide_curriculum_03.pdf"
+  },
+  {
+   "university": "chuo",
+   "faculty": "商学部",
+   "department": "金融学科",
+   "year": 2026,
+   "required": [
+    "商学部スタンダード科目22単位必修: ミクロ経済学・マクロ経済学（4単位）、マネー＆ファイナンス入門（4単位）、ほかの入門3つのうち（4単位）、統計入門/社会調査入門/数学入門（2単位）、ベーシック演習Ⅰ・Ⅱ",
+    "金融系32単位必修: ファイナンス論・金融システム論・金融市場論（12単位）ほか",
+    "演習論文"
+   ],
+   "tags": [
+    "micro",
+    "macro",
+    "finance",
+    "intro-seminar"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.chuo-u.ac.jp/uploads/2026/04/academics_faculties_commerce_guide_curriculum_04.pdf"
+  },
+  {
+   "university": "chuo",
+   "faculty": "国際経営学部",
+   "department": "国際経営学科",
+   "year": 2023,
+   "required": [
+    "GLOMACスタンダード28単位必修: 経営学入門、経済学入門、戦略経営論、ミクロ経済学、国際経営論、経営統計入門、国際関係論",
+    "数量分析4単位必修: データサイエンス、経営数学、データ分析ほか",
+    "8単位必修: 経営組織論、人的資源管理論、マーケティング戦略、財務会計論、コーポレートファイナンス論、管理会計論",
+    "地域研究（日本・中国・東南アジア・アメリカ・ヨーロッパ）からいずれかの地域で4単位",
+    "専門演習6単位必修",
+    "英語12単位必修（アカデミック英語）"
+   ],
+   "tags": [
+    "mgmt-intro",
+    "micro",
+    "international-business",
+    "stats",
+    "data-science",
+    "area-studies",
+    "seminar-thesis",
+    "english-medium"
+   ],
+   "reference": [],
+   "note": "「2023年度以降入学生用」の一覧表。",
+   "source_url": "https://www.chuo-u.ac.jp/uploads/2026/03/academics_faculties_globalmanagement_guide_curriculum_map_04_01.pdf"
+  },
+  {
+   "university": "hosei",
+   "faculty": "経営学部",
+   "department": "経営学科",
+   "year": null,
+   "required": [
+    "専門入門科目100番台（10コマ中7コマ以上の選択必修）: 組織論入門、戦略論入門、マーケティング入門、ファイナンス入門、簿記入門Ⅰ/Ⅱ、経済学入門、統計学入門、情報学入門Ⅰ/Ⅱ",
+    "専門入門科目200番台（2コマ以上）: 会計学入門Ⅰ/Ⅱ、ミクロ経済学入門Ⅰ/Ⅱ、基礎統計学Ⅰ/Ⅱ、情報学基礎",
+    "グローバル・ビジネス/GBP科目から1コマ以上",
+    "学科専門科目: 自学科の専門分野（組織、人材、会計）から一定単位"
+   ],
+   "tags": [
+    "field-spread"
+   ],
+   "reference": [],
+   "note": "入門10コマから7コマを選ぶ方式で、どの科目も全員必修ではない。3学科とも共通の仕組みで、学科は専門分野の単位要件で分かれる。ページに年度の記載なし。",
+   "source_url": "https://www.hosei.ac.jp/keiei/gakka/20140401284"
+  },
+  {
+   "university": "hosei",
+   "faculty": "経営学部",
+   "department": "経営戦略学科",
+   "year": null,
+   "required": [
+    "専門入門科目100番台（10コマ中7コマ以上の選択必修）: 組織論入門、戦略論入門、マーケティング入門、ファイナンス入門、簿記入門Ⅰ/Ⅱ、経済学入門、統計学入門、情報学入門Ⅰ/Ⅱ",
+    "専門入門科目200番台（2コマ以上）: 会計学入門Ⅰ/Ⅱ、ミクロ経済学入門Ⅰ/Ⅱ、基礎統計学Ⅰ/Ⅱ、情報学基礎",
+    "グローバル・ビジネス/GBP科目から1コマ以上",
+    "学科専門科目: 自学科の専門分野（国際経営戦略、経営史、経営分析）から一定単位"
+   ],
+   "tags": [
+    "field-spread"
+   ],
+   "reference": [],
+   "note": "入門10コマから7コマを選ぶ方式で、どの科目も全員必修ではない。3学科とも共通の仕組みで、学科は専門分野の単位要件で分かれる。ページに年度の記載なし。",
+   "source_url": "https://www.hosei.ac.jp/keiei/gakka/20140401284"
+  },
+  {
+   "university": "hosei",
+   "faculty": "経営学部",
+   "department": "市場経営学科",
+   "year": null,
+   "required": [
+    "専門入門科目100番台（10コマ中7コマ以上の選択必修）: 組織論入門、戦略論入門、マーケティング入門、ファイナンス入門、簿記入門Ⅰ/Ⅱ、経済学入門、統計学入門、情報学入門Ⅰ/Ⅱ",
+    "専門入門科目200番台（2コマ以上）: 会計学入門Ⅰ/Ⅱ、ミクロ経済学入門Ⅰ/Ⅱ、基礎統計学Ⅰ/Ⅱ、情報学基礎",
+    "グローバル・ビジネス/GBP科目から1コマ以上",
+    "学科専門科目: 自学科の専門分野（マーケティング、ファイナンス、情報・技術）から一定単位"
+   ],
+   "tags": [
+    "field-spread"
+   ],
+   "reference": [],
+   "note": "入門10コマから7コマを選ぶ方式で、どの科目も全員必修ではない。3学科とも共通の仕組みで、学科は専門分野の単位要件で分かれる。ページに年度の記載なし。",
+   "source_url": "https://www.hosei.ac.jp/keiei/gakka/20140401284"
+  },
+  {
+   "university": "hosei",
+   "faculty": "経済学部",
+   "department": "現代ビジネス学科",
+   "year": 2026,
+   "required": [
+    "入門ゼミ（必修）",
+    "専門教育科目の必修: 企業と経済・基礎A・B"
+   ],
+   "tags": [
+    "intro-seminar"
+   ],
+   "reference": [],
+   "note": "選択必修の具体的な科目名は履修要綱にあり、このガイダンス資料には載っていない。",
+   "source_url": "https://www.hosei.ac.jp/application/files/7317/7494/6884/2026.pdf"
+  },
+  {
+   "university": "gakushuin",
+   "faculty": "経済学部",
+   "department": "経営学科",
+   "year": null,
+   "required": [
+    "選択必修科目A群: 経営入門演習、経営組織論、経営管理論、経営戦略、経営史、マーケティング、人的資源論、英語で学ぶ経営理論など",
+    "選択必修科目B群: 演習、簿記論、生産システム、多国籍企業論など"
+   ],
+   "tags": [
+    "field-spread"
+   ],
+   "reference": [],
+   "note": "公式ページは「など」付きの例示で、全員必修の科目は確認できない。経営入門演習は1年生から開講とあるが必修とは書かれていない。",
+   "source_url": "https://www.univ.gakushuin.ac.jp/eco/about/management/curriculum/"
+  },
+  {
+   "university": "utokyo",
+   "faculty": "経済学部",
+   "department": "経営学科",
+   "year": 2025,
+   "required": [
+    "専門科目1（選択必修20単位、経済学科と共通）: ミクロ経済学、マクロ経済学、統計、経営、経済史、ファイナンス、ゲーム理論、会計",
+    "専門科目3（選択必修18単位）: 経営科学Ⅰ、国際経営Ⅰ、ICTマネジメントⅠ、技術経営Ⅰ、フード・システムⅠ、グローバル・ベンチャリングⅠ、計量経済学Ⅰ、経済学のための数学、産業組織Ⅰ、生産システムⅠ、経営戦略Ⅰ、雇用システムⅠ、経営史Ⅰ、日本経営史Ⅰ、マーケティングⅠ、経営管理Ⅰ、財務会計Ⅰ、管理会計Ⅰ、経営財務Ⅰ、国際経済Ⅱ"
+   ],
+   "tags": [
+    "micro",
+    "macro",
+    "stats",
+    "mgmt-intro",
+    "accounting",
+    "finance",
+    "game-theory",
+    "econ-history"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.student.e.u-tokyo.ac.jp/gakubu/gakububinran2025.pdf"
+  },
+  {
+   "university": "hitotsubashi",
+   "faculty": "商学部",
+   "department": "商学部（学科区分なし）",
+   "year": 2026,
+   "required": [
+    "1年次必修の入門科目5つ: 経営学入門、マーケティング入門、会計学入門、金融入門、ビジネス・エコノミクス入門",
+    "導入ゼミナールⅠ（春夏）・Ⅱ（秋冬）必修、前期ゼミ・後期ゼミまで4年間ゼミが必修"
+   ],
+   "tags": [
+    "mgmt-intro",
+    "marketing",
+    "accounting",
+    "finance",
+    "micro",
+    "intro-seminar",
+    "seminar-thesis"
+   ],
+   "reference": [
+    "アドバンス・プログラム、SSP・DDP（選考制サブプログラム）"
+   ],
+   "note": null,
+   "source_url": "https://www.hit-u.ac.jp/kyomu/newstudents/pdf/R8_BU_guidance.pdf"
+  }
+ ]
+}
