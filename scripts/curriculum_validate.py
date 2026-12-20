@@ -8,14 +8,14 @@ d=json.load(open(os.path.join(REPO,f"data/curriculum/{g}.json")))
 C=d.get("concepts",{}); errs=[]; filled=0
 for x in d["departments"]:
   name=f"{x['university']} {x['faculty']} {x['department']}"
-  for t in x.get("tags",[]):
+  for t in x.get("tags",[])+x.get("weak_tags",[]):
     if t not in C: errs.append(f"{name}: 未定義のタグ {t}")
   if x.get("tags"):
     filled+=1
     if not x.get("source_url"): errs.append(f"{name}: source_url がない")
     if not x.get("required"): errs.append(f"{name}: required（根拠の科目）がない")
   elif not x.get("note"): errs.append(f"{name}: 未記入（未取得なら note に理由を書く）")
-unused=[t for t in C if not any(t in x.get("tags",[]) for x in d["departments"])]
+unused=[t for t in C if not any(t in x.get("tags",[])+x.get("weak_tags",[]) for x in d["departments"])]
 print(f"{g}: {filled}/{len(d['departments'])} 学科記入済み")
 if unused: print("使われていない概念:", ", ".join(unused))
 for e in errs: print("NG", e)

@@ -5,7 +5,8 @@
   "description": "学科ごとの『全員が通る科目』（必修・選択必修の中心・入口の仕組み）と、それを概念にそろえたタグ。",
   "method": "docs/curriculum-concepts.md",
   "retrieved": "2026-12-20",
-  "note": "明治・経営学部と法政・経営学部は学部共通の必修のみで、学科別の必修がない（学科は学科専門科目の単位要件で分かれる）。そのため同じ学部の3学科は同じタグになる。"
+  "note": "明治・経営学部と法政・経営学部は学部共通の必修のみで、学科別の必修がない（学科は学科専門科目の単位要件で分かれる）。そのため同じ学部の3学科は同じタグになる。",
+  "weak_tags": "weak_tags は学科別の必修がない学部で、学科専門科目群（その中から一定単位を選ぶ）の分野を表す弱いタグ（2026-12-20 ユーザー決定）。"
  },
  "concepts": {
   "mgmt-intro": "経営学の入門・概論",
@@ -32,7 +33,13 @@
   "econ-history": "経済史・経営史",
   "game-theory": "ゲーム理論",
   "career": "キャリアデザイン科目が必修",
-  "field-spread": "複数分野にまたがって基幹科目を選ぶ"
+  "field-spread": "複数分野にまたがって基幹科目を選ぶ",
+  "org-hr": "組織・人材のマネジメント",
+  "strategy": "経営戦略・イノベーション",
+  "financial-reporting": "財務会計・監査・会計基準",
+  "public-nonprofit": "行政・NPO・社会的企業の経営",
+  "business-analysis": "経営史・経営分析",
+  "info-tech": "情報・技術のマネジメント"
  },
  "departments": [
   {
@@ -198,7 +205,8 @@
    "year": 2026,
    "required": [
     "学部必修（3学科共通）: 経営総論、経営学、会計学、公共経営学、近代経済学A・B",
-    "学科別の必修科目はない（2年次から学科に分かれる）"
+    "学科別の必修科目はない（2年次から学科に分かれる）",
+    "学科専門科目: 企業論、経営管理論、経営戦略論、イノベーション・マネジメント、マーケティング・マネジメント、雇用関係論、能力開発論ほか（選択必修の範囲）"
    ],
    "tags": [
     "mgmt-intro",
@@ -208,7 +216,12 @@
    ],
    "reference": [],
    "note": "学部共通の必修のみ。3学科とも同じタグ。",
-   "source_url": "https://www.meiji.ac.jp/keiei/6t5h7p00003aht05-att/20260401_Curriculum_map_2026.pdf"
+   "source_url": "https://www.meiji.ac.jp/keiei/6t5h7p00003aht05-att/20260401_Curriculum_map_2026.pdf",
+   "weak_tags": [
+    "org-hr",
+    "strategy",
+    "marketing"
+   ]
   },
   {
    "university": "meiji",
@@ -217,7 +230,8 @@
    "year": 2026,
    "required": [
     "学部必修（3学科共通）: 経営総論、経営学、会計学、公共経営学、近代経済学A・B",
-    "学科別の必修科目はない（2年次から学科に分かれる）"
+    "学科別の必修科目はない（2年次から学科に分かれる）",
+    "学科専門科目: 財務会計総論、管理会計総論、中級・上級簿記論、財務諸表論、現代会計基準論、監査論、国際財務報告論ほか（選択必修の範囲）"
    ],
    "tags": [
     "mgmt-intro",
@@ -227,7 +241,10 @@
    ],
    "reference": [],
    "note": "学部共通の必修のみ。3学科とも同じタグ。",
-   "source_url": "https://www.meiji.ac.jp/keiei/6t5h7p00003aht05-att/20260401_Curriculum_map_2026.pdf"
+   "source_url": "https://www.meiji.ac.jp/keiei/6t5h7p00003aht05-att/20260401_Curriculum_map_2026.pdf",
+   "weak_tags": [
+    "financial-reporting"
+   ]
   },
   {
    "university": "meiji",
@@ -236,7 +253,8 @@
    "year": 2026,
    "required": [
     "学部必修（3学科共通）: 経営総論、経営学、会計学、公共経営学、近代経済学A・B",
-    "学科別の必修科目はない（2年次から学科に分かれる）"
+    "学科別の必修科目はない（2年次から学科に分かれる）",
+    "学科専門科目: 行政経営論、公共思想論、地域公共論、公共マーケティング論、非営利組織論、社会的企業論、NPO経営戦略論、ソーシャル・ファイナンス論ほか（選択必修の範囲）"
    ],
    "tags": [
     "mgmt-intro",
@@ -246,7 +264,10 @@
    ],
    "reference": [],
    "note": "学部共通の必修のみ。3学科とも同じタグ。",
-   "source_url": "https://www.meiji.ac.jp/keiei/6t5h7p00003aht05-att/20260401_Curriculum_map_2026.pdf"
+   "source_url": "https://www.meiji.ac.jp/keiei/6t5h7p00003aht05-att/20260401_Curriculum_map_2026.pdf",
+   "weak_tags": [
+    "public-nonprofit"
+   ]
   },
   {
    "university": "aoyama",
@@ -470,7 +491,11 @@
    ],
    "reference": [],
    "note": "入門10コマから7コマを選ぶ方式で、どの科目も全員必修ではない。3学科とも共通の仕組みで、学科は専門分野の単位要件で分かれる。ページに年度の記載なし。",
-   "source_url": "https://www.hosei.ac.jp/keiei/gakka/20140401284"
+   "source_url": "https://www.hosei.ac.jp/keiei/gakka/20140401284",
+   "weak_tags": [
+    "org-hr",
+    "financial-reporting"
+   ]
   },
   {
    "university": "hosei",
@@ -488,7 +513,12 @@
    ],
    "reference": [],
    "note": "入門10コマから7コマを選ぶ方式で、どの科目も全員必修ではない。3学科とも共通の仕組みで、学科は専門分野の単位要件で分かれる。ページに年度の記載なし。",
-   "source_url": "https://www.hosei.ac.jp/keiei/gakka/20140401284"
+   "source_url": "https://www.hosei.ac.jp/keiei/gakka/20140401284",
+   "weak_tags": [
+    "strategy",
+    "international-business",
+    "business-analysis"
+   ]
   },
   {
    "university": "hosei",
@@ -506,7 +536,12 @@
    ],
    "reference": [],
    "note": "入門10コマから7コマを選ぶ方式で、どの科目も全員必修ではない。3学科とも共通の仕組みで、学科は専門分野の単位要件で分かれる。ページに年度の記載なし。",
-   "source_url": "https://www.hosei.ac.jp/keiei/gakka/20140401284"
+   "source_url": "https://www.hosei.ac.jp/keiei/gakka/20140401284",
+   "weak_tags": [
+    "marketing",
+    "finance",
+    "info-tech"
+   ]
   },
   {
    "university": "hosei",

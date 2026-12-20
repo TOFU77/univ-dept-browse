@@ -1,0 +1,199 @@
+{
+ "_meta": {
+  "group_id": "law",
+  "group_name": "法学",
+  "description": "学科ごとの『全員が通る科目』（必修・選択必修の中心・入口の仕組み）と、それを概念にそろえたタグ。",
+  "method": "docs/curriculum-concepts.md",
+  "retrieved": null
+ },
+ "concepts": {},
+ "departments": [
+  {
+   "university": "waseda",
+   "faculty": "法学部",
+   "department": "法学部（学科区分なし）",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": null,
+   "source_url": null
+  },
+  {
+   "university": "keio",
+   "faculty": "法学部",
+   "department": "法律学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": null,
+   "source_url": null
+  },
+  {
+   "university": "sophia",
+   "faculty": "法学部",
+   "department": "法律学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": null,
+   "source_url": null
+  },
+  {
+   "university": "sophia",
+   "faculty": "法学部",
+   "department": "国際関係法学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": null,
+   "source_url": null
+  },
+  {
+   "university": "sophia",
+   "faculty": "法学部",
+   "department": "地球環境法学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": null,
+   "source_url": null
+  },
+  {
+   "university": "meiji",
+   "faculty": "法学部",
+   "department": "法律学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": null,
+   "source_url": null
+  },
+  {
+   "university": "aoyama",
+   "faculty": "法学部",
+   "department": "法学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": null,
+   "source_url": null
+  },
+  {
+   "university": "aoyama",
+   "faculty": "法学部",
+   "department": "ヒューマンライツ学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": null,
+   "source_url": null
+  },
+  {
+   "university": "rikkyo",
+   "faculty": "法学部",
+   "department": "法学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": null,
+   "source_url": null
+  },
+  {
+   "university": "rikkyo",
+   "faculty": "法学部",
+   "department": "国際ビジネス法学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": null,
+   "source_url": null
+  },
+  {
+   "university": "chuo",
+   "faculty": "法学部",
+   "department": "法律学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": null,
+   "source_url": null
+  },
+  {
+   "university": "chuo",
+   "faculty": "法学部",
+   "department": "国際企業関係法学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": null,
+   "source_url": null
+  },
+  {
+   "university": "hosei",
+   "faculty": "法学部",
+   "department": "法律学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": null,
+   "source_url": null
+  },
+  {
+   "university": "gakushuin",
+   "faculty": "法学部",
+   "department": "法学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": null,
+   "source_url": null
+  },
+  {
+   "university": "utokyo",
+   "faculty": "法学部",
+   "department": "第一類（法学総合コース）",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": null,
+   "source_url": null
+  },
+  {
+   "university": "utokyo",
+   "faculty": "法学部",
+   "department": "第二類（法律プロフェッション・コース）",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": null,
+   "source_url": null
+  },
+  {
+   "university": "hitotsubashi",
+   "faculty": "法学部",
+   "department": "法学部（学科区分なし）",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": null,
+   "source_url": null
+  }
+ ]
+}

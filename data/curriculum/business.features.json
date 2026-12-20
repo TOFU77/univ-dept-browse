@@ -5,7 +5,8 @@
   "description": "学科ごとの『全員が通る科目』（必修・選択必修の中心・入口の仕組み）と、それを概念にそろえたタグ。",
   "method": "docs/curriculum-concepts.md",
   "retrieved": "2026-12-20",
-  "note": "明治・経営学部と法政・経営学部は学部共通の必修のみで、学科別の必修がない（学科は学科専門科目の単位要件で分かれる）。そのため同じ学部の3学科は同じタグになる。"
+  "note": "明治・経営学部と法政・経営学部は学部共通の必修のみで、学科別の必修がない（学科は学科専門科目の単位要件で分かれる）。そのため同じ学部の3学科は同じタグになる。",
+  "weak_tags": "weak_tags は学科別の必修がない学部で、学科専門科目群（その中から一定単位を選ぶ）の分野を表す弱いタグ（2026-12-20 ユーザー決定）。"
  },
  "concepts": {
   "mgmt-intro": "経営学の入門・概論",
@@ -32,7 +33,13 @@
   "econ-history": "経済史・経営史",
   "game-theory": "ゲーム理論",
   "career": "キャリアデザイン科目が必修",
-  "field-spread": "複数分野にまたがって基幹科目を選ぶ"
+  "field-spread": "複数分野にまたがって基幹科目を選ぶ",
+  "org-hr": "組織・人材のマネジメント",
+  "strategy": "経営戦略・イノベーション",
+  "financial-reporting": "財務会計・監査・会計基準",
+  "public-nonprofit": "行政・NPO・社会的企業の経営",
+  "business-analysis": "経営史・経営分析",
+  "info-tech": "情報・技術のマネジメント"
  },
  "departments": [
   {
@@ -80,6 +87,7 @@
      "departments_with_it": 5
     }
    ],
+   "weak_features": [],
    "shared_with_some": [
     {
      "concept": "stats",
@@ -132,6 +140,7 @@
      "departments_with_it": 5
     }
    ],
+   "weak_features": [],
    "shared_with_some": [
     {
      "concept": "stats",
@@ -182,6 +191,7 @@
      "departments_with_it": 4
     }
    ],
+   "weak_features": [],
    "shared_with_some": [
     {
      "concept": "field-spread",
@@ -247,6 +257,7 @@
      "departments_with_it": 5
     }
    ],
+   "weak_features": [],
    "shared_with_some": [
     {
      "concept": "stats",
@@ -299,6 +310,7 @@
      "departments_with_it": 5
     }
    ],
+   "weak_features": [],
    "shared_with_some": [
     {
      "concept": "stats",
@@ -359,6 +371,7 @@
      "departments_with_it": 5
     }
    ],
+   "weak_features": [],
    "shared_with_some": [
     {
      "concept": "mgmt-intro",
@@ -391,6 +404,7 @@
      "departments_with_it": 2
     }
    ],
+   "weak_features": [],
    "shared_with_some": [
     {
      "concept": "intro-seminar",
@@ -406,7 +420,8 @@
    "year": 2026,
    "required": [
     "学部必修（3学科共通）: 経営総論、経営学、会計学、公共経営学、近代経済学A・B",
-    "学科別の必修科目はない（2年次から学科に分かれる）"
+    "学科別の必修科目はない（2年次から学科に分かれる）",
+    "学科専門科目: 企業論、経営管理論、経営戦略論、イノベーション・マネジメント、マーケティング・マネジメント、雇用関係論、能力開発論ほか（選択必修の範囲）"
    ],
    "tags": [
     "mgmt-intro",
@@ -417,11 +432,28 @@
    "reference": [],
    "note": "学部共通の必修のみ。3学科とも同じタグ。",
    "source_url": "https://www.meiji.ac.jp/keiei/6t5h7p00003aht05-att/20260401_Curriculum_map_2026.pdf",
+   "weak_tags": [
+    "org-hr",
+    "strategy",
+    "marketing"
+   ],
    "features": [
     {
      "concept": "public-management",
      "label": "公共経営学",
      "departments_with_it": 3
+    }
+   ],
+   "weak_features": [
+    {
+     "concept": "org-hr",
+     "label": "組織・人材のマネジメント",
+     "departments_with_it": 2
+    },
+    {
+     "concept": "strategy",
+     "label": "経営戦略・イノベーション",
+     "departments_with_it": 2
     }
    ],
    "shared_with_some": [
@@ -444,7 +476,8 @@
    "year": 2026,
    "required": [
     "学部必修（3学科共通）: 経営総論、経営学、会計学、公共経営学、近代経済学A・B",
-    "学科別の必修科目はない（2年次から学科に分かれる）"
+    "学科別の必修科目はない（2年次から学科に分かれる）",
+    "学科専門科目: 財務会計総論、管理会計総論、中級・上級簿記論、財務諸表論、現代会計基準論、監査論、国際財務報告論ほか（選択必修の範囲）"
    ],
    "tags": [
     "mgmt-intro",
@@ -455,11 +488,21 @@
    "reference": [],
    "note": "学部共通の必修のみ。3学科とも同じタグ。",
    "source_url": "https://www.meiji.ac.jp/keiei/6t5h7p00003aht05-att/20260401_Curriculum_map_2026.pdf",
+   "weak_tags": [
+    "financial-reporting"
+   ],
    "features": [
     {
      "concept": "public-management",
      "label": "公共経営学",
      "departments_with_it": 3
+    }
+   ],
+   "weak_features": [
+    {
+     "concept": "financial-reporting",
+     "label": "財務会計・監査・会計基準",
+     "departments_with_it": 2
     }
    ],
    "shared_with_some": [
@@ -482,7 +525,8 @@
    "year": 2026,
    "required": [
     "学部必修（3学科共通）: 経営総論、経営学、会計学、公共経営学、近代経済学A・B",
-    "学科別の必修科目はない（2年次から学科に分かれる）"
+    "学科別の必修科目はない（2年次から学科に分かれる）",
+    "学科専門科目: 行政経営論、公共思想論、地域公共論、公共マーケティング論、非営利組織論、社会的企業論、NPO経営戦略論、ソーシャル・ファイナンス論ほか（選択必修の範囲）"
    ],
    "tags": [
     "mgmt-intro",
@@ -493,11 +537,21 @@
    "reference": [],
    "note": "学部共通の必修のみ。3学科とも同じタグ。",
    "source_url": "https://www.meiji.ac.jp/keiei/6t5h7p00003aht05-att/20260401_Curriculum_map_2026.pdf",
+   "weak_tags": [
+    "public-nonprofit"
+   ],
    "features": [
     {
      "concept": "public-management",
      "label": "公共経営学",
      "departments_with_it": 3
+    }
+   ],
+   "weak_features": [
+    {
+     "concept": "public-nonprofit",
+     "label": "行政・NPO・社会的企業の経営",
+     "departments_with_it": 1
     }
    ],
    "shared_with_some": [
@@ -537,6 +591,7 @@
      "departments_with_it": 4
     }
    ],
+   "weak_features": [],
    "shared_with_some": [
     {
      "concept": "mgmt-intro",
@@ -581,6 +636,7 @@
      "departments_with_it": 4
     }
    ],
+   "weak_features": [],
    "shared_with_some": [
     {
      "concept": "accounting",
@@ -614,6 +670,7 @@
      "departments_with_it": 1
     }
    ],
+   "weak_features": [],
    "shared_with_some": [
     {
      "concept": "macro",
@@ -646,6 +703,7 @@
    "note": "学科の看板であるBLPは、マップ上は必修ではないためタグにしていない。",
    "source_url": "https://www.rikkyo.ac.jp/about/disclosure/educational_policy/qo9edr000000eeim-att/business_department_01.pdf",
    "features": [],
+   "weak_features": [],
    "shared_with_some": [
     {
      "concept": "mgmt-intro",
@@ -678,6 +736,7 @@
    "note": "学科の看板であるBBLは、マップ上は必修ではないためタグにしていない。",
    "source_url": "https://www.rikkyo.ac.jp/about/disclosure/educational_policy/qo9edr000000eeim-att/business_department_02.pdf",
    "features": [],
+   "weak_features": [],
    "shared_with_some": [
     {
      "concept": "mgmt-intro",
@@ -712,6 +771,7 @@
    "note": null,
    "source_url": "https://www.chuo-u.ac.jp/uploads/2026/04/academics_faculties_commerce_guide_curriculum_01.pdf",
    "features": [],
+   "weak_features": [],
    "shared_with_some": [
     {
      "concept": "field-spread",
@@ -755,6 +815,7 @@
    "note": null,
    "source_url": "https://www.chuo-u.ac.jp/uploads/2026/04/academics_faculties_commerce_guide_curriculum_02.pdf",
    "features": [],
+   "weak_features": [],
    "shared_with_some": [
     {
      "concept": "macro",
@@ -812,6 +873,7 @@
      "departments_with_it": 4
     }
    ],
+   "weak_features": [],
    "shared_with_some": [
     {
      "concept": "macro",
@@ -851,6 +913,7 @@
      "departments_with_it": 4
     }
    ],
+   "weak_features": [],
    "shared_with_some": [
     {
      "concept": "macro",
@@ -917,6 +980,7 @@
      "departments_with_it": 4
     }
    ],
+   "weak_features": [],
    "shared_with_some": [
     {
      "concept": "stats",
@@ -947,7 +1011,23 @@
    "reference": [],
    "note": "入門10コマから7コマを選ぶ方式で、どの科目も全員必修ではない。3学科とも共通の仕組みで、学科は専門分野の単位要件で分かれる。ページに年度の記載なし。",
    "source_url": "https://www.hosei.ac.jp/keiei/gakka/20140401284",
+   "weak_tags": [
+    "org-hr",
+    "financial-reporting"
+   ],
    "features": [],
+   "weak_features": [
+    {
+     "concept": "financial-reporting",
+     "label": "財務会計・監査・会計基準",
+     "departments_with_it": 2
+    },
+    {
+     "concept": "org-hr",
+     "label": "組織・人材のマネジメント",
+     "departments_with_it": 2
+    }
+   ],
    "shared_with_some": [
     {
      "concept": "field-spread",
@@ -973,7 +1053,29 @@
    "reference": [],
    "note": "入門10コマから7コマを選ぶ方式で、どの科目も全員必修ではない。3学科とも共通の仕組みで、学科は専門分野の単位要件で分かれる。ページに年度の記載なし。",
    "source_url": "https://www.hosei.ac.jp/keiei/gakka/20140401284",
+   "weak_tags": [
+    "strategy",
+    "international-business",
+    "business-analysis"
+   ],
    "features": [],
+   "weak_features": [
+    {
+     "concept": "business-analysis",
+     "label": "経営史・経営分析",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "international-business",
+     "label": "国際経営論",
+     "departments_with_it": 2
+    },
+    {
+     "concept": "strategy",
+     "label": "経営戦略・イノベーション",
+     "departments_with_it": 2
+    }
+   ],
    "shared_with_some": [
     {
      "concept": "field-spread",
@@ -999,7 +1101,24 @@
    "reference": [],
    "note": "入門10コマから7コマを選ぶ方式で、どの科目も全員必修ではない。3学科とも共通の仕組みで、学科は専門分野の単位要件で分かれる。ページに年度の記載なし。",
    "source_url": "https://www.hosei.ac.jp/keiei/gakka/20140401284",
+   "weak_tags": [
+    "marketing",
+    "finance",
+    "info-tech"
+   ],
    "features": [],
+   "weak_features": [
+    {
+     "concept": "info-tech",
+     "label": "情報・技術のマネジメント",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "finance",
+     "label": "ファイナンス・金融入門",
+     "departments_with_it": 5
+    }
+   ],
    "shared_with_some": [
     {
      "concept": "field-spread",
@@ -1024,6 +1143,7 @@
    "note": "選択必修の具体的な科目名は履修要綱にあり、このガイダンス資料には載っていない。",
    "source_url": "https://www.hosei.ac.jp/application/files/7317/7494/6884/2026.pdf",
    "features": [],
+   "weak_features": [],
    "shared_with_some": [
     {
      "concept": "intro-seminar",
@@ -1048,6 +1168,7 @@
    "note": "公式ページは「など」付きの例示で、全員必修の科目は確認できない。経営入門演習は1年生から開講とあるが必修とは書かれていない。",
    "source_url": "https://www.univ.gakushuin.ac.jp/eco/about/management/curriculum/",
    "features": [],
+   "weak_features": [],
    "shared_with_some": [
     {
      "concept": "field-spread",
@@ -1095,6 +1216,7 @@
      "departments_with_it": 4
     }
    ],
+   "weak_features": [],
    "shared_with_some": [
     {
      "concept": "stats",
@@ -1158,6 +1280,7 @@
      "departments_with_it": 4
     }
    ],
+   "weak_features": [],
    "shared_with_some": [
     {
      "concept": "intro-seminar",
@@ -1212,8 +1335,8 @@
    "design": 1,
    "political-economy": 1,
    "international-business": 1,
-   "game-theory": 1,
-   "econ-history": 1
+   "econ-history": 1,
+   "game-theory": 1
   }
  }
 }

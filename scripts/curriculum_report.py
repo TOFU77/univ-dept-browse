@@ -10,13 +10,16 @@ f"方法は `docs/curriculum-concepts.md`。このファイルは `scripts/curri
 f"- 対象: データを取れた{n}学科。",
 f"- **グループ共通の土台**（{int(A['base_threshold']*100)}%以上の学科で全員が通る）: "+"、".join(f"{b['label']}（{b['departments_with_it']}学科）" for b in A["base"]),
 f"- **特色**: 土台以外で、{A['rare_threshold']}学科以下にしかない概念。かっこ内はその概念を持つ学科数。",
-"- **一部と共通**: 特色ほど珍しくはないが、全体の土台でもないもの。",""]
+"- **一部と共通**: 特色ほど珍しくはないが、全体の土台でもないもの。",
+"- **特色（選択必修・弱）**: 学科別の必修がない学部で、学科の専門科目群（その中から一定単位を選ぶ）の分野から出したもの。必修ほど確かな共通基盤ではない。",""]
 for x in d["departments"]:
   L.append(f"## {U[x['university']]} {x['faculty']} {x['department']}"+(f"（{x['year']}年度資料）" if x.get('year') else ""))
   if not x["tags"]:
     L.append(f"- データ未取得: {x.get('note','')}"); L.append(""); continue
   f=x.get("features",[]); s=x.get("shared_with_some",[])
   L.append("- 特色: "+("、".join(f"{a['label']}（{a['departments_with_it']}）" for a in f) if f else "なし（グループの標準的な構成）"))
+  w=x.get("weak_features",[])
+  if w: L.append("- 特色（選択必修・弱）: "+"、".join(f"{a['label']}（{a['departments_with_it']}）" for a in w))
   if s: L.append("- 一部と共通: "+"、".join(f"{a['label']}（{a['departments_with_it']}）" for a in s))
   L.append("- 根拠: "+" / ".join(x["required"]))
   if x.get("reference"): L.append("- 参考（希望者のみ等）: "+"、".join(x["reference"]))
