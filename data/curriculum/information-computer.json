@@ -35,7 +35,8 @@
   "ethics": "技術者倫理",
   "colloquium": "輪講・ゼミ",
   "seminar-thesis": "卒業研究が必修",
-  "research-project": "研究プロジェクト（学士課程の研究体験）"
+  "research-project": "研究プロジェクト（学士課程の研究体験）",
+  "pure-math": "純粋数学（集合と位相・代数系・複素解析）"
  },
  "departments": [
   {
@@ -646,7 +647,15 @@
    ],
    "reference": [],
    "note": "学修案内2025の◎（必修）科目。科学大は全系で「研究プロジェクト」と「学士特定課題研究」が必修。",
-   "source_url": "https://www.titech.ac.jp/guide/guide_2025/gakubu1/pdf/26-08.pdf"
+   "source_url": "https://www.titech.ac.jp/guide/guide_2025/gakubu1/pdf/26-08.pdf",
+   "core_tags": [
+    "signal",
+    "computer-arch",
+    "discrete-math",
+    "stats",
+    "electrical-basics"
+   ],
+   "core_source": "系専門科目の選択必修A群・B群（通信理論・符号理論・信号とシステム・回路・論理回路設計・確率と統計など）"
   },
   {
    "university": "isct",
@@ -663,7 +672,16 @@
    ],
    "reference": [],
    "note": "学修案内2025の◎（必修）科目。科学大は全系で「研究プロジェクト」と「学士特定課題研究」が必修。",
-   "source_url": "https://www.titech.ac.jp/guide/guide_2025/gakubu1/pdf/26-12.pdf"
+   "source_url": "https://www.titech.ac.jp/guide/guide_2025/gakubu1/pdf/26-12.pdf",
+   "core_tags": [
+    "pure-math",
+    "stats",
+    "algorithms",
+    "discrete-math",
+    "programming",
+    "modeling"
+   ],
+   "core_source": "系専門科目の選択必修A群・B群（集合と位相・代数系・複素解析・数理統計・アルゴリズム・オートマトン・プログラミング・数理最適化など）"
   },
   {
    "university": "isct",
@@ -688,7 +706,18 @@
     "algorithms",
     "programming",
     "ai-ml"
-   ]
+   ],
+   "core_tags": [
+    "discrete-math",
+    "computer-arch",
+    "programming",
+    "algorithms",
+    "ai-ml",
+    "os-systems",
+    "network",
+    "software-eng"
+   ],
+   "core_source": "系専門科目の選択必修A〜C群（計算基礎論・論理回路・プログラミング・データ構造とアルゴリズム・機械学習・人工知能・ネットワーク・システムソフトウェアなど）"
   },
   {
    "university": "icu",

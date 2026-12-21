@@ -26,7 +26,8 @@
   "colloquium": "輪講・ゼミ",
   "seminar-thesis": "卒業研究が必修",
   "research-project": "研究プロジェクト（学士課程の研究体験）",
-  "project-ladder": "プロジェクト科目を学年ごとに積み上げる"
+  "project-ladder": "プロジェクト科目を学年ごとに積み上げる",
+  "econ-theory": "ミクロ・マクロ経済学とゲーム理論"
  },
  "departments": [
   {
@@ -260,7 +261,13 @@
    ],
    "reference": [],
    "note": "学修案内2025の◎（必修）科目。科学大は全系で「研究プロジェクト」と「学士特定課題研究」が必修。",
-   "source_url": "https://www.titech.ac.jp/guide/guide_2025/gakubu1/pdf/26-06.pdf"
+   "source_url": "https://www.titech.ac.jp/guide/guide_2025/gakubu1/pdf/26-06.pdf",
+   "core_tags": [
+    "math-basics",
+    "stats",
+    "systems"
+   ],
+   "core_source": "系専門科目の選択必修（システム制御数学・フィードバック制御・計測信号処理・データ科学基礎・機械の運動と力学）"
   },
   {
    "university": "isct",
@@ -276,7 +283,18 @@
    ],
    "reference": [],
    "note": "学修案内2025の◎（必修）科目。科学大は全系で「研究プロジェクト」と「学士特定課題研究」が必修。 系専門は選択必修。",
-   "source_url": "https://www.titech.ac.jp/guide/guide_2025/gakubu1/pdf/26-09.pdf"
+   "source_url": "https://www.titech.ac.jp/guide/guide_2025/gakubu1/pdf/26-09.pdf",
+   "core_tags": [
+    "or",
+    "stats",
+    "econ-theory",
+    "info-systems",
+    "management",
+    "quality",
+    "production",
+    "human-factors"
+   ],
+   "core_source": "系専門科目の選択必修（経営・経済数学・確率統計・OR・プログラミング・ミクロ／マクロ経済学・ゲーム理論・経営管理・品質管理・生産管理・人間工学など）"
   },
   {
    "university": "isct",

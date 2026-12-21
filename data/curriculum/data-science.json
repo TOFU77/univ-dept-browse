@@ -91,7 +91,11 @@
    "source_url": "https://www.hit-u.ac.jp/kyomu/newstudents/pdf/R8_UG_SDS_guidance_about_learning.pdf",
    "weak_tags": [
     "pbl"
-   ]
+   ],
+   "core_tags": [
+    "pbl"
+   ],
+   "core_source": "PBL演習A〜F（選択必修・4単位以上）"
   }
  ]
 }

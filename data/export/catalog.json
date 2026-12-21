@@ -30,7 +30,7 @@
     },
     {
      "field": "農学、園芸学、昆虫科学",
-     "departments_with_field": 3,
+     "departments_with_field": 4,
      "concepts": [
       "crop-horticulture",
       "landscape-ecology",
@@ -283,24 +283,29 @@
    "status": "required",
    "group_base": [],
    "features": [
-    "agri-chem"
+    "agri-chem",
+    "food-science",
+    "life-molecular",
+    "microbiology",
+    "soil-nutrition"
    ],
-   "features_from_core": [],
+   "features_from_core": [
+    "food-science",
+    "life-molecular",
+    "microbiology",
+    "soil-nutrition"
+   ],
    "cross_features": [],
    "weak_features": [
     "soil-nutrition"
    ],
    "standard_type": false,
-   "shared_with_some": [
-    "microbiology",
-    "food-science",
-    "life-molecular"
-   ],
+   "shared_with_some": [],
    "required": [
     "1年次の必修科目: 必修化学、必修生物学（2026年度新規開講）",
     "学科主要科目: 有機化学、環境科学、生物有機化学、微生物学Ⅰ、植物栄養学、食品化学、物理化学、細胞生物学、土壌化学"
    ],
-   "core_source": null,
+   "core_source": "学科専門科目群（選択必修・学科基幹）",
    "research_focus": [
     "農芸化学およびその関連分野",
     "社会経済農学、農業工学およびその関連分野"
@@ -747,9 +752,12 @@
     "fieldwork"
    ],
    "features": [
-    "farm-stay"
+    "farm-stay",
+    "food-policy"
    ],
-   "features_from_core": [],
+   "features_from_core": [
+    "food-policy"
+   ],
    "cross_features": [
     {
      "field": "農業経済学、農業工学、環境農学",
@@ -769,7 +777,7 @@
     "1年次に基礎ゼミ、農場実習Ⅰ（少人数）",
     "必修科目は少なく、経済学・政策科学・会計学・統計学・社会学などを選ぶ"
    ],
-   "core_source": null,
+   "core_source": "学科専門科目群（選択必修・学科基幹）",
    "research_focus": [
     "農芸化学およびその関連分野",
     "社会経済農学、農業工学およびその関連分野"
@@ -1644,9 +1652,14 @@
    ],
    "features": [
     "life-molecular",
-    "agri-lab"
+    "agri-lab",
+    "agri-chem",
+    "soil-nutrition"
    ],
-   "features_from_core": [],
+   "features_from_core": [
+    "agri-chem",
+    "soil-nutrition"
+   ],
    "cross_features": [],
    "weak_features": [],
    "standard_type": false,
@@ -1659,7 +1672,7 @@
     "動物生命システム科学専修: 応用遺伝学、応用免疫学、動物生命・牧場実習",
     "生物素材化学専修: 木材化学、高分子材料学、セルロース科学、バイオマス科学実習"
    ],
-   "core_source": null,
+   "core_source": "専修ごとの選択必修（環境土壌学・土壌生態学・生物無機化学・生物化学など）",
    "research_focus": [
     "農芸化学およびその関連分野"
    ],
@@ -1843,7 +1856,7 @@
    "cross_features": [
     {
      "field": "農学、園芸学、昆虫科学",
-     "departments_with_field": 3,
+     "departments_with_field": 4,
      "concepts": [
       "landscape-ecology"
      ]
@@ -2262,7 +2275,7 @@
     },
     {
      "field": "生体分子化学",
-     "departments_with_field": 16,
+     "departments_with_field": 18,
      "concepts": [
       "biochem"
      ]
@@ -2424,7 +2437,7 @@
    "cross_features": [
     {
      "field": "高分子、有機材料",
-     "departments_with_field": 3,
+     "departments_with_field": 4,
      "concepts": [
       "polymer"
      ]
@@ -2438,7 +2451,7 @@
     },
     {
      "field": "生体分子化学",
-     "departments_with_field": 16,
+     "departments_with_field": 18,
      "concepts": [
       "biochem"
      ]
@@ -2724,7 +2737,7 @@
    "cross_features": [
     {
      "field": "分子生物学、ゲノム科学",
-     "departments_with_field": 28,
+     "departments_with_field": 29,
      "concepts": [
       "bio-basics"
      ]
@@ -2973,7 +2986,7 @@
     },
     {
      "field": "生体分子化学",
-     "departments_with_field": 16,
+     "departments_with_field": 18,
      "concepts": [
       "biochem"
      ]
@@ -2996,7 +3009,7 @@
     "数学1A〜2B及び演習、物理学1・2、化学1・2、化学のフロンティア",
     "選択必修: 卒業研究、物理学実験・生物学実験ほか"
    ],
-   "core_source": null,
+   "core_source": "学科専門科目群（選択必修・学科基幹）",
    "research_focus": [
     "無機材料化学、エネルギー関連化学およびその関連分野"
    ],
@@ -3351,8 +3364,12 @@
     "seminar-thesis",
     "chem-lab"
    ],
-   "features": [],
-   "features_from_core": [],
+   "features": [
+    "quantum-materials"
+   ],
+   "features_from_core": [
+    "quantum-materials"
+   ],
    "cross_features": [
     {
      "field": "無機材料化学、エネルギー関連化学",
@@ -3363,7 +3380,7 @@
     },
     {
      "field": "物性物理学",
-     "departments_with_field": 31,
+     "departments_with_field": 32,
      "concepts": [
       "quantum-materials"
      ]
@@ -3372,12 +3389,13 @@
    "weak_features": [
     "quantum-materials"
    ],
-   "standard_type": true,
+   "standard_type": false,
    "shared_with_some": [
     "math-physics-basics",
     "inorganic-chem",
-    "organic-chem",
-    "physical-chem"
+    "analytical-chem",
+    "physical-chem",
+    "organic-chem"
    ],
    "required": [
     "化学1A・1B・2A・2B及び演習、線形代数学1・2、微分積分学1・2、物理学A1・A2・B1・B2",
@@ -3385,7 +3403,7 @@
     "卒業研究",
     "選択必修: 無機・有機・物理化学、量子化学、高分子化学など講義の中核"
    ],
-   "core_source": null,
+   "core_source": "専門科目の選択必修（無機化学・有機化学・物理化学・量子化学・機器分析など）／学科専門科目群（選択必修・学科基幹）",
    "research_focus": [
     "無機材料化学、エネルギー関連化学およびその関連分野"
    ],
@@ -3549,13 +3567,18 @@
    ],
    "features": [
     "design-thinking",
-    "mechanics-basics"
+    "mechanics-basics",
+    "materials-sci",
+    "quantum-materials"
    ],
-   "features_from_core": [],
+   "features_from_core": [
+    "materials-sci",
+    "quantum-materials"
+   ],
    "cross_features": [
     {
      "field": "物性物理学",
-     "departments_with_field": 31,
+     "departments_with_field": 32,
      "concepts": [
       "mechanics-basics",
       "quantum-materials"
@@ -3585,7 +3608,7 @@
     "卒業研究、文献講読",
     "選択必修: 材料の力学・物理・化学、熱力学、量子力学、固体構造解析ほか"
    ],
-   "core_source": null,
+   "core_source": "選択必修（熱力学・強度学・量子力学・分子科学）／学科専門科目群（選択必修・学科基幹）",
    "research_focus": [
     "無機材料化学、エネルギー関連化学およびその関連分野"
    ],
@@ -3748,9 +3771,12 @@
    "features": [
     "bio-basics",
     "design-thinking",
-    "mechanics-basics"
+    "mechanics-basics",
+    "medical-eng"
    ],
-   "features_from_core": [],
+   "features_from_core": [
+    "medical-eng"
+   ],
    "cross_features": [
     {
      "field": "生体医工学、生体材料学、医用システム、医療技術評価・福祉工学",
@@ -3761,14 +3787,14 @@
     },
     {
      "field": "生体分子化学",
-     "departments_with_field": 16,
+     "departments_with_field": 18,
      "concepts": [
       "biochem"
      ]
     },
     {
      "field": "分子生物学、ゲノム科学",
-     "departments_with_field": 28,
+     "departments_with_field": 29,
      "concepts": [
       "bio-basics"
      ]
@@ -3790,7 +3816,7 @@
     "卒業研究",
     "コース必修: メディカル機能工学（生理学、細胞工学、バイオマテリアル、ドラッグデリバリーほか）／運動機能工学（筋肉と神経の機能ほか）"
    ],
-   "core_source": null,
+   "core_source": "学科専門科目群（選択必修・学科基幹）",
    "research_focus": [
     "無機材料化学、エネルギー関連化学およびその関連分野"
    ],
@@ -3950,12 +3976,16 @@
     "seminar-thesis",
     "chem-lab"
    ],
-   "features": [],
-   "features_from_core": [],
+   "features": [
+    "polymer"
+   ],
+   "features_from_core": [
+    "polymer"
+   ],
    "cross_features": [
     {
      "field": "高分子、有機材料",
-     "departments_with_field": 3,
+     "departments_with_field": 4,
      "concepts": [
       "polymer"
      ]
@@ -3969,7 +3999,7 @@
     },
     {
      "field": "情報科学、情報工学",
-     "departments_with_field": 110,
+     "departments_with_field": 113,
      "concepts": [
       "chem-info"
      ]
@@ -3978,21 +4008,21 @@
    "weak_features": [
     "polymer"
    ],
-   "standard_type": true,
+   "standard_type": false,
    "shared_with_some": [
     "colloquium",
     "chem-info",
     "intro-overview",
+    "chem-eng",
     "analytical-chem",
     "physical-chem",
-    "chem-eng",
     "organic-chem"
    ],
    "required": [
     "必修（2年次以降の表）: 応用化学概論2、化学情報実験B〜D・2〜4、応用化学実験2〜4、ゼミナール1・2、卒業研究1・2",
     "選択必修: 機器分析学、生物化学、高分子化学、化学統計熱力学、界面物理化学、化学工学2、固体化学2、構造化学、有機合成化学、物理有機化学ほか"
    ],
-   "core_source": null,
+   "core_source": "学科専門科目群（選択必修・学科基幹）",
    "research_focus": [],
    "national_top10": [],
    "note": "ガイドブックの科目アイコンを読み取り。化学情報実験が特徴。",
@@ -4229,7 +4259,7 @@
     },
     {
      "field": "情報科学、情報工学",
-     "departments_with_field": 110,
+     "departments_with_field": 113,
      "concepts": [
       "chem-info"
      ]
@@ -4482,7 +4512,7 @@
    "cross_features": [
     {
      "field": "高分子、有機材料",
-     "departments_with_field": 3,
+     "departments_with_field": 4,
      "concepts": [
       "polymer"
      ]
@@ -4884,7 +4914,7 @@
    "cross_features": [
     {
      "field": "情報科学、情報工学",
-     "departments_with_field": 110,
+     "departments_with_field": 113,
      "concepts": [
       "chem-info"
      ]
@@ -5102,7 +5132,7 @@
     },
     {
      "field": "情報科学、情報工学",
-     "departments_with_field": 110,
+     "departments_with_field": 113,
      "concepts": [
       "chem-info"
      ]
@@ -5311,14 +5341,14 @@
    "cross_features": [
     {
      "field": "生体分子化学",
-     "departments_with_field": 16,
+     "departments_with_field": 18,
      "concepts": [
       "biochem"
      ]
     },
     {
      "field": "情報科学、情報工学",
-     "departments_with_field": 110,
+     "departments_with_field": 113,
      "concepts": [
       "chem-info"
      ]
@@ -5527,20 +5557,30 @@
    "features": [
     "quantum-materials",
     "materials-sci",
-    "research-project"
+    "research-project",
+    "materials-tracks"
    ],
-   "features_from_core": [],
+   "features_from_core": [
+    "materials-tracks"
+   ],
    "cross_features": [
     {
+     "field": "高分子、有機材料",
+     "departments_with_field": 4,
+     "concepts": [
+      "materials-tracks"
+     ]
+    },
+    {
      "field": "物性物理学",
-     "departments_with_field": 31,
+     "departments_with_field": 32,
      "concepts": [
       "quantum-materials"
      ]
     },
     {
      "field": "情報科学、情報工学",
-     "departments_with_field": 110,
+     "departments_with_field": 113,
      "concepts": [
       "chem-info"
      ]
@@ -5557,7 +5597,7 @@
     "材料科学実験（M, P, C）第一〜第三",
     "研究プロジェクト、学士特定課題研究"
    ],
-   "core_source": null,
+   "core_source": "系専門科目の選択必修（セラミックス・金属工学・有機材料工学の実験から選ぶ）",
    "research_focus": [
     "材料工学およびその関連分野",
     "高分子、有機材料およびその関連分野"
@@ -5825,7 +5865,7 @@
    "cross_features": [
     {
      "field": "社会システム工学、安全工学、防災工学",
-     "departments_with_field": 18,
+     "departments_with_field": 20,
      "concepts": [
       "disaster"
      ]
@@ -6339,7 +6379,7 @@
    "cross_features": [
     {
      "field": "情報科学、情報工学",
-     "departments_with_field": 110,
+     "departments_with_field": 113,
      "concepts": [
       "programming"
      ]
@@ -6536,7 +6576,7 @@
    "cross_features": [
     {
      "field": "社会システム工学、安全工学、防災工学",
-     "departments_with_field": 18,
+     "departments_with_field": 20,
      "concepts": [
       "disaster"
      ]
@@ -6744,7 +6784,7 @@
     },
     {
      "field": "情報科学、情報工学",
-     "departments_with_field": 110,
+     "departments_with_field": 113,
      "concepts": [
       "programming"
      ]
@@ -6943,18 +6983,18 @@
    "standard_type": true,
    "shared_with_some": [
     "law",
-    "design-studio",
     "arch-history",
     "arch-planning",
-    "structure",
+    "environment-equip",
     "materials-construction",
-    "environment-equip"
+    "structure",
+    "design-studio"
    ],
    "required": [
     "必修（2年次以降の表）: 建築法規と社会、卒業研究・卒業設計1・2",
     "選択必修（分野ごと）: ゼミナール、建築設計総合、建築意匠論、建築史、地域・都市デザイン、鉄筋コンクリート・鋼・木質構造、構造解析、建築材料、建築生産、音・空気環境、設備"
    ],
-   "core_source": null,
+   "core_source": "学科専門科目群（選択必修・学科基幹）",
    "research_focus": [
     "建築学およびその関連分野"
    ],
@@ -7180,14 +7220,14 @@
    "cross_features": [
     {
      "field": "社会システム工学、安全工学、防災工学",
-     "departments_with_field": 18,
+     "departments_with_field": 20,
      "concepts": [
       "career-ethics"
      ]
     },
     {
      "field": "情報科学、情報工学",
-     "departments_with_field": 110,
+     "departments_with_field": 113,
      "concepts": [
       "programming"
      ]
@@ -7200,8 +7240,8 @@
     "hydraulics",
     "structural-mech",
     "civil-lab",
-    "soil",
-    "concrete"
+    "concrete",
+    "soil"
    ],
    "required": [
     "フレッシュマンセミナー、固体・流体の科学、情報科学",
@@ -7209,7 +7249,7 @@
     "卒業研究Ⅰ・Ⅱ",
     "選択必修: 流体力学、材料力学、構造力学2、地盤工学、コンクリート、鉄筋コンクリート構造、空間デザイン演習ほか"
    ],
-   "core_source": null,
+   "core_source": "学科専門科目群（選択必修・学科基幹）",
    "research_focus": [
     "土木工学およびその関連分野"
    ],
@@ -8836,13 +8876,18 @@
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": [
-    "design-studio"
+    "design-studio",
+    "arch-history",
+    "arch-planning",
+    "environment-equip",
+    "materials-construction",
+    "structure"
    ],
    "required": [
     "建築設計製図第一〜第三、建築学実験第一・第二",
     "研究プロジェクト、学士特定課題研究"
    ],
-   "core_source": null,
+   "core_source": "系専門科目の選択必修（建築一般構造・近代建築史・建築環境設備学・建築計画・構造力学・構造材料構法・構造設計など）",
    "research_focus": [],
    "national_top10": [
     "土木工学およびその関連分野（6位）",
@@ -8970,7 +9015,7 @@
    "cross_features": [
     {
      "field": "社会システム工学、安全工学、防災工学",
-     "departments_with_field": 18,
+     "departments_with_field": 20,
      "concepts": [
       "career-ethics"
      ]
@@ -8981,7 +9026,11 @@
    "shared_with_some": [
     "civil-planning",
     "field-practice",
-    "civil-lab"
+    "civil-lab",
+    "concrete",
+    "hydraulics",
+    "soil",
+    "structural-mech"
    ],
    "required": [
     "都市・交通計画プロジェクト演習、景観設計演習、測量学実習",
@@ -8989,7 +9038,7 @@
     "土木史・土木技術者倫理",
     "研究プロジェクト、学士特定課題研究"
    ],
-   "core_source": null,
+   "core_source": "系専門科目の選択必修（材料と部材の力学・構造力学・水理学・土質力学・コンクリート工学・土木計画学・景観工学など）",
    "research_focus": [],
    "national_top10": [
     "土木工学およびその関連分野（6位）",
@@ -9114,7 +9163,7 @@
    "cross_features": [
     {
      "field": "法学",
-     "departments_with_field": 32,
+     "departments_with_field": 34,
      "concepts": [
       "art-and-law"
      ]
@@ -9129,7 +9178,7 @@
     "必修（専門基礎20単位）: 比較芸術学入門A・B、西洋／日本・東洋の文芸と美術A、同 音楽A、同 演劇映像A、芸術と文学、芸術と法",
     "選択必修: 美術・音楽・演劇映像の2領域以上にわたって履修、比較芸術学演習（3・4年）、特別演習・卒業論文"
    ],
-   "core_source": null,
+   "core_source": "学科専門科目群（選択必修・学科基幹）",
    "research_focus": [
     "思想、芸術およびその関連分野"
    ],
@@ -9510,7 +9559,7 @@
    "required": [
     "全学の必修: キリスト教概論を含む一般教育18単位、英語教育プログラム（ELA）、保健体育2単位、卒業研究（シングルメジャーは必修）"
    ],
-   "core_source": null,
+   "core_source": "学科専門科目群（選択必修・学科基幹）",
    "research_focus": [],
    "national_top10": [],
    "note": "ICUの学科はアーツ・サイエンス学科の1つで、これは学科ではなくメジャー（専修分野）。2年次末までに選ぶ。必修は全学共通のものをタグにし、メジャーの分野（メジャー紹介ページ）を弱いタグにした。",
@@ -9744,7 +9793,7 @@
    "required": [
     "全学の必修: キリスト教概論を含む一般教育18単位、英語教育プログラム（ELA）、保健体育2単位、卒業研究（シングルメジャーは必修）"
    ],
-   "core_source": null,
+   "core_source": "学科専門科目群（選択必修・学科基幹）",
    "research_focus": [],
    "national_top10": [],
    "note": "ICUの学科はアーツ・サイエンス学科の1つで、これは学科ではなくメジャー（専修分野）。2年次末までに選ぶ。必修は全学共通のものをタグにし、メジャーの分野（メジャー紹介ページ）を弱いタグにした。",
@@ -9985,7 +10034,7 @@
     },
     {
      "field": "基礎医学",
-     "departments_with_field": 7,
+     "departments_with_field": 8,
      "concepts": [
       "med-science"
      ]
@@ -10434,16 +10483,16 @@
    "standard_type": true,
    "shared_with_some": [
     "genetics",
-    "molecular-bio",
+    "chem-basics",
     "biochem",
-    "chem-basics"
+    "molecular-bio"
    ],
    "required": [
     "必修: 化学実験、基礎生物学実験、生物化学実験、基礎遺伝子工学実験、応用生物科学実験1・2",
     "卒業研究1・2",
     "選択必修: 数学・物理学・化学・生物学概論・基礎生物学、2年の分子遺伝学・細胞遺伝学・生化学・生物有機化学ほか"
    ],
-   "core_source": null,
+   "core_source": "学科専門科目群（選択必修・学科基幹）",
    "research_focus": [],
    "national_top10": [],
    "note": "創域理工学部。科目系統図（画像）から読み取り。講義の多くは選択必修で、実験が必修の中心。",
@@ -10604,15 +10653,25 @@
    "features": [
     "design-career",
     "food-engineering",
-    "microbiology"
+    "microbiology",
+    "med-science"
    ],
-   "features_from_core": [],
+   "features_from_core": [
+    "med-science"
+   ],
    "cross_features": [
     {
      "field": "病理病態学、感染・免疫学",
      "departments_with_field": 4,
      "concepts": [
       "microbiology"
+     ]
+    },
+    {
+     "field": "基礎医学",
+     "departments_with_field": 8,
+     "concepts": [
+      "med-science"
      ]
     },
     {
@@ -10630,7 +10689,9 @@
     "genetics",
     "bioinformatics",
     "chem-basics",
-    "cell-bio"
+    "cell-bio",
+    "biochem",
+    "molecular-bio"
    ],
    "required": [
     "1年: 基礎分子化学、遺伝学、微生物学、分析化学基礎、有機化学・基礎、細胞生物学1、食品工学、バイオインフォマティクス、デザイン思考入門",
@@ -10638,7 +10699,7 @@
     "実験: 生命システム工学実験1・2、生物有機化学実験、遺伝子工学実験、細胞生物学実験、構造生物化学実験、分子遺伝学実験、分子生体学実験",
     "生命システム工学演習、卒業研究"
    ],
-   "core_source": null,
+   "core_source": "2年次の選択必修の専門科目（酵素システム科学・薬理学概論・免疫学・生理化学・分子遺伝学など）",
    "research_focus": [],
    "national_top10": [],
    "note": "先進工学部。科目系統図（画像）から読み取り。",
@@ -11389,7 +11450,7 @@
    "cross_features": [
     {
      "field": "農学、園芸学、昆虫科学",
-     "departments_with_field": 3,
+     "departments_with_field": 4,
      "concepts": [
       "plant-medicine"
      ]
@@ -11930,20 +11991,26 @@
    "group_base": [
     "bio-lab"
    ],
-   "features": [],
-   "features_from_core": [],
+   "features": [
+    "anthropology",
+    "organism-bio"
+   ],
+   "features_from_core": [
+    "anthropology",
+    "organism-bio"
+   ],
    "cross_features": [],
    "weak_features": [
     "anthropology",
     "organism-bio"
    ],
-   "standard_type": true,
+   "standard_type": false,
    "shared_with_some": [],
    "required": [
     "基礎生物学（B系）と人類学（A系）の2コース",
     "多くの実習科目が必修"
    ],
-   "core_source": null,
+   "core_source": "学科専門科目群（選択必修・学科基幹）",
    "research_focus": [
     "分子レベルから細胞レベルの生物学およびその関連分野"
    ],
@@ -12322,13 +12389,17 @@
    ],
    "weak_features": [],
    "standard_type": false,
-   "shared_with_some": [],
+   "shared_with_some": [
+    "chem-basics",
+    "biochem",
+    "molecular-bio"
+   ],
    "required": [
     "生命理工学基礎実験・演習第一〜第四",
     "生命倫理・法規",
     "研究プロジェクト、学士特定課題研究"
    ],
-   "core_source": null,
+   "core_source": "系専門科目の選択必修（物理化学第一・生物化学第一・分子生物学第一）",
    "research_focus": [],
    "national_top10": [
     "生体分子化学およびその関連分野（4位）",
@@ -12447,23 +12518,27 @@
    "group_base": [
     "seminar-thesis"
    ],
-   "features": [],
-   "features_from_core": [],
+   "features": [
+    "ecology-evolution"
+   ],
+   "features_from_core": [
+    "ecology-evolution"
+   ],
    "cross_features": [],
    "weak_features": [
     "ecology-evolution"
    ],
-   "standard_type": true,
+   "standard_type": false,
    "shared_with_some": [
-    "molecular-bio",
-    "cell-bio",
     "physiology",
-    "bioinformatics"
+    "bioinformatics",
+    "cell-bio",
+    "molecular-bio"
    ],
    "required": [
     "全学の必修: キリスト教概論を含む一般教育18単位、英語教育プログラム（ELA）、保健体育2単位、卒業研究（シングルメジャーは必修）"
    ],
-   "core_source": null,
+   "core_source": "学科専門科目群（選択必修・学科基幹）",
    "research_focus": [],
    "national_top10": [],
    "note": "ICUの学科はアーツ・サイエンス学科の1つで、これは学科ではなくメジャー（専修分野）。2年次末までに選ぶ。必修は全学共通のものをタグにし、メジャーの分野（メジャー紹介ページ）を弱いタグにした。",
@@ -12699,21 +12774,21 @@
    "cross_features": [
     {
      "field": "応用情報学",
-     "departments_with_field": 29,
+     "departments_with_field": 31,
      "concepts": [
       "data-science"
      ]
     },
     {
      "field": "法学",
-     "departments_with_field": 32,
+     "departments_with_field": 34,
      "concepts": [
       "business-law"
      ]
     },
     {
      "field": "解析学、応用数学",
-     "departments_with_field": 86,
+     "departments_with_field": 90,
      "concepts": [
       "math"
      ]
@@ -12882,14 +12957,14 @@
    "cross_features": [
     {
      "field": "解析学、応用数学",
-     "departments_with_field": 86,
+     "departments_with_field": 90,
      "concepts": [
       "math"
      ]
     },
     {
      "field": "情報科学、情報工学",
-     "departments_with_field": 110,
+     "departments_with_field": 113,
      "concepts": [
       "stats"
      ]
@@ -13347,17 +13422,25 @@
    "features_from_core": [],
    "cross_features": [
     {
+     "field": "応用情報学",
+     "departments_with_field": 31,
+     "concepts": [
+      "data-science"
+     ]
+    },
+    {
      "field": "解析学、応用数学",
-     "departments_with_field": 86,
+     "departments_with_field": 90,
      "concepts": [
       "math"
      ]
     },
     {
      "field": "情報科学、情報工学",
-     "departments_with_field": 110,
+     "departments_with_field": 113,
      "concepts": [
-      "stats"
+      "stats",
+      "data-science"
      ]
     }
    ],
@@ -13374,7 +13457,7 @@
     "ゼミナールA・B、卒業研究A・B（3〜4年）",
     "経営戦略・マーケティング・会計ファイナンスなどの履修モデル（領域）"
    ],
-   "core_source": null,
+   "core_source": "1年次の選択必修（情報リテラシー）",
    "research_focus": [],
    "national_top10": [],
    "note": null,
@@ -13536,21 +13619,21 @@
    "cross_features": [
     {
      "field": "応用情報学",
-     "departments_with_field": 29,
+     "departments_with_field": 31,
      "concepts": [
       "data-science"
      ]
     },
     {
      "field": "解析学、応用数学",
-     "departments_with_field": 86,
+     "departments_with_field": 90,
      "concepts": [
       "math"
      ]
     },
     {
      "field": "情報科学、情報工学",
-     "departments_with_field": 110,
+     "departments_with_field": 113,
      "concepts": [
       "stats",
       "data-science"
@@ -13561,7 +13644,9 @@
    "standard_type": false,
    "shared_with_some": [
     "macro",
-    "accounting"
+    "accounting",
+    "marketing",
+    "mgmt-intro"
    ],
    "required": [
     "必修: ミクロ経済学1、マクロ経済学1、会計学概論",
@@ -13569,7 +13654,7 @@
     "必修: データサイエンスの基礎1",
     "選択必修: 経営学概論1、情報処理概論、データ処理法、マーケティング概論1"
    ],
-   "core_source": null,
+   "core_source": "1年次の選択必修（経営学概論・マーケティング概論など）",
    "research_focus": [],
    "national_top10": [],
    "note": null,
@@ -13732,7 +13817,7 @@
    "cross_features": [
     {
      "field": "応用情報学",
-     "departments_with_field": 29,
+     "departments_with_field": 31,
      "concepts": [
       "data-science"
      ]
@@ -13746,7 +13831,7 @@
     },
     {
      "field": "解析学、応用数学",
-     "departments_with_field": 86,
+     "departments_with_field": 90,
      "concepts": [
       "math"
      ]
@@ -13915,21 +14000,31 @@
    "status": "required",
    "group_base": [],
    "features": [
-    "track-choice"
+    "track-choice",
+    "banking-insurance",
+    "commerce",
+    "international-business"
    ],
-   "features_from_core": [],
+   "features_from_core": [
+    "banking-insurance",
+    "commerce",
+    "international-business"
+   ],
    "cross_features": [],
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": [
-    "intro-seminar"
+    "intro-seminar",
+    "finance",
+    "marketing",
+    "accounting"
    ],
    "required": [
     "基礎演習（1年、必修）",
     "基本科目: ミクロ経済学、マクロ経済学、商業総論、経営学総論、簿記学、会計学総論、統計学、金融総論、貿易総論、商学研究入門ほか",
     "2年次から7コースに分かれる。ダブル・コア（2つのゼミを同時に履修できる）"
    ],
-   "core_source": null,
+   "core_source": "7コースの基幹科目（3年次に1コースを選ぶ）",
    "research_focus": [
     "経済学、経営学およびその関連分野"
    ],
@@ -14187,9 +14282,14 @@
     "micro"
    ],
    "features": [
-    "public-management"
+    "public-management",
+    "org-hr",
+    "strategy"
    ],
-   "features_from_core": [],
+   "features_from_core": [
+    "org-hr",
+    "strategy"
+   ],
    "cross_features": [
     {
      "field": "政治学",
@@ -14207,14 +14307,15 @@
    "standard_type": false,
    "shared_with_some": [
     "mgmt-intro",
-    "accounting"
+    "accounting",
+    "marketing"
    ],
    "required": [
     "学部必修（3学科共通）: 経営総論、経営学、会計学、公共経営学、近代経済学A・B",
     "学科別の必修科目はない（2年次から学科に分かれる）",
     "学科専門科目: 企業論、経営管理論、経営戦略論、イノベーション・マネジメント、マーケティング・マネジメント、雇用関係論、能力開発論ほか（選択必修の範囲）"
    ],
-   "core_source": null,
+   "core_source": "学科専門科目群（選択必修・学科基幹）",
    "research_focus": [
     "経済学、経営学およびその関連分野"
    ],
@@ -14492,9 +14593,12 @@
     "micro"
    ],
    "features": [
-    "public-management"
+    "public-management",
+    "financial-reporting"
    ],
-   "features_from_core": [],
+   "features_from_core": [
+    "financial-reporting"
+   ],
    "cross_features": [
     {
      "field": "政治学",
@@ -14517,7 +14621,7 @@
     "学科別の必修科目はない（2年次から学科に分かれる）",
     "学科専門科目: 財務会計総論、管理会計総論、中級・上級簿記論、財務諸表論、現代会計基準論、監査論、国際財務報告論ほか（選択必修の範囲）"
    ],
-   "core_source": null,
+   "core_source": "学科専門科目群（選択必修・学科基幹）",
    "research_focus": [
     "経済学、経営学およびその関連分野"
    ],
@@ -14794,9 +14898,12 @@
     "micro"
    ],
    "features": [
-    "public-management"
+    "public-management",
+    "public-nonprofit"
    ],
-   "features_from_core": [],
+   "features_from_core": [
+    "public-nonprofit"
+   ],
    "cross_features": [
     {
      "field": "社会学",
@@ -14826,7 +14933,7 @@
     "学科別の必修科目はない（2年次から学科に分かれる）",
     "学科専門科目: 行政経営論、公共思想論、地域公共論、公共マーケティング論、非営利組織論、社会的企業論、NPO経営戦略論、ソーシャル・ファイナンス論ほか（選択必修の範囲）"
    ],
-   "core_source": null,
+   "core_source": "学科専門科目群（選択必修・学科基幹）",
    "research_focus": [
     "経済学、経営学およびその関連分野"
    ],
@@ -15748,11 +15855,27 @@
    "group_base": [
     "micro"
    ],
-   "features": [],
-   "features_from_core": [],
-   "cross_features": [],
+   "features": [
+    "csr-sustainability",
+    "business-law",
+    "econ-history"
+   ],
+   "features_from_core": [
+    "csr-sustainability",
+    "business-law",
+    "econ-history"
+   ],
+   "cross_features": [
+    {
+     "field": "法学",
+     "departments_with_field": 34,
+     "concepts": [
+      "business-law"
+     ]
+    }
+   ],
    "weak_features": [],
-   "standard_type": true,
+   "standard_type": false,
    "shared_with_some": [
     "mgmt-intro",
     "accounting"
@@ -15760,7 +15883,7 @@
    "required": [
     "必修: 経営学入門、経済学入門、会計学入門"
    ],
-   "core_source": null,
+   "core_source": "学部の基幹科目（CSR・経営史・ビジネスロー・コーポレートガバナンスなど）",
    "research_focus": [
     "経済学、経営学およびその関連分野"
    ],
@@ -15900,11 +16023,27 @@
    "group_base": [
     "micro"
    ],
-   "features": [],
-   "features_from_core": [],
-   "cross_features": [],
+   "features": [
+    "csr-sustainability",
+    "business-law",
+    "econ-history"
+   ],
+   "features_from_core": [
+    "csr-sustainability",
+    "business-law",
+    "econ-history"
+   ],
+   "cross_features": [
+    {
+     "field": "法学",
+     "departments_with_field": 34,
+     "concepts": [
+      "business-law"
+     ]
+    }
+   ],
    "weak_features": [],
-   "standard_type": true,
+   "standard_type": false,
    "shared_with_some": [
     "mgmt-intro",
     "accounting"
@@ -15912,7 +16051,7 @@
    "required": [
     "必修: 経営学入門、経済学入門、会計学入門"
    ],
-   "core_source": null,
+   "core_source": "学部の基幹科目（CSR・経営史・ビジネスロー・コーポレートガバナンスなど）",
    "research_focus": [
     "経済学、経営学およびその関連分野"
    ],
@@ -17055,7 +17194,7 @@
    "cross_features": [
     {
      "field": "応用情報学",
-     "departments_with_field": 29,
+     "departments_with_field": 31,
      "concepts": [
       "data-science"
      ]
@@ -17069,7 +17208,7 @@
     },
     {
      "field": "情報科学、情報工学",
-     "departments_with_field": 110,
+     "departments_with_field": 113,
      "concepts": [
       "stats",
       "data-science"
@@ -17334,14 +17473,20 @@
    "year": null,
    "status": "required",
    "group_base": [],
-   "features": [],
-   "features_from_core": [],
+   "features": [
+    "financial-reporting",
+    "org-hr"
+   ],
+   "features_from_core": [
+    "financial-reporting",
+    "org-hr"
+   ],
    "cross_features": [],
    "weak_features": [
     "financial-reporting",
     "org-hr"
    ],
-   "standard_type": true,
+   "standard_type": false,
    "shared_with_some": [
     "field-spread"
    ],
@@ -17351,7 +17496,7 @@
     "グローバル・ビジネス/GBP科目から1コマ以上",
     "学科専門科目: 自学科の専門分野（組織、人材、会計）から一定単位"
    ],
-   "core_source": null,
+   "core_source": "学科専門科目群（選択必修・学科基幹）",
    "research_focus": [
     "経済学、経営学およびその関連分野"
    ],
@@ -17527,15 +17672,23 @@
    "year": null,
    "status": "required",
    "group_base": [],
-   "features": [],
-   "features_from_core": [],
+   "features": [
+    "business-analysis",
+    "international-business",
+    "strategy"
+   ],
+   "features_from_core": [
+    "business-analysis",
+    "international-business",
+    "strategy"
+   ],
    "cross_features": [],
    "weak_features": [
     "business-analysis",
     "international-business",
     "strategy"
    ],
-   "standard_type": true,
+   "standard_type": false,
    "shared_with_some": [
     "field-spread"
    ],
@@ -17545,7 +17698,7 @@
     "グローバル・ビジネス/GBP科目から1コマ以上",
     "学科専門科目: 自学科の専門分野（国際経営戦略、経営史、経営分析）から一定単位"
    ],
-   "core_source": null,
+   "core_source": "学科専門科目群（選択必修・学科基幹）",
    "research_focus": [
     "経済学、経営学およびその関連分野"
    ],
@@ -17722,12 +17875,16 @@
    "year": null,
    "status": "required",
    "group_base": [],
-   "features": [],
-   "features_from_core": [],
+   "features": [
+    "info-tech"
+   ],
+   "features_from_core": [
+    "info-tech"
+   ],
    "cross_features": [
     {
      "field": "応用情報学",
-     "departments_with_field": 29,
+     "departments_with_field": 31,
      "concepts": [
       "info-tech"
      ]
@@ -17738,9 +17895,11 @@
     "finance",
     "marketing"
    ],
-   "standard_type": true,
+   "standard_type": false,
    "shared_with_some": [
-    "field-spread"
+    "field-spread",
+    "finance",
+    "marketing"
    ],
    "required": [
     "専門入門科目100番台（10コマ中7コマ以上の選択必修）: 組織論入門、戦略論入門、マーケティング入門、ファイナンス入門、簿記入門Ⅰ/Ⅱ、経済学入門、統計学入門、情報学入門Ⅰ/Ⅱ",
@@ -17748,7 +17907,7 @@
     "グローバル・ビジネス/GBP科目から1コマ以上",
     "学科専門科目: 自学科の専門分野（マーケティング、ファイナンス、情報・技術）から一定単位"
    ],
-   "core_source": null,
+   "core_source": "学科専門科目群（選択必修・学科基幹）",
    "research_focus": [
     "経済学、経営学およびその関連分野"
    ],
@@ -18088,19 +18247,31 @@
    "year": null,
    "status": "required",
    "group_base": [],
-   "features": [],
-   "features_from_core": [],
+   "features": [
+    "org-hr",
+    "econ-history",
+    "international-business",
+    "strategy"
+   ],
+   "features_from_core": [
+    "org-hr",
+    "econ-history",
+    "international-business",
+    "strategy"
+   ],
    "cross_features": [],
    "weak_features": [],
-   "standard_type": true,
+   "standard_type": false,
    "shared_with_some": [
-    "field-spread"
+    "field-spread",
+    "marketing",
+    "accounting"
    ],
    "required": [
     "選択必修科目A群: 経営入門演習、経営組織論、経営管理論、経営戦略、経営史、マーケティング、人的資源論、英語で学ぶ経営理論など",
     "選択必修科目B群: 演習、簿記論、生産システム、多国籍企業論など"
    ],
-   "core_source": null,
+   "core_source": "選択必修科目A群（経営組織論・経営戦略・経営史・マーケティング・人的資源論）とB群（簿記論・多国籍企業論など）",
    "research_focus": [
     "経済学、経営学およびその関連分野"
    ],
@@ -18226,7 +18397,7 @@
    "cross_features": [
     {
      "field": "情報科学、情報工学",
-     "departments_with_field": 110,
+     "departments_with_field": 113,
      "concepts": [
       "stats"
      ]
@@ -18589,9 +18760,12 @@
    "status": "required",
    "group_base": [],
    "features": [
-    "seminar-thesis"
+    "seminar-thesis",
+    "strategy"
    ],
-   "features_from_core": [],
+   "features_from_core": [
+    "strategy"
+   ],
    "cross_features": [],
    "weak_features": [
     "strategy",
@@ -18600,13 +18774,14 @@
    "standard_type": false,
    "shared_with_some": [
     "mgmt-intro",
-    "accounting"
+    "accounting",
+    "finance"
    ],
    "required": [
     "全学の必修: キリスト教概論を含む一般教育18単位、英語教育プログラム（ELA）、保健体育2単位、卒業研究（シングルメジャーは必修）",
     "経営学メジャーの必修: 経営学序説、会計学"
    ],
-   "core_source": null,
+   "core_source": "学科専門科目群（選択必修・学科基幹）",
    "research_focus": [],
    "national_top10": [],
    "note": "ICUの学科はアーツ・サイエンス学科の1つで、これは学科ではなくメジャー（専修分野）。2年次末までに選ぶ。必修は全学共通のものをタグにし、メジャーの分野（メジャー紹介ページ）を弱いタグにした。",
@@ -19273,7 +19448,7 @@
     "化学1・2、数学1・2及演習、物理学1・2",
     "選択必修: 卒業研究、化学数学"
    ],
-   "core_source": null,
+   "core_source": "学科専門科目群（選択必修・学科基幹）",
    "research_focus": [
     "有機化学およびその関連分野",
     "無機・錯体化学、分析化学およびその関連分野"
@@ -19442,7 +19617,7 @@
    "cross_features": [
     {
      "field": "分子生物学、ゲノム科学",
-     "departments_with_field": 28,
+     "departments_with_field": 29,
      "concepts": [
       "bio-basics"
      ]
@@ -19458,7 +19633,7 @@
     "必修: 微分積分学1・2、応用物理学1・2、生物学1・2、卒業研究",
     "化学の中核科目は選択必修"
    ],
-   "core_source": null,
+   "core_source": "学科専門科目群（選択必修・学科基幹）",
    "research_focus": [
     "有機化学およびその関連分野",
     "無機・錯体化学、分析化学およびその関連分野"
@@ -19584,14 +19759,14 @@
    "cross_features": [
     {
      "field": "分子生物学、ゲノム科学",
-     "departments_with_field": 28,
+     "departments_with_field": 29,
      "concepts": [
       "bio-basics"
      ]
     },
     {
      "field": "情報科学、情報工学",
-     "departments_with_field": 110,
+     "departments_with_field": 113,
      "concepts": [
       "programming"
      ]
@@ -19989,7 +20164,7 @@
    "cross_features": [
     {
      "field": "分子生物学、ゲノム科学",
-     "departments_with_field": 28,
+     "departments_with_field": 29,
      "concepts": [
       "bio-basics"
      ]
@@ -20405,7 +20580,7 @@
    "cross_features": [
     {
      "field": "情報科学、情報工学",
-     "departments_with_field": 110,
+     "departments_with_field": 113,
      "concepts": [
       "info-chem"
      ]
@@ -20742,7 +20917,7 @@
    "required": [
     "全学の必修: キリスト教概論を含む一般教育18単位、英語教育プログラム（ELA）、保健体育2単位、卒業研究（シングルメジャーは必修）"
    ],
-   "core_source": null,
+   "core_source": "学科専門科目群（選択必修・学科基幹）",
    "research_focus": [],
    "national_top10": [],
    "note": "ICUの学科はアーツ・サイエンス学科の1つで、これは学科ではなくメジャー（専修分野）。2年次末までに選ぶ。必修は全学共通のものをタグにし、メジャーの分野（メジャー紹介ページ）を弱いタグにした。",
@@ -21324,13 +21499,16 @@
    "features": [
     "data-science",
     "faculty-intro",
-    "intro-seminar"
+    "intro-seminar",
+    "cultural-anthropology"
    ],
-   "features_from_core": [],
+   "features_from_core": [
+    "cultural-anthropology"
+   ],
    "cross_features": [
     {
      "field": "情報科学、情報工学",
-     "departments_with_field": 110,
+     "departments_with_field": 113,
      "concepts": [
       "data-science"
      ]
@@ -21350,7 +21528,7 @@
     "情報学基礎、AI・データサイエンス入門、AI・データサイエンスと現代社会、統計学入門（必修）",
     "基礎科目（国際地域文化・国際現代社会）: 入門・民族と文化、文化人類学Ⅰ、入門・宗教と社会、入門・歴史と文明、入門・哲学ほか"
    ],
-   "core_source": null,
+   "core_source": "学科専門科目群（選択必修・学科基幹）",
    "research_focus": [],
    "national_top10": [],
    "note": null,
@@ -21597,13 +21775,20 @@
    "group_base": [],
    "features": [
     "study-abroad",
-    "faculty-intro"
+    "faculty-intro",
+    "info-culture",
+    "language-culture",
+    "representation-culture"
    ],
-   "features_from_core": [],
+   "features_from_core": [
+    "info-culture",
+    "language-culture",
+    "representation-culture"
+   ],
    "cross_features": [
     {
      "field": "応用情報学",
-     "departments_with_field": 29,
+     "departments_with_field": 31,
      "concepts": [
       "info-culture"
      ]
@@ -21630,7 +21815,7 @@
     "全員が海外留学（SAプログラム、2年次秋学期）",
     "4つの科目群（情報文化・表象文化・言語文化・国際社会）から万遍なく履修"
    ],
-   "core_source": null,
+   "core_source": "学科専門科目群（選択必修・学科基幹）",
    "research_focus": [
     "地理学、文化人類学、民俗学およびその関連分野",
     "複合領域（地域研究・観光学・ジェンダー等の小区分80xxx）"
@@ -22117,13 +22302,17 @@
    "year": 2026,
    "status": "required",
    "group_base": [],
-   "features": [],
-   "features_from_core": [],
+   "features": [
+    "cultural-anthropology"
+   ],
+   "features_from_core": [
+    "cultural-anthropology"
+   ],
    "cross_features": [],
    "weak_features": [
     "cultural-anthropology"
    ],
-   "standard_type": true,
+   "standard_type": false,
    "shared_with_some": [
     "english-required",
     "seminar",
@@ -22132,7 +22321,7 @@
    "required": [
     "全学の必修: キリスト教概論を含む一般教育18単位、英語教育プログラム（ELA）、保健体育2単位、卒業研究（シングルメジャーは必修）"
    ],
-   "core_source": null,
+   "core_source": "学科専門科目群（選択必修・学科基幹）",
    "research_focus": [
     "複合領域（地域研究・観光学・ジェンダー等の小区分80xxx）"
    ],
@@ -22365,14 +22554,14 @@
    "shared_with_some": [
     "english-required",
     "seminar",
-    "area-studies-intro",
-    "intl-society"
+    "intl-society",
+    "area-studies-intro"
    ],
    "required": [
     "全学の必修: キリスト教概論を含む一般教育18単位、英語教育プログラム（ELA）、保健体育2単位、卒業研究（シングルメジャーは必修）",
     "アメリカ研究メジャーの必修: アメリカ学原論（AMS 101）"
    ],
-   "core_source": null,
+   "core_source": "学科専門科目群（選択必修・学科基幹）",
    "research_focus": [
     "複合領域（地域研究・観光学・ジェンダー等の小区分80xxx）"
    ],
@@ -22603,13 +22792,13 @@
    "shared_with_some": [
     "english-required",
     "seminar",
-    "area-studies-intro",
-    "intl-society"
+    "intl-society",
+    "area-studies-intro"
    ],
    "required": [
     "全学の必修: キリスト教概論を含む一般教育18単位、英語教育プログラム（ELA）、保健体育2単位、卒業研究（シングルメジャーは必修）"
    ],
-   "core_source": null,
+   "core_source": "学科専門科目群（選択必修・学科基幹）",
    "research_focus": [
     "複合領域（地域研究・観光学・ジェンダー等の小区分80xxx）"
    ],
@@ -23109,7 +23298,7 @@
    "cross_features": [
     {
      "field": "社会システム工学、安全工学、防災工学",
-     "departments_with_field": 18,
+     "departments_with_field": 20,
      "concepts": [
       "or"
      ]
@@ -23358,13 +23547,16 @@
    ],
    "features": [
     "law-ethics",
-    "social-science"
+    "social-science",
+    "pbl"
    ],
-   "features_from_core": [],
+   "features_from_core": [
+    "pbl"
+   ],
    "cross_features": [
     {
      "field": "法学",
-     "departments_with_field": 32,
+     "departments_with_field": 34,
      "concepts": [
       "law-ethics"
      ]
@@ -23378,7 +23570,7 @@
     },
     {
      "field": "経済学、経営学",
-     "departments_with_field": 71,
+     "departments_with_field": 74,
      "concepts": [
       "social-science"
      ]
@@ -23395,7 +23587,7 @@
     "主ゼミナール（必修、卒業論文の合格が卒業要件）",
     "PBL演習A〜F（選択必修4単位以上）"
    ],
-   "core_source": null,
+   "core_source": "PBL演習A〜F（選択必修・4単位以上）／学科専門科目群（選択必修・学科基幹）",
    "research_focus": [],
    "national_top10": [],
    "note": null,
@@ -23840,8 +24032,8 @@
     "econ-history",
     "stats",
     "econ-thought",
-    "econometrics",
-    "money-banking"
+    "money-banking",
+    "econometrics"
    ],
    "required": [
     "専門科目1（選択必修20単位）: ミクロ経済学Ⅰ・Ⅱ、マクロ経済学Ⅰ・Ⅱ、統計Ⅰ・Ⅱ、経営、経済史Ⅰ・Ⅱ、ファイナンス、ゲーム理論、会計",
@@ -24028,14 +24220,14 @@
    "cross_features": [
     {
      "field": "解析学、応用数学",
-     "departments_with_field": 86,
+     "departments_with_field": 90,
      "concepts": [
       "actuarial"
      ]
     },
     {
      "field": "情報科学、情報工学",
-     "departments_with_field": 110,
+     "departments_with_field": 113,
      "concepts": [
       "ict"
      ]
@@ -24046,8 +24238,8 @@
    "shared_with_some": [
     "ict",
     "stats",
-    "econometrics",
-    "money-banking"
+    "money-banking",
+    "econometrics"
    ],
    "required": [
     "専門科目1（選択必修20単位）: 経済学科と共通",
@@ -24234,7 +24426,7 @@
    "cross_features": [
     {
      "field": "解析学、応用数学",
-     "departments_with_field": 86,
+     "departments_with_field": 90,
      "concepts": [
       "math"
      ]
@@ -24458,7 +24650,7 @@
    "cross_features": [
     {
      "field": "解析学、応用数学",
-     "departments_with_field": 86,
+     "departments_with_field": 90,
      "concepts": [
       "math"
      ]
@@ -24688,8 +24880,8 @@
     "math",
     "international",
     "public-finance",
-    "econometrics",
-    "money-banking"
+    "money-banking",
+    "econometrics"
    ],
    "required": [
     "A群（必修）: INTRODUCTION TO ECONOMICS、ミクロ経済学A、マクロ経済学A・B",
@@ -24941,7 +25133,7 @@
    "cross_features": [
     {
      "field": "法学",
-     "departments_with_field": 32,
+     "departments_with_field": 34,
      "concepts": [
       "law-econ"
      ]
@@ -24959,8 +25151,8 @@
    "shared_with_some": [
     "public-finance",
     "econ-thought",
-    "econometrics",
-    "money-banking"
+    "money-banking",
+    "econometrics"
    ],
    "required": [
     "必修: 社会経済学入門、ミクロ・マクロ経済学入門",
@@ -25131,7 +25323,7 @@
     },
     {
      "field": "法学",
-     "departments_with_field": 32,
+     "departments_with_field": 34,
      "concepts": [
       "law-econ"
      ]
@@ -25324,8 +25516,8 @@
     "international",
     "public-finance",
     "econ-thought",
-    "econometrics",
-    "money-banking"
+    "money-banking",
+    "econometrics"
    ],
    "required": [
     "必修: 基礎マクロ経済学、基礎ミクロ経済学",
@@ -25644,7 +25836,7 @@
     },
     {
      "field": "情報科学、情報工学",
-     "departments_with_field": 110,
+     "departments_with_field": 113,
      "concepts": [
       "ict"
      ]
@@ -26627,7 +26819,7 @@
     },
     {
      "field": "解析学、応用数学",
-     "departments_with_field": 86,
+     "departments_with_field": 90,
      "concepts": [
       "math"
      ]
@@ -27084,7 +27276,7 @@
    "cross_features": [
     {
      "field": "解析学、応用数学",
-     "departments_with_field": 86,
+     "departments_with_field": 90,
      "concepts": [
       "math"
      ]
@@ -27350,7 +27542,7 @@
     },
     {
      "field": "情報科学、情報工学",
-     "departments_with_field": 110,
+     "departments_with_field": 113,
      "concepts": [
       "ict"
      ]
@@ -27887,7 +28079,7 @@
    "cross_features": [
     {
      "field": "情報科学、情報工学",
-     "departments_with_field": 110,
+     "departments_with_field": 113,
      "concepts": [
       "ict"
      ]
@@ -28257,7 +28449,7 @@
    "cross_features": [
     {
      "field": "情報科学、情報工学",
-     "departments_with_field": 110,
+     "departments_with_field": 113,
      "concepts": [
       "ict"
      ]
@@ -28825,11 +29017,14 @@
     "international"
    ],
    "standard_type": false,
-   "shared_with_some": [],
+   "shared_with_some": [
+    "international",
+    "econometrics"
+   ],
    "required": [
     "全学の必修: キリスト教概論を含む一般教育18単位、英語教育プログラム（ELA）、保健体育2単位、卒業研究（シングルメジャーは必修）"
    ],
-   "core_source": null,
+   "core_source": "学科専門科目群（選択必修・学科基幹）",
    "research_focus": [],
    "national_top10": [],
    "note": "ICUの学科はアーツ・サイエンス学科の1つで、これは学科ではなくメジャー（専修分野）。2年次末までに選ぶ。必修は全学共通のものをタグにし、メジャーの分野（メジャー紹介ページ）を弱いタグにした。",
@@ -31054,13 +31249,13 @@
    "weak_features": [],
    "standard_type": true,
    "shared_with_some": [
-    "edu-foundations",
-    "intl-education"
+    "intl-education",
+    "edu-foundations"
    ],
    "required": [
     "全学の必修: キリスト教概論を含む一般教育18単位、英語教育プログラム（ELA）、保健体育2単位、卒業研究（シングルメジャーは必修）"
    ],
-   "core_source": null,
+   "core_source": "学科専門科目群（選択必修・学科基幹）",
    "research_focus": [
     "教育学およびその関連分野"
    ],
@@ -31291,13 +31486,13 @@
    "weak_features": [],
    "standard_type": true,
    "shared_with_some": [
-    "edu-foundations",
-    "intl-education"
+    "intl-education",
+    "edu-foundations"
    ],
    "required": [
     "全学の必修: キリスト教概論を含む一般教育18単位、英語教育プログラム（ELA）、保健体育2単位、卒業研究（シングルメジャーは必修）"
    ],
-   "core_source": null,
+   "core_source": "学科専門科目群（選択必修・学科基幹）",
    "research_focus": [
     "教育学およびその関連分野"
    ],
@@ -31783,7 +31978,7 @@
     },
     {
      "field": "社会システム工学、安全工学、防災工学",
-     "departments_with_field": 18,
+     "departments_with_field": 20,
      "concepts": [
       "ethics"
      ]
@@ -31801,7 +31996,7 @@
     "プロジェクト研究A・B、科学技術と倫理、卒業研究A・B",
     "選択必修: 電磁気学"
    ],
-   "core_source": null,
+   "core_source": "学科専門科目群（選択必修・学科基幹）",
    "research_focus": [],
    "national_top10": [],
    "note": "公開されている学部要項は2022年度版（最新版はMyWasedaのログインが必要）。 先進理工学部。",
@@ -32416,7 +32611,8 @@
    "standard_type": false,
    "shared_with_some": [
     "math-basics",
-    "physics-chem-basics"
+    "physics-chem-basics",
+    "wave-eng"
    ],
    "required": [
     "微分積分学、線形代数学、力学、化学・化学基礎、電気数学基礎・1・2",
@@ -32425,7 +32621,7 @@
     "電子システム工学基礎実験、電子システム工学実験1A・1B・2A・2B",
     "論文輪講、卒業研究"
    ],
-   "core_source": null,
+   "core_source": "専門科目の選択必修（論理回路・電波工学など）",
    "research_focus": [
     "電気電子工学およびその関連分野"
    ],
@@ -32586,8 +32782,12 @@
     "seminar-thesis",
     "colloquium"
    ],
-   "features": [],
-   "features_from_core": [],
+   "features": [
+    "bio-life"
+   ],
+   "features_from_core": [
+    "bio-life"
+   ],
    "cross_features": [
     {
      "field": "生体医工学、生体材料学、医用システム、医療技術評価・福祉工学",
@@ -32600,7 +32800,7 @@
    "weak_features": [
     "bio-life"
    ],
-   "standard_type": true,
+   "standard_type": false,
    "shared_with_some": [
     "signal-math"
    ],
@@ -32608,7 +32808,7 @@
     "必修（2年次以降の表）: 電気電子生命実験2・3、ゼミナール1・2、卒業研究1・2",
     "電気電子工学専攻と生命理工学専攻に分かれ、専攻ごとに必修・選択必修が違う（信号処理、電子回路、神経科学、認知脳科学など）"
    ],
-   "core_source": null,
+   "core_source": "学科専門科目群（選択必修・学科基幹）",
    "research_focus": [],
    "national_top10": [],
    "note": "ガイドブックの科目アイコンを読み取り。専攻別の指定は弱いタグにした。",
@@ -33501,7 +33701,7 @@
    "cross_features": [
     {
      "field": "社会システム工学、安全工学、防災工学",
-     "departments_with_field": 18,
+     "departments_with_field": 20,
      "concepts": [
       "ethics"
      ]
@@ -33646,14 +33846,14 @@
    "cross_features": [
     {
      "field": "解析学、応用数学",
-     "departments_with_field": 86,
+     "departments_with_field": 90,
      "concepts": [
       "data-science-required"
      ]
     },
     {
      "field": "情報科学、情報工学",
-     "departments_with_field": 110,
+     "departments_with_field": 113,
      "concepts": [
       "programming-required",
       "data-science-required"
@@ -33848,15 +34048,35 @@
    "features": [
     "env-fieldstudy",
     "env-principles",
-    "env-science-intro"
+    "env-science-intro",
+    "biodiversity",
+    "climate-carbon"
    ],
-   "features_from_core": [],
+   "features_from_core": [
+    "biodiversity",
+    "climate-carbon"
+   ],
    "cross_features": [
     {
      "field": "環境解析評価、放射線・化学物質影響",
      "departments_with_field": 2,
      "concepts": [
-      "env-science-intro"
+      "env-science-intro",
+      "climate-carbon"
+     ]
+    },
+    {
+     "field": "農学、園芸学、昆虫科学",
+     "departments_with_field": 4,
+     "concepts": [
+      "biodiversity"
+     ]
+    },
+    {
+     "field": "遺伝学、進化生物学、生態学、人類学",
+     "departments_with_field": 9,
+     "concepts": [
+      "biodiversity"
      ]
     }
    ],
@@ -33866,7 +34086,7 @@
    "required": [
     "必修: リベラルアーツとしての環境学原論1・2、環境科学入門1・2、環境フィールドスタディ1"
    ],
-   "core_source": null,
+   "core_source": "基幹科目（環境総合：気候変動とカーボンニュートラル・生物多様性とネイチャーポジティブなど）",
    "research_focus": [],
    "national_top10": [],
    "note": "環境学部は2026年度新設。",
@@ -34445,14 +34665,17 @@
    "year": 2026,
    "status": "required",
    "group_base": [],
-   "features": [],
-   "features_from_core": [],
+   "features": [
+    "lit-culture-intro"
+   ],
+   "features_from_core": [
+    "lit-culture-intro"
+   ],
    "cross_features": [],
    "weak_features": [],
-   "standard_type": true,
+   "standard_type": false,
    "shared_with_some": [
     "seminar-thesis",
-    "lit-culture-intro",
     "linguistics-intro"
    ],
    "required": [
@@ -34460,7 +34683,7 @@
     "3・4年次: 演習と選択科目",
     "卒業論文（演習の担当教員が指導）"
    ],
-   "core_source": null,
+   "core_source": "学科専門科目群（選択必修・学科基幹）",
    "research_focus": [
     "文学、言語学およびその関連分野"
    ],
@@ -36727,8 +36950,12 @@
    "group_base": [
     "lang-intensive"
    ],
-   "features": [],
-   "features_from_core": [],
+   "features": [
+    "comm-theory"
+   ],
+   "features_from_core": [
+    "comm-theory"
+   ],
    "cross_features": [
     {
      "field": "心理学",
@@ -36741,7 +36968,7 @@
    "weak_features": [
     "comm-theory"
    ],
-   "standard_type": true,
+   "standard_type": false,
    "shared_with_some": [
     "english-academic",
     "intro-seminar",
@@ -36754,7 +36981,7 @@
     "専門科目（必修）: 基礎演習Ⅰ・Ⅱ",
     "専門科目（選択必修16単位）: 英米文学史・概論、英語学概論、英語史、コミュニケーション概論、英語教育学概論ほか"
    ],
-   "core_source": null,
+   "core_source": "学科専門科目群（選択必修・学科基幹）",
    "research_focus": [
     "文学、言語学およびその関連分野"
    ],
@@ -37728,7 +37955,7 @@
     "必修: 卒業論文（1年次の基礎ゼミは学部の導入科目）",
     "選択必修: 英語史、英文学史、米文学史、英語学概論、言語学概論ほか"
    ],
-   "core_source": null,
+   "core_source": "学科専門科目群（選択必修・学科基幹）",
    "research_focus": [
     "文学、言語学およびその関連分野"
    ],
@@ -38867,7 +39094,7 @@
    "required": [
     "全学の必修: キリスト教概論を含む一般教育18単位、英語教育プログラム（ELA）、保健体育2単位、卒業研究（シングルメジャーは必修）"
    ],
-   "core_source": null,
+   "core_source": "学科専門科目群（選択必修・学科基幹）",
    "research_focus": [
     "文学、言語学およびその関連分野"
    ],
@@ -39092,12 +39319,16 @@
    "group_base": [
     "seminar-thesis"
    ],
-   "features": [],
-   "features_from_core": [],
+   "features": [
+    "civics-intro"
+   ],
+   "features_from_core": [
+    "civics-intro"
+   ],
    "cross_features": [
     {
      "field": "法学",
-     "departments_with_field": 32,
+     "departments_with_field": 34,
      "concepts": [
       "civics-intro"
      ]
@@ -39120,7 +39351,7 @@
    "weak_features": [
     "civics-intro"
    ],
-   "standard_type": true,
+   "standard_type": false,
    "shared_with_some": [
     "course-choice",
     "geography-intro",
@@ -39130,7 +39361,7 @@
     "地理歴史専修: 地理と歴史の基礎を学び、3年次に地理か歴史を選び演習・卒業論文",
     "公共市民学専修: 入門演習、公共市民学Ⅰ〜Ⅲ、法学・政治学・経済学・社会学・哲学概論（必修）、ゼミナールⅠ〜Ⅳ"
    ],
-   "core_source": null,
+   "core_source": "学科専門科目群（選択必修・学科基幹）",
    "research_focus": [
     "歴史学、考古学、博物館学およびその関連分野"
    ],
@@ -39531,26 +39762,30 @@
    "group_base": [
     "seminar-thesis"
    ],
-   "features": [],
-   "features_from_core": [],
+   "features": [
+    "field-practice"
+   ],
+   "features_from_core": [
+    "field-practice"
+   ],
    "cross_features": [],
    "weak_features": [
     "field-practice"
    ],
-   "standard_type": true,
+   "standard_type": false,
    "shared_with_some": [
     "course-choice",
     "intro-seminar",
-    "history-intro",
-    "source-reading",
     "archaeology",
-    "geography-intro"
+    "geography-intro",
+    "source-reading",
+    "history-intro"
    ],
    "required": [
     "専攻ごとの必修: 日本史（基礎演習、史料演習、文献講読、史学概論、日本史概論）、アジア史・西洋史（基礎演習、史料演習、史学概論、概論）、考古学（基礎演習、考古学研究法、考古学概論）、地理学（基礎演習、地理学研究法、地理学実習、人文・自然地理学概論、地誌学概論）",
     "卒業論文（学部で必修）"
    ],
-   "core_source": null,
+   "core_source": "学科専門科目群（選択必修・学科基幹）",
    "research_focus": [
     "歴史学、考古学、博物館学およびその関連分野",
     "地理学、文化人類学、民俗学およびその関連分野"
@@ -40199,15 +40434,15 @@
    "weak_features": [],
    "standard_type": true,
    "shared_with_some": [
+    "archaeology",
     "survey-all-regions",
-    "history-intro",
-    "archaeology"
+    "history-intro"
    ],
    "required": [
     "必修: 卒業論文、専門演習（日本史・東洋史・西洋史・考古学の各演習から1つ）",
     "1・2年次: 日本史・東洋史・西洋史の序説と概説、史学概論・考古学概論、基礎ゼミ"
    ],
-   "core_source": null,
+   "core_source": "学科専門科目群（選択必修・学科基幹）",
    "research_focus": [
     "歴史学、考古学、博物館学およびその関連分野",
     "地理学、文化人類学、民俗学およびその関連分野"
@@ -40944,20 +41179,24 @@
    "group_base": [
     "seminar-thesis"
    ],
-   "features": [],
-   "features_from_core": [],
+   "features": [
+    "contemporary-history"
+   ],
+   "features_from_core": [
+    "contemporary-history"
+   ],
    "cross_features": [],
    "weak_features": [
     "contemporary-history"
    ],
-   "standard_type": true,
+   "standard_type": false,
    "shared_with_some": [
     "history-intro"
    ],
    "required": [
     "全学の必修: キリスト教概論を含む一般教育18単位、英語教育プログラム（ELA）、保健体育2単位、卒業研究（シングルメジャーは必修）"
    ],
-   "core_source": null,
+   "core_source": "学科専門科目群（選択必修・学科基幹）",
    "research_focus": [],
    "national_top10": [],
    "note": "ICUの学科はアーツ・サイエンス学科の1つで、これは学科ではなくメジャー（専修分野）。2年次末までに選ぶ。必修は全学共通のものをタグにし、メジャーの分野（メジャー紹介ページ）を弱いタグにした。",
@@ -41943,7 +42182,7 @@
    "cross_features": [
     {
      "field": "情報科学、情報工学",
-     "departments_with_field": 110,
+     "departments_with_field": 113,
      "concepts": [
       "info-processing"
      ]
@@ -42117,24 +42356,30 @@
     "intro-seminar",
     "seminar-thesis"
    ],
-   "features": [],
-   "features_from_core": [],
+   "features": [
+    "media-culture",
+    "theatre"
+   ],
+   "features_from_core": [
+    "media-culture",
+    "theatre"
+   ],
    "cross_features": [],
    "weak_features": [
     "media-culture",
     "theatre"
    ],
-   "standard_type": true,
+   "standard_type": false,
    "shared_with_some": [
-    "japanese-lit",
-    "foreign-lit"
+    "foreign-lit",
+    "japanese-lit"
    ],
    "required": [
     "専攻ごとの1年次必修: 基礎演習（日本文学・英米文学・ドイツ文学・フランス文学・演劇学・文芸メディア）",
     "専攻の必修例: 演劇学（演劇学入門、日本・西洋演劇史）、文芸メディア（文芸メディア概論、メディア史、表現・創作）",
     "卒業論文（学部で必修）"
    ],
-   "core_source": null,
+   "core_source": "学科専門科目群（選択必修・学科基幹）",
    "research_focus": [
     "文学、言語学およびその関連分野"
    ],
@@ -42354,14 +42599,20 @@
    "group_base": [
     "intro-seminar"
    ],
-   "features": [],
-   "features_from_core": [],
+   "features": [
+    "foreign-language",
+    "literary-thought"
+   ],
+   "features_from_core": [
+    "foreign-language",
+    "literary-thought"
+   ],
    "cross_features": [],
    "weak_features": [
     "foreign-language",
     "literary-thought"
    ],
-   "standard_type": true,
+   "standard_type": false,
    "shared_with_some": [
     "foreign-lit",
     "japanese-lit"
@@ -42369,7 +42620,7 @@
    "required": [
     "専修ごとの必修: 英米文学（入門講義、入門演習、基礎演習、英語基礎演習）、ドイツ文学・フランス文学（入門演習、各語の入門1〜4、基礎演習）、日本文学（入門演習、日本文学研究法）、文芸・思想（入門演習F1・F2）"
    ],
-   "core_source": null,
+   "core_source": "学科専門科目群（選択必修・学科基幹）",
    "research_focus": [
     "文学、言語学およびその関連分野"
    ],
@@ -42532,9 +42783,18 @@
     "seminar-thesis"
    ],
    "features": [
-    "academic-skills"
+    "academic-skills",
+    "education",
+    "library-info",
+    "history",
+    "philosophy"
    ],
-   "features_from_core": [],
+   "features_from_core": [
+    "education",
+    "library-info",
+    "history",
+    "philosophy"
+   ],
    "cross_features": [
     {
      "field": "教育学",
@@ -42567,15 +42827,15 @@
    ],
    "standard_type": false,
    "shared_with_some": [
-    "japanese-lit",
     "foreign-lit",
+    "japanese-lit",
     "sociology"
    ],
    "required": [
     "13専攻（入学時に決定）ごとの必修: 専攻の基礎演習、概論、演習、卒業論文（例: 国文学専攻は国文学基礎演習・国語学概論・卒業論文、心理学専攻は心理学基礎演習・心理学統計法・心理学実験・卒業論文）",
     "総合教育科目: 大学生の基礎・文学部の基礎（2単位必修）"
    ],
-   "core_source": null,
+   "core_source": "学科専門科目群（選択必修・学科基幹）",
    "research_focus": [
     "文学、言語学およびその関連分野"
    ],
@@ -42743,8 +43003,20 @@
    "group_base": [
     "seminar-thesis"
    ],
-   "features": [],
-   "features_from_core": [],
+   "features": [
+    "archaeology",
+    "art-history",
+    "history",
+    "philosophy",
+    "psychology"
+   ],
+   "features_from_core": [
+    "archaeology",
+    "art-history",
+    "history",
+    "philosophy",
+    "psychology"
+   ],
    "cross_features": [
     {
      "field": "歴史学、考古学、博物館学",
@@ -42776,11 +43048,11 @@
     "philosophy",
     "psychology"
    ],
-   "standard_type": true,
+   "standard_type": false,
    "shared_with_some": [
     "major-choice",
-    "japanese-lit",
     "foreign-lit",
+    "japanese-lit",
     "sociology"
    ],
    "required": [
@@ -42788,7 +43060,7 @@
     "例: 哲学（哲学概論、西洋哲学史概説、哲学演習、哲学特殊講義、卒業論文）、日本史学（史学概論、日本史学演習、特殊講義、卒業論文）",
     "専修課程の必修を取らない場合は、概論・概説8単位と演習8単位を含む講義・演習40単位"
    ],
-   "core_source": null,
+   "core_source": "学科専門科目群（選択必修・学科基幹）",
    "research_focus": [],
    "national_top10": [
     "文学、言語学およびその関連分野（3位）"
@@ -42964,13 +43236,17 @@
    "group_base": [
     "seminar-thesis"
    ],
-   "features": [],
-   "features_from_core": [],
+   "features": [
+    "literary-thought"
+   ],
+   "features_from_core": [
+    "literary-thought"
+   ],
    "cross_features": [],
    "weak_features": [
     "literary-thought"
    ],
-   "standard_type": true,
+   "standard_type": false,
    "shared_with_some": [
     "foreign-lit",
     "japanese-lit"
@@ -42978,7 +43254,7 @@
    "required": [
     "全学の必修: キリスト教概論を含む一般教育18単位、英語教育プログラム（ELA）、保健体育2単位、卒業研究（シングルメジャーは必修）"
    ],
-   "core_source": null,
+   "core_source": "学科専門科目群（選択必修・学科基幹）",
    "research_focus": [
     "文学、言語学およびその関連分野"
    ],
@@ -43215,7 +43491,7 @@
    "cross_features": [
     {
      "field": "電気電子工学",
-     "departments_with_field": 29,
+     "departments_with_field": 31,
      "concepts": [
       "electrical-basics"
      ]
@@ -43462,7 +43738,7 @@
    "cross_features": [
     {
      "field": "電気電子工学",
-     "departments_with_field": 29,
+     "departments_with_field": 31,
      "concepts": [
       "electrical-basics",
       "signal"
@@ -43470,7 +43746,7 @@
     },
     {
      "field": "応用情報学",
-     "departments_with_field": 29,
+     "departments_with_field": 31,
      "concepts": [
       "media"
      ]
@@ -43726,7 +44002,7 @@
     },
     {
      "field": "応用情報学",
-     "departments_with_field": 29,
+     "departments_with_field": 31,
      "concepts": [
       "media"
      ]
@@ -44499,7 +44775,7 @@
     "プロジェクト実験、卒業研究1・2",
     "選択必修: 研究セミナー・横断セミナー・専門セミナー"
    ],
-   "core_source": null,
+   "core_source": "学科専門科目群（選択必修・学科基幹）",
    "research_focus": [
     "情報科学、情報工学およびその関連分野",
     "人間情報学およびその関連分野"
@@ -44881,7 +45157,7 @@
    "cross_features": [
     {
      "field": "電気電子工学",
-     "departments_with_field": 29,
+     "departments_with_field": 31,
      "concepts": [
       "electrical-basics"
      ]
@@ -45096,14 +45372,14 @@
     },
     {
      "field": "社会システム工学、安全工学、防災工学",
-     "departments_with_field": 18,
+     "departments_with_field": 20,
      "concepts": [
       "ethics"
      ]
     },
     {
      "field": "電気電子工学",
-     "departments_with_field": 29,
+     "departments_with_field": 31,
      "concepts": [
       "control"
      ]
@@ -45120,7 +45396,7 @@
     "ゼミナール1・2、卒業研究1・2",
     "選択必修: 材料・流体・熱・機械力学、制御工学、ロボット工学、コンピュータビジョン、AIプログラミング実習ほか"
    ],
-   "core_source": null,
+   "core_source": "学科専門科目群（選択必修・学科基幹）",
    "research_focus": [
     "人間情報学およびその関連分野",
     "応用情報学およびその関連分野"
@@ -45599,7 +45875,7 @@
    "cross_features": [
     {
      "field": "応用情報学",
-     "departments_with_field": 29,
+     "departments_with_field": 31,
      "concepts": [
       "media"
      ]
@@ -46118,7 +46394,7 @@
     },
     {
      "field": "応用情報学",
-     "departments_with_field": 29,
+     "departments_with_field": 31,
      "concepts": [
       "media"
      ]
@@ -46383,7 +46659,7 @@
    "cross_features": [
     {
      "field": "電気電子工学",
-     "departments_with_field": 29,
+     "departments_with_field": 31,
      "concepts": [
       "electrical-basics",
       "control"
@@ -46647,7 +46923,7 @@
    "cross_features": [
     {
      "field": "応用情報学",
-     "departments_with_field": 29,
+     "departments_with_field": 31,
      "concepts": [
       "media",
       "social-info"
@@ -46914,9 +47190,12 @@
     "math-basics"
    ],
    "features": [
-    "ai-ml"
+    "ai-ml",
+    "hci"
    ],
-   "features_from_core": [],
+   "features_from_core": [
+    "hci"
+   ],
    "cross_features": [
     {
      "field": "心理学",
@@ -46945,7 +47224,7 @@
     "学科の必修: 論理回路入門",
     "コース必修（CF: プログラミング1(C/C++)、形式言語とオートマトン、コンピュータ構成と設計入門、情報理論、OS、データベース、ネットワーク／IS: Java プログラミング1〜3、形式言語とオートマトン、HCI、データベース）"
    ],
-   "core_source": null,
+   "core_source": "学科専門科目群（選択必修・学科基幹）",
    "research_focus": [
     "情報科学、情報工学およびその関連分野",
     "人間情報学およびその関連分野"
@@ -47121,20 +47400,25 @@
     "math-basics"
    ],
    "features": [
-    "ai-ml"
+    "ai-ml",
+    "signal",
+    "media"
    ],
-   "features_from_core": [],
+   "features_from_core": [
+    "signal",
+    "media"
+   ],
    "cross_features": [
     {
      "field": "電気電子工学",
-     "departments_with_field": 29,
+     "departments_with_field": 31,
      "concepts": [
       "signal"
      ]
     },
     {
      "field": "応用情報学",
-     "departments_with_field": 29,
+     "departments_with_field": 31,
      "concepts": [
       "media"
      ]
@@ -47150,15 +47434,14 @@
     "algorithms",
     "computer-arch",
     "physics-chem-basics",
-    "discrete-math",
-    "media"
+    "discrete-math"
    ],
    "required": [
     "学部共通の必修: 微積分法の基礎、線形代数の基礎、統計学1、数理実験、情報科学入門、コンピュータシステム入門1・2、離散構造1・2、プログラミング入門1〜3、データ構造とアルゴリズム1、人工知能、情報科学特講、情報科学卒業論文",
     "学科の必修: 微積分法の応用1、線形代数の応用1、自然科学の基礎",
     "コース必修（MS）: 線形代数の応用2、統計学2、MATLAB・Python のプログラミング、フーリエ級数と変換、力学の応用、ディジタル信号処理、画像処理か音声情報処理"
    ],
-   "core_source": null,
+   "core_source": "学科専門科目群（選択必修・学科基幹）",
    "research_focus": [
     "情報科学、情報工学およびその関連分野",
     "人間情報学およびその関連分野"
@@ -48003,7 +48286,7 @@
    "cross_features": [
     {
      "field": "電気電子工学",
-     "departments_with_field": 29,
+     "departments_with_field": 31,
      "concepts": [
       "electrical-basics"
      ]
@@ -48582,21 +48865,37 @@
     "programming"
    ],
    "features": [
-    "research-project"
+    "research-project",
+    "signal"
    ],
-   "features_from_core": [],
-   "cross_features": [],
+   "features_from_core": [
+    "signal"
+   ],
+   "cross_features": [
+    {
+     "field": "電気電子工学",
+     "departments_with_field": 31,
+     "concepts": [
+      "signal",
+      "electrical-basics"
+     ]
+    }
+   ],
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": [
-    "info-lab"
+    "info-lab",
+    "electrical-basics",
+    "stats",
+    "computer-arch",
+    "discrete-math"
    ],
    "required": [
     "プログラミング基礎（情報通信）、プログラミング発展",
     "情報通信実験1〜5",
     "研究プロジェクト、学士特定課題研究"
    ],
-   "core_source": null,
+   "core_source": "系専門科目の選択必修A群・B群（通信理論・符号理論・信号とシステム・回路・論理回路設計・確率と統計など）",
    "research_focus": [
     "情報科学、情報工学およびその関連分野"
    ],
@@ -48718,18 +49017,35 @@
     "seminar-thesis"
    ],
    "features": [
-    "research-project"
+    "research-project",
+    "pure-math",
+    "modeling"
    ],
-   "features_from_core": [],
-   "cross_features": [],
+   "features_from_core": [
+    "pure-math",
+    "modeling"
+   ],
+   "cross_features": [
+    {
+     "field": "代数学、幾何学",
+     "departments_with_field": 16,
+     "concepts": [
+      "pure-math"
+     ]
+    }
+   ],
    "weak_features": [],
    "standard_type": false,
-   "shared_with_some": [],
+   "shared_with_some": [
+    "stats",
+    "algorithms",
+    "discrete-math"
+   ],
    "required": [
     "必修は研究プロジェクトと学士特定課題研究のみ",
     "系専門の選択必修A・B・C群から計18単位以上"
    ],
-   "core_source": null,
+   "core_source": "系専門科目の選択必修A群・B群（集合と位相・代数系・複素解析・数理統計・アルゴリズム・オートマトン・プログラミング・数理最適化など）",
    "research_focus": [
     "情報科学、情報工学およびその関連分野"
    ],
@@ -48855,17 +49171,20 @@
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": [
-    "discrete-math",
-    "computer-arch",
+    "ai-ml",
+    "os-systems",
+    "network",
+    "software-eng",
     "algorithms",
-    "ai-ml"
+    "computer-arch",
+    "discrete-math"
    ],
    "required": [
     "必修は研究プロジェクトと学士特定課題研究のみ",
     "選択必修A群: 計算基礎論、確率論・統計学、オートマトンと形式言語、論理回路理論、情報論理、アセンブリ言語、データ構造とアルゴリズム、機械学習、コンピュータ論理設計、システムソフトウェア",
     "選択必修C群: 手続き型・関数型プログラミング、プログラミング創造演習、システム設計演習ほか"
    ],
-   "core_source": null,
+   "core_source": "系専門科目の選択必修A〜C群（計算基礎論・論理回路・プログラミング・データ構造とアルゴリズム・機械学習・人工知能・ネットワーク・システムソフトウェアなど）／学科専門科目群（選択必修・学科基幹）",
    "research_focus": [
     "情報科学、情報工学およびその関連分野"
    ],
@@ -48989,14 +49308,14 @@
    "weak_features": [],
    "standard_type": true,
    "shared_with_some": [
-    "discrete-math",
+    "ai-ml",
     "algorithms",
-    "ai-ml"
+    "discrete-math"
    ],
    "required": [
     "全学の必修: キリスト教概論を含む一般教育18単位、英語教育プログラム（ELA）、保健体育2単位、卒業研究（シングルメジャーは必修）"
    ],
-   "core_source": null,
+   "core_source": "学科専門科目群（選択必修・学科基幹）",
    "research_focus": [],
    "national_top10": [],
    "note": "ICUの学科はアーツ・サイエンス学科の1つで、これは学科ではなくメジャー（専修分野）。2年次末までに選ぶ。必修は全学共通のものをタグにし、メジャーの分野（メジャー紹介ページ）を弱いタグにした。",
@@ -49219,22 +49538,26 @@
    "group_base": [
     "seminar-thesis"
    ],
-   "features": [],
-   "features_from_core": [],
+   "features": [
+    "classical-chinese"
+   ],
+   "features_from_core": [
+    "classical-chinese"
+   ],
    "cross_features": [],
    "weak_features": [
     "classical-chinese"
    ],
-   "standard_type": true,
+   "standard_type": false,
    "shared_with_some": [
-    "japanese-linguistics",
-    "japanese-teaching"
+    "japanese-teaching",
+    "japanese-linguistics"
    ],
    "required": [
     "4年次の卒業論文",
     "1年次から日本語学・日本文学・漢文学・日本語教育の専門科目を履修"
    ],
-   "core_source": null,
+   "core_source": "学科専門科目群（選択必修・学科基幹）",
    "research_focus": [
     "文学、言語学およびその関連分野"
    ],
@@ -49644,7 +49967,7 @@
    "cross_features": [
     {
      "field": "情報科学、情報工学",
-     "departments_with_field": 110,
+     "departments_with_field": 113,
      "concepts": [
       "ict-literacy"
      ]
@@ -49977,15 +50300,15 @@
    "shared_with_some": [
     "course-choice",
     "literary-history",
-    "japanese-linguistics",
-    "japanese-teaching"
+    "japanese-teaching",
+    "japanese-linguistics"
    ],
    "required": [
     "必修（日本文学コース20単位）: 文学研究法Ⅰ・Ⅱ、日本文学史（一）〜（四）、特別演習、特別演習（卒業論文）",
     "日本語・日本語教育コースは加えて日本語学概論、日本語史、日本語学講読、日本語教育概論、日本語教授法（40単位）",
     "3年次からコースに分かれる"
    ],
-   "core_source": null,
+   "core_source": "学科専門科目群（選択必修・学科基幹）",
    "research_focus": [
     "文学、言語学およびその関連分野"
    ],
@@ -50216,13 +50539,17 @@
    "group_base": [
     "seminar-thesis"
    ],
-   "features": [],
-   "features_from_core": [],
+   "features": [
+    "creative-writing"
+   ],
+   "features_from_core": [
+    "creative-writing"
+   ],
    "cross_features": [],
    "weak_features": [
     "creative-writing"
    ],
-   "standard_type": true,
+   "standard_type": false,
    "shared_with_some": [
     "course-choice",
     "japanese-linguistics",
@@ -50233,7 +50560,7 @@
     "コース別必修: 文学コース（文学概論、日本文芸史Ⅱ）、言語コース（日本言語史、日本文法論）、文芸コース（日本文章史、文章表現論）",
     "ゼミナール（選択必修）"
    ],
-   "core_source": null,
+   "core_source": "学科専門科目群（選択必修・学科基幹）",
    "research_focus": [
     "文学、言語学およびその関連分野"
    ],
@@ -50412,7 +50739,7 @@
     "日本語日本文学系の必修（専門64単位）: 日本語学講義Ⅰ、日本文学講義Ⅰ、基礎演習Ⅰ・Ⅱ、日本語学演習・日本文学演習16単位、卒業論文",
     "日本語学概論・日本語史概説・日本文法から8単位、日本文学概論・日本文学研究法から4単位、日本文学史概説から8単位"
    ],
-   "core_source": null,
+   "core_source": "学科専門科目群（選択必修・学科基幹）",
    "research_focus": [
     "文学、言語学およびその関連分野"
    ],
@@ -50902,8 +51229,14 @@
    "group_base": [
     "seminar-thesis"
    ],
-   "features": [],
-   "features_from_core": [],
+   "features": [
+    "comparative-culture",
+    "japanese-culture"
+   ],
+   "features_from_core": [
+    "comparative-culture",
+    "japanese-culture"
+   ],
    "cross_features": [
     {
      "field": "地理学、文化人類学、民俗学",
@@ -50918,14 +51251,14 @@
     "comparative-culture",
     "japanese-culture"
    ],
-   "standard_type": true,
+   "standard_type": false,
    "shared_with_some": [
     "english-intensive"
    ],
    "required": [
     "全学の必修: キリスト教概論を含む一般教育18単位、英語教育プログラム（ELA）、保健体育2単位、卒業研究（シングルメジャーは必修）"
    ],
-   "core_source": null,
+   "core_source": "学科専門科目群（選択必修・学科基幹）",
    "research_focus": [
     "文学、言語学およびその関連分野"
    ],
@@ -52760,7 +53093,7 @@
     },
     {
      "field": "経済学、経営学",
-     "departments_with_field": 71,
+     "departments_with_field": 74,
      "concepts": [
       "social-science-intro"
      ]
@@ -53047,14 +53380,16 @@
    "standard_type": true,
    "shared_with_some": [
     "intro-seminar",
-    "criminal-law",
-    "basic-legal-studies"
+    "procedure",
+    "basic-legal-studies",
+    "commercial-law",
+    "criminal-law"
    ],
    "required": [
     "基礎文献講読（1年次、自動登録）",
     "学科A科目群（選択）: 法学入門、政治学入門、憲法、民法、刑法、商法、行政法、国際法、民事訴訟法、刑事訴訟法、労働法、法哲学、法社会学ほか"
    ],
-   "core_source": null,
+   "core_source": "学科専門科目群（選択必修・学科基幹）",
    "research_focus": [
     "法学およびその関連分野"
    ],
@@ -53193,23 +53528,30 @@
    "year": 2026,
    "status": "required",
    "group_base": [],
-   "features": [],
-   "features_from_core": [],
+   "features": [
+    "corporate-law",
+    "intl-business-law"
+   ],
+   "features_from_core": [
+    "corporate-law",
+    "intl-business-law"
+   ],
    "cross_features": [],
    "weak_features": [
     "corporate-law",
     "intl-business-law",
     "commercial-law"
    ],
-   "standard_type": true,
+   "standard_type": false,
    "shared_with_some": [
-    "intro-seminar"
+    "intro-seminar",
+    "commercial-law"
    ],
    "required": [
     "基礎文献講読（1年次、自動登録）",
     "学科A科目群（選択）: 法学入門、政治学入門、憲法、民法概論、刑法、商法（1）〜（4）、倒産法、国際私法、国際ビジネス法総合、経済法、国際経済法、租税法、知的財産法、英米法ほか"
    ],
-   "core_source": null,
+   "core_source": "学科専門科目群（選択必修・学科基幹）",
    "research_focus": [
     "法学およびその関連分野"
    ],
@@ -53357,22 +53699,30 @@
     "constitution"
    ],
    "features": [
-    "course-choice"
+    "course-choice",
+    "legal-history",
+    "administrative-law"
    ],
-   "features_from_core": [],
+   "features_from_core": [
+    "legal-history",
+    "administrative-law"
+   ],
    "cross_features": [],
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": [
     "criminal-law",
-    "legal-intro"
+    "legal-intro",
+    "procedure",
+    "basic-legal-studies",
+    "commercial-law"
    ],
    "required": [
     "基本科目A（16単位必修）: 法学入門、憲法1（人権）、民法概論・総則A、民法総則B・物権総論、債権総論、刑法総論",
     "基本科目B・基幹科目・展開科目からの単位要件",
     "法曹・公共法務・企業の3コース"
    ],
-   "core_source": null,
+   "core_source": "基幹科目（企業取引法・法哲学・日本法制史・西洋法制史・民事裁判法入門・行政法総論などから28単位）",
    "research_focus": [
     "法学およびその関連分野"
    ],
@@ -53687,29 +54037,33 @@
    "features": [
     "economics",
     "intl-law",
-    "english-intensive"
+    "english-intensive",
+    "intl-business-law"
    ],
-   "features_from_core": [],
+   "features_from_core": [
+    "intl-business-law"
+   ],
    "cross_features": [
-    {
-     "field": "経済学、経営学",
-     "departments_with_field": 71,
-     "concepts": [
-      "economics"
-     ]
-    },
     {
      "field": "文学、言語学",
      "departments_with_field": 74,
      "concepts": [
       "english-intensive"
      ]
+    },
+    {
+     "field": "経済学、経営学",
+     "departments_with_field": 74,
+     "concepts": [
+      "economics"
+     ]
     }
    ],
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": [
-    "criminal-law"
+    "criminal-law",
+    "commercial-law"
    ],
    "required": [
     "A群（22単位必修）: 憲法、刑法、民法総則・物権総論、債権総論、外交と国際法1・2、債権各論",
@@ -53717,7 +54071,7 @@
     "グローバル社会と法・演習: 法学基礎演習ほか（8単位）",
     "英語の必修単位が法律学科より多い"
    ],
-   "core_source": null,
+   "core_source": "基幹科目（企業法総論・会社法・企業取引法・国際私法・国際取引法などから12単位）",
    "research_focus": [
     "法学およびその関連分野"
    ],
@@ -54038,13 +54392,14 @@
    ],
    "standard_type": false,
    "shared_with_some": [
+    "procedure",
     "criminal-law"
    ],
    "required": [
     "専門の必修科目はない（法学入門も選択科目）",
     "3・4年次にコースを選び、コースの推薦科目を中心に履修"
    ],
-   "core_source": null,
+   "core_source": "学科専門科目群（選択必修・学科基幹）",
    "research_focus": [
     "法学およびその関連分野"
    ],
@@ -54388,7 +54743,7 @@
     },
     {
      "field": "経済学、経営学",
-     "departments_with_field": 71,
+     "departments_with_field": 74,
      "concepts": [
       "economics"
      ]
@@ -54963,9 +55318,14 @@
    "status": "required",
    "group_base": [],
    "features": [
-    "english-intensive"
+    "english-intensive",
+    "human-rights",
+    "intl-law"
    ],
-   "features_from_core": [],
+   "features_from_core": [
+    "human-rights",
+    "intl-law"
+   ],
    "cross_features": [
     {
      "field": "文学、言語学",
@@ -54987,7 +55347,7 @@
    "required": [
     "全学の必修: キリスト教概論を含む一般教育18単位、英語教育プログラム（ELA）、保健体育2単位、卒業研究（シングルメジャーは必修）"
    ],
-   "core_source": null,
+   "core_source": "学科専門科目群（選択必修・学科基幹）",
    "research_focus": [],
    "national_top10": [],
    "note": "ICUの学科はアーツ・サイエンス学科の1つで、これは学科ではなくメジャー（専修分野）。2年次末までに選ぶ。必修は全学共通のものをタグにし、メジャーの分野（メジャー紹介ページ）を弱いタグにした。",
@@ -55234,7 +55594,7 @@
     },
     {
      "field": "情報科学、情報工学",
-     "departments_with_field": 110,
+     "departments_with_field": 113,
      "concepts": [
       "data-literacy"
      ]
@@ -56275,7 +56635,7 @@
    "cross_features": [
     {
      "field": "人間情報学",
-     "departments_with_field": 15,
+     "departments_with_field": 17,
      "concepts": [
       "stats-ds"
      ]
@@ -56290,7 +56650,7 @@
     },
     {
      "field": "情報科学、情報工学",
-     "departments_with_field": 110,
+     "departments_with_field": 113,
      "concepts": [
       "stats-ds"
      ]
@@ -56762,14 +57122,14 @@
    "cross_features": [
     {
      "field": "法学",
-     "departments_with_field": 32,
+     "departments_with_field": 34,
      "concepts": [
       "info-law"
      ]
     },
     {
      "field": "情報科学、情報工学",
-     "departments_with_field": 110,
+     "departments_with_field": 113,
      "concepts": [
       "programming-required",
       "info-tech-basics"
@@ -57217,17 +57577,17 @@
      ]
     },
     {
-     "field": "経済学、経営学",
-     "departments_with_field": 71,
-     "concepts": [
-      "econ-issues-world"
-     ]
-    },
-    {
      "field": "文学、言語学",
      "departments_with_field": 74,
      "concepts": [
       "english-academic"
+     ]
+    },
+    {
+     "field": "経済学、経営学",
+     "departments_with_field": 74,
+     "concepts": [
+      "econ-issues-world"
      ]
     }
    ],
@@ -58094,14 +58454,14 @@
    "cross_features": [
     {
      "field": "分子生物学、ゲノム科学",
-     "departments_with_field": 28,
+     "departments_with_field": 29,
      "concepts": [
       "integrated-seminar"
      ]
     },
     {
      "field": "物性物理学",
-     "departments_with_field": 31,
+     "departments_with_field": 32,
      "concepts": [
       "integrated-seminar"
      ]
@@ -58446,9 +58806,12 @@
    "features": [
     "christianity",
     "cross-discipline-ge",
-    "major-choice-later"
+    "major-choice-later",
+    "global-studies-intro"
    ],
-   "features_from_core": [],
+   "features_from_core": [
+    "global-studies-intro"
+   ],
    "cross_features": [
     {
      "field": "地理学、文化人類学、民俗学",
@@ -58483,7 +58846,7 @@
    "required": [
     "全学の必修: キリスト教概論を含む一般教育18単位、英語教育プログラム（ELA）、保健体育2単位、卒業研究（シングルメジャーは必修）"
    ],
-   "core_source": null,
+   "core_source": "学科専門科目群（選択必修・学科基幹）",
    "research_focus": [
     "複合領域（地域研究・観光学・ジェンダー等の小区分80xxx）"
    ],
@@ -61518,13 +61881,16 @@
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": [
-    "sets-topology"
+    "sets-topology",
+    "applied-math",
+    "geometry",
+    "stats"
    ],
    "required": [
     "代数学概論第一・第二、位相空間論第一・第二、解析学概論第一・第二",
     "研究プロジェクト、学士特定課題研究"
    ],
-   "core_source": null,
+   "core_source": "系専門科目の選択必修（代数学・幾何学・位相空間論・解析学・線形空間論・応用解析序論・微分方程式・確率論など18単位）",
    "research_focus": [],
    "national_top10": [
     "代数学、幾何学およびその関連分野（8位）"
@@ -61639,7 +62005,7 @@
    "required": [
     "全学の必修: キリスト教概論を含む一般教育18単位、英語教育プログラム（ELA）、保健体育2単位、卒業研究（シングルメジャーは必修）"
    ],
-   "core_source": null,
+   "core_source": "学科専門科目群（選択必修・学科基幹）",
    "research_focus": [],
    "national_top10": [],
    "note": "ICUの学科はアーツ・サイエンス学科の1つで、これは学科ではなくメジャー（専修分野）。2年次末までに選ぶ。必修は全学共通のものをタグにし、メジャーの分野（メジャー紹介ページ）を弱いタグにした。",
@@ -63160,7 +63526,7 @@
    "cross_features": [
     {
      "field": "社会システム工学、安全工学、防災工学",
-     "departments_with_field": 18,
+     "departments_with_field": 20,
      "concepts": [
       "ethics"
      ]
@@ -64311,7 +64677,7 @@
     },
     {
      "field": "社会システム工学、安全工学、防災工学",
-     "departments_with_field": 18,
+     "departments_with_field": 20,
      "concepts": [
       "ethics"
      ]
@@ -64734,15 +65100,25 @@
     "mech-lab"
    ],
    "features": [
-    "research-project"
+    "research-project",
+    "electrical-basics",
+    "mechatronics",
+    "precision"
    ],
-   "features_from_core": [],
+   "features_from_core": [
+    "electrical-basics",
+    "mechatronics",
+    "precision"
+   ],
    "cross_features": [],
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": [
     "intro-overview",
-    "programming"
+    "programming",
+    "heat-transfer",
+    "control",
+    "materials"
    ],
    "required": [
     "工業力学、機械系リテラシー、情報数理基礎",
@@ -64750,7 +65126,7 @@
     "機械要素、機械製図、機械系基礎実験",
     "研究プロジェクト、学士特定課題研究"
    ],
-   "core_source": null,
+   "core_source": "系専門科目の選択必修A群（工業数学・弾塑性力学・実在流体力学・機械材料工学・ロボット機構学・電気電子工学基礎・計測工学・振動解析・伝熱学・モデリングと制御など）",
    "research_focus": [
     "人間医工学およびその関連分野"
    ],
@@ -65200,7 +65576,7 @@
    "cross_features": [
     {
      "field": "応用情報学",
-     "departments_with_field": 29,
+     "departments_with_field": 31,
      "concepts": [
       "ai-bigdata"
      ]
@@ -65977,7 +66353,7 @@
     },
     {
      "field": "応用情報学",
-     "departments_with_field": 29,
+     "departments_with_field": 31,
      "concepts": [
       "ai-bigdata"
      ]
@@ -67801,7 +68177,7 @@
    "cross_features": [
     {
      "field": "解析学、応用数学",
-     "departments_with_field": 86,
+     "departments_with_field": 90,
      "concepts": [
       "logic"
      ]
@@ -68122,22 +68498,26 @@
    "group_base": [
     "seminar-thesis"
    ],
-   "features": [],
-   "features_from_core": [],
+   "features": [
+    "history-of-thought"
+   ],
+   "features_from_core": [
+    "history-of-thought"
+   ],
    "cross_features": [],
    "weak_features": [
     "history-of-thought"
    ],
-   "standard_type": true,
+   "standard_type": false,
    "shared_with_some": [
     "christianity-intro",
-    "philosophy-intro",
-    "ethics"
+    "ethics",
+    "philosophy-intro"
    ],
    "required": [
     "全学の必修: キリスト教概論を含む一般教育18単位、英語教育プログラム（ELA）、保健体育2単位、卒業研究（シングルメジャーは必修）"
    ],
-   "core_source": null,
+   "core_source": "学科専門科目群（選択必修・学科基幹）",
    "research_focus": [],
    "national_top10": [],
    "note": "ICUの学科はアーツ・サイエンス学科の1つで、これは学科ではなくメジャー（専修分野）。2年次末までに選ぶ。必修は全学共通のものをタグにし、メジャーの分野（メジャー紹介ページ）を弱いタグにした。",
@@ -68363,9 +68743,14 @@
     "seminar-thesis"
    ],
    "features": [
-    "field-work"
+    "field-work",
+    "biology-track",
+    "earth-planet"
    ],
-   "features_from_core": [],
+   "features_from_core": [
+    "biology-track",
+    "earth-planet"
+   ],
    "cross_features": [
     {
      "field": "地球惑星科学",
@@ -68377,7 +68762,7 @@
     },
     {
      "field": "遺伝学、進化生物学、生態学、人類学",
-     "departments_with_field": 8,
+     "departments_with_field": 9,
      "concepts": [
       "biology-track"
      ]
@@ -68400,7 +68785,7 @@
     "生物学専修: 生物学基礎実験Ⅰ・Ⅱ、生物学実験Ⅰ〜Ⅷ、動物形態学・実験、植物形態学・実験、生物学特殊演習、卒業研究。選択必修で生態学・実習か海洋生物学・実習",
     "地球科学専修: 地球科学演習（3年）、演習と卒業研究（4年）。教職課程表では地質学入門、惑星地球の変動と進化、惑星地球科学入門が専門必修"
    ],
-   "core_source": null,
+   "core_source": "学科専門科目群（選択必修・学科基幹）",
    "research_focus": [],
    "national_top10": [],
    "note": "生物学専修と地球科学専修に分かれる。共通は卒業研究と野外実習、専修の分野は弱いタグ。必修の全科目名の表はなく、注意事項と教職課程表から拾った。",
@@ -68727,7 +69112,7 @@
    "cross_features": [
     {
      "field": "電気電子工学",
-     "departments_with_field": 29,
+     "departments_with_field": 31,
      "concepts": [
       "electric-circuits"
      ]
@@ -68886,7 +69271,7 @@
    "cross_features": [
     {
      "field": "電気電子工学",
-     "departments_with_field": 29,
+     "departments_with_field": 31,
      "concepts": [
       "electric-circuits"
      ]
@@ -69440,8 +69825,12 @@
     "seminar-thesis",
     "phys-lab"
    ],
-   "features": [],
-   "features_from_core": [],
+   "features": [
+    "relativity"
+   ],
+   "features_from_core": [
+    "relativity"
+   ],
    "cross_features": [
     {
      "field": "素粒子、原子核、宇宙線および宇宙物理に関連する分野",
@@ -69454,19 +69843,19 @@
    "weak_features": [
     "relativity"
    ],
-   "standard_type": true,
+   "standard_type": false,
    "shared_with_some": [
     "mechanics",
     "math-physics",
     "em",
-    "quantum",
-    "stat-mech"
+    "stat-mech",
+    "quantum"
    ],
    "required": [
     "必修: 物理学序論、力学1、物理数学1A・1B、物理学実験1〜3、物理学、卒業研究",
     "選択必修（専門）: 力学2、物理数学2、相対論、電磁気学1〜3、量子力学1〜3、熱力学、統計力学1・2"
    ],
-   "core_source": null,
+   "core_source": "専門科目の選択必修（力学・電磁気学・量子力学・統計力学のコア科目群）／学科専門科目群（選択必修・学科基幹）",
    "research_focus": [],
    "national_top10": [],
    "note": "理学部第一部。科目系統図の色分け（必修／選択必修）を読み取り。電磁気・量子・統計は選択必修。",
@@ -69974,13 +70363,17 @@
    "group_base": [
     "seminar-thesis"
    ],
-   "features": [],
-   "features_from_core": [],
+   "features": [
+    "optics-solid"
+   ],
+   "features_from_core": [
+    "optics-solid"
+   ],
    "cross_features": [],
    "weak_features": [
     "optics-solid"
    ],
-   "standard_type": true,
+   "standard_type": false,
    "shared_with_some": [
     "programming"
    ],
@@ -69988,7 +70381,7 @@
     "必修: コンピュータ基礎1・2、卒業研究",
     "選択必修: 固体物理A〜D、材料科学、半導体物理、光学ほか"
    ],
-   "core_source": null,
+   "core_source": "学科専門科目群（選択必修・学科基幹）",
    "research_focus": [],
    "national_top10": [],
    "note": "先進工学部（旧 理学部第一部 応用物理学科）。必修が少なく、物性・光学系の選択必修が中心。",
@@ -70171,7 +70564,7 @@
     "専門必修: 線形代数学A・B、物理数学1・2、ベクトル解析、力学A・B、入門相対論、電磁気学1A・1B、振動波動学、入門量子力学、量子力学1A・1B、熱力学、統計力学1",
     "物理学実験A・B、基礎物理学実験A・B、卒業研究A"
    ],
-   "core_source": null,
+   "core_source": "専門科目の選択必修（力学・電磁気学・量子力学・統計力学のコア科目群）",
    "research_focus": [],
    "national_top10": [],
    "note": "理学部第二部（夜間）。科目系統図の色分けを読み取り。",
@@ -70295,15 +70688,15 @@
    "standard_type": true,
    "shared_with_some": [
     "colloquium",
-    "quantum",
     "stat-mech",
-    "math-physics"
+    "math-physics",
+    "quantum"
    ],
    "required": [
     "必修: 物理学実験1〜4、ゼミナール1・2、卒業研究1・2",
     "選択必修: 量子力学1・2、統計力学1・2、物理数学3"
    ],
-   "core_source": null,
+   "core_source": "学科専門科目群（選択必修・学科基幹）",
    "research_focus": [],
    "national_top10": [],
    "note": "ガイドブックの科目アイコン（必修・選択必修）を読み取り。力学・電磁気学は印のない主要科目。",
@@ -70928,16 +71321,16 @@
     "programming",
     "mechanics",
     "em",
-    "quantum",
     "stat-mech",
-    "math-physics"
+    "math-physics",
+    "quantum"
    ],
    "required": [
     "基礎（14単位必修）: 数学1・2、線形代数1・2、物理1、化学1、物理実験",
     "コア必修（13単位）: 情報処理概論、物理学実験1・2、物理学特別演習、卒業研究Ⅰ・Ⅱ",
     "コア選択（24単位）: 力学及演習1・2、物理数学及演習、電磁気学及演習、量子力学、統計力学"
    ],
-   "core_source": null,
+   "core_source": "学科専門科目群（選択必修・学科基幹）",
    "research_focus": [
     "ナノマイクロ科学およびその関連分野"
    ],
@@ -72452,27 +72845,36 @@
    "features": [
     "data-analysis",
     "research-project",
-    "earth-planet"
+    "earth-planet",
+    "geochemistry"
    ],
-   "features_from_core": [],
+   "features_from_core": [
+    "geochemistry"
+   ],
    "cross_features": [
     {
      "field": "地球惑星科学",
      "departments_with_field": 5,
      "concepts": [
       "earth-planet",
-      "data-analysis"
+      "data-analysis",
+      "geochemistry"
      ]
     }
    ],
    "weak_features": [],
    "standard_type": false,
-   "shared_with_some": [],
+   "shared_with_some": [
+    "analytical-mech",
+    "em",
+    "math-physics",
+    "quantum"
+   ],
    "required": [
     "地惑実験学（安全・データ解析）",
     "研究プロジェクト、学士特定課題研究"
    ],
-   "core_source": null,
+   "core_source": "系専門科目の選択必修（惑星科学序論・地球史概論・地球化学・物理数学・電磁気学・解析力学・量子力学など）",
    "research_focus": [],
    "national_top10": [
     "物性物理学およびその関連分野（7位）",
@@ -72602,13 +73004,13 @@
    "shared_with_some": [
     "mechanics",
     "em",
-    "quantum",
-    "stat-mech"
+    "stat-mech",
+    "quantum"
    ],
    "required": [
     "全学の必修: キリスト教概論を含む一般教育18単位、英語教育プログラム（ELA）、保健体育2単位、卒業研究（シングルメジャーは必修）"
    ],
-   "core_source": null,
+   "core_source": "学科専門科目群（選択必修・学科基幹）",
    "research_focus": [],
    "national_top10": [],
    "note": "ICUの学科はアーツ・サイエンス学科の1つで、これは学科ではなくメジャー（専修分野）。2年次末までに選ぶ。必修は全学共通のものをタグにし、メジャーの分野（メジャー紹介ページ）を弱いタグにした。",
@@ -72839,7 +73241,7 @@
    "cross_features": [
     {
      "field": "情報科学、情報工学",
-     "departments_with_field": 110,
+     "departments_with_field": 113,
      "concepts": [
       "stats"
      ]
@@ -73907,7 +74309,7 @@
    "cross_features": [
     {
      "field": "情報科学、情報工学",
-     "departments_with_field": 110,
+     "departments_with_field": 113,
      "concepts": [
       "info-science",
       "stats"
@@ -74364,7 +74766,7 @@
    "cross_features": [
     {
      "field": "情報科学、情報工学",
-     "departments_with_field": 110,
+     "departments_with_field": 113,
      "concepts": [
       "stats"
      ]
@@ -74375,13 +74777,13 @@
    "shared_with_some": [
     "english-intensive",
     "seminar-thesis",
-    "policy-intro",
-    "stats"
+    "stats",
+    "policy-intro"
    ],
    "required": [
     "全学の必修: キリスト教概論を含む一般教育18単位、英語教育プログラム（ELA）、保健体育2単位、卒業研究（シングルメジャーは必修）"
    ],
-   "core_source": null,
+   "core_source": "学科専門科目群（選択必修・学科基幹）",
    "research_focus": [],
    "national_top10": [],
    "note": "ICUの学科はアーツ・サイエンス学科の1つで、これは学科ではなくメジャー（専修分野）。2年次末までに選ぶ。必修は全学共通のものをタグにし、メジャーの分野（メジャー紹介ページ）を弱いタグにした。",
@@ -74610,13 +75012,13 @@
    "shared_with_some": [
     "english-intensive",
     "seminar-thesis",
-    "policy-intro",
-    "social-research"
+    "social-research",
+    "policy-intro"
    ],
    "required": [
     "全学の必修: キリスト教概論を含む一般教育18単位、英語教育プログラム（ELA）、保健体育2単位、卒業研究（シングルメジャーは必修）"
    ],
-   "core_source": null,
+   "core_source": "学科専門科目群（選択必修・学科基幹）",
    "research_focus": [],
    "national_top10": [],
    "note": "ICUの学科はアーツ・サイエンス学科の1つで、これは学科ではなくメジャー（専修分野）。2年次末までに選ぶ。必修は全学共通のものをタグにし、メジャーの分野（メジャー紹介ページ）を弱いタグにした。",
@@ -74848,7 +75250,7 @@
    "cross_features": [
     {
      "field": "経済学、経営学",
-     "departments_with_field": 71,
+     "departments_with_field": 74,
      "concepts": [
       "economics",
       "stats"
@@ -74856,7 +75258,7 @@
     },
     {
      "field": "情報科学、情報工学",
-     "departments_with_field": 110,
+     "departments_with_field": 113,
      "concepts": [
       "stats"
      ]
@@ -75056,7 +75458,7 @@
    "cross_features": [
     {
      "field": "経済学、経営学",
-     "departments_with_field": 71,
+     "departments_with_field": 74,
      "concepts": [
       "economics",
       "stats",
@@ -75065,14 +75467,14 @@
     },
     {
      "field": "解析学、応用数学",
-     "departments_with_field": 86,
+     "departments_with_field": 90,
      "concepts": [
       "math"
      ]
     },
     {
      "field": "情報科学、情報工学",
-     "departments_with_field": 110,
+     "departments_with_field": 113,
      "concepts": [
       "stats"
      ]
@@ -75285,7 +75687,7 @@
     },
     {
      "field": "経済学、経営学",
-     "departments_with_field": 71,
+     "departments_with_field": 74,
      "concepts": [
       "economics"
      ]
@@ -75989,25 +76391,31 @@
    "year": 2026,
    "status": "required",
    "group_base": [],
-   "features": [],
-   "features_from_core": [],
+   "features": [
+    "japanese-politics",
+    "public-admin"
+   ],
+   "features_from_core": [
+    "japanese-politics",
+    "public-admin"
+   ],
    "cross_features": [],
    "weak_features": [
     "japanese-politics",
     "public-admin"
    ],
-   "standard_type": true,
+   "standard_type": false,
    "shared_with_some": [
     "intro-seminar",
-    "political-theory",
     "comparative-politics",
+    "political-theory",
     "ir"
    ],
    "required": [
     "基礎文献講読（1年次、自動登録）",
     "学科A科目群（選択）: 法学入門、政治学入門、憲法、民法概論、現代政治理論、国際政治、行政学、日本政治論、各地域の政治論、政治史、政治思想史、政治社会学、政治過程論、比較政治、地方自治ほか"
    ],
-   "core_source": null,
+   "core_source": "学科専門科目群（選択必修・学科基幹）",
    "research_focus": [],
    "national_top10": [],
    "note": "法学部には専門の必修科目がない（履修要項に明記）。学科A科目群の分野を弱いタグにした。",
@@ -76148,9 +76556,14 @@
    "features": [
     "course-choice",
     "public-admin",
-    "comparative-politics"
+    "comparative-politics",
+    "local-govt",
+    "law-basics"
    ],
-   "features_from_core": [],
+   "features_from_core": [
+    "local-govt",
+    "law-basics"
+   ],
    "cross_features": [],
    "weak_features": [],
    "standard_type": false,
@@ -76165,7 +76578,7 @@
     "比較政治論などから16単位",
     "公共政策・地域創造・国際政治・メディア政治の4コース"
    ],
-   "core_source": null,
+   "core_source": "基幹科目（地方自治法・行政組織法・労働法・NPO・NGO論・まちづくり論などから12単位）",
    "research_focus": [
     "政治学およびその関連分野"
    ],
@@ -77209,14 +77622,14 @@
    "standard_type": true,
    "shared_with_some": [
     "english-intensive",
-    "political-theory",
     "comparative-politics",
+    "political-theory",
     "ir"
    ],
    "required": [
     "全学の必修: キリスト教概論を含む一般教育18単位、英語教育プログラム（ELA）、保健体育2単位、卒業研究（シングルメジャーは必修）"
    ],
-   "core_source": null,
+   "core_source": "学科専門科目群（選択必修・学科基幹）",
    "research_focus": [
     "政治学およびその関連分野"
    ],
@@ -77446,13 +77859,13 @@
    "standard_type": true,
    "shared_with_some": [
     "english-intensive",
-    "ir",
-    "comparative-politics"
+    "comparative-politics",
+    "ir"
    ],
    "required": [
     "全学の必修: キリスト教概論を含む一般教育18単位、英語教育プログラム（ELA）、保健体育2単位、卒業研究（シングルメジャーは必修）"
    ],
-   "core_source": null,
+   "core_source": "学科専門科目群（選択必修・学科基幹）",
    "research_focus": [
     "政治学およびその関連分野"
    ],
@@ -77675,13 +78088,17 @@
    "year": 2026,
    "status": "required",
    "group_base": [],
-   "features": [],
-   "features_from_core": [],
+   "features": [
+    "public-philosophy"
+   ],
+   "features_from_core": [
+    "public-philosophy"
+   ],
    "cross_features": [],
    "weak_features": [
     "public-philosophy"
    ],
-   "standard_type": true,
+   "standard_type": false,
    "shared_with_some": [
     "english-intensive",
     "ir"
@@ -77689,7 +78106,7 @@
    "required": [
     "全学の必修: キリスト教概論を含む一般教育18単位、英語教育プログラム（ELA）、保健体育2単位、卒業研究（シングルメジャーは必修）"
    ],
-   "core_source": null,
+   "core_source": "学科専門科目群（選択必修・学科基幹）",
    "research_focus": [
     "政治学およびその関連分野"
    ],
@@ -78552,8 +78969,14 @@
     "intro-seminar",
     "seminar-thesis"
    ],
-   "features": [],
-   "features_from_core": [],
+   "features": [
+    "data-science",
+    "brain-science"
+   ],
+   "features_from_core": [
+    "data-science",
+    "brain-science"
+   ],
    "cross_features": [
     {
      "field": "神経科学",
@@ -78574,17 +78997,17 @@
     "data-science",
     "brain-science"
    ],
-   "standard_type": true,
+   "standard_type": false,
    "shared_with_some": [
-    "psych-intro",
+    "experiment",
     "psych-stats",
-    "experiment"
+    "psych-intro"
    ],
    "required": [
     "必修: 卒業論文（1年次の基礎ゼミⅠ・Ⅱは学部の導入科目）",
     "学科基礎科目（選択）: 心理学概論、ブレインサイエンス、認知心理学、発達心理学、心理統計法Ⅰ・Ⅱ、心理学基礎実験Ⅰ・Ⅱ、データサイエンスと心理学ほか"
    ],
-   "core_source": null,
+   "core_source": "学科専門科目群（選択必修・学科基幹）",
    "research_focus": [
     "心理学およびその関連分野"
    ],
@@ -78746,8 +79169,16 @@
    "group_base": [
     "intro-seminar"
    ],
-   "features": [],
-   "features_from_core": [],
+   "features": [
+    "clinical-psych",
+    "community-psych",
+    "social-work"
+   ],
+   "features_from_core": [
+    "clinical-psych",
+    "community-psych",
+    "social-work"
+   ],
    "cross_features": [
     {
      "field": "社会学",
@@ -78763,17 +79194,18 @@
     "social-work",
     "clinical-psych"
    ],
-   "standard_type": true,
+   "standard_type": false,
    "shared_with_some": [
-    "psych-intro",
-    "experiment"
+    "experiment",
+    "psych-stats",
+    "psych-intro"
    ],
    "required": [
     "学部共通: 基礎演習Ⅰ・Ⅱ",
     "専門基礎科目: 心理学概論、心理学実験、心理学応用実験",
     "専門基幹科目: 臨床心理学概論、心理的アセスメント、心理学的支援法、心理療法、コミュニティ心理学、地域問題入門、ソーシャルワークの基盤と専門職ほか"
    ],
-   "core_source": null,
+   "core_source": "専門基幹科目（公認心理師の職責・心理的アセスメントなど）と情報・調査系（心理学統計法・心理データ解析）／学科専門科目群（選択必修・学科基幹）",
    "research_focus": [
     "心理学およびその関連分野"
    ],
@@ -79387,8 +79819,12 @@
    "group_base": [
     "seminar-thesis"
    ],
-   "features": [],
-   "features_from_core": [],
+   "features": [
+    "brain-science"
+   ],
+   "features_from_core": [
+    "brain-science"
+   ],
    "cross_features": [
     {
      "field": "神経科学",
@@ -79408,16 +79844,16 @@
    "weak_features": [
     "brain-science"
    ],
-   "standard_type": true,
+   "standard_type": false,
    "shared_with_some": [
-    "psych-intro",
     "experiment",
-    "psych-stats"
+    "psych-stats",
+    "psych-intro"
    ],
    "required": [
     "全学の必修: キリスト教概論を含む一般教育18単位、英語教育プログラム（ELA）、保健体育2単位、卒業研究（シングルメジャーは必修）"
    ],
-   "core_source": null,
+   "core_source": "学科専門科目群（選択必修・学科基幹）",
    "research_focus": [],
    "national_top10": [],
    "note": "ICUの学科はアーツ・サイエンス学科の1つで、これは学科ではなくメジャー（専修分野）。2年次末までに選ぶ。必修は全学共通のものをタグにし、メジャーの分野（メジャー紹介ページ）を弱いタグにした。",
@@ -80114,9 +80550,14 @@
    "group_base": [],
    "features": [
     "interdisciplinary-intro",
-    "course-choice"
+    "course-choice",
+    "philosophy",
+    "psychology"
    ],
-   "features_from_core": [],
+   "features_from_core": [
+    "philosophy",
+    "psychology"
+   ],
    "cross_features": [
     {
      "field": "心理学",
@@ -80147,7 +80588,7 @@
     "専攻別の基礎演習: 基礎演習（臨床心理学）Ⅰ、心理社会研究基礎演習Ⅰ（現代社会学）、基礎演習（哲学）",
     "専攻別の必修: 心理学研究法・心理学統計法（臨床心理学）、心理社会調査研究法A（現代社会学）、哲学プラクティスⅠ・Ⅱ（哲学）"
    ],
-   "core_source": null,
+   "core_source": "学科専門科目群（選択必修・学科基幹）",
    "research_focus": [
     "社会学およびその関連分野"
    ],
@@ -80621,7 +81062,7 @@
     },
     {
      "field": "経済学、経営学",
-     "departments_with_field": 71,
+     "departments_with_field": 74,
      "concepts": [
       "social-science-intro"
      ]
@@ -81062,8 +81503,12 @@
    "group_base": [
     "seminar-thesis"
    ],
-   "features": [],
-   "features_from_core": [],
+   "features": [
+    "media"
+   ],
+   "features_from_core": [
+    "media"
+   ],
    "cross_features": [
     {
      "field": "文学、言語学",
@@ -81076,7 +81521,7 @@
    "weak_features": [
     "media"
    ],
-   "standard_type": true,
+   "standard_type": false,
    "shared_with_some": [
     "soc-theory",
     "intro-seminar",
@@ -81087,7 +81532,7 @@
     "専門演習1",
     "学科科目: メディア社会学科科目（演習・卒業論文ほか）"
    ],
-   "core_source": null,
+   "core_source": "学科専門科目群（選択必修・学科基幹）",
    "research_focus": [
     "社会学およびその関連分野"
    ],
@@ -81624,14 +82069,14 @@
     },
     {
      "field": "経済学、経営学",
-     "departments_with_field": 71,
+     "departments_with_field": 74,
      "concepts": [
       "social-science-intro"
      ]
     },
     {
      "field": "情報科学、情報工学",
-     "departments_with_field": 110,
+     "departments_with_field": 113,
      "concepts": [
       "stats"
      ]
@@ -81899,7 +82344,7 @@
     },
     {
      "field": "経済学、経営学",
-     "departments_with_field": 71,
+     "departments_with_field": 74,
      "concepts": [
       "social-science-intro"
      ]
@@ -82095,7 +82540,7 @@
    "required": [
     "全学の必修: キリスト教概論を含む一般教育18単位、英語教育プログラム（ELA）、保健体育2単位、卒業研究（シングルメジャーは必修）"
    ],
-   "core_source": null,
+   "core_source": "学科専門科目群（選択必修・学科基幹）",
    "research_focus": [],
    "national_top10": [],
    "note": "ICUの学科はアーツ・サイエンス学科の1つで、これは学科ではなくメジャー（専修分野）。2年次末までに選ぶ。必修は全学共通のものをタグにし、メジャーの分野（メジャー紹介ページ）を弱いタグにした。",
@@ -82318,8 +82763,14 @@
    "group_base": [
     "seminar-thesis"
    ],
-   "features": [],
-   "features_from_core": [],
+   "features": [
+    "communication",
+    "media"
+   ],
+   "features_from_core": [
+    "communication",
+    "media"
+   ],
    "cross_features": [
     {
      "field": "心理学",
@@ -82340,12 +82791,12 @@
     "communication",
     "media"
    ],
-   "standard_type": true,
+   "standard_type": false,
    "shared_with_some": [],
    "required": [
     "全学の必修: キリスト教概論を含む一般教育18単位、英語教育プログラム（ELA）、保健体育2単位、卒業研究（シングルメジャーは必修）"
    ],
-   "core_source": null,
+   "core_source": "学科専門科目群（選択必修・学科基幹）",
    "research_focus": [],
    "national_top10": [],
    "note": "ICUの学科はアーツ・サイエンス学科の1つで、これは学科ではなくメジャー（専修分野）。2年次末までに選ぶ。必修は全学共通のものをタグにし、メジャーの分野（メジャー紹介ページ）を弱いタグにした。",
@@ -82571,20 +83022,24 @@
    "group_base": [
     "seminar-thesis"
    ],
-   "features": [],
-   "features_from_core": [],
+   "features": [
+    "interdisciplinary-intro"
+   ],
+   "features_from_core": [
+    "interdisciplinary-intro"
+   ],
    "cross_features": [],
    "weak_features": [
     "interdisciplinary-intro"
    ],
-   "standard_type": true,
+   "standard_type": false,
    "shared_with_some": [
     "soc-theory"
    ],
    "required": [
     "全学の必修: キリスト教概論を含む一般教育18単位、英語教育プログラム（ELA）、保健体育2単位、卒業研究（シングルメジャーは必修）"
    ],
-   "core_source": null,
+   "core_source": "学科専門科目群（選択必修・学科基幹）",
    "research_focus": [],
    "national_top10": [],
    "note": "ICUの学科はアーツ・サイエンス学科の1つで、これは学科ではなくメジャー（専修分野）。2年次末までに選ぶ。必修は全学共通のものをタグにし、メジャーの分野（メジャー紹介ページ）を弱いタグにした。",
@@ -82806,9 +83261,16 @@
    "status": "required",
    "group_base": [],
    "features": [
-    "tutorial-english"
+    "tutorial-english",
+    "courses-tracks",
+    "seminar-thesis",
+    "sport-science-core"
    ],
-   "features_from_core": [],
+   "features_from_core": [
+    "courses-tracks",
+    "seminar-thesis",
+    "sport-science-core"
+   ],
    "cross_features": [],
    "weak_features": [
     "courses-tracks",
@@ -82822,7 +83284,7 @@
     "学部コア科目: スポーツ教養演習Ⅰ〜Ⅲ、スポーツ科学概論、演習Ⅰ〜Ⅳ、卒業研究（8単位）",
     "2年次から6コース（スポーツ医科学、健康スポーツ、トレーナー、スポーツ文化、スポーツビジネス、スポーツコーチング）"
    ],
-   "core_source": null,
+   "core_source": "学科専門科目群（選択必修・学科基幹）",
    "research_focus": [],
    "national_top10": [],
    "note": "公開ページで必修と明記されているのは英語のみ。学部コア科目とコース制を弱いタグにした。",
@@ -83433,7 +83895,7 @@
    "cross_features": [
     {
      "field": "経済学、経営学",
-     "departments_with_field": 71,
+     "departments_with_field": 74,
      "concepts": [
       "sport-business"
      ]
@@ -83634,21 +84096,21 @@
    "cross_features": [
     {
      "field": "人間情報学",
-     "departments_with_field": 15,
+     "departments_with_field": 17,
      "concepts": [
       "human-factors"
      ]
     },
     {
      "field": "材料力学、生産工学、設計工学",
-     "departments_with_field": 17,
+     "departments_with_field": 18,
      "concepts": [
       "production"
      ]
     },
     {
      "field": "電気電子工学",
-     "departments_with_field": 29,
+     "departments_with_field": 31,
      "concepts": [
       "systems"
      ]
@@ -83812,23 +84274,23 @@
    "cross_features": [
     {
      "field": "人間情報学",
-     "departments_with_field": 15,
+     "departments_with_field": 17,
      "concepts": [
       "human-factors"
      ]
     },
     {
      "field": "材料力学、生産工学、設計工学",
-     "departments_with_field": 17,
+     "departments_with_field": 18,
      "concepts": [
       "production"
      ]
     },
     {
-     "field": "応用情報学",
-     "departments_with_field": 29,
+     "field": "経済学、経営学",
+     "departments_with_field": 74,
      "concepts": [
-      "info-systems"
+      "management"
      ]
     }
    ],
@@ -83840,16 +84302,18 @@
    "shared_with_some": [
     "physics-basics",
     "ie-lab",
-    "or",
-    "stats",
+    "human-factors",
+    "production",
     "management",
-    "info-systems"
+    "or",
+    "info-systems",
+    "stats"
    ],
    "required": [
     "2年次の学科必修: 管理工学基礎演習Ⅰ・Ⅱ、理工学基礎実験",
     "特別に指定された選択科目（12科目中20単位以上が卒業要件、進級判定にも使う）: インダストリアル・エンジニアリング、確率、管理工学用数学、経営管理論、プログラミング言語、アルゴリズム論、オペレーションズ・リサーチ第1、経済性工学、ソフトウェア工学、統計解析、人間工学Ⅰ、ビジネスエコノミクス第1"
    ],
-   "core_source": null,
+   "core_source": "学科専門科目群（選択必修・学科基幹）",
    "research_focus": [],
    "national_top10": [
     "社会システム工学、安全工学、防災工学およびその関連分野（8位）"
@@ -84116,23 +84580,23 @@
    "cross_features": [
     {
      "field": "材料力学、生産工学、設計工学",
-     "departments_with_field": 17,
+     "departments_with_field": 18,
      "concepts": [
       "design"
      ]
     },
     {
      "field": "電気電子工学",
-     "departments_with_field": 29,
+     "departments_with_field": 31,
      "concepts": [
       "systems"
      ]
     },
     {
-     "field": "応用情報学",
-     "departments_with_field": 29,
+     "field": "思想、芸術",
+     "departments_with_field": 48,
      "concepts": [
-      "info-systems"
+      "design"
      ]
     }
    ],
@@ -84498,15 +84962,7 @@
     "modeling"
    ],
    "features_from_core": [],
-   "cross_features": [
-    {
-     "field": "応用情報学",
-     "departments_with_field": 29,
-     "concepts": [
-      "info-systems"
-     ]
-    }
-   ],
+   "cross_features": [],
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": [
@@ -84984,14 +85440,14 @@
    "cross_features": [
     {
      "field": "材料力学、生産工学、設計工学",
-     "departments_with_field": 17,
+     "departments_with_field": 18,
      "concepts": [
       "design"
      ]
     },
     {
      "field": "電気電子工学",
-     "departments_with_field": 29,
+     "departments_with_field": 31,
      "concepts": [
       "systems"
      ]
@@ -85188,15 +85644,7 @@
    ],
    "features": [],
    "features_from_core": [],
-   "cross_features": [
-    {
-     "field": "応用情報学",
-     "departments_with_field": 29,
-     "concepts": [
-      "info-systems"
-     ]
-    }
-   ],
+   "cross_features": [],
    "weak_features": [],
    "standard_type": true,
    "shared_with_some": [
@@ -85775,22 +86223,26 @@
    "cross_features": [
     {
      "field": "電気電子工学",
-     "departments_with_field": 29,
+     "departments_with_field": 31,
      "concepts": [
-      "cps"
+      "cps",
+      "systems"
      ]
     }
    ],
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": [
-    "research-project"
+    "research-project",
+    "systems",
+    "math-basics",
+    "stats"
    ],
    "required": [
     "サイバーフィジカルソリューション",
     "研究プロジェクト、学士特定課題研究"
    ],
-   "core_source": null,
+   "core_source": "系専門科目の選択必修（システム制御数学・フィードバック制御・計測信号処理・データ科学基礎・機械の運動と力学）",
    "research_focus": [],
    "national_top10": [
     "社会システム工学、安全工学、防災工学およびその関連分野（5位）"
@@ -85909,18 +86361,53 @@
    "group_base": [
     "seminar-thesis"
    ],
-   "features": [],
-   "features_from_core": [],
-   "cross_features": [],
+   "features": [
+    "econ-theory",
+    "quality"
+   ],
+   "features_from_core": [
+    "econ-theory",
+    "quality"
+   ],
+   "cross_features": [
+    {
+     "field": "人間情報学",
+     "departments_with_field": 17,
+     "concepts": [
+      "human-factors"
+     ]
+    },
+    {
+     "field": "材料力学、生産工学、設計工学",
+     "departments_with_field": 18,
+     "concepts": [
+      "production"
+     ]
+    },
+    {
+     "field": "経済学、経営学",
+     "departments_with_field": 74,
+     "concepts": [
+      "econ-theory",
+      "management"
+     ]
+    }
+   ],
    "weak_features": [],
-   "standard_type": true,
+   "standard_type": false,
    "shared_with_some": [
-    "research-project"
+    "research-project",
+    "human-factors",
+    "production",
+    "management",
+    "or",
+    "info-systems",
+    "stats"
    ],
    "required": [
     "研究プロジェクト（経営工学系）、学士特定課題研究"
    ],
-   "core_source": null,
+   "core_source": "系専門科目の選択必修（経営・経済数学・確率統計・OR・プログラミング・ミクロ／マクロ経済学・ゲーム理論・経営管理・品質管理・生産管理・人間工学など）",
    "research_focus": [],
    "national_top10": [
     "社会システム工学、安全工学、防災工学およびその関連分野（5位）"
@@ -86163,19 +86650,23 @@
    "group_base": [
     "tourism-intro"
    ],
-   "features": [],
-   "features_from_core": [],
+   "features": [
+    "tourism-business"
+   ],
+   "features_from_core": [
+    "tourism-business"
+   ],
    "cross_features": [],
    "weak_features": [
     "tourism-business"
    ],
-   "standard_type": true,
+   "standard_type": false,
    "shared_with_some": [],
    "required": [
     "専門必修: 観光学概論",
     "学科選択科目1: 基礎演習、観光史、観光事業論、観光経済学、観光経営学、観光行動論、マーケティング、観光地経営論"
    ],
-   "core_source": null,
+   "core_source": "学科専門科目群（選択必修・学科基幹）",
    "research_focus": [
     "社会学およびその関連分野",
     "複合領域（地域研究・観光学・ジェンダー等の小区分80xxx）"
@@ -86319,19 +86810,23 @@
    "group_base": [
     "tourism-intro"
    ],
-   "features": [],
-   "features_from_core": [],
+   "features": [
+    "tourism-humanities"
+   ],
+   "features_from_core": [
+    "tourism-humanities"
+   ],
    "cross_features": [],
    "weak_features": [
     "tourism-humanities"
    ],
-   "standard_type": true,
+   "standard_type": false,
    "shared_with_some": [],
    "required": [
     "専門必修: 観光学概論",
     "学科選択科目1: 基礎演習、観光人文学概論、観光社会学概論、観光人類学概論、観光地理学概論、観光文学概論、観光歴史学概論"
    ],
-   "core_source": null,
+   "core_source": "学科専門科目群（選択必修・学科基幹）",
    "research_focus": [
     "社会学およびその関連分野",
     "複合領域（地域研究・観光学・ジェンダー等の小区分80xxx）"
@@ -86734,7 +87229,7 @@
     },
     {
      "field": "法学",
-     "departments_with_field": 32,
+     "departments_with_field": 34,
      "concepts": [
       "administration"
      ]
@@ -88020,6 +88515,16 @@
      "try",
      "dig"
     ]
+   },
+   "materials-tracks": {
+    "label": "金属・セラミックス・有機材料から実験コースを選ぶ",
+    "explanation": "金属・セラミックス・有機材料（プラスチックなど）の中から自分の専門を選び、その材料の実験を積み上げて学びます。",
+    "social": "自動車や電子部品、医療機器など、あらゆる製品の性能は材料で決まるので、素材メーカーやものづくりの現場で活きます。",
+    "strengths": [
+     "dig",
+     "try",
+     "precise"
+    ]
    }
   },
   "architecture-civil": {
@@ -88902,6 +89407,26 @@
     "strengths": [
      "improve",
      "cross",
+     "future"
+    ]
+   },
+   "banking-insurance": {
+    "label": "銀行・保険・証券のしくみ（金融機関論・保険論）",
+    "explanation": "銀行・保険会社・証券会社がどんな役割を持ち、どうやってお金やリスクを動かしているかを学びます。",
+    "social": "銀行・保険・証券の仕事はもちろん、企業の資金調達や、家計の保険・資産運用の判断に役立ちます。",
+    "strengths": [
+     "num",
+     "future",
+     "steady"
+    ]
+   },
+   "csr-sustainability": {
+    "label": "企業の社会的責任・サステナビリティ・ガバナンス",
+    "explanation": "会社が利益だけでなく、環境・人権・地域社会への責任をどう果たすか、経営をどう監視するか（ガバナンス）を学びます。",
+    "social": "企業のサステナビリティ部門や投資の判断、不祥事を防ぐ仕組みづくりに役立ちます。",
+    "strengths": [
+     "fair",
+     "whole",
      "future"
     ]
    }
@@ -90356,6 +90881,26 @@
      "wide",
      "future"
     ]
+   },
+   "climate-carbon": {
+    "label": "気候変動とカーボンニュートラル",
+    "explanation": "地球温暖化のしくみと、CO2の排出を実質ゼロにする（カーボンニュートラル）ための技術・政策・暮らし方を学びます。",
+    "social": "企業の脱炭素の計画づくり、再生可能エネルギーの事業、自治体の温暖化対策に役立ちます。",
+    "strengths": [
+     "future",
+     "whole",
+     "cross"
+    ]
+   },
+   "biodiversity": {
+    "label": "生物多様性とネイチャーポジティブ",
+    "explanation": "いろいろな生き物がつながって暮らす生態系の大切さと、自然を回復させる（ネイチャーポジティブ）考え方を学びます。",
+    "social": "開発と自然保護の両立、企業の自然関連の情報開示、地域の自然再生の活動に役立ちます。",
+    "strengths": [
+     "field",
+     "curious",
+     "future"
+    ]
    }
   },
   "foreign-languages": {
@@ -91268,6 +91813,16 @@
      "try",
      "dig"
     ]
+   },
+   "pure-math": {
+    "label": "純粋数学（集合と位相・代数系・複素解析）",
+    "explanation": "集合と位相・代数・複素解析など、応用を目的にしない数学そのものの理論を学びます。",
+    "social": "暗号やアルゴリズム、AIの理論など、情報技術の土台を深いところから支えます。",
+    "strengths": [
+     "logic",
+     "dig",
+     "precise"
+    ]
    }
   },
   "japanese": {
@@ -91651,6 +92206,16 @@
      "precise",
      "num",
      "fair"
+    ]
+   },
+   "legal-history": {
+    "label": "法制史（日本法制史・西洋法制史）",
+    "explanation": "日本や西洋の法律が、時代とともにどう生まれ、どう変わってきたかを学びます。",
+    "social": "今の法律がなぜこの形なのかを説明でき、法改正の議論や、法律の解釈に深みを与えます。",
+    "strengths": [
+     "roots",
+     "dig",
+     "explain"
     ]
    }
   },
@@ -93054,6 +93619,16 @@
      "curious",
      "steady"
     ]
+   },
+   "geochemistry": {
+    "label": "地球化学・地球史（惑星科学序論・地球史概論）",
+    "explanation": "岩石や海、大気に含まれる元素を手がかりに、地球や惑星がどうできて、どう変わってきたかを学びます。",
+    "social": "資源探査、環境汚染の調査、地球環境の将来予測などに役立ちます。",
+    "strengths": [
+     "curious",
+     "roots",
+     "precise"
+    ]
    }
   },
   "policy-interdisciplinary-social": {
@@ -93370,6 +93945,16 @@
      "wide",
      "cross",
      "curious"
+    ]
+   },
+   "local-govt": {
+    "label": "地方自治・まちづくり・NPO",
+    "explanation": "市町村や都道府県のしくみと、住民やNPOと一緒に地域をつくる方法を学びます。",
+    "social": "自治体職員の仕事、まちづくりの活動、NPOの運営に役立ちます。",
+    "strengths": [
+     "field",
+     "team",
+     "connect"
     ]
    }
   },
@@ -93973,6 +94558,16 @@
      "steady",
      "improve"
     ]
+   },
+   "econ-theory": {
+    "label": "ミクロ・マクロ経済学とゲーム理論",
+    "explanation": "人や会社がどう判断して行動するか（ミクロ）、国全体の経済がどう動くか（マクロ）、駆け引きの理論（ゲーム理論）を学びます。",
+    "social": "価格の決め方や入札の設計、会社の戦略づくり、政策の効果の予測に役立ちます。",
+    "strengths": [
+     "logic",
+     "num",
+     "whole"
+    ]
    }
   },
   "tourism": {
@@ -94166,15 +94761,17 @@
   ],
   "applied-chemistry-materials": [
    "organic-chem",
-   "physical-chem",
    "analytical-chem",
+   "physical-chem",
    "inorganic-chem",
    "chem-info"
   ],
   "architecture-civil": [
    "design-studio",
    "structure",
-   "arch-history"
+   "arch-history",
+   "environment-equip",
+   "arch-planning"
   ],
   "arts": [
    "compare-arts"
@@ -94186,9 +94783,10 @@
    "bioinformatics"
   ],
   "business": [
-   "micro",
    "accounting",
-   "mgmt-intro"
+   "micro",
+   "mgmt-intro",
+   "marketing"
   ],
   "chemistry": [
    "physical-chem",
@@ -94226,7 +94824,7 @@
    "electronic-circuits",
    "em",
    "programming",
-   "control"
+   "wave-eng"
   ],
   "environment": [
    "sustainability-policy",
@@ -94253,8 +94851,8 @@
   ],
   "information-computer": [
    "programming",
-   "math-basics",
    "discrete-math",
+   "math-basics",
    "computer-arch",
    "algorithms"
   ],
@@ -94267,7 +94865,8 @@
    "civil-law",
    "constitution",
    "criminal-law",
-   "legal-intro"
+   "legal-intro",
+   "commercial-law"
   ],
   "liberal-arts-interdisciplinary": [
    "english-academic",
@@ -94277,9 +94876,9 @@
   "mathematics": [
    "algebra",
    "linear-algebra",
+   "geometry",
    "calculus",
-   "analysis",
-   "programming"
+   "analysis"
   ],
   "mechanical-aerospace": [
    "design-drawing",
@@ -94310,8 +94909,8 @@
    "history-of-thought"
   ],
   "physics-astronomy-earth": [
-   "stat-mech",
    "quantum",
+   "stat-mech",
    "em",
    "math-physics",
    "mechanics"
@@ -94342,6 +94941,7 @@
    "sport-science-core"
   ],
   "systems-management-eng": [
+   "systems",
    "stats",
    "info-systems",
    "or",

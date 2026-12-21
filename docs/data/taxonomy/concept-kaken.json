@@ -4,7 +4,7 @@
   "generated_by": "scripts/concept_kaken_map.py",
   "retrieved": "2026-12-21",
   "stats": {
-   "override": 657,
+   "override": 667,
    "match": 0,
    "cross": 0,
    "fallback": 0,
@@ -344,6 +344,23 @@
   "applied-chemistry-materials/colloquium": [],
   "applied-chemistry-materials/seminar-thesis": [],
   "applied-chemistry-materials/research-project": [],
+  "applied-chemistry-materials/materials-tracks": [
+   {
+    "code": "26010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "26020",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "35020",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
   "architecture-civil/design-studio": [
    {
     "code": "23030",
@@ -965,6 +982,20 @@
    },
    {
     "code": "62020",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "business/banking-insurance": [
+   {
+    "code": "07060",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "business/csr-sustainability": [
+   {
+    "code": "07080",
     "score": 1.0,
     "how": "manual"
    }
@@ -1925,6 +1956,30 @@
    }
   ],
   "environment/courses-tracks": [],
+  "environment/climate-carbon": [
+   {
+    "code": "63010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "64050",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "environment/biodiversity": [
+   {
+    "code": "45040",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "39060",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
   "foreign-languages/intro-seminar": [],
   "foreign-languages/seminar-thesis": [],
   "foreign-languages/course-choice": [],
@@ -2598,6 +2653,23 @@
   "information-computer/colloquium": [],
   "information-computer/seminar-thesis": [],
   "information-computer/research-project": [],
+  "information-computer/pure-math": [
+   {
+    "code": "11010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "11020",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "12010",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
   "japanese/intro-seminar": [],
   "japanese/seminar-thesis": [],
   "japanese/course-choice": [],
@@ -2853,6 +2925,13 @@
    },
    {
     "code": "05070",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "law/legal-history": [
+   {
+    "code": "05010",
     "score": 1.0,
     "how": "manual"
    }
@@ -3782,6 +3861,18 @@
     "how": "manual"
    }
   ],
+  "physics-astronomy-earth/geochemistry": [
+   {
+    "code": "17040",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "17050",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
   "policy-interdisciplinary-social/intro-seminar": [],
   "policy-interdisciplinary-social/writing": [],
   "policy-interdisciplinary-social/stats": [
@@ -4017,6 +4108,13 @@
   "politics-ir/course-choice": [],
   "politics-ir/writing": [],
   "politics-ir/field-spread": [],
+  "politics-ir/local-govt": [
+   {
+    "code": "06010",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
   "psychology/intro-seminar": [],
   "psychology/seminar-thesis": [],
   "psychology/course-choice": [],
@@ -4440,6 +4538,13 @@
    },
    {
     "code": "25020",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "systems-management-eng/econ-theory": [
+   {
+    "code": "07010",
     "score": 1.0,
     "how": "manual"
    }

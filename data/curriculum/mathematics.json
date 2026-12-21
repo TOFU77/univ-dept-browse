@@ -353,7 +353,14 @@
    ],
    "reference": [],
    "note": "学修案内2025の◎（必修）科目。科学大は全系で「研究プロジェクト」と「学士特定課題研究」が必修。",
-   "source_url": "https://www.titech.ac.jp/guide/guide_2025/gakubu1/pdf/26-01.pdf"
+   "source_url": "https://www.titech.ac.jp/guide/guide_2025/gakubu1/pdf/26-01.pdf",
+   "core_tags": [
+    "geometry",
+    "linear-algebra",
+    "applied-math",
+    "stats"
+   ],
+   "core_source": "系専門科目の選択必修（代数学・幾何学・位相空間論・解析学・線形空間論・応用解析序論・微分方程式・確率論など18単位）"
   },
   {
    "university": "icu",

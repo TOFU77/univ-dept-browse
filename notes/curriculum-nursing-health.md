@@ -1,6 +1,6 @@
 # カリキュラムから見た学科の特色（nursing-health）
 
-方法は `docs/curriculum-concepts.md`。このファイルは `scripts/curriculum_report.py` で生成。元データ: `data/curriculum/nursing-health.json`（科目と出典）、`data/curriculum/nursing-health.features.json`（集計結果）。
+方法は `notes/curriculum-concepts.md`。このファイルは `scripts/curriculum_report.py` で生成。元データ: `data/curriculum/nursing-health.json`（科目と出典）、`data/curriculum/nursing-health.features.json`（集計結果）。
 
 - 対象: データを取れた2学科。
 - **グループ共通の土台**（60%以上の学科で全員が通る）: なし（学科ごとに入口がばらばら）

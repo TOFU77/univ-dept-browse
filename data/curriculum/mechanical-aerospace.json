@@ -383,7 +383,16 @@
    ],
    "reference": [],
    "note": "学修案内2025の◎（必修）科目。科学大は全系で「研究プロジェクト」と「学士特定課題研究」が必修。",
-   "source_url": "https://www.titech.ac.jp/guide/guide_2025/gakubu1/pdf/26-05.pdf"
+   "source_url": "https://www.titech.ac.jp/guide/guide_2025/gakubu1/pdf/26-05.pdf",
+   "core_tags": [
+    "materials",
+    "heat-transfer",
+    "control",
+    "precision",
+    "electrical-basics",
+    "mechatronics"
+   ],
+   "core_source": "系専門科目の選択必修A群（工業数学・弾塑性力学・実在流体力学・機械材料工学・ロボット機構学・電気電子工学基礎・計測工学・振動解析・伝熱学・モデリングと制御など）"
   }
  ]
 }

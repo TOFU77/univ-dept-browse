@@ -62,22 +62,26 @@
     {
      "concept": "med-science",
      "label": "医学系（解剖・薬理・臨床医学）",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "bioethics",
      "label": "生命倫理・研究公正",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     },
     {
      "concept": "microbiology",
      "label": "微生物学",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     },
     {
      "concept": "physiology",
      "label": "生理学（動物・植物）",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -131,7 +135,8 @@
     {
      "concept": "physics-math-basics",
      "label": "数学・物理の基礎も必修",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -190,6 +195,21 @@
      "concept": "genetics",
      "label": "遺伝学・遺伝子工学",
      "departments_with_it": 4
+    },
+    {
+     "concept": "chem-basics",
+     "label": "化学（有機・物理化学）の基礎も必修",
+     "departments_with_it": 7
+    },
+    {
+     "concept": "biochem",
+     "label": "生化学",
+     "departments_with_it": 8
+    },
+    {
+     "concept": "molecular-bio",
+     "label": "分子生物学",
+     "departments_with_it": 10
     }
    ]
   },
@@ -218,21 +238,36 @@
    "reference": [],
    "note": "先進工学部。科目系統図（画像）から読み取り。",
    "source_url": "https://www.tus.ac.jp/academics/subject_system/files/senshin_bio_fac_system_2026.pdf",
+   "core_tags": [
+    "med-science",
+    "biochem",
+    "molecular-bio"
+   ],
+   "core_source": "2年次の選択必修の専門科目（酵素システム科学・薬理学概論・免疫学・生理化学・分子遺伝学など）",
    "features": [
     {
      "concept": "design-career",
      "label": "デザイン思考・キャリア・安全",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "food-engineering",
      "label": "食品工学",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "microbiology",
      "label": "微生物学",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
+    },
+    {
+     "concept": "med-science",
+     "label": "医学系（解剖・薬理・臨床医学）",
+     "departments_with_it": 2,
+     "from": "core"
     }
    ],
    "weak_features": [],
@@ -257,6 +292,16 @@
      "concept": "cell-bio",
      "label": "細胞生物学",
      "departments_with_it": 6
+    },
+    {
+     "concept": "biochem",
+     "label": "生化学",
+     "departments_with_it": 8
+    },
+    {
+     "concept": "molecular-bio",
+     "label": "分子生物学",
+     "departments_with_it": 10
     }
    ]
   },
@@ -288,7 +333,8 @@
     {
      "concept": "colloquium",
      "label": "輪講",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -351,17 +397,20 @@
     {
      "concept": "ecology-evolution",
      "label": "生態学・進化・多様性",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "sci-english",
      "label": "生命科学英語",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "physiology",
      "label": "生理学（動物・植物）",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -478,17 +527,20 @@
     {
      "concept": "organism-bio",
      "label": "動物・植物の個体の生物学",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "colloquium",
      "label": "輪講",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     },
     {
      "concept": "physics-math-basics",
      "label": "数学・物理の基礎も必修",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -568,7 +620,20 @@
     "organism-bio",
     "anthropology"
    ],
-   "features": [],
+   "features": [
+    {
+     "concept": "anthropology",
+     "label": "人類学",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "organism-bio",
+     "label": "動物・植物の個体の生物学",
+     "departments_with_it": 2,
+     "from": "core"
+    }
+   ],
    "weak_features": [
     {
      "concept": "anthropology",
@@ -581,7 +646,7 @@
      "departments_with_it": 2
     }
    ],
-   "standard_type": true,
+   "standard_type": false,
    "shared_with_some": []
   },
   {
@@ -636,21 +701,45 @@
    "reference": [],
    "note": "学修案内2025の◎（必修）科目。科学大は全系で「研究プロジェクト」と「学士特定課題研究」が必修。",
    "source_url": "https://www.titech.ac.jp/guide/guide_2025/gakubu1/pdf/26-14.pdf",
+   "core_tags": [
+    "chem-basics",
+    "biochem",
+    "molecular-bio"
+   ],
+   "core_source": "系専門科目の選択必修（物理化学第一・生物化学第一・分子生物学第一）",
    "features": [
     {
      "concept": "research-project",
      "label": "研究プロジェクト（学士課程の研究体験）",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "bioethics",
      "label": "生命倫理・研究公正",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     }
    ],
    "weak_features": [],
    "standard_type": false,
-   "shared_with_some": []
+   "shared_with_some": [
+    {
+     "concept": "chem-basics",
+     "label": "化学（有機・物理化学）の基礎も必修",
+     "departments_with_it": 7
+    },
+    {
+     "concept": "biochem",
+     "label": "生化学",
+     "departments_with_it": 8
+    },
+    {
+     "concept": "molecular-bio",
+     "label": "分子生物学",
+     "departments_with_it": 10
+    }
+   ]
   },
   {
    "university": "icu",
@@ -673,7 +762,14 @@
    "reference": [],
    "note": "ICUの学科はアーツ・サイエンス学科の1つで、これは学科ではなくメジャー（専修分野）。2年次末までに選ぶ。必修は全学共通のものをタグにし、メジャーの分野（メジャー紹介ページ）を弱いタグにした。",
    "source_url": "https://www.icu.ac.jp/academics/undergraduate/major/major14/index.html",
-   "features": [],
+   "features": [
+    {
+     "concept": "ecology-evolution",
+     "label": "生態学・進化・多様性",
+     "departments_with_it": 2,
+     "from": "core"
+    }
+   ],
    "weak_features": [
     {
      "concept": "ecology-evolution",
@@ -681,8 +777,29 @@
      "departments_with_it": 2
     }
    ],
-   "standard_type": true,
-   "shared_with_some": []
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "physiology",
+     "label": "生理学（動物・植物）",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "bioinformatics",
+     "label": "生命情報・プログラミング",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "cell-bio",
+     "label": "細胞生物学",
+     "departments_with_it": 7
+    },
+    {
+     "concept": "molecular-bio",
+     "label": "分子生物学",
+     "departments_with_it": 10
+    }
+   ]
   }
  ],
  "_analysis": {

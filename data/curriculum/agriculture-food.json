@@ -197,7 +197,12 @@
    ],
    "reference": [],
    "note": "農学部便覧2026（全学サイトの一部掲載版）の専修ごとの授業科目表の◎（必修）から読んだ。課程の中で専修ごとに必修が違うので、どの専修にも共通する型を中心にタグにした。",
-   "source_url": "https://www.u-tokyo.ac.jp/content/400283145.pdf"
+   "source_url": "https://www.u-tokyo.ac.jp/content/400283145.pdf",
+   "core_tags": [
+    "soil-nutrition",
+    "agri-chem"
+   ],
+   "core_source": "専修ごとの選択必修（環境土壌学・土壌生態学・生物無機化学・生物化学など）"
   },
   {
    "university": "utokyo",

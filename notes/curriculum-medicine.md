@@ -1,6 +1,6 @@
 # カリキュラムから見た学科の特色（medicine）
 
-方法は `docs/curriculum-concepts.md`。このファイルは `scripts/curriculum_report.py` で生成。元データ: `data/curriculum/medicine.json`（科目と出典）、`data/curriculum/medicine.features.json`（集計結果）。
+方法は `notes/curriculum-concepts.md`。このファイルは `scripts/curriculum_report.py` で生成。元データ: `data/curriculum/medicine.json`（科目と出典）、`data/curriculum/medicine.features.json`（集計結果）。
 
 - 対象: データを取れた2学科。
 - **グループ共通の土台**（60%以上の学科で全員が通る）: 他の医療職の学生と一緒に学ぶ（多職種連携）（2学科）

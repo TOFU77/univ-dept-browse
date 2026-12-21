@@ -55,12 +55,14 @@
     {
      "concept": "academic-writing",
      "label": "学術的文章の作成",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     },
     {
      "concept": "intro-lectures",
      "label": "入門講義",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -102,12 +104,14 @@
     {
      "concept": "academic-writing",
      "label": "学術的文章の作成",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     },
     {
      "concept": "intro-lectures",
      "label": "入門講義",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -149,7 +153,8 @@
     {
      "concept": "info-processing",
      "label": "基礎情報処理",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -190,7 +195,20 @@
     "theatre",
     "media-culture"
    ],
-   "features": [],
+   "features": [
+    {
+     "concept": "media-culture",
+     "label": "文芸・メディア",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "theatre",
+     "label": "演劇学",
+     "departments_with_it": 1,
+     "from": "core"
+    }
+   ],
    "weak_features": [
     {
      "concept": "media-culture",
@@ -203,8 +221,19 @@
      "departments_with_it": 1
     }
    ],
-   "standard_type": true,
-   "shared_with_some": []
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "foreign-lit",
+     "label": "外国文学",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "japanese-lit",
+     "label": "日本文学",
+     "departments_with_it": 5
+    }
+   ]
   },
   {
    "university": "rikkyo",
@@ -226,7 +255,20 @@
     "literary-thought",
     "foreign-language"
    ],
-   "features": [],
+   "features": [
+    {
+     "concept": "foreign-language",
+     "label": "外国語の集中訓練",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "literary-thought",
+     "label": "文芸・思想",
+     "departments_with_it": 2,
+     "from": "core"
+    }
+   ],
    "weak_features": [
     {
      "concept": "foreign-language",
@@ -239,8 +281,19 @@
      "departments_with_it": 2
     }
    ],
-   "standard_type": true,
-   "shared_with_some": []
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "foreign-lit",
+     "label": "外国文学",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "japanese-lit",
+     "label": "日本文学",
+     "departments_with_it": 5
+    }
+   ]
   },
   {
    "university": "chuo",
@@ -273,7 +326,32 @@
     {
      "concept": "academic-skills",
      "label": "大学生の基礎（学びの技法）",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
+    },
+    {
+     "concept": "education",
+     "label": "教育学",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "library-info",
+     "label": "図書館情報学",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "history",
+     "label": "史学",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "philosophy",
+     "label": "哲学",
+     "departments_with_it": 2,
+     "from": "core"
     }
    ],
    "weak_features": [
@@ -304,7 +382,18 @@
     }
    ],
    "standard_type": false,
-   "shared_with_some": []
+   "shared_with_some": [
+    {
+     "concept": "foreign-lit",
+     "label": "外国文学",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "japanese-lit",
+     "label": "日本文学",
+     "departments_with_it": 5
+    }
+   ]
   },
   {
    "university": "utokyo",
@@ -333,7 +422,38 @@
     "archaeology",
     "art-history"
    ],
-   "features": [],
+   "features": [
+    {
+     "concept": "archaeology",
+     "label": "考古学",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "art-history",
+     "label": "美学美術史",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "history",
+     "label": "史学",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "philosophy",
+     "label": "哲学",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "psychology",
+     "label": "心理学",
+     "departments_with_it": 2,
+     "from": "core"
+    }
+   ],
    "weak_features": [
     {
      "concept": "archaeology",
@@ -361,12 +481,22 @@
      "departments_with_it": 2
     }
    ],
-   "standard_type": true,
+   "standard_type": false,
    "shared_with_some": [
     {
      "concept": "major-choice",
      "label": "入学後に専攻・コース・論系を選ぶ",
      "departments_with_it": 4
+    },
+    {
+     "concept": "foreign-lit",
+     "label": "外国文学",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "japanese-lit",
+     "label": "日本文学",
+     "departments_with_it": 5
     }
    ]
   },
@@ -389,7 +519,14 @@
    "reference": [],
    "note": "ICUの学科はアーツ・サイエンス学科の1つで、これは学科ではなくメジャー（専修分野）。2年次末までに選ぶ。必修は全学共通のものをタグにし、メジャーの分野（メジャー紹介ページ）を弱いタグにした。",
    "source_url": "https://www.icu.ac.jp/academics/undergraduate/major/major03/index.html",
-   "features": [],
+   "features": [
+    {
+     "concept": "literary-thought",
+     "label": "文芸・思想",
+     "departments_with_it": 2,
+     "from": "core"
+    }
+   ],
    "weak_features": [
     {
      "concept": "literary-thought",
@@ -397,8 +534,19 @@
      "departments_with_it": 2
     }
    ],
-   "standard_type": true,
-   "shared_with_some": []
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "foreign-lit",
+     "label": "外国文学",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "japanese-lit",
+     "label": "日本文学",
+     "departments_with_it": 5
+    }
+   ]
   }
  ],
  "_analysis": {

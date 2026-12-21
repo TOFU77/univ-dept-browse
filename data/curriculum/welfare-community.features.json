@@ -46,27 +46,32 @@
     {
      "concept": "faculty-intro",
      "label": "学部の入門講義",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "social-security",
      "label": "社会保障論",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "social-work",
      "label": "ソーシャルワーク論",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "community",
      "label": "コミュニティ・地域福祉",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     },
     {
      "concept": "welfare-principles",
      "label": "社会福祉原論・政策",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -100,27 +105,32 @@
     {
      "concept": "administration",
      "label": "地域行政",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "field-practice",
      "label": "地域実習が必修",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "lifelong-learning",
      "label": "地域学習・社会教育",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "social-research",
      "label": "社会調査",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "community",
      "label": "コミュニティ・地域福祉",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -147,12 +157,14 @@
     {
      "concept": "intersectionality",
      "label": "社会問題のインターセクショナリティ",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "welfare-principles",
      "label": "社会福祉原論・政策",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     }
    ],
    "weak_features": [],

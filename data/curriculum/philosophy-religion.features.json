@@ -49,27 +49,32 @@
     {
      "concept": "academic-skills",
      "label": "アカデミック・スキルズ",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "bible",
      "label": "聖書（旧約・新約）概説",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "christian-ethics",
      "label": "キリスト教倫理",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "church-history",
      "label": "キリスト教の歴史",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "ministry-practice",
      "label": "宣教・実務の基礎演習",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -107,27 +112,32 @@
     {
      "concept": "aesthetics",
      "label": "美学",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "classical-language",
      "label": "古典語（ラテン語など）",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "metaphysics",
      "label": "形而上学",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "ethics",
      "label": "倫理学",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     },
     {
      "concept": "philosophy-intro",
      "label": "哲学概論・哲学入門",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -195,17 +205,20 @@
     {
      "concept": "logic",
      "label": "論理学",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "ethics",
      "label": "倫理学",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     },
     {
      "concept": "philosophy-intro",
      "label": "哲学概論・哲学入門",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -246,7 +259,8 @@
     {
      "concept": "history-of-thought",
      "label": "思想史",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -284,7 +298,14 @@
    "reference": [],
    "note": "ICUの学科はアーツ・サイエンス学科の1つで、これは学科ではなくメジャー（専修分野）。2年次末までに選ぶ。必修は全学共通のものをタグにし、メジャーの分野（メジャー紹介ページ）を弱いタグにした。",
    "source_url": "https://www.icu.ac.jp/academics/undergraduate/major/major04/index.html",
-   "features": [],
+   "features": [
+    {
+     "concept": "history-of-thought",
+     "label": "思想史",
+     "departments_with_it": 2,
+     "from": "core"
+    }
+   ],
    "weak_features": [
     {
      "concept": "history-of-thought",
@@ -292,11 +313,21 @@
      "departments_with_it": 2
     }
    ],
-   "standard_type": true,
+   "standard_type": false,
    "shared_with_some": [
     {
      "concept": "christianity-intro",
      "label": "キリスト教学の入門",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "ethics",
+     "label": "倫理学",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "philosophy-intro",
+     "label": "哲学概論・哲学入門",
      "departments_with_it": 3
     }
    ]

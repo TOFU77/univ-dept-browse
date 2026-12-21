@@ -656,3 +656,13 @@ economics,health-econ,58010;07050
 economics,agri-food,41010
 economics,population,08010;07050
 economics,english-courses,
+applied-chemistry-materials,materials-tracks,26010;26020;35020
+business,banking-insurance,07060
+business,csr-sustainability,07080
+environment,climate-carbon,63010;64050
+environment,biodiversity,45040;39060
+information-computer,pure-math,11010;11020;12010
+law,legal-history,05010
+physics-astronomy-earth,geochemistry,17040;17050
+politics-ir,local-govt,06010
+systems-management-eng,econ-theory,07010

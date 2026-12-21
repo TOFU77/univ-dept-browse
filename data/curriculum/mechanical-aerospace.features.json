@@ -120,12 +120,14 @@
     {
      "concept": "mechatronics",
      "label": "メカトロニクス",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "design-thinking",
      "label": "ビジュアルシンキング・デザイン思考",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -181,7 +183,8 @@
     {
      "concept": "shape-info",
      "label": "図形・形状情報処理（CAD）",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -282,7 +285,8 @@
     {
      "concept": "heat-transfer",
      "label": "伝熱工学・熱物質移動",
-     "departments_with_it": 3
+     "departments_with_it": 3,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -353,7 +357,8 @@
     {
      "concept": "aero",
      "label": "航空宇宙（機械航空宇宙力学）",
-     "departments_with_it": 3
+     "departments_with_it": 3,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -422,7 +427,8 @@
     {
      "concept": "ethics",
      "label": "技術者倫理・安全",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -479,7 +485,8 @@
     {
      "concept": "making",
      "label": "電気計測・ものづくりなど理工共通の実習",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -547,17 +554,20 @@
     {
      "concept": "electrical-basics",
      "label": "電気工学の基礎も必修",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "precision",
      "label": "精密計測・計測工学",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     },
     {
      "concept": "heat-transfer",
      "label": "伝熱工学・熱物質移動",
-     "departments_with_it": 3
+     "departments_with_it": 3,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -633,12 +643,14 @@
     {
      "concept": "aero",
      "label": "航空宇宙（機械航空宇宙力学）",
-     "departments_with_it": 3
+     "departments_with_it": 3,
+     "from": "required"
     },
     {
      "concept": "heat-transfer",
      "label": "伝熱工学・熱物質移動",
-     "departments_with_it": 3
+     "departments_with_it": 3,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -715,12 +727,14 @@
     {
      "concept": "ethics",
      "label": "技術者倫理・安全",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     },
     {
      "concept": "aero",
      "label": "航空宇宙（機械航空宇宙力学）",
-     "departments_with_it": 3
+     "departments_with_it": 3,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -752,17 +766,20 @@
     {
      "concept": "design-thinking",
      "label": "ビジュアルシンキング・デザイン思考",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     },
     {
      "concept": "precision",
      "label": "精密計測・計測工学",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     },
     {
      "concept": "shape-info",
      "label": "図形・形状情報処理（CAD）",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -798,11 +815,39 @@
    "reference": [],
    "note": "学修案内2025の◎（必修）科目。科学大は全系で「研究プロジェクト」と「学士特定課題研究」が必修。",
    "source_url": "https://www.titech.ac.jp/guide/guide_2025/gakubu1/pdf/26-05.pdf",
+   "core_tags": [
+    "materials",
+    "heat-transfer",
+    "control",
+    "precision",
+    "electrical-basics",
+    "mechatronics"
+   ],
+   "core_source": "系専門科目の選択必修A群（工業数学・弾塑性力学・実在流体力学・機械材料工学・ロボット機構学・電気電子工学基礎・計測工学・振動解析・伝熱学・モデリングと制御など）",
    "features": [
     {
      "concept": "research-project",
      "label": "研究プロジェクト（学士課程の研究体験）",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
+    },
+    {
+     "concept": "electrical-basics",
+     "label": "電気工学の基礎も必修",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "mechatronics",
+     "label": "メカトロニクス",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "precision",
+     "label": "精密計測・計測工学",
+     "departments_with_it": 3,
+     "from": "core"
     }
    ],
    "weak_features": [],
@@ -816,6 +861,21 @@
     {
      "concept": "programming",
      "label": "計算機・プログラミング",
+     "departments_with_it": 7
+    },
+    {
+     "concept": "heat-transfer",
+     "label": "伝熱工学・熱物質移動",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "control",
+     "label": "制御工学",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "materials",
+     "label": "機械材料",
      "departments_with_it": 7
     }
    ]

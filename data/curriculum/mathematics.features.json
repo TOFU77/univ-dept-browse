@@ -84,7 +84,8 @@
     {
      "concept": "science-lab",
      "label": "物理・化学など理工共通の実験も必修",
-     "departments_with_it": 3
+     "departments_with_it": 3,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -139,7 +140,8 @@
     {
      "concept": "science-lab",
      "label": "物理・化学など理工共通の実験も必修",
-     "departments_with_it": 3
+     "departments_with_it": 3,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -286,7 +288,8 @@
     {
      "concept": "numerical",
      "label": "数値解析",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -369,7 +372,8 @@
     {
      "concept": "gatekeeping",
      "label": "関門制度（基礎科目に合格しないと進級できない）",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -443,7 +447,8 @@
     {
      "concept": "science-lab",
      "label": "物理・化学など理工共通の実験も必修",
-     "departments_with_it": 3
+     "departments_with_it": 3,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -567,7 +572,8 @@
     {
      "concept": "second-language",
      "label": "第二外国語（独・仏）が必修",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -639,11 +645,19 @@
    "reference": [],
    "note": "学修案内2025の◎（必修）科目。科学大は全系で「研究プロジェクト」と「学士特定課題研究」が必修。",
    "source_url": "https://www.titech.ac.jp/guide/guide_2025/gakubu1/pdf/26-01.pdf",
+   "core_tags": [
+    "geometry",
+    "linear-algebra",
+    "applied-math",
+    "stats"
+   ],
+   "core_source": "系専門科目の選択必修（代数学・幾何学・位相空間論・解析学・線形空間論・応用解析序論・微分方程式・確率論など18単位）",
    "features": [
     {
      "concept": "research-project",
      "label": "研究プロジェクト（学士課程の研究体験）",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -653,6 +667,21 @@
      "concept": "sets-topology",
      "label": "集合・位相",
      "departments_with_it": 7
+    },
+    {
+     "concept": "applied-math",
+     "label": "応用数学・応用数理",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "geometry",
+     "label": "幾何学",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "stats",
+     "label": "確率・統計",
+     "departments_with_it": 6
     }
    ]
   },

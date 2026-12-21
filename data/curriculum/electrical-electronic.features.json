@@ -67,12 +67,14 @@
     {
      "concept": "optics",
      "label": "光エレクトロニクス",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "logic-computer",
      "label": "論理回路・コンピュータの仕組み",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -131,17 +133,20 @@
     {
      "concept": "bio-life",
      "label": "生命科学（電気と生命の融合）",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "project",
      "label": "プロジェクト研究",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "ethics",
      "label": "技術者倫理",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -227,7 +232,8 @@
     {
      "concept": "info-comm",
      "label": "情報理論・通信",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -284,21 +290,28 @@
    "reference": [],
    "note": "先進工学部。科目系統図（画像）から読み取り。",
    "source_url": "https://www.tus.ac.jp/academics/subject_system/files/senshin_ele_fac_system_2026.pdf",
+   "core_tags": [
+    "wave-eng"
+   ],
+   "core_source": "専門科目の選択必修（論理回路・電波工学など）",
    "features": [
     {
      "concept": "design-thinking",
      "label": "デザイン思考",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "logic-computer",
      "label": "論理回路・コンピュータの仕組み",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     },
     {
      "concept": "measurement",
      "label": "電気電子計測",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -313,6 +326,11 @@
      "concept": "physics-chem-basics",
      "label": "物理・化学の基礎と実験",
      "departments_with_it": 5
+    },
+    {
+     "concept": "wave-eng",
+     "label": "波動工学",
+     "departments_with_it": 3
     }
    ]
   },
@@ -338,7 +356,14 @@
     "electronic-circuits",
     "signal-math"
    ],
-   "features": [],
+   "features": [
+    {
+     "concept": "bio-life",
+     "label": "生命科学（電気と生命の融合）",
+     "departments_with_it": 2,
+     "from": "core"
+    }
+   ],
    "weak_features": [
     {
      "concept": "bio-life",
@@ -346,8 +371,14 @@
      "departments_with_it": 2
     }
    ],
-   "standard_type": true,
-   "shared_with_some": []
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "signal-math",
+     "label": "信号とシステムの数学（フーリエ・ラプラス・確率）",
+     "departments_with_it": 3
+    }
+   ]
   },
   {
    "university": "aoyama",
@@ -382,12 +413,14 @@
     {
      "concept": "making",
      "label": "電気計測・ものづくりなど理工共通の実習",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "measurement",
      "label": "電気電子計測",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -445,7 +478,8 @@
     {
      "concept": "wave-eng",
      "label": "波動工学",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -494,7 +528,8 @@
     {
      "concept": "signal-math",
      "label": "信号とシステムの数学（フーリエ・ラプラス・確率）",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -531,22 +566,26 @@
     {
      "concept": "research-project",
      "label": "研究プロジェクト（学士課程の研究体験）",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "ethics",
      "label": "技術者倫理",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     },
     {
      "concept": "signal-math",
      "label": "信号とシステムの数学（フーリエ・ラプラス・確率）",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     },
     {
      "concept": "wave-eng",
      "label": "波動工学",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     }
    ],
    "weak_features": [],

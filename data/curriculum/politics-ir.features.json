@@ -25,7 +25,8 @@
   "english-intensive": "英語の集中科目が必修",
   "course-choice": "コースを選ぶ",
   "writing": "学術的文章の作成",
-  "field-spread": "複数分野にまたがって基礎科目を選ぶ"
+  "field-spread": "複数分野にまたがって基礎科目を選ぶ",
+  "local-govt": "地方自治・まちづくり・NPO"
  },
  "departments": [
   {
@@ -60,27 +61,32 @@
     {
      "concept": "public-admin",
      "label": "行政学・公共政策",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     },
     {
      "concept": "public-philosophy",
      "label": "公共哲学",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     },
     {
      "concept": "stats",
      "label": "統計学",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     },
     {
      "concept": "writing",
      "label": "学術的文章の作成",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     },
     {
      "concept": "comparative-politics",
      "label": "比較政治・地域研究",
-     "departments_with_it": 3
+     "departments_with_it": 3,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -144,27 +150,32 @@
     {
      "concept": "game-theory",
      "label": "ゲーム理論",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "math",
      "label": "数学",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "public-philosophy",
      "label": "公共哲学",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     },
     {
      "concept": "stats",
      "label": "統計学",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     },
     {
      "concept": "writing",
      "label": "学術的文章の作成",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -219,27 +230,32 @@
     {
      "concept": "japanese-politics",
      "label": "日本政治",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "law-basics",
      "label": "法学",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     },
     {
      "concept": "comparative-politics",
      "label": "比較政治・地域研究",
-     "departments_with_it": 3
+     "departments_with_it": 3,
+     "from": "required"
     },
     {
      "concept": "constitution",
      "label": "憲法",
-     "departments_with_it": 3
+     "departments_with_it": 3,
+     "from": "required"
     },
     {
      "concept": "economics",
      "label": "経済学（ミクロ・マクロ）",
-     "departments_with_it": 3
+     "departments_with_it": 3,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -280,12 +296,14 @@
     {
      "concept": "constitution",
      "label": "憲法",
-     "departments_with_it": 3
+     "departments_with_it": 3,
+     "from": "required"
     },
     {
      "concept": "sociology",
      "label": "社会学・社会心理学",
-     "departments_with_it": 3
+     "departments_with_it": 3,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -328,7 +346,8 @@
     {
      "concept": "course-choice",
      "label": "コースを選ぶ",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -378,7 +397,20 @@
     "public-admin",
     "ir"
    ],
-   "features": [],
+   "features": [
+    {
+     "concept": "japanese-politics",
+     "label": "日本政治",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "public-admin",
+     "label": "行政学・公共政策",
+     "departments_with_it": 3,
+     "from": "core"
+    }
+   ],
    "weak_features": [
     {
      "concept": "japanese-politics",
@@ -391,12 +423,27 @@
      "departments_with_it": 3
     }
    ],
-   "standard_type": true,
+   "standard_type": false,
    "shared_with_some": [
     {
      "concept": "intro-seminar",
      "label": "1年次の少人数演習",
      "departments_with_it": 5
+    },
+    {
+     "concept": "comparative-politics",
+     "label": "比較政治・地域研究",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "political-theory",
+     "label": "政治理論・政治思想",
+     "departments_with_it": 7
+    },
+    {
+     "concept": "ir",
+     "label": "国際政治・国際関係論",
+     "departments_with_it": 10
     }
    ]
   },
@@ -422,21 +469,41 @@
    "reference": [],
    "note": "「2023年度以降」入学者向けの授業科目一覧表（公共政策コース版）。",
    "source_url": "https://www.chuo-u.ac.jp/uploads/2024/09/academics_faculties_law_guide_curriculum_political_02.pdf",
+   "core_tags": [
+    "local-govt",
+    "law-basics"
+   ],
+   "core_source": "基幹科目（地方自治法・行政組織法・労働法・NPO・NGO論・まちづくり論などから12単位）",
    "features": [
     {
      "concept": "course-choice",
      "label": "コースを選ぶ",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     },
     {
      "concept": "public-admin",
      "label": "行政学・公共政策",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     },
     {
      "concept": "comparative-politics",
      "label": "比較政治・地域研究",
-     "departments_with_it": 3
+     "departments_with_it": 3,
+     "from": "required"
+    },
+    {
+     "concept": "local-govt",
+     "label": "地方自治・まちづくり・NPO",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "law-basics",
+     "label": "法学",
+     "departments_with_it": 3,
+     "from": "core"
     }
    ],
    "weak_features": [],
@@ -541,12 +608,14 @@
     {
      "concept": "field-spread",
      "label": "複数分野にまたがって基礎科目を選ぶ",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "sociology",
      "label": "社会学・社会心理学",
-     "departments_with_it": 3
+     "departments_with_it": 3,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -585,12 +654,14 @@
     {
      "concept": "law-basics",
      "label": "法学",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     },
     {
      "concept": "constitution",
      "label": "憲法",
-     "departments_with_it": 3
+     "departments_with_it": 3,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -630,6 +701,21 @@
      "concept": "english-intensive",
      "label": "英語の集中科目が必修",
      "departments_with_it": 7
+    },
+    {
+     "concept": "comparative-politics",
+     "label": "比較政治・地域研究",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "political-theory",
+     "label": "政治理論・政治思想",
+     "departments_with_it": 7
+    },
+    {
+     "concept": "ir",
+     "label": "国際政治・国際関係論",
+     "departments_with_it": 10
     }
    ]
   },
@@ -659,6 +745,16 @@
      "concept": "english-intensive",
      "label": "英語の集中科目が必修",
      "departments_with_it": 7
+    },
+    {
+     "concept": "comparative-politics",
+     "label": "比較政治・地域研究",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "ir",
+     "label": "国際政治・国際関係論",
+     "departments_with_it": 10
     }
    ]
   },
@@ -680,7 +776,14 @@
    "reference": [],
    "note": "ICUの学科はアーツ・サイエンス学科の1つで、これは学科ではなくメジャー（専修分野）。2年次末までに選ぶ。必修は全学共通のものをタグにし、メジャーの分野（メジャー紹介ページ）を弱いタグにした。",
    "source_url": "https://www.icu.ac.jp/academics/undergraduate/major/major30/index.html",
-   "features": [],
+   "features": [
+    {
+     "concept": "public-philosophy",
+     "label": "公共哲学",
+     "departments_with_it": 3,
+     "from": "core"
+    }
+   ],
    "weak_features": [
     {
      "concept": "public-philosophy",
@@ -688,12 +791,17 @@
      "departments_with_it": 3
     }
    ],
-   "standard_type": true,
+   "standard_type": false,
    "shared_with_some": [
     {
      "concept": "english-intensive",
      "label": "英語の集中科目が必修",
      "departments_with_it": 7
+    },
+    {
+     "concept": "ir",
+     "label": "国際政治・国際関係論",
+     "departments_with_it": 10
     }
    ]
   }

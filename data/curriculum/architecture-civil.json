@@ -430,7 +430,15 @@
    ],
    "reference": [],
    "note": "学修案内2025の◎（必修）科目。科学大は全系で「研究プロジェクト」と「学士特定課題研究」が必修。",
-   "source_url": "https://www.titech.ac.jp/guide/guide_2025/gakubu1/pdf/26-15.pdf"
+   "source_url": "https://www.titech.ac.jp/guide/guide_2025/gakubu1/pdf/26-15.pdf",
+   "core_tags": [
+    "structure",
+    "arch-history",
+    "environment-equip",
+    "arch-planning",
+    "materials-construction"
+   ],
+   "core_source": "系専門科目の選択必修（建築一般構造・近代建築史・建築環境設備学・建築計画・構造力学・構造材料構法・構造設計など）"
   },
   {
    "university": "isct",
@@ -454,7 +462,14 @@
    ],
    "reference": [],
    "note": "学修案内2025の◎（必修）科目。科学大は全系で「研究プロジェクト」と「学士特定課題研究」が必修。",
-   "source_url": "https://www.titech.ac.jp/guide/guide_2025/gakubu1/pdf/26-16.pdf"
+   "source_url": "https://www.titech.ac.jp/guide/guide_2025/gakubu1/pdf/26-16.pdf",
+   "core_tags": [
+    "structural-mech",
+    "hydraulics",
+    "soil",
+    "concrete"
+   ],
+   "core_source": "系専門科目の選択必修（材料と部材の力学・構造力学・水理学・土質力学・コンクリート工学・土木計画学・景観工学など）"
   }
  ]
 }

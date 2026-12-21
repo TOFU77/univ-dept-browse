@@ -35,7 +35,8 @@
   "ethics": "技術者倫理",
   "colloquium": "輪講・ゼミ",
   "seminar-thesis": "卒業研究が必修",
-  "research-project": "研究プロジェクト（学士課程の研究体験）"
+  "research-project": "研究プロジェクト（学士課程の研究体験）",
+  "pure-math": "純粋数学（集合と位相・代数系・複素解析）"
  },
  "departments": [
   {
@@ -70,12 +71,14 @@
     {
      "concept": "os-systems",
      "label": "OS・システムソフトウェア",
-     "departments_with_it": 4
+     "departments_with_it": 4,
+     "from": "required"
     },
     {
      "concept": "electrical-basics",
      "label": "電気回路・電磁気・電子回路も必修",
-     "departments_with_it": 5
+     "departments_with_it": 5,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -151,22 +154,26 @@
     {
      "concept": "signal",
      "label": "信号処理・通信理論",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "media",
      "label": "メディア（CG・映像・音響・マルチメディア）",
-     "departments_with_it": 4
+     "departments_with_it": 4,
+     "from": "required"
     },
     {
      "concept": "os-systems",
      "label": "OS・システムソフトウェア",
-     "departments_with_it": 4
+     "departments_with_it": 4,
+     "from": "required"
     },
     {
      "concept": "electrical-basics",
      "label": "電気回路・電磁気・電子回路も必修",
-     "departments_with_it": 5
+     "departments_with_it": 5,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -234,27 +241,32 @@
     {
      "concept": "art-expression",
      "label": "表現・芸術の基礎",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "career",
      "label": "キャリアデザイン",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     },
     {
      "concept": "hci",
      "label": "人とコンピュータ（HCI・認知科学）",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     },
     {
      "concept": "media",
      "label": "メディア（CG・映像・音響・マルチメディア）",
-     "departments_with_it": 4
+     "departments_with_it": 4,
+     "from": "required"
     },
     {
      "concept": "pbl",
      "label": "プロジェクト型学習（PBL・探究）",
-     "departments_with_it": 4
+     "departments_with_it": 4,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -327,7 +339,8 @@
     {
      "concept": "colloquium",
      "label": "輪講・ゼミ",
-     "departments_with_it": 5
+     "departments_with_it": 5,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -392,7 +405,8 @@
     {
      "concept": "pbl",
      "label": "プロジェクト型学習（PBL・探究）",
-     "departments_with_it": 4
+     "departments_with_it": 4,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -422,6 +436,11 @@
      "concept": "info-lab",
      "label": "情報系の実験・実習を積み上げる",
      "departments_with_it": 13
+    },
+    {
+     "concept": "colloquium",
+     "label": "輪講・ゼミ",
+     "departments_with_it": 6
     }
    ]
   },
@@ -459,12 +478,14 @@
     {
      "concept": "career",
      "label": "キャリアデザイン",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     },
     {
      "concept": "os-systems",
      "label": "OS・システムソフトウェア",
-     "departments_with_it": 4
+     "departments_with_it": 4,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -556,12 +577,14 @@
     {
      "concept": "pbl",
      "label": "プロジェクト型学習（PBL・探究）",
-     "departments_with_it": 4
+     "departments_with_it": 4,
+     "from": "required"
     },
     {
      "concept": "electrical-basics",
      "label": "電気回路・電磁気・電子回路も必修",
-     "departments_with_it": 5
+     "departments_with_it": 5,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -612,22 +635,26 @@
     {
      "concept": "ethics",
      "label": "技術者倫理",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "control",
      "label": "制御工学",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     },
     {
      "concept": "robotics",
      "label": "ロボット・機械（ハードとソフトの融合）",
-     "departments_with_it": 4
+     "departments_with_it": 4,
+     "from": "required"
     },
     {
      "concept": "colloquium",
      "label": "輪講・ゼミ",
-     "departments_with_it": 5
+     "departments_with_it": 5,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -637,6 +664,11 @@
      "concept": "info-lab",
      "label": "情報系の実験・実習を積み上げる",
      "departments_with_it": 13
+    },
+    {
+     "concept": "ai-ml",
+     "label": "知能情報・機械学習",
+     "departments_with_it": 6
     }
    ]
   },
@@ -668,7 +700,8 @@
     {
      "concept": "colloquium",
      "label": "輪講・ゼミ",
-     "departments_with_it": 5
+     "departments_with_it": 5,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -793,27 +826,32 @@
     {
      "concept": "modeling",
      "label": "数理モデル・解析法",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "hci",
      "label": "人とコンピュータ（HCI・認知科学）",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     },
     {
      "concept": "media",
      "label": "メディア（CG・映像・音響・マルチメディア）",
-     "departments_with_it": 4
+     "departments_with_it": 4,
+     "from": "required"
     },
     {
      "concept": "robotics",
      "label": "ロボット・機械（ハードとソフトの融合）",
-     "departments_with_it": 4
+     "departments_with_it": 4,
+     "from": "required"
     },
     {
      "concept": "colloquium",
      "label": "輪講・ゼミ",
-     "departments_with_it": 5
+     "departments_with_it": 5,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -891,17 +929,20 @@
     {
      "concept": "tech-writing",
      "label": "技術文書作成",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "control",
      "label": "制御工学",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     },
     {
      "concept": "electrical-basics",
      "label": "電気回路・電磁気・電子回路も必修",
-     "departments_with_it": 5
+     "departments_with_it": 5,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -963,22 +1004,26 @@
     {
      "concept": "social-info",
      "label": "社会情報学",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "ai-ml",
      "label": "知能情報・機械学習",
-     "departments_with_it": 3
+     "departments_with_it": 3,
+     "from": "required"
     },
     {
      "concept": "media",
      "label": "メディア（CG・映像・音響・マルチメディア）",
-     "departments_with_it": 4
+     "departments_with_it": 4,
+     "from": "required"
     },
     {
      "concept": "os-systems",
      "label": "OS・システムソフトウェア",
-     "departments_with_it": 4
+     "departments_with_it": 4,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -1055,7 +1100,14 @@
     {
      "concept": "ai-ml",
      "label": "知能情報・機械学習",
-     "departments_with_it": 3
+     "departments_with_it": 3,
+     "from": "required"
+    },
+    {
+     "concept": "hci",
+     "label": "人とコンピュータ（HCI・認知科学）",
+     "departments_with_it": 3,
+     "from": "core"
     }
    ],
    "weak_features": [
@@ -1091,6 +1143,21 @@
      "concept": "discrete-math",
      "label": "離散数学・情報数学・計算理論",
      "departments_with_it": 12
+    },
+    {
+     "concept": "os-systems",
+     "label": "OS・システムソフトウェア",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "network",
+     "label": "ネットワーク・通信",
+     "departments_with_it": 8
+    },
+    {
+     "concept": "software-eng",
+     "label": "ソフトウェア設計・データベース・言語処理系",
+     "departments_with_it": 8
     }
    ]
   },
@@ -1127,7 +1194,20 @@
     {
      "concept": "ai-ml",
      "label": "知能情報・機械学習",
-     "departments_with_it": 3
+     "departments_with_it": 3,
+     "from": "required"
+    },
+    {
+     "concept": "signal",
+     "label": "信号処理・通信理論",
+     "departments_with_it": 3,
+     "from": "core"
+    },
+    {
+     "concept": "media",
+     "label": "メディア（CG・映像・音響・マルチメディア）",
+     "departments_with_it": 5,
+     "from": "core"
     }
    ],
    "weak_features": [
@@ -1201,12 +1281,14 @@
     {
      "concept": "pbl",
      "label": "プロジェクト型学習（PBL・探究）",
-     "departments_with_it": 4
+     "departments_with_it": 4,
+     "from": "required"
     },
     {
      "concept": "colloquium",
      "label": "輪講・ゼミ",
-     "departments_with_it": 5
+     "departments_with_it": 5,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -1296,7 +1378,8 @@
     {
      "concept": "robotics",
      "label": "ロボット・機械（ハードとソフトの融合）",
-     "departments_with_it": 4
+     "departments_with_it": 4,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -1328,7 +1411,8 @@
     {
      "concept": "electrical-basics",
      "label": "電気回路・電磁気・電子回路も必修",
-     "departments_with_it": 5
+     "departments_with_it": 5,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -1406,11 +1490,26 @@
    "reference": [],
    "note": "学修案内2025の◎（必修）科目。科学大は全系で「研究プロジェクト」と「学士特定課題研究」が必修。",
    "source_url": "https://www.titech.ac.jp/guide/guide_2025/gakubu1/pdf/26-08.pdf",
+   "core_tags": [
+    "signal",
+    "computer-arch",
+    "discrete-math",
+    "stats",
+    "electrical-basics"
+   ],
+   "core_source": "系専門科目の選択必修A群・B群（通信理論・符号理論・信号とシステム・回路・論理回路設計・確率と統計など）",
    "features": [
     {
      "concept": "research-project",
      "label": "研究プロジェクト（学士課程の研究体験）",
-     "departments_with_it": 3
+     "departments_with_it": 3,
+     "from": "required"
+    },
+    {
+     "concept": "signal",
+     "label": "信号処理・通信理論",
+     "departments_with_it": 3,
+     "from": "core"
     }
    ],
    "weak_features": [],
@@ -1420,6 +1519,26 @@
      "concept": "info-lab",
      "label": "情報系の実験・実習を積み上げる",
      "departments_with_it": 13
+    },
+    {
+     "concept": "electrical-basics",
+     "label": "電気回路・電磁気・電子回路も必修",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "stats",
+     "label": "確率統計・データサイエンス",
+     "departments_with_it": 8
+    },
+    {
+     "concept": "computer-arch",
+     "label": "コンピュータの仕組み（論理回路・アーキテクチャ）",
+     "departments_with_it": 13
+    },
+    {
+     "concept": "discrete-math",
+     "label": "離散数学・情報数学・計算理論",
+     "departments_with_it": 16
     }
    ]
   },
@@ -1439,16 +1558,54 @@
    "reference": [],
    "note": "学修案内2025の◎（必修）科目。科学大は全系で「研究プロジェクト」と「学士特定課題研究」が必修。",
    "source_url": "https://www.titech.ac.jp/guide/guide_2025/gakubu1/pdf/26-12.pdf",
+   "core_tags": [
+    "pure-math",
+    "stats",
+    "algorithms",
+    "discrete-math",
+    "programming",
+    "modeling"
+   ],
+   "core_source": "系専門科目の選択必修A群・B群（集合と位相・代数系・複素解析・数理統計・アルゴリズム・オートマトン・プログラミング・数理最適化など）",
    "features": [
     {
      "concept": "research-project",
      "label": "研究プロジェクト（学士課程の研究体験）",
-     "departments_with_it": 3
+     "departments_with_it": 3,
+     "from": "required"
+    },
+    {
+     "concept": "pure-math",
+     "label": "純粋数学（集合と位相・代数系・複素解析）",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "modeling",
+     "label": "数理モデル・解析法",
+     "departments_with_it": 2,
+     "from": "core"
     }
    ],
    "weak_features": [],
    "standard_type": false,
-   "shared_with_some": []
+   "shared_with_some": [
+    {
+     "concept": "stats",
+     "label": "確率統計・データサイエンス",
+     "departments_with_it": 8
+    },
+    {
+     "concept": "algorithms",
+     "label": "アルゴリズムとデータ構造",
+     "departments_with_it": 13
+    },
+    {
+     "concept": "discrete-math",
+     "label": "離散数学・情報数学・計算理論",
+     "departments_with_it": 16
+    }
+   ]
   },
   {
    "university": "isct",
@@ -1474,16 +1631,64 @@
     "programming",
     "ai-ml"
    ],
+   "core_tags": [
+    "discrete-math",
+    "computer-arch",
+    "programming",
+    "algorithms",
+    "ai-ml",
+    "os-systems",
+    "network",
+    "software-eng"
+   ],
+   "core_source": "系専門科目の選択必修A〜C群（計算基礎論・論理回路・プログラミング・データ構造とアルゴリズム・機械学習・人工知能・ネットワーク・システムソフトウェアなど）",
    "features": [
     {
      "concept": "research-project",
      "label": "研究プロジェクト（学士課程の研究体験）",
-     "departments_with_it": 3
+     "departments_with_it": 3,
+     "from": "required"
     }
    ],
    "weak_features": [],
    "standard_type": false,
-   "shared_with_some": []
+   "shared_with_some": [
+    {
+     "concept": "ai-ml",
+     "label": "知能情報・機械学習",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "os-systems",
+     "label": "OS・システムソフトウェア",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "network",
+     "label": "ネットワーク・通信",
+     "departments_with_it": 8
+    },
+    {
+     "concept": "software-eng",
+     "label": "ソフトウェア設計・データベース・言語処理系",
+     "departments_with_it": 8
+    },
+    {
+     "concept": "algorithms",
+     "label": "アルゴリズムとデータ構造",
+     "departments_with_it": 13
+    },
+    {
+     "concept": "computer-arch",
+     "label": "コンピュータの仕組み（論理回路・アーキテクチャ）",
+     "departments_with_it": 13
+    },
+    {
+     "concept": "discrete-math",
+     "label": "離散数学・情報数学・計算理論",
+     "departments_with_it": 16
+    }
+   ]
   },
   {
    "university": "icu",
@@ -1508,7 +1713,23 @@
    "features": [],
    "weak_features": [],
    "standard_type": true,
-   "shared_with_some": []
+   "shared_with_some": [
+    {
+     "concept": "ai-ml",
+     "label": "知能情報・機械学習",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "algorithms",
+     "label": "アルゴリズムとデータ構造",
+     "departments_with_it": 13
+    },
+    {
+     "concept": "discrete-math",
+     "label": "離散数学・情報数学・計算理論",
+     "departments_with_it": 16
+    }
+   ]
   }
  ],
  "_analysis": {

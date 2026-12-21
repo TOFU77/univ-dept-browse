@@ -14,9 +14,12 @@ base=[t for t,k in cnt.items() if k/n>=BASE]
 # 珍しさは tags と weak_tags を合わせた学科数で数え、features とは別に weak_features に出す。
 cnt_all=collections.Counter(t for x in deps_all for t in set(x["tags"])|set(x.get("weak_tags",[])))
 # core_tags: 選択必修・学科基幹の科目群から拾った概念（2026-12-21 拡充。土台の判定には入れず、特色の候補に加える）
-cnt_core=collections.Counter(t for x in deps for t in set(x["tags"])|set(x.get("core_tags",[])))
+# 必修タグのある学科の weak_tags（学科専門科目群の分野）も、学科基幹の科目群として core に含める（2026-12-21）
+def core_of(x):
+  return [t for t in dict.fromkeys(x.get("core_tags",[])+(x.get("weak_tags") or [] if x["tags"] else [])) if t not in x["tags"]]
+cnt_core=collections.Counter(t for x in deps for t in set(x["tags"])|set(core_of(x)))
 for x in deps_all:
-  core=[t for t in x.get("core_tags",[]) if t not in x["tags"]]
+  core=core_of(x)
   feats=sorted([t for t in x["tags"] if t not in base and cnt[t]<=RARE],key=lambda t:(cnt[t],t))
   feats+=sorted([t for t in core if t not in base and cnt_core[t]<=RARE],key=lambda t:(cnt_core[t],t))
   semi=sorted([t for t in x["tags"] if t not in base and cnt[t]>RARE],key=lambda t:(cnt[t],t))

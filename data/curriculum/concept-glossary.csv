@@ -40,6 +40,7 @@ applied-chemistry-materials,intro-overview,学科の概論・フロンティア�
 applied-chemistry-materials,colloquium,輪講・ゼミ,少人数で論文を順番に読んで発表しあうゼミ形式の授業です。,論文や専門書を読んで要点を発表し合う訓練は、会議での説明力や最新情報を追う力につながります。,connect;explain;doubt
 applied-chemistry-materials,seminar-thesis,卒業研究が必修,4年生で研究室に入り、自分のテーマで実験・研究して卒業論文にまとめます。,自分で問いを立てて調べ、まとめて伝える力は、どんな仕事でも企画書や報告書づくりにそのまま生きます。,dig;steady;explain
 applied-chemistry-materials,research-project,研究プロジェクト（学士課程の研究体験）,学部生のうちから研究室で本物の研究に参加する科目です。,学生のうちに研究を体験することで、答えのない課題に取り組む研究開発や企画の仕事に直結する力がつきます。,curious;try;dig
+applied-chemistry-materials,materials-tracks,金属・セラミックス・有機材料から実験コースを選ぶ,金属・セラミックス・有機材料（プラスチックなど）の中から自分の専門を選び、その材料の実験を積み上げて学びます。,自動車や電子部品、医療機器など、あらゆる製品の性能は材料で決まるので、素材メーカーやものづくりの現場で活きます。,dig;try;precise
 architecture-civil,design-studio,設計製図（スタジオ）,建物の図面を描き模型を作る、建築の中心となる授業です。先生の講評で鍛えられます。,住宅、学校、公共施設など、人が使う空間を設計する建築家・設計者の仕事の中心です。,beauty;idea;make
 architecture-civil,arch-history,建築史・意匠,昔の建物や建築家の考え方を学び、デザインの意味や歴史的な背景を知ります。,歴史的建造物の保存や再生、まちの景観づくりに、過去の建築の知恵が生かされています。,roots;beauty;dig
 architecture-civil,arch-planning,建築計画・都市計画,人が使いやすい建物の間取りや、まち全体の配置を考える分野です。,人の動きや暮らし方から建物やまちの使いやすさを考え、病院・学校・住宅地の計画に役立ちます。,whole;listen;future
@@ -129,6 +130,8 @@ business,financial-reporting,財務会計・監査・会計基準,会社が投�
 business,public-nonprofit,行政・NPO・社会的企業の経営,役所・NPO・社会的企業など、利益だけを目的としない組織の運営を学びます。,行政やNPO、社会的企業の運営を通じて、利益だけでは解けない社会課題に取り組みます。,fair;empathy;improve
 business,business-analysis,経営史・経営分析,企業の歴史や財務データをもとに、その会社の強み・弱みを分析します。,企業の歴史や財務を分析する力は、コンサルティングや投資の判断に役立ちます。,num;doubt;roots
 business,info-tech,情報・技術のマネジメント,ITや新しい技術を、会社の中でどう使いこなし管理するかを学びます。,情報システムや技術を経営にどう組み込むかは、あらゆる企業のデジタル化の中心課題です。,improve;cross;future
+business,banking-insurance,銀行・保険・証券のしくみ（金融機関論・保険論）,銀行・保険会社・証券会社がどんな役割を持ち、どうやってお金やリスクを動かしているかを学びます。,銀行・保険・証券の仕事はもちろん、企業の資金調達や、家計の保険・資産運用の判断に役立ちます。,num;future;steady
+business,csr-sustainability,企業の社会的責任・サステナビリティ・ガバナンス,会社が利益だけでなく、環境・人権・地域社会への責任をどう果たすか、経営をどう監視するか（ガバナンス）を学びます。,企業のサステナビリティ部門や投資の判断、不祥事を防ぐ仕組みづくりに役立ちます。,fair;whole;future
 chemistry,physical-chem,物理化学,物質の性質やエネルギーの出入りを、物理の考え方と数式で説明する化学の基本です。,エネルギーや反応の速さを理解することで、電池や触媒など新しい材料の開発を支えます。,logic;num;dig
 chemistry,organic-chem,有機化学,炭素を中心とした物質（薬、プラスチック、色素など）の構造と作り方を学びます。,医薬品、プラスチック、化粧品、食品添加物など、身の回りの「もの」を新しく作り出す土台になります。,try;make;logic
 chemistry,inorganic-chem,無機化学,金属や鉱物など、炭素以外の元素を含む物質の性質と反応を学びます。,金属や鉱物、セラミックスの性質を知ることで、半導体や電池、触媒の開発を支えます。,curious;org;try
@@ -275,6 +278,8 @@ environment,graduation-project,卒業プロジェクト（研究会で研究を�
 environment,fieldstudy,フィールドスタディ,学外の現場に出かけて調査・体験するフィールドスタディです。,地域に入って課題を探る経験は、自治体やNPO、企業の地域事業で役立ちます。,field;connect;listen
 environment,sustainability-policy,持続可能な社会のための政策,地球環境を守りながら社会を続けていくための、政策やしくみを考えます。,脱炭素や資源循環の政策を考え、持続可能な社会への道筋を作ります。,future;fair;improve
 environment,courses-tracks,コースに分かれて学ぶ,学科の中でコースに分かれ、それぞれの専門を深めて学びます。,途中で専門のコースを選ぶ仕組みで、学びながら自分に合った進路を絞り込めます。,wide;future
+environment,climate-carbon,気候変動とカーボンニュートラル,地球温暖化のしくみと、CO2の排出を実質ゼロにする（カーボンニュートラル）ための技術・政策・暮らし方を学びます。,企業の脱炭素の計画づくり、再生可能エネルギーの事業、自治体の温暖化対策に役立ちます。,future;whole;cross
+environment,biodiversity,生物多様性とネイチャーポジティブ,いろいろな生き物がつながって暮らす生態系の大切さと、自然を回復させる（ネイチャーポジティブ）考え方を学びます。,開発と自然保護の両立、企業の自然関連の情報開示、地域の自然再生の活動に役立ちます。,field;curious;future
 foreign-languages,intro-seminar,1年次の少人数演習（導入演習・基礎演習）,1年生から少人数クラスで、調べ方・まとめ方・発表のしかたを学びます。,少人数で議論し発表する経験は、大学での学び方の基礎になり、社会に出てからのチームワークにもつながります。,connect;explain;curious
 foreign-languages,seminar-thesis,ゼミ・卒業論文（研究）が必修,少人数のゼミで議論し、最後に自分のテーマで卒業論文をまとめます。,自分で問いを立てて調べ、まとめて伝える力は、どんな仕事でも企画書や報告書づくりにそのまま生きます。,dig;steady;explain
 foreign-languages,course-choice,コース・専攻を選ぶ,学年が上がるとコースや専攻を選び、言語・文学・地域などの専門を深めます。,入学後に専門コースを選べるので、学びながら自分の関心と進路を見定められます。,wide;future
@@ -367,6 +372,7 @@ information-computer,ethics,技術者倫理,技術者として社会や安全に
 information-computer,colloquium,輪講・ゼミ,少人数で論文を順番に読み、発表しあうゼミ形式の授業です。,論文や専門書を読んで要点を発表し合う訓練は、会議での説明力や最新情報を追う力につながります。,connect;explain;doubt
 information-computer,seminar-thesis,卒業研究が必修,4年生で研究室に入り、自分のテーマで研究して卒業論文にまとめます。,自分で問いを立てて調べ、まとめて伝える力は、どんな仕事でも企画書や報告書づくりにそのまま生きます。,dig;steady;explain
 information-computer,research-project,研究プロジェクト（学士課程の研究体験）,学部生のうちから研究室で本物の研究に参加する科目です。,学生のうちに研究を体験することで、答えのない課題に取り組む研究開発や企画の仕事に直結する力がつきます。,curious;try;dig
+information-computer,pure-math,純粋数学（集合と位相・代数系・複素解析）,集合と位相・代数・複素解析など、応用を目的にしない数学そのものの理論を学びます。,暗号やアルゴリズム、AIの理論など、情報技術の土台を深いところから支えます。,logic;dig;precise
 japanese,intro-seminar,1年次の少人数演習（導入演習・基礎演習）,1年生から少人数クラスで、調べ方・まとめ方・発表のしかたを学びます。,少人数で議論し発表する経験は、大学での学び方の基礎になり、社会に出てからのチームワークにもつながります。,connect;explain;curious
 japanese,seminar-thesis,ゼミ・卒業論文（研究）が必修,少人数のゼミで議論し、最後に自分のテーマで卒業論文をまとめます。,自分で問いを立てて調べ、まとめて伝える力は、どんな仕事でも企画書や報告書づくりにそのまま生きます。,dig;steady;explain
 japanese,course-choice,コース・専攻を選ぶ,学年が上がるとコースや専攻（文学・語学など）を選んで深めます。,入学後に専門コースを選べるので、学びながら自分の関心と進路を見定められます。,wide;future
@@ -406,6 +412,7 @@ law,course-choice,コースを選ぶ,学年が上がるとコースを選び、�
 law,legal-writing,法律文章・日本語表現の訓練,法律の答案や文章を、筋道を立てて正確に書く訓練です。,正確でわかりやすい文章を書く力は、法律家だけでなくどんな職場でも信頼されます。,precise;explain;logic
 law,intl-business-law,国際ビジネス法・国際私法,国をまたぐ取引や、どの国の法律を使うかを決めるルールを学びます。,国境を越える取引や契約のトラブルを扱い、日本企業の海外展開を支えます。,abroad;precise;lead
 law,corporate-law,企業法務・税法・経済法,会社の中の法務、税金、独占禁止法など、企業活動に関わる法律を学びます。,企業の法務や税、独占禁止などの知識は、企業の健全な経営とルール順守を支えます。,precise;num;fair
+law,legal-history,法制史（日本法制史・西洋法制史）,日本や西洋の法律が、時代とともにどう生まれ、どう変わってきたかを学びます。,今の法律がなぜこの形なのかを説明でき、法改正の議論や、法律の解釈に深みを与えます。,roots;dig;explain
 liberal-arts-interdisciplinary,english-academic,英語でのアカデミックスキル（ライティング・プレゼン）が必修,英語で論文を書き、プレゼンテーションをする学術的な英語力を鍛えることが必修です。,英語で書き発表する力は、国際的な仕事や海外の大学院への進学に直結します。,explain;abroad
 liberal-arts-interdisciplinary,english-medium,授業のほとんどが英語,ほとんどの授業が英語で行われます。英語で考え議論する力が自然に鍛えられます。,英語で学び議論した経験は、外資系企業や国際機関など世界を相手にする仕事に生きます。,abroad;explain;connect
 liberal-arts-interdisciplinary,study-abroad-required,海外留学が必修,在学中に海外の大学へ留学することが必修です。,海外で学び暮らした経験は、多様な人と協力できる力として社会で評価されます。,abroad;field;connect
@@ -548,6 +555,7 @@ physics-astronomy-earth,earth-planet,地球惑星科学,地球や惑星の内部
 physics-astronomy-earth,field-work,野外調査・実習,山や海岸などに出かけ、岩石や地形を実際に調べる実習です。,野外での調査経験は、地質調査、防災、環境調査の現場ですぐに役立ちます。,field;steady;curious
 physics-astronomy-earth,data-analysis,観測データ解析・シミュレーション,観測で得た大量のデータを解析し、シミュレーションで現象を再現します。,観測データの解析やシミュレーションの技術は、気象予報や金融、AI開発でも使われています。,num;make;future
 physics-astronomy-earth,biology-track,生物学（形態学実験・生態学実習）,生物の形の観察や、野外での生態の調査など、生物学の実験・実習です。,生物の形や生態を調べる経験は、生物多様性の保全や環境調査に役立ちます。,field;curious;steady
+physics-astronomy-earth,geochemistry,地球化学・地球史（惑星科学序論・地球史概論）,岩石や海、大気に含まれる元素を手がかりに、地球や惑星がどうできて、どう変わってきたかを学びます。,資源探査、環境汚染の調査、地球環境の将来予測などに役立ちます。,curious;roots;precise
 policy-interdisciplinary-social,intro-seminar,1年次の少人数演習,1年生から少人数クラスで、調べ方・まとめ方・発表のしかたを学びます。,少人数で議論し発表する経験は、大学での学び方の基礎になり、社会に出てからのチームワークにもつながります。,connect;explain;curious
 policy-interdisciplinary-social,writing,学術的文章の作成,レポートや論文を、根拠をはっきりさせて論理的に書く方法を学びます。,筋道の通った文章を書く力は、報告書、企画書、論文など、あらゆる仕事で評価の分かれ目になります。,explain;org;steady
 policy-interdisciplinary-social,stats,統計,データを集めて整理し、そこから言えることを数字で判断する方法です。,世論調査、新薬の効果判定、売上予測など、データから確かな判断を引き出す場面で欠かせません。,num;doubt;precise
@@ -580,6 +588,7 @@ politics-ir,english-intensive,英語の集中科目が必修,英語の集中的�
 politics-ir,course-choice,コースを選ぶ,学年が上がるとコースを選び、興味に合わせて専門を深めます。,入学後に専門コースを選べるので、学びながら自分の関心と進路を見定められます。,wide;future
 politics-ir,writing,学術的文章の作成,レポートや論文を、根拠をはっきりさせて論理的に書く方法を学びます。,筋道の通った文章を書く力は、報告書、企画書、論文など、あらゆる仕事で評価の分かれ目になります。,explain;org;steady
 politics-ir,field-spread,複数分野にまたがって基礎科目を選ぶ,政治・経済・法などの複数分野から基礎科目を選んで、幅広く学ぶ仕組みです。,いくつもの分野の基礎を学んでおくと、分野をまたぐ課題に取り組む企画や政策の仕事で強みになります。,wide;cross;curious
+politics-ir,local-govt,地方自治・まちづくり・NPO,市町村や都道府県のしくみと、住民やNPOと一緒に地域をつくる方法を学びます。,自治体職員の仕事、まちづくりの活動、NPOの運営に役立ちます。,field;team;connect
 psychology,intro-seminar,1年次の少人数演習（導入演習・基礎演習）,1年生から少人数クラスで、調べ方・まとめ方・発表のしかたを学びます。,少人数で議論し発表する経験は、大学での学び方の基礎になり、社会に出てからのチームワークにもつながります。,connect;explain;curious
 psychology,seminar-thesis,ゼミ・卒業論文（研究）が必修,少人数のゼミで議論し、最後に自分のテーマで卒業論文をまとめます。,自分で問いを立てて調べ、まとめて伝える力は、どんな仕事でも企画書や報告書づくりにそのまま生きます。,dig;steady;explain
 psychology,course-choice,コース・専攻を選ぶ,学年が上がるとコースや専攻を選び、興味のある心理学の分野を深めます。,入学後に専門コースを選べるので、学びながら自分の関心と進路を見定められます。,wide;future
@@ -641,6 +650,7 @@ systems-management-eng,colloquium,輪講・ゼミ,少人数で論文を順番に
 systems-management-eng,seminar-thesis,卒業研究が必修,4年生で研究室に入り、自分のテーマで研究して卒業論文にまとめます。,自分で問いを立てて調べ、まとめて伝える力は、どんな仕事でも企画書や報告書づくりにそのまま生きます。,dig;steady;explain
 systems-management-eng,research-project,研究プロジェクト（学士課程の研究体験）,学部生のうちから研究室で本物の研究に参加する科目です。,学生のうちに研究を体験することで、答えのない課題に取り組む研究開発や企画の仕事に直結する力がつきます。,curious;try;dig
 systems-management-eng,project-ladder,プロジェクト科目を学年ごとに積み上げる,2年の動機付けから3年の基礎・応用、4年の領域プロジェクトへと、チームで課題に取り組む演習が毎年続く仕組みです。,学年ごとにプロジェクトを積み上げる経験は、企業での開発や改善の進め方そのものです。,team;steady;improve
+systems-management-eng,econ-theory,ミクロ・マクロ経済学とゲーム理論,人や会社がどう判断して行動するか（ミクロ）、国全体の経済がどう動くか（マクロ）、駆け引きの理論（ゲーム理論）を学びます。,価格の決め方や入札の設計、会社の戦略づくり、政策の効果の予測に役立ちます。,logic;num;whole
 tourism,tourism-intro,観光学概論,観光とは何か、観光が社会や地域にもたらすものを学ぶ入門です。,観光は地域の経済を元気にし、文化を守り伝え、人々の交流を生む力を持っています。,connect;abroad;idea
 tourism,tourism-business,観光事業・経済・経営,旅行会社・ホテル・航空など観光の産業を、経済や経営の視点で学びます。,旅行会社、ホテル、交通、自治体などで、観光を事業として成り立たせ地域を潤します。,lead;idea;connect
 tourism,tourism-humanities,観光の人文学・社会学・人類学・地理学,観光を、人の移動・文化・地域の目から、人文学や社会学として研究します。,地域の歴史や文化、人々の暮らしを理解することで、地域に根ざした観光を作れます。,roots;curious;field

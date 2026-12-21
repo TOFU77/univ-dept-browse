@@ -28,7 +28,8 @@
   "intro-overview": "学科の概論・フロンティア（入口の科目）",
   "colloquium": "輪講・ゼミ",
   "seminar-thesis": "卒業研究が必修",
-  "research-project": "研究プロジェクト（学士課程の研究体験）"
+  "research-project": "研究プロジェクト（学士課程の研究体験）",
+  "materials-tracks": "金属・セラミックス・有機材料から実験コースを選ぶ"
  },
  "departments": [
   {
@@ -181,7 +182,15 @@
     "organic-chem",
     "physical-chem",
     "quantum-materials"
-   ]
+   ],
+   "core_tags": [
+    "inorganic-chem",
+    "organic-chem",
+    "physical-chem",
+    "quantum-materials",
+    "analytical-chem"
+   ],
+   "core_source": "専門科目の選択必修（無機化学・有機化学・物理化学・量子化学・機器分析など）"
   },
   {
    "university": "tus",
@@ -208,7 +217,12 @@
    "weak_tags": [
     "materials-sci",
     "quantum-materials"
-   ]
+   ],
+   "core_tags": [
+    "materials-sci",
+    "quantum-materials"
+   ],
+   "core_source": "選択必修（熱力学・強度学・量子力学・分子科学）"
   },
   {
    "university": "tus",
@@ -412,7 +426,11 @@
    ],
    "reference": [],
    "note": "学修案内2025の◎（必修）科目。科学大は全系で「研究プロジェクト」と「学士特定課題研究」が必修。",
-   "source_url": "https://www.titech.ac.jp/guide/guide_2025/gakubu1/pdf/26-10.pdf"
+   "source_url": "https://www.titech.ac.jp/guide/guide_2025/gakubu1/pdf/26-10.pdf",
+   "core_tags": [
+    "materials-tracks"
+   ],
+   "core_source": "系専門科目の選択必修（セラミックス・金属工学・有機材料工学の実験から選ぶ）"
   },
   {
    "university": "isct",

@@ -1,6 +1,6 @@
 # カリキュラムから見た学科の特色（welfare-community）
 
-方法は `docs/curriculum-concepts.md`。このファイルは `scripts/curriculum_report.py` で生成。元データ: `data/curriculum/welfare-community.json`（科目と出典）、`data/curriculum/welfare-community.features.json`（集計結果）。
+方法は `notes/curriculum-concepts.md`。このファイルは `scripts/curriculum_report.py` で生成。元データ: `data/curriculum/welfare-community.json`（科目と出典）、`data/curriculum/welfare-community.features.json`（集計結果）。
 
 - 対象: データを取れた4学科。
 - **グループ共通の土台**（60%以上の学科で全員が通る）: 1年次の少人数演習（4学科）、ゼミ・卒業研究が必修（3学科）

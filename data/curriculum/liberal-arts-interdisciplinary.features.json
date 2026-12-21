@@ -61,17 +61,20 @@
     {
      "concept": "data-literacy",
      "label": "データリテラシー（統計・データ分析）が必修",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "human-sciences-intro",
      "label": "人間科学概論（文理融合）",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "tutorial-small",
      "label": "少人数のチュートリアル（英語の論文指導）",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -106,12 +109,14 @@
     {
      "concept": "clusters",
      "label": "7つの科目群（クラスター）から学ぶ",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "study-abroad-required",
      "label": "海外留学が必修",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -144,7 +149,8 @@
     {
      "concept": "global-studies-intro",
      "label": "グローバル・スタディーズ入門（国際関係・地域研究）",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -179,12 +185,14 @@
     {
      "concept": "thinking-processes",
      "label": "思考法（Thinking Processes）・批判的思考",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "major-choice-later",
      "label": "入学後にメジャー（専攻）を選ぶ",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -226,22 +234,26 @@
     {
      "concept": "science-communication",
      "label": "科学コミュニケーション・サイエンスライティング",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "stats-ds",
      "label": "統計・データサイエンス・機械学習",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "steam-lab",
      "label": "STEAM実験",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "science-ethics-elsi",
      "label": "科学技術とELSI（倫理・法・社会）",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -275,12 +287,14 @@
     {
      "concept": "asia-study-abroad",
      "label": "アジアの大学への留学が必修",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "study-abroad-required",
      "label": "海外留学が必修",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -308,12 +322,14 @@
     {
      "concept": "leadership",
      "label": "リーダーシップ科目",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "tutorial-small",
      "label": "少人数のチュートリアル（英語の論文指導）",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -355,22 +371,26 @@
     {
      "concept": "info-law",
      "label": "情報の法（情報法・プライバシー・AI・ロボット法・サイバー犯罪）",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "info-tech-basics",
      "label": "情報技術の基礎（情報理論・インターネット）",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "programming-required",
      "label": "プログラミング（情報基礎）が必修",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "seminar-4years",
      "label": "1年から4年まで演習（ゼミ）が続く",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -432,12 +452,14 @@
     {
      "concept": "econ-issues-world",
      "label": "Economics in the World／Issues in the World",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "overseas-training",
      "label": "海外研修が必修",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -472,12 +494,14 @@
     {
      "concept": "area-language",
      "label": "地域研究と専門の外国語（言語専門科目）",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "course-core",
      "label": "コースごとの基礎論・基礎演習が必修（学科共通の必修はない）",
-     "departments_with_it": 3
+     "departments_with_it": 3,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -509,12 +533,14 @@
     {
      "concept": "science-ethics-elsi",
      "label": "科学技術とELSI（倫理・法・社会）",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     },
     {
      "concept": "course-core",
      "label": "コースごとの基礎論・基礎演習が必修（学科共通の必修はない）",
-     "departments_with_it": 3
+     "departments_with_it": 3,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -541,12 +567,14 @@
     {
      "concept": "integrated-seminar",
      "label": "コースを越えた統合自然科学セミナー",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "course-core",
      "label": "コースごとの基礎論・基礎演習が必修（学科共通の必修はない）",
-     "departments_with_it": 3
+     "departments_with_it": 3,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -578,17 +606,26 @@
     {
      "concept": "christianity",
      "label": "キリスト教概論が必修",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "cross-discipline-ge",
      "label": "人文・社会・自然の各分野から必修（文理横断）",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "major-choice-later",
      "label": "入学後にメジャー（専攻）を選ぶ",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
+    },
+    {
+     "concept": "global-studies-intro",
+     "label": "グローバル・スタディーズ入門（国際関係・地域研究）",
+     "departments_with_it": 2,
+     "from": "core"
     }
    ],
    "weak_features": [

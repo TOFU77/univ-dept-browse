@@ -39,7 +39,9 @@
   "financial-reporting": "財務会計・監査・会計基準",
   "public-nonprofit": "行政・NPO・社会的企業の経営",
   "business-analysis": "経営史・経営分析",
-  "info-tech": "情報・技術のマネジメント"
+  "info-tech": "情報・技術のマネジメント",
+  "banking-insurance": "銀行・保険・証券のしくみ（金融機関論・保険論）",
+  "csr-sustainability": "企業の社会的責任・サステナビリティ・ガバナンス"
  },
  "departments": [
   {
@@ -134,7 +136,11 @@
    ],
    "reference": [],
    "note": null,
-   "source_url": "https://www.tus.ac.jp/academics/faculty/firstyear_experience/pdf/keiei_man_2026.pdf"
+   "source_url": "https://www.tus.ac.jp/academics/faculty/firstyear_experience/pdf/keiei_man_2026.pdf",
+   "core_tags": [
+    "data-science"
+   ],
+   "core_source": "1年次の選択必修（情報リテラシー）"
   },
   {
    "university": "tus",
@@ -157,7 +163,12 @@
    ],
    "reference": [],
    "note": null,
-   "source_url": "https://www.tus.ac.jp/academics/faculty/firstyear_experience/pdf/keiei_biz_2026.pdf"
+   "source_url": "https://www.tus.ac.jp/academics/faculty/firstyear_experience/pdf/keiei_biz_2026.pdf",
+   "core_tags": [
+    "mgmt-intro",
+    "marketing"
+   ],
+   "core_source": "1年次の選択必修（経営学概論・マーケティング概論など）"
   },
   {
    "university": "tus",
@@ -196,7 +207,16 @@
    ],
    "reference": [],
    "note": "ガイドブックの体系図では必修・選択必修を記号で示しているが、PDFから記号を読み取れなかった。本文で必修と明記された基礎演習とコース制のみタグにした。",
-   "source_url": "https://www.meiji.ac.jp/koho/guidebook/undergraduate/2027_02_shogaku.pdf"
+   "source_url": "https://www.meiji.ac.jp/koho/guidebook/undergraduate/2027_02_shogaku.pdf",
+   "core_tags": [
+    "commerce",
+    "marketing",
+    "finance",
+    "banking-insurance",
+    "accounting",
+    "international-business"
+   ],
+   "core_source": "7コースの基幹科目（3年次に1コースを選ぶ）"
   },
   {
    "university": "meiji",
@@ -343,7 +363,13 @@
     "BLP（ビジネス・リーダーシップ・プログラム）BL1〜BL4: 経営学科の基幹科目（他学科では自由科目）。カリキュラム・マップ上の区分は選択"
    ],
    "note": "学科の看板であるBLPは、マップ上は必修ではないためタグにしていない。",
-   "source_url": "https://www.rikkyo.ac.jp/about/disclosure/educational_policy/qo9edr000000eeim-att/business_department_01.pdf"
+   "source_url": "https://www.rikkyo.ac.jp/about/disclosure/educational_policy/qo9edr000000eeim-att/business_department_01.pdf",
+   "core_tags": [
+    "csr-sustainability",
+    "econ-history",
+    "business-law"
+   ],
+   "core_source": "学部の基幹科目（CSR・経営史・ビジネスロー・コーポレートガバナンスなど）"
   },
   {
    "university": "rikkyo",
@@ -362,7 +388,13 @@
     "BBL（バイリンガル・ビジネスリーダー・プログラム）: Overseas EAP、Introduction to BBL、ESP-A・B、Business Project。国際経営学科の基幹科目。マップ上の区分は選択"
    ],
    "note": "学科の看板であるBBLは、マップ上は必修ではないためタグにしていない。",
-   "source_url": "https://www.rikkyo.ac.jp/about/disclosure/educational_policy/qo9edr000000eeim-att/business_department_02.pdf"
+   "source_url": "https://www.rikkyo.ac.jp/about/disclosure/educational_policy/qo9edr000000eeim-att/business_department_02.pdf",
+   "core_tags": [
+    "csr-sustainability",
+    "econ-history",
+    "business-law"
+   ],
+   "core_source": "学部の基幹科目（CSR・経営史・ビジネスロー・コーポレートガバナンスなど）"
   },
   {
    "university": "chuo",
@@ -573,7 +605,16 @@
    ],
    "reference": [],
    "note": "公式ページは「など」付きの例示で、全員必修の科目は確認できない。経営入門演習は1年生から開講とあるが必修とは書かれていない。",
-   "source_url": "https://www.univ.gakushuin.ac.jp/eco/about/management/curriculum/"
+   "source_url": "https://www.univ.gakushuin.ac.jp/eco/about/management/curriculum/",
+   "core_tags": [
+    "org-hr",
+    "strategy",
+    "econ-history",
+    "marketing",
+    "accounting",
+    "international-business"
+   ],
+   "core_source": "選択必修科目A群（経営組織論・経営戦略・経営史・マーケティング・人的資源論）とB群（簿記論・多国籍企業論など）"
   },
   {
    "university": "utokyo",

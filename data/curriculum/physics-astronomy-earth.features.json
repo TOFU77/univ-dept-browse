@@ -28,7 +28,8 @@
   "earth-planet": "地球惑星科学",
   "field-work": "野外調査・実習",
   "data-analysis": "観測データ解析・シミュレーション",
-  "biology-track": "生物学（形態学実験・生態学実習）"
+  "biology-track": "生物学（形態学実験・生態学実習）",
+  "geochemistry": "地球化学・地球史（惑星科学序論・地球史概論）"
  },
  "departments": [
   {
@@ -55,7 +56,20 @@
     {
      "concept": "field-work",
      "label": "野外調査・実習",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
+    },
+    {
+     "concept": "biology-track",
+     "label": "生物学（形態学実験・生態学実習）",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "earth-planet",
+     "label": "地球惑星科学",
+     "departments_with_it": 4,
+     "from": "core"
     }
    ],
    "weak_features": [
@@ -168,7 +182,8 @@
     {
      "concept": "electric-circuits",
      "label": "電気回路・電子回路",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -235,7 +250,8 @@
     {
      "concept": "electric-circuits",
      "label": "電気回路・電子回路",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -342,7 +358,20 @@
     "stat-mech",
     "relativity"
    ],
-   "features": [],
+   "core_tags": [
+    "em",
+    "quantum",
+    "stat-mech"
+   ],
+   "core_source": "専門科目の選択必修（力学・電磁気学・量子力学・統計力学のコア科目群）",
+   "features": [
+    {
+     "concept": "relativity",
+     "label": "相対論",
+     "departments_with_it": 2,
+     "from": "core"
+    }
+   ],
    "weak_features": [
     {
      "concept": "relativity",
@@ -350,7 +379,7 @@
      "departments_with_it": 2
     }
    ],
-   "standard_type": true,
+   "standard_type": false,
    "shared_with_some": [
     {
      "concept": "mechanics",
@@ -361,6 +390,21 @@
      "concept": "math-physics",
      "label": "物理数学（物理のための数学）",
      "departments_with_it": 13
+    },
+    {
+     "concept": "em",
+     "label": "電磁気学",
+     "departments_with_it": 15
+    },
+    {
+     "concept": "stat-mech",
+     "label": "熱力学・統計力学",
+     "departments_with_it": 15
+    },
+    {
+     "concept": "quantum",
+     "label": "量子力学",
+     "departments_with_it": 16
     }
    ]
   },
@@ -471,7 +515,14 @@
    "weak_tags": [
     "optics-solid"
    ],
-   "features": [],
+   "features": [
+    {
+     "concept": "optics-solid",
+     "label": "物性・光学・半導体",
+     "departments_with_it": 3,
+     "from": "core"
+    }
+   ],
    "weak_features": [
     {
      "concept": "optics-solid",
@@ -479,7 +530,7 @@
      "departments_with_it": 3
     }
    ],
-   "standard_type": true,
+   "standard_type": false,
    "shared_with_some": [
     {
      "concept": "programming",
@@ -511,11 +562,14 @@
    "reference": [],
    "note": "理学部第二部（夜間）。科目系統図の色分けを読み取り。",
    "source_url": "https://www.tus.ac.jp/academics/subject_system/files/ri2_phy_fac_system_2026.pdf",
+   "core_tags": [],
+   "core_source": "専門科目の選択必修（力学・電磁気学・量子力学・統計力学のコア科目群）",
    "features": [
     {
      "concept": "relativity",
      "label": "相対論",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -583,6 +637,21 @@
      "concept": "colloquium",
      "label": "輪講・特別講義・ゼミ",
      "departments_with_it": 6
+    },
+    {
+     "concept": "stat-mech",
+     "label": "熱力学・統計力学",
+     "departments_with_it": 15
+    },
+    {
+     "concept": "math-physics",
+     "label": "物理数学（物理のための数学）",
+     "departments_with_it": 16
+    },
+    {
+     "concept": "quantum",
+     "label": "量子力学",
+     "departments_with_it": 16
     }
    ]
   },
@@ -617,12 +686,14 @@
     {
      "concept": "measurement",
      "label": "電気計測・ものづくり実習",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "chem-bio-basics",
      "label": "化学・生命科学の基礎も必修",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -776,6 +847,31 @@
      "concept": "programming",
      "label": "計算機・プログラミング",
      "departments_with_it": 8
+    },
+    {
+     "concept": "mechanics",
+     "label": "力学",
+     "departments_with_it": 8
+    },
+    {
+     "concept": "em",
+     "label": "電磁気学",
+     "departments_with_it": 15
+    },
+    {
+     "concept": "stat-mech",
+     "label": "熱力学・統計力学",
+     "departments_with_it": 15
+    },
+    {
+     "concept": "math-physics",
+     "label": "物理数学（物理のための数学）",
+     "departments_with_it": 16
+    },
+    {
+     "concept": "quantum",
+     "label": "量子力学",
+     "departments_with_it": 16
     }
    ]
   },
@@ -811,12 +907,14 @@
     {
      "concept": "chem-bio-basics",
      "label": "化学・生命科学の基礎も必修",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     },
     {
      "concept": "optics-solid",
      "label": "物性・光学・半導体",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -891,7 +989,8 @@
     {
      "concept": "optics-solid",
      "label": "物性・光学・半導体",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -959,7 +1058,8 @@
     {
      "concept": "astronomy",
      "label": "天文学と観測実習",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -987,12 +1087,14 @@
     {
      "concept": "data-analysis",
      "label": "観測データ解析・シミュレーション",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     },
     {
      "concept": "earth-planet",
      "label": "地球惑星科学",
-     "departments_with_it": 3
+     "departments_with_it": 3,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -1024,12 +1126,14 @@
     {
      "concept": "field-work",
      "label": "野外調査・実習",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     },
     {
      "concept": "earth-planet",
      "label": "地球惑星科学",
-     "departments_with_it": 3
+     "departments_with_it": 3,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -1063,7 +1167,8 @@
     {
      "concept": "research-project",
      "label": "研究プロジェクト（学士課程の研究体験）",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -1114,26 +1219,64 @@
    "reference": [],
    "note": "学修案内2025の◎（必修）科目。科学大は全系で「研究プロジェクト」と「学士特定課題研究」が必修。 地惑系の必修は少なく、分野は選択で組む。",
    "source_url": "https://www.titech.ac.jp/guide/guide_2025/gakubu1/pdf/26-04.pdf",
+   "core_tags": [
+    "geochemistry",
+    "math-physics",
+    "em",
+    "analytical-mech",
+    "quantum"
+   ],
+   "core_source": "系専門科目の選択必修（惑星科学序論・地球史概論・地球化学・物理数学・電磁気学・解析力学・量子力学など）",
    "features": [
     {
      "concept": "data-analysis",
      "label": "観測データ解析・シミュレーション",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     },
     {
      "concept": "research-project",
      "label": "研究プロジェクト（学士課程の研究体験）",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     },
     {
      "concept": "earth-planet",
      "label": "地球惑星科学",
-     "departments_with_it": 3
+     "departments_with_it": 3,
+     "from": "required"
+    },
+    {
+     "concept": "geochemistry",
+     "label": "地球化学・地球史（惑星科学序論・地球史概論）",
+     "departments_with_it": 1,
+     "from": "core"
     }
    ],
    "weak_features": [],
    "standard_type": false,
-   "shared_with_some": []
+   "shared_with_some": [
+    {
+     "concept": "analytical-mech",
+     "label": "解析力学",
+     "departments_with_it": 8
+    },
+    {
+     "concept": "em",
+     "label": "電磁気学",
+     "departments_with_it": 15
+    },
+    {
+     "concept": "math-physics",
+     "label": "物理数学（物理のための数学）",
+     "departments_with_it": 16
+    },
+    {
+     "concept": "quantum",
+     "label": "量子力学",
+     "departments_with_it": 16
+    }
+   ]
   },
   {
    "university": "icu",
@@ -1158,7 +1301,28 @@
    "features": [],
    "weak_features": [],
    "standard_type": true,
-   "shared_with_some": []
+   "shared_with_some": [
+    {
+     "concept": "mechanics",
+     "label": "力学",
+     "departments_with_it": 8
+    },
+    {
+     "concept": "em",
+     "label": "電磁気学",
+     "departments_with_it": 15
+    },
+    {
+     "concept": "stat-mech",
+     "label": "熱力学・統計力学",
+     "departments_with_it": 15
+    },
+    {
+     "concept": "quantum",
+     "label": "量子力学",
+     "departments_with_it": 16
+    }
+   ]
   }
  ],
  "_analysis": {

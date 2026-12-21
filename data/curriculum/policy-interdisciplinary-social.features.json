@@ -48,22 +48,26 @@
     {
      "concept": "social-science-intro",
      "label": "社会科学の各分野の入門（社会学・政治・経済・経営・法）",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "writing",
      "label": "学術的文章の作成",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "course-choice",
      "label": "コースを選ぶ",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     },
     {
      "concept": "stats",
      "label": "統計",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -102,7 +106,8 @@
     {
      "concept": "free-choice",
      "label": "1年次は科目を自由に選ぶ",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -164,7 +169,8 @@
     {
      "concept": "culture-policy",
      "label": "文化・メディア・表象の概論",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -205,12 +211,14 @@
     {
      "concept": "community",
      "label": "コミュニティ論",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "social-research",
      "label": "社会調査",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -257,12 +265,14 @@
     {
      "concept": "info-science",
      "label": "情報・データの基礎",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "stats",
      "label": "統計",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -304,12 +314,14 @@
     {
      "concept": "course-choice",
      "label": "コースを選ぶ",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     },
     {
      "concept": "social-research",
      "label": "社会調査",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -354,6 +366,16 @@
      "concept": "seminar-thesis",
      "label": "ゼミ・卒業論文（プロジェクト）が必修",
      "departments_with_it": 4
+    },
+    {
+     "concept": "stats",
+     "label": "統計",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "policy-intro",
+     "label": "政策学の入門",
+     "departments_with_it": 6
     }
    ]
   },
@@ -389,6 +411,16 @@
      "concept": "seminar-thesis",
      "label": "ゼミ・卒業論文（プロジェクト）が必修",
      "departments_with_it": 4
+    },
+    {
+     "concept": "social-research",
+     "label": "社会調査",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "policy-intro",
+     "label": "政策学の入門",
+     "departments_with_it": 6
     }
    ]
   }

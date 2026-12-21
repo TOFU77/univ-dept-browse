@@ -15,7 +15,9 @@
   "graduation-project": "卒業プロジェクト（研究会で研究を形にする）",
   "fieldstudy": "フィールドスタディ",
   "sustainability-policy": "持続可能な社会のための政策",
-  "courses-tracks": "コースに分かれて学ぶ"
+  "courses-tracks": "コースに分かれて学ぶ",
+  "climate-carbon": "気候変動とカーボンニュートラル",
+  "biodiversity": "生物多様性とネイチャーポジティブ"
  },
  "departments": [
   {
@@ -39,17 +41,20 @@
     {
      "concept": "data-science-required",
      "label": "データサイエンス（統計・確率・微積・線形代数）が必修",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "graduation-project",
      "label": "卒業プロジェクト（研究会で研究を形にする）",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "programming-required",
      "label": "プログラミング（情報基礎）が必修",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -72,21 +77,41 @@
    "reference": [],
    "note": "環境学部は2026年度新設。",
    "source_url": "https://www.rikkyo.ac.jp/about/disclosure/educational_policy/mknpps000003a4ca-att/env_department_01.pdf",
+   "core_tags": [
+    "climate-carbon",
+    "biodiversity"
+   ],
+   "core_source": "基幹科目（環境総合：気候変動とカーボンニュートラル・生物多様性とネイチャーポジティブなど）",
    "features": [
     {
      "concept": "env-fieldstudy",
      "label": "環境フィールドスタディ（現場で学ぶ）",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "env-principles",
      "label": "環境学原論（リベラルアーツとしての環境学）",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "env-science-intro",
      "label": "環境科学入門（自然科学の基礎）",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
+    },
+    {
+     "concept": "biodiversity",
+     "label": "生物多様性とネイチャーポジティブ",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "climate-carbon",
+     "label": "気候変動とカーボンニュートラル",
+     "departments_with_it": 1,
+     "from": "core"
     }
    ],
    "weak_features": [],

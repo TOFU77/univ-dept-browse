@@ -82,22 +82,26 @@
     {
      "concept": "caring",
      "label": "ケアリング（生と死のケアリング・コロキウム、ケアリング論）",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "critical-thinking",
      "label": "クリティカル・シンキング（Ⅰ〜Ⅲ）",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "cross-cultural-health",
      "label": "異文化理解と医療保健活動",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "skills-lab",
      "label": "スキルズ・ラボ演習（シミュレーション）",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -160,27 +164,32 @@
     {
      "concept": "ai-bigdata",
      "label": "医療とAI・ビッグデータ",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "courses-tracks",
      "label": "専修・専攻に分かれて学ぶ",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "global-health",
      "label": "国際保健・国際看護（海外での実践）",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "ipe",
      "label": "他の医療職の学生と一緒に学ぶ（多職種連携）",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "lab-medicine",
      "label": "臨床検査学（検査技術学専攻）",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     }
    ],
    "weak_features": [],

@@ -44,12 +44,14 @@
     {
      "concept": "english-3yr",
      "label": "英語が3年次まで必修",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "modeling",
      "label": "現象のモデリングとシミュレーション",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -86,27 +88,32 @@
     {
      "concept": "algorithms",
      "label": "アルゴリズムとデータ構造",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "ds-lab",
      "label": "データサイエンス実験・演習",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "or",
      "label": "オペレーションズ・リサーチ",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "physics-chem-basics",
      "label": "物理・化学の基礎と実験",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "presentation",
      "label": "プレゼンテーション",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -137,16 +144,28 @@
    "weak_tags": [
     "pbl"
    ],
+   "core_tags": [
+    "pbl"
+   ],
+   "core_source": "PBL演習A〜F（選択必修・4単位以上）",
    "features": [
     {
      "concept": "law-ethics",
      "label": "データの法と倫理",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "social-science",
      "label": "社会科学の入門（経済・経営・法・社会）",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
+    },
+    {
+     "concept": "pbl",
+     "label": "PBL演習（社会課題を扱う）",
+     "departments_with_it": 1,
+     "from": "core"
     }
    ],
    "weak_features": [

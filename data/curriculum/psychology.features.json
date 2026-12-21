@@ -48,7 +48,8 @@
     {
      "concept": "psych-theory",
      "label": "心理学基礎論（理論の土台）",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -97,12 +98,14 @@
     {
      "concept": "course-choice",
      "label": "コース・専攻を選ぶ",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "mind-issues",
      "label": "心をめぐる現代の諸問題",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -152,12 +155,14 @@
     {
      "concept": "career-psych",
      "label": "キャリアと心理学",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "literature-reading",
      "label": "心理学の文献講読",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -203,7 +208,20 @@
     "brain-science",
     "data-science"
    ],
-   "features": [],
+   "features": [
+    {
+     "concept": "data-science",
+     "label": "データサイエンス",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "brain-science",
+     "label": "脳科学（ブレインサイエンス）",
+     "departments_with_it": 2,
+     "from": "core"
+    }
+   ],
    "weak_features": [
     {
      "concept": "data-science",
@@ -216,8 +234,24 @@
      "departments_with_it": 2
     }
    ],
-   "standard_type": true,
-   "shared_with_some": []
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "experiment",
+     "label": "心理学実験・実習",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "psych-stats",
+     "label": "心理学統計法",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "psych-intro",
+     "label": "心理学概論",
+     "departments_with_it": 7
+    }
+   ]
   },
   {
    "university": "hosei",
@@ -242,7 +276,31 @@
     "community-psych",
     "social-work"
    ],
-   "features": [],
+   "core_tags": [
+    "clinical-psych",
+    "psych-stats"
+   ],
+   "core_source": "専門基幹科目（公認心理師の職責・心理的アセスメントなど）と情報・調査系（心理学統計法・心理データ解析）",
+   "features": [
+    {
+     "concept": "clinical-psych",
+     "label": "臨床心理学（アセスメント・支援法）",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "community-psych",
+     "label": "コミュニティ心理学・地域問題",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "social-work",
+     "label": "ソーシャルワーク",
+     "departments_with_it": 1,
+     "from": "core"
+    }
+   ],
    "weak_features": [
     {
      "concept": "community-psych",
@@ -260,8 +318,24 @@
      "departments_with_it": 2
     }
    ],
-   "standard_type": true,
-   "shared_with_some": []
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "experiment",
+     "label": "心理学実験・実習",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "psych-stats",
+     "label": "心理学統計法",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "psych-intro",
+     "label": "心理学概論",
+     "departments_with_it": 7
+    }
+   ]
   },
   {
    "university": "gakushuin",
@@ -364,7 +438,14 @@
    "reference": [],
    "note": "ICUの学科はアーツ・サイエンス学科の1つで、これは学科ではなくメジャー（専修分野）。2年次末までに選ぶ。必修は全学共通のものをタグにし、メジャーの分野（メジャー紹介ページ）を弱いタグにした。",
    "source_url": "https://www.icu.ac.jp/academics/undergraduate/major/major22/index.html",
-   "features": [],
+   "features": [
+    {
+     "concept": "brain-science",
+     "label": "脳科学（ブレインサイエンス）",
+     "departments_with_it": 2,
+     "from": "core"
+    }
+   ],
    "weak_features": [
     {
      "concept": "brain-science",
@@ -372,8 +453,24 @@
      "departments_with_it": 2
     }
    ],
-   "standard_type": true,
-   "shared_with_some": []
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "experiment",
+     "label": "心理学実験・実習",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "psych-stats",
+     "label": "心理学統計法",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "psych-intro",
+     "label": "心理学概論",
+     "departments_with_it": 7
+    }
+   ]
   }
  ],
  "_analysis": {

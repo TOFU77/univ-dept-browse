@@ -52,14 +52,26 @@
     "lit-culture-intro",
     "linguistics-intro"
    ],
-   "features": [],
+   "features": [
+    {
+     "concept": "lit-culture-intro",
+     "label": "文学・文化研究の入門",
+     "departments_with_it": 4,
+     "from": "core"
+    }
+   ],
    "weak_features": [],
-   "standard_type": true,
+   "standard_type": false,
    "shared_with_some": [
     {
      "concept": "seminar-thesis",
      "label": "ゼミ・卒業論文（研究）が必修",
      "departments_with_it": 11
+    },
+    {
+     "concept": "linguistics-intro",
+     "label": "言語学・英語学の概論",
+     "departments_with_it": 6
     }
    ]
   },
@@ -84,12 +96,14 @@
     {
      "concept": "clil",
      "label": "内容言語統合型の演習（CLIL）",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "critical-reading",
      "label": "批評的な読解",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -129,17 +143,20 @@
     {
      "concept": "cultural-history",
      "label": "文化・思想史",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "lit-culture-intro",
      "label": "文学・文化研究の入門",
-     "departments_with_it": 3
+     "departments_with_it": 3,
+     "from": "required"
     },
     {
      "concept": "research-methods",
      "label": "研究法・研究入門の講義",
-     "departments_with_it": 3
+     "departments_with_it": 3,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -173,12 +190,14 @@
     {
      "concept": "lit-history",
      "label": "文学史",
-     "departments_with_it": 3
+     "departments_with_it": 3,
+     "from": "required"
     },
     {
      "concept": "research-methods",
      "label": "研究法・研究入門の講義",
-     "departments_with_it": 3
+     "departments_with_it": 3,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -296,12 +315,14 @@
     {
      "concept": "area-history",
      "label": "語圏の歴史（概史）",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     },
     {
      "concept": "lit-history",
      "label": "文学史",
-     "departments_with_it": 3
+     "departments_with_it": 3,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -334,7 +355,8 @@
     {
      "concept": "research-methods",
      "label": "研究法・研究入門の講義",
-     "departments_with_it": 3
+     "departments_with_it": 3,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -366,7 +388,8 @@
     {
      "concept": "area-history",
      "label": "語圏の歴史（概史）",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -399,7 +422,14 @@
     "linguistics-intro",
     "comm-theory"
    ],
-   "features": [],
+   "features": [
+    {
+     "concept": "comm-theory",
+     "label": "コミュニケーション学の概論",
+     "departments_with_it": 3,
+     "from": "core"
+    }
+   ],
    "weak_features": [
     {
      "concept": "comm-theory",
@@ -407,7 +437,7 @@
      "departments_with_it": 3
     }
    ],
-   "standard_type": true,
+   "standard_type": false,
    "shared_with_some": [
     {
      "concept": "english-academic",
@@ -418,6 +448,16 @@
      "concept": "intro-seminar",
      "label": "1年次の少人数演習（導入演習・基礎演習）",
      "departments_with_it": 7
+    },
+    {
+     "concept": "lit-history",
+     "label": "文学史",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "linguistics-intro",
+     "label": "言語学・英語学の概論",
+     "departments_with_it": 6
     }
    ]
   },
@@ -442,12 +482,14 @@
     {
      "concept": "culture-society",
      "label": "語圏の文化と社会",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     },
     {
      "concept": "lit-history",
      "label": "文学史",
-     "departments_with_it": 3
+     "departments_with_it": 3,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -474,12 +516,14 @@
     {
      "concept": "comm-theory",
      "label": "コミュニケーション学の概論",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     },
     {
      "concept": "linguistics-intro",
      "label": "言語学・英語学の概論",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -514,22 +558,26 @@
     {
      "concept": "global-studies",
      "label": "グローバル研究",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "intercultural",
      "label": "異文化コミュニケーション",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "comm-theory",
      "label": "コミュニケーション学の概論",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     },
     {
      "concept": "cultural-exchange",
      "label": "交流体験の科目（Cultural Exchange）",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -575,6 +623,16 @@
      "concept": "seminar-thesis",
      "label": "ゼミ・卒業論文（研究）が必修",
      "departments_with_it": 11
+    },
+    {
+     "concept": "lit-history",
+     "label": "文学史",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "linguistics-intro",
+     "label": "言語学・英語学の概論",
+     "departments_with_it": 6
     }
    ]
   },
@@ -601,17 +659,20 @@
     {
      "concept": "culture-society",
      "label": "語圏の文化と社会",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     },
     {
      "concept": "lit-culture-intro",
      "label": "文学・文化研究の入門",
-     "departments_with_it": 3
+     "departments_with_it": 3,
+     "from": "required"
     },
     {
      "concept": "course-choice",
      "label": "コース・専攻を選ぶ",
-     "departments_with_it": 4
+     "departments_with_it": 4,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -654,22 +715,26 @@
     {
      "concept": "academic-skills",
      "label": "アカデミック・スキルズ",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "linguistics-intro",
      "label": "言語学・英語学の概論",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     },
     {
      "concept": "lit-culture-intro",
      "label": "文学・文化研究の入門",
-     "departments_with_it": 3
+     "departments_with_it": 3,
+     "from": "required"
     },
     {
      "concept": "course-choice",
      "label": "コース・専攻を選ぶ",
-     "departments_with_it": 4
+     "departments_with_it": 4,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -711,12 +776,14 @@
     {
      "concept": "translation",
      "label": "翻訳（卒業翻訳）",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "course-choice",
      "label": "コース・専攻を選ぶ",
-     "departments_with_it": 4
+     "departments_with_it": 4,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -760,7 +827,8 @@
     {
      "concept": "course-choice",
      "label": "コース・専攻を選ぶ",
-     "departments_with_it": 4
+     "departments_with_it": 4,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -810,17 +878,20 @@
     {
      "concept": "business-english",
      "label": "ビジネス英語",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "study-abroad",
      "label": "海外研修が必修",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "cultural-exchange",
      "label": "交流体験の科目（Cultural Exchange）",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -905,6 +976,11 @@
      "concept": "seminar-thesis",
      "label": "ゼミ・卒業論文（研究）が必修",
      "departments_with_it": 11
+    },
+    {
+     "concept": "linguistics-intro",
+     "label": "言語学・英語学の概論",
+     "departments_with_it": 6
     }
    ]
   }

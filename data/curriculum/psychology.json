@@ -133,7 +133,12 @@
     "clinical-psych",
     "community-psych",
     "social-work"
-   ]
+   ],
+   "core_tags": [
+    "clinical-psych",
+    "psych-stats"
+   ],
+   "core_source": "専門基幹科目（公認心理師の職責・心理的アセスメントなど）と情報・調査系（心理学統計法・心理データ解析）"
   },
   {
    "university": "gakushuin",

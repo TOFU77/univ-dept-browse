@@ -108,7 +108,32 @@
     {
      "concept": "agri-chem",
      "label": "農芸化学（化学・生物の両方が必修）",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
+    },
+    {
+     "concept": "food-science",
+     "label": "食品化学・食品科学",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "life-molecular",
+     "label": "分子生物学・生化学",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "microbiology",
+     "label": "微生物学",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "soil-nutrition",
+     "label": "土壌・植物栄養",
+     "departments_with_it": 2,
+     "from": "core"
     }
    ],
    "weak_features": [
@@ -168,7 +193,14 @@
     {
      "concept": "farm-stay",
      "label": "ファームステイ・農場実習",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
+    },
+    {
+     "concept": "food-policy",
+     "label": "食料・環境の経済と政策",
+     "departments_with_it": 2,
+     "from": "core"
     }
    ],
    "weak_features": [
@@ -309,16 +341,35 @@
    "reference": [],
    "note": "農学部便覧2026（全学サイトの一部掲載版）の専修ごとの授業科目表の◎（必修）から読んだ。課程の中で専修ごとに必修が違うので、どの専修にも共通する型を中心にタグにした。",
    "source_url": "https://www.u-tokyo.ac.jp/content/400283145.pdf",
+   "core_tags": [
+    "soil-nutrition",
+    "agri-chem"
+   ],
+   "core_source": "専修ごとの選択必修（環境土壌学・土壌生態学・生物無機化学・生物化学など）",
    "features": [
     {
      "concept": "life-molecular",
      "label": "分子生物学・生化学",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "agri-lab",
      "label": "農学の実験を積み上げる",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
+    },
+    {
+     "concept": "agri-chem",
+     "label": "農芸化学（化学・生物の両方が必修）",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "soil-nutrition",
+     "label": "土壌・植物栄養",
+     "departments_with_it": 2,
+     "from": "core"
     }
    ],
    "weak_features": [],
@@ -354,22 +405,26 @@
     {
      "concept": "agri-engineering",
      "label": "農地工学・水理・農村計画",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "food-policy",
      "label": "食料・環境の経済と政策",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "landscape-ecology",
      "label": "ランドスケープ・保全生態",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "agri-lab",
      "label": "農学の実験を積み上げる",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -400,17 +455,20 @@
     {
      "concept": "animal-science",
      "label": "動物・畜産",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "microbiology",
      "label": "微生物学",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "vet-clinical",
      "label": "獣医学の基礎から臨床（小動物・産業動物）までほぼ全科目が必修",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     }
    ],
    "weak_features": [],

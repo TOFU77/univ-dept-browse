@@ -194,12 +194,14 @@
     {
      "concept": "eng-practice",
      "label": "電気計測・ものづくりなど理工共通の実習",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "programming",
      "label": "情報処理・プログラミング",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -245,7 +247,8 @@
     {
      "concept": "sci-english",
      "label": "科学英語・英語で学ぶ化学",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -361,12 +364,14 @@
     {
      "concept": "info-chem",
      "label": "情報化学",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "sci-english",
      "label": "科学英語・英語で学ぶ化学",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -406,12 +411,14 @@
     {
      "concept": "quantum-chem",
      "label": "量子化学",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "research-project",
      "label": "研究プロジェクト（学士課程の研究体験）",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     }
    ],
    "weak_features": [],

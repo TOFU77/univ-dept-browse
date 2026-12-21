@@ -38,17 +38,25 @@
     {
      "concept": "art-and-law",
      "label": "芸術と法・芸術と文学",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "compare-arts",
      "label": "美術・音楽・演劇映像を西洋と日本・東洋で比べる",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     }
    ],
    "weak_features": [],
    "standard_type": false,
-   "shared_with_some": []
+   "shared_with_some": [
+    {
+     "concept": "seminar-thesis",
+     "label": "ゼミ・卒業論文（研究）が必修",
+     "departments_with_it": 3
+    }
+   ]
   },
   {
    "university": "rikkyo",
@@ -70,17 +78,20 @@
     {
      "concept": "body-image",
      "label": "映像と身体を一つの学問として学ぶ",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "career-link",
      "label": "学びとキャリアをつなぐ科目",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "psych-intro",
      "label": "現代心理学入門（学部共通）",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -108,12 +119,19 @@
     {
      "concept": "seminar-thesis",
      "label": "ゼミ・卒業論文（研究）が必修",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     }
    ],
    "weak_features": [],
    "standard_type": false,
-   "shared_with_some": []
+   "shared_with_some": [
+    {
+     "concept": "compare-arts",
+     "label": "美術・音楽・演劇映像を西洋と日本・東洋で比べる",
+     "departments_with_it": 3
+    }
+   ]
   },
   {
    "university": "icu",
@@ -136,12 +154,19 @@
     {
      "concept": "seminar-thesis",
      "label": "ゼミ・卒業論文（研究）が必修",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     }
    ],
    "weak_features": [],
    "standard_type": false,
-   "shared_with_some": []
+   "shared_with_some": [
+    {
+     "concept": "compare-arts",
+     "label": "美術・音楽・演劇映像を西洋と日本・東洋で比べる",
+     "departments_with_it": 3
+    }
+   ]
   }
  ],
  "_analysis": {

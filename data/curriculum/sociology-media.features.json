@@ -46,7 +46,8 @@
     {
      "concept": "communication",
      "label": "コミュニケーション論",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -82,7 +83,8 @@
     {
      "concept": "faculty-intro",
      "label": "学部の入門講義（総合人間科学入門など）",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -132,12 +134,26 @@
     {
      "concept": "interdisciplinary-intro",
      "label": "学際的な入門科目",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     },
     {
      "concept": "course-choice",
      "label": "コース・専攻を選ぶ",
-     "departments_with_it": 3
+     "departments_with_it": 3,
+     "from": "required"
+    },
+    {
+     "concept": "philosophy",
+     "label": "哲学",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "psychology",
+     "label": "心理学",
+     "departments_with_it": 1,
+     "from": "core"
     }
    ],
    "weak_features": [
@@ -158,6 +174,11 @@
      "concept": "intro-seminar",
      "label": "1年次の少人数演習",
      "departments_with_it": 5
+    },
+    {
+     "concept": "social-research",
+     "label": "社会調査法",
+     "departments_with_it": 7
     }
    ]
   },
@@ -182,12 +203,14 @@
     {
      "concept": "field-spread",
      "label": "人文・社会・自然の各分野から選ぶ",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "interdisciplinary-intro",
      "label": "学際的な入門科目",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -218,22 +241,26 @@
     {
      "concept": "human-science",
      "label": "人間科学（心理）の概論",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "info-science",
      "label": "情報科学・コンピューティング",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "stats",
      "label": "統計",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "social-science-intro",
      "label": "社会科学の概論",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -302,7 +329,14 @@
    "weak_tags": [
     "media"
    ],
-   "features": [],
+   "features": [
+    {
+     "concept": "media",
+     "label": "メディア社会論",
+     "departments_with_it": 3,
+     "from": "core"
+    }
+   ],
    "weak_features": [
     {
      "concept": "media",
@@ -310,7 +344,7 @@
      "departments_with_it": 3
     }
    ],
-   "standard_type": true,
+   "standard_type": false,
    "shared_with_some": [
     {
      "concept": "soc-theory",
@@ -352,7 +386,8 @@
     {
      "concept": "course-choice",
      "label": "コース・専攻を選ぶ",
-     "departments_with_it": 3
+     "departments_with_it": 3,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -391,12 +426,14 @@
     {
      "concept": "media",
      "label": "メディア社会論",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "course-choice",
      "label": "コース・専攻を選ぶ",
-     "departments_with_it": 3
+     "departments_with_it": 3,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -460,7 +497,8 @@
     {
      "concept": "social-science-intro",
      "label": "社会科学の概論",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -494,7 +532,18 @@
    "features": [],
    "weak_features": [],
    "standard_type": true,
-   "shared_with_some": []
+   "shared_with_some": [
+    {
+     "concept": "soc-theory",
+     "label": "社会学理論・社会学原論",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "social-research",
+     "label": "社会調査法",
+     "departments_with_it": 7
+    }
+   ]
   },
   {
    "university": "icu",
@@ -514,7 +563,20 @@
    "reference": [],
    "note": "ICUの学科はアーツ・サイエンス学科の1つで、これは学科ではなくメジャー（専修分野）。2年次末までに選ぶ。必修は全学共通のものをタグにし、メジャーの分野（メジャー紹介ページ）を弱いタグにした。",
    "source_url": "https://www.icu.ac.jp/academics/undergraduate/major/major23/index.html",
-   "features": [],
+   "features": [
+    {
+     "concept": "communication",
+     "label": "コミュニケーション論",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "media",
+     "label": "メディア社会論",
+     "departments_with_it": 3,
+     "from": "core"
+    }
+   ],
    "weak_features": [
     {
      "concept": "communication",
@@ -527,7 +589,7 @@
      "departments_with_it": 3
     }
    ],
-   "standard_type": true,
+   "standard_type": false,
    "shared_with_some": []
   },
   {
@@ -548,7 +610,14 @@
    "reference": [],
    "note": "ICUの学科はアーツ・サイエンス学科の1つで、これは学科ではなくメジャー（専修分野）。2年次末までに選ぶ。必修は全学共通のものをタグにし、メジャーの分野（メジャー紹介ページ）を弱いタグにした。",
    "source_url": "https://www.icu.ac.jp/academics/undergraduate/major/major27/index.html",
-   "features": [],
+   "features": [
+    {
+     "concept": "interdisciplinary-intro",
+     "label": "学際的な入門科目",
+     "departments_with_it": 3,
+     "from": "core"
+    }
+   ],
    "weak_features": [
     {
      "concept": "interdisciplinary-intro",
@@ -556,8 +625,14 @@
      "departments_with_it": 3
     }
    ],
-   "standard_type": true,
-   "shared_with_some": []
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "soc-theory",
+     "label": "社会学理論・社会学原論",
+     "departments_with_it": 6
+    }
+   ]
   }
  ],
  "_analysis": {

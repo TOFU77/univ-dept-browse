@@ -41,17 +41,20 @@
     {
      "concept": "early-exposure",
      "label": "早期体験実習（1年から医療現場へ）",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "professionalism",
      "label": "6年一貫のプロフェッショナリズム教育",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "student-research",
      "label": "学生が研究室に入り研究する（全員）",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -95,17 +98,20 @@
     {
      "concept": "ai-bigdata",
      "label": "医療とAI・ビッグデータ",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "craft-talk",
      "label": "匠講話（一流の専門家の話）",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "science-pbl",
      "label": "サイエンスPBL（問題基盤型学習）",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     }
    ],
    "weak_features": [],

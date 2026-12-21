@@ -2,7 +2,7 @@
  "_meta": {
   "generated_by": "scripts/curriculum_cross.py",
   "departments": 416,
-  "with_cross": 189,
+  "with_cross": 192,
   "note": "本拠地の中区分を除き、全学科で珍しい中区分の順に最大3件"
  },
  "departments": {
@@ -21,7 +21,7 @@
    {
     "field": "農学、園芸学、昆虫科学",
     "kaken_mid": "39",
-    "departments_with_field": 3,
+    "departments_with_field": 4,
     "concepts": [
      {
       "concept": "crop-horticulture",
@@ -100,7 +100,7 @@
    {
     "field": "農学、園芸学、昆虫科学",
     "kaken_mid": "39",
-    "departments_with_field": 3,
+    "departments_with_field": 4,
     "concepts": [
      {
       "concept": "landscape-ecology",
@@ -167,7 +167,7 @@
    {
     "field": "生体分子化学",
     "kaken_mid": "37",
-    "departments_with_field": 16,
+    "departments_with_field": 18,
     "concepts": [
      {
       "concept": "biochem",
@@ -180,7 +180,7 @@
    {
     "field": "高分子、有機材料",
     "kaken_mid": "35",
-    "departments_with_field": 3,
+    "departments_with_field": 4,
     "concepts": [
      {
       "concept": "polymer",
@@ -202,7 +202,7 @@
    {
     "field": "生体分子化学",
     "kaken_mid": "37",
-    "departments_with_field": 16,
+    "departments_with_field": 18,
     "concepts": [
      {
       "concept": "biochem",
@@ -215,7 +215,7 @@
    {
     "field": "分子生物学、ゲノム科学",
     "kaken_mid": "43",
-    "departments_with_field": 28,
+    "departments_with_field": 29,
     "concepts": [
      {
       "concept": "bio-basics",
@@ -239,7 +239,7 @@
    {
     "field": "生体分子化学",
     "kaken_mid": "37",
-    "departments_with_field": 16,
+    "departments_with_field": 18,
     "concepts": [
      {
       "concept": "biochem",
@@ -287,7 +287,7 @@
    {
     "field": "物性物理学",
     "kaken_mid": "13",
-    "departments_with_field": 31,
+    "departments_with_field": 32,
     "concepts": [
      {
       "concept": "quantum-materials",
@@ -300,7 +300,7 @@
    {
     "field": "物性物理学",
     "kaken_mid": "13",
-    "departments_with_field": 31,
+    "departments_with_field": 32,
     "concepts": [
      {
       "concept": "mechanics-basics",
@@ -339,7 +339,7 @@
    {
     "field": "生体分子化学",
     "kaken_mid": "37",
-    "departments_with_field": 16,
+    "departments_with_field": 18,
     "concepts": [
      {
       "concept": "biochem",
@@ -350,7 +350,7 @@
    {
     "field": "分子生物学、ゲノム科学",
     "kaken_mid": "43",
-    "departments_with_field": 28,
+    "departments_with_field": 29,
     "concepts": [
      {
       "concept": "bio-basics",
@@ -363,7 +363,7 @@
    {
     "field": "高分子、有機材料",
     "kaken_mid": "35",
-    "departments_with_field": 3,
+    "departments_with_field": 4,
     "concepts": [
      {
       "concept": "polymer",
@@ -385,7 +385,7 @@
    {
     "field": "情報科学、情報工学",
     "kaken_mid": "60",
-    "departments_with_field": 110,
+    "departments_with_field": 113,
     "concepts": [
      {
       "concept": "chem-info",
@@ -420,7 +420,7 @@
    {
     "field": "情報科学、情報工学",
     "kaken_mid": "60",
-    "departments_with_field": 110,
+    "departments_with_field": 113,
     "concepts": [
      {
       "concept": "chem-info",
@@ -433,7 +433,7 @@
    {
     "field": "高分子、有機材料",
     "kaken_mid": "35",
-    "departments_with_field": 3,
+    "departments_with_field": 4,
     "concepts": [
      {
       "concept": "polymer",
@@ -457,7 +457,7 @@
    {
     "field": "情報科学、情報工学",
     "kaken_mid": "60",
-    "departments_with_field": 110,
+    "departments_with_field": 113,
     "concepts": [
      {
       "concept": "chem-info",
@@ -481,7 +481,7 @@
    {
     "field": "情報科学、情報工学",
     "kaken_mid": "60",
-    "departments_with_field": 110,
+    "departments_with_field": 113,
     "concepts": [
      {
       "concept": "chem-info",
@@ -494,7 +494,7 @@
    {
     "field": "生体分子化学",
     "kaken_mid": "37",
-    "departments_with_field": 16,
+    "departments_with_field": 18,
     "concepts": [
      {
       "concept": "biochem",
@@ -505,7 +505,7 @@
    {
     "field": "情報科学、情報工学",
     "kaken_mid": "60",
-    "departments_with_field": 110,
+    "departments_with_field": 113,
     "concepts": [
      {
       "concept": "chem-info",
@@ -516,9 +516,20 @@
   ],
   "isct|物質理工学院|材料系": [
    {
+    "field": "高分子、有機材料",
+    "kaken_mid": "35",
+    "departments_with_field": 4,
+    "concepts": [
+     {
+      "concept": "materials-tracks",
+      "label": "金属・セラミックス・有機材料から実験コースを選ぶ"
+     }
+    ]
+   },
+   {
     "field": "物性物理学",
     "kaken_mid": "13",
-    "departments_with_field": 31,
+    "departments_with_field": 32,
     "concepts": [
      {
       "concept": "quantum-materials",
@@ -529,7 +540,7 @@
    {
     "field": "情報科学、情報工学",
     "kaken_mid": "60",
-    "departments_with_field": 110,
+    "departments_with_field": 113,
     "concepts": [
      {
       "concept": "chem-info",
@@ -542,7 +553,7 @@
    {
     "field": "社会システム工学、安全工学、防災工学",
     "kaken_mid": "25",
-    "departments_with_field": 18,
+    "departments_with_field": 20,
     "concepts": [
      {
       "concept": "disaster",
@@ -603,7 +614,7 @@
    {
     "field": "情報科学、情報工学",
     "kaken_mid": "60",
-    "departments_with_field": 110,
+    "departments_with_field": 113,
     "concepts": [
      {
       "concept": "programming",
@@ -616,7 +627,7 @@
    {
     "field": "社会システム工学、安全工学、防災工学",
     "kaken_mid": "25",
-    "departments_with_field": 18,
+    "departments_with_field": 20,
     "concepts": [
      {
       "concept": "disaster",
@@ -640,7 +651,7 @@
    {
     "field": "情報科学、情報工学",
     "kaken_mid": "60",
-    "departments_with_field": 110,
+    "departments_with_field": 113,
     "concepts": [
      {
       "concept": "programming",
@@ -653,7 +664,7 @@
    {
     "field": "社会システム工学、安全工学、防災工学",
     "kaken_mid": "25",
-    "departments_with_field": 18,
+    "departments_with_field": 20,
     "concepts": [
      {
       "concept": "career-ethics",
@@ -664,7 +675,7 @@
    {
     "field": "情報科学、情報工学",
     "kaken_mid": "60",
-    "departments_with_field": 110,
+    "departments_with_field": 113,
     "concepts": [
      {
       "concept": "programming",
@@ -729,7 +740,7 @@
    {
     "field": "社会システム工学、安全工学、防災工学",
     "kaken_mid": "25",
-    "departments_with_field": 18,
+    "departments_with_field": 20,
     "concepts": [
      {
       "concept": "career-ethics",
@@ -742,7 +753,7 @@
    {
     "field": "法学",
     "kaken_mid": "05",
-    "departments_with_field": 32,
+    "departments_with_field": 34,
     "concepts": [
      {
       "concept": "art-and-law",
@@ -779,7 +790,7 @@
    {
     "field": "基礎医学",
     "kaken_mid": "48",
-    "departments_with_field": 7,
+    "departments_with_field": 8,
     "concepts": [
      {
       "concept": "med-science",
@@ -812,6 +823,17 @@
     ]
    },
    {
+    "field": "基礎医学",
+    "kaken_mid": "48",
+    "departments_with_field": 8,
+    "concepts": [
+     {
+      "concept": "med-science",
+      "label": "医学系（解剖・薬理・臨床医学）"
+     }
+    ]
+   },
+   {
     "field": "農芸化学、食品科学",
     "kaken_mid": "38",
     "departments_with_field": 10,
@@ -831,7 +853,7 @@
    {
     "field": "農学、園芸学、昆虫科学",
     "kaken_mid": "39",
-    "departments_with_field": 3,
+    "departments_with_field": 4,
     "concepts": [
      {
       "concept": "plant-medicine",
@@ -879,7 +901,7 @@
    {
     "field": "応用情報学",
     "kaken_mid": "62",
-    "departments_with_field": 29,
+    "departments_with_field": 31,
     "concepts": [
      {
       "concept": "data-science",
@@ -890,7 +912,7 @@
    {
     "field": "法学",
     "kaken_mid": "05",
-    "departments_with_field": 32,
+    "departments_with_field": 34,
     "concepts": [
      {
       "concept": "business-law",
@@ -901,7 +923,7 @@
    {
     "field": "解析学、応用数学",
     "kaken_mid": "12",
-    "departments_with_field": 86,
+    "departments_with_field": 90,
     "concepts": [
      {
       "concept": "math",
@@ -914,7 +936,7 @@
    {
     "field": "解析学、応用数学",
     "kaken_mid": "12",
-    "departments_with_field": 86,
+    "departments_with_field": 90,
     "concepts": [
      {
       "concept": "math",
@@ -925,7 +947,7 @@
    {
     "field": "情報科学、情報工学",
     "kaken_mid": "60",
-    "departments_with_field": 110,
+    "departments_with_field": 113,
     "concepts": [
      {
       "concept": "stats",
@@ -936,33 +958,9 @@
   ],
   "tus|経営学部|経営学科": [
    {
-    "field": "解析学、応用数学",
-    "kaken_mid": "12",
-    "departments_with_field": 86,
-    "concepts": [
-     {
-      "concept": "math",
-      "label": "数学（微積分・線形代数）"
-     }
-    ]
-   },
-   {
-    "field": "情報科学、情報工学",
-    "kaken_mid": "60",
-    "departments_with_field": 110,
-    "concepts": [
-     {
-      "concept": "stats",
-      "label": "統計学"
-     }
-    ]
-   }
-  ],
-  "tus|経営学部|ビジネスエコノミクス学科": [
-   {
     "field": "応用情報学",
     "kaken_mid": "62",
-    "departments_with_field": 29,
+    "departments_with_field": 31,
     "concepts": [
      {
       "concept": "data-science",
@@ -973,7 +971,7 @@
    {
     "field": "解析学、応用数学",
     "kaken_mid": "12",
-    "departments_with_field": 86,
+    "departments_with_field": 90,
     "concepts": [
      {
       "concept": "math",
@@ -984,7 +982,46 @@
    {
     "field": "情報科学、情報工学",
     "kaken_mid": "60",
-    "departments_with_field": 110,
+    "departments_with_field": 113,
+    "concepts": [
+     {
+      "concept": "stats",
+      "label": "統計学"
+     },
+     {
+      "concept": "data-science",
+      "label": "データサイエンス・プログラミング・データ分析"
+     }
+    ]
+   }
+  ],
+  "tus|経営学部|ビジネスエコノミクス学科": [
+   {
+    "field": "応用情報学",
+    "kaken_mid": "62",
+    "departments_with_field": 31,
+    "concepts": [
+     {
+      "concept": "data-science",
+      "label": "データサイエンス・プログラミング・データ分析"
+     }
+    ]
+   },
+   {
+    "field": "解析学、応用数学",
+    "kaken_mid": "12",
+    "departments_with_field": 90,
+    "concepts": [
+     {
+      "concept": "math",
+      "label": "数学（微積分・線形代数）"
+     }
+    ]
+   },
+   {
+    "field": "情報科学、情報工学",
+    "kaken_mid": "60",
+    "departments_with_field": 113,
     "concepts": [
      {
       "concept": "stats",
@@ -1001,7 +1038,7 @@
    {
     "field": "応用情報学",
     "kaken_mid": "62",
-    "departments_with_field": 29,
+    "departments_with_field": 31,
     "concepts": [
      {
       "concept": "data-science",
@@ -1023,7 +1060,7 @@
    {
     "field": "解析学、応用数学",
     "kaken_mid": "12",
-    "departments_with_field": 86,
+    "departments_with_field": 90,
     "concepts": [
      {
       "concept": "math",
@@ -1082,6 +1119,32 @@
     ]
    }
   ],
+  "rikkyo|経営学部|経営学科": [
+   {
+    "field": "法学",
+    "kaken_mid": "05",
+    "departments_with_field": 34,
+    "concepts": [
+     {
+      "concept": "business-law",
+      "label": "ビジネス法・法学入門"
+     }
+    ]
+   }
+  ],
+  "rikkyo|経営学部|国際経営学科": [
+   {
+    "field": "法学",
+    "kaken_mid": "05",
+    "departments_with_field": 34,
+    "concepts": [
+     {
+      "concept": "business-law",
+      "label": "ビジネス法・法学入門"
+     }
+    ]
+   }
+  ],
   "chuo|商学部|国際マーケティング学科": [
    {
     "field": "地理学、文化人類学、民俗学",
@@ -1099,7 +1162,7 @@
    {
     "field": "応用情報学",
     "kaken_mid": "62",
-    "departments_with_field": 29,
+    "departments_with_field": 31,
     "concepts": [
      {
       "concept": "data-science",
@@ -1121,7 +1184,7 @@
    {
     "field": "情報科学、情報工学",
     "kaken_mid": "60",
-    "departments_with_field": 110,
+    "departments_with_field": 113,
     "concepts": [
      {
       "concept": "stats",
@@ -1138,7 +1201,7 @@
    {
     "field": "応用情報学",
     "kaken_mid": "62",
-    "departments_with_field": 29,
+    "departments_with_field": 31,
     "concepts": [
      {
       "concept": "info-tech",
@@ -1151,7 +1214,7 @@
    {
     "field": "情報科学、情報工学",
     "kaken_mid": "60",
-    "departments_with_field": 110,
+    "departments_with_field": 113,
     "concepts": [
      {
       "concept": "stats",
@@ -1164,7 +1227,7 @@
    {
     "field": "分子生物学、ゲノム科学",
     "kaken_mid": "43",
-    "departments_with_field": 28,
+    "departments_with_field": 29,
     "concepts": [
      {
       "concept": "bio-basics",
@@ -1177,7 +1240,7 @@
    {
     "field": "分子生物学、ゲノム科学",
     "kaken_mid": "43",
-    "departments_with_field": 28,
+    "departments_with_field": 29,
     "concepts": [
      {
       "concept": "bio-basics",
@@ -1188,7 +1251,7 @@
    {
     "field": "情報科学、情報工学",
     "kaken_mid": "60",
-    "departments_with_field": 110,
+    "departments_with_field": 113,
     "concepts": [
      {
       "concept": "programming",
@@ -1201,7 +1264,7 @@
    {
     "field": "分子生物学、ゲノム科学",
     "kaken_mid": "43",
-    "departments_with_field": 28,
+    "departments_with_field": 29,
     "concepts": [
      {
       "concept": "bio-basics",
@@ -1214,7 +1277,7 @@
    {
     "field": "情報科学、情報工学",
     "kaken_mid": "60",
-    "departments_with_field": 110,
+    "departments_with_field": 113,
     "concepts": [
      {
       "concept": "info-chem",
@@ -1244,7 +1307,7 @@
    {
     "field": "情報科学、情報工学",
     "kaken_mid": "60",
-    "departments_with_field": 110,
+    "departments_with_field": 113,
     "concepts": [
      {
       "concept": "data-science",
@@ -1257,7 +1320,7 @@
    {
     "field": "応用情報学",
     "kaken_mid": "62",
-    "departments_with_field": 29,
+    "departments_with_field": 31,
     "concepts": [
      {
       "concept": "info-culture",
@@ -1294,7 +1357,7 @@
    {
     "field": "社会システム工学、安全工学、防災工学",
     "kaken_mid": "25",
-    "departments_with_field": 18,
+    "departments_with_field": 20,
     "concepts": [
      {
       "concept": "or",
@@ -1307,7 +1370,7 @@
    {
     "field": "法学",
     "kaken_mid": "05",
-    "departments_with_field": 32,
+    "departments_with_field": 34,
     "concepts": [
      {
       "concept": "law-ethics",
@@ -1329,7 +1392,7 @@
    {
     "field": "経済学、経営学",
     "kaken_mid": "07",
-    "departments_with_field": 71,
+    "departments_with_field": 74,
     "concepts": [
      {
       "concept": "social-science",
@@ -1342,7 +1405,7 @@
    {
     "field": "解析学、応用数学",
     "kaken_mid": "12",
-    "departments_with_field": 86,
+    "departments_with_field": 90,
     "concepts": [
      {
       "concept": "actuarial",
@@ -1353,7 +1416,7 @@
    {
     "field": "情報科学、情報工学",
     "kaken_mid": "60",
-    "departments_with_field": 110,
+    "departments_with_field": 113,
     "concepts": [
      {
       "concept": "ict",
@@ -1366,7 +1429,7 @@
    {
     "field": "解析学、応用数学",
     "kaken_mid": "12",
-    "departments_with_field": 86,
+    "departments_with_field": 90,
     "concepts": [
      {
       "concept": "math",
@@ -1379,7 +1442,7 @@
    {
     "field": "解析学、応用数学",
     "kaken_mid": "12",
-    "departments_with_field": 86,
+    "departments_with_field": 90,
     "concepts": [
      {
       "concept": "math",
@@ -1427,7 +1490,7 @@
    {
     "field": "法学",
     "kaken_mid": "05",
-    "departments_with_field": 32,
+    "departments_with_field": 34,
     "concepts": [
      {
       "concept": "law-econ",
@@ -1462,7 +1525,7 @@
    {
     "field": "法学",
     "kaken_mid": "05",
-    "departments_with_field": 32,
+    "departments_with_field": 34,
     "concepts": [
      {
       "concept": "law-econ",
@@ -1510,7 +1573,7 @@
    {
     "field": "情報科学、情報工学",
     "kaken_mid": "60",
-    "departments_with_field": 110,
+    "departments_with_field": 113,
     "concepts": [
      {
       "concept": "ict",
@@ -1597,7 +1660,7 @@
    {
     "field": "解析学、応用数学",
     "kaken_mid": "12",
-    "departments_with_field": 86,
+    "departments_with_field": 90,
     "concepts": [
      {
       "concept": "math",
@@ -1645,7 +1708,7 @@
    {
     "field": "解析学、応用数学",
     "kaken_mid": "12",
-    "departments_with_field": 86,
+    "departments_with_field": 90,
     "concepts": [
      {
       "concept": "math",
@@ -1669,7 +1732,7 @@
    {
     "field": "情報科学、情報工学",
     "kaken_mid": "60",
-    "departments_with_field": 110,
+    "departments_with_field": 113,
     "concepts": [
      {
       "concept": "ict",
@@ -1717,7 +1780,7 @@
    {
     "field": "情報科学、情報工学",
     "kaken_mid": "60",
-    "departments_with_field": 110,
+    "departments_with_field": 113,
     "concepts": [
      {
       "concept": "ict",
@@ -1730,7 +1793,7 @@
    {
     "field": "情報科学、情報工学",
     "kaken_mid": "60",
-    "departments_with_field": 110,
+    "departments_with_field": 113,
     "concepts": [
      {
       "concept": "ict",
@@ -1793,7 +1856,7 @@
    {
     "field": "社会システム工学、安全工学、防災工学",
     "kaken_mid": "25",
-    "departments_with_field": 18,
+    "departments_with_field": 20,
     "concepts": [
      {
       "concept": "ethics",
@@ -1832,7 +1895,7 @@
    {
     "field": "社会システム工学、安全工学、防災工学",
     "kaken_mid": "25",
-    "departments_with_field": 18,
+    "departments_with_field": 20,
     "concepts": [
      {
       "concept": "ethics",
@@ -1845,7 +1908,7 @@
    {
     "field": "解析学、応用数学",
     "kaken_mid": "12",
-    "departments_with_field": 86,
+    "departments_with_field": 90,
     "concepts": [
      {
       "concept": "data-science-required",
@@ -1856,7 +1919,7 @@
    {
     "field": "情報科学、情報工学",
     "kaken_mid": "60",
-    "departments_with_field": 110,
+    "departments_with_field": 113,
     "concepts": [
      {
       "concept": "programming-required",
@@ -1878,6 +1941,32 @@
      {
       "concept": "env-science-intro",
       "label": "環境科学入門（自然科学の基礎）"
+     },
+     {
+      "concept": "climate-carbon",
+      "label": "気候変動とカーボンニュートラル"
+     }
+    ]
+   },
+   {
+    "field": "農学、園芸学、昆虫科学",
+    "kaken_mid": "39",
+    "departments_with_field": 4,
+    "concepts": [
+     {
+      "concept": "biodiversity",
+      "label": "生物多様性とネイチャーポジティブ"
+     }
+    ]
+   },
+   {
+    "field": "遺伝学、進化生物学、生態学、人類学",
+    "kaken_mid": "45",
+    "departments_with_field": 9,
+    "concepts": [
+     {
+      "concept": "biodiversity",
+      "label": "生物多様性とネイチャーポジティブ"
      }
     ]
    }
@@ -1990,7 +2079,7 @@
    {
     "field": "法学",
     "kaken_mid": "05",
-    "departments_with_field": 32,
+    "departments_with_field": 34,
     "concepts": [
      {
       "concept": "civics-intro",
@@ -2051,7 +2140,7 @@
    {
     "field": "情報科学、情報工学",
     "kaken_mid": "60",
-    "departments_with_field": 110,
+    "departments_with_field": 113,
     "concepts": [
      {
       "concept": "info-processing",
@@ -2138,7 +2227,7 @@
    {
     "field": "電気電子工学",
     "kaken_mid": "21",
-    "departments_with_field": 29,
+    "departments_with_field": 31,
     "concepts": [
      {
       "concept": "electrical-basics",
@@ -2151,7 +2240,7 @@
    {
     "field": "電気電子工学",
     "kaken_mid": "21",
-    "departments_with_field": 29,
+    "departments_with_field": 31,
     "concepts": [
      {
       "concept": "electrical-basics",
@@ -2166,7 +2255,7 @@
    {
     "field": "応用情報学",
     "kaken_mid": "62",
-    "departments_with_field": 29,
+    "departments_with_field": 31,
     "concepts": [
      {
       "concept": "media",
@@ -2190,7 +2279,7 @@
    {
     "field": "応用情報学",
     "kaken_mid": "62",
-    "departments_with_field": 29,
+    "departments_with_field": 31,
     "concepts": [
      {
       "concept": "media",
@@ -2214,7 +2303,7 @@
    {
     "field": "電気電子工学",
     "kaken_mid": "21",
-    "departments_with_field": 29,
+    "departments_with_field": 31,
     "concepts": [
      {
       "concept": "electrical-basics",
@@ -2238,7 +2327,7 @@
    {
     "field": "社会システム工学、安全工学、防災工学",
     "kaken_mid": "25",
-    "departments_with_field": 18,
+    "departments_with_field": 20,
     "concepts": [
      {
       "concept": "ethics",
@@ -2249,7 +2338,7 @@
    {
     "field": "電気電子工学",
     "kaken_mid": "21",
-    "departments_with_field": 29,
+    "departments_with_field": 31,
     "concepts": [
      {
       "concept": "control",
@@ -2262,7 +2351,7 @@
    {
     "field": "応用情報学",
     "kaken_mid": "62",
-    "departments_with_field": 29,
+    "departments_with_field": 31,
     "concepts": [
      {
       "concept": "media",
@@ -2297,7 +2386,7 @@
    {
     "field": "応用情報学",
     "kaken_mid": "62",
-    "departments_with_field": 29,
+    "departments_with_field": 31,
     "concepts": [
      {
       "concept": "media",
@@ -2321,7 +2410,7 @@
    {
     "field": "電気電子工学",
     "kaken_mid": "21",
-    "departments_with_field": 29,
+    "departments_with_field": 31,
     "concepts": [
      {
       "concept": "electrical-basics",
@@ -2338,7 +2427,7 @@
    {
     "field": "応用情報学",
     "kaken_mid": "62",
-    "departments_with_field": 29,
+    "departments_with_field": 31,
     "concepts": [
      {
       "concept": "media",
@@ -2379,7 +2468,7 @@
    {
     "field": "電気電子工学",
     "kaken_mid": "21",
-    "departments_with_field": 29,
+    "departments_with_field": 31,
     "concepts": [
      {
       "concept": "signal",
@@ -2390,7 +2479,7 @@
    {
     "field": "応用情報学",
     "kaken_mid": "62",
-    "departments_with_field": 29,
+    "departments_with_field": 31,
     "concepts": [
      {
       "concept": "media",
@@ -2416,7 +2505,7 @@
    {
     "field": "電気電子工学",
     "kaken_mid": "21",
-    "departments_with_field": 29,
+    "departments_with_field": 31,
     "concepts": [
      {
       "concept": "electrical-basics",
@@ -2425,11 +2514,41 @@
     ]
    }
   ],
+  "isct|工学院|情報通信系": [
+   {
+    "field": "電気電子工学",
+    "kaken_mid": "21",
+    "departments_with_field": 31,
+    "concepts": [
+     {
+      "concept": "signal",
+      "label": "信号処理・通信理論"
+     },
+     {
+      "concept": "electrical-basics",
+      "label": "電気回路・電磁気・電子回路も必修"
+     }
+    ]
+   }
+  ],
+  "isct|情報理工学院|数理・計算科学系": [
+   {
+    "field": "代数学、幾何学",
+    "kaken_mid": "11",
+    "departments_with_field": 16,
+    "concepts": [
+     {
+      "concept": "pure-math",
+      "label": "純粋数学（集合と位相・代数系・複素解析）"
+     }
+    ]
+   }
+  ],
   "meiji|国際日本学部|国際日本学科": [
    {
     "field": "情報科学、情報工学",
     "kaken_mid": "60",
-    "departments_with_field": 110,
+    "departments_with_field": 113,
     "concepts": [
      {
       "concept": "ict-literacy",
@@ -2524,7 +2643,7 @@
    {
     "field": "経済学、経営学",
     "kaken_mid": "07",
-    "departments_with_field": 71,
+    "departments_with_field": 74,
     "concepts": [
      {
       "concept": "social-science-intro",
@@ -2535,17 +2654,6 @@
   ],
   "chuo|法学部|国際企業関係法学科": [
    {
-    "field": "経済学、経営学",
-    "kaken_mid": "07",
-    "departments_with_field": 71,
-    "concepts": [
-     {
-      "concept": "economics",
-      "label": "経済学（ミクロ・マクロ）"
-     }
-    ]
-   },
-   {
     "field": "文学、言語学",
     "kaken_mid": "02",
     "departments_with_field": 74,
@@ -2553,6 +2661,17 @@
      {
       "concept": "english-intensive",
       "label": "英語の集中科目が必修"
+     }
+    ]
+   },
+   {
+    "field": "経済学、経営学",
+    "kaken_mid": "07",
+    "departments_with_field": 74,
+    "concepts": [
+     {
+      "concept": "economics",
+      "label": "経済学（ミクロ・マクロ）"
      }
     ]
    }
@@ -2572,7 +2691,7 @@
    {
     "field": "経済学、経営学",
     "kaken_mid": "07",
-    "departments_with_field": 71,
+    "departments_with_field": 74,
     "concepts": [
      {
       "concept": "economics",
@@ -2646,7 +2765,7 @@
    {
     "field": "情報科学、情報工学",
     "kaken_mid": "60",
-    "departments_with_field": 110,
+    "departments_with_field": 113,
     "concepts": [
      {
       "concept": "data-literacy",
@@ -2707,7 +2826,7 @@
    {
     "field": "人間情報学",
     "kaken_mid": "61",
-    "departments_with_field": 15,
+    "departments_with_field": 17,
     "concepts": [
      {
       "concept": "stats-ds",
@@ -2733,7 +2852,7 @@
    {
     "field": "情報科学、情報工学",
     "kaken_mid": "60",
-    "departments_with_field": 110,
+    "departments_with_field": 113,
     "concepts": [
      {
       "concept": "stats-ds",
@@ -2759,7 +2878,7 @@
    {
     "field": "法学",
     "kaken_mid": "05",
-    "departments_with_field": 32,
+    "departments_with_field": 34,
     "concepts": [
      {
       "concept": "info-law",
@@ -2770,7 +2889,7 @@
    {
     "field": "情報科学、情報工学",
     "kaken_mid": "60",
-    "departments_with_field": 110,
+    "departments_with_field": 113,
     "concepts": [
      {
       "concept": "programming-required",
@@ -2809,17 +2928,6 @@
     ]
    },
    {
-    "field": "経済学、経営学",
-    "kaken_mid": "07",
-    "departments_with_field": 71,
-    "concepts": [
-     {
-      "concept": "econ-issues-world",
-      "label": "Economics in the World／Issues in the World"
-     }
-    ]
-   },
-   {
     "field": "文学、言語学",
     "kaken_mid": "02",
     "departments_with_field": 74,
@@ -2827,6 +2935,17 @@
      {
       "concept": "english-academic",
       "label": "英語でのアカデミックスキル（ライティング・プレゼン）が必修"
+     }
+    ]
+   },
+   {
+    "field": "経済学、経営学",
+    "kaken_mid": "07",
+    "departments_with_field": 74,
+    "concepts": [
+     {
+      "concept": "econ-issues-world",
+      "label": "Economics in the World／Issues in the World"
      }
     ]
    }
@@ -2872,7 +2991,7 @@
    {
     "field": "分子生物学、ゲノム科学",
     "kaken_mid": "43",
-    "departments_with_field": 28,
+    "departments_with_field": 29,
     "concepts": [
      {
       "concept": "integrated-seminar",
@@ -2883,7 +3002,7 @@
    {
     "field": "物性物理学",
     "kaken_mid": "13",
-    "departments_with_field": 31,
+    "departments_with_field": 32,
     "concepts": [
      {
       "concept": "integrated-seminar",
@@ -2983,7 +3102,7 @@
    {
     "field": "社会システム工学、安全工学、防災工学",
     "kaken_mid": "25",
-    "departments_with_field": 18,
+    "departments_with_field": 20,
     "concepts": [
      {
       "concept": "ethics",
@@ -3020,7 +3139,7 @@
    {
     "field": "社会システム工学、安全工学、防災工学",
     "kaken_mid": "25",
-    "departments_with_field": 18,
+    "departments_with_field": 20,
     "concepts": [
      {
       "concept": "ethics",
@@ -3046,7 +3165,7 @@
    {
     "field": "応用情報学",
     "kaken_mid": "62",
-    "departments_with_field": 29,
+    "departments_with_field": 31,
     "concepts": [
      {
       "concept": "ai-bigdata",
@@ -3107,7 +3226,7 @@
    {
     "field": "応用情報学",
     "kaken_mid": "62",
-    "departments_with_field": 29,
+    "departments_with_field": 31,
     "concepts": [
      {
       "concept": "ai-bigdata",
@@ -3146,7 +3265,7 @@
    {
     "field": "解析学、応用数学",
     "kaken_mid": "12",
-    "departments_with_field": 86,
+    "departments_with_field": 90,
     "concepts": [
      {
       "concept": "logic",
@@ -3174,7 +3293,7 @@
    {
     "field": "遺伝学、進化生物学、生態学、人類学",
     "kaken_mid": "45",
-    "departments_with_field": 8,
+    "departments_with_field": 9,
     "concepts": [
      {
       "concept": "biology-track",
@@ -3198,7 +3317,7 @@
    {
     "field": "電気電子工学",
     "kaken_mid": "21",
-    "departments_with_field": 29,
+    "departments_with_field": 31,
     "concepts": [
      {
       "concept": "electric-circuits",
@@ -3211,7 +3330,7 @@
    {
     "field": "電気電子工学",
     "kaken_mid": "21",
-    "departments_with_field": 29,
+    "departments_with_field": 31,
     "concepts": [
      {
       "concept": "electric-circuits",
@@ -3306,6 +3425,10 @@
      {
       "concept": "data-analysis",
       "label": "観測データ解析・シミュレーション"
+     },
+     {
+      "concept": "geochemistry",
+      "label": "地球化学・地球史（惑星科学序論・地球史概論）"
      }
     ]
    }
@@ -3314,7 +3437,7 @@
    {
     "field": "情報科学、情報工学",
     "kaken_mid": "60",
-    "departments_with_field": 110,
+    "departments_with_field": 113,
     "concepts": [
      {
       "concept": "stats",
@@ -3340,7 +3463,7 @@
    {
     "field": "情報科学、情報工学",
     "kaken_mid": "60",
-    "departments_with_field": 110,
+    "departments_with_field": 113,
     "concepts": [
      {
       "concept": "info-science",
@@ -3357,7 +3480,7 @@
    {
     "field": "情報科学、情報工学",
     "kaken_mid": "60",
-    "departments_with_field": 110,
+    "departments_with_field": 113,
     "concepts": [
      {
       "concept": "stats",
@@ -3370,7 +3493,7 @@
    {
     "field": "経済学、経営学",
     "kaken_mid": "07",
-    "departments_with_field": 71,
+    "departments_with_field": 74,
     "concepts": [
      {
       "concept": "economics",
@@ -3385,7 +3508,7 @@
    {
     "field": "情報科学、情報工学",
     "kaken_mid": "60",
-    "departments_with_field": 110,
+    "departments_with_field": 113,
     "concepts": [
      {
       "concept": "stats",
@@ -3398,7 +3521,7 @@
    {
     "field": "経済学、経営学",
     "kaken_mid": "07",
-    "departments_with_field": 71,
+    "departments_with_field": 74,
     "concepts": [
      {
       "concept": "economics",
@@ -3417,7 +3540,7 @@
    {
     "field": "解析学、応用数学",
     "kaken_mid": "12",
-    "departments_with_field": 86,
+    "departments_with_field": 90,
     "concepts": [
      {
       "concept": "math",
@@ -3428,7 +3551,7 @@
    {
     "field": "情報科学、情報工学",
     "kaken_mid": "60",
-    "departments_with_field": 110,
+    "departments_with_field": 113,
     "concepts": [
      {
       "concept": "stats",
@@ -3463,7 +3586,7 @@
    {
     "field": "経済学、経営学",
     "kaken_mid": "07",
-    "departments_with_field": 71,
+    "departments_with_field": 74,
     "concepts": [
      {
       "concept": "economics",
@@ -3648,7 +3771,7 @@
    {
     "field": "経済学、経営学",
     "kaken_mid": "07",
-    "departments_with_field": 71,
+    "departments_with_field": 74,
     "concepts": [
      {
       "concept": "social-science-intro",
@@ -3698,7 +3821,7 @@
    {
     "field": "経済学、経営学",
     "kaken_mid": "07",
-    "departments_with_field": 71,
+    "departments_with_field": 74,
     "concepts": [
      {
       "concept": "social-science-intro",
@@ -3709,7 +3832,7 @@
    {
     "field": "情報科学、情報工学",
     "kaken_mid": "60",
-    "departments_with_field": 110,
+    "departments_with_field": 113,
     "concepts": [
      {
       "concept": "stats",
@@ -3733,7 +3856,7 @@
    {
     "field": "経済学、経営学",
     "kaken_mid": "07",
-    "departments_with_field": 71,
+    "departments_with_field": 74,
     "concepts": [
      {
       "concept": "social-science-intro",
@@ -3770,7 +3893,7 @@
    {
     "field": "経済学、経営学",
     "kaken_mid": "07",
-    "departments_with_field": 71,
+    "departments_with_field": 74,
     "concepts": [
      {
       "concept": "sport-business",
@@ -3783,7 +3906,7 @@
    {
     "field": "人間情報学",
     "kaken_mid": "61",
-    "departments_with_field": 15,
+    "departments_with_field": 17,
     "concepts": [
      {
       "concept": "human-factors",
@@ -3794,7 +3917,7 @@
    {
     "field": "材料力学、生産工学、設計工学",
     "kaken_mid": "18",
-    "departments_with_field": 17,
+    "departments_with_field": 18,
     "concepts": [
      {
       "concept": "production",
@@ -3805,7 +3928,7 @@
    {
     "field": "電気電子工学",
     "kaken_mid": "21",
-    "departments_with_field": 29,
+    "departments_with_field": 31,
     "concepts": [
      {
       "concept": "systems",
@@ -3818,7 +3941,7 @@
    {
     "field": "人間情報学",
     "kaken_mid": "61",
-    "departments_with_field": 15,
+    "departments_with_field": 17,
     "concepts": [
      {
       "concept": "human-factors",
@@ -3829,7 +3952,7 @@
    {
     "field": "材料力学、生産工学、設計工学",
     "kaken_mid": "18",
-    "departments_with_field": 17,
+    "departments_with_field": 18,
     "concepts": [
      {
       "concept": "production",
@@ -3838,13 +3961,13 @@
     ]
    },
    {
-    "field": "応用情報学",
-    "kaken_mid": "62",
-    "departments_with_field": 29,
+    "field": "経済学、経営学",
+    "kaken_mid": "07",
+    "departments_with_field": 74,
     "concepts": [
      {
-      "concept": "info-systems",
-      "label": "情報システム・プログラミング"
+      "concept": "management",
+      "label": "経営管理・経済性工学"
      }
     ]
    }
@@ -3853,7 +3976,7 @@
    {
     "field": "材料力学、生産工学、設計工学",
     "kaken_mid": "18",
-    "departments_with_field": 17,
+    "departments_with_field": 18,
     "concepts": [
      {
       "concept": "design",
@@ -3864,55 +3987,7 @@
    {
     "field": "電気電子工学",
     "kaken_mid": "21",
-    "departments_with_field": 29,
-    "concepts": [
-     {
-      "concept": "systems",
-      "label": "システム工学・システム基礎"
-     }
-    ]
-   },
-   {
-    "field": "応用情報学",
-    "kaken_mid": "62",
-    "departments_with_field": 29,
-    "concepts": [
-     {
-      "concept": "info-systems",
-      "label": "情報システム・プログラミング"
-     }
-    ]
-   }
-  ],
-  "aoyama|理工学部|経営システム工学科": [
-   {
-    "field": "応用情報学",
-    "kaken_mid": "62",
-    "departments_with_field": 29,
-    "concepts": [
-     {
-      "concept": "info-systems",
-      "label": "情報システム・プログラミング"
-     }
-    ]
-   }
-  ],
-  "hosei|デザイン工学部|システムデザイン学科": [
-   {
-    "field": "材料力学、生産工学、設計工学",
-    "kaken_mid": "18",
-    "departments_with_field": 17,
-    "concepts": [
-     {
-      "concept": "design",
-      "label": "デザイン・ものづくり（機械・電気をまたぐ）"
-     }
-    ]
-   },
-   {
-    "field": "電気電子工学",
-    "kaken_mid": "21",
-    "departments_with_field": 29,
+    "departments_with_field": 31,
     "concepts": [
      {
       "concept": "systems",
@@ -3932,15 +4007,37 @@
     ]
    }
   ],
-  "hosei|理工学部|経営システム工学科": [
+  "hosei|デザイン工学部|システムデザイン学科": [
    {
-    "field": "応用情報学",
-    "kaken_mid": "62",
-    "departments_with_field": 29,
+    "field": "材料力学、生産工学、設計工学",
+    "kaken_mid": "18",
+    "departments_with_field": 18,
     "concepts": [
      {
-      "concept": "info-systems",
-      "label": "情報システム・プログラミング"
+      "concept": "design",
+      "label": "デザイン・ものづくり（機械・電気をまたぐ）"
+     }
+    ]
+   },
+   {
+    "field": "電気電子工学",
+    "kaken_mid": "21",
+    "departments_with_field": 31,
+    "concepts": [
+     {
+      "concept": "systems",
+      "label": "システム工学・システム基礎"
+     }
+    ]
+   },
+   {
+    "field": "思想、芸術",
+    "kaken_mid": "01",
+    "departments_with_field": 48,
+    "concepts": [
+     {
+      "concept": "design",
+      "label": "デザイン・ものづくり（機械・電気をまたぐ）"
      }
     ]
    }
@@ -3949,11 +4046,54 @@
    {
     "field": "電気電子工学",
     "kaken_mid": "21",
-    "departments_with_field": 29,
+    "departments_with_field": 31,
     "concepts": [
      {
       "concept": "cps",
       "label": "サイバーフィジカル・制御"
+     },
+     {
+      "concept": "systems",
+      "label": "システム工学・システム基礎"
+     }
+    ]
+   }
+  ],
+  "isct|工学院|経営工学系": [
+   {
+    "field": "人間情報学",
+    "kaken_mid": "61",
+    "departments_with_field": 17,
+    "concepts": [
+     {
+      "concept": "human-factors",
+      "label": "人間工学"
+     }
+    ]
+   },
+   {
+    "field": "材料力学、生産工学、設計工学",
+    "kaken_mid": "18",
+    "departments_with_field": 18,
+    "concepts": [
+     {
+      "concept": "production",
+      "label": "生産管理・生産工学"
+     }
+    ]
+   },
+   {
+    "field": "経済学、経営学",
+    "kaken_mid": "07",
+    "departments_with_field": 74,
+    "concepts": [
+     {
+      "concept": "econ-theory",
+      "label": "ミクロ・マクロ経済学とゲーム理論"
+     },
+     {
+      "concept": "management",
+      "label": "経営管理・経済性工学"
      }
     ]
    }
@@ -3973,7 +4113,7 @@
    {
     "field": "法学",
     "kaken_mid": "05",
-    "departments_with_field": 32,
+    "departments_with_field": 34,
     "concepts": [
      {
       "concept": "administration",

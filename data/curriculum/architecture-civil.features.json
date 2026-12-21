@@ -69,12 +69,14 @@
     {
      "concept": "disaster",
      "label": "防災",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     },
     {
      "concept": "arch-history",
      "label": "建築史・意匠",
-     "departments_with_it": 3
+     "departments_with_it": 3,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -146,12 +148,14 @@
     {
      "concept": "concrete",
      "label": "コンクリート工学",
-     "departments_with_it": 3
+     "departments_with_it": 3,
+     "from": "required"
     },
     {
      "concept": "soil",
      "label": "土質・地盤",
-     "departments_with_it": 3
+     "departments_with_it": 3,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -216,12 +220,14 @@
     {
      "concept": "earth-resources",
      "label": "地球科学・資源",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "math-physics-basics",
      "label": "数学・物理の基礎も必修",
-     "departments_with_it": 3
+     "departments_with_it": 3,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -279,22 +285,26 @@
     {
      "concept": "digital-design",
      "label": "デジタルデザイン・CAD・BIM",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "arch-history",
      "label": "建築史・意匠",
-     "departments_with_it": 3
+     "departments_with_it": 3,
+     "from": "required"
     },
     {
      "concept": "math-physics-basics",
      "label": "数学・物理の基礎も必修",
-     "departments_with_it": 3
+     "departments_with_it": 3,
+     "from": "required"
     },
     {
      "concept": "programming",
      "label": "プログラミング",
-     "departments_with_it": 3
+     "departments_with_it": 3,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -373,17 +383,20 @@
     {
      "concept": "arch-lab",
      "label": "建築の実験",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     },
     {
      "concept": "disaster",
      "label": "防災",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     },
     {
      "concept": "arch-history",
      "label": "建築史・意匠",
-     "departments_with_it": 3
+     "departments_with_it": 3,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -460,27 +473,32 @@
     {
      "concept": "concrete",
      "label": "コンクリート工学",
-     "departments_with_it": 3
+     "departments_with_it": 3,
+     "from": "required"
     },
     {
      "concept": "math-physics-basics",
      "label": "数学・物理の基礎も必修",
-     "departments_with_it": 3
+     "departments_with_it": 3,
+     "from": "required"
     },
     {
      "concept": "programming",
      "label": "プログラミング",
-     "departments_with_it": 3
+     "departments_with_it": 3,
+     "from": "required"
     },
     {
      "concept": "soil",
      "label": "土質・地盤",
-     "departments_with_it": 3
+     "departments_with_it": 3,
+     "from": "required"
     },
     {
      "concept": "survey",
      "label": "測量",
-     "departments_with_it": 3
+     "departments_with_it": 3,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -555,6 +573,36 @@
      "concept": "law",
      "label": "建築法規",
      "departments_with_it": 4
+    },
+    {
+     "concept": "arch-history",
+     "label": "建築史・意匠",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "arch-planning",
+     "label": "建築計画・都市計画",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "environment-equip",
+     "label": "建築環境・設備（熱・光・音・空気）",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "materials-construction",
+     "label": "建築材料・施工",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "structure",
+     "label": "構造力学・建築構造",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "design-studio",
+     "label": "設計製図（スタジオ）",
+     "departments_with_it": 9
     }
    ]
   },
@@ -590,17 +638,20 @@
     {
      "concept": "colloquium",
      "label": "ゼミ・セミナー",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "career-ethics",
      "label": "キャリア・技術者倫理",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     },
     {
      "concept": "programming",
      "label": "プログラミング",
-     "departments_with_it": 3
+     "departments_with_it": 3,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -625,6 +676,16 @@
      "concept": "civil-lab",
      "label": "土木の実験（構造・水理・土質・コンクリート）",
      "departments_with_it": 6
+    },
+    {
+     "concept": "concrete",
+     "label": "コンクリート工学",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "soil",
+     "label": "土質・地盤",
+     "departments_with_it": 5
     }
    ]
   },
@@ -718,17 +779,20 @@
     {
      "concept": "concrete",
      "label": "コンクリート工学",
-     "departments_with_it": 3
+     "departments_with_it": 3,
+     "from": "required"
     },
     {
      "concept": "soil",
      "label": "土質・地盤",
-     "departments_with_it": 3
+     "departments_with_it": 3,
+     "from": "required"
     },
     {
      "concept": "survey",
      "label": "測量",
-     "departments_with_it": 3
+     "departments_with_it": 3,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -959,16 +1023,26 @@
    "reference": [],
    "note": "学修案内2025の◎（必修）科目。科学大は全系で「研究プロジェクト」と「学士特定課題研究」が必修。",
    "source_url": "https://www.titech.ac.jp/guide/guide_2025/gakubu1/pdf/26-15.pdf",
+   "core_tags": [
+    "structure",
+    "arch-history",
+    "environment-equip",
+    "arch-planning",
+    "materials-construction"
+   ],
+   "core_source": "系専門科目の選択必修（建築一般構造・近代建築史・建築環境設備学・建築計画・構造力学・構造材料構法・構造設計など）",
    "features": [
     {
      "concept": "arch-lab",
      "label": "建築の実験",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     },
     {
      "concept": "research-project",
      "label": "研究プロジェクト（学士課程の研究体験）",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -978,6 +1052,31 @@
      "concept": "design-studio",
      "label": "設計製図（スタジオ）",
      "departments_with_it": 8
+    },
+    {
+     "concept": "arch-history",
+     "label": "建築史・意匠",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "arch-planning",
+     "label": "建築計画・都市計画",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "environment-equip",
+     "label": "建築環境・設備（熱・光・音・空気）",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "materials-construction",
+     "label": "建築材料・施工",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "structure",
+     "label": "構造力学・建築構造",
+     "departments_with_it": 6
     }
    ]
   },
@@ -1004,21 +1103,31 @@
    "reference": [],
    "note": "学修案内2025の◎（必修）科目。科学大は全系で「研究プロジェクト」と「学士特定課題研究」が必修。",
    "source_url": "https://www.titech.ac.jp/guide/guide_2025/gakubu1/pdf/26-16.pdf",
+   "core_tags": [
+    "structural-mech",
+    "hydraulics",
+    "soil",
+    "concrete"
+   ],
+   "core_source": "系専門科目の選択必修（材料と部材の力学・構造力学・水理学・土質力学・コンクリート工学・土木計画学・景観工学など）",
    "features": [
     {
      "concept": "career-ethics",
      "label": "キャリア・技術者倫理",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     },
     {
      "concept": "research-project",
      "label": "研究プロジェクト（学士課程の研究体験）",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     },
     {
      "concept": "survey",
      "label": "測量",
-     "departments_with_it": 3
+     "departments_with_it": 3,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -1038,6 +1147,26 @@
      "concept": "civil-lab",
      "label": "土木の実験（構造・水理・土質・コンクリート）",
      "departments_with_it": 6
+    },
+    {
+     "concept": "concrete",
+     "label": "コンクリート工学",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "hydraulics",
+     "label": "水理学",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "soil",
+     "label": "土質・地盤",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "structural-mech",
+     "label": "構造力学（土木）",
+     "departments_with_it": 5
     }
    ]
   }

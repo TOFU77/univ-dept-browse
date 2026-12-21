@@ -29,7 +29,8 @@
   "course-choice": "コースを選ぶ",
   "legal-writing": "法律文章・日本語表現の訓練",
   "intl-business-law": "国際ビジネス法・国際私法",
-  "corporate-law": "企業法務・税法・経済法"
+  "corporate-law": "企業法務・税法・経済法",
+  "legal-history": "法制史（日本法制史・西洋法制史）"
  },
  "departments": [
   {
@@ -59,12 +60,14 @@
     {
      "concept": "commercial-law",
      "label": "商法・会社法",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     },
     {
      "concept": "procedure",
      "label": "訴訟法・裁判の入門",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -194,12 +197,14 @@
     {
      "concept": "intl-law",
      "label": "国際法",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     },
     {
      "concept": "english-intensive",
      "label": "英語の集中科目が必修",
-     "departments_with_it": 3
+     "departments_with_it": 3,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -247,12 +252,14 @@
     {
      "concept": "administrative-law",
      "label": "行政法",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "environmental-law",
      "label": "環境法",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -301,12 +308,14 @@
     {
      "concept": "legal-writing",
      "label": "法律文章・日本語表現の訓練",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "course-choice",
      "label": "コースを選ぶ",
-     "departments_with_it": 4
+     "departments_with_it": 4,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -349,7 +358,8 @@
     {
      "concept": "procedure",
      "label": "訴訟法・裁判の入門",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -399,22 +409,26 @@
     {
      "concept": "human-rights",
      "label": "人権（人権法・人権問題の現場）",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "social-research",
      "label": "社会調査",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "social-science-intro",
      "label": "社会科学の入門（政治・経済・公共政策）",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "basic-legal-studies",
      "label": "基礎法学（法哲学・法社会学・比較法など）",
-     "departments_with_it": 3
+     "departments_with_it": 3,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -479,6 +493,26 @@
      "concept": "intro-seminar",
      "label": "1年次の少人数演習（導入演習・基礎演習）",
      "departments_with_it": 10
+    },
+    {
+     "concept": "procedure",
+     "label": "訴訟法・裁判の入門",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "basic-legal-studies",
+     "label": "基礎法学（法哲学・法社会学・比較法など）",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "commercial-law",
+     "label": "商法・会社法",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "criminal-law",
+     "label": "刑法",
+     "departments_with_it": 11
     }
    ]
   },
@@ -502,7 +536,20 @@
     "intl-business-law",
     "corporate-law"
    ],
-   "features": [],
+   "features": [
+    {
+     "concept": "corporate-law",
+     "label": "企業法務・税法・経済法",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "intl-business-law",
+     "label": "国際ビジネス法・国際私法",
+     "departments_with_it": 2,
+     "from": "core"
+    }
+   ],
    "weak_features": [
     {
      "concept": "corporate-law",
@@ -520,12 +567,17 @@
      "departments_with_it": 4
     }
    ],
-   "standard_type": true,
+   "standard_type": false,
    "shared_with_some": [
     {
      "concept": "intro-seminar",
      "label": "1年次の少人数演習（導入演習・基礎演習）",
      "departments_with_it": 10
+    },
+    {
+     "concept": "commercial-law",
+     "label": "商法・会社法",
+     "departments_with_it": 6
     }
    ]
   },
@@ -549,11 +601,32 @@
    "reference": [],
    "note": "「2023年度以降」入学者向けの授業科目一覧表（企業コース版）。基本科目Aは3コース共通。",
    "source_url": "https://www.chuo-u.ac.jp/uploads/2024/09/academics_faculties_law_guide_curriculum_law_04.pdf",
+   "core_tags": [
+    "commercial-law",
+    "basic-legal-studies",
+    "legal-history",
+    "procedure",
+    "administrative-law"
+   ],
+   "core_source": "基幹科目（企業取引法・法哲学・日本法制史・西洋法制史・民事裁判法入門・行政法総論などから28単位）",
    "features": [
     {
      "concept": "course-choice",
      "label": "コースを選ぶ",
-     "departments_with_it": 4
+     "departments_with_it": 4,
+     "from": "required"
+    },
+    {
+     "concept": "legal-history",
+     "label": "法制史（日本法制史・西洋法制史）",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "administrative-law",
+     "label": "行政法",
+     "departments_with_it": 2,
+     "from": "core"
     }
    ],
    "weak_features": [],
@@ -568,6 +641,21 @@
      "concept": "legal-intro",
      "label": "法学入門",
      "departments_with_it": 9
+    },
+    {
+     "concept": "procedure",
+     "label": "訴訟法・裁判の入門",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "basic-legal-studies",
+     "label": "基礎法学（法哲学・法社会学・比較法など）",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "commercial-law",
+     "label": "商法・会社法",
+     "departments_with_it": 6
     }
    ]
   },
@@ -593,21 +681,35 @@
    "reference": [],
    "note": null,
    "source_url": "https://www.chuo-u.ac.jp/uploads/2024/09/academics_faculties_law_guide_curriculum_international_02.pdf",
+   "core_tags": [
+    "commercial-law",
+    "intl-business-law"
+   ],
+   "core_source": "基幹科目（企業法総論・会社法・企業取引法・国際私法・国際取引法などから12単位）",
    "features": [
     {
      "concept": "economics",
      "label": "経済学（ミクロ・マクロ）",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     },
     {
      "concept": "intl-law",
      "label": "国際法",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     },
     {
      "concept": "english-intensive",
      "label": "英語の集中科目が必修",
-     "departments_with_it": 3
+     "departments_with_it": 3,
+     "from": "required"
+    },
+    {
+     "concept": "intl-business-law",
+     "label": "国際ビジネス法・国際私法",
+     "departments_with_it": 2,
+     "from": "core"
     }
    ],
    "weak_features": [],
@@ -617,6 +719,11 @@
      "concept": "criminal-law",
      "label": "刑法",
      "departments_with_it": 9
+    },
+    {
+     "concept": "commercial-law",
+     "label": "商法・会社法",
+     "departments_with_it": 6
     }
    ]
   },
@@ -644,7 +751,8 @@
     {
      "concept": "course-choice",
      "label": "コースを選ぶ",
-     "departments_with_it": 4
+     "departments_with_it": 4,
+     "from": "required"
     }
    ],
    "weak_features": [
@@ -655,7 +763,18 @@
     }
    ],
    "standard_type": false,
-   "shared_with_some": []
+   "shared_with_some": [
+    {
+     "concept": "procedure",
+     "label": "訴訟法・裁判の入門",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "criminal-law",
+     "label": "刑法",
+     "departments_with_it": 11
+    }
+   ]
   },
   {
    "university": "gakushuin",
@@ -679,7 +798,8 @@
     {
      "concept": "commercial-law",
      "label": "商法・会社法",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -715,17 +835,20 @@
     {
      "concept": "economics",
      "label": "経済学（ミクロ・マクロ）",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     },
     {
      "concept": "basic-legal-studies",
      "label": "基礎法学（法哲学・法社会学・比較法など）",
-     "departments_with_it": 3
+     "departments_with_it": 3,
+     "from": "required"
     },
     {
      "concept": "political-science",
      "label": "政治学",
-     "departments_with_it": 3
+     "departments_with_it": 3,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -755,12 +878,14 @@
     {
      "concept": "basic-legal-studies",
      "label": "基礎法学（法哲学・法社会学・比較法など）",
-     "departments_with_it": 3
+     "departments_with_it": 3,
+     "from": "required"
     },
     {
      "concept": "political-science",
      "label": "政治学",
-     "departments_with_it": 3
+     "departments_with_it": 3,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -798,12 +923,14 @@
     {
      "concept": "political-science",
      "label": "政治学",
-     "departments_with_it": 3
+     "departments_with_it": 3,
+     "from": "required"
     },
     {
      "concept": "course-choice",
      "label": "コースを選ぶ",
-     "departments_with_it": 4
+     "departments_with_it": 4,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -851,7 +978,20 @@
     {
      "concept": "english-intensive",
      "label": "英語の集中科目が必修",
-     "departments_with_it": 3
+     "departments_with_it": 3,
+     "from": "required"
+    },
+    {
+     "concept": "human-rights",
+     "label": "人権（人権法・人権問題の現場）",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "intl-law",
+     "label": "国際法",
+     "departments_with_it": 3,
+     "from": "core"
     }
    ],
    "weak_features": [
@@ -871,6 +1011,11 @@
     {
      "concept": "seminar-thesis",
      "label": "ゼミ・卒業論文（研究）が必修",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "basic-legal-studies",
+     "label": "基礎法学（法哲学・法社会学・比較法など）",
      "departments_with_it": 6
     }
    ]

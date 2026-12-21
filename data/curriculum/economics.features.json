@@ -105,14 +105,14 @@
      "departments_with_it": 7
     },
     {
-     "concept": "econometrics",
-     "label": "計量経済学を基礎段階で学ぶ",
-     "departments_with_it": 7
-    },
-    {
      "concept": "money-banking",
      "label": "金融論・ファイナンス",
      "departments_with_it": 7
+    },
+    {
+     "concept": "econometrics",
+     "label": "計量経済学を基礎段階で学ぶ",
+     "departments_with_it": 8
     }
    ]
   },
@@ -174,14 +174,14 @@
      "departments_with_it": 10
     },
     {
-     "concept": "econometrics",
-     "label": "計量経済学を基礎段階で学ぶ",
-     "departments_with_it": 7
-    },
-    {
      "concept": "money-banking",
      "label": "金融論・ファイナンス",
      "departments_with_it": 7
+    },
+    {
+     "concept": "econometrics",
+     "label": "計量経済学を基礎段階で学ぶ",
+     "departments_with_it": 8
     }
    ]
   },
@@ -377,7 +377,7 @@
     {
      "concept": "international",
      "label": "国際経済・開発",
-     "departments_with_it": 5
+     "departments_with_it": 6
     },
     {
      "concept": "public-finance",
@@ -385,14 +385,14 @@
      "departments_with_it": 6
     },
     {
-     "concept": "econometrics",
-     "label": "計量経済学を基礎段階で学ぶ",
-     "departments_with_it": 7
-    },
-    {
      "concept": "money-banking",
      "label": "金融論・ファイナンス",
      "departments_with_it": 7
+    },
+    {
+     "concept": "econometrics",
+     "label": "計量経済学を基礎段階で学ぶ",
+     "departments_with_it": 8
     }
    ]
   },
@@ -460,14 +460,14 @@
      "departments_with_it": 7
     },
     {
-     "concept": "econometrics",
-     "label": "計量経済学を基礎段階で学ぶ",
-     "departments_with_it": 7
-    },
-    {
      "concept": "money-banking",
      "label": "金融論・ファイナンス",
      "departments_with_it": 7
+    },
+    {
+     "concept": "econometrics",
+     "label": "計量経済学を基礎段階で学ぶ",
+     "departments_with_it": 8
     }
    ]
   },
@@ -607,7 +607,7 @@
     {
      "concept": "international",
      "label": "国際経済・開発",
-     "departments_with_it": 5
+     "departments_with_it": 6
     },
     {
      "concept": "public-finance",
@@ -620,14 +620,14 @@
      "departments_with_it": 7
     },
     {
-     "concept": "econometrics",
-     "label": "計量経済学を基礎段階で学ぶ",
-     "departments_with_it": 7
-    },
-    {
      "concept": "money-banking",
      "label": "金融論・ファイナンス",
      "departments_with_it": 7
+    },
+    {
+     "concept": "econometrics",
+     "label": "計量経済学を基礎段階で学ぶ",
+     "departments_with_it": 8
     }
    ]
   },
@@ -1039,7 +1039,7 @@
     {
      "concept": "econometrics",
      "label": "計量経済学を基礎段階で学ぶ",
-     "departments_with_it": 7
+     "departments_with_it": 8
     }
    ]
   },
@@ -1378,7 +1378,18 @@
     }
    ],
    "standard_type": false,
-   "shared_with_some": []
+   "shared_with_some": [
+    {
+     "concept": "international",
+     "label": "国際経済・開発",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "econometrics",
+     "label": "計量経済学を基礎段階で学ぶ",
+     "departments_with_it": 8
+    }
+   ]
   }
  ],
  "_analysis": {

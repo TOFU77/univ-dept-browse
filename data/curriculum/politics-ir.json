@@ -25,7 +25,8 @@
   "english-intensive": "英語の集中科目が必修",
   "course-choice": "コースを選ぶ",
   "writing": "学術的文章の作成",
-  "field-spread": "複数分野にまたがって基礎科目を選ぶ"
+  "field-spread": "複数分野にまたがって基礎科目を選ぶ",
+  "local-govt": "地方自治・まちづくり・NPO"
  },
  "departments": [
   {
@@ -195,7 +196,12 @@
    ],
    "reference": [],
    "note": "「2023年度以降」入学者向けの授業科目一覧表（公共政策コース版）。",
-   "source_url": "https://www.chuo-u.ac.jp/uploads/2024/09/academics_faculties_law_guide_curriculum_political_02.pdf"
+   "source_url": "https://www.chuo-u.ac.jp/uploads/2024/09/academics_faculties_law_guide_curriculum_political_02.pdf",
+   "core_tags": [
+    "local-govt",
+    "law-basics"
+   ],
+   "core_source": "基幹科目（地方自治法・行政組織法・労働法・NPO・NGO論・まちづくり論などから12単位）"
   },
   {
    "university": "hosei",

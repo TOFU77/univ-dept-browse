@@ -86,9 +86,10 @@ for f in sorted(glob.glob(os.path.join(ROOT, "data/curriculum/*.features.json"))
                 t for t in d.get("weak_tags", []) if t not in {x["concept"] for x in base}
                 and t not in {x["concept"] for x in ft.get("weak_features", [])}
                 and t not in {x["concept"] for x in ft.get("shared_with_some", [])}
+                and t not in {x["concept"] for x in ft.get("features", [])}
                 and t not in (d.get("tags") or [])],
             "required": d.get("required", []),
-            "core_source": d.get("core_source"),
+            "core_source": "／".join(filter(None, [d.get("core_source"), "学科専門科目群（選択必修・学科基幹）" if d.get("tags") and d.get("weak_tags") else None])) or None,
             "research_focus": [x["name"] for x in rs.get("university_focus", [])],
             "national_top10": [f'{x["name"]}（{x["rank"]}位）' for x in rs.get("national_top10", [])],
             "note": d.get("note"), "source_url": d.get("source_url"),

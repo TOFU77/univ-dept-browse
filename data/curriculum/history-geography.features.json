@@ -44,7 +44,14 @@
     "history-intro",
     "civics-intro"
    ],
-   "features": [],
+   "features": [
+    {
+     "concept": "civics-intro",
+     "label": "法・政治・経済・社会・哲学の概論",
+     "departments_with_it": 1,
+     "from": "core"
+    }
+   ],
    "weak_features": [
     {
      "concept": "civics-intro",
@@ -52,12 +59,22 @@
      "departments_with_it": 1
     }
    ],
-   "standard_type": true,
+   "standard_type": false,
    "shared_with_some": [
     {
      "concept": "course-choice",
      "label": "コース・専攻を選ぶ",
      "departments_with_it": 3
+    },
+    {
+     "concept": "geography-intro",
+     "label": "地理学概論",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "history-intro",
+     "label": "史学概論・歴史学入門",
+     "departments_with_it": 7
     }
    ]
   },
@@ -82,7 +99,8 @@
     {
      "concept": "contemporary-history",
      "label": "現代歴史学の課題",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -124,7 +142,14 @@
     "geography-intro",
     "field-practice"
    ],
-   "features": [],
+   "features": [
+    {
+     "concept": "field-practice",
+     "label": "地理実習・現地研究",
+     "departments_with_it": 2,
+     "from": "core"
+    }
+   ],
    "weak_features": [
     {
      "concept": "field-practice",
@@ -132,7 +157,7 @@
      "departments_with_it": 2
     }
    ],
-   "standard_type": true,
+   "standard_type": false,
    "shared_with_some": [
     {
      "concept": "course-choice",
@@ -143,6 +168,26 @@
      "concept": "intro-seminar",
      "label": "1年次の少人数演習（導入演習・基礎演習）",
      "departments_with_it": 5
+    },
+    {
+     "concept": "archaeology",
+     "label": "考古学",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "geography-intro",
+     "label": "地理学概論",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "source-reading",
+     "label": "史料講読・史料学",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "history-intro",
+     "label": "史学概論・歴史学入門",
+     "departments_with_it": 7
     }
    ]
   },
@@ -173,22 +218,26 @@
     {
      "concept": "archaeology",
      "label": "考古学",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "field-trip",
      "label": "調査研究旅行",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "source-reading",
      "label": "史料講読・史料学",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     },
     {
      "concept": "survey-all-regions",
      "label": "日本・東洋・西洋史の概説を全員が学ぶ",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -260,7 +309,23 @@
    "features": [],
    "weak_features": [],
    "standard_type": true,
-   "shared_with_some": []
+   "shared_with_some": [
+    {
+     "concept": "archaeology",
+     "label": "考古学",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "survey-all-regions",
+     "label": "日本・東洋・西洋史の概説を全員が学ぶ",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "history-intro",
+     "label": "史学概論・歴史学入門",
+     "departments_with_it": 7
+    }
+   ]
   },
   {
    "university": "hosei",
@@ -283,12 +348,14 @@
     {
      "concept": "field-practice",
      "label": "地理実習・現地研究",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "geography-intro",
      "label": "地理学概論",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -319,17 +386,20 @@
     {
      "concept": "archives",
      "label": "アーカイブズ学",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "source-reading",
      "label": "史料講読・史料学",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     },
     {
      "concept": "survey-all-regions",
      "label": "日本・東洋・西洋史の概説を全員が学ぶ",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -396,7 +466,14 @@
    "reference": [],
    "note": "ICUの学科はアーツ・サイエンス学科の1つで、これは学科ではなくメジャー（専修分野）。2年次末までに選ぶ。必修は全学共通のものをタグにし、メジャーの分野（メジャー紹介ページ）を弱いタグにした。",
    "source_url": "https://www.icu.ac.jp/academics/undergraduate/major/major07/index.html",
-   "features": [],
+   "features": [
+    {
+     "concept": "contemporary-history",
+     "label": "現代歴史学の課題",
+     "departments_with_it": 2,
+     "from": "core"
+    }
+   ],
    "weak_features": [
     {
      "concept": "contemporary-history",
@@ -404,8 +481,14 @@
      "departments_with_it": 2
     }
    ],
-   "standard_type": true,
-   "shared_with_some": []
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "history-intro",
+     "label": "史学概論・歴史学入門",
+     "departments_with_it": 7
+    }
+   ]
   }
  ],
  "_analysis": {

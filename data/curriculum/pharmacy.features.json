@@ -60,7 +60,8 @@
     {
      "concept": "early-exposure",
      "label": "早期体験学習",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -127,22 +128,26 @@
     {
      "concept": "communication",
      "label": "医療コミュニケーション・多職種連携",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "self-medication",
      "label": "セルフメディケーション",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "early-exposure",
      "label": "早期体験学習",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     },
     {
      "concept": "pathophysiology",
      "label": "病態・薬物治療学",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -181,12 +186,14 @@
     {
      "concept": "career",
      "label": "キャリア学習",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "pathophysiology",
      "label": "病態・薬物治療学",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     }
    ],
    "weak_features": [],

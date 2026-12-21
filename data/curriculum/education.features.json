@@ -84,12 +84,14 @@
     {
      "concept": "intl-education",
      "label": "国際教育学・国際教育開発学",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "school-clinical",
      "label": "学校臨床社会学（学校現場の問題を社会学で見る）",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -126,17 +128,20 @@
     {
      "concept": "research-methods-edu",
      "label": "教育学研究法・調査実習",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "seminar-4years",
      "label": "1年から4年まで演習（ゼミ）が続く",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "courses-tracks",
      "label": "専修・コースに分かれて学ぶ",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -169,7 +174,8 @@
     {
      "concept": "elementary-teacher",
      "label": "小学校教員養成（初等教育）が学科の柱",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -242,12 +248,14 @@
     {
      "concept": "nature-social-experience",
      "label": "自然体験実習・社会体験実習",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "elementary-teacher",
      "label": "小学校教員養成（初等教育）が学科の柱",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -365,7 +373,8 @@
     {
      "concept": "courses-tracks",
      "label": "専修・コースに分かれて学ぶ",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -393,7 +402,18 @@
    "features": [],
    "weak_features": [],
    "standard_type": true,
-   "shared_with_some": []
+   "shared_with_some": [
+    {
+     "concept": "intl-education",
+     "label": "国際教育学・国際教育開発学",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "edu-foundations",
+     "label": "教育学の基礎領域（教育学・教育心理・教育社会・教育史・教育哲学）を全員が学ぶ",
+     "departments_with_it": 5
+    }
+   ]
   },
   {
    "university": "icu",
@@ -416,7 +436,18 @@
    "features": [],
    "weak_features": [],
    "standard_type": true,
-   "shared_with_some": []
+   "shared_with_some": [
+    {
+     "concept": "intl-education",
+     "label": "国際教育学・国際教育開発学",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "edu-foundations",
+     "label": "教育学の基礎領域（教育学・教育心理・教育社会・教育史・教育哲学）を全員が学ぶ",
+     "departments_with_it": 5
+    }
+   ]
   }
  ],
  "_analysis": {

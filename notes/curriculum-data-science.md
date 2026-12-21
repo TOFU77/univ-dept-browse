@@ -1,6 +1,6 @@
 # カリキュラムから見た学科の特色（data-science）
 
-方法は `docs/curriculum-concepts.md`。このファイルは `scripts/curriculum_report.py` で生成。元データ: `data/curriculum/data-science.json`（科目と出典）、`data/curriculum/data-science.features.json`（集計結果）。
+方法は `notes/curriculum-concepts.md`。このファイルは `scripts/curriculum_report.py` で生成。元データ: `data/curriculum/data-science.json`（科目と出典）、`data/curriculum/data-science.features.json`（集計結果）。
 
 - 対象: データを取れた3学科。
 - **グループ共通の土台**（60%以上の学科で全員が通る）: データサイエンスの入門（2学科）、数学の基礎（微積・線形）（2学科）、ゼミ・卒業研究が必修（2学科）
@@ -21,7 +21,7 @@
 - 出典: https://www.chuo-u.ac.jp/uploads/2024/03/academics_faculties_science_guide_curriculum_2024curriculum_08_02.pdf
 
 ## 一橋大学 ソーシャル・データサイエンス学部 ソーシャル・データサイエンス学部（学科区分なし）（2026年度資料）
-- 特色: データの法と倫理（1）、社会科学の入門（経済・経営・法・社会）（1）
+- 特色: データの法と倫理（1）、社会科学の入門（経済・経営・法・社会）（1）、PBL演習（社会課題を扱う）（1）
 - 特色（選択必修・弱）: PBL演習（社会課題を扱う）（1）
 - 根拠: 学部導入科目: ソーシャル・データサイエンス入門Ⅰ・Ⅱ、ソーシャル・データサイエンスの法と倫理、社会科学入門（経済学など） / 全学共通の「数理・情報科目」から必修を指定 / 主ゼミナール（必修、卒業論文の合格が卒業要件） / PBL演習A〜F（選択必修4単位以上）
 - 出典: https://www.hit-u.ac.jp/kyomu/newstudents/pdf/R8_UG_SDS_guidance_about_learning.pdf

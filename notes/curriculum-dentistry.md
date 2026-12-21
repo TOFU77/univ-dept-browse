@@ -1,6 +1,6 @@
 # カリキュラムから見た学科の特色（dentistry）
 
-方法は `docs/curriculum-concepts.md`。このファイルは `scripts/curriculum_report.py` で生成。元データ: `data/curriculum/dentistry.json`（科目と出典）、`data/curriculum/dentistry.features.json`（集計結果）。
+方法は `notes/curriculum-concepts.md`。このファイルは `scripts/curriculum_report.py` で生成。元データ: `data/curriculum/dentistry.json`（科目と出典）、`data/curriculum/dentistry.features.json`（集計結果）。
 
 - 対象: データを取れた2学科。
 - **グループ共通の土台**（60%以上の学科で全員が通る）: 早期臨床体験実習（2学科）

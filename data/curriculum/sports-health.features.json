@@ -43,7 +43,26 @@
     {
      "concept": "tutorial-english",
      "label": "チュートリアル・イングリッシュ（少人数英語）",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
+    },
+    {
+     "concept": "courses-tracks",
+     "label": "コースに分かれて学ぶ",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "seminar-thesis",
+     "label": "ゼミ・卒業論文（研究）が必修",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "sport-science-core",
+     "label": "スポーツ科学の基礎（生理学・解剖学・心理学・社会学など）を全員が学ぶ",
+     "departments_with_it": 2,
+     "from": "core"
     }
    ],
    "weak_features": [
@@ -86,17 +105,20 @@
     {
      "concept": "seminar-thesis",
      "label": "ゼミ・卒業論文（研究）が必修",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "sportsmanship-leadership",
      "label": "スポーツマンシップ論・リーダーシップ論",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "workshop-practice",
      "label": "少人数のワークショップ（実践）を3学期続ける",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -140,27 +162,32 @@
     {
      "concept": "courses-tracks",
      "label": "コースに分かれて学ぶ",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "health-design",
      "label": "ヘルスデザイン（健康づくり）",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "sport-business",
      "label": "スポーツビジネス・マネジメント",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "sport-practice-intro",
      "label": "スポーツ実習入門（実技）",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "sport-science-core",
      "label": "スポーツ科学の基礎（生理学・解剖学・心理学・社会学など）を全員が学ぶ",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     }
    ],
    "weak_features": [],

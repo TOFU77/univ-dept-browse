@@ -30,7 +30,14 @@
    "weak_tags": [
     "tourism-business"
    ],
-   "features": [],
+   "features": [
+    {
+     "concept": "tourism-business",
+     "label": "観光事業・経済・経営",
+     "departments_with_it": 1,
+     "from": "core"
+    }
+   ],
    "weak_features": [
     {
      "concept": "tourism-business",
@@ -38,7 +45,7 @@
      "departments_with_it": 1
     }
    ],
-   "standard_type": true,
+   "standard_type": false,
    "shared_with_some": []
   },
   {
@@ -59,7 +66,14 @@
    "weak_tags": [
     "tourism-humanities"
    ],
-   "features": [],
+   "features": [
+    {
+     "concept": "tourism-humanities",
+     "label": "観光の人文学・社会学・人類学・地理学",
+     "departments_with_it": 1,
+     "from": "core"
+    }
+   ],
    "weak_features": [
     {
      "concept": "tourism-humanities",
@@ -67,7 +81,7 @@
      "departments_with_it": 1
     }
    ],
-   "standard_type": true,
+   "standard_type": false,
    "shared_with_some": []
   }
  ],

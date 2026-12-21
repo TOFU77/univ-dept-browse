@@ -29,7 +29,8 @@
   "course-choice": "コースを選ぶ",
   "legal-writing": "法律文章・日本語表現の訓練",
   "intl-business-law": "国際ビジネス法・国際私法",
-  "corporate-law": "企業法務・税法・経済法"
+  "corporate-law": "企業法務・税法・経済法",
+  "legal-history": "法制史（日本法制史・西洋法制史）"
  },
  "departments": [
   {
@@ -275,7 +276,15 @@
    ],
    "reference": [],
    "note": "「2023年度以降」入学者向けの授業科目一覧表（企業コース版）。基本科目Aは3コース共通。",
-   "source_url": "https://www.chuo-u.ac.jp/uploads/2024/09/academics_faculties_law_guide_curriculum_law_04.pdf"
+   "source_url": "https://www.chuo-u.ac.jp/uploads/2024/09/academics_faculties_law_guide_curriculum_law_04.pdf",
+   "core_tags": [
+    "commercial-law",
+    "basic-legal-studies",
+    "legal-history",
+    "procedure",
+    "administrative-law"
+   ],
+   "core_source": "基幹科目（企業取引法・法哲学・日本法制史・西洋法制史・民事裁判法入門・行政法総論などから28単位）"
   },
   {
    "university": "chuo",
@@ -298,7 +307,12 @@
    ],
    "reference": [],
    "note": null,
-   "source_url": "https://www.chuo-u.ac.jp/uploads/2024/09/academics_faculties_law_guide_curriculum_international_02.pdf"
+   "source_url": "https://www.chuo-u.ac.jp/uploads/2024/09/academics_faculties_law_guide_curriculum_international_02.pdf",
+   "core_tags": [
+    "commercial-law",
+    "intl-business-law"
+   ],
+   "core_source": "基幹科目（企業法総論・会社法・企業取引法・国際私法・国際取引法などから12単位）"
   },
   {
    "university": "hosei",

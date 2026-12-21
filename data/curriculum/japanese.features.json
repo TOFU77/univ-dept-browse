@@ -46,7 +46,14 @@
     "classical-chinese",
     "japanese-teaching"
    ],
-   "features": [],
+   "features": [
+    {
+     "concept": "classical-chinese",
+     "label": "漢文学",
+     "departments_with_it": 2,
+     "from": "core"
+    }
+   ],
    "weak_features": [
     {
      "concept": "classical-chinese",
@@ -54,8 +61,19 @@
      "departments_with_it": 2
     }
    ],
-   "standard_type": true,
-   "shared_with_some": []
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "japanese-teaching",
+     "label": "日本語教育",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "japanese-linguistics",
+     "label": "日本語学（国語学）",
+     "departments_with_it": 5
+    }
+   ]
   },
   {
    "university": "sophia",
@@ -81,22 +99,26 @@
     {
      "concept": "classical-chinese",
      "label": "漢文学",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "classical-lit",
      "label": "古典文学の基礎",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "modern-lit",
      "label": "近代文学の基礎",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "research-methods",
      "label": "研究法・研究入門の講義",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -136,12 +158,14 @@
     {
      "concept": "academic-writing",
      "label": "学術的文章の作成",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "ict-literacy",
      "label": "ICTリテラシー",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -186,7 +210,8 @@
     {
      "concept": "research-methods",
      "label": "研究法・研究入門の講義",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -201,6 +226,16 @@
      "concept": "literary-history",
      "label": "日本文学史",
      "departments_with_it": 4
+    },
+    {
+     "concept": "japanese-teaching",
+     "label": "日本語教育",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "japanese-linguistics",
+     "label": "日本語学（国語学）",
+     "departments_with_it": 5
     }
    ]
   },
@@ -226,7 +261,14 @@
    "weak_tags": [
     "creative-writing"
    ],
-   "features": [],
+   "features": [
+    {
+     "concept": "creative-writing",
+     "label": "文芸創作・文章表現",
+     "departments_with_it": 1,
+     "from": "core"
+    }
+   ],
    "weak_features": [
     {
      "concept": "creative-writing",
@@ -234,7 +276,7 @@
      "departments_with_it": 1
     }
    ],
-   "standard_type": true,
+   "standard_type": false,
    "shared_with_some": [
     {
      "concept": "course-choice",
@@ -279,7 +321,8 @@
     {
      "concept": "japanese-lit-survey",
      "label": "日本文学の概論・講義",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -299,6 +342,11 @@
      "concept": "literary-history",
      "label": "日本文学史",
      "departments_with_it": 4
+    },
+    {
+     "concept": "japanese-teaching",
+     "label": "日本語教育",
+     "departments_with_it": 3
     }
    ]
   },
@@ -330,12 +378,14 @@
     {
      "concept": "comparative-culture",
      "label": "比較文化",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "japanese-culture",
      "label": "日本文化の基礎科目",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -414,7 +464,20 @@
    "reference": [],
    "note": "ICUの学科はアーツ・サイエンス学科の1つで、これは学科ではなくメジャー（専修分野）。2年次末までに選ぶ。必修は全学共通のものをタグにし、メジャーの分野（メジャー紹介ページ）を弱いタグにした。",
    "source_url": "https://www.icu.ac.jp/academics/undergraduate/major/major24/index.html",
-   "features": [],
+   "features": [
+    {
+     "concept": "comparative-culture",
+     "label": "比較文化",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "japanese-culture",
+     "label": "日本文化の基礎科目",
+     "departments_with_it": 2,
+     "from": "core"
+    }
+   ],
    "weak_features": [
     {
      "concept": "comparative-culture",
@@ -427,7 +490,7 @@
      "departments_with_it": 2
     }
    ],
-   "standard_type": true,
+   "standard_type": false,
    "shared_with_some": [
     {
      "concept": "english-intensive",

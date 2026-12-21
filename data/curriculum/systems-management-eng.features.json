@@ -26,7 +26,8 @@
   "colloquium": "輪講・ゼミ",
   "seminar-thesis": "卒業研究が必修",
   "research-project": "研究プロジェクト（学士課程の研究体験）",
-  "project-ladder": "プロジェクト科目を学年ごとに積み上げる"
+  "project-ladder": "プロジェクト科目を学年ごとに積み上げる",
+  "econ-theory": "ミクロ・マクロ経済学とゲーム理論"
  },
  "departments": [
   {
@@ -61,22 +62,26 @@
     {
      "concept": "human-factors",
      "label": "人間工学",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "production",
      "label": "生産管理・生産工学",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "quality",
      "label": "品質管理",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "management",
      "label": "経営管理・経済性工学",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -148,7 +153,8 @@
     {
      "concept": "gatekeeping",
      "label": "指定科目の単位で進級を判定",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     }
    ],
    "weak_features": [
@@ -174,6 +180,36 @@
      "concept": "ie-lab",
      "label": "経営工学の実験・演習",
      "departments_with_it": 5
+    },
+    {
+     "concept": "human-factors",
+     "label": "人間工学",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "production",
+     "label": "生産管理・生産工学",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "management",
+     "label": "経営管理・経済性工学",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "or",
+     "label": "オペレーションズ・リサーチ・最適化",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "info-systems",
+     "label": "情報システム・プログラミング",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "stats",
+     "label": "統計解析・確率",
+     "departments_with_it": 7
     }
    ]
   },
@@ -203,7 +239,8 @@
     {
      "concept": "design",
      "label": "デザイン・ものづくり（機械・電気をまたぐ）",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -281,7 +318,8 @@
     {
      "concept": "modeling",
      "label": "モデル化・分析・最適化の技術",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -362,17 +400,20 @@
     {
      "concept": "design",
      "label": "デザイン・ものづくり（機械・電気をまたぐ）",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     },
     {
      "concept": "management",
      "label": "経営管理・経済性工学",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     },
     {
      "concept": "project-ladder",
      "label": "プロジェクト科目を学年ごとに積み上げる",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -475,7 +516,8 @@
     {
      "concept": "modeling",
      "label": "モデル化・分析・最適化の技術",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -529,7 +571,8 @@
     {
      "concept": "project-ladder",
      "label": "プロジェクト科目を学年ごとに積み上げる",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -553,11 +596,18 @@
    "reference": [],
    "note": "学修案内2025の◎（必修）科目。科学大は全系で「研究プロジェクト」と「学士特定課題研究」が必修。",
    "source_url": "https://www.titech.ac.jp/guide/guide_2025/gakubu1/pdf/26-06.pdf",
+   "core_tags": [
+    "math-basics",
+    "stats",
+    "systems"
+   ],
+   "core_source": "系専門科目の選択必修（システム制御数学・フィードバック制御・計測信号処理・データ科学基礎・機械の運動と力学）",
    "features": [
     {
      "concept": "cps",
      "label": "サイバーフィジカル・制御",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -567,6 +617,21 @@
      "concept": "research-project",
      "label": "研究プロジェクト（学士課程の研究体験）",
      "departments_with_it": 4
+    },
+    {
+     "concept": "systems",
+     "label": "システム工学・システム基礎",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "math-basics",
+     "label": "数学の基礎",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "stats",
+     "label": "統計解析・確率",
+     "departments_with_it": 7
     }
    ]
   },
@@ -585,14 +650,68 @@
    "reference": [],
    "note": "学修案内2025の◎（必修）科目。科学大は全系で「研究プロジェクト」と「学士特定課題研究」が必修。 系専門は選択必修。",
    "source_url": "https://www.titech.ac.jp/guide/guide_2025/gakubu1/pdf/26-09.pdf",
-   "features": [],
+   "core_tags": [
+    "or",
+    "stats",
+    "econ-theory",
+    "info-systems",
+    "management",
+    "quality",
+    "production",
+    "human-factors"
+   ],
+   "core_source": "系専門科目の選択必修（経営・経済数学・確率統計・OR・プログラミング・ミクロ／マクロ経済学・ゲーム理論・経営管理・品質管理・生産管理・人間工学など）",
+   "features": [
+    {
+     "concept": "econ-theory",
+     "label": "ミクロ・マクロ経済学とゲーム理論",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "quality",
+     "label": "品質管理",
+     "departments_with_it": 2,
+     "from": "core"
+    }
+   ],
    "weak_features": [],
-   "standard_type": true,
+   "standard_type": false,
    "shared_with_some": [
     {
      "concept": "research-project",
      "label": "研究プロジェクト（学士課程の研究体験）",
      "departments_with_it": 4
+    },
+    {
+     "concept": "human-factors",
+     "label": "人間工学",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "production",
+     "label": "生産管理・生産工学",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "management",
+     "label": "経営管理・経済性工学",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "or",
+     "label": "オペレーションズ・リサーチ・最適化",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "info-systems",
+     "label": "情報システム・プログラミング",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "stats",
+     "label": "統計解析・確率",
+     "departments_with_it": 7
     }
    ]
   },

@@ -28,7 +28,8 @@
   "earth-planet": "地球惑星科学",
   "field-work": "野外調査・実習",
   "data-analysis": "観測データ解析・シミュレーション",
-  "biology-track": "生物学（形態学実験・生態学実習）"
+  "biology-track": "生物学（形態学実験・生態学実習）",
+  "geochemistry": "地球化学・地球史（惑星科学序論・地球史概論）"
  },
  "departments": [
   {
@@ -168,7 +169,13 @@
     "quantum",
     "stat-mech",
     "relativity"
-   ]
+   ],
+   "core_tags": [
+    "em",
+    "quantum",
+    "stat-mech"
+   ],
+   "core_source": "専門科目の選択必修（力学・電磁気学・量子力学・統計力学のコア科目群）"
   },
   {
    "university": "tus",
@@ -250,7 +257,9 @@
    ],
    "reference": [],
    "note": "理学部第二部（夜間）。科目系統図の色分けを読み取り。",
-   "source_url": "https://www.tus.ac.jp/academics/subject_system/files/ri2_phy_fac_system_2026.pdf"
+   "source_url": "https://www.tus.ac.jp/academics/subject_system/files/ri2_phy_fac_system_2026.pdf",
+   "core_tags": [],
+   "core_source": "専門科目の選択必修（力学・電磁気学・量子力学・統計力学のコア科目群）"
   },
   {
    "university": "meiji",
@@ -518,7 +527,15 @@
    ],
    "reference": [],
    "note": "学修案内2025の◎（必修）科目。科学大は全系で「研究プロジェクト」と「学士特定課題研究」が必修。 地惑系の必修は少なく、分野は選択で組む。",
-   "source_url": "https://www.titech.ac.jp/guide/guide_2025/gakubu1/pdf/26-04.pdf"
+   "source_url": "https://www.titech.ac.jp/guide/guide_2025/gakubu1/pdf/26-04.pdf",
+   "core_tags": [
+    "geochemistry",
+    "math-physics",
+    "em",
+    "analytical-mech",
+    "quantum"
+   ],
+   "core_source": "系専門科目の選択必修（惑星科学序論・地球史概論・地球化学・物理数学・電磁気学・解析力学・量子力学など）"
   },
   {
    "university": "icu",

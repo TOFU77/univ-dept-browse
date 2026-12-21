@@ -46,12 +46,14 @@
     {
      "concept": "cross-discipline",
      "label": "文理にまたがる学部共通科目",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "second-language",
      "label": "英語以外の外国語が必修",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -80,17 +82,20 @@
     {
      "concept": "social-research",
      "label": "社会調査法",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "sociology-theory",
      "label": "社会学原論",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "intro-seminar",
      "label": "1年次の少人数演習（導入演習・基礎演習）",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -131,17 +136,26 @@
     {
      "concept": "data-science",
      "label": "情報・データサイエンス",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "faculty-intro",
      "label": "学部の入門講義",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     },
     {
      "concept": "intro-seminar",
      "label": "1年次の少人数演習（導入演習・基礎演習）",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
+    },
+    {
+     "concept": "cultural-anthropology",
+     "label": "文化人類学",
+     "departments_with_it": 2,
+     "from": "core"
     }
    ],
    "weak_features": [
@@ -156,6 +170,11 @@
     {
      "concept": "english-required",
      "label": "英語の必修単位",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "area-studies-intro",
+     "label": "地域文化・民族と文化の入門",
      "departments_with_it": 4
     }
    ]
@@ -187,12 +206,32 @@
     {
      "concept": "study-abroad",
      "label": "全員が海外留学",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "faculty-intro",
      "label": "学部の入門講義",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
+    },
+    {
+     "concept": "info-culture",
+     "label": "情報文化",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "language-culture",
+     "label": "言語文化",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "representation-culture",
+     "label": "表象文化",
+     "departments_with_it": 1,
+     "from": "core"
     }
    ],
    "weak_features": [
@@ -213,7 +252,13 @@
     }
    ],
    "standard_type": false,
-   "shared_with_some": []
+   "shared_with_some": [
+    {
+     "concept": "intl-society",
+     "label": "国際社会",
+     "departments_with_it": 3
+    }
+   ]
   },
   {
    "university": "jwu",
@@ -287,7 +332,14 @@
    "reference": [],
    "note": "ICUの学科はアーツ・サイエンス学科の1つで、これは学科ではなくメジャー（専修分野）。2年次末までに選ぶ。必修は全学共通のものをタグにし、メジャーの分野（メジャー紹介ページ）を弱いタグにした。",
    "source_url": "https://www.icu.ac.jp/academics/undergraduate/major/major13/index.html",
-   "features": [],
+   "features": [
+    {
+     "concept": "cultural-anthropology",
+     "label": "文化人類学",
+     "departments_with_it": 2,
+     "from": "core"
+    }
+   ],
    "weak_features": [
     {
      "concept": "cultural-anthropology",
@@ -295,7 +347,7 @@
      "departments_with_it": 2
     }
    ],
-   "standard_type": true,
+   "standard_type": false,
    "shared_with_some": [
     {
      "concept": "english-required",
@@ -305,6 +357,11 @@
     {
      "concept": "seminar",
      "label": "専門演習（ゼミ）が必修",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "area-studies-intro",
+     "label": "地域文化・民族と文化の入門",
      "departments_with_it": 4
     }
    ]
@@ -342,6 +399,16 @@
      "concept": "seminar",
      "label": "専門演習（ゼミ）が必修",
      "departments_with_it": 4
+    },
+    {
+     "concept": "intl-society",
+     "label": "国際社会",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "area-studies-intro",
+     "label": "地域文化・民族と文化の入門",
+     "departments_with_it": 4
     }
    ]
   },
@@ -376,6 +443,16 @@
     {
      "concept": "seminar",
      "label": "専門演習（ゼミ）が必修",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "intl-society",
+     "label": "国際社会",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "area-studies-intro",
+     "label": "地域文化・民族と文化の入門",
      "departments_with_it": 4
     }
    ]

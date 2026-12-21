@@ -170,7 +170,11 @@
    ],
    "reference": [],
    "note": "先進工学部。科目系統図（画像）から読み取り。",
-   "source_url": "https://www.tus.ac.jp/academics/subject_system/files/senshin_ele_fac_system_2026.pdf"
+   "source_url": "https://www.tus.ac.jp/academics/subject_system/files/senshin_ele_fac_system_2026.pdf",
+   "core_tags": [
+    "wave-eng"
+   ],
+   "core_source": "専門科目の選択必修（論理回路・電波工学など）"
   },
   {
    "university": "meiji",

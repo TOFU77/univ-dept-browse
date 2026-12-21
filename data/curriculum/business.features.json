@@ -39,7 +39,9 @@
   "financial-reporting": "財務会計・監査・会計基準",
   "public-nonprofit": "行政・NPO・社会的企業の経営",
   "business-analysis": "経営史・経営分析",
-  "info-tech": "情報・技術のマネジメント"
+  "info-tech": "情報・技術のマネジメント",
+  "banking-insurance": "銀行・保険・証券のしくみ（金融機関論・保険論）",
+  "csr-sustainability": "企業の社会的責任・サステナビリティ・ガバナンス"
  },
  "departments": [
   {
@@ -69,27 +71,32 @@
     {
      "concept": "business-law",
      "label": "ビジネス法・法学入門",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "track-choice",
      "label": "トラック・コース・領域を選ぶ",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     },
     {
      "concept": "data-science",
      "label": "データサイエンス・プログラミング・データ分析",
-     "departments_with_it": 4
+     "departments_with_it": 4,
+     "from": "required"
     },
     {
      "concept": "math",
      "label": "数学（微積分・線形代数）",
-     "departments_with_it": 5
+     "departments_with_it": 5,
+     "from": "required"
     },
     {
      "concept": "stats",
      "label": "統計学",
-     "departments_with_it": 6
+     "departments_with_it": 6,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -133,17 +140,20 @@
     {
      "concept": "commerce",
      "label": "商業学・流通論",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     },
     {
      "concept": "math",
      "label": "数学（微積分・線形代数）",
-     "departments_with_it": 5
+     "departments_with_it": 5,
+     "from": "required"
     },
     {
      "concept": "stats",
      "label": "統計学",
-     "departments_with_it": 6
+     "departments_with_it": 6,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -190,7 +200,8 @@
     {
      "concept": "english-medium",
      "label": "英語で学ぶ専門科目が必修",
-     "departments_with_it": 4
+     "departments_with_it": 4,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -233,31 +244,40 @@
    "reference": [],
    "note": null,
    "source_url": "https://www.tus.ac.jp/academics/faculty/firstyear_experience/pdf/keiei_man_2026.pdf",
+   "core_tags": [
+    "data-science"
+   ],
+   "core_source": "1年次の選択必修（情報リテラシー）",
    "features": [
     {
      "concept": "career",
      "label": "キャリアデザイン科目が必修",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "finance",
      "label": "ファイナンス・金融入門",
-     "departments_with_it": 4
+     "departments_with_it": 4,
+     "from": "required"
     },
     {
      "concept": "marketing",
      "label": "マーケティング入門",
-     "departments_with_it": 4
+     "departments_with_it": 4,
+     "from": "required"
     },
     {
      "concept": "seminar-thesis",
      "label": "ゼミ・卒業論文（研究）が必修",
-     "departments_with_it": 4
+     "departments_with_it": 4,
+     "from": "required"
     },
     {
      "concept": "math",
      "label": "数学（微積分・線形代数）",
-     "departments_with_it": 5
+     "departments_with_it": 5,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -297,21 +317,29 @@
    "reference": [],
    "note": null,
    "source_url": "https://www.tus.ac.jp/academics/faculty/firstyear_experience/pdf/keiei_biz_2026.pdf",
+   "core_tags": [
+    "mgmt-intro",
+    "marketing"
+   ],
+   "core_source": "1年次の選択必修（経営学概論・マーケティング概論など）",
    "features": [
     {
      "concept": "data-science",
      "label": "データサイエンス・プログラミング・データ分析",
-     "departments_with_it": 4
+     "departments_with_it": 4,
+     "from": "required"
     },
     {
      "concept": "math",
      "label": "数学（微積分・線形代数）",
-     "departments_with_it": 5
+     "departments_with_it": 5,
+     "from": "required"
     },
     {
      "concept": "stats",
      "label": "統計学",
-     "departments_with_it": 6
+     "departments_with_it": 6,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -325,6 +353,16 @@
     {
      "concept": "accounting",
      "label": "簿記・会計学の入門",
+     "departments_with_it": 16
+    },
+    {
+     "concept": "marketing",
+     "label": "マーケティング入門",
+     "departments_with_it": 9
+    },
+    {
+     "concept": "mgmt-intro",
+     "label": "経営学の入門・概論",
      "departments_with_it": 16
     }
    ]
@@ -353,22 +391,26 @@
     {
      "concept": "design",
      "label": "デザイン経営・協働デザインプロジェクト",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "tech",
      "label": "テクノロジー基礎",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "data-science",
      "label": "データサイエンス・プログラミング・データ分析",
-     "departments_with_it": 4
+     "departments_with_it": 4,
+     "from": "required"
     },
     {
      "concept": "math",
      "label": "数学（微積分・線形代数）",
-     "departments_with_it": 5
+     "departments_with_it": 5,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -398,11 +440,39 @@
    "reference": [],
    "note": "ガイドブックの体系図では必修・選択必修を記号で示しているが、PDFから記号を読み取れなかった。本文で必修と明記された基礎演習とコース制のみタグにした。",
    "source_url": "https://www.meiji.ac.jp/koho/guidebook/undergraduate/2027_02_shogaku.pdf",
+   "core_tags": [
+    "commerce",
+    "marketing",
+    "finance",
+    "banking-insurance",
+    "accounting",
+    "international-business"
+   ],
+   "core_source": "7コースの基幹科目（3年次に1コースを選ぶ）",
    "features": [
     {
      "concept": "track-choice",
      "label": "トラック・コース・領域を選ぶ",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
+    },
+    {
+     "concept": "banking-insurance",
+     "label": "銀行・保険・証券のしくみ（金融機関論・保険論）",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "commerce",
+     "label": "商業学・流通論",
+     "departments_with_it": 3,
+     "from": "core"
+    },
+    {
+     "concept": "international-business",
+     "label": "国際経営論",
+     "departments_with_it": 4,
+     "from": "core"
     }
    ],
    "weak_features": [],
@@ -412,6 +482,21 @@
      "concept": "intro-seminar",
      "label": "1年次の少人数演習（基礎演習・導入ゼミ）",
      "departments_with_it": 8
+    },
+    {
+     "concept": "finance",
+     "label": "ファイナンス・金融入門",
+     "departments_with_it": 7
+    },
+    {
+     "concept": "marketing",
+     "label": "マーケティング入門",
+     "departments_with_it": 9
+    },
+    {
+     "concept": "accounting",
+     "label": "簿記・会計学の入門",
+     "departments_with_it": 18
     }
    ]
   },
@@ -443,7 +528,20 @@
     {
      "concept": "public-management",
      "label": "公共経営学",
-     "departments_with_it": 3
+     "departments_with_it": 3,
+     "from": "required"
+    },
+    {
+     "concept": "org-hr",
+     "label": "組織・人材のマネジメント",
+     "departments_with_it": 3,
+     "from": "core"
+    },
+    {
+     "concept": "strategy",
+     "label": "経営戦略・イノベーション",
+     "departments_with_it": 4,
+     "from": "core"
     }
    ],
    "weak_features": [
@@ -474,6 +572,11 @@
      "concept": "accounting",
      "label": "簿記・会計学の入門",
      "departments_with_it": 16
+    },
+    {
+     "concept": "marketing",
+     "label": "マーケティング入門",
+     "departments_with_it": 9
     }
    ]
   },
@@ -503,7 +606,14 @@
     {
      "concept": "public-management",
      "label": "公共経営学",
-     "departments_with_it": 3
+     "departments_with_it": 3,
+     "from": "required"
+    },
+    {
+     "concept": "financial-reporting",
+     "label": "財務会計・監査・会計基準",
+     "departments_with_it": 2,
+     "from": "core"
     }
    ],
    "weak_features": [
@@ -553,7 +663,14 @@
     {
      "concept": "public-management",
      "label": "公共経営学",
-     "departments_with_it": 3
+     "departments_with_it": 3,
+     "from": "required"
+    },
+    {
+     "concept": "public-nonprofit",
+     "label": "行政・NPO・社会的企業の経営",
+     "departments_with_it": 1,
+     "from": "core"
     }
    ],
    "weak_features": [
@@ -598,7 +715,8 @@
     {
      "concept": "english-medium",
      "label": "英語で学ぶ専門科目が必修",
-     "departments_with_it": 4
+     "departments_with_it": 4,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -639,12 +757,14 @@
     {
      "concept": "english-medium",
      "label": "英語で学ぶ専門科目が必修",
-     "departments_with_it": 4
+     "departments_with_it": 4,
+     "from": "required"
     },
     {
      "concept": "marketing",
      "label": "マーケティング入門",
-     "departments_with_it": 4
+     "departments_with_it": 4,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -679,7 +799,8 @@
     {
      "concept": "political-economy",
      "label": "社会経済学（政治経済学）",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -715,9 +836,34 @@
    ],
    "note": "学科の看板であるBLPは、マップ上は必修ではないためタグにしていない。",
    "source_url": "https://www.rikkyo.ac.jp/about/disclosure/educational_policy/qo9edr000000eeim-att/business_department_01.pdf",
-   "features": [],
+   "core_tags": [
+    "csr-sustainability",
+    "econ-history",
+    "business-law"
+   ],
+   "core_source": "学部の基幹科目（CSR・経営史・ビジネスロー・コーポレートガバナンスなど）",
+   "features": [
+    {
+     "concept": "csr-sustainability",
+     "label": "企業の社会的責任・サステナビリティ・ガバナンス",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "business-law",
+     "label": "ビジネス法・法学入門",
+     "departments_with_it": 3,
+     "from": "core"
+    },
+    {
+     "concept": "econ-history",
+     "label": "経済史・経営史",
+     "departments_with_it": 4,
+     "from": "core"
+    }
+   ],
    "weak_features": [],
-   "standard_type": true,
+   "standard_type": false,
    "shared_with_some": [
     {
      "concept": "mgmt-intro",
@@ -749,9 +895,34 @@
    ],
    "note": "学科の看板であるBBLは、マップ上は必修ではないためタグにしていない。",
    "source_url": "https://www.rikkyo.ac.jp/about/disclosure/educational_policy/qo9edr000000eeim-att/business_department_02.pdf",
-   "features": [],
+   "core_tags": [
+    "csr-sustainability",
+    "econ-history",
+    "business-law"
+   ],
+   "core_source": "学部の基幹科目（CSR・経営史・ビジネスロー・コーポレートガバナンスなど）",
+   "features": [
+    {
+     "concept": "csr-sustainability",
+     "label": "企業の社会的責任・サステナビリティ・ガバナンス",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "business-law",
+     "label": "ビジネス法・法学入門",
+     "departments_with_it": 3,
+     "from": "core"
+    },
+    {
+     "concept": "econ-history",
+     "label": "経済史・経営史",
+     "departments_with_it": 4,
+     "from": "core"
+    }
+   ],
    "weak_features": [],
-   "standard_type": true,
+   "standard_type": false,
    "shared_with_some": [
     {
      "concept": "mgmt-intro",
@@ -877,17 +1048,20 @@
     {
      "concept": "area-studies",
      "label": "地域研究（どこか1地域を選ぶ）",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     },
     {
      "concept": "commerce",
      "label": "商業学・流通論",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     },
     {
      "concept": "marketing",
      "label": "マーケティング入門",
-     "departments_with_it": 4
+     "departments_with_it": 4,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -928,7 +1102,8 @@
     {
      "concept": "finance",
      "label": "ファイナンス・金融入門",
-     "departments_with_it": 4
+     "departments_with_it": 4,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -976,27 +1151,32 @@
     {
      "concept": "international-business",
      "label": "国際経営論",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "area-studies",
      "label": "地域研究（どこか1地域を選ぶ）",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     },
     {
      "concept": "data-science",
      "label": "データサイエンス・プログラミング・データ分析",
-     "departments_with_it": 4
+     "departments_with_it": 4,
+     "from": "required"
     },
     {
      "concept": "english-medium",
      "label": "英語で学ぶ専門科目が必修",
-     "departments_with_it": 4
+     "departments_with_it": 4,
+     "from": "required"
     },
     {
      "concept": "seminar-thesis",
      "label": "ゼミ・卒業論文（研究）が必修",
-     "departments_with_it": 4
+     "departments_with_it": 4,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -1030,7 +1210,20 @@
     "org-hr",
     "financial-reporting"
    ],
-   "features": [],
+   "features": [
+    {
+     "concept": "financial-reporting",
+     "label": "財務会計・監査・会計基準",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "org-hr",
+     "label": "組織・人材のマネジメント",
+     "departments_with_it": 3,
+     "from": "core"
+    }
+   ],
    "weak_features": [
     {
      "concept": "financial-reporting",
@@ -1043,7 +1236,7 @@
      "departments_with_it": 2
     }
    ],
-   "standard_type": true,
+   "standard_type": false,
    "shared_with_some": [
     {
      "concept": "field-spread",
@@ -1074,7 +1267,26 @@
     "international-business",
     "business-analysis"
    ],
-   "features": [],
+   "features": [
+    {
+     "concept": "business-analysis",
+     "label": "経営史・経営分析",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "international-business",
+     "label": "国際経営論",
+     "departments_with_it": 4,
+     "from": "core"
+    },
+    {
+     "concept": "strategy",
+     "label": "経営戦略・イノベーション",
+     "departments_with_it": 4,
+     "from": "core"
+    }
+   ],
    "weak_features": [
     {
      "concept": "business-analysis",
@@ -1092,7 +1304,7 @@
      "departments_with_it": 3
     }
    ],
-   "standard_type": true,
+   "standard_type": false,
    "shared_with_some": [
     {
      "concept": "field-spread",
@@ -1123,7 +1335,14 @@
     "finance",
     "info-tech"
    ],
-   "features": [],
+   "features": [
+    {
+     "concept": "info-tech",
+     "label": "情報・技術のマネジメント",
+     "departments_with_it": 1,
+     "from": "core"
+    }
+   ],
    "weak_features": [
     {
      "concept": "info-tech",
@@ -1141,12 +1360,22 @@
      "departments_with_it": 6
     }
    ],
-   "standard_type": true,
+   "standard_type": false,
    "shared_with_some": [
     {
      "concept": "field-spread",
      "label": "複数分野にまたがって基幹科目を選ぶ",
      "departments_with_it": 7
+    },
+    {
+     "concept": "finance",
+     "label": "ファイナンス・金融入門",
+     "departments_with_it": 7
+    },
+    {
+     "concept": "marketing",
+     "label": "マーケティング入門",
+     "departments_with_it": 9
     }
    ]
   },
@@ -1191,14 +1420,58 @@
    "reference": [],
    "note": "公式ページは「など」付きの例示で、全員必修の科目は確認できない。経営入門演習は1年生から開講とあるが必修とは書かれていない。",
    "source_url": "https://www.univ.gakushuin.ac.jp/eco/about/management/curriculum/",
-   "features": [],
+   "core_tags": [
+    "org-hr",
+    "strategy",
+    "econ-history",
+    "marketing",
+    "accounting",
+    "international-business"
+   ],
+   "core_source": "選択必修科目A群（経営組織論・経営戦略・経営史・マーケティング・人的資源論）とB群（簿記論・多国籍企業論など）",
+   "features": [
+    {
+     "concept": "org-hr",
+     "label": "組織・人材のマネジメント",
+     "departments_with_it": 3,
+     "from": "core"
+    },
+    {
+     "concept": "econ-history",
+     "label": "経済史・経営史",
+     "departments_with_it": 4,
+     "from": "core"
+    },
+    {
+     "concept": "international-business",
+     "label": "国際経営論",
+     "departments_with_it": 4,
+     "from": "core"
+    },
+    {
+     "concept": "strategy",
+     "label": "経営戦略・イノベーション",
+     "departments_with_it": 4,
+     "from": "core"
+    }
+   ],
    "weak_features": [],
-   "standard_type": true,
+   "standard_type": false,
    "shared_with_some": [
     {
      "concept": "field-spread",
      "label": "複数分野にまたがって基幹科目を選ぶ",
      "departments_with_it": 7
+    },
+    {
+     "concept": "marketing",
+     "label": "マーケティング入門",
+     "departments_with_it": 9
+    },
+    {
+     "concept": "accounting",
+     "label": "簿記・会計学の入門",
+     "departments_with_it": 18
     }
    ]
   },
@@ -1228,22 +1501,26 @@
     {
      "concept": "econ-history",
      "label": "経済史・経営史",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "game-theory",
      "label": "ゲーム理論",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "finance",
      "label": "ファイナンス・金融入門",
-     "departments_with_it": 4
+     "departments_with_it": 4,
+     "from": "required"
     },
     {
      "concept": "stats",
      "label": "統計学",
-     "departments_with_it": 6
+     "departments_with_it": 6,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -1293,17 +1570,20 @@
     {
      "concept": "finance",
      "label": "ファイナンス・金融入門",
-     "departments_with_it": 4
+     "departments_with_it": 4,
+     "from": "required"
     },
     {
      "concept": "marketing",
      "label": "マーケティング入門",
-     "departments_with_it": 4
+     "departments_with_it": 4,
+     "from": "required"
     },
     {
      "concept": "seminar-thesis",
      "label": "ゼミ・卒業論文（研究）が必修",
-     "departments_with_it": 4
+     "departments_with_it": 4,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -1351,7 +1631,14 @@
     {
      "concept": "seminar-thesis",
      "label": "ゼミ・卒業論文（研究）が必修",
-     "departments_with_it": 4
+     "departments_with_it": 4,
+     "from": "required"
+    },
+    {
+     "concept": "strategy",
+     "label": "経営戦略・イノベーション",
+     "departments_with_it": 4,
+     "from": "core"
     }
    ],
    "weak_features": [
@@ -1377,6 +1664,11 @@
      "concept": "accounting",
      "label": "簿記・会計学の入門",
      "departments_with_it": 16
+    },
+    {
+     "concept": "finance",
+     "label": "ファイナンス・金融入門",
+     "departments_with_it": 7
     }
    ]
   }

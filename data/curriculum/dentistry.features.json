@@ -42,22 +42,26 @@
     {
      "concept": "ipe",
      "label": "他の医療職の学生と一緒に学ぶ（多職種連携）",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "molecular-lab",
      "label": "生命の分子的基盤実習",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "research-intro",
      "label": "研究入門・研究体験実習",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "science-pbl",
      "label": "サイエンスPBL（問題基盤型学習）",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -88,22 +92,26 @@
     {
      "concept": "art-modeling",
      "label": "造形美術概論実習",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "dental-hygiene",
      "label": "歯科衛生学（予防・口腔ケア）",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "dental-technology",
      "label": "歯科技工・口腔保健工学（造形・材料）",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "externship",
      "label": "エクスターンシップ（学外実習）",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     }
    ],
    "weak_features": [],

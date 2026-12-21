@@ -28,7 +28,8 @@
   "intro-overview": "学科の概論・フロンティア（入口の科目）",
   "colloquium": "輪講・ゼミ",
   "seminar-thesis": "卒業研究が必修",
-  "research-project": "研究プロジェクト（学士課程の研究体験）"
+  "research-project": "研究プロジェクト（学士課程の研究体験）",
+  "materials-tracks": "金属・セラミックス・有機材料から実験コースを選ぶ"
  },
  "departments": [
   {
@@ -134,7 +135,8 @@
     {
      "concept": "polymer",
      "label": "高分子化学",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -192,7 +194,8 @@
     {
      "concept": "bio-basics",
      "label": "生物学の基礎も必修",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -374,7 +377,22 @@
     "physical-chem",
     "quantum-materials"
    ],
-   "features": [],
+   "core_tags": [
+    "inorganic-chem",
+    "organic-chem",
+    "physical-chem",
+    "quantum-materials",
+    "analytical-chem"
+   ],
+   "core_source": "専門科目の選択必修（無機化学・有機化学・物理化学・量子化学・機器分析など）",
+   "features": [
+    {
+     "concept": "quantum-materials",
+     "label": "量子力学・量子化学",
+     "departments_with_it": 3,
+     "from": "core"
+    }
+   ],
    "weak_features": [
     {
      "concept": "quantum-materials",
@@ -382,12 +400,32 @@
      "departments_with_it": 3
     }
    ],
-   "standard_type": true,
+   "standard_type": false,
    "shared_with_some": [
     {
      "concept": "math-physics-basics",
      "label": "数学・物理の基礎も必修",
      "departments_with_it": 8
+    },
+    {
+     "concept": "inorganic-chem",
+     "label": "無機化学",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "analytical-chem",
+     "label": "分析化学",
+     "departments_with_it": 7
+    },
+    {
+     "concept": "physical-chem",
+     "label": "物理化学",
+     "departments_with_it": 8
+    },
+    {
+     "concept": "organic-chem",
+     "label": "有機化学",
+     "departments_with_it": 9
     }
    ]
   },
@@ -417,16 +455,35 @@
     "materials-sci",
     "quantum-materials"
    ],
+   "core_tags": [
+    "materials-sci",
+    "quantum-materials"
+   ],
+   "core_source": "選択必修（熱力学・強度学・量子力学・分子科学）",
    "features": [
     {
      "concept": "design-thinking",
      "label": "デザイン思考",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     },
     {
      "concept": "mechanics-basics",
      "label": "力学（質点・剛体）",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
+    },
+    {
+     "concept": "materials-sci",
+     "label": "材料科学（材料の力学・物理・熱力学）",
+     "departments_with_it": 3,
+     "from": "core"
+    },
+    {
+     "concept": "quantum-materials",
+     "label": "量子力学・量子化学",
+     "departments_with_it": 3,
+     "from": "core"
     }
    ],
    "weak_features": [
@@ -491,17 +548,26 @@
     {
      "concept": "bio-basics",
      "label": "生物学の基礎も必修",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     },
     {
      "concept": "design-thinking",
      "label": "デザイン思考",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     },
     {
      "concept": "mechanics-basics",
      "label": "力学（質点・剛体）",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
+    },
+    {
+     "concept": "medical-eng",
+     "label": "医療・生体の工学（生理学・バイオマテリアル）",
+     "departments_with_it": 1,
+     "from": "core"
     }
    ],
    "weak_features": [
@@ -561,7 +627,14 @@
     "chem-eng",
     "organic-chem"
    ],
-   "features": [],
+   "features": [
+    {
+     "concept": "polymer",
+     "label": "高分子化学",
+     "departments_with_it": 2,
+     "from": "core"
+    }
+   ],
    "weak_features": [
     {
      "concept": "polymer",
@@ -569,7 +642,7 @@
      "departments_with_it": 3
     }
    ],
-   "standard_type": true,
+   "standard_type": false,
    "shared_with_some": [
     {
      "concept": "colloquium",
@@ -585,6 +658,26 @@
      "concept": "intro-overview",
      "label": "学科の概論・フロンティア（入口の科目）",
      "departments_with_it": 7
+    },
+    {
+     "concept": "chem-eng",
+     "label": "化学工学（プロセス・反応工学）",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "analytical-chem",
+     "label": "分析化学",
+     "departments_with_it": 7
+    },
+    {
+     "concept": "physical-chem",
+     "label": "物理化学",
+     "departments_with_it": 8
+    },
+    {
+     "concept": "organic-chem",
+     "label": "有機化学",
+     "departments_with_it": 9
     }
    ]
   },
@@ -703,7 +796,8 @@
     {
      "concept": "materials-sci",
      "label": "材料科学（材料の力学・物理・熱力学）",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -872,21 +966,34 @@
    "reference": [],
    "note": "学修案内2025の◎（必修）科目。科学大は全系で「研究プロジェクト」と「学士特定課題研究」が必修。",
    "source_url": "https://www.titech.ac.jp/guide/guide_2025/gakubu1/pdf/26-10.pdf",
+   "core_tags": [
+    "materials-tracks"
+   ],
+   "core_source": "系専門科目の選択必修（セラミックス・金属工学・有機材料工学の実験から選ぶ）",
    "features": [
     {
      "concept": "quantum-materials",
      "label": "量子力学・量子化学",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "materials-sci",
      "label": "材料科学（材料の力学・物理・熱力学）",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     },
     {
      "concept": "research-project",
      "label": "研究プロジェクト（学士課程の研究体験）",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
+    },
+    {
+     "concept": "materials-tracks",
+     "label": "金属・セラミックス・有機材料から実験コースを選ぶ",
+     "departments_with_it": 1,
+     "from": "core"
     }
    ],
    "weak_features": [],
@@ -925,7 +1032,8 @@
     {
      "concept": "research-project",
      "label": "研究プロジェクト（学士課程の研究体験）",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     }
    ],
    "weak_features": [],
