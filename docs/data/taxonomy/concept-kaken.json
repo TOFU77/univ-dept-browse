@@ -2,9 +2,9 @@
  "_meta": {
   "description": "概念→科研費小区分の対応。2026-12-20に全622概念を人手（Claude）で付け直し、overrides.csv に保存（how=manual、空＝学び方の形式でつながない）。自動対応（文字の重なり。how=match:グループ内一致, cross:グループ外の強い一致, group:小区分不明でグループの中区分(mid)だけ, 学び方の形式は空, manual:人手）。要レビュー。",
   "generated_by": "scripts/concept_kaken_map.py",
-  "retrieved": "2026-12-20",
+  "retrieved": "2026-12-21",
   "stats": {
-   "override": 640,
+   "override": 657,
    "match": 0,
    "cross": 0,
    "fallback": 0,
@@ -144,6 +144,39 @@
   "agriculture-food/fieldwork": [],
   "agriculture-food/agri-lab": [],
   "agriculture-food/seminar-thesis": [],
+  "agriculture-food/food-development": [
+   {
+    "code": "38050",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "agriculture-food/dietitian": [
+   {
+    "code": "59040",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "agriculture-food/human-physiology": [
+   {
+    "code": "59040",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "agriculture-food/vet-clinical": [
+   {
+    "code": "42020",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "42010",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
   "applied-chemistry-materials/physical-chem": [
    {
     "code": "32010",
@@ -489,6 +522,18 @@
   "architecture-civil/colloquium": [],
   "architecture-civil/seminar-thesis": [],
   "architecture-civil/research-project": [],
+  "architecture-civil/housing-life": [
+   {
+    "code": "08030",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "23030",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
   "arts/compare-arts": [
    {
     "code": "01060",
@@ -1391,6 +1436,171 @@
   "economics/comprehensive-lecture": [],
   "economics/writing": [],
   "economics/track-choice": [],
+  "economics/household-economics": [
+   {
+    "code": "08030",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "07040",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "economics/public-finance": [
+   {
+    "code": "07050",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "economics/money-banking": [
+   {
+    "code": "07060",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "economics/labor": [
+   {
+    "code": "07050",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "economics/development": [
+   {
+    "code": "07040",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "80010",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "economics/industrial-org": [
+   {
+    "code": "07010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "07040",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "economics/social-policy": [
+   {
+    "code": "08020",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "07050",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "economics/econ-thought": [
+   {
+    "code": "07020",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "economics/japanese-economy": [
+   {
+    "code": "07040",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "economics/area-economy": [
+   {
+    "code": "80010",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "economics/law-econ": [
+   {
+    "code": "05070",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "05020",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "economics/geography": [
+   {
+    "code": "04020",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "04010",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "economics/sme-industry": [
+   {
+    "code": "07080",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "07040",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "economics/public-admin": [
+   {
+    "code": "06010",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "economics/health-econ": [
+   {
+    "code": "58010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "07050",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "economics/agri-food": [
+   {
+    "code": "41010",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "economics/population": [
+   {
+    "code": "08010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "07050",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "economics/english-courses": [],
   "education/edu-foundations": [
    {
     "code": "09010",
@@ -1477,6 +1687,32 @@
    }
   ],
   "education/courses-tracks": [],
+  "education/child-studies": [
+   {
+    "code": "09030",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "education/childcare-training": [
+   {
+    "code": "09030",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "education/children-culture": [
+   {
+    "code": "09030",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "02050",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
   "electrical-electronic/circuits": [
    {
     "code": "21010",
@@ -1956,6 +2192,51 @@
    },
    {
     "code": "08010",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "history-geography/folklore-religion": [
+   {
+    "code": "04030",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "01030",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "home-economics/textile-materials": [
+   {
+    "code": "08030",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "home-economics/apparel-design": [
+   {
+    "code": "08030",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "90010",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "home-economics/clothing-culture": [
+   {
+    "code": "08030",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "home-economics/kansei-ergonomics": [
+   {
+    "code": "08030",
     "score": 1.0,
     "how": "manual"
    }
@@ -2715,6 +2996,31 @@
    }
   ],
   "liberal-arts-interdisciplinary/clusters": [],
+  "liberal-arts-interdisciplinary/area-language": [
+   {
+    "code": "80010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "02100",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "liberal-arts-interdisciplinary/course-core": [],
+  "liberal-arts-interdisciplinary/integrated-seminar": [
+   {
+    "code": "13010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "43040",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
   "mathematics/linear-algebra": [
    {
     "code": "11010",
@@ -4126,6 +4432,18 @@
   "systems-management-eng/colloquium": [],
   "systems-management-eng/seminar-thesis": [],
   "systems-management-eng/research-project": [],
+  "systems-management-eng/project-ladder": [
+   {
+    "code": "25010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "25020",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
   "tourism/tourism-intro": [
    {
     "code": "80020",
@@ -4241,171 +4559,6 @@
     "how": "manual"
    }
   ],
-  "welfare-community/faculty-intro": [],
-  "agriculture-food/food-development": [
-   {
-    "code": "38050",
-    "score": 1.0,
-    "how": "manual"
-   }
-  ],
-  "agriculture-food/dietitian": [
-   {
-    "code": "59040",
-    "score": 1.0,
-    "how": "manual"
-   }
-  ],
-  "agriculture-food/human-physiology": [
-   {
-    "code": "59040",
-    "score": 1.0,
-    "how": "manual"
-   }
-  ],
-  "home-economics/textile-materials": [
-   {
-    "code": "08030",
-    "score": 1.0,
-    "how": "manual"
-   }
-  ],
-  "home-economics/apparel-design": [
-   {
-    "code": "08030",
-    "score": 1.0,
-    "how": "manual"
-   },
-   {
-    "code": "90010",
-    "score": 1.0,
-    "how": "manual"
-   }
-  ],
-  "home-economics/clothing-culture": [
-   {
-    "code": "08030",
-    "score": 1.0,
-    "how": "manual"
-   }
-  ],
-  "home-economics/kansei-ergonomics": [
-   {
-    "code": "08030",
-    "score": 1.0,
-    "how": "manual"
-   }
-  ],
-  "economics/household-economics": [
-   {
-    "code": "08030",
-    "score": 1.0,
-    "how": "manual"
-   },
-   {
-    "code": "07040",
-    "score": 1.0,
-    "how": "manual"
-   }
-  ],
-  "education/child-studies": [
-   {
-    "code": "09030",
-    "score": 1.0,
-    "how": "manual"
-   }
-  ],
-  "education/childcare-training": [
-   {
-    "code": "09030",
-    "score": 1.0,
-    "how": "manual"
-   }
-  ],
-  "education/children-culture": [
-   {
-    "code": "09030",
-    "score": 1.0,
-    "how": "manual"
-   },
-   {
-    "code": "02050",
-    "score": 1.0,
-    "how": "manual"
-   }
-  ],
-  "architecture-civil/housing-life": [
-   {
-    "code": "08030",
-    "score": 1.0,
-    "how": "manual"
-   },
-   {
-    "code": "23030",
-    "score": 1.0,
-    "how": "manual"
-   }
-  ],
-  "history-geography/folklore-religion": [
-   {
-    "code": "04030",
-    "score": 1.0,
-    "how": "manual"
-   },
-   {
-    "code": "01030",
-    "score": 1.0,
-    "how": "manual"
-   }
-  ],
-  "systems-management-eng/project-ladder": [
-   {
-    "code": "25010",
-    "score": 1.0,
-    "how": "manual"
-   },
-   {
-    "code": "25020",
-    "score": 1.0,
-    "how": "manual"
-   }
-  ],
-  "agriculture-food/vet-clinical": [
-   {
-    "code": "42020",
-    "score": 1.0,
-    "how": "manual"
-   },
-   {
-    "code": "42010",
-    "score": 1.0,
-    "how": "manual"
-   }
-  ],
-  "liberal-arts-interdisciplinary/area-language": [
-   {
-    "code": "80010",
-    "score": 1.0,
-    "how": "manual"
-   },
-   {
-    "code": "02100",
-    "score": 1.0,
-    "how": "manual"
-   }
-  ],
-  "liberal-arts-interdisciplinary/course-core": [],
-  "liberal-arts-interdisciplinary/integrated-seminar": [
-   {
-    "code": "13010",
-    "score": 1.0,
-    "how": "manual"
-   },
-   {
-    "code": "43040",
-    "score": 1.0,
-    "how": "manual"
-   }
-  ]
+  "welfare-community/faculty-intro": []
  }
 }

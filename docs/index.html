@@ -125,6 +125,10 @@ main{display:grid;grid-template-columns:minmax(118px,38%) 1fr;min-height:0}
 .labels{display:flex;flex-wrap:wrap;gap:5px}
 .lab{border:0;border-radius:4px;padding:4px 8px;font-size:13px;cursor:pointer;line-height:1.3;text-align:left}
 .lab.feature{background:var(--rose);color:#fff}
+.lab.feature.core{background:none;color:#f2a0b8;outline:1.5px dashed var(--rose);outline-offset:-1.5px}
+.lab.cross{background:none;color:var(--aqua);border:1px solid var(--aqua)}
+.xfr{display:flex;flex-wrap:wrap;align-items:center;gap:4px;margin:4px 0}
+.xff{font-size:11px;color:var(--fg2);margin-right:2px}
 .lab.weak{background:var(--cream);color:var(--ink)}
 .lab.shared{background:var(--aqua);color:var(--ink)}
 .lab.base{background:var(--paper);color:var(--ink)}
@@ -481,9 +485,15 @@ function renderDetail(d){
     if(!(d[k]||[]).length) continue;
     h += `<div class="blk"><h3>${title}</h3><div class="labels">` + d[k].map(c=>{
       const n=(state.holders[d.group_id+"|"+c]||[]).length;
-      return `<button class="lab ${cls}" data-c="${c}" data-g="${d.group_id}" data-kind="${title}">${labelOf(d.group_id,c)}<span class="n">${n}</span></button>`;}).join("") + `</div></div>`;
+      const core = k==="features" && (d.features_from_core||[]).includes(c);
+      return `<button class="lab ${cls}${core?" core":""}" data-c="${c}" data-g="${d.group_id}" data-kind="${title}">${labelOf(d.group_id,c)}<span class="n">${n}</span></button>`;}).join("") + `</div></div>`;
   }
-  if(d.required?.length) h += `<div class="blk"><details><summary>根拠（必修科目）</summary><ul>${d.required.map(r=>`<li>${r}</li>`).join("")}</ul></details></div>`;
+  // 学部を跨いだ特色: 科研費の分野をものさしに、この分野の学科ではふつう学ばない他分野の要素
+  if(d.cross_features?.length){
+    h += `<div class="blk"><h3>学部を跨いだ特色（他の分野の要素）</h3><div class="xf">` + d.cross_features.map(x=>
+      `<div class="xfr"><span class="xff">${x.field}</span>` + x.concepts.map(c=>`<button class="lab cross" data-c="${c}" data-g="${d.group_id}" data-kind="学部を跨いだ特色（${x.field}の要素）">${labelOf(d.group_id,c)}</button>`).join("") + `</div>`).join("") + `</div></div>`;
+  }
+  if(d.required?.length) h += `<div class="blk"><details><summary>根拠（必修科目${d.core_source?"・科目群":""}）</summary><ul>${d.required.map(r=>`<li>${r}</li>`).join("")}${d.core_source?`<li>科目群（点線の特色）: ${d.core_source}</li>`:""}</ul></details></div>`;
   if(d.national_top10.length || d.research_focus.length){
     h += `<div class="blk"><h3>研究の厚み（科研費・大学全体の分野）</h3>`;
     h += d.national_top10.map(x=>`<span class="badge">全国上位10　${x}</span>`).join("");
@@ -516,7 +526,7 @@ function showPop(gid,c,kind){
     more.append(box);
   }
   const hs = state.holders[gid+"|"+c]||[];
-  $("#popWho").textContent = `この分野でこれを全員が学ぶ学科（${hs.length}）: ` + hs.map(d=>`${d.university_name.replace("大学","")} ${d.department}`).join("、");
+  $("#popWho").textContent = `この分野でこれを学ぶ学科（必修・選択必修の科目群、${hs.length}）: ` + hs.map(d=>`${d.university_name.replace("大学","")} ${d.department}`).join("、");
   $("#pop").classList.add("show");
 }
 

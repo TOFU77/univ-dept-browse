@@ -28,7 +28,24 @@
   "comprehensive-lecture": "学科総合講座（多分野の入門を全員で）",
   "writing": "学術的文章の作成",
   "track-choice": "コース・主専攻分野を選ぶ仕組み",
-  "household-economics": "生活経済・家庭経営"
+  "household-economics": "生活経済・家庭経営",
+  "public-finance": "財政学・租税論",
+  "money-banking": "金融論・ファイナンス",
+  "labor": "労働経済学",
+  "development": "開発経済学",
+  "industrial-org": "産業組織論",
+  "social-policy": "社会政策・社会保障",
+  "econ-thought": "経済学史・社会思想史",
+  "japanese-economy": "日本経済論",
+  "area-economy": "地域研究としての各国経済（アジア・米国・EU）",
+  "law-econ": "経済法・租税法",
+  "geography": "経済地理学・GIS（空間経済）",
+  "sme-industry": "中小企業・協同組合・地域産業",
+  "public-admin": "行政学・地方自治",
+  "health-econ": "健康経済学",
+  "agri-food": "食料・農業経済学",
+  "population": "人口論・人口分析",
+  "english-courses": "英語で学ぶ専門科目群"
  },
  "departments": [
   {
@@ -48,7 +65,13 @@
     "accounting-finance",
     "econ-history"
    ],
-   "source_url": "https://www.student.e.u-tokyo.ac.jp/gakubu/gakububinran2025.pdf"
+   "source_url": "https://www.student.e.u-tokyo.ac.jp/gakubu/gakububinran2025.pdf",
+   "core_tags": [
+    "econ-thought",
+    "econometrics",
+    "money-banking"
+   ],
+   "core_source": "学部便覧の専門科目1・2（選択必修）"
   },
   {
    "university": "utokyo",
@@ -68,7 +91,12 @@
     "actuarial",
     "ict"
    ],
-   "source_url": "https://www.student.e.u-tokyo.ac.jp/gakubu/gakububinran2025.pdf"
+   "source_url": "https://www.student.e.u-tokyo.ac.jp/gakubu/gakububinran2025.pdf",
+   "core_tags": [
+    "money-banking",
+    "econometrics"
+   ],
+   "core_source": "学部便覧の専門科目4（選択必修）"
   },
   {
    "university": "hitotsubashi",
@@ -112,7 +140,11 @@
     "DEEP（データ駆動型分析）",
     "FACTS（フィールドワーク）"
    ],
-   "source_url": "https://www.keio.ac.jp/ja/econ/department/economics/curriculum-hiyoshi/"
+   "source_url": "https://www.keio.ac.jp/ja/econ/department/economics/curriculum-hiyoshi/",
+   "core_tags": [
+    "japanese-economy"
+   ],
+   "core_source": "履修タイプBの1年必修"
   },
   {
    "university": "sophia",
@@ -135,7 +167,20 @@
     "経済学英語特修プログラム",
     "SPSF（英語学位）"
    ],
-   "source_url": "https://piloti.sophia.ac.jp/assets/uploads/2026/03/b64b684a4ff8b1697f889eb826cae6d2.pdf"
+   "source_url": "https://piloti.sophia.ac.jp/assets/uploads/2026/03/b64b684a4ff8b1697f889eb826cae6d2.pdf",
+   "core_tags": [
+    "labor",
+    "public-finance",
+    "money-banking",
+    "development",
+    "industrial-org",
+    "social-policy",
+    "econometrics",
+    "english-courses",
+    "environment",
+    "international"
+   ],
+   "core_source": "履修要覧の学科科目B群（選択必修）"
   },
   {
    "university": "rikkyo",
@@ -150,7 +195,17 @@
     "macro",
     "political-economy"
    ],
-   "source_url": "https://www.rikkyo.ac.jp/about/disclosure/educational_policy/qo9edr000000ebml-att/economics_department_01.pdf"
+   "source_url": "https://www.rikkyo.ac.jp/about/disclosure/educational_policy/qo9edr000000ebml-att/economics_department_01.pdf",
+   "core_tags": [
+    "public-finance",
+    "money-banking",
+    "econ-thought",
+    "japanese-economy",
+    "econometrics",
+    "geography",
+    "law-econ"
+   ],
+   "core_source": "カリキュラム・マップの基本選択科目"
   },
   {
    "university": "rikkyo",
@@ -165,7 +220,16 @@
     "political-economy",
     "policy-analysis"
    ],
-   "source_url": "https://www.rikkyo.ac.jp/about/disclosure/educational_policy/qo9edr000000ebml-att/economics_department_02.pdf"
+   "source_url": "https://www.rikkyo.ac.jp/about/disclosure/educational_policy/qo9edr000000ebml-att/economics_department_02.pdf",
+   "core_tags": [
+    "public-finance",
+    "social-policy",
+    "environment",
+    "public-admin",
+    "law-econ",
+    "public-regional"
+   ],
+   "core_source": "カリキュラム・マップの基本選択科目"
   },
   {
    "university": "chuo",
@@ -184,7 +248,18 @@
     "econ-history",
     "political-economy"
    ],
-   "source_url": "https://www.chuo-u.ac.jp/uploads/2026/03/academics_faculties_economics_guide_curriculum_01.pdf"
+   "source_url": "https://www.chuo-u.ac.jp/uploads/2026/03/academics_faculties_economics_guide_curriculum_01.pdf",
+   "core_tags": [
+    "econ-thought",
+    "public-finance",
+    "money-banking",
+    "social-policy",
+    "japanese-economy",
+    "industrial-org",
+    "econometrics",
+    "international"
+   ],
+   "core_source": "カリキュラムマップの学科基本科目（選択必修）"
   },
   {
    "university": "chuo",
@@ -201,7 +276,15 @@
     "ict",
     "accounting-finance"
    ],
-   "source_url": "https://www.chuo-u.ac.jp/uploads/2026/03/academics_faculties_economics_guide_curriculum_02.pdf"
+   "source_url": "https://www.chuo-u.ac.jp/uploads/2026/03/academics_faculties_economics_guide_curriculum_02.pdf",
+   "core_tags": [
+    "industrial-org",
+    "geography",
+    "sme-industry",
+    "labor",
+    "econ-thought"
+   ],
+   "core_source": "カリキュラムマップの学科基本科目（選択必修）"
   },
   {
    "university": "chuo",
@@ -217,7 +300,15 @@
     "macro",
     "international"
    ],
-   "source_url": "https://www.chuo-u.ac.jp/uploads/2026/03/academics_faculties_economics_guide_curriculum_03.pdf"
+   "source_url": "https://www.chuo-u.ac.jp/uploads/2026/03/academics_faculties_economics_guide_curriculum_03.pdf",
+   "core_tags": [
+    "development",
+    "area-economy",
+    "english-courses",
+    "money-banking",
+    "econ-thought"
+   ],
+   "core_source": "カリキュラムマップの学科基本科目（選択必修）"
   },
   {
    "university": "chuo",
@@ -235,7 +326,15 @@
     "environment",
     "policy-analysis"
    ],
-   "source_url": "https://www.chuo-u.ac.jp/uploads/2026/03/academics_faculties_economics_guide_curriculum_04.pdf"
+   "source_url": "https://www.chuo-u.ac.jp/uploads/2026/03/academics_faculties_economics_guide_curriculum_04.pdf",
+   "core_tags": [
+    "public-admin",
+    "social-policy",
+    "health-econ",
+    "public-finance",
+    "econ-thought"
+   ],
+   "core_source": "カリキュラムマップの学科基本科目（選択必修）"
   },
   {
    "university": "waseda",
@@ -278,7 +377,19 @@
     "comprehensive-lecture",
     "track-choice"
    ],
-   "source_url": "https://www.meiji.ac.jp/koho/guidebook/undergraduate/2027_03_seikei.pdf"
+   "source_url": "https://www.meiji.ac.jp/koho/guidebook/undergraduate/2027_03_seikei.pdf",
+   "core_tags": [
+    "money-banking",
+    "public-finance",
+    "agri-food",
+    "sme-industry",
+    "population",
+    "labor",
+    "development",
+    "industrial-org",
+    "environment"
+   ],
+   "core_source": "ガイドブックの経済学コースの科目パッケージ（国際経済系・財政金融系・総合経済政策系）"
   },
   {
    "university": "aoyama",
@@ -298,7 +409,12 @@
     "math",
     "track-choice"
    ],
-   "source_url": "https://www.aoyama.ac.jp/wp-content/uploads/2026/03/2026授業要覧-経済学部.pdf"
+   "source_url": "https://www.aoyama.ac.jp/wp-content/uploads/2026/03/2026授業要覧-経済学部.pdf",
+   "core_tags": [
+    "econ-thought",
+    "econometrics"
+   ],
+   "core_source": "授業要覧の3コース（理論・数量、応用経済、歴史・思想）"
   },
   {
    "university": "aoyama",
@@ -317,7 +433,11 @@
     "comprehensive-lecture",
     "track-choice"
    ],
-   "source_url": "https://www.aoyama.ac.jp/wp-content/uploads/2026/03/2026授業要覧-経済学部.pdf"
+   "source_url": "https://www.aoyama.ac.jp/wp-content/uploads/2026/03/2026授業要覧-経済学部.pdf",
+   "core_tags": [
+    "geography"
+   ],
+   "core_source": "授業要覧の指定科目（GIS）"
   },
   {
    "university": "aoyama",
@@ -338,7 +458,11 @@
     "track-choice"
    ],
    "note": "A群のうちどれが必修かは元資料の太字で示され、取得テキストでは判別できなかった。",
-   "source_url": "https://www.aoyama.ac.jp/wp-content/uploads/2026/03/2026授業要覧-国際政治経済学部.pdf"
+   "source_url": "https://www.aoyama.ac.jp/wp-content/uploads/2026/03/2026授業要覧-国際政治経済学部.pdf",
+   "core_tags": [
+    "development"
+   ],
+   "core_source": "授業要覧のA群（開発経済学入門）"
   },
   {
    "university": "hosei",
@@ -393,7 +517,11 @@
     "ict"
    ],
    "note": "2018年度入学者用の履修要覧。最新版で要確認。",
-   "source_url": "https://www.univ.gakushuin.ac.jp/life/685cbb95cf7a3a703d65b533b83bec57cdec098d.pdf"
+   "source_url": "https://www.univ.gakushuin.ac.jp/life/685cbb95cf7a3a703d65b533b83bec57cdec098d.pdf",
+   "core_tags": [
+    "english-courses"
+   ],
+   "core_source": "選択必修（英語で学ぶ経済学）"
   },
   {
    "university": "jwu",

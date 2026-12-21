@@ -52,6 +52,9 @@ def basic(uid, faculty, department, gid):
 _adm_path = os.path.join(ROOT, "data/admissions/by-department.json")
 adm = J("data/admissions/by-department.json")["departments"] if os.path.exists(_adm_path) else {}
 
+# 学部を跨いだ特色（scripts/curriculum_cross.py）
+_cp = os.path.join(ROOT, "data/curriculum/cross-features.json")
+cross = J("data/curriculum/cross-features.json")["departments"] if os.path.exists(_cp) else {}
 rows = []
 for f in sorted(glob.glob(os.path.join(ROOT, "data/curriculum/*.features.json"))):
     gid = os.path.basename(f)[: -len(".features.json")]
@@ -71,6 +74,11 @@ for f in sorted(glob.glob(os.path.join(ROOT, "data/curriculum/*.features.json"))
             # 必修のない学科（weak_tags のみ）も、土台にあたる分野は「グループ共通の土台」に出す
             "group_base": [x["concept"] for x in base if x["concept"] in (d.get("tags") or d.get("weak_tags") or [])],
             "features": [x["concept"] for x in ft.get("features", [])],
+            # 選択必修・学科基幹の科目群から拾った特色（features の中で必修でないもの）
+            "features_from_core": [x["concept"] for x in ft.get("features", []) if x.get("from") == "core"],
+            "cross_features": [{"field": c["field"], "departments_with_field": c["departments_with_field"],
+                                "concepts": [x["concept"] for x in c["concepts"]]}
+                               for c in cross.get(f'{d["university"]}|{d["faculty"]}|{d["department"]}', [])],
             "weak_features": [x["concept"] for x in ft.get("weak_features", [])],
             "standard_type": ft.get("standard_type", False) if d.get("tags") else None,
             # 弱いタグのうち土台・弱い特色に出ないものは「一部と共通」に出す（必修タグがある学科も同様。ICUのメジャーなど）
@@ -80,6 +88,7 @@ for f in sorted(glob.glob(os.path.join(ROOT, "data/curriculum/*.features.json"))
                 and t not in {x["concept"] for x in ft.get("shared_with_some", [])}
                 and t not in (d.get("tags") or [])],
             "required": d.get("required", []),
+            "core_source": d.get("core_source"),
             "research_focus": [x["name"] for x in rs.get("university_focus", [])],
             "national_top10": [f'{x["name"]}（{x["rank"]}位）' for x in rs.get("national_top10", [])],
             "note": d.get("note"), "source_url": d.get("source_url"),
@@ -101,7 +110,7 @@ CONCEPT_COLS = {"group_base": "グループ共通の土台", "features": "特色
 HEAD = {"group_id": "グループID", "group_name": "グループ", "university": "大学ID", "university_name": "大学", "faculty": "学部",
         "department": "学科", "year": "資料年度", "status": "データ状況", "standard_type": "標準型", "required": "根拠（必修科目）",
         "research_focus": "大学内の重点研究分野", "national_top10": "全国上位10", "note": "注記", "source_url": "出典",
-        "faculty_page": "学部ページ", "researcher_search": "研究者検索（KAKEN）", "admissions": "入試・学生・進路（Kei-Net）", "basic": "基礎データ", **CONCEPT_COLS}
+        "faculty_page": "学部ページ", "researcher_search": "研究者検索（KAKEN）", "admissions": "入試・学生・進路（Kei-Net）", "basic": "基礎データ", "features_from_core": "特色のうち科目群から", "cross_features": "学部を跨いだ特色", **CONCEPT_COLS}
 STATUS = {"required": "必修から抽出", "weak_only": "弱い特色のみ", "no_data": "未取得"}
 with open(os.path.join(ROOT, "data/export/catalog.csv"), "w", encoding="utf-8-sig", newline="") as fp:
     cols = list(rows[0].keys())
@@ -113,6 +122,8 @@ with open(os.path.join(ROOT, "data/export/catalog.csv"), "w", encoding="utf-8-si
             v = r[c]
             if c in CONCEPT_COLS: v = [g.get(x, {}).get("label", x) for x in v]
             if c == "status": v = STATUS.get(v, v)
+            if c == "features_from_core": v = [g.get(x, {}).get("label", x) for x in v]
+            if c == "cross_features": v = [f'{x["field"]}（' + "・".join(g.get(t, {}).get("label", t) for t in x["concepts"]) + "）" for x in v]
             if c == "standard_type": v = {True: "標準型", False: "", None: ""}[v]
             if c == "admissions":
                 a = v or {}; b = a.get("border") or {}; st = a.get("students") or {}; pr = a.get("progress") or {}; se = a.get("selection") or {}

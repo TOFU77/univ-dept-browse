@@ -28,7 +28,24 @@
   "comprehensive-lecture": "学科総合講座（多分野の入門を全員で）",
   "writing": "学術的文章の作成",
   "track-choice": "コース・主専攻分野を選ぶ仕組み",
-  "household-economics": "生活経済・家庭経営"
+  "household-economics": "生活経済・家庭経営",
+  "public-finance": "財政学・租税論",
+  "money-banking": "金融論・ファイナンス",
+  "labor": "労働経済学",
+  "development": "開発経済学",
+  "industrial-org": "産業組織論",
+  "social-policy": "社会政策・社会保障",
+  "econ-thought": "経済学史・社会思想史",
+  "japanese-economy": "日本経済論",
+  "area-economy": "地域研究としての各国経済（アジア・米国・EU）",
+  "law-econ": "経済法・租税法",
+  "geography": "経済地理学・GIS（空間経済）",
+  "sme-industry": "中小企業・協同組合・地域産業",
+  "public-admin": "行政学・地方自治",
+  "health-econ": "健康経済学",
+  "agri-food": "食料・農業経済学",
+  "population": "人口論・人口分析",
+  "english-courses": "英語で学ぶ専門科目群"
  },
  "departments": [
   {
@@ -49,16 +66,24 @@
     "econ-history"
    ],
    "source_url": "https://www.student.e.u-tokyo.ac.jp/gakubu/gakububinran2025.pdf",
+   "core_tags": [
+    "econ-thought",
+    "econometrics",
+    "money-banking"
+   ],
+   "core_source": "学部便覧の専門科目1・2（選択必修）",
    "features": [
     {
      "concept": "accounting-finance",
      "label": "会計・ファイナンス・経営",
-     "departments_with_it": 4
+     "departments_with_it": 4,
+     "from": "required"
     },
     {
      "concept": "game-theory",
      "label": "ゲーム理論・制度設計",
-     "departments_with_it": 4
+     "departments_with_it": 4,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -73,6 +98,21 @@
      "concept": "stats",
      "label": "統計学",
      "departments_with_it": 10
+    },
+    {
+     "concept": "econ-thought",
+     "label": "経済学史・社会思想史",
+     "departments_with_it": 7
+    },
+    {
+     "concept": "econometrics",
+     "label": "計量経済学を基礎段階で学ぶ",
+     "departments_with_it": 7
+    },
+    {
+     "concept": "money-banking",
+     "label": "金融論・ファイナンス",
+     "departments_with_it": 7
     }
    ]
   },
@@ -95,21 +135,29 @@
     "ict"
    ],
    "source_url": "https://www.student.e.u-tokyo.ac.jp/gakubu/gakububinran2025.pdf",
+   "core_tags": [
+    "money-banking",
+    "econometrics"
+   ],
+   "core_source": "学部便覧の専門科目4（選択必修）",
    "features": [
     {
      "concept": "actuarial",
      "label": "保険数理・デリバティブ・リスク管理",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "accounting-finance",
      "label": "会計・ファイナンス・経営",
-     "departments_with_it": 4
+     "departments_with_it": 4,
+     "from": "required"
     },
     {
      "concept": "game-theory",
      "label": "ゲーム理論・制度設計",
-     "departments_with_it": 4
+     "departments_with_it": 4,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -124,6 +172,16 @@
      "concept": "stats",
      "label": "統計学",
      "departments_with_it": 10
+    },
+    {
+     "concept": "econometrics",
+     "label": "計量経済学を基礎段階で学ぶ",
+     "departments_with_it": 7
+    },
+    {
+     "concept": "money-banking",
+     "label": "金融論・ファイナンス",
+     "departments_with_it": 7
     }
    ]
   },
@@ -151,12 +209,14 @@
     {
      "concept": "econometrics",
      "label": "計量経済学を基礎段階で学ぶ",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "seminar-thesis",
      "label": "ゼミと卒業論文が必修",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -201,11 +261,22 @@
     "FACTS（フィールドワーク）"
    ],
    "source_url": "https://www.keio.ac.jp/ja/econ/department/economics/curriculum-hiyoshi/",
+   "core_tags": [
+    "japanese-economy"
+   ],
+   "core_source": "履修タイプBの1年必修",
    "features": [
     {
      "concept": "two-entrances",
      "label": "数学先習か歴史・実態先習かを選ぶ入口",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
+    },
+    {
+     "concept": "japanese-economy",
+     "label": "日本経済論",
+     "departments_with_it": 3,
+     "from": "core"
     }
    ],
    "weak_features": [],
@@ -250,21 +321,49 @@
     "SPSF（英語学位）"
    ],
    "source_url": "https://piloti.sophia.ac.jp/assets/uploads/2026/03/b64b684a4ff8b1697f889eb826cae6d2.pdf",
+   "core_tags": [
+    "labor",
+    "public-finance",
+    "money-banking",
+    "development",
+    "industrial-org",
+    "social-policy",
+    "econometrics",
+    "english-courses",
+    "environment",
+    "international"
+   ],
+   "core_source": "履修要覧の学科科目B群（選択必修）",
    "features": [
     {
      "concept": "english-entry",
      "label": "経済学の入口を英語で学ぶ",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     },
     {
      "concept": "accounting-finance",
      "label": "会計・ファイナンス・経営",
-     "departments_with_it": 4
+     "departments_with_it": 4,
+     "from": "required"
     },
     {
      "concept": "game-theory",
      "label": "ゲーム理論・制度設計",
-     "departments_with_it": 4
+     "departments_with_it": 4,
+     "from": "required"
+    },
+    {
+     "concept": "english-courses",
+     "label": "英語で学ぶ専門科目群",
+     "departments_with_it": 3,
+     "from": "core"
+    },
+    {
+     "concept": "labor",
+     "label": "労働経済学",
+     "departments_with_it": 3,
+     "from": "core"
     }
    ],
    "weak_features": [],
@@ -274,6 +373,26 @@
      "concept": "math",
      "label": "経済数学を全員が学ぶ",
      "departments_with_it": 6
+    },
+    {
+     "concept": "international",
+     "label": "国際経済・開発",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "public-finance",
+     "label": "財政学・租税論",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "econometrics",
+     "label": "計量経済学を基礎段階で学ぶ",
+     "departments_with_it": 7
+    },
+    {
+     "concept": "money-banking",
+     "label": "金融論・ファイナンス",
+     "departments_with_it": 7
     }
    ]
   },
@@ -291,16 +410,66 @@
     "political-economy"
    ],
    "source_url": "https://www.rikkyo.ac.jp/about/disclosure/educational_policy/qo9edr000000ebml-att/economics_department_01.pdf",
+   "core_tags": [
+    "public-finance",
+    "money-banking",
+    "econ-thought",
+    "japanese-economy",
+    "econometrics",
+    "geography",
+    "law-econ"
+   ],
+   "core_source": "カリキュラム・マップの基本選択科目",
    "features": [
     {
      "concept": "political-economy",
      "label": "社会経済学・マルクス経済学の視点",
-     "departments_with_it": 4
+     "departments_with_it": 4,
+     "from": "required"
+    },
+    {
+     "concept": "law-econ",
+     "label": "経済法・租税法",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "geography",
+     "label": "経済地理学・GIS（空間経済）",
+     "departments_with_it": 3,
+     "from": "core"
+    },
+    {
+     "concept": "japanese-economy",
+     "label": "日本経済論",
+     "departments_with_it": 3,
+     "from": "core"
     }
    ],
    "weak_features": [],
    "standard_type": false,
-   "shared_with_some": []
+   "shared_with_some": [
+    {
+     "concept": "public-finance",
+     "label": "財政学・租税論",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "econ-thought",
+     "label": "経済学史・社会思想史",
+     "departments_with_it": 7
+    },
+    {
+     "concept": "econometrics",
+     "label": "計量経済学を基礎段階で学ぶ",
+     "departments_with_it": 7
+    },
+    {
+     "concept": "money-banking",
+     "label": "金融論・ファイナンス",
+     "departments_with_it": 7
+    }
+   ]
   },
   {
    "university": "rikkyo",
@@ -316,21 +485,56 @@
     "policy-analysis"
    ],
    "source_url": "https://www.rikkyo.ac.jp/about/disclosure/educational_policy/qo9edr000000ebml-att/economics_department_02.pdf",
+   "core_tags": [
+    "public-finance",
+    "social-policy",
+    "environment",
+    "public-admin",
+    "law-econ",
+    "public-regional"
+   ],
+   "core_source": "カリキュラム・マップの基本選択科目",
    "features": [
     {
      "concept": "policy-analysis",
      "label": "政策分析",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     },
     {
      "concept": "political-economy",
      "label": "社会経済学・マルクス経済学の視点",
-     "departments_with_it": 4
+     "departments_with_it": 4,
+     "from": "required"
+    },
+    {
+     "concept": "law-econ",
+     "label": "経済法・租税法",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "public-admin",
+     "label": "行政学・地方自治",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "public-regional",
+     "label": "公共経済・地域経済",
+     "departments_with_it": 3,
+     "from": "core"
     }
    ],
    "weak_features": [],
    "standard_type": false,
-   "shared_with_some": []
+   "shared_with_some": [
+    {
+     "concept": "public-finance",
+     "label": "財政学・租税論",
+     "departments_with_it": 6
+    }
+   ]
   },
   {
    "university": "chuo",
@@ -350,11 +554,41 @@
     "political-economy"
    ],
    "source_url": "https://www.chuo-u.ac.jp/uploads/2026/03/academics_faculties_economics_guide_curriculum_01.pdf",
+   "core_tags": [
+    "econ-thought",
+    "public-finance",
+    "money-banking",
+    "social-policy",
+    "japanese-economy",
+    "industrial-org",
+    "econometrics",
+    "international"
+   ],
+   "core_source": "カリキュラムマップの学科基本科目（選択必修）",
    "features": [
     {
      "concept": "political-economy",
      "label": "社会経済学・マルクス経済学の視点",
-     "departments_with_it": 4
+     "departments_with_it": 4,
+     "from": "required"
+    },
+    {
+     "concept": "japanese-economy",
+     "label": "日本経済論",
+     "departments_with_it": 3,
+     "from": "core"
+    },
+    {
+     "concept": "industrial-org",
+     "label": "産業組織論",
+     "departments_with_it": 4,
+     "from": "core"
+    },
+    {
+     "concept": "social-policy",
+     "label": "社会政策・社会保障",
+     "departments_with_it": 4,
+     "from": "core"
     }
    ],
    "weak_features": [],
@@ -369,6 +603,31 @@
      "concept": "stats",
      "label": "統計学",
      "departments_with_it": 10
+    },
+    {
+     "concept": "international",
+     "label": "国際経済・開発",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "public-finance",
+     "label": "財政学・租税論",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "econ-thought",
+     "label": "経済学史・社会思想史",
+     "departments_with_it": 7
+    },
+    {
+     "concept": "econometrics",
+     "label": "計量経済学を基礎段階で学ぶ",
+     "departments_with_it": 7
+    },
+    {
+     "concept": "money-banking",
+     "label": "金融論・ファイナンス",
+     "departments_with_it": 7
     }
    ]
   },
@@ -388,11 +647,44 @@
     "accounting-finance"
    ],
    "source_url": "https://www.chuo-u.ac.jp/uploads/2026/03/academics_faculties_economics_guide_curriculum_02.pdf",
+   "core_tags": [
+    "industrial-org",
+    "geography",
+    "sme-industry",
+    "labor",
+    "econ-thought"
+   ],
+   "core_source": "カリキュラムマップの学科基本科目（選択必修）",
    "features": [
     {
      "concept": "accounting-finance",
      "label": "会計・ファイナンス・経営",
-     "departments_with_it": 4
+     "departments_with_it": 4,
+     "from": "required"
+    },
+    {
+     "concept": "sme-industry",
+     "label": "中小企業・協同組合・地域産業",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "geography",
+     "label": "経済地理学・GIS（空間経済）",
+     "departments_with_it": 3,
+     "from": "core"
+    },
+    {
+     "concept": "labor",
+     "label": "労働経済学",
+     "departments_with_it": 3,
+     "from": "core"
+    },
+    {
+     "concept": "industrial-org",
+     "label": "産業組織論",
+     "departments_with_it": 4,
+     "from": "core"
     }
    ],
    "weak_features": [],
@@ -402,6 +694,11 @@
      "concept": "ict",
      "label": "情報処理・データ・プログラミング",
      "departments_with_it": 5
+    },
+    {
+     "concept": "econ-thought",
+     "label": "経済学史・社会思想史",
+     "departments_with_it": 7
     }
    ]
   },
@@ -420,16 +717,54 @@
     "international"
    ],
    "source_url": "https://www.chuo-u.ac.jp/uploads/2026/03/academics_faculties_economics_guide_curriculum_03.pdf",
+   "core_tags": [
+    "development",
+    "area-economy",
+    "english-courses",
+    "money-banking",
+    "econ-thought"
+   ],
+   "core_source": "カリキュラムマップの学科基本科目（選択必修）",
    "features": [
     {
      "concept": "international",
      "label": "国際経済・開発",
-     "departments_with_it": 3
+     "departments_with_it": 3,
+     "from": "required"
+    },
+    {
+     "concept": "area-economy",
+     "label": "地域研究としての各国経済（アジア・米国・EU）",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "english-courses",
+     "label": "英語で学ぶ専門科目群",
+     "departments_with_it": 3,
+     "from": "core"
+    },
+    {
+     "concept": "development",
+     "label": "開発経済学",
+     "departments_with_it": 4,
+     "from": "core"
     }
    ],
    "weak_features": [],
    "standard_type": false,
-   "shared_with_some": []
+   "shared_with_some": [
+    {
+     "concept": "econ-thought",
+     "label": "経済学史・社会思想史",
+     "departments_with_it": 7
+    },
+    {
+     "concept": "money-banking",
+     "label": "金融論・ファイナンス",
+     "departments_with_it": 7
+    }
+   ]
   },
   {
    "university": "chuo",
@@ -448,26 +783,60 @@
     "policy-analysis"
    ],
    "source_url": "https://www.chuo-u.ac.jp/uploads/2026/03/academics_faculties_economics_guide_curriculum_04.pdf",
+   "core_tags": [
+    "public-admin",
+    "social-policy",
+    "health-econ",
+    "public-finance",
+    "econ-thought"
+   ],
+   "core_source": "カリキュラムマップの学科基本科目（選択必修）",
    "features": [
     {
      "concept": "environment",
      "label": "環境経済・環境科学",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "policy-analysis",
      "label": "政策分析",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     },
     {
      "concept": "public-regional",
      "label": "公共経済・地域経済",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
+    },
+    {
+     "concept": "health-econ",
+     "label": "健康経済学",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "public-admin",
+     "label": "行政学・地方自治",
+     "departments_with_it": 2,
+     "from": "core"
     }
    ],
    "weak_features": [],
    "standard_type": false,
-   "shared_with_some": []
+   "shared_with_some": [
+    {
+     "concept": "public-finance",
+     "label": "財政学・租税論",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "econ-thought",
+     "label": "経済学史・社会思想史",
+     "departments_with_it": 7
+    }
+   ]
   },
   {
    "university": "waseda",
@@ -497,17 +866,20 @@
     {
      "concept": "writing",
      "label": "学術的文章の作成",
-     "departments_with_it": 1
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "politics",
      "label": "政治学・公共哲学を併せて学ぶ",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     },
     {
      "concept": "game-theory",
      "label": "ゲーム理論・制度設計",
-     "departments_with_it": 4
+     "departments_with_it": 4,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -542,11 +914,48 @@
     "track-choice"
    ],
    "source_url": "https://www.meiji.ac.jp/koho/guidebook/undergraduate/2027_03_seikei.pdf",
+   "core_tags": [
+    "money-banking",
+    "public-finance",
+    "agri-food",
+    "sme-industry",
+    "population",
+    "labor",
+    "development",
+    "industrial-org",
+    "environment"
+   ],
+   "core_source": "ガイドブックの経済学コースの科目パッケージ（国際経済系・財政金融系・総合経済政策系）",
    "features": [
     {
      "concept": "comprehensive-lecture",
      "label": "学科総合講座（多分野の入門を全員で）",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
+    },
+    {
+     "concept": "agri-food",
+     "label": "食料・農業経済学",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "population",
+     "label": "人口論・人口分析",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "sme-industry",
+     "label": "中小企業・協同組合・地域産業",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "labor",
+     "label": "労働経済学",
+     "departments_with_it": 3,
+     "from": "core"
     }
    ],
    "weak_features": [],
@@ -560,6 +969,16 @@
     {
      "concept": "econ-history",
      "label": "経済史を全員が学ぶ",
+     "departments_with_it": 7
+    },
+    {
+     "concept": "public-finance",
+     "label": "財政学・租税論",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "money-banking",
+     "label": "金融論・ファイナンス",
      "departments_with_it": 7
     }
    ]
@@ -583,6 +1002,11 @@
     "track-choice"
    ],
    "source_url": "https://www.aoyama.ac.jp/wp-content/uploads/2026/03/2026授業要覧-経済学部.pdf",
+   "core_tags": [
+    "econ-thought",
+    "econometrics"
+   ],
+   "core_source": "授業要覧の3コース（理論・数量、応用経済、歴史・思想）",
    "features": [],
    "weak_features": [],
    "standard_type": true,
@@ -606,6 +1030,16 @@
      "concept": "stats",
      "label": "統計学",
      "departments_with_it": 10
+    },
+    {
+     "concept": "econ-thought",
+     "label": "経済学史・社会思想史",
+     "departments_with_it": 7
+    },
+    {
+     "concept": "econometrics",
+     "label": "計量経済学を基礎段階で学ぶ",
+     "departments_with_it": 7
     }
    ]
   },
@@ -627,16 +1061,28 @@
     "track-choice"
    ],
    "source_url": "https://www.aoyama.ac.jp/wp-content/uploads/2026/03/2026授業要覧-経済学部.pdf",
+   "core_tags": [
+    "geography"
+   ],
+   "core_source": "授業要覧の指定科目（GIS）",
    "features": [
     {
      "concept": "comprehensive-lecture",
      "label": "学科総合講座（多分野の入門を全員で）",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     },
     {
      "concept": "public-regional",
      "label": "公共経済・地域経済",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
+    },
+    {
+     "concept": "geography",
+     "label": "経済地理学・GIS（空間経済）",
+     "departments_with_it": 3,
+     "from": "core"
     }
    ],
    "weak_features": [],
@@ -674,16 +1120,28 @@
    ],
    "note": "A群のうちどれが必修かは元資料の太字で示され、取得テキストでは判別できなかった。",
    "source_url": "https://www.aoyama.ac.jp/wp-content/uploads/2026/03/2026授業要覧-国際政治経済学部.pdf",
+   "core_tags": [
+    "development"
+   ],
+   "core_source": "授業要覧のA群（開発経済学入門）",
    "features": [
     {
      "concept": "politics",
      "label": "政治学・公共哲学を併せて学ぶ",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     },
     {
      "concept": "international",
      "label": "国際経済・開発",
-     "departments_with_it": 3
+     "departments_with_it": 3,
+     "from": "required"
+    },
+    {
+     "concept": "development",
+     "label": "開発経済学",
+     "departments_with_it": 4,
+     "from": "core"
     }
    ],
    "weak_features": [],
@@ -731,7 +1189,8 @@
     {
      "concept": "political-economy",
      "label": "社会経済学・マルクス経済学の視点",
-     "departments_with_it": 4
+     "departments_with_it": 4,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -777,12 +1236,14 @@
     {
      "concept": "english-entry",
      "label": "経済学の入口を英語で学ぶ",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     },
     {
      "concept": "international",
      "label": "国際経済・開発",
-     "departments_with_it": 3
+     "departments_with_it": 3,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -806,9 +1267,20 @@
    ],
    "note": "2018年度入学者用の履修要覧。最新版で要確認。",
    "source_url": "https://www.univ.gakushuin.ac.jp/life/685cbb95cf7a3a703d65b533b83bec57cdec098d.pdf",
-   "features": [],
+   "core_tags": [
+    "english-courses"
+   ],
+   "core_source": "選択必修（英語で学ぶ経済学）",
+   "features": [
+    {
+     "concept": "english-courses",
+     "label": "英語で学ぶ専門科目群",
+     "departments_with_it": 3,
+     "from": "core"
+    }
+   ],
    "weak_features": [],
-   "standard_type": true,
+   "standard_type": false,
    "shared_with_some": [
     {
      "concept": "ict",
@@ -889,7 +1361,8 @@
     {
      "concept": "seminar-thesis",
      "label": "ゼミと卒業論文が必修",
-     "departments_with_it": 2
+     "departments_with_it": 2,
+     "from": "required"
     }
    ],
    "weak_features": [
