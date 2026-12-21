@@ -321,8 +321,18 @@ async function load(){
   for(const d of cat.departments) for(const k of Object.keys(KIND)) for(const c of d[k]||[])
     (state.holders[d.group_id+"|"+c] ??= []).push(d);
   state.filter = grp.groups[0].id;
+  // リロードしても、前に見ていた観点・分野（大学）・学科を戻す
+  const saved = JSON.parse(localStorage.getItem("last")||"null");
+  const d0 = saved && cat.departments.find(d=>keyOf(d)===saved.sel);
+  if(saved && ["group","univ","fav"].includes(saved.view)){
+    state.view = saved.view; state.filter = saved.filter ?? state.filter;
+    document.querySelectorAll(".views button").forEach(x=>x.setAttribute("aria-selected", x.dataset.v===state.view));
+  }
+  if(d0) state.sel = keyOf(d0);
   renderFilters(); renderList();
+  if(d0 && rows().includes(d0)){ renderDetail(d0); document.querySelector(".tile.sel")?.scrollIntoView({block:"center"}); }
 }
+function saveLast(){ if(["group","univ","fav"].includes(state.view)) localStorage.setItem("last", JSON.stringify({view:state.view, filter:state.filter, sel:state.sel})); }
 
 function icon(gid, cls="px"){ const g=state.gmap[gid]; return g? `<img class="${cls}" src="${g.icon}" alt="">` : ""; }
 
@@ -369,6 +379,7 @@ function renderList(){
                state.view==="univ" ? `大学 › ${R[0]?.university_name||""}` : "栞";
   $("#here").textContent = `${here}（${R.length}学科）`;
   if(!R.some(d=>keyOf(d)===state.sel)) { state.sel=null; $("#detail").innerHTML='<div class="empty">学科を選んでください</div>'; }
+  saveLast();
 }
 
 // 難易度は数字を大きく出さず、2.5刻みの7段階で見せる（Kei-Net ボーダー偏差値）
@@ -516,6 +527,7 @@ function simplePop(kind, title, html){
 }
 
 function renderDetail(d){
+  if(state.sel===keyOf(d)) saveLast();
   const g = state.gmap[d.group_id]; const fav = state.fav.has(keyOf(d));
   let h = meters(d) + `<div class="dh">${icon(d.group_id)}<div class="dhm"><div class="u">${d.university_name}　${d.faculty}${d.basic?.unit_note?"（学科ではなくメジャー）":""}</div><h2>${d.department}</h2>
     <div class="g">${g?.major||""} › ${g?.name||""}</div></div>
