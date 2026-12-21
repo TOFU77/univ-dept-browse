@@ -130,9 +130,7 @@ details li{margin:3px 0;line-height:1.45}
 #pop .kind{font-size:11px;color:var(--fg2)}
 #pop p{font-size:14px;line-height:1.6;margin:8px 0}
 #pop .todo{color:var(--mute)}
-#pop .more{margin:6px 0 10px;padding:6px 0 0;border-top:1px solid var(--line)}
-#pop .more dt{font-size:11px;color:var(--fg2);margin-top:6px}
-#pop .more dd{margin:2px 0 0;font-size:13.5px;line-height:1.6}
+#pop p.more{font-size:13.5px;margin:6px 0}
 #pop .who{font-size:12px;color:var(--fg2)}
 #pop button{margin-top:8px;width:100%;border:0;background:var(--ink2);color:var(--paper);border-radius:6px;padding:8px;cursor:pointer}
 
@@ -430,14 +428,11 @@ function showPop(gid,c,kind){
   $("#popTitle").textContent = e.label || c;
   $("#popText").innerHTML = e.explanation ? e.explanation : `<span class="todo">用語の解説は準備中です。</span>`;
   const more = $("#popMore"); more.replaceChildren();
-  const dl = document.createElement("dl"); dl.className = "more";
-  for(const [k,t] of [["social","社会でどう役立つか"],["who","どんな人が活躍するか"]]){
+  for(const k of ["social","who"]){
     if(!e[k]) continue;
-    const dt = document.createElement("dt"); dt.textContent = t;
-    const dd = document.createElement("dd"); dd.textContent = e[k];
-    dl.append(dt, dd);
+    const p = document.createElement("p"); p.className = "more"; p.textContent = e[k];
+    more.append(p);
   }
-  if(dl.childElementCount) more.append(dl);
   const hs = state.holders[gid+"|"+c]||[];
   $("#popWho").textContent = `この分野でこれを全員が学ぶ学科（${hs.length}）: ` + hs.map(d=>`${d.university_name.replace("大学","")} ${d.department}`).join("、");
   $("#pop").classList.add("show");
