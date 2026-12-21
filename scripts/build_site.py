@@ -21,7 +21,7 @@ FILES = [
     "data/taxonomy/kakenhi_full_tree.json",
     "assets/kaken-icons/kakenhi_icons_index.csv",
 ]
-DIRS = ["assets/mascot", "assets/icons", "assets/kaken-icons"]
+DIRS = ["assets/mascot", "assets/icons", "assets/kaken-icons", "assets/strengths"]
 
 
 def main():

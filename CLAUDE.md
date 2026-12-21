@@ -72,5 +72,5 @@ assets/palette/           アイコンのカラーパレット（rampy16、UIの
 notes/architecture.md      置き場とアクセス設計（集めるのは大学ごと、見るのはグループごと）
 notes/curriculum-concepts.md 学科ならではの概念の抽出方法
 notes/glossary-standards.md 用語解説（解説・社会での役立ち）・強みラベル・体系樹の紐づけの書き方の基準
-data/curriculum/strengths.json 強みラベル28個（用語ポップアップの「生きる強み」）
+data/curriculum/strengths.json 強みラベル28個（用語ポップアップの「活かせる強み」。アイコンは assets/strengths/{id}.png、ChatGPT生成・ユーザー提供）
 ```

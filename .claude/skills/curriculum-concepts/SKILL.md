@@ -76,7 +76,7 @@ scripts/curriculum_pipeline.sh <group_id>
    - 3グループ以上に出てくる共通概念（seminar-thesis, stats など）は、既存の行と同じ文・同じ強みにそろえる。
 3. `data/taxonomy/concept-kaken-overrides.csv`（group_id, concept, codes を `;` 区切り、LF）に科研費の小区分コードを人手で付け、`python3 scripts/concept_kaken_map.py` を実行する。仕組み・制度の概念（ゼミ必修、留学必修など）はコードなしでよい。
 
-そのあと公開手順（`export_catalog.py` → `link_admissions.py` → `export_catalog.py` → `build_site.py`）を回す。画面ではポップアップに「解説 → 社会での役立ち（見出しなし）→ 生きる強みのチップ」の順に出る。
+そのあと公開手順（`export_catalog.py` → `link_admissions.py` → `export_catalog.py` → `build_site.py`）を回す。画面ではポップアップに「解説 → 社会での役立ち（見出しなし）→ 活かせる強みのチップ」の順に出る。
 
 ### 5. 記録と報告
 
