@@ -93,6 +93,10 @@ def parse_tab(tab):
         for t in tds[1:]:
             if re.search(r"\d", t[1]) and not e["points"]:
                 e["points"] = t[1]
+        # 教科の配点（傾斜を見るため）: 行の数値のうち最大のもの（英語 R/L の行は教科合計の列があるので最大を採る）
+        nums = [int(n) for t in tds[1:] for n in re.findall(r"\d+", t[1].split("（～")[0]) if not t[1].startswith("第")]
+        if nums:
+            e["pts"] = max(e.get("pts") or 0, max(nums))
     subj = {k: v for k, v in subj.items() if v["marks"]}
     return {"kind": kind, "head": head, "total": total, "subjects": subj, "note": note}
 
@@ -109,6 +113,16 @@ def summarize(subjects):
         s = "◇" if (cross or "◇" in ms) and "●" not in ms else ("●" if ("●" in ms or "○" in ms) else "△")
         if a not in out or out[a] != "●":
             out[a] = s
+    return out
+
+
+def weights(subjects):
+    """教科ごとの配点（表示区分にまとめる。英語資格は除く）"""
+    out = {}
+    for k, v in subjects.items():
+        a = AREA.get(k, k)
+        if a != "英検" and v.get("pts"):
+            out[a] = max(out.get(a, 0), v["pts"])
     return out
 
 
@@ -140,6 +154,7 @@ if __name__ == "__main__":
             for m in r["methods"]:
                 for t in m["tabs"]:
                     t["summary"] = summarize(t["subjects"])
+                    t["weight"] = weights(t["subjects"])
         out["universities"][uid] = {"code": code, "url": f"{BASE}/{code}/general/exam_subject", "departments": rows}
         print(uid, len(rows), sum(len(r["methods"]) for r in rows), file=sys.stderr)
     json.dump(out, open(os.path.join(ROOT, "data/admissions/keinet-subjects.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)

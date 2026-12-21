@@ -98,7 +98,7 @@ main{display:grid;grid-template-columns:minmax(118px,38%) 1fr;min-height:0}
 .eks{display:flex;flex-wrap:wrap;gap:2px 10px;font-size:11px}
 .ek i{display:inline-block;width:8px;height:8px;border-radius:2px;margin-right:3px;vertical-align:-1px}
 .sjr{grid-column:1/-1}
-.sjb{display:grid;grid-template-columns:repeat(9,1fr);gap:2px}
+.sjb{display:grid;grid-template-columns:repeat(9,1fr);gap:5px;padding:2px}
 .sjb i{font-style:normal;display:flex;align-items:baseline;justify-content:center;gap:2px;border-radius:2px;background:var(--card);color:var(--ink2);font-size:10px;padding:1px 0;white-space:nowrap;font-variant-numeric:tabular-nums}
 .sjb i b{font-weight:400;font-size:10px}
 .sjb .sl{display:none}
@@ -109,6 +109,10 @@ main{display:grid;grid-template-columns:minmax(118px,38%) 1fr;min-height:0}
 .sjb i.cto{background:rgba(121,190,224,.3);color:var(--fg)}
 .mt .v.sjm{overflow:hidden;text-overflow:ellipsis;font-size:9px;color:var(--fg2)}
 .sjb i.na{opacity:.5}
+.sjb i.hv{box-shadow:0 0 0 2px var(--cream);font-weight:700}
+.sjb i.ino.hv{box-shadow:0 0 0 2px var(--aqua)}
+.sjb i.ct.hv{box-shadow:0 0 0 2px rgba(217,207,145,.32)}
+.sjb i.cto.hv{box-shadow:0 0 0 2px rgba(121,190,224,.3)}
 .mt .lv{color:var(--mute);font-size:9px;margin-left:2px}
 .dh img{width:40px;height:40px;flex:none}
 .dh .u{font-size:12px;color:var(--fg2)} .dh h2{margin:0;font-size:18px;line-height:1.3}
@@ -426,17 +430,22 @@ function subjState(m){
     const sm = {...t.summary};
     // 個別試験の科目が書かれていない（「他は…資料の理解力・思考力を問う試験」など）は総合問題として扱う
     if(!ct && !Object.keys(sm).length && /他|総合|資料|論述|思考力/.test(t.note||"")) sm["総合"] = "●";
+    // 配点の傾斜: そのタブの他の教科の平均より25%以上重い教科は「重い」
+    const w = t.weight||{}, ks = Object.keys(w);
+    const heavy = k => ks.length>1 && w[k] >= 1.25 * (ks.filter(x=>x!==k).reduce((a,x)=>a+w[x],0)/(ks.length-1));
     for(const [k,v] of Object.entries(sm)){
       const c = (ct?"ct":"in") + (v==="●"?"":"o");
       const rank = {in:4, ino:3, ct:2, cto:1}[c];
-      if(!st[k] || rank > {in:4, ino:3, ct:2, cto:1}[st[k]]) st[k] = c;
+      if(!st[k] || rank > {in:4, ino:3, ct:2, cto:1}[st[k].c]) st[k] = {c, pts:w[k], tot:t.total, heavy:heavy(k), kind:ct?"共テ":"個別"};
     }
   }
   return st;
 }
 const SJ_LABEL = {in:"二次・個別で必須", ino:"二次・個別で選べる", ct:"共通テストで使う", cto:"共通テストで選べる"};
 function subjRow(d){
-  const cell = (k,c)=>`<i class="${c||""}" title="${SUBJ_NAME[k]}：${c?SJ_LABEL[c]:"使わない"}"><b class="ss">${SUBJ_SHORT[k]||k}</b><b class="sl">${SUBJ_NAME[k]}</b></i>`;
+  const cell = (k,x)=>{ const c = typeof x==="string"? x : x?.c;
+    const tip = `${SUBJ_NAME[k]}：${c&&c!=="na"?SJ_LABEL[c]:"使わない"}${x?.pts?`（${x.kind} ${x.pts}点${x.tot?`／${x.tot}点`:""}${x.heavy?"・配点が重い":""}）`:""}`;
+    return `<i class="${c||""}${x?.heavy?" hv":""}" title="${tip}"><b class="ss">${SUBJ_SHORT[k]||k}</b><b class="sl">${SUBJ_NAME[k]}</b></i>`; };
   const m = mainMethod(d);
   if(!m) return `<div class="mt sjr"><span>入試科目</span><div class="sjb">${SUBJ_FIXED.map(k=>cell(k,"na")).join("")}</div><span class="v na">—</span></div>`;
   const st = subjState(m);

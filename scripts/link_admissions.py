@@ -56,7 +56,7 @@ def _slim(methods):
             h = t.get("head", {})
             bd = next((v for k, v in h.items() if "ボーダー" in k and v), None)
             tabs.append({"kind": t["kind"], "total": t["total"], "border": bd,
-                         "count": h.get("教科・科目数") or None, "summary": t["summary"], "note": t["note"] or None})
+                         "count": h.get("教科・科目数") or None, "summary": t["summary"], "weight": t.get("weight") or None, "note": t["note"] or None})
         out.append({"name": m["name"], "capacity": m["capacity"], "tabs": tabs})
     return out
 
