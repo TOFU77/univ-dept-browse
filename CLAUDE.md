@@ -63,7 +63,7 @@ scripts/                  データ取得・集計のscript（curriculum_*.py, k
 data/research/            科研費の分野別上位機関、新設・改組の履歴
 data/export/              全学科の一覧（catalog.json / catalog.csv、scripts/export_catalog.py で生成）
 data/links/               学科ごとの入口リンク（学部公式ページ、カリキュラム資料、KAKENの研究者検索。scripts/build_links.py）
-data/curriculum/concept-glossary.csv 概念の用語解説（ポップアップ用の口語解説。空欄は未記入）
+data/curriculum/concept-glossary.csv 概念の用語解説（explanation・social・strengths。基準は notes/glossary-standards.md）
 assets/icons/             グループのアイコン
 assets/kaken-icons/        科研費 小区分のアイコン（体系樹用、ユーザー提供）
 data/taxonomy/            科研費 審査区分DAG（kakenhi_full_tree.json）と概念→小区分の対応（concept-kaken.json）
@@ -71,4 +71,6 @@ notes/tree-design.md       カリキュラム体系樹タブの設計
 assets/palette/           アイコンのカラーパレット（rampy16、UIの配色に使う）
 notes/architecture.md      置き場とアクセス設計（集めるのは大学ごと、見るのはグループごと）
 notes/curriculum-concepts.md 学科ならではの概念の抽出方法
+notes/glossary-standards.md 用語解説（解説・社会での役立ち）・強みラベル・体系樹の紐づけの書き方の基準
+data/curriculum/strengths.json 強みラベル28個（用語ポップアップの「生きる強み」）
 ```

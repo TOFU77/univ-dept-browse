@@ -64,6 +64,20 @@ scripts/curriculum_pipeline.sh <group_id>
 2. `curriculum_features.py`: 60%以上の学科が持つタグを「グループ共通の土台」、学科数の20%以下（最低2）にしかないタグを「特色」として学科ごとに最大5個選ぶ。結果は `data/curriculum/<group_id>.features.json`。
 3. `curriculum_report.py`: `notes/curriculum-<group_id>.md` を生成。
 
+### 4.5 新しい概念の用語解説・強み・体系樹（2026-12-21 の基準）
+
+新しい概念IDを足したら、次の3つを必ず埋める。基準の詳細と例は `notes/glossary-standards.md`。
+
+1. `python3 scripts/concept_glossary_init.py` で `data/curriculum/concept-glossary.csv` に空の行を足す（既存の値は保持される。utf-8-sig・CRLF）。
+2. 同じ行に3列を書く。
+   - `explanation`: 用語の中身を高校生向けの口語で1〜2文（です・ます）。「〜を学びます」「〜の土台です」。
+   - `social`: 社会でどう役立つか1文。具体的な職場・製品・制度の例を挙げ、「〜に役立ちます／〜を支えます」で終える。学問の説明の繰り返しにしない。
+   - `strengths`: `data/curriculum/strengths.json` の28個の強みラベルIDから2〜3個を `;` 区切りで。学問の中身ではなく「その学びで発揮される行動・気質」で選ぶ。ラベルを新しく増やすのは、ユーザーに確認してから。
+   - 3グループ以上に出てくる共通概念（seminar-thesis, stats など）は、既存の行と同じ文・同じ強みにそろえる。
+3. `data/taxonomy/concept-kaken-overrides.csv`（group_id, concept, codes を `;` 区切り、LF）に科研費の小区分コードを人手で付け、`python3 scripts/concept_kaken_map.py` を実行する。仕組み・制度の概念（ゼミ必修、留学必修など）はコードなしでよい。
+
+そのあと公開手順（`export_catalog.py` → `link_admissions.py` → `export_catalog.py` → `build_site.py`）を回す。画面ではポップアップに「解説 → 社会での役立ち（見出しなし）→ 生きる強みのチップ」の順に出る。
+
 ### 5. 記録と報告
 
 - `notes/progress.md` に、対象学科数、取得できなかった学科と理由、古い資料しかなかった学科を追記する。
