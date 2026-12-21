@@ -42,6 +42,67 @@ def _load_official_students():
 
 
 OFFICIAL_STUDENTS = _load_official_students()
+# 一般選抜の方式と科目（scripts/keinet_subjects.py）
+_SP = os.path.join(ROOT, "data/admissions/keinet-subjects.json")
+SUBJ = json.load(open(_SP, encoding="utf-8")) if os.path.exists(_SP) else {"universities": {}}
+
+
+def _slim(methods):
+    """catalog 用に軽くする（教科ごとの要約・満点・ボーダー・備考だけ残す）"""
+    out = []
+    for m in methods:
+        tabs = []
+        for t in m["tabs"]:
+            h = t.get("head", {})
+            bd = next((v for k, v in h.items() if "ボーダー" in k and v), None)
+            tabs.append({"kind": t["kind"], "total": t["total"], "border": bd,
+                         "count": h.get("教科・科目数") or None, "summary": t["summary"], "note": t["note"] or None})
+        out.append({"name": m["name"], "capacity": m["capacity"], "tabs": tabs})
+    return out
+
+
+def subjects_for(u, fac, dep):
+    su = SUBJ["universities"].get(u)
+    if not su:
+        return None
+    rows = su["departments"]
+    if u == "utokyo":
+        k = "理科三類" if (fac == "医学部" and "医学科" in dep) else UTOKYO_KARUI.get(fac)
+        ks = [k] if k else ["文科一類", "文科二類", "文科三類", "理科一類", "理科二類"]
+        pick = [r for r in rows if r["faculty"] in ks]
+        if not pick:
+            return None
+        return {"level": "科類", "label": "・".join(r["faculty"] for r in pick) + "（入学時の科類）",
+                "methods": _slim(pick[0]["methods"]) if len(pick) == 1 else None,
+                "groups": [{"label": r["faculty"], "methods": _slim(r["methods"])} for r in pick] if len(pick) > 1 else None,
+                "source_url": su["url"]}
+    fr = [r for r in rows if nfac(r["faculty"]) == nfac(fac)]
+    if not fr:
+        return None
+    named = {r["department"]: r for r in fr if r["department"]}
+    k = dep_match(list(named), dep.replace("食糧", "食料"))
+    pre = [x for x in named if "－" in x and ndep(dep).startswith(ndep(x.split("－")[0])) and len(ndep(x.split("－")[0])) >= 1]
+    if k:
+        pick, lv = [named[k]], "department"
+    elif pre:
+        pick, lv = [named[x] for x in pre], "department"
+    elif len(fr) == 1:
+        pick, lv = fr, "faculty"
+    elif "" in named or any(not r["department"] for r in fr):
+        pick, lv = [r for r in fr if not r["department"]], "faculty"  # 学部共通の方式（中央 文学部など）
+    elif "学科区分なし" in dep or all(re.match(r"(学門|学系)", r["department"]) for r in fr):
+        # 学科より大きい募集単位（慶應理工の学門、早稲田基幹理工の学系など）: 学部内の単位を並べる
+        return {"level": "faculty", "label": f"{fr[0]['faculty']}（入試は {'・'.join(r['department'] for r in fr)} の単位で募集）",
+                "methods": None, "groups": [{"label": r["department"], "methods": _slim(r["methods"])} for r in fr],
+                "source_url": su["url"]}
+    else:
+        return None
+    r0 = pick[0]
+    res = {"level": lv, "label": f"{r0['faculty']} {r0['department']}".strip(), "methods": _slim(r0["methods"]),
+           "source_url": su["url"]}
+    if len(pick) > 1:
+        res["label"] += f" ほか（{'・'.join(x['department'] for x in pick[1:])}も同じ学科の専攻）"
+    return res
 
 def nfac(s):
     s = unicodedata.normalize("NFKC", s or "").replace(" ", "")
@@ -184,7 +245,7 @@ def main():
                 rows = ku["progress"][pk[0]]
                 row = {f: sum((r[f] or 0) for r in rows) for f in ("graduates", "further_study", "employed", "other")}
                 label, lv = pk[0] + "（改組前）", "旧学部"
-        if row and row.get("graduates"):
+        if row and row.get("graduates") and row.get("further_study") is not None:  # 進学者数が空欄なら出さない
             rec["progress"] = {
                 "graduates": row["graduates"], "further_study": row["further_study"], "employed": row["employed"],
                 "rate": round(100 * (row["further_study"] or 0) / row["graduates"], 1),
@@ -210,6 +271,11 @@ def main():
                             "rec_url": ku.get("rec_url"), "ao_url": ku.get("ao_url")}
         if sel.get("ao") or sel.get("rec"):
             stats["selection"] += 1
+        # --- 一般選抜の方式と科目 ---
+        sj = subjects_for(u, fac, dep)
+        if sj:
+            rec["subjects"] = sj
+            stats["subjects"] = stats.get("subjects", 0) + 1
         # --- 就職先の業種分布（学部単位。scripts/employment_build.py） ---
         eu = EMP.get(u, {})
         ef = find_fac(eu, fac)

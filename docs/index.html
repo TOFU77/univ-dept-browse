@@ -104,6 +104,23 @@ main{display:grid;grid-template-columns:minmax(118px,38%) 1fr;min-height:0}
 .star{margin-left:auto;border:0;background:none;font-size:22px;cursor:pointer;color:var(--mute);padding:0 2px}
 .star.on{color:var(--tan)}
 .blk{margin-top:12px}
+.exam{border:1.5px dashed var(--mute);border-radius:8px;padding:8px 10px 6px;margin-top:14px}
+.exam .spec{margin-bottom:4px}
+.exh{display:flex;align-items:center;gap:6px;flex-wrap:wrap;font-size:12px;color:var(--fg2);margin:8px 0 4px}
+.exh .lg{margin-left:auto;display:flex;gap:4px}
+.exg{font-size:11px;color:var(--cream);margin:8px 0 2px}
+.em{padding:6px 0;border-top:1px dotted var(--line)}
+.em>small{color:var(--fg2);margin-left:6px;font-size:11px}
+.exn,.exs{border:0;background:none;color:var(--fg);font:inherit;font-weight:600;font-size:13px;padding:0;cursor:pointer;text-decoration:underline dotted var(--mute);text-underline-offset:3px}
+.exs{font-size:12px}
+.et{display:flex;align-items:center;flex-wrap:wrap;gap:3px;margin-top:3px}
+.et small{color:var(--fg2);font-size:10.5px;margin-left:4px}
+.ek2{font-size:10.5px;color:var(--fg2);width:2.6em;flex:none}
+.sj{font-size:11px;line-height:1;padding:3px 5px;border-radius:4px;border:1px solid var(--cream)}
+.sj.req{background:var(--cream);color:var(--ink)}
+.sj.opt{color:var(--cream)}
+.exf{display:flex;justify-content:space-between;gap:6px;flex-wrap:wrap;margin-top:4px;color:var(--fg2)}
+.exf small{font-size:11px}
 .blk h3{font-size:11px;margin:0 0 4px;color:var(--fg2);font-weight:600;letter-spacing:.04em}
 .labels{display:flex;flex-wrap:wrap;gap:5px}
 .lab{border:0;border-radius:4px;padding:4px 8px;font-size:13px;cursor:pointer;line-height:1.3;text-align:left}
@@ -375,13 +392,72 @@ function admRows(d){
   if(!a) return "";
   const src = (u,t)=>u?` <small><a href="${u}" target="_blank" rel="noopener">${t}</a></small>`:"";
   const b=a.border, st=a.students, pr=a.progress, se=a.selection||{};
-  const sel = [se.ao?.length?`総合型：${se.ao.join("、")}`:"", se.rec?.length?`公募推薦：${se.rec.join("、")}`:""].filter(Boolean).join("／")
-    || "総合型・公募推薦は掲載なし";
-  return tr("難易度", b? `ボーダー偏差値 ${b.min!=null&&b.min!==b.max?`${b.min}〜${b.max}`:b.value} <small>${b.label}</small>${src(b.source_url,"Kei-Net")}` : "—") +
-    tr("選抜型入試", sel + `（指定校推薦は含みません）${src(se.ao_url||se.rec_url,"Kei-Net")}`) +
-    tr("学部生数", st? `${st.total.toLocaleString()}人` + (st.male!=null?`（男 ${st.male.toLocaleString()}・女 ${st.female.toLocaleString()}）`:"（男女別は未掲載）") + ` <small>${st.label}・${st.year}年度</small>${src(st.source_url,"Kei-Net／大学ポートレート")}` : "—") +
+  return     tr("学部生数", st? `${st.total.toLocaleString()}人` + (st.male!=null?`（男 ${st.male.toLocaleString()}・女 ${st.female.toLocaleString()}）`:"（男女別は未掲載）") + ` <small>${st.label}・${st.year}年度</small>${src(st.source_url,"Kei-Net／大学ポートレート")}` : "—") +
     tr("大学院等への進学", pr? `${pr.rate}%（卒業 ${pr.graduates.toLocaleString()}人中 ${pr.further_study.toLocaleString()}人）<small> ${pr.label}・${pr.year}年度卒</small>${src(pr.source_url,"Kei-Net／大学ポートレート")}` : "—") +
     empRow(a.employment);
+}
+
+// ---- 入試（難易度・選抜型・一般選抜の方式と科目。Kei-Net）----
+const SUBJ_ORDER = ["外","数","国","理","地公","情","小論","総合","面接","実技","英検"];
+const SUBJ_NAME = {"外":"外国語","数":"数学","国":"国語","理":"理科","地公":"地歴・公民","情":"情報","小論":"小論文","総合":"総合問題","面接":"面接","実技":"実技","英検":"英語資格"};
+const NATIONAL = new Set(["utokyo","hitotsubashi","isct"]);
+function subjStrip(sm){
+  return SUBJ_ORDER.filter(k=>sm[k]).map(k=>`<span class="sj ${sm[k]==="●"?"req":"opt"}" title="${SUBJ_NAME[k]}：${sm[k]==="●"?"必須":"選択"}">${k}</span>`).join("");
+}
+function methodHtml(m, ui, gi, mi){
+  const tabs = m.tabs.map(t=>{
+    const k = t.kind.includes("共通")?"共テ":"個別";
+    const info = [t.total?`満点${t.total}`:"", t.border?`ボーダー${t.border}`:""].filter(Boolean).join("・");
+    return `<div class="et"><span class="ek2">${k}</span>${subjStrip(t.summary)}${info?`<small>${info}</small>`:""}</div>`;
+  }).join("");
+  return `<div class="em"><button class="exn" data-g="${gi}" data-m="${mi}">${m.name}</button>${m.capacity?`<small>募集 ${m.capacity}</small>`:""}${tabs}</div>`;
+}
+function examBlock(d){
+  const a = d.admissions||{}; const b=a.border, se=a.selection||{}, sj=a.subjects;
+  const src = (u,t)=>u?` <small><a href="${u}" target="_blank" rel="noopener">${t}</a></small>`:"";
+  let h = `<div class="blk exam"><h3>入試</h3><table class="spec">`;
+  h += `<tr><th>難易度</th><td>${b? `ボーダー偏差値 ${b.min!=null&&b.min!==b.max?`${b.min}〜${b.max}`:b.value} <small>${b.label}</small>${src(b.source_url,"Kei-Net")}` : "—"}</td></tr>`;
+  const sel = [se.ao?.length?`<button class="exs" data-s="ao">総合型</button> ${se.ao.join("、")}`:"", se.rec?.length?`<button class="exs" data-s="rec">公募推薦</button> ${se.rec.join("、")}`:""].filter(Boolean).join("<br>");
+  h += `<tr><th>選抜型入試<br><small>出願9〜11月</small></th><td>${sel || "総合型・公募推薦は掲載なし"} <small>（指定校推薦は含みません）</small>${src(se.ao_url||se.rec_url,"Kei-Net")}</td></tr></table>`;
+  if(sj){
+    const groups = sj.groups || [{label:null, methods:sj.methods||[]}];
+    h += `<div class="exh">一般選抜 <small>出願1〜2月・試験1〜3月</small> <small>${sj.level!=="department"?sj.label:""}</small><span class="lg"><span class="sj req">必須</span><span class="sj opt">選択</span></span></div>`;
+    groups.forEach((g,gi)=>{ if(g.label) h += `<div class="exg">${g.label}</div>`; h += g.methods.map((m,mi)=>methodHtml(m,d,gi,mi)).join(""); });
+    h += `<div class="exf"><small>方式名をタップすると仕組みの説明が出ます。</small>${src(sj.source_url,"Kei-Net 入試科目")}</div>`;
+  }
+  return h + `</div>`;
+}
+function methodExplain(m, univ){
+  const hasK = m.tabs.some(t=>t.kind.includes("共通")), hasN = m.tabs.some(t=>!t.kind.includes("共通")), nat = NATIONAL.has(univ), n = m.name;
+  const p = [];
+  if(nat && hasK && hasN) p.push("国公立大学の一般選抜の基本の形です。1月の大学入学共通テストで幅広い教科を受け、2月の個別学力検査（二次試験）で専門に近い教科を深く問われます。両方の合計で合否が決まります。");
+  else if(hasK && hasN) p.push("共通テストの成績と、大学独自の試験の両方を合わせて合否を決める方式です。");
+  else if(hasK) p.push("共通テストの成績だけで合否を決める方式です。大学独自の試験はなく、1月の共通テストを受けて出願するだけなので、ほかの大学や方式と併願しやすいのが特徴です。");
+  else if(hasN) p.push("大学が独自に作る試験だけで合否を決める方式です（共通テストは使いません）。2月ごろに受験します。");
+  p.push(nat ? "【時期】出願は1月下旬〜2月上旬、共通テストは1月中旬、個別試験は前期が2月25日から、後期が3月12日からです。"
+    : hasN ? "【時期】出願は1月ごろ、試験は2月です（共通テストを併用する方式は1月中旬の共通テストも受けます）。"
+    : "【時期】1月中旬の共通テストを受けます。出願は1月ごろ（共通テストの前に締め切る大学が多い）です。");
+  if(nat && /前期/.test(n)) p.push("前期日程は国公立大学の本命の日程で、募集人員の大部分をここで選びます。国公立は前期・後期でそれぞれ1校ずつ出願できます。");
+  if(nat && /後期/.test(n)) p.push("後期日程は前期の後（3月）に行う日程で、募集人員は少なめです。");
+  if(/全学部|統一|Ｔ日程|学部共通|５学部|６学部|全学/.test(n)) p.push("複数の学部が同じ日に同じ問題で行う日程です。1回の試験で、同じ大学の複数の学部・学科に出願できます。");
+  if(/英語外部|４技能|ＴＥＡＰ|英語テ|英検/.test(n)) p.push("英検・TEAPなどの英語資格・検定試験のスコアを使う方式です。スコアを出願の条件にしたり、英語の得点に換算したりします（扱いは大学ごとに違います）。");
+  if(/学部別|個別学部/.test(n)) p.push("学部ごとに日程と問題が分かれた試験です。");
+  if(/科目|教科/.test(n)) p.push("名前の「○科目」「○教科」は、合否に使う教科・科目の数です。");
+  const req=new Set(), opt=new Set();
+  m.tabs.forEach(t=>Object.entries(t.summary).forEach(([k,v])=>(v==="●"?req:opt).add(SUBJ_NAME[k]||k)));
+  [...req].forEach(x=>opt.delete(x));
+  const sj = [req.size?`必須：${[...req].join("、")}`:"", opt.size?`選択：${[...opt].join("、")}（いくつかの中から選ぶ）`:""].filter(Boolean).join("<br>");
+  const notes = m.tabs.map(t=>t.note).filter(Boolean);
+  return p.join("<br>") + (sj?`<br><br>この方式の教科<br>${sj}`:"") + (notes.length?`<br><small>備考：${notes.join("／")}（Kei-Netの表記）</small>`:"");
+}
+const SEL_EXPLAIN = {
+  ao: ["総合型選抜（旧AO入試）", "学力試験の点数だけでなく、志望理由書・活動実績・面接・小論文などで「この学部で何を学びたいか、そのためにどんな準備をしてきたか」を見る入試です。【時期】9月から出願、合否は11月以降で、年内に決まることが多いです（一般選抜より早い）。大学が求める学生像（アドミッション・ポリシー）との合い方が重視されます。"],
+  rec: ["学校推薦型選抜（公募制）", "高校の校長の推薦を受けて出願する入試です。公募制は、大学が示す条件（評定平均など）を満たせば、どの高校からでも出願できます。書類・面接・小論文などで選ばれ、【時期】11月から出願・試験、合否は12月以降で、年内に決まることが多いです（一般選抜より早い）。大学が高校を指定する「指定校推薦」は別の仕組みで、ここには載っていません。"],
+};
+function simplePop(kind, title, html){
+  $("#popKind").textContent = kind; $("#popTitle").textContent = title;
+  $("#popText").innerHTML = html; $("#popMore").replaceChildren(); $("#popWho").textContent = "";
+  $("#pop").classList.add("show");
 }
 
 function renderDetail(d){
@@ -399,7 +475,7 @@ function renderDetail(d){
     tr("新設・改組", (b.reorganizations||[]).map(e=>`${e.year??"年不明"} ${e.kind}：${e.target}`).join("<br>")) +
     tr("カリキュラム資料", d.year? `${d.year}年度` : "") +
     admRows(d) +
-    `</table></div>`;
+    `</table></div>` + examBlock(d);
   if(d.standard_type) h += `<div class="blk"><span class="std">標準型（王道の構成）</span></div>`;
   for(const [k,[title,cls]] of Object.entries(KIND)){
     if(!(d[k]||[]).length) continue;
@@ -646,6 +722,12 @@ $("#list").addEventListener("click", e=>{
 $("#detail").addEventListener("click", e=>{
   const l=e.target.closest(".lab");
   if(l) return showPop(l.dataset.g,l.dataset.c,l.dataset.kind);
+  const xn=e.target.closest(".exn");
+  if(xn){ const d=state.data.departments.find(x=>keyOf(x)===state.sel); const sj=d.admissions.subjects;
+    const m=(sj.groups?sj.groups[+xn.dataset.g].methods:sj.methods)[+xn.dataset.m];
+    return simplePop(`${d.university_name}　一般選抜の方式`, m.name, methodExplain(m, d.university)); }
+  const xs=e.target.closest(".exs");
+  if(xs){ const [t,x]=SEL_EXPLAIN[xs.dataset.s]; return simplePop("選抜型入試", t, x); }
   if(e.target.id==="favBtn"){ const k=state.sel; state.fav.has(k)?state.fav.delete(k):state.fav.add(k);
     localStorage.setItem("fav",JSON.stringify([...state.fav])); renderDetail(state.data.departments.find(d=>keyOf(d)===k)); }
 });
