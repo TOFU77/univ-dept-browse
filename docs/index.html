@@ -105,15 +105,15 @@ main{display:grid;grid-template-columns:minmax(118px,38%) 1fr;min-height:0}
 @media (min-width:900px){.sjb .ss{display:none}.sjb .sl{display:inline}}
 .sjb i.in{background:var(--cream);color:var(--ink)}
 .sjb i.ino{background:var(--aqua);color:var(--ink)}
-.sjb i.ct{background:rgba(217,207,145,.32);color:var(--fg)}
-.sjb i.cto{background:rgba(121,190,224,.3);color:var(--fg)}
+.sjb i.ct{background:var(--lime);color:var(--ink)}
+.sjb i.cto{background:var(--sky);color:var(--ink)}
 .mt .v.sjm{overflow:hidden;text-overflow:ellipsis;font-size:9px;color:var(--fg2)}
 .sjb i.na{opacity:.5}
 .sjb i.hv{box-shadow:0 0 0 2px var(--cream);font-weight:700}
 .sjb i.ino.hv{box-shadow:0 0 0 2px var(--aqua)}
-.sjb i.ct.hv{box-shadow:0 0 0 2px rgba(217,207,145,.32)}
-.sjb i.cto.hv{box-shadow:0 0 0 2px rgba(121,190,224,.3)}
-@media (min-width:900px){.sjb{gap:7px;padding:3px}.sjb i.hv{box-shadow:0 0 0 3px var(--cream)}.sjb i.ino.hv{box-shadow:0 0 0 3px var(--aqua)}.sjb i.ct.hv{box-shadow:0 0 0 3px rgba(217,207,145,.32)}.sjb i.cto.hv{box-shadow:0 0 0 3px rgba(121,190,224,.3)}}
+.sjb i.ct.hv{box-shadow:0 0 0 2px var(--lime)}
+.sjb i.cto.hv{box-shadow:0 0 0 2px var(--sky)}
+@media (min-width:900px){.sjb{gap:7px;padding:3px}.sjb i.hv{box-shadow:0 0 0 3px var(--cream)}.sjb i.ino.hv{box-shadow:0 0 0 3px var(--aqua)}.sjb i.ct.hv{box-shadow:0 0 0 3px var(--lime)}.sjb i.cto.hv{box-shadow:0 0 0 3px var(--sky)}}
 .mt .lv{color:var(--mute);font-size:9px;margin-left:2px}
 .dh img{width:40px;height:40px;flex:none}
 .dh .u{font-size:12px;color:var(--fg2)} .dh h2{margin:0;font-size:18px;line-height:1.3}
@@ -136,12 +136,12 @@ main{display:grid;grid-template-columns:minmax(118px,38%) 1fr;min-height:0}
 .sj{font-size:11px;line-height:1;padding:3px 5px;border-radius:4px;border:1px solid var(--cream)}
 .sj.req{background:var(--cream);color:var(--ink)}
 .sj.opt{background:var(--aqua);border-color:var(--aqua);color:var(--ink)}
-.sj.req.ct{background:rgba(217,207,145,.32);border-color:transparent;color:var(--fg)}
-.sj.opt.ct{background:rgba(121,190,224,.3);border-color:transparent;color:var(--fg)}
+.sj.req.ct{background:var(--lime);border-color:var(--lime);color:var(--ink)}
+.sj.opt.ct{background:var(--sky);border-color:var(--sky);color:var(--ink)}
 .sj.hv{box-shadow:0 0 0 2px var(--cream);font-weight:700;margin:0 2px}
 .sj.opt.hv{box-shadow:0 0 0 2px var(--aqua)}
-.sj.req.ct.hv{box-shadow:0 0 0 2px rgba(217,207,145,.32)}
-.sj.opt.ct.hv{box-shadow:0 0 0 2px rgba(121,190,224,.3)}
+.sj.req.ct.hv{box-shadow:0 0 0 2px var(--lime)}
+.sj.opt.ct.hv{box-shadow:0 0 0 2px var(--sky)}
 .exf{display:flex;justify-content:space-between;gap:6px;flex-wrap:wrap;margin-top:4px;color:var(--fg2)}
 .exf small{font-size:11px}
 .blk h3{font-size:11px;margin:0 0 4px;color:var(--fg2);font-weight:600;letter-spacing:.04em}
@@ -506,7 +506,7 @@ function examBlock(d){
   h += `<tr><th>選抜型入試<br><small>出願9〜11月</small></th><td>${sel || "総合型・公募推薦は掲載なし"} <small>（指定校推薦は含みません）</small>${src(se.ao_url||se.rec_url,"Kei-Net")}</td></tr></table>`;
   if(sj){
     const groups = sj.groups || [{label:null, methods:sj.methods||[]}];
-    h += `<div class="exh">一般選抜 <small>出願1〜2月・試験1〜3月</small> <small>${sj.level!=="department"?sj.label:""}</small><span class="lg"><span class="sj req">必須</span><span class="sj opt">選択</span><span class="sj req ct">共テ</span><span class="sj req hv">配点重</span></span></div>`;
+    h += `<div class="exh">一般選抜 <small>出願1〜2月・試験1〜3月</small> <small>${sj.level!=="department"?sj.label:""}</small><span class="lg"><span class="sj req">必須</span><span class="sj opt">選択</span><span class="sj req ct">共テ</span><span class="sj opt ct">共テ選択</span><span class="sj req hv">配点重</span></span></div>`;
     groups.forEach((g,gi)=>{ if(g.label) h += `<div class="exg">${g.label}</div>`; h += g.methods.map((m,mi)=>methodHtml(m,d,gi,mi)).join(""); });
     h += `<div class="exf"><small>方式名をタップすると仕組みの説明が出ます。</small>${src(sj.source_url,"Kei-Net 入試科目")}</div>`;
   }
