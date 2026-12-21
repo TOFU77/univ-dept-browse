@@ -103,7 +103,10 @@ meta = {"generated": datetime.date.today().isoformat(), "count": len(rows),
         "description": "学科ごとのカリキュラム特色と研究の厚みの一覧（scripts/export_catalog.py で生成）。"}
 meta["note"] = "group_base/features/weak_features/shared_with_some は概念ID。表示名と用語解説は glossary[group_id][概念ID]（label, explanation, social=社会での役立ち, strengths=強みラベルID）を引く。"
 strengths = {x["id"]: x["label"] for x in json.load(open(os.path.join(ROOT, "data/curriculum/strengths.json"), encoding="utf-8"))["labels"]}
-json.dump({"_meta": meta, "departments": rows, "glossary": glossary, "strengths": strengths}, open(os.path.join(ROOT, "data/export/catalog.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+# 学部共通の特色（scripts/curriculum_group_common.py）: その分野でどういう学問を学ぶのか
+_gc = os.path.join(ROOT, "data/curriculum/group-common.json")
+group_common = {g: [c["concept"] for c in v["common"]] for g, v in J("data/curriculum/group-common.json")["groups"].items()} if os.path.exists(_gc) else {}
+json.dump({"_meta": meta, "departments": rows, "glossary": glossary, "strengths": strengths, "group_common": group_common}, open(os.path.join(ROOT, "data/export/catalog.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
 # CSV は資料集の形: 属性ごとの列に、概念の表示名（ラベル）を並べる
 CONCEPT_COLS = {"group_base": "グループ共通の土台", "features": "特色", "weak_features": "特色（選択必修・弱）", "shared_with_some": "一部と共通"}

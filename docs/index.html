@@ -127,6 +127,8 @@ main{display:grid;grid-template-columns:minmax(118px,38%) 1fr;min-height:0}
 .lab.feature{background:var(--rose);color:#fff}
 .lab.feature.core{background:none;color:#f2a0b8;outline:1.5px dashed var(--rose);outline-offset:-1.5px}
 .lab.cross{background:none;color:var(--aqua);border:1px solid var(--aqua)}
+.lab.gc{background:none;color:var(--cream);border:1px solid var(--cream)}
+.gcn{font-size:11px;color:var(--fg2);margin:0 0 4px}
 .xfr{display:flex;flex-wrap:wrap;align-items:center;gap:4px;margin:4px 0}
 .xff{font-size:11px;color:var(--fg2);margin-right:2px}
 .lab.weak{background:var(--cream);color:var(--ink)}
@@ -480,10 +482,15 @@ function renderDetail(d){
     tr("カリキュラム資料", d.year? `${d.year}年度` : "") +
     admRows(d) +
     `</table></div>` + examBlock(d);
+  // 学部共通の特色: この分野（学部）ではどういう学問を学ぶのか。分野内の多くの学科に共通し、他の分野ではあまり学ばないもの
+  const gc = state.data.group_common?.[d.group_id]||[];
+  if(gc.length) h += `<div class="blk"><h3>この分野で学ぶこと（学部共通の特色）</h3><p class="gcn">${g?.name||""}の学科の多くが共通して学ぶ、他の分野ではあまり学ばない内容</p><div class="labels">` +
+    gc.map(c=>`<button class="lab gc" data-c="${c}" data-g="${d.group_id}" data-kind="学部共通の特色">${labelOf(d.group_id,c)}<span class="n">${(state.holders[d.group_id+"|"+c]||[]).length}</span></button>`).join("") + `</div></div>`;
   if(d.standard_type) h += `<div class="blk"><span class="std">標準型（王道の構成）</span></div>`;
   for(const [k,[title,cls]] of Object.entries(KIND)){
-    if(!(d[k]||[]).length) continue;
-    h += `<div class="blk"><h3>${title}</h3><div class="labels">` + d[k].map(c=>{
+    const list = k==="group_base" ? (d[k]||[]).filter(c=>!gc.includes(c)) : (d[k]||[]);
+    if(!list.length) continue;
+    h += `<div class="blk"><h3>${title}</h3><div class="labels">` + list.map(c=>{
       const n=(state.holders[d.group_id+"|"+c]||[]).length;
       const core = k==="features" && (d.features_from_core||[]).includes(c);
       return `<button class="lab ${cls}${core?" core":""}" data-c="${c}" data-g="${d.group_id}" data-kind="${title}">${labelOf(d.group_id,c)}<span class="n">${n}</span></button>`;}).join("") + `</div></div>`;

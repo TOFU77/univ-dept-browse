@@ -94157,5 +94157,204 @@
   "beauty": "美しさにこだわる",
   "idea": "発想を広げる",
   "curious": "なぜを追いかける"
+ },
+ "group_common": {
+  "agriculture-food": [
+   "microbiology",
+   "food-science",
+   "life-molecular"
+  ],
+  "applied-chemistry-materials": [
+   "organic-chem",
+   "physical-chem",
+   "analytical-chem",
+   "inorganic-chem",
+   "chem-info"
+  ],
+  "architecture-civil": [
+   "design-studio",
+   "structure",
+   "arch-history"
+  ],
+  "arts": [
+   "compare-arts"
+  ],
+  "biology-life": [
+   "cell-bio",
+   "molecular-bio",
+   "biochem",
+   "bioinformatics"
+  ],
+  "business": [
+   "micro",
+   "accounting",
+   "mgmt-intro"
+  ],
+  "chemistry": [
+   "physical-chem",
+   "organic-chem",
+   "inorganic-chem",
+   "analytical-chem",
+   "biochem"
+  ],
+  "cultural-studies": [
+   "area-studies-intro",
+   "intl-society",
+   "cultural-anthropology"
+  ],
+  "data-science": [
+   "math-basics",
+   "ds-intro"
+  ],
+  "dentistry": [
+   "early-clinical"
+  ],
+  "economics": [
+   "macro",
+   "micro",
+   "stats",
+   "econometrics",
+   "money-banking"
+  ],
+  "education": [
+   "edu-foundations",
+   "intl-education",
+   "elementary-teacher"
+  ],
+  "electrical-electronic": [
+   "circuits",
+   "electronic-circuits",
+   "em",
+   "programming",
+   "control"
+  ],
+  "environment": [
+   "sustainability-policy",
+   "env-principles",
+   "fieldstudy"
+  ],
+  "foreign-languages": [
+   "lang-intensive",
+   "area-studies-intro",
+   "linguistics-intro"
+  ],
+  "history-geography": [
+   "history-intro",
+   "survey-all-regions",
+   "archaeology",
+   "source-reading",
+   "geography-intro"
+  ],
+  "home-economics": [],
+  "humanities-general": [
+   "japanese-lit",
+   "foreign-lit",
+   "history"
+  ],
+  "information-computer": [
+   "programming",
+   "math-basics",
+   "discrete-math",
+   "computer-arch",
+   "algorithms"
+  ],
+  "japanese": [
+   "japanese-linguistics",
+   "literary-history",
+   "japanese-teaching"
+  ],
+  "law": [
+   "civil-law",
+   "constitution",
+   "criminal-law",
+   "legal-intro"
+  ],
+  "liberal-arts-interdisciplinary": [
+   "english-academic",
+   "english-medium",
+   "course-core"
+  ],
+  "mathematics": [
+   "algebra",
+   "linear-algebra",
+   "calculus",
+   "analysis",
+   "programming"
+  ],
+  "mechanical-aerospace": [
+   "design-drawing",
+   "mech-4",
+   "materials",
+   "machining",
+   "control"
+  ],
+  "medicine": [
+   "ipe"
+  ],
+  "nursing-health": [
+   "ipe",
+   "global-health"
+  ],
+  "pharmacy": [
+   "physiology",
+   "organic-chem",
+   "hygiene",
+   "analytical-physchem",
+   "biochem-molbio"
+  ],
+  "philosophy-religion": [
+   "philosophy-intro",
+   "history-of-philosophy",
+   "ethics",
+   "christianity-intro",
+   "history-of-thought"
+  ],
+  "physics-astronomy-earth": [
+   "stat-mech",
+   "quantum",
+   "em",
+   "math-physics",
+   "mechanics"
+  ],
+  "policy-interdisciplinary-social": [
+   "policy-intro",
+   "social-research",
+   "stats"
+  ],
+  "politics-ir": [
+   "ir",
+   "political-science",
+   "political-theory",
+   "comparative-politics"
+  ],
+  "psychology": [
+   "psych-intro",
+   "experiment",
+   "research-methods",
+   "psych-stats"
+  ],
+  "sociology-media": [
+   "social-research",
+   "soc-theory",
+   "social-science-intro"
+  ],
+  "sports-health": [
+   "sport-science-core"
+  ],
+  "systems-management-eng": [
+   "stats",
+   "info-systems",
+   "or",
+   "math-basics"
+  ],
+  "tourism": [
+   "tourism-intro"
+  ],
+  "welfare-community": [
+   "welfare-principles",
+   "social-work",
+   "community",
+   "social-security"
+  ]
  }
 }
