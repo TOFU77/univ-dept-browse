@@ -131,6 +131,9 @@ details li{margin:3px 0;line-height:1.45}
 #pop p{font-size:14px;line-height:1.6;margin:8px 0}
 #pop .todo{color:var(--mute)}
 #pop p.more{font-size:13.5px;margin:6px 0}
+#pop .str{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:8px 0 10px}
+#pop .strh{font-size:11px;color:var(--fg2)}
+#pop .strc{font-size:12.5px;border:1px solid var(--cream);color:var(--cream);border-radius:999px;padding:3px 10px}
 #pop .who{font-size:12px;color:var(--fg2)}
 #pop button{margin-top:8px;width:100%;border:0;background:var(--ink2);color:var(--paper);border-radius:6px;padding:8px;cursor:pointer}
 
@@ -428,10 +431,13 @@ function showPop(gid,c,kind){
   $("#popTitle").textContent = e.label || c;
   $("#popText").innerHTML = e.explanation ? e.explanation : `<span class="todo">用語の解説は準備中です。</span>`;
   const more = $("#popMore"); more.replaceChildren();
-  for(const k of ["social","who"]){
-    if(!e[k]) continue;
-    const p = document.createElement("p"); p.className = "more"; p.textContent = e[k];
-    more.append(p);
+  if(e.social){ const p = document.createElement("p"); p.className = "more"; p.textContent = e.social; more.append(p); }
+  const st = (e.strengths||[]).map(k=>state.data.strengths?.[k]).filter(Boolean);
+  if(st.length){
+    const box = document.createElement("div"); box.className = "str";
+    const h = document.createElement("span"); h.className = "strh"; h.textContent = "生きる強み"; box.append(h);
+    for(const t of st){ const c = document.createElement("span"); c.className = "strc"; c.textContent = t; box.append(c); }
+    more.append(box);
   }
   const hs = state.holders[gid+"|"+c]||[];
   $("#popWho").textContent = `この分野でこれを全員が学ぶ学科（${hs.length}）: ` + hs.map(d=>`${d.university_name.replace("大学","")} ${d.department}`).join("、");

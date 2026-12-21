@@ -1,0 +1,117 @@
+{
+ "_note": "用語解説ポップアップに出す独自の強みラベル（2026-12-21 ユーザー決定: ストレングスファインダーの資質名は使わず独自ラベル）。各概念への割り当ては concept-glossary.csv の strengths 列（;区切り）。",
+ "labels": [
+  {
+   "id": "dig",
+   "label": "じっくり掘り下げる"
+  },
+  {
+   "id": "logic",
+   "label": "筋道を立てて考える"
+  },
+  {
+   "id": "num",
+   "label": "数字で確かめる"
+  },
+  {
+   "id": "doubt",
+   "label": "当たり前を疑う"
+  },
+  {
+   "id": "org",
+   "label": "集めて整理する"
+  },
+  {
+   "id": "make",
+   "label": "手を動かして作る"
+  },
+  {
+   "id": "try",
+   "label": "試して確かめる"
+  },
+  {
+   "id": "precise",
+   "label": "細部まで正確に"
+  },
+  {
+   "id": "steady",
+   "label": "コツコツ積み上げる"
+  },
+  {
+   "id": "empathy",
+   "label": "気持ちに寄り添う"
+  },
+  {
+   "id": "listen",
+   "label": "人の話を聞き出す"
+  },
+  {
+   "id": "connect",
+   "label": "人とすぐ打ち解ける"
+  },
+  {
+   "id": "explain",
+   "label": "わかりやすく伝える"
+  },
+  {
+   "id": "team",
+   "label": "仲間と協力する"
+  },
+  {
+   "id": "lead",
+   "label": "人をまとめて動かす"
+  },
+  {
+   "id": "field",
+   "label": "現場に飛び込む"
+  },
+  {
+   "id": "abroad",
+   "label": "異文化を楽しむ"
+  },
+  {
+   "id": "wide",
+   "label": "好奇心が広い"
+  },
+  {
+   "id": "cross",
+   "label": "分野をまたいで考える"
+  },
+  {
+   "id": "whole",
+   "label": "全体を見渡す"
+  },
+  {
+   "id": "future",
+   "label": "先を見通す"
+  },
+  {
+   "id": "fair",
+   "label": "公平さを大切にする"
+  },
+  {
+   "id": "improve",
+   "label": "仕組みを良くする"
+  },
+  {
+   "id": "grow",
+   "label": "人の成長を支える"
+  },
+  {
+   "id": "roots",
+   "label": "起源や歴史をたどる"
+  },
+  {
+   "id": "beauty",
+   "label": "美しさにこだわる"
+  },
+  {
+   "id": "idea",
+   "label": "発想を広げる"
+  },
+  {
+   "id": "curious",
+   "label": "なぜを追いかける"
+  }
+ ]
+}
