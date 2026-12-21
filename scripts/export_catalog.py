@@ -21,7 +21,7 @@ glossary = {}
 _gp = os.path.join(ROOT, "data/curriculum/concept-glossary.csv")
 if os.path.exists(_gp):
     for r in csv.DictReader(open(_gp, encoding="utf-8-sig")):
-        glossary.setdefault(r["group_id"], {})[r["concept"]] = {"label": r["label"], "explanation": r.get("explanation") or None}
+        glossary.setdefault(r["group_id"], {})[r["concept"]] = {"label": r["label"], "explanation": r.get("explanation") or None, "social": r.get("social") or None, "who": r.get("who") or None}
 
 links = {}
 _lp = os.path.join(ROOT, "data/links/department-links.json")
@@ -92,7 +92,7 @@ for f in sorted(glob.glob(os.path.join(ROOT, "data/curriculum/*.features.json"))
 os.makedirs(os.path.join(ROOT, "data/export"), exist_ok=True)
 meta = {"generated": datetime.date.today().isoformat(), "count": len(rows),
         "description": "学科ごとのカリキュラム特色と研究の厚みの一覧（scripts/export_catalog.py で生成）。"}
-meta["note"] = "group_base/features/weak_features/shared_with_some は概念ID。表示名と用語解説は glossary[group_id][概念ID]（label, explanation）を引く。"
+meta["note"] = "group_base/features/weak_features/shared_with_some は概念ID。表示名と用語解説は glossary[group_id][概念ID]（label, explanation, social=社会での役立ち, who=活躍する人）を引く。"
 json.dump({"_meta": meta, "departments": rows, "glossary": glossary}, open(os.path.join(ROOT, "data/export/catalog.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
 # CSV は資料集の形: 属性ごとの列に、概念の表示名（ラベル）を並べる
