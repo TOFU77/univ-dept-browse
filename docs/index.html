@@ -100,7 +100,9 @@ main{display:grid;grid-template-columns:minmax(118px,38%) 1fr;min-height:0}
 .sjr{grid-column:1/-1}
 .sjb{display:grid;grid-template-columns:repeat(8,1fr);gap:2px}
 .sjb i{font-style:normal;display:flex;align-items:baseline;justify-content:center;gap:2px;border-radius:2px;background:var(--card);color:var(--ink2);font-size:10px;padding:1px 0;white-space:nowrap;font-variant-numeric:tabular-nums}
-.sjb i b{font-weight:400;font-size:9px}
+.sjb i b{font-weight:400;font-size:10px}
+.sjb .sl{display:none}
+@media (min-width:900px){.sjb .ss{display:none}.sjb .sl{display:inline}}
 .sjb i.on{background:var(--cream);color:var(--ink)}
 .sjb i.na{opacity:.5}
 .mt .lv{color:var(--mute);font-size:9px;margin-left:2px}
@@ -389,7 +391,7 @@ function meters(d){
     <div class="mt"><span>大学院</span>${prg}</div>
     ${subjRow(d)}</div>`;
 }
-// 入試科目の一行: 学科を跨いで見比べるため、科目の位置を固定して 使う=1／使わない=0 で並べる。
+// 入試科目の一行: 学科を跨いで見比べるため、科目の位置を固定し、使う科目を色で示す（スマホは略字、PCは科目名）。
 // 代表の方式 = 個別試験のある一般選抜のうち募集人員の最も多い方式。その個別試験で必須・選択のどちらでも出せる科目を1とする
 const SUBJ_FIXED = ["外","数","国","理","地公","情","小論","面接"];
 const SUBJ_SHORT = {"地公":"社","小論":"論","面接":"面"};
@@ -402,11 +404,11 @@ function mainMethod(d){
 }
 function subjRow(d){
   const m = mainMethod(d);
-  if(!m) return `<div class="mt sjr"><span>入試科目</span><div class="sjb">${SUBJ_FIXED.map(k=>`<i class="na"><b>${SUBJ_SHORT[k]||k}</b></i>`).join("")}</div><span class="v na">—</span></div>`;
+  if(!m) return `<div class="mt sjr"><span>入試科目</span><div class="sjb">${SUBJ_FIXED.map(k=>`<i class="na"><b class="ss">${SUBJ_SHORT[k]||k}</b><b class="sl">${SUBJ_NAME[k]}</b></i>`).join("")}</div><span class="v na">—</span></div>`;
   const t = m.tabs.find(t=>!t.kind.includes("共通")) || m.tabs[0];
   const kind = t.kind.includes("共通") ? "共テ" : "個別";
   return `<div class="mt sjr" title="${m.name}（${kind}）で使う科目"><span>入試科目</span><div class="sjb">${SUBJ_FIXED.map(k=>{const on=!!t.summary[k];
-    return `<i class="${on?"on":""}" title="${SUBJ_NAME[k]}：${on?1:0}"><b>${SUBJ_SHORT[k]||k}</b>${on?1:0}</i>`;}).join("")}</div><span class="v">${kind}</span></div>`;
+    return `<i class="${on?"on":""}" title="${SUBJ_NAME[k]}：${on?"使う":"使わない"}"><b class="ss">${SUBJ_SHORT[k]||k}</b><b class="sl">${SUBJ_NAME[k]}</b></i>`;}).join("")}</div><span class="v">${kind}</span></div>`;
 }
 // 就職先の業種（新卒年収の代わり）。大学ごとに業種の分け方が違うので、共通の区分にまとめて上位を出す
 const EMPC = {"メーカー":"#7994d4","情報通信":"#79bee0","金融・保険":"#a7d950","商社・小売":"#d9cf91","専門サービス":"#d4996a",
