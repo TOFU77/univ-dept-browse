@@ -135,8 +135,13 @@ main{display:grid;grid-template-columns:minmax(118px,38%) 1fr;min-height:0}
 .ek2{font-size:10.5px;color:var(--fg2);width:2.6em;flex:none}
 .sj{font-size:11px;line-height:1;padding:3px 5px;border-radius:4px;border:1px solid var(--cream)}
 .sj.req{background:var(--cream);color:var(--ink)}
+.sj.opt{background:var(--aqua);border-color:var(--aqua);color:var(--ink)}
+.sj.req.ct{background:rgba(217,207,145,.32);border-color:transparent;color:var(--fg)}
+.sj.opt.ct{background:rgba(121,190,224,.3);border-color:transparent;color:var(--fg)}
 .sj.hv{box-shadow:0 0 0 2px var(--cream);font-weight:700;margin:0 2px}
-.sj.opt{color:var(--cream)}
+.sj.opt.hv{box-shadow:0 0 0 2px var(--aqua)}
+.sj.req.ct.hv{box-shadow:0 0 0 2px rgba(217,207,145,.32)}
+.sj.opt.ct.hv{box-shadow:0 0 0 2px rgba(121,190,224,.3)}
 .exf{display:flex;justify-content:space-between;gap:6px;flex-wrap:wrap;margin-top:4px;color:var(--fg2)}
 .exf small{font-size:11px}
 .blk h3{font-size:11px;margin:0 0 4px;color:var(--fg2);font-weight:600;letter-spacing:.04em}
@@ -478,17 +483,17 @@ function admRows(d){
 const SUBJ_ORDER = ["外","数","国","理","地公","情","小論","総合","面接","実技","英検"];
 const SUBJ_NAME = {"外":"外国語","数":"数学","国":"国語","理":"理科","地公":"地歴・公民","情":"情報","小論":"小論文","総合":"総合問題","面接":"面接","実技":"実技","英検":"英語資格"};
 const NATIONAL = new Set(["utokyo","hitotsubashi","isct"]);
-function subjStrip(sm, w={}, tot=null){
+function subjStrip(sm, w={}, tot=null, ct=false){
   // 配点の傾斜: 同じ試験の他教科の平均より25%以上重い教科は外周を太く（入試科目の行と同じ基準）
   const ks = Object.keys(w||{});
   const heavy = k => ks.length>1 && w[k] >= 1.25 * (ks.filter(x=>x!==k).reduce((a,x)=>a+w[x],0)/(ks.length-1));
-  return SUBJ_ORDER.filter(k=>sm[k]).map(k=>`<span class="sj ${sm[k]==="●"?"req":"opt"}${w?.[k]&&heavy(k)?" hv":""}" title="${SUBJ_NAME[k]}：${sm[k]==="●"?"必須":"選択"}${w?.[k]?`（${w[k]}点${tot?`／${tot}点`:""}${heavy(k)?"・配点が重い":""}）`:""}">${k}</span>`).join("");
+  return SUBJ_ORDER.filter(k=>sm[k]).map(k=>`<span class="sj ${sm[k]==="●"?"req":"opt"}${ct?" ct":""}${w?.[k]&&heavy(k)?" hv":""}" title="${SUBJ_NAME[k]}：${sm[k]==="●"?"必須":"選択"}${w?.[k]?`（${w[k]}点${tot?`／${tot}点`:""}${heavy(k)?"・配点が重い":""}）`:""}">${k}</span>`).join("");
 }
 function methodHtml(m, ui, gi, mi){
   const tabs = m.tabs.map(t=>{
     const k = t.kind.includes("共通")?"共テ":"個別";
     const info = [t.total?`満点${t.total}`:"", t.border?`ボーダー${t.border}`:""].filter(Boolean).join("・");
-    return `<div class="et"><span class="ek2">${k}</span>${subjStrip(t.summary, t.weight, t.total)}${info?`<small>${info}</small>`:""}</div>`;
+    return `<div class="et"><span class="ek2">${k}</span>${subjStrip(t.summary, t.weight, t.total, t.kind.includes("共通"))}${info?`<small>${info}</small>`:""}</div>`;
   }).join("");
   return `<div class="em"><button class="exn" data-g="${gi}" data-m="${mi}">${m.name}</button>${m.capacity?`<small>募集 ${m.capacity}</small>`:""}${tabs}</div>`;
 }
@@ -501,7 +506,7 @@ function examBlock(d){
   h += `<tr><th>選抜型入試<br><small>出願9〜11月</small></th><td>${sel || "総合型・公募推薦は掲載なし"} <small>（指定校推薦は含みません）</small>${src(se.ao_url||se.rec_url,"Kei-Net")}</td></tr></table>`;
   if(sj){
     const groups = sj.groups || [{label:null, methods:sj.methods||[]}];
-    h += `<div class="exh">一般選抜 <small>出願1〜2月・試験1〜3月</small> <small>${sj.level!=="department"?sj.label:""}</small><span class="lg"><span class="sj req">必須</span><span class="sj opt">選択</span><span class="sj req hv">配点重</span></span></div>`;
+    h += `<div class="exh">一般選抜 <small>出願1〜2月・試験1〜3月</small> <small>${sj.level!=="department"?sj.label:""}</small><span class="lg"><span class="sj req">必須</span><span class="sj opt">選択</span><span class="sj req ct">共テ</span><span class="sj req hv">配点重</span></span></div>`;
     groups.forEach((g,gi)=>{ if(g.label) h += `<div class="exg">${g.label}</div>`; h += g.methods.map((m,mi)=>methodHtml(m,d,gi,mi)).join(""); });
     h += `<div class="exf"><small>方式名をタップすると仕組みの説明が出ます。</small>${src(sj.source_url,"Kei-Net 入試科目")}</div>`;
   }
