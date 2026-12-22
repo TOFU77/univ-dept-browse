@@ -609,7 +609,8 @@ function fields(t){
  return t.parts?[...new Set(t.parts.map(p=>p.g))]:[t.g]
 }
 function caption(t){
- return t.parts?fields(t).length+'分野に広がる学び':esc(groups[t.g].name)
+ const ids=fields(t)
+ return ids.length>1?ids.length+'分野に広がる学び':esc(groups[ids[0]].name)
 }
 function artwork(t){
  const icons=fields(t).slice(0,4)
