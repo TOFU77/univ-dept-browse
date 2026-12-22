@@ -1022,5 +1022,141 @@
         "agriculture-food/vet-clinical"
       ]
     }
+  ],
+  "displayGroups": [
+    {
+      "label": "統計学・確率統計",
+      "members": [
+        "topic/stats",
+        "data-science/stats"
+      ]
+    },
+    {
+      "label": "日本文学と近代文学",
+      "members": [
+        "topic/literature",
+        "japanese/modern-lit"
+      ]
+    },
+    {
+      "label": "外国の文学と文化",
+      "members": [
+        "humanities-general/foreign-lit",
+        "foreign-languages/lit-culture-intro"
+      ]
+    },
+    {
+      "label": "哲学と哲学史",
+      "members": [
+        "topic/philosophy",
+        "philosophy-religion/history-of-philosophy"
+      ]
+    },
+    {
+      "label": "法の成り立ちと歴史",
+      "members": [
+        "law/basic-legal-studies",
+        "law/legal-history"
+      ]
+    },
+    {
+      "label": "歴史学の入口と現代の問い",
+      "members": [
+        "topic/historiography",
+        "history-geography/contemporary-history"
+      ]
+    },
+    {
+      "label": "思想と文化の歴史",
+      "members": [
+        "philosophy-religion/history-of-thought",
+        "foreign-languages/cultural-history"
+      ]
+    },
+    {
+      "label": "心理学入門",
+      "members": [
+        "topic/psych",
+        "sociology-media/human-science"
+      ]
+    },
+    {
+      "label": "植物の病気を見つけて守る",
+      "members": [
+        "agriculture-food/plant-protection",
+        "biology-life/plant-medicine"
+      ]
+    },
+    {
+      "label": "行政やNPOの運営",
+      "members": [
+        "business/public-management",
+        "business/public-nonprofit"
+      ]
+    },
+    {
+      "label": "データ・AIと社会のルール",
+      "members": [
+        "data-science/law-ethics",
+        "liberal-arts-interdisciplinary/info-law"
+      ]
+    },
+    {
+      "label": "国際経済と開発",
+      "members": [
+        "economics/international",
+        "economics/development"
+      ]
+    },
+    {
+      "label": "第二外国語を学ぶ",
+      "members": [
+        "topic/language",
+        "humanities-general/two-languages"
+      ]
+    },
+    {
+      "label": "複数の分野から学ぶ",
+      "members": [
+        "topic/breadth",
+        "cultural-studies/cross-discipline",
+        "sociology-media/interdisciplinary-intro"
+      ]
+    },
+    {
+      "label": "社会科学入門",
+      "members": [
+        "topic/social",
+        "history-geography/civics-intro"
+      ]
+    },
+    {
+      "label": "プロジェクト型学習",
+      "members": [
+        "topic/project",
+        "nursing-health/nursing-project"
+      ]
+    },
+    {
+      "label": "研究室で研究を体験する",
+      "members": [
+        "dentistry/research-intro",
+        "medicine/student-research"
+      ]
+    },
+    {
+      "label": "CADで形を設計する",
+      "members": [
+        "architecture-civil/digital-design",
+        "mechanical-aerospace/shape-info"
+      ]
+    },
+    {
+      "label": "音・光・電波の伝わり方",
+      "members": [
+        "electrical-electronic/wave-eng",
+        "physics-astronomy-earth/waves"
+      ]
+    }
   ]
 }
