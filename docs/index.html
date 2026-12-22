@@ -32,7 +32,9 @@ button{font:inherit;color:inherit}
 /* 上端は1行（現在地＋右上にマスコット）で空間を節約。著作表記は使い方の末尾 */
 header{background:var(--ink);color:var(--paper);padding:4px 10px;padding-top:max(4px,env(safe-area-inset-top));display:flex;align-items:center;gap:8px}
 header .here{flex:1;min-width:0;font-size:12px;color:var(--sky);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-header .interest{flex:none;display:inline-flex;align-items:center;min-height:30px;padding:3px 10px;border:1px solid var(--cream);border-radius:8px;color:var(--cream);font-size:13px;font-weight:700;white-space:nowrap;text-decoration:none}
+header .interest{flex:none;display:inline-flex;align-items:center;position:relative;min-height:20px;padding:1px 4px;border:1px solid var(--cream);border-radius:5px;color:var(--cream);font-size:11px;line-height:1.25;font-weight:600;white-space:nowrap;text-decoration:none}
+header .interest::before{content:"";position:absolute;inset:-6px -4px}
+header .interest.has-history{color:var(--fg2);border-color:var(--mute);font-weight:400}
 header .interest:focus-visible{outline:2px solid var(--aqua);outline-offset:2px}
 header .interest:active{background:var(--cream);color:var(--ink)}
 header .cr{flex:none;display:flex;align-items:center;gap:4px;color:var(--mute);font-size:10px;border:0;background:none;cursor:pointer;padding:0}
@@ -319,6 +321,18 @@ footer{background:var(--ink);padding:0 8px;padding-bottom:max(6px,env(safe-area-
 </div></div>
 
 <script>
+// 新しいタブの回答・記録削除もカタログに反映する。
+function syncInterestLink(){
+  let used=false;
+  try{
+    const runs=JSON.parse(localStorage.getItem("yorimichi.v1")||"[]");
+    used=Array.isArray(runs)&&runs.some(r=>r?.answers?.length>0||r?.history?.length>0||r?.stage==="result"||r?.stage==="deck");
+  }catch{}
+  document.querySelector("header .interest").classList.toggle("has-history",used);
+}
+syncInterestLink();
+window.addEventListener("pageshow",syncInterestLink);
+window.addEventListener("storage",e=>{if(e.key===null||e.key==="yorimichi.v1")syncInterestLink();});
 const $ = s => document.querySelector(s);
 const state = {view:"group", filter:null, sel:null, data:null, groups:[], fav:new Set(JSON.parse(localStorage.getItem("fav")||"[]"))};
 const keyOf = d => `${d.university}|${d.faculty}|${d.department}`;
