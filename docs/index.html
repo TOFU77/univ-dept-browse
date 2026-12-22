@@ -32,6 +32,9 @@ button{font:inherit;color:inherit}
 /* 上端は1行（現在地＋右上にマスコット）で空間を節約。著作表記は使い方の末尾 */
 header{background:var(--ink);color:var(--paper);padding:4px 10px;padding-top:max(4px,env(safe-area-inset-top));display:flex;align-items:center;gap:8px}
 header .here{flex:1;min-width:0;font-size:12px;color:var(--sky);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+header .interest{flex:none;display:inline-flex;align-items:center;min-height:30px;padding:3px 10px;border:1px solid var(--cream);border-radius:8px;color:var(--cream);font-size:13px;font-weight:700;white-space:nowrap;text-decoration:none}
+header .interest:focus-visible{outline:2px solid var(--aqua);outline-offset:2px}
+header .interest:active{background:var(--cream);color:var(--ink)}
 header .cr{flex:none;display:flex;align-items:center;gap:4px;color:var(--mute);font-size:10px;border:0;background:none;cursor:pointer;padding:0}
 header .cr img{width:22px;height:22px;border-radius:5px}
 /* 初回の使い方 */
@@ -269,6 +272,7 @@ footer{background:var(--ink);padding:0 8px;padding-bottom:max(6px,env(safe-area-
 <body>
 <header>
   <div class="here" id="here">読み込み中…</div>
+  <a class="interest" href="./explore/" target="_blank" rel="noopener" aria-label="関心占い（よりみち学部帖を新しいタブで開く）">関心占い<span aria-hidden="true"> ↗</span></a>
   <button class="cr" id="crBtn" title="使い方を表示"><img src="assets/mascot/mascot-64.png" alt="使い方"></button>
 </header>
 <div id="help" role="dialog" aria-modal="true"><div class="box">
@@ -334,7 +338,11 @@ async function load(){
     (state.holders[d.group_id+"|"+c] ??= []).push(d);
   state.filter = grp.groups[0].id;
   // リロードしても、前に見ていた観点・分野（大学）・学科を戻す
-  const saved = JSON.parse(localStorage.getItem("last")||"null");
+  // よりみち学部帖からのリンク。指定がない場合・該当しない場合は従来通り復元。
+  const requested = new URLSearchParams(location.search).get("dept");
+  const target = requested && cat.departments.find(d=>keyOf(d)===requested);
+  const saved = target ? {view:"group",filter:target.group_id,sel:requested}
+                       : JSON.parse(localStorage.getItem("last")||"null");
   const d0 = saved && cat.departments.find(d=>keyOf(d)===saved.sel);
   if(saved && ["group","univ","fav"].includes(saved.view)){
     state.view = saved.view; state.filter = saved.filter ?? state.filter;
