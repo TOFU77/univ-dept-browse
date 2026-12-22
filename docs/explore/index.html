@@ -64,8 +64,15 @@ body:has(dialog[open]){overflow:hidden}
 .full .row{font-size:14px;border-top:1px solid #324661;padding:6px 0}
 .full small{flex:none}
 
-.notebook .profile{margin:0 0 14px}
-.notebook .chip{font-size:12px;padding:2px 6px;margin:3px 4px 0 0}
+.notebook .profile{position:sticky;top:env(safe-area-inset-top,0px);z-index:2;background:#0c1425;padding:5px 0;line-height:1.4}
+.strength-frame{border:1px solid #50777f;border-radius:12px;background:#14283a;padding:7px 9px;box-shadow:0 3px 8px #05091655}
+.strength-frame .row{margin-bottom:5px}
+.strength-frame small{font-size:11px;white-space:nowrap}
+.strength-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:3px 5px}
+.notebook .chip{font-size:12px;padding:2px 4px;margin:0;text-align:center;border-radius:5px}
+.notebook .saved-topic summary,.notebook button{scroll-margin-top:calc(132px + env(safe-area-inset-top,0px))}
+@media(min-width:460px){.strength-list{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-height:450px){.notebook .profile{max-height:33dvh;overflow-y:auto}}
 .notebook h3{margin:14px 0 9px}
 .saved-topic{padding:0;margin:8px 0;background:#17243b;border:1px solid #425775;border-radius:13px}
 .saved-topic[open]{border-color:#75cdbf}
@@ -491,7 +498,7 @@ function savedTopic(t){
 }
 function renderNotebook(box){
  const list=likes(),complete=run.size===12&&run.answers.length===12
- const traits=complete?'<div class="profile"><b class="tag">'+getType().name+'</b><div>'+chips(topKeys().slice(0,3))+'</div></div>':''
+ const traits=complete?'<div class="profile"><div class="strength-frame"><div class="row"><b class="tag">'+getType().name+'</b><small>わたしの強み</small></div><div class="strength-list">'+chips(topKeys().slice(0,6))+'</div></div></div>':''
  box.innerHTML='<section class="notebook"><div class="row"><h2>わたしの手帖</h2>'+btn('記録を切り替える','history','muted')+'</div>'+traits+
    '<h3>気になるカリキュラム　'+list.length+'件</h3>'+
    (list.map(savedTopic).join('')||'<p>カードを右にスワイプすると、ここに残ります。</p>')+
