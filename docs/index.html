@@ -83,7 +83,7 @@ main{display:grid;grid-template-columns:minmax(118px,38%) 1fr;min-height:0}
 /* 見出しの計器: 学科を次々切り替えても同じ位置で見比べられるよう、常に同じ並び・同じ幅で出す */
 .dhm{flex:1;min-width:0}
 .dh{flex-wrap:wrap}
-.meters{display:grid;grid-template-columns:1fr 1fr;gap:3px 14px;padding-bottom:6px;margin-bottom:2px;border-bottom:1px dotted var(--line);font-size:10px;color:var(--fg2)}
+.meters{display:grid;grid-template-columns:repeat(auto-fit,minmax(max(175px,45%),1fr));gap:3px 14px;padding-bottom:6px;margin-bottom:2px;border-bottom:1px dotted var(--line);font-size:10px;color:var(--fg2)}
 @media (max-width:899px){.meters{grid-template-columns:1fr}
   /* スマホ: 左の学科タイル列を細くし、右の詳細を広げる */
   main{grid-template-columns:minmax(104px,32%) 1fr}
@@ -92,6 +92,7 @@ main{display:grid;grid-template-columns:minmax(118px,38%) 1fr;min-height:0}
   .dh{top:-8px;margin:0 -8px;padding:8px 8px 6px}
   .tile.sel{transform:translateX(2px)}}
 .mt{display:grid;grid-template-columns:4.2em 1fr 4.6em;align-items:center;gap:6px;min-width:0}
+.mt.students{grid-template-columns:4.2em 1fr minmax(4.6em,max-content)}
 .mt .v{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--fg)}
 .mt .v.na{color:var(--ink2)}
 .bar{height:7px;background:var(--ink);border-radius:2px;overflow:hidden;display:flex}
@@ -428,13 +429,13 @@ function meters(d){
     diff = `<div class="steps" title="${b.label}">${[1,2,3,4,5,6,7].map(i=>`<i class="${i<=lo?"on":i<=hi?"rg":""}"></i>`).join("")}</div>
       <span class="v">${lo===hi?`${hi}/7`:`${lo}〜${hi}`}${lv(b)}</span>`; }
   let stu = `<div class="bar"></div>${na}`, sex = `<div class="bar"></div>${na}`;
-  if(st){ stu = `<div class="bar" title="${st.label}（${st.year}年度）"><i style="width:${Math.min(100,100*st.total/MAXSTU)}%;background:var(--aqua)"></i></div><span class="v">${st.total.toLocaleString()}${lv(st)}</span>`;
+  if(st){ stu = `<div class="bar" title="${st.label}（${st.year}年度）"><i style="width:${Math.min(100,100*st.total/MAXSTU)}%;background:var(--aqua)"></i></div><span class="v">${st.total.toLocaleString()}人<span class="lv">（${st.level==="department"?"学科":st.level==="旧学部"?"旧学部":"学部"}）</span></span>`;
     if(st.male!=null){ const m=100*st.male/st.total;
       sex = `<div class="bar" title="男 ${st.male.toLocaleString()}／女 ${st.female.toLocaleString()}"><i style="width:${m}%;background:var(--blue)"></i><i style="width:${100-m}%;background:var(--coral)"></i></div><span class="v">${Math.round(m)}:${Math.round(100-m)}</span>`; } }
   let prg = `<div class="bar"></div>${na}`;
   if(pr) prg = `<div class="bar" title="${pr.label}（${pr.year}年度卒業者）"><i style="width:${pr.rate}%;background:var(--lime)"></i></div><span class="v">${pr.rate}%<span class="lv">進学</span></span>`;
   return `<div class="meters">
-    <div class="mt"><span>学部生数</span>${stu}</div>
+    <div class="mt students"><span>学部生数</span>${stu}</div>
     <div class="mt"><span>男:女</span>${sex}</div>
     <div class="mt"><span>難易度</span>${diff}</div>
     <div class="mt"><span>大学院</span>${prg}</div>
