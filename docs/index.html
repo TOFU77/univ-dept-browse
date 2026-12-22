@@ -341,7 +341,7 @@ const KIND = {group_base:["グループ共通の土台","base"], features:["特�
 
 async function load(){
   const [cat, grp, uni] = await Promise.all([fetch("data/export/catalog.json").then(r=>r.json()), fetch("data/groups.json").then(r=>r.json()), fetch("data/universities.json").then(r=>r.json())]);
-  // 大学の並び順（data/universities.json の display_order。暫定の一般的な難易度順で、出典つきの偏差値ではない）
+  // 大学の並び順は scripts/university_order.py で集計した偏差値の中央値順。
   state.uorder = Object.fromEntries(uni.universities.map(u=>[u.id, u.display_order ?? 99]));
   // グループ（学科）の並びは科研費の中区分コード順（groups.json の kaken_order）。学科のないグループは出さない
   const used = new Set(cat.departments.map(d=>d.group_id));

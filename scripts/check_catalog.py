@@ -3,6 +3,8 @@ import json
 from collections import Counter
 from pathlib import Path
 
+from university_order import ordered
+
 
 def load(path):
     return json.loads(Path(path).read_text(encoding="utf-8"))
@@ -14,6 +16,7 @@ for path in ("data/export/catalog.json", "data/universities.json", "data/taxonom
 catalog = load("docs/data/export/catalog.json")
 rows = catalog["departments"]
 universities = load("data/universities.json")["universities"]
+assert [u["display_order"] for u in ordered(universities)] == list(range(1, len(universities) + 1)), "run scripts/university_order.py"
 ids = {u["name"]: u["id"] for u in universities}
 groups = load("data/department-groups.json")
 registered = {(u["id"], f["name"], d) for u in universities for f in u["faculties"]
