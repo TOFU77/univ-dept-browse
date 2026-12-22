@@ -1021,6 +1021,47 @@
         "agriculture-food/veterinary",
         "agriculture-food/vet-clinical"
       ]
+    },
+    {
+      "id": "topic/medicine-human-body",
+      "label": "人体の構造と働き",
+      "explanation": "心臓はどう動き、脳はどう情報を伝える？ 体の形と働きを、細胞から臓器までつなげて考える。",
+      "members": [
+        "medicine/anatomy",
+        "medicine/physiology",
+        "medicine/neuroscience"
+      ]
+    },
+    {
+      "id": "topic/medicine-disease",
+      "label": "病気の仕組み",
+      "explanation": "なぜ病気になるのだろう。細胞の変化や免疫の働きを調べ、がんなどの病気を理解する。",
+      "members": [
+        "medicine/pathology",
+        "medicine/immunology",
+        "medicine/oncology"
+      ]
+    },
+    {
+      "id": "topic/medicine-clinical",
+      "label": "病気の診断と治療",
+      "explanation": "心身の不調や急なけがの原因を考え、さまざまな病気を見分けて回復につなげる。",
+      "members": [
+        "medicine/psychiatry",
+        "medicine/cardiology",
+        "medicine/endocrinology",
+        "medicine/emergency-medicine",
+        "medicine/orthopedics"
+      ]
+    },
+    {
+      "id": "topic/medicine-society",
+      "label": "社会と医学",
+      "explanation": "病気を防ぎ、医学の知識で人々の健康や公正な社会を支えるにはどうしたらいいだろう。",
+      "members": [
+        "medicine/public-health",
+        "medicine/forensic-medicine"
+      ]
     }
   ],
   "displayGroups": [

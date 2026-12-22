@@ -16972,14 +16972,14 @@
    "cross_features": [
     {
      "field": "病理病態学、感染・免疫学",
-     "departments_with_field": 4,
+     "departments_with_field": 7,
      "concepts": [
       "microbiology"
      ]
     },
     {
      "field": "基礎医学",
-     "departments_with_field": 8,
+     "departments_with_field": 11,
      "concepts": [
       "med-science"
      ]
@@ -17666,14 +17666,14 @@
    "cross_features": [
     {
      "field": "病理病態学、感染・免疫学",
-     "departments_with_field": 4,
+     "departments_with_field": 7,
      "concepts": [
       "microbiology"
      ]
     },
     {
      "field": "基礎医学",
-     "departments_with_field": 8,
+     "departments_with_field": 11,
      "concepts": [
       "med-science"
      ]
@@ -18554,17 +18554,17 @@
    "features_from_core": [],
    "cross_features": [
     {
-     "field": "病理病態学、感染・免疫学",
-     "departments_with_field": 4,
-     "concepts": [
-      "microbiology"
-     ]
-    },
-    {
      "field": "農学、園芸学、昆虫科学",
      "departments_with_field": 7,
      "concepts": [
       "plant-medicine"
+     ]
+    },
+    {
+     "field": "病理病態学、感染・免疫学",
+     "departments_with_field": 7,
+     "concepts": [
+      "microbiology"
      ]
     },
     {
@@ -37906,7 +37906,7 @@
    "cross_features": [
     {
      "field": "社会医学、看護学",
-     "departments_with_field": 13,
+     "departments_with_field": 14,
      "concepts": [
       "health-econ"
      ]
@@ -87893,9 +87893,21 @@
    "university_name": "慶應義塾大学",
    "faculty": "医学部",
    "department": "医学科",
-   "year": 2026,
+   "year": 2025,
    "status": "required",
    "group_base": [
+    "anatomy",
+    "cardiology",
+    "emergency-medicine",
+    "endocrinology",
+    "forensic-medicine",
+    "immunology",
+    "oncology",
+    "orthopedics",
+    "pathology",
+    "physiology",
+    "psychiatry",
+    "public-health",
     "ipe"
    ],
    "features": [
@@ -87913,7 +87925,9 @@
     "2・3年: EEPⅡ（診療所・病院での体験）、行動科学Ⅱ、自主学習（3年で研究室に配属、1989年から）",
     "医療系三学部（医・看護医療・薬）合同教育（IPE）",
     "1〜6年: プロフェッショナリズム教育",
-    "4年: 臨床実習入門、CBT・OSCE → 4年3学期〜6年: 臨床実習"
+    "4年: 臨床実習入門、CBT・OSCE → 4年3学期〜6年: 臨床実習",
+    "基礎・社会医学系（2025年4月の6年間の科目構成図）: 解剖・発生学Ⅰ・Ⅱ、生理学Ⅰ・Ⅱ、病理学総論・各論、免疫学、公衆衛生学Ⅰ・Ⅱ、法医学",
+    "臨床医学系: 腫瘍学、精神医学、内科学（循環器、腎臓・内分泌・代謝）、救急医学、整形外科学"
    ],
    "core_source": null,
    "research_focus": [
@@ -87933,8 +87947,8 @@
     "器官システム内科学およびその関連分野（10位）",
     "生体機能および感覚に関する外科学およびその関連分野（2位）"
    ],
-   "note": "医学科は学年ごとに全員が同じ科目を履修する。公式カリキュラムページは必修の明記がないため、学年配当の全員履修科目として扱った。",
-   "source_url": "https://www.keio.ac.jp/ja/med/department/medicine/curriculum/",
+   "note": "2025年4月1日現在の6年間のカリキュラム図と医学科公式ページ（https://www.keio.ac.jp/ja/med/department/medicine/curriculum/）。必修の明記がない専門科目は、学年配当の共通基幹科目として扱った。",
+   "source_url": "https://www.keio.ac.jp/files/7d43fb46271cd14c3551adaea899eb770579a9c125a433dcfcd4bb511a0455bb",
    "faculty_page": "https://www.keio.ac.jp/ja/med/",
    "researcher_search": [],
    "basic": {
@@ -88049,17 +88063,33 @@
    "faculty": "医学部",
    "department": "医学科",
    "year": null,
-   "status": "no_data",
-   "group_base": [],
+   "status": "required",
+   "group_base": [
+    "anatomy",
+    "cardiology",
+    "emergency-medicine",
+    "endocrinology",
+    "forensic-medicine",
+    "immunology",
+    "oncology",
+    "orthopedics",
+    "pathology",
+    "physiology",
+    "psychiatry",
+    "public-health",
+    "neuroscience"
+   ],
    "features": [],
    "features_from_core": [],
    "cross_features": [],
    "weak_features": [],
-   "standard_type": null,
+   "standard_type": true,
    "shared_with_some": [],
    "required": [
-    "多くの科目が必修。基礎・社会医学の後に臨床医学、CBT・OSCE合格後に参加型臨床実習",
-    "PhD-MDコース、MD研究者育成プログラムなどは希望制"
+    "基礎・社会医学系（進級要件）: 解剖学、生理学、病理学、免疫学、公衆衛生学、法医学",
+    "臨床医学系（全科目必修）: 精神医学、整形外科学、救急集中治療医学、内科学",
+    "医学科の科目一覧: 基礎神経医学、生体防御腫瘍内科学",
+    "診療参加型臨床実習（2020年度自己点検評価報告書）: 循環器内科・内分泌内科・糖尿病代謝内科"
    ],
    "core_source": null,
    "research_focus": [
@@ -88081,8 +88111,8 @@
     "社会医学、看護学およびその関連分野（1位）",
     "人間医工学およびその関連分野（1位）"
    ],
-   "note": "公開資料では学年配当の必修科目一覧を確認できなかった（教養学部報の後期課程案内による概要のみ）。",
-   "source_url": "https://www.c.u-tokyo.ac.jp/info/about/booklet-gazette/bulletin/663/open/663-4-01.html",
+   "note": "公式の基礎・社会医学系（https://www.m.u-tokyo.ac.jp/daigakuin/apply/faculty/1.html）と臨床医学系（https://www.m.u-tokyo.ac.jp/daigakuin/apply/faculty/2.html）で進級・必修条件を確認。臨床の内科各領域は2020年自己点検評価報告書（https://www.m.u-tokyo.ac.jp/education/file/SelfEvaluationReport_2020ja.pdf）で補足。科目一覧は年度表記なし、内科の詳細は最新版で要確認。",
+   "source_url": "https://www.m.u-tokyo.ac.jp/education/faculty.html",
    "faculty_page": "https://www.m.u-tokyo.ac.jp/",
    "researcher_search": [],
    "basic": {
@@ -88241,7 +88271,20 @@
    "year": 2026,
    "status": "required",
    "group_base": [
-    "ipe"
+    "anatomy",
+    "cardiology",
+    "emergency-medicine",
+    "endocrinology",
+    "forensic-medicine",
+    "immunology",
+    "oncology",
+    "orthopedics",
+    "pathology",
+    "physiology",
+    "psychiatry",
+    "public-health",
+    "ipe",
+    "neuroscience"
    ],
    "features": [
     "ai-bigdata",
@@ -88264,7 +88307,10 @@
    "required": [
     "全学科共通（必修）: 英語Ⅰ、人文社会科学概論Ⅰ・Ⅱ、国際地域文化入門、立志プロジェクト、教養基礎セミナーなど",
     "必修: 数学Ⅰ、物理学Ⅰ、化学、生物学、サイエンスPBL入門、自然科学実験、情報処理",
-    "1年次の専門科目: 多職種連携Ⅰ、医学導入、匠講話、AI・データサイエンスのための数学、医療とAI・ビッグデータ入門、アカデミック・リテラシー、人体構造総論、細胞生物学"
+    "1年次の専門科目: 多職種連携Ⅰ、医学導入、匠講話、AI・データサイエンスのための数学、医療とAI・ビッグデータ入門、アカデミック・リテラシー、人体構造総論、細胞生物学",
+    "2026年入学案内・医学科の授業科目（基幹）: 人体解剖学、生理学、病理学、免疫学、腫瘍学、神経科学・基礎、公衆衛生学、法医学",
+    "同・臨床基幹科目: 循環器、内分泌・代謝、救急・麻酔・集中治療、骨・関節・脊椎",
+    "医学部公式の医学科授業科目: 精神医学"
    ],
    "core_source": null,
    "research_focus": [
@@ -88286,8 +88332,8 @@
     "社会医学、看護学およびその関連分野（9位）",
     "人間医工学およびその関連分野（5位）"
    ],
-   "note": "国府台（1年次）の履修の手引き2026。全学科共通の必修と1年次の専門科目（必修・選択の区別なし）から。2年次以降は未確認。",
-   "source_url": "https://www.tmd.ac.jp/files/user/%E5%9B%BD%E5%BA%9C%E5%8F%B0%E5%B1%A5%E4%BF%AE%E3%81%AE%E6%89%8B%E5%BC%95%E3%81%8D2026.pdf",
+   "note": "国府台履修の手引き2026（https://www.tmd.ac.jp/files/user/%E5%9B%BD%E5%BA%9C%E5%8F%B0%E5%B1%A5%E4%BF%AE%E3%81%AE%E6%89%8B%E5%BC%95%E3%81%8D2026.pdf、1年次）と2026年入学案内（医学科、p.21–22）、医学部公式ページ（https://www.isct.ac.jp/ja/001/about/organizations/faculty-of-medicine）を参照。2025年度医学科教育要項（https://www.tmd.ac.jp/archive-tmdu/gakumukyoumu/2025syllabusVer2.pdf）のディプロマ・ポリシーでは一部の全学共通科目・任意研究等を除いて必修。新年度の科目配当は入学案内の予定。",
+   "source_url": "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?contentsDataId=&contentsId=&fileName=web%E7%94%A8_%E5%85%A5%E5%AD%A6%E6%A1%88%E5%86%852026_%E8%A6%8B%E9%96%8B%E3%81%8D&key=16ff1ee24d14a2412793b0ef528a1880.pdf&pageId=3055&prevId=&type=1",
    "faculty_page": "https://www.med.tmd.ac.jp/",
    "researcher_search": [
     "医療とAI https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%A7%91%E5%AD%A6%E5%A4%A7%E5%AD%A6&kw=%E5%8C%BB%E7%99%82%E3%81%A8AI",
@@ -89087,7 +89133,7 @@
    "cross_features": [
     {
      "field": "病理病態学、感染・免疫学",
-     "departments_with_field": 4,
+     "departments_with_field": 7,
      "concepts": [
       "lab-medicine"
      ]
@@ -103656,7 +103702,7 @@
     },
     {
      "field": "ブレインサイエンス",
-     "departments_with_field": 2,
+     "departments_with_field": 4,
      "concepts": [
       "brain-science"
      ]
@@ -104610,7 +104656,7 @@
     },
     {
      "field": "ブレインサイエンス",
-     "departments_with_field": 2,
+     "departments_with_field": 4,
      "concepts": [
       "brain-science"
      ]
@@ -120074,6 +120120,136 @@
      "future",
      "curious"
     ]
+   },
+   "anatomy": {
+    "label": "人体解剖学",
+    "explanation": "骨や筋肉、臓器、血管など、人体がどんな構造をしているかを学びます。",
+    "social": "人体の構造を正確に理解することは、画像診断や安全な手術の土台になります。",
+    "strengths": [
+     "precise",
+     "whole",
+     "dig"
+    ]
+   },
+   "physiology": {
+    "label": "生理学",
+    "explanation": "心臓の拍動や呼吸など、体の働きがどのような仕組みで保たれているかを学びます。",
+    "social": "体の正常な働きを理解することは、病気による変化を検査で見つけるのに役立ちます。",
+    "strengths": [
+     "logic",
+     "curious",
+     "whole"
+    ]
+   },
+   "pathology": {
+    "label": "病理学",
+    "explanation": "病気によって細胞や組織がどのように変化するかを調べ、病気の仕組みを学びます。",
+    "social": "病院で採取された組織を調べて診断を確かめ、適切な治療を選ぶことに役立ちます。",
+    "strengths": [
+     "precise",
+     "dig",
+     "logic"
+    ]
+   },
+   "immunology": {
+    "label": "免疫学",
+    "explanation": "体が異物を見分けて守る仕組みと、その働きが崩れたときに起こる病気を学びます。",
+    "social": "感染症を防ぐワクチンの研究や、アレルギーなどの治療法の開発に役立ちます。",
+    "strengths": [
+     "curious",
+     "logic",
+     "cross"
+    ]
+   },
+   "oncology": {
+    "label": "腫瘍学",
+    "explanation": "がんなどの腫瘍が生じ、広がる仕組みと、診断や治療の考え方を学びます。",
+    "social": "病院でのがんの診断や治療の選択、新たな治療方法の研究に役立ちます。",
+    "strengths": [
+     "dig",
+     "cross",
+     "logic"
+    ]
+   },
+   "neuroscience": {
+    "label": "基礎神経科学",
+    "explanation": "脳や神経が情報を伝え、感覚や運動を生み出す仕組みを学びます。",
+    "social": "神経の働きを理解することは、脳の病気の研究やリハビリ技術の開発に役立ちます。",
+    "strengths": [
+     "curious",
+     "dig",
+     "logic"
+    ]
+   },
+   "psychiatry": {
+    "label": "精神医学",
+    "explanation": "心の状態や行動に関わる病気について、身体・心理・社会の面から学びます。",
+    "social": "精神科の診療や地域での支援を通じて、心の不調を抱える人の生活を支えます。",
+    "strengths": [
+     "listen",
+     "empathy",
+     "whole"
+    ]
+   },
+   "cardiology": {
+    "label": "循環器内科学",
+    "explanation": "心臓や血管の働きと病気を学び、診断や治療につながる考え方を身につけます。",
+    "social": "心臓病や血管の病気を早く見つけ、治療や再発予防につなげることに役立ちます。",
+    "strengths": [
+     "logic",
+     "precise",
+     "whole"
+    ]
+   },
+   "endocrinology": {
+    "label": "内分泌・代謝学",
+    "explanation": "ホルモンが体の働きを調節する仕組みや、体内でエネルギーを使う仕組みと病気を学びます。",
+    "social": "糖尿病やホルモンに関わる病気の診断・治療、長期的な健康管理に役立ちます。",
+    "strengths": [
+     "logic",
+     "num",
+     "whole"
+    ]
+   },
+   "emergency-medicine": {
+    "label": "救急医学",
+    "explanation": "急な病気やけがで命に危険があるとき、状況を見きわめて対応する考え方を学びます。",
+    "social": "救急外来などでチームとして患者さんの状態を把握し、必要な処置につなげるのに役立ちます。",
+    "strengths": [
+     "whole",
+     "team",
+     "field"
+    ]
+   },
+   "orthopedics": {
+    "label": "整形外科学",
+    "explanation": "骨や関節、筋肉など、体を動かす器官の病気やけがと、その治療を学びます。",
+    "social": "けがや運動器の病気から回復し、移動や日常生活を取り戻すための診療に役立ちます。",
+    "strengths": [
+     "precise",
+     "make",
+     "whole"
+    ]
+   },
+   "public-health": {
+    "label": "公衆衛生学",
+    "explanation": "一人の患者さんだけでなく、集団や社会全体の健康を守る方法を学びます。",
+    "social": "感染症対策や健診、地域の健康づくりなど、病気の予防につながる制度を支えます。",
+    "strengths": [
+     "num",
+     "whole",
+     "fair"
+    ]
+   },
+   "forensic-medicine": {
+    "label": "法医学",
+    "explanation": "医学の知識を使って、病気やけがと法的な問題との関わりを調べる学問です。",
+    "social": "死因の究明や医学的な証拠の評価を通して、公正な調査や社会の安全を支えます。",
+    "strengths": [
+     "precise",
+     "fair",
+     "logic"
+    ]
    }
   },
   "nursing-health": {
@@ -122041,7 +122217,11 @@
    "control"
   ],
   "medicine": [
-   "ipe"
+   "public-health",
+   "psychiatry",
+   "physiology",
+   "pathology",
+   "orthopedics"
   ],
   "nursing-health": [
    "ipe",

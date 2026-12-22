@@ -41,9 +41,9 @@ const old={history:[{id:'humanities-general/art-history',like:true},{id:'arts/ar
 restoreTopics(old)
 assert.deepEqual(old.history,[{id:'humanities-general/art-history',like:true}])
 assert.deepEqual(old.queue,['arts/design-thinking'])
-assert.equal(pool.length,422)
-assert.equal(routes.length,634)
-assert.equal(cardKeys(routes.map(t=>t.id)).size,402)
+assert.equal(pool.length,426)
+assert.equal(routes.length,647)
+assert.equal(cardKeys(routes.map(t=>t.id)).size,406)
 assert.equal(traitCounts.size,28)
 assert.deepEqual([...rareTraits],['lead','org','grow','team','idea'])
 let restored=0,changed=0
@@ -61,8 +61,10 @@ for(const specTopic of spec.topics){
      if(!parent.strengths.includes(k))missing.add(k)
    }
  }
- if(missing.size)changed++
- restored+=missing.size
+ if(!specTopic.id.startsWith("topic/medicine-")){
+   if(missing.size)changed++
+   restored+=missing.size
+ }
 }
 assert.equal(changed,39)
 assert.equal(restored,64)
@@ -80,7 +82,7 @@ restoreTopics(legacy)
 assert.deepEqual(legacy.queue,['topic/stats'])
 assert.equal(legacy.history[0].id,'topic/programming')
 assert.equal(spec.displayGroups.length,19)
-assert.equal(cardKeys(pool.map(t=>t.id)).size,402)
+assert.equal(cardKeys(pool.map(t=>t.id)).size,406)
 assert.equal(displayGroups.size,39)
 for(const group of spec.displayGroups){
  for(const id of group.members){
@@ -165,9 +167,22 @@ console.log("Reached",selected.filter(d=>reached.has(d)).length,selected.filter(
 assert(selected.every(d=>reached.has(d)))
 assert(chosenPaths.has('philosophy-religion/history-of-philosophy'))
 assert([...chosenPaths].some(id=>topicKey(id)==='topic/philosophy'))
-assert.equal(restoredHits.size,64)
+assert.equal([...restoredHits].filter(k=>!k.startsWith('topic/medicine-')).length,64)
+const medicineGroups=spec.topics.filter(t=>t.id.startsWith('topic/medicine-'))
+assert.equal(medicineGroups.length,4)
+assert.equal(medicineGroups.flatMap(t=>t.members).length,13)
+for(const t of medicineGroups){
+ assert(t.members.some(id=>chosenPaths.has(id)),t.id)
+ for(const id of t.members){
+   const source=topics.get(id),view=displayTopic(source)
+   assert.equal(cardKey(id),t.id)
+   assert.deepEqual(view.strengths,source.strengths)
+   assert.equal(view.paths[0],source)
+   assert.deepEqual(new Set(view.paths.map(p=>p.id)),new Set(t.members))
+ }
+}
 console.log('Restored combinations seen:',restoredHits.size)
-console.log('402 display cards; both philosophy paths reached')
+console.log('406 display cards; both philosophy paths reached')
 }
 init().then(check).catch(e=>{console.error(e);process.exitCode=1})
 `)

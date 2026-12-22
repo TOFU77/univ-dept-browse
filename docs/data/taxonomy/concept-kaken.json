@@ -4,7 +4,7 @@
   "generated_by": "scripts/concept_kaken_map.py",
   "retrieved": "2026-12-23",
   "stats": {
-   "override": 712,
+   "override": 725,
    "match": 0,
    "cross": 0,
    "fallback": 0,
@@ -3367,6 +3367,97 @@
    }
   ],
   "medicine/craft-talk": [],
+  "medicine/anatomy": [
+   {
+    "code": "48010",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "medicine/physiology": [
+   {
+    "code": "48020",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "medicine/pathology": [
+   {
+    "code": "49020",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "medicine/immunology": [
+   {
+    "code": "49070",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "medicine/oncology": [
+   {
+    "code": "50020",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "medicine/neuroscience": [
+   {
+    "code": "51010",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "medicine/psychiatry": [
+   {
+    "code": "52030",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "medicine/cardiology": [
+   {
+    "code": "53020",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "medicine/endocrinology": [
+   {
+    "code": "54040",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "medicine/emergency-medicine": [
+   {
+    "code": "55060",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "medicine/orthopedics": [
+   {
+    "code": "56020",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "medicine/public-health": [
+   {
+    "code": "58030",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "medicine/forensic-medicine": [
+   {
+    "code": "58040",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
   "nursing-health/caring": [
    {
     "code": "58050",

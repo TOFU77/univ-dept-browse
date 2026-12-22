@@ -56,3 +56,23 @@ for d in rows:
     if u == "tuat" and f == "農学部":
         assert ("以外" in a["students"]["label"]) == (name != "共同獣医学科")
 print(len(ids), "universities,", len(keys), "units,", len(links), "concepts")
+
+# 医学科は3校。専門科目の中身（教育の方式ではない）が体系樹の小区分から
+# 実際に学科へ逆引きできることを検査する。画面の state.holders と同じ4列。
+medicine = [d for d in rows if d["group_id"] == "medicine"]
+assert {d["university"] for d in medicine} == {"keio", "utokyo", "isct"}
+medicine_fields = {
+    "anatomy": "48010", "physiology": "48020", "pathology": "49020",
+    "immunology": "49070", "oncology": "50020", "neuroscience": "51010",
+    "psychiatry": "52030", "cardiology": "53020", "endocrinology": "54040",
+    "emergency-medicine": "55060", "orthopedics": "56020",
+    "public-health": "58030", "forensic-medicine": "58040",
+}
+for t, code in medicine_fields.items():
+    assert code in codes and any(l.get("code") == code for l in links[f"medicine/{t}"]), t
+    holders = [d for d in medicine if t in {c for k in ("features", "group_base", "weak_features", "shared_with_some") for c in d[k]}]
+    assert len(holders) >= 2, (t, holders)
+    assert all(d["source_url"] and d["required"] and d["status"] == "required" for d in holders), t
+    item = catalog["glossary"]["medicine"][t]
+    assert all(item[k] for k in ("label", "explanation", "social", "strengths")), t
+print(len(medicine), "medicine departments,", len(medicine_fields), "linked small fields")
