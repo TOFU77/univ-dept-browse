@@ -1,4 +1,4 @@
-"""河合塾Kei-Net大学検索システムから、15校の学部・学科別データを集める。
+"""河合塾Kei-Net大学検索システムから、対象校の学部・学科別データを集める。
 
 集めるもの（すべて Kei-Net の各大学ページ。学生数・進路は Kei-Net が大学ポートレート／大学基本情報から作成したもの）
 - border   : 偏差値（ボーダーライン）の「学部学科ランク」（全統模試の偏差値、2.5刻み）
@@ -24,6 +24,7 @@ CACHE = sys.argv[1] if len(sys.argv) > 1 else "/tmp/keinet"
 BASE = "https://search.keinet.ne.jp"
 # Kei-Net の大学コード（都道府県検索 pref=13 の一覧で確認）
 CODES = {
+    "kaiyodai": "1152", "tuat": "1160", "uec": "1115", "tufs": "1130", "musabi": "2284", "ocha": "1110",
     "utokyo": "1120", "isct": "1150", "hitotsubashi": "1165", "aoyama": "2200",
     "gakushuin": "2204", "keio": "2210", "icu": "2214", "sophia": "2221",
     "chuo": "2242", "tus": "2262", "jwu": "2272", "hosei": "2279",

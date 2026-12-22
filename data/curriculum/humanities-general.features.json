@@ -77,6 +77,11 @@
      "concept": "major-choice",
      "label": "入学後に専攻・コース・論系を選ぶ",
      "departments_with_it": 4
+    },
+    {
+     "concept": "intro-seminar",
+     "label": "1年次の少人数演習（導入演習・基礎演習）",
+     "departments_with_it": 5
     }
    ]
   },
@@ -126,6 +131,11 @@
      "concept": "major-choice",
      "label": "入学後に専攻・コース・論系を選ぶ",
      "departments_with_it": 4
+    },
+    {
+     "concept": "intro-seminar",
+     "label": "1年次の少人数演習（導入演習・基礎演習）",
+     "departments_with_it": 5
     }
    ]
   },
@@ -224,14 +234,19 @@
    "standard_type": false,
    "shared_with_some": [
     {
+     "concept": "intro-seminar",
+     "label": "1年次の少人数演習（導入演習・基礎演習）",
+     "departments_with_it": 5
+    },
+    {
      "concept": "foreign-lit",
      "label": "外国文学",
-     "departments_with_it": 5
+     "departments_with_it": 6
     },
     {
      "concept": "japanese-lit",
      "label": "日本文学",
-     "departments_with_it": 5
+     "departments_with_it": 6
     }
    ]
   },
@@ -259,7 +274,7 @@
     {
      "concept": "foreign-language",
      "label": "外国語の集中訓練",
-     "departments_with_it": 1,
+     "departments_with_it": 2,
      "from": "core"
     },
     {
@@ -284,14 +299,19 @@
    "standard_type": false,
    "shared_with_some": [
     {
+     "concept": "intro-seminar",
+     "label": "1年次の少人数演習（導入演習・基礎演習）",
+     "departments_with_it": 5
+    },
+    {
      "concept": "foreign-lit",
      "label": "外国文学",
-     "departments_with_it": 5
+     "departments_with_it": 6
     },
     {
      "concept": "japanese-lit",
      "label": "日本文学",
-     "departments_with_it": 5
+     "departments_with_it": 6
     }
    ]
   },
@@ -342,14 +362,14 @@
      "from": "core"
     },
     {
-     "concept": "history",
-     "label": "史学",
+     "concept": "psychology",
+     "label": "心理学",
      "departments_with_it": 2,
      "from": "core"
     },
     {
-     "concept": "philosophy",
-     "label": "哲学",
+     "concept": "sociology",
+     "label": "社会学",
      "departments_with_it": 2,
      "from": "core"
     }
@@ -384,14 +404,29 @@
    "standard_type": false,
    "shared_with_some": [
     {
+     "concept": "intro-seminar",
+     "label": "1年次の少人数演習（導入演習・基礎演習）",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "history",
+     "label": "史学",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "philosophy",
+     "label": "哲学",
+     "departments_with_it": 3
+    },
+    {
      "concept": "foreign-lit",
      "label": "外国文学",
-     "departments_with_it": 5
+     "departments_with_it": 6
     },
     {
      "concept": "japanese-lit",
      "label": "日本文学",
-     "departments_with_it": 5
+     "departments_with_it": 6
     }
    ]
   },
@@ -432,24 +467,18 @@
     {
      "concept": "art-history",
      "label": "美学美術史",
-     "departments_with_it": 1,
-     "from": "core"
-    },
-    {
-     "concept": "history",
-     "label": "史学",
-     "departments_with_it": 2,
-     "from": "core"
-    },
-    {
-     "concept": "philosophy",
-     "label": "哲学",
      "departments_with_it": 2,
      "from": "core"
     },
     {
      "concept": "psychology",
      "label": "心理学",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "sociology",
+     "label": "社会学",
      "departments_with_it": 2,
      "from": "core"
     }
@@ -489,14 +518,24 @@
      "departments_with_it": 4
     },
     {
+     "concept": "history",
+     "label": "史学",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "philosophy",
+     "label": "哲学",
+     "departments_with_it": 3
+    },
+    {
      "concept": "foreign-lit",
      "label": "外国文学",
-     "departments_with_it": 5
+     "departments_with_it": 6
     },
     {
      "concept": "japanese-lit",
      "label": "日本文学",
-     "departments_with_it": 5
+     "departments_with_it": 6
     }
    ]
   },
@@ -539,35 +578,122 @@
     {
      "concept": "foreign-lit",
      "label": "外国文学",
-     "departments_with_it": 5
+     "departments_with_it": 6
     },
     {
      "concept": "japanese-lit",
      "label": "日本文学",
-     "departments_with_it": 5
+     "departments_with_it": 6
+    }
+   ]
+  },
+  {
+   "university": "ocha",
+   "faculty": "文教育学部",
+   "department": "人文科学科",
+   "year": null,
+   "required": [
+    "専門分野での卒業論文・卒業研究等"
+   ],
+   "tags": [
+    "seminar-thesis"
+   ],
+   "weak_tags": [],
+   "core_tags": [
+    "philosophy",
+    "history",
+    "art-history"
+   ],
+   "reference": [],
+   "note": "専門領域：哲学・歴史・芸術学などの専門領域",
+   "source_url": "https://www.ocha.ac.jp/program/curriculum_policy/undergrad.html",
+   "department_url": "https://www.li.ocha.ac.jp/ug/hum/index.html",
+   "retrieved": "2026-12-23",
+   "core_source": "専門領域：哲学・歴史・芸術学などの専門領域",
+   "features": [
+    {
+     "concept": "art-history",
+     "label": "美学美術史",
+     "departments_with_it": 2,
+     "from": "core"
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "history",
+     "label": "史学",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "philosophy",
+     "label": "哲学",
+     "departments_with_it": 3
+    }
+   ]
+  },
+  {
+   "university": "ocha",
+   "faculty": "文教育学部",
+   "department": "言語文化学科",
+   "year": null,
+   "required": [
+    "専門分野での卒業論文・卒業研究等"
+   ],
+   "tags": [
+    "seminar-thesis"
+   ],
+   "weak_tags": [],
+   "core_tags": [
+    "japanese-lit",
+    "foreign-lit",
+    "foreign-language"
+   ],
+   "reference": [],
+   "note": "専門領域：日本と海外の言語・文学",
+   "source_url": "https://www.ocha.ac.jp/program/curriculum_policy/undergrad.html",
+   "department_url": "https://www.li.ocha.ac.jp/ug/llc/index.html",
+   "retrieved": "2026-12-23",
+   "core_source": "専門領域：日本と海外の言語・文学",
+   "features": [
+    {
+     "concept": "foreign-language",
+     "label": "外国語の集中訓練",
+     "departments_with_it": 2,
+     "from": "core"
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "foreign-lit",
+     "label": "外国文学",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "japanese-lit",
+     "label": "日本文学",
+     "departments_with_it": 6
     }
    ]
   }
  ],
  "_analysis": {
-  "departments_with_data": 8,
+  "departments_with_data": 10,
   "base_threshold": 0.6,
   "rare_threshold": 2,
   "base": [
    {
-    "concept": "intro-seminar",
-    "label": "1年次の少人数演習（導入演習・基礎演習）",
-    "departments_with_it": 5
-   },
-   {
     "concept": "seminar-thesis",
     "label": "ゼミ・卒業論文（研究）が必修",
-    "departments_with_it": 5
+    "departments_with_it": 7
    }
   ],
   "concept_counts": {
+   "seminar-thesis": 7,
    "intro-seminar": 5,
-   "seminar-thesis": 5,
    "major-choice": 4,
    "two-languages": 3,
    "academic-writing": 2,

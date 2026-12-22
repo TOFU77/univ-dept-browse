@@ -56,6 +56,11 @@
      "concept": "biochem",
      "label": "生化学・生命化学",
      "departments_with_it": 4
+    },
+    {
+     "concept": "organic-chem",
+     "label": "有機化学",
+     "departments_with_it": 6
     }
    ]
   },
@@ -127,6 +132,11 @@
      "concept": "math-physics-basics",
      "label": "数学・物理の基礎も必修",
      "departments_with_it": 4
+    },
+    {
+     "concept": "organic-chem",
+     "label": "有機化学",
+     "departments_with_it": 6
     }
    ]
   },
@@ -166,6 +176,11 @@
      "concept": "math-physics-basics",
      "label": "数学・物理の基礎も必修",
      "departments_with_it": 4
+    },
+    {
+     "concept": "organic-chem",
+     "label": "有機化学",
+     "departments_with_it": 9
     }
    ]
   },
@@ -263,6 +278,11 @@
      "concept": "math-physics-basics",
      "label": "数学・物理の基礎も必修",
      "departments_with_it": 4
+    },
+    {
+     "concept": "organic-chem",
+     "label": "有機化学",
+     "departments_with_it": 6
     }
    ]
   },
@@ -308,6 +328,11 @@
      "concept": "math-physics-basics",
      "label": "数学・物理の基礎も必修",
      "departments_with_it": 4
+    },
+    {
+     "concept": "organic-chem",
+     "label": "有機化学",
+     "departments_with_it": 6
     }
    ]
   },
@@ -381,6 +406,11 @@
      "concept": "biochem",
      "label": "生化学・生命化学",
      "departments_with_it": 4
+    },
+    {
+     "concept": "organic-chem",
+     "label": "有機化学",
+     "departments_with_it": 6
     }
    ]
   },
@@ -423,7 +453,13 @@
    ],
    "weak_features": [],
    "standard_type": false,
-   "shared_with_some": []
+   "shared_with_some": [
+    {
+     "concept": "organic-chem",
+     "label": "有機化学",
+     "departments_with_it": 6
+    }
+   ]
   },
   {
    "university": "icu",
@@ -448,17 +484,62 @@
    "features": [],
    "weak_features": [],
    "standard_type": true,
-   "shared_with_some": []
+   "shared_with_some": [
+    {
+     "concept": "organic-chem",
+     "label": "有機化学",
+     "departments_with_it": 9
+    }
+   ]
+  },
+  {
+   "university": "ocha",
+   "faculty": "理学部",
+   "department": "化学科",
+   "year": null,
+   "required": [
+    "専門分野での卒業論文・卒業研究等"
+   ],
+   "tags": [
+    "seminar-thesis"
+   ],
+   "weak_tags": [],
+   "core_tags": [
+    "organic-chem",
+    "inorganic-chem",
+    "chem-lab"
+   ],
+   "reference": [],
+   "note": "専門領域：有機化学・無機化学と化学実験",
+   "source_url": "https://www.ocha.ac.jp/program/curriculum_policy/undergrad.html",
+   "department_url": "https://www.sci.ocha.ac.jp/ug/chemhp/index.html",
+   "retrieved": "2026-12-23",
+   "core_source": "専門領域：有機化学・無機化学と化学実験",
+   "features": [],
+   "weak_features": [],
+   "standard_type": true,
+   "shared_with_some": [
+    {
+     "concept": "organic-chem",
+     "label": "有機化学",
+     "departments_with_it": 9
+    }
+   ]
   }
  ],
  "_analysis": {
-  "departments_with_data": 10,
+  "departments_with_data": 11,
   "base_threshold": 0.6,
   "rare_threshold": 2,
   "base": [
    {
     "concept": "chem-lab",
     "label": "化学実験を学期ごとに積み上げる",
+    "departments_with_it": 8
+   },
+   {
+    "concept": "seminar-thesis",
+    "label": "卒業研究が必修",
     "departments_with_it": 8
    },
    {
@@ -475,24 +556,14 @@
     "concept": "physical-chem",
     "label": "物理化学",
     "departments_with_it": 7
-   },
-   {
-    "concept": "seminar-thesis",
-    "label": "卒業研究が必修",
-    "departments_with_it": 7
-   },
-   {
-    "concept": "organic-chem",
-    "label": "有機化学",
-    "departments_with_it": 6
    }
   ],
   "concept_counts": {
    "chem-lab": 8,
+   "seminar-thesis": 8,
    "analytical-chem": 7,
    "inorganic-chem": 7,
    "physical-chem": 7,
-   "seminar-thesis": 7,
    "organic-chem": 6,
    "biochem": 4,
    "math-physics-basics": 4,

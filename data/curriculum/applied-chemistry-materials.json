@@ -29,7 +29,8 @@
   "colloquium": "輪講・ゼミ",
   "seminar-thesis": "卒業研究が必修",
   "research-project": "研究プロジェクト（学士課程の研究体験）",
-  "materials-tracks": "金属・セラミックス・有機材料から実験コースを選ぶ"
+  "materials-tracks": "金属・セラミックス・有機材料から実験コースを選ぶ",
+  "project": "プロジェクト研究"
  },
  "departments": [
   {
@@ -449,6 +450,67 @@
    "reference": [],
    "note": "学修案内2025の◎（必修）科目。科学大は全系で「研究プロジェクト」と「学士特定課題研究」が必修。 講義はすべて選択（必修は実験と研究のみ）。",
    "source_url": "https://www.titech.ac.jp/guide/guide_2025/gakubu1/pdf/26-11.pdf"
+  },
+  {
+   "university": "tuat",
+   "faculty": "工学部",
+   "department": "応用化学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "weak_tags": [
+    "materials-sci",
+    "organic-chem",
+    "physical-chem"
+   ],
+   "core_tags": [],
+   "reference": [],
+   "note": "公式の授業例・専門領域：有機化学・物理化学から材料開発へ。個別の必修指定は未確認。",
+   "source_url": "https://www.tuat.ac.jp/department/engineering/applchem/curriculum.html",
+   "department_url": "https://www.tuat.ac.jp/department/engineering/applchem/",
+   "retrieved": "2026-12-23"
+  },
+  {
+   "university": "tuat",
+   "faculty": "工学部",
+   "department": "化学物理工学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "weak_tags": [
+    "chem-eng",
+    "mechanics-basics",
+    "project"
+   ],
+   "core_tags": [],
+   "reference": [],
+   "note": "公式の授業例・専門領域：化学工学・物理工学の共通基盤とプロジェクト演習。個別の必修指定は未確認。",
+   "source_url": "https://www.tuat.ac.jp/department/engineering/chemphys/curriculum.html",
+   "department_url": "https://www.tuat.ac.jp/department/engineering/chemphys/",
+   "retrieved": "2026-12-23"
+  },
+  {
+   "university": "uec",
+   "faculty": "情報理工学域",
+   "department": "Ⅲ類（理工系）・化学生命工学プログラム",
+   "year": 2026,
+   "required": [
+    "4年次の卒業研究"
+   ],
+   "tags": [
+    "seminar-thesis"
+   ],
+   "weak_tags": [],
+   "core_tags": [
+    "biochem",
+    "materials-sci"
+   ],
+   "reference": [],
+   "note": "類共通の履修体系は電通大のカリキュラムグラフを参照。https://www.uec.ac.jp/education/undergraduate/pdf/UEC_curriculum_graph2026.pdf",
+   "source_url": "https://www.uec.ac.jp/education/undergraduate/cluster3/program5.html",
+   "department_url": "https://www.uec.ac.jp/education/undergraduate/cluster3/program5.html",
+   "retrieved": "2026-12-23",
+   "core_source": "公式の専門科目・プログラム紹介"
   }
  ]
 }

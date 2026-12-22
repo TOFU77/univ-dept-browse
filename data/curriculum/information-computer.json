@@ -36,7 +36,10 @@
   "colloquium": "輪講・ゼミ",
   "seminar-thesis": "卒業研究が必修",
   "research-project": "研究プロジェクト（学士課程の研究体験）",
-  "pure-math": "純粋数学（集合と位相・代数系・複素解析）"
+  "pure-math": "純粋数学（集合と位相・代数系・複素解析）",
+  "perception": "五感と情報メディア",
+  "security": "情報セキュリティ",
+  "culture-data": "文化資料とデータ分析"
  },
  "departments": [
   {
@@ -739,6 +742,186 @@
    "reference": [],
    "note": "ICUの学科はアーツ・サイエンス学科の1つで、これは学科ではなくメジャー（専修分野）。2年次末までに選ぶ。必修は全学共通のものをタグにし、メジャーの分野（メジャー紹介ページ）を弱いタグにした。",
    "source_url": "https://www.icu.ac.jp/academics/undergraduate/major/major18/index.html"
+  },
+  {
+   "university": "tuat",
+   "faculty": "工学部",
+   "department": "知能情報システム工学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "weak_tags": [
+    "programming",
+    "info-lab",
+    "ai-ml"
+   ],
+   "core_tags": [],
+   "reference": [],
+   "note": "公式の授業例・専門領域：電気回路・プログラミング・実験演習。個別の必修指定は未確認。",
+   "source_url": "https://www.tuat.ac.jp/department/engineering/eecs/curriculum.html",
+   "department_url": "https://www.tuat.ac.jp/department/engineering/eecs/",
+   "retrieved": "2026-12-23"
+  },
+  {
+   "university": "uec",
+   "faculty": "情報理工学域",
+   "department": "Ⅰ類（情報系）・メディア情報学プログラム",
+   "year": 2026,
+   "required": [
+    "4年次の卒業研究"
+   ],
+   "tags": [
+    "seminar-thesis"
+   ],
+   "weak_tags": [],
+   "core_tags": [
+    "media",
+    "perception",
+    "ai-ml"
+   ],
+   "reference": [],
+   "note": "類共通の履修体系は電通大のカリキュラムグラフを参照。https://www.uec.ac.jp/education/undergraduate/pdf/UEC_curriculum_graph2026.pdf",
+   "source_url": "https://www.uec.ac.jp/education/undergraduate/cluster1/program1.html",
+   "department_url": "https://www.uec.ac.jp/education/undergraduate/cluster1/program1.html",
+   "retrieved": "2026-12-23",
+   "core_source": "公式の専門科目・プログラム紹介"
+  },
+  {
+   "university": "uec",
+   "faculty": "情報理工学域",
+   "department": "Ⅰ類（情報系）・コンピュータサイエンスプログラム",
+   "year": 2026,
+   "required": [
+    "4年次の卒業研究"
+   ],
+   "tags": [
+    "seminar-thesis"
+   ],
+   "weak_tags": [],
+   "core_tags": [
+    "computer-arch",
+    "network",
+    "software-eng"
+   ],
+   "reference": [],
+   "note": "類共通の履修体系は電通大のカリキュラムグラフを参照。https://www.uec.ac.jp/education/undergraduate/pdf/UEC_curriculum_graph2026.pdf",
+   "source_url": "https://www.uec.ac.jp/education/undergraduate/cluster1/program4.html",
+   "department_url": "https://www.uec.ac.jp/education/undergraduate/cluster1/program4.html",
+   "retrieved": "2026-12-23",
+   "core_source": "公式の専門科目・プログラム紹介"
+  },
+  {
+   "university": "uec",
+   "faculty": "情報理工学域",
+   "department": "Ⅱ類（融合系）・セキュリティ情報学プログラム",
+   "year": 2026,
+   "required": [
+    "4年次の卒業研究"
+   ],
+   "tags": [
+    "seminar-thesis"
+   ],
+   "weak_tags": [],
+   "core_tags": [
+    "security",
+    "network"
+   ],
+   "reference": [],
+   "note": "類共通の履修体系は電通大のカリキュラムグラフを参照。https://www.uec.ac.jp/education/undergraduate/pdf/UEC_curriculum_graph2026.pdf",
+   "source_url": "https://www.uec.ac.jp/education/undergraduate/cluster2/program1.html",
+   "department_url": "https://www.uec.ac.jp/education/undergraduate/cluster2/program1.html",
+   "retrieved": "2026-12-23",
+   "core_source": "公式の専門科目・プログラム紹介"
+  },
+  {
+   "university": "uec",
+   "faculty": "情報理工学域",
+   "department": "Ⅱ類（融合系）・先端ロボティクスプログラム",
+   "year": 2026,
+   "required": [
+    "4年次の卒業研究"
+   ],
+   "tags": [
+    "seminar-thesis"
+   ],
+   "weak_tags": [],
+   "core_tags": [
+    "robotics",
+    "control",
+    "hci"
+   ],
+   "reference": [],
+   "note": "類共通の履修体系は電通大のカリキュラムグラフを参照。https://www.uec.ac.jp/education/undergraduate/pdf/UEC_curriculum_graph2026.pdf",
+   "source_url": "https://www.uec.ac.jp/education/undergraduate/cluster2/program5.html",
+   "department_url": "https://www.uec.ac.jp/education/undergraduate/cluster2/program5.html",
+   "retrieved": "2026-12-23",
+   "core_source": "公式の専門科目・プログラム紹介"
+  },
+  {
+   "university": "uec",
+   "faculty": "情報理工学域",
+   "department": "先端工学基礎課程（夜間主）",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "weak_tags": [
+    "signal",
+    "computer-arch",
+    "info-lab"
+   ],
+   "core_tags": [],
+   "reference": [],
+   "note": "公式の授業例・専門領域：夜間主の工学基礎・情報処理と実験。個別の必修指定は未確認。",
+   "source_url": "https://www.fp.uec.ac.jp/curriculum/",
+   "department_url": "https://www.fp.uec.ac.jp/curriculum/",
+   "retrieved": "2026-12-23"
+  },
+  {
+   "university": "ocha",
+   "faculty": "理学部",
+   "department": "情報科学科",
+   "year": null,
+   "required": [
+    "専門分野での卒業論文・卒業研究等"
+   ],
+   "tags": [
+    "seminar-thesis"
+   ],
+   "weak_tags": [],
+   "core_tags": [
+    "algorithms",
+    "math-basics",
+    "computer-arch"
+   ],
+   "reference": [],
+   "note": "専門領域：数理と計算機の仕組み・アルゴリズム",
+   "source_url": "https://www.ocha.ac.jp/program/curriculum_policy/undergrad.html",
+   "department_url": "https://www.sci.ocha.ac.jp/ug/is/index.html",
+   "retrieved": "2026-12-23",
+   "core_source": "専門領域：数理と計算機の仕組み・アルゴリズム"
+  },
+  {
+   "university": "ocha",
+   "faculty": "共創工学部",
+   "department": "文化情報工学科",
+   "year": null,
+   "required": [
+    "専門分野での卒業論文・卒業研究等"
+   ],
+   "tags": [
+    "seminar-thesis"
+   ],
+   "weak_tags": [],
+   "core_tags": [
+    "culture-data",
+    "social-info"
+   ],
+   "reference": [],
+   "note": "専門領域：文化資料を情報工学の手法で分析",
+   "source_url": "https://www.ocha.ac.jp/program/curriculum_policy/undergrad.html",
+   "department_url": "https://www.te.ocha.ac.jp/ug/cul_eng/index.html",
+   "retrieved": "2026-12-23",
+   "core_source": "専門領域：文化資料を情報工学の手法で分析"
   }
  ]
 }

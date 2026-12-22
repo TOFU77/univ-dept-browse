@@ -211,6 +211,29 @@
    "reference": [],
    "note": "ICUの学科はアーツ・サイエンス学科の1つで、これは学科ではなくメジャー（専修分野）。2年次末までに選ぶ。必修は全学共通のものをタグにし、メジャーの分野（メジャー紹介ページ）を弱いタグにした。",
    "source_url": "https://www.icu.ac.jp/academics/undergraduate/major/major22/index.html"
+  },
+  {
+   "university": "ocha",
+   "faculty": "生活科学部",
+   "department": "心理学科",
+   "year": null,
+   "required": [
+    "専門分野での卒業論文・卒業研究等"
+   ],
+   "tags": [
+    "seminar-thesis"
+   ],
+   "weak_tags": [],
+   "core_tags": [
+    "experiment",
+    "psych-theory"
+   ],
+   "reference": [],
+   "note": "専門領域：心理学の理論と実験",
+   "source_url": "https://www.ocha.ac.jp/program/curriculum_policy/undergrad.html",
+   "department_url": "https://www.hles.ocha.ac.jp/ug/psy/index.html",
+   "retrieved": "2026-12-23",
+   "core_source": "専門領域：心理学の理論と実験"
   }
  ]
 }

@@ -6,7 +6,8 @@
     "colloquium",
     "courses-tracks",
     "course-choice",
-    "graduation-project"
+    "graduation-project",
+    "studio-final"
   ],
   "topics": [
     {
@@ -273,7 +274,10 @@
       "members": [
         "applied-chemistry-materials/design-thinking",
         "electrical-electronic/design-thinking",
-        "mechanical-aerospace/design-thinking"
+        "mechanical-aerospace/design-thinking",
+        "architecture-civil/design-thinking",
+        "arts/design-thinking",
+        "data-science/design-thinking"
       ]
     },
     {
@@ -721,7 +725,9 @@
         "data-science/pbl",
         "information-computer/pbl",
         "mechanical-aerospace/pbl",
-        "systems-management-eng/project-ladder"
+        "systems-management-eng/project-ladder",
+        "applied-chemistry-materials/project",
+        "electrical-electronic/project"
       ]
     },
     {
@@ -969,6 +975,51 @@
         "systems-management-eng/human-factors",
         "information-computer/hci",
         "home-economics/kansei-ergonomics"
+      ]
+    },
+    {
+      "id": "topic/forest",
+      "label": "森林と地域の資源管理",
+      "explanation": "森を育てて木材を使いながら、生態系と地域の暮らしを守る方法を探ります。",
+      "members": [
+        "agriculture-food/forest",
+        "environment/forest"
+      ]
+    },
+    {
+      "id": "topic/biomed",
+      "label": "生体計測と医療機器",
+      "explanation": "心臓や筋肉から出る小さな信号を測り、体の状態を読み取ります。",
+      "members": [
+        "biology-life/biomed",
+        "electrical-electronic/biomed"
+      ]
+    },
+    {
+      "id": "topic/art-history",
+      "label": "美学美術史",
+      "explanation": "絵画や彫刻などの美術作品を、その時代背景や美しさの意味から研究します。",
+      "members": [
+        "humanities-general/art-history",
+        "arts/art-history"
+      ]
+    },
+    {
+      "id": "topic/child-studies",
+      "label": "児童学（発達・社会臨床・創造文化）",
+      "explanation": "子どもを「発達」「社会・臨床」「創造・文化」の3つの面から丸ごと理解しようとする学問です。",
+      "members": [
+        "education/child-studies",
+        "sociology-media/child-studies"
+      ]
+    },
+    {
+      "id": "topic/vet",
+      "label": "動物の病気の診断と予防",
+      "explanation": "動物の体の仕組みや病気の原因を調べ、診断や治療に必要な観察を学びます。",
+      "members": [
+        "agriculture-food/veterinary",
+        "agriculture-food/vet-clinical"
       ]
     }
   ]

@@ -31,7 +31,10 @@
   "ethics": "技術者倫理",
   "colloquium": "輪講・セミナー",
   "seminar-thesis": "卒業研究が必修",
-  "research-project": "研究プロジェクト（学士課程の研究体験）"
+  "research-project": "研究プロジェクト（学士課程の研究体験）",
+  "biomed": "生体計測と医療機器",
+  "circuits-design": "集積回路の設計",
+  "laser": "レーザーと光計測"
  },
  "departments": [
   {
@@ -75,21 +78,23 @@
      "label": "論理回路・コンピュータの仕組み",
      "departments_with_it": 2,
      "from": "required"
+    },
+    {
+     "concept": "quantum",
+     "label": "量子力学",
+     "departments_with_it": 3,
+     "from": "required"
+    },
+    {
+     "concept": "semiconductor",
+     "label": "半導体・電子デバイス・電気物性",
+     "departments_with_it": 3,
+     "from": "required"
     }
    ],
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": [
-    {
-     "concept": "quantum",
-     "label": "量子力学",
-     "departments_with_it": 3
-    },
-    {
-     "concept": "semiconductor",
-     "label": "半導体・電子デバイス・電気物性",
-     "departments_with_it": 3
-    },
     {
      "concept": "math-basics",
      "label": "工学のための数学（微積・線形）",
@@ -99,6 +104,21 @@
      "concept": "physics-chem-basics",
      "label": "物理・化学の基礎と実験",
      "departments_with_it": 5
+    },
+    {
+     "concept": "electronic-circuits",
+     "label": "電子回路（アナログ・デジタル）",
+     "departments_with_it": 7
+    },
+    {
+     "concept": "em",
+     "label": "電磁気学",
+     "departments_with_it": 7
+    },
+    {
+     "concept": "programming",
+     "label": "計算機・プログラミング",
+     "departments_with_it": 7
     }
    ]
   },
@@ -147,20 +167,26 @@
      "label": "技術者倫理",
      "departments_with_it": 2,
      "from": "required"
+    },
+    {
+     "concept": "intro-overview",
+     "label": "学科の概論・フロンティア（入口の科目）",
+     "departments_with_it": 3,
+     "from": "required"
     }
    ],
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": [
     {
-     "concept": "intro-overview",
-     "label": "学科の概論・フロンティア（入口の科目）",
-     "departments_with_it": 3
-    },
-    {
      "concept": "math-basics",
      "label": "工学のための数学（微積・線形）",
      "departments_with_it": 5
+    },
+    {
+     "concept": "em",
+     "label": "電磁気学",
+     "departments_with_it": 8
     }
    ]
   },
@@ -184,19 +210,36 @@
    "reference": [],
    "note": "日吉（1・2年）の履修案内にある2年次の学科必修だけで判断（3・4年次の必修一覧は公開資料で見つからず）。全学科で基礎教育科目28単位と英語・もう1言語が必修。",
    "source_url": "https://www.students.keio.ac.jp/hy/class/registration/files/h_rikou.pdf",
-   "features": [],
-   "weak_features": [],
-   "standard_type": true,
-   "shared_with_some": [
+   "features": [
     {
      "concept": "quantum",
      "label": "量子力学",
-     "departments_with_it": 3
-    },
+     "departments_with_it": 3,
+     "from": "required"
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
     {
      "concept": "physics-chem-basics",
      "label": "物理・化学の基礎と実験",
      "departments_with_it": 5
+    },
+    {
+     "concept": "colloquium",
+     "label": "輪講・セミナー",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "electronic-circuits",
+     "label": "電子回路（アナログ・デジタル）",
+     "departments_with_it": 7
+    },
+    {
+     "concept": "programming",
+     "label": "計算機・プログラミング",
+     "departments_with_it": 7
     }
    ]
   },
@@ -234,21 +277,23 @@
      "label": "情報理論・通信",
      "departments_with_it": 1,
      "from": "required"
+    },
+    {
+     "concept": "control",
+     "label": "制御工学",
+     "departments_with_it": 3,
+     "from": "required"
+    },
+    {
+     "concept": "semiconductor",
+     "label": "半導体・電子デバイス・電気物性",
+     "departments_with_it": 3,
+     "from": "required"
     }
    ],
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": [
-    {
-     "concept": "control",
-     "label": "制御工学",
-     "departments_with_it": 3
-    },
-    {
-     "concept": "semiconductor",
-     "label": "半導体・電子デバイス・電気物性",
-     "departments_with_it": 3
-    },
     {
      "concept": "math-basics",
      "label": "工学のための数学（微積・線形）",
@@ -258,6 +303,26 @@
      "concept": "physics-chem-basics",
      "label": "物理・化学の基礎と実験",
      "departments_with_it": 5
+    },
+    {
+     "concept": "colloquium",
+     "label": "輪講・セミナー",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "electronic-circuits",
+     "label": "電子回路（アナログ・デジタル）",
+     "departments_with_it": 7
+    },
+    {
+     "concept": "em",
+     "label": "電磁気学",
+     "departments_with_it": 7
+    },
+    {
+     "concept": "programming",
+     "label": "計算機・プログラミング",
+     "departments_with_it": 7
     }
    ]
   },
@@ -312,6 +377,12 @@
      "label": "電気電子計測",
      "departments_with_it": 2,
      "from": "required"
+    },
+    {
+     "concept": "wave-eng",
+     "label": "波動工学",
+     "departments_with_it": 3,
+     "from": "core"
     }
    ],
    "weak_features": [],
@@ -328,9 +399,24 @@
      "departments_with_it": 5
     },
     {
-     "concept": "wave-eng",
-     "label": "波動工学",
-     "departments_with_it": 3
+     "concept": "colloquium",
+     "label": "輪講・セミナー",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "electronic-circuits",
+     "label": "電子回路（アナログ・デジタル）",
+     "departments_with_it": 7
+    },
+    {
+     "concept": "em",
+     "label": "電磁気学",
+     "departments_with_it": 7
+    },
+    {
+     "concept": "programming",
+     "label": "計算機・プログラミング",
+     "departments_with_it": 7
     }
    ]
   },
@@ -362,21 +448,37 @@
      "label": "生命科学（電気と生命の融合）",
      "departments_with_it": 2,
      "from": "core"
+    },
+    {
+     "concept": "signal-math",
+     "label": "信号とシステムの数学（フーリエ・ラプラス・確率）",
+     "departments_with_it": 3,
+     "from": "core"
     }
    ],
    "weak_features": [
     {
      "concept": "bio-life",
      "label": "生命科学（電気と生命の融合）",
-     "departments_with_it": 2
+     "departments_with_it": 3
+    },
+    {
+     "concept": "signal-math",
+     "label": "信号とシステムの数学（フーリエ・ラプラス・確率）",
+     "departments_with_it": 3
     }
    ],
    "standard_type": false,
    "shared_with_some": [
     {
-     "concept": "signal-math",
-     "label": "信号とシステムの数学（フーリエ・ラプラス・確率）",
-     "departments_with_it": 3
+     "concept": "colloquium",
+     "label": "輪講・セミナー",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "electronic-circuits",
+     "label": "電子回路（アナログ・デジタル）",
+     "departments_with_it": 9
     }
    ]
   },
@@ -421,21 +523,23 @@
      "label": "電気電子計測",
      "departments_with_it": 2,
      "from": "required"
+    },
+    {
+     "concept": "intro-overview",
+     "label": "学科の概論・フロンティア（入口の科目）",
+     "departments_with_it": 3,
+     "from": "required"
+    },
+    {
+     "concept": "semiconductor",
+     "label": "半導体・電子デバイス・電気物性",
+     "departments_with_it": 3,
+     "from": "required"
     }
    ],
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": [
-    {
-     "concept": "intro-overview",
-     "label": "学科の概論・フロンティア（入口の科目）",
-     "departments_with_it": 3
-    },
-    {
-     "concept": "semiconductor",
-     "label": "半導体・電子デバイス・電気物性",
-     "departments_with_it": 3
-    },
     {
      "concept": "math-basics",
      "label": "工学のための数学（微積・線形）",
@@ -445,6 +549,26 @@
      "concept": "physics-chem-basics",
      "label": "物理・化学の基礎と実験",
      "departments_with_it": 5
+    },
+    {
+     "concept": "colloquium",
+     "label": "輪講・セミナー",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "electronic-circuits",
+     "label": "電子回路（アナログ・デジタル）",
+     "departments_with_it": 7
+    },
+    {
+     "concept": "em",
+     "label": "電磁気学",
+     "departments_with_it": 7
+    },
+    {
+     "concept": "programming",
+     "label": "計算機・プログラミング",
+     "departments_with_it": 7
     }
    ]
   },
@@ -480,25 +604,48 @@
      "label": "波動工学",
      "departments_with_it": 2,
      "from": "required"
+    },
+    {
+     "concept": "control",
+     "label": "制御工学",
+     "departments_with_it": 3,
+     "from": "required"
+    },
+    {
+     "concept": "intro-overview",
+     "label": "学科の概論・フロンティア（入口の科目）",
+     "departments_with_it": 3,
+     "from": "required"
+    },
+    {
+     "concept": "quantum",
+     "label": "量子力学",
+     "departments_with_it": 3,
+     "from": "required"
     }
    ],
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": [
     {
-     "concept": "control",
-     "label": "制御工学",
-     "departments_with_it": 3
+     "concept": "colloquium",
+     "label": "輪講・セミナー",
+     "departments_with_it": 6
     },
     {
-     "concept": "intro-overview",
-     "label": "学科の概論・フロンティア（入口の科目）",
-     "departments_with_it": 3
+     "concept": "electronic-circuits",
+     "label": "電子回路（アナログ・デジタル）",
+     "departments_with_it": 7
     },
     {
-     "concept": "quantum",
-     "label": "量子力学",
-     "departments_with_it": 3
+     "concept": "em",
+     "label": "電磁気学",
+     "departments_with_it": 7
+    },
+    {
+     "concept": "programming",
+     "label": "計算機・プログラミング",
+     "departments_with_it": 7
     }
    ]
   },
@@ -534,7 +681,18 @@
    ],
    "weak_features": [],
    "standard_type": false,
-   "shared_with_some": []
+   "shared_with_some": [
+    {
+     "concept": "em",
+     "label": "電磁気学",
+     "departments_with_it": 7
+    },
+    {
+     "concept": "programming",
+     "label": "計算機・プログラミング",
+     "departments_with_it": 7
+    }
+   ]
   },
   {
    "university": "isct",
@@ -586,6 +744,180 @@
      "label": "波動工学",
      "departments_with_it": 2,
      "from": "required"
+    },
+    {
+     "concept": "control",
+     "label": "制御工学",
+     "departments_with_it": 3,
+     "from": "required"
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "electronic-circuits",
+     "label": "電子回路（アナログ・デジタル）",
+     "departments_with_it": 7
+    },
+    {
+     "concept": "em",
+     "label": "電磁気学",
+     "departments_with_it": 7
+    }
+   ]
+  },
+  {
+   "university": "tuat",
+   "faculty": "工学部",
+   "department": "生体医用システム工学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "weak_tags": [
+    "bio-life",
+    "biomed",
+    "measurement"
+   ],
+   "core_tags": [],
+   "reference": [],
+   "note": "公式の授業例・専門領域：医療機器と電子情報技術。個別の必修指定は未確認。",
+   "source_url": "https://www.tuat.ac.jp/department/engineering/bme/curriculum.html",
+   "department_url": "https://www.tuat.ac.jp/department/engineering/bme/",
+   "retrieved": "2026-12-23",
+   "features": [],
+   "weak_features": [
+    {
+     "concept": "biomed",
+     "label": "生体計測と医療機器",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "bio-life",
+     "label": "生命科学（電気と生命の融合）",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "measurement",
+     "label": "電気電子計測",
+     "departments_with_it": 3
+    }
+   ],
+   "standard_type": true,
+   "shared_with_some": []
+  },
+  {
+   "university": "uec",
+   "faculty": "情報理工学域",
+   "department": "Ⅱ類（融合系）・情報通信工学プログラム",
+   "year": 2026,
+   "required": [
+    "4年次の卒業研究"
+   ],
+   "tags": [
+    "seminar-thesis"
+   ],
+   "weak_tags": [],
+   "core_tags": [
+    "info-comm",
+    "optics"
+   ],
+   "reference": [],
+   "note": "類共通の履修体系は電通大のカリキュラムグラフを参照。https://www.uec.ac.jp/education/undergraduate/pdf/UEC_curriculum_graph2026.pdf",
+   "source_url": "https://www.uec.ac.jp/education/undergraduate/cluster2/program2.html",
+   "department_url": "https://www.uec.ac.jp/education/undergraduate/cluster2/program2.html",
+   "retrieved": "2026-12-23",
+   "core_source": "公式の専門科目・プログラム紹介",
+   "features": [
+    {
+     "concept": "info-comm",
+     "label": "情報理論・通信",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "optics",
+     "label": "光エレクトロニクス",
+     "departments_with_it": 3,
+     "from": "core"
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": []
+  },
+  {
+   "university": "uec",
+   "faculty": "情報理工学域",
+   "department": "Ⅱ類（融合系）・電子情報学プログラム",
+   "year": 2026,
+   "required": [
+    "4年次の卒業研究"
+   ],
+   "tags": [
+    "seminar-thesis"
+   ],
+   "weak_tags": [],
+   "core_tags": [
+    "programming",
+    "electronic-circuits",
+    "semiconductor"
+   ],
+   "reference": [],
+   "note": "類共通の履修体系は電通大のカリキュラムグラフを参照。https://www.uec.ac.jp/education/undergraduate/pdf/UEC_curriculum_graph2026.pdf",
+   "source_url": "https://www.uec.ac.jp/education/undergraduate/cluster2/program3.html",
+   "department_url": "https://www.uec.ac.jp/education/undergraduate/cluster2/program3.html",
+   "retrieved": "2026-12-23",
+   "core_source": "公式の専門科目・プログラム紹介",
+   "features": [],
+   "weak_features": [],
+   "standard_type": true,
+   "shared_with_some": [
+    {
+     "concept": "semiconductor",
+     "label": "半導体・電子デバイス・電気物性",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "programming",
+     "label": "計算機・プログラミング",
+     "departments_with_it": 8
+    },
+    {
+     "concept": "electronic-circuits",
+     "label": "電子回路（アナログ・デジタル）",
+     "departments_with_it": 9
+    }
+   ]
+  },
+  {
+   "university": "uec",
+   "faculty": "情報理工学域",
+   "department": "Ⅱ類（融合系）・計測・制御システムプログラム",
+   "year": 2026,
+   "required": [
+    "4年次の卒業研究"
+   ],
+   "tags": [
+    "seminar-thesis"
+   ],
+   "weak_tags": [],
+   "core_tags": [
+    "measurement",
+    "control"
+   ],
+   "reference": [],
+   "note": "類共通の履修体系は電通大のカリキュラムグラフを参照。https://www.uec.ac.jp/education/undergraduate/pdf/UEC_curriculum_graph2026.pdf",
+   "source_url": "https://www.uec.ac.jp/education/undergraduate/cluster2/program4.html",
+   "department_url": "https://www.uec.ac.jp/education/undergraduate/cluster2/program4.html",
+   "retrieved": "2026-12-23",
+   "core_source": "公式の専門科目・プログラム紹介",
+   "features": [
+    {
+     "concept": "measurement",
+     "label": "電気電子計測",
+     "departments_with_it": 3,
+     "from": "core"
     }
    ],
    "weak_features": [],
@@ -594,16 +926,101 @@
     {
      "concept": "control",
      "label": "制御工学",
-     "departments_with_it": 3
+     "departments_with_it": 4
     }
    ]
+  },
+  {
+   "university": "uec",
+   "faculty": "情報理工学域",
+   "department": "Ⅲ類（理工系）・電子工学プログラム",
+   "year": 2026,
+   "required": [
+    "4年次の卒業研究"
+   ],
+   "tags": [
+    "seminar-thesis"
+   ],
+   "weak_tags": [],
+   "core_tags": [
+    "semiconductor",
+    "circuits-design"
+   ],
+   "reference": [],
+   "note": "類共通の履修体系は電通大のカリキュラムグラフを参照。https://www.uec.ac.jp/education/undergraduate/pdf/UEC_curriculum_graph2026.pdf",
+   "source_url": "https://www.uec.ac.jp/education/undergraduate/cluster3/program2.html",
+   "department_url": "https://www.uec.ac.jp/education/undergraduate/cluster3/program2.html",
+   "retrieved": "2026-12-23",
+   "core_source": "公式の専門科目・プログラム紹介",
+   "features": [
+    {
+     "concept": "circuits-design",
+     "label": "集積回路の設計",
+     "departments_with_it": 1,
+     "from": "core"
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "semiconductor",
+     "label": "半導体・電子デバイス・電気物性",
+     "departments_with_it": 5
+    }
+   ]
+  },
+  {
+   "university": "uec",
+   "faculty": "情報理工学域",
+   "department": "Ⅲ類（理工系）・光工学プログラム",
+   "year": 2026,
+   "required": [
+    "4年次の卒業研究"
+   ],
+   "tags": [
+    "seminar-thesis"
+   ],
+   "weak_tags": [],
+   "core_tags": [
+    "optics",
+    "laser"
+   ],
+   "reference": [],
+   "note": "類共通の履修体系は電通大のカリキュラムグラフを参照。https://www.uec.ac.jp/education/undergraduate/pdf/UEC_curriculum_graph2026.pdf",
+   "source_url": "https://www.uec.ac.jp/education/undergraduate/cluster3/program3.html",
+   "department_url": "https://www.uec.ac.jp/education/undergraduate/cluster3/program3.html",
+   "retrieved": "2026-12-23",
+   "core_source": "公式の専門科目・プログラム紹介",
+   "features": [
+    {
+     "concept": "laser",
+     "label": "レーザーと光計測",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "optics",
+     "label": "光エレクトロニクス",
+     "departments_with_it": 3,
+     "from": "core"
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": []
   }
  ],
  "_analysis": {
-  "departments_with_data": 10,
+  "departments_with_data": 15,
   "base_threshold": 0.6,
-  "rare_threshold": 2,
+  "rare_threshold": 3,
   "base": [
+   {
+    "concept": "seminar-thesis",
+    "label": "卒業研究が必修",
+    "departments_with_it": 14
+   },
    {
     "concept": "circuits",
     "label": "電気回路",
@@ -613,37 +1030,12 @@
     "concept": "ee-lab",
     "label": "電気電子の実験を学期ごとに積み上げる",
     "departments_with_it": 9
-   },
-   {
-    "concept": "seminar-thesis",
-    "label": "卒業研究が必修",
-    "departments_with_it": 9
-   },
-   {
-    "concept": "electronic-circuits",
-    "label": "電子回路（アナログ・デジタル）",
-    "departments_with_it": 7
-   },
-   {
-    "concept": "em",
-    "label": "電磁気学",
-    "departments_with_it": 7
-   },
-   {
-    "concept": "programming",
-    "label": "計算機・プログラミング",
-    "departments_with_it": 7
-   },
-   {
-    "concept": "colloquium",
-    "label": "輪講・セミナー",
-    "departments_with_it": 6
    }
   ],
   "concept_counts": {
+   "seminar-thesis": 14,
    "circuits": 9,
    "ee-lab": 9,
-   "seminar-thesis": 9,
    "electronic-circuits": 7,
    "em": 7,
    "programming": 7,

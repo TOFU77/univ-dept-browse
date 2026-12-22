@@ -22,7 +22,9 @@
   "info-culture": "情報文化",
   "representation-culture": "表象文化",
   "language-culture": "言語文化",
-  "intl-society": "国際社会"
+  "intl-society": "国際社会",
+  "multilingual": "多文化協働と地域調査",
+  "japanese-l2": "日本語を第二言語として教える"
  },
  "departments": [
   {
@@ -241,11 +243,6 @@
      "departments_with_it": 1
     },
     {
-     "concept": "language-culture",
-     "label": "言語文化",
-     "departments_with_it": 2
-    },
-    {
      "concept": "representation-culture",
      "label": "表象文化",
      "departments_with_it": 2
@@ -294,11 +291,6 @@
    "source_note": "日本女子大学 科目ナンバリング（学科別の授業科目一覧、2026年度、ユーザー提供）",
    "features": [],
    "weak_features": [
-    {
-     "concept": "language-culture",
-     "label": "言語文化",
-     "departments_with_it": 2
-    },
     {
      "concept": "representation-culture",
      "label": "表象文化",
@@ -456,6 +448,62 @@
      "departments_with_it": 4
     }
    ]
+  },
+  {
+   "university": "tufs",
+   "faculty": "国際社会学部",
+   "department": "国際社会学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "weak_tags": [
+    "area-studies-intro",
+    "intl-society"
+   ],
+   "core_tags": [],
+   "reference": [],
+   "note": "公式の授業例・専門領域：専攻地域の言語と社会、国際関係。個別の必修指定は未確認。",
+   "source_url": "https://www.tufs.ac.jp/education/ia/index.html",
+   "department_url": "https://www.tufs.ac.jp/education/ia/index.html",
+   "retrieved": "2026-12-23",
+   "features": [],
+   "weak_features": [],
+   "standard_type": true,
+   "shared_with_some": []
+  },
+  {
+   "university": "tufs",
+   "faculty": "国際日本学部",
+   "department": "国際日本学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "weak_tags": [
+    "multilingual",
+    "japanese-l2",
+    "language-culture"
+   ],
+   "core_tags": [],
+   "reference": [],
+   "note": "公式の授業例・専門領域：多文化コラボレーション、日本語教育と日本文化。個別の必修指定は未確認。",
+   "source_url": "https://www.tufs.ac.jp/education/js/index.html",
+   "department_url": "https://www.tufs.ac.jp/education/js/index.html",
+   "retrieved": "2026-12-23",
+   "features": [],
+   "weak_features": [
+    {
+     "concept": "japanese-l2",
+     "label": "日本語を第二言語として教える",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "multilingual",
+     "label": "多文化協働と地域調査",
+     "departments_with_it": 1
+    }
+   ],
+   "standard_type": true,
+   "shared_with_some": []
   }
  ],
  "_analysis": {

@@ -72,7 +72,7 @@ for f in sorted(glob.glob(os.path.join(ROOT, "data/curriculum/*.features.json"))
             "faculty": d["faculty"], "department": d["department"], "year": d.get("year"),
             "status": "required" if d.get("tags") else ("weak_only" if d.get("weak_tags") else "no_data"),
             # 必修のない学科（weak_tags のみ）も、土台にあたる分野は「グループ共通の土台」に出す
-            "group_base": [x["concept"] for x in base if x["concept"] in (d.get("tags") or d.get("weak_tags") or [])],
+            "group_base": [x["concept"] for x in base if x["concept"] in ((d.get("tags") or d.get("weak_tags") or []) + (d.get("core_tags") or []))],
             "features": [x["concept"] for x in ft.get("features", [])],
             # 選択必修・学科基幹の科目群から拾った特色（features の中で必修でないもの）
             "features_from_core": [x["concept"] for x in ft.get("features", []) if x.get("from") == "core"],

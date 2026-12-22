@@ -31,7 +31,10 @@
   "ethics": "技術者倫理",
   "colloquium": "輪講・セミナー",
   "seminar-thesis": "卒業研究が必修",
-  "research-project": "研究プロジェクト（学士課程の研究体験）"
+  "research-project": "研究プロジェクト（学士課程の研究体験）",
+  "biomed": "生体計測と医療機器",
+  "circuits-design": "集積回路の設計",
+  "laser": "レーザーと光計測"
  },
  "departments": [
   {
@@ -305,6 +308,141 @@
    "reference": [],
    "note": "学修案内2025の◎（必修）科目。科学大は全系で「研究プロジェクト」と「学士特定課題研究」が必修。",
    "source_url": "https://www.titech.ac.jp/guide/guide_2025/gakubu1/pdf/26-07.pdf"
+  },
+  {
+   "university": "tuat",
+   "faculty": "工学部",
+   "department": "生体医用システム工学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "weak_tags": [
+    "bio-life",
+    "biomed",
+    "measurement"
+   ],
+   "core_tags": [],
+   "reference": [],
+   "note": "公式の授業例・専門領域：医療機器と電子情報技術。個別の必修指定は未確認。",
+   "source_url": "https://www.tuat.ac.jp/department/engineering/bme/curriculum.html",
+   "department_url": "https://www.tuat.ac.jp/department/engineering/bme/",
+   "retrieved": "2026-12-23"
+  },
+  {
+   "university": "uec",
+   "faculty": "情報理工学域",
+   "department": "Ⅱ類（融合系）・情報通信工学プログラム",
+   "year": 2026,
+   "required": [
+    "4年次の卒業研究"
+   ],
+   "tags": [
+    "seminar-thesis"
+   ],
+   "weak_tags": [],
+   "core_tags": [
+    "info-comm",
+    "optics"
+   ],
+   "reference": [],
+   "note": "類共通の履修体系は電通大のカリキュラムグラフを参照。https://www.uec.ac.jp/education/undergraduate/pdf/UEC_curriculum_graph2026.pdf",
+   "source_url": "https://www.uec.ac.jp/education/undergraduate/cluster2/program2.html",
+   "department_url": "https://www.uec.ac.jp/education/undergraduate/cluster2/program2.html",
+   "retrieved": "2026-12-23",
+   "core_source": "公式の専門科目・プログラム紹介"
+  },
+  {
+   "university": "uec",
+   "faculty": "情報理工学域",
+   "department": "Ⅱ類（融合系）・電子情報学プログラム",
+   "year": 2026,
+   "required": [
+    "4年次の卒業研究"
+   ],
+   "tags": [
+    "seminar-thesis"
+   ],
+   "weak_tags": [],
+   "core_tags": [
+    "programming",
+    "electronic-circuits",
+    "semiconductor"
+   ],
+   "reference": [],
+   "note": "類共通の履修体系は電通大のカリキュラムグラフを参照。https://www.uec.ac.jp/education/undergraduate/pdf/UEC_curriculum_graph2026.pdf",
+   "source_url": "https://www.uec.ac.jp/education/undergraduate/cluster2/program3.html",
+   "department_url": "https://www.uec.ac.jp/education/undergraduate/cluster2/program3.html",
+   "retrieved": "2026-12-23",
+   "core_source": "公式の専門科目・プログラム紹介"
+  },
+  {
+   "university": "uec",
+   "faculty": "情報理工学域",
+   "department": "Ⅱ類（融合系）・計測・制御システムプログラム",
+   "year": 2026,
+   "required": [
+    "4年次の卒業研究"
+   ],
+   "tags": [
+    "seminar-thesis"
+   ],
+   "weak_tags": [],
+   "core_tags": [
+    "measurement",
+    "control"
+   ],
+   "reference": [],
+   "note": "類共通の履修体系は電通大のカリキュラムグラフを参照。https://www.uec.ac.jp/education/undergraduate/pdf/UEC_curriculum_graph2026.pdf",
+   "source_url": "https://www.uec.ac.jp/education/undergraduate/cluster2/program4.html",
+   "department_url": "https://www.uec.ac.jp/education/undergraduate/cluster2/program4.html",
+   "retrieved": "2026-12-23",
+   "core_source": "公式の専門科目・プログラム紹介"
+  },
+  {
+   "university": "uec",
+   "faculty": "情報理工学域",
+   "department": "Ⅲ類（理工系）・電子工学プログラム",
+   "year": 2026,
+   "required": [
+    "4年次の卒業研究"
+   ],
+   "tags": [
+    "seminar-thesis"
+   ],
+   "weak_tags": [],
+   "core_tags": [
+    "semiconductor",
+    "circuits-design"
+   ],
+   "reference": [],
+   "note": "類共通の履修体系は電通大のカリキュラムグラフを参照。https://www.uec.ac.jp/education/undergraduate/pdf/UEC_curriculum_graph2026.pdf",
+   "source_url": "https://www.uec.ac.jp/education/undergraduate/cluster3/program2.html",
+   "department_url": "https://www.uec.ac.jp/education/undergraduate/cluster3/program2.html",
+   "retrieved": "2026-12-23",
+   "core_source": "公式の専門科目・プログラム紹介"
+  },
+  {
+   "university": "uec",
+   "faculty": "情報理工学域",
+   "department": "Ⅲ類（理工系）・光工学プログラム",
+   "year": 2026,
+   "required": [
+    "4年次の卒業研究"
+   ],
+   "tags": [
+    "seminar-thesis"
+   ],
+   "weak_tags": [],
+   "core_tags": [
+    "optics",
+    "laser"
+   ],
+   "reference": [],
+   "note": "類共通の履修体系は電通大のカリキュラムグラフを参照。https://www.uec.ac.jp/education/undergraduate/pdf/UEC_curriculum_graph2026.pdf",
+   "source_url": "https://www.uec.ac.jp/education/undergraduate/cluster3/program3.html",
+   "department_url": "https://www.uec.ac.jp/education/undergraduate/cluster3/program3.html",
+   "retrieved": "2026-12-23",
+   "core_source": "公式の専門科目・プログラム紹介"
   }
  ]
 }

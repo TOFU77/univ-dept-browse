@@ -52,26 +52,24 @@
     "lit-culture-intro",
     "linguistics-intro"
    ],
-   "features": [
-    {
-     "concept": "lit-culture-intro",
-     "label": "文学・文化研究の入門",
-     "departments_with_it": 4,
-     "from": "core"
-    }
-   ],
+   "features": [],
    "weak_features": [],
-   "standard_type": false,
+   "standard_type": true,
    "shared_with_some": [
     {
      "concept": "seminar-thesis",
      "label": "ゼミ・卒業論文（研究）が必修",
-     "departments_with_it": 11
+     "departments_with_it": 12
+    },
+    {
+     "concept": "lit-culture-intro",
+     "label": "文学・文化研究の入門",
+     "departments_with_it": 5
     },
     {
      "concept": "linguistics-intro",
      "label": "言語学・英語学の概論",
-     "departments_with_it": 6
+     "departments_with_it": 7
     }
    ]
   },
@@ -117,7 +115,7 @@
     {
      "concept": "seminar-thesis",
      "label": "ゼミ・卒業論文（研究）が必修",
-     "departments_with_it": 11
+     "departments_with_it": 12
     }
    ]
   },
@@ -165,7 +163,7 @@
     {
      "concept": "seminar-thesis",
      "label": "ゼミ・卒業論文（研究）が必修",
-     "departments_with_it": 11
+     "departments_with_it": 12
     }
    ]
   },
@@ -206,7 +204,7 @@
     {
      "concept": "seminar-thesis",
      "label": "ゼミ・卒業論文（研究）が必修",
-     "departments_with_it": 11
+     "departments_with_it": 12
     }
    ]
   },
@@ -457,7 +455,7 @@
     {
      "concept": "linguistics-intro",
      "label": "言語学・英語学の概論",
-     "departments_with_it": 6
+     "departments_with_it": 7
     }
    ]
   },
@@ -622,7 +620,7 @@
     {
      "concept": "seminar-thesis",
      "label": "ゼミ・卒業論文（研究）が必修",
-     "departments_with_it": 11
+     "departments_with_it": 12
     },
     {
      "concept": "lit-history",
@@ -632,7 +630,7 @@
     {
      "concept": "linguistics-intro",
      "label": "言語学・英語学の概論",
-     "departments_with_it": 6
+     "departments_with_it": 7
     }
    ]
   },
@@ -667,17 +665,16 @@
      "label": "文学・文化研究の入門",
      "departments_with_it": 3,
      "from": "required"
-    },
-    {
-     "concept": "course-choice",
-     "label": "コース・専攻を選ぶ",
-     "departments_with_it": 4,
-     "from": "required"
     }
    ],
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": [
+    {
+     "concept": "course-choice",
+     "label": "コース・専攻を選ぶ",
+     "departments_with_it": 5
+    },
     {
      "concept": "english-academic",
      "label": "英語のアカデミック・スキル（読む・書く・発表）",
@@ -686,7 +683,7 @@
     {
      "concept": "seminar-thesis",
      "label": "ゼミ・卒業論文（研究）が必修",
-     "departments_with_it": 11
+     "departments_with_it": 12
     }
    ]
   },
@@ -729,17 +726,16 @@
      "label": "文学・文化研究の入門",
      "departments_with_it": 3,
      "from": "required"
-    },
-    {
-     "concept": "course-choice",
-     "label": "コース・専攻を選ぶ",
-     "departments_with_it": 4,
-     "from": "required"
     }
    ],
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": [
+    {
+     "concept": "course-choice",
+     "label": "コース・専攻を選ぶ",
+     "departments_with_it": 5
+    },
     {
      "concept": "area-studies-intro",
      "label": "語圏の地域研究入門",
@@ -748,7 +744,7 @@
     {
      "concept": "seminar-thesis",
      "label": "ゼミ・卒業論文（研究）が必修",
-     "departments_with_it": 11
+     "departments_with_it": 12
     }
    ]
   },
@@ -778,17 +774,16 @@
      "label": "翻訳（卒業翻訳）",
      "departments_with_it": 1,
      "from": "required"
-    },
-    {
-     "concept": "course-choice",
-     "label": "コース・専攻を選ぶ",
-     "departments_with_it": 4,
-     "from": "required"
     }
    ],
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": [
+    {
+     "concept": "course-choice",
+     "label": "コース・専攻を選ぶ",
+     "departments_with_it": 5
+    },
     {
      "concept": "intro-seminar",
      "label": "1年次の少人数演習（導入演習・基礎演習）",
@@ -797,7 +792,7 @@
     {
      "concept": "seminar-thesis",
      "label": "ゼミ・卒業論文（研究）が必修",
-     "departments_with_it": 11
+     "departments_with_it": 12
     }
    ]
   },
@@ -823,17 +818,15 @@
    "reference": [],
    "note": null,
    "source_url": "https://www.univ.gakushuin.ac.jp/life/docs/2026%20%E5%AD%A6%E7%BF%92%E9%99%A2%E5%A4%A7%E5%AD%A6%206-1%E3%80%8C%E5%B1%A5%E4%BF%AE%E8%A6%81%E8%A6%A7%20%E5%9B%BD%E9%9A%9B%E6%96%87%E5%8C%96%E4%BA%A4%E6%B5%81%E5%AD%A6%E9%83%A8%E3%80%8D.pdf",
-   "features": [
+   "features": [],
+   "weak_features": [],
+   "standard_type": true,
+   "shared_with_some": [
     {
      "concept": "course-choice",
      "label": "コース・専攻を選ぶ",
-     "departments_with_it": 4,
-     "from": "required"
-    }
-   ],
-   "weak_features": [],
-   "standard_type": false,
-   "shared_with_some": [
+     "departments_with_it": 5
+    },
     {
      "concept": "area-studies-intro",
      "label": "語圏の地域研究入門",
@@ -847,7 +840,7 @@
     {
      "concept": "seminar-thesis",
      "label": "ゼミ・卒業論文（研究）が必修",
-     "departments_with_it": 11
+     "departments_with_it": 12
     }
    ]
   },
@@ -910,7 +903,7 @@
     {
      "concept": "seminar-thesis",
      "label": "ゼミ・卒業論文（研究）が必修",
-     "departments_with_it": 11
+     "departments_with_it": 12
     }
    ]
   },
@@ -975,34 +968,84 @@
     {
      "concept": "seminar-thesis",
      "label": "ゼミ・卒業論文（研究）が必修",
-     "departments_with_it": 11
+     "departments_with_it": 12
     },
     {
      "concept": "linguistics-intro",
      "label": "言語学・英語学の概論",
-     "departments_with_it": 6
+     "departments_with_it": 7
+    }
+   ]
+  },
+  {
+   "university": "tufs",
+   "faculty": "言語文化学部",
+   "department": "言語文化学科",
+   "year": 2026,
+   "required": [
+    "専攻言語の集中履修、コース選択と卒業研究"
+   ],
+   "tags": [
+    "lang-intensive",
+    "course-choice",
+    "seminar-thesis"
+   ],
+   "weak_tags": [],
+   "core_tags": [
+    "linguistics-intro",
+    "lit-culture-intro"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.tufs.ac.jp/documents/student/lesson_course/lc_rishu_2026.pdf",
+   "department_url": "https://www.tufs.ac.jp/education/lc/index.html",
+   "retrieved": "2026-12-23",
+   "core_source": "公式の専門科目・プログラム紹介",
+   "features": [],
+   "weak_features": [],
+   "standard_type": true,
+   "shared_with_some": [
+    {
+     "concept": "course-choice",
+     "label": "コース・専攻を選ぶ",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "seminar-thesis",
+     "label": "ゼミ・卒業論文（研究）が必修",
+     "departments_with_it": 12
+    },
+    {
+     "concept": "lit-culture-intro",
+     "label": "文学・文化研究の入門",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "linguistics-intro",
+     "label": "言語学・英語学の概論",
+     "departments_with_it": 7
     }
    ]
   }
  ],
  "_analysis": {
-  "departments_with_data": 21,
+  "departments_with_data": 22,
   "base_threshold": 0.6,
   "rare_threshold": 4,
   "base": [
    {
     "concept": "lang-intensive",
     "label": "専攻語の集中訓練",
-    "departments_with_it": 14
+    "departments_with_it": 15
    }
   ],
   "concept_counts": {
-   "lang-intensive": 14,
-   "seminar-thesis": 11,
+   "lang-intensive": 15,
+   "seminar-thesis": 12,
    "area-studies-intro": 7,
    "intro-seminar": 7,
    "english-academic": 6,
-   "course-choice": 4,
+   "course-choice": 5,
    "lit-culture-intro": 3,
    "lit-history": 3,
    "research-methods": 3,

@@ -676,7 +676,7 @@
     {
      "concept": "geometry",
      "label": "幾何学",
-     "departments_with_it": 5
+     "departments_with_it": 6
     },
     {
      "concept": "stats",
@@ -709,13 +709,60 @@
    "weak_features": [],
    "standard_type": true,
    "shared_with_some": []
+  },
+  {
+   "university": "ocha",
+   "faculty": "理学部",
+   "department": "数学科",
+   "year": null,
+   "required": [
+    "専門分野での卒業論文・卒業研究等"
+   ],
+   "tags": [
+    "seminar-thesis"
+   ],
+   "weak_tags": [],
+   "core_tags": [
+    "calculus",
+    "linear-algebra",
+    "analysis",
+    "algebra",
+    "geometry",
+    "kokyu"
+   ],
+   "reference": [],
+   "note": "専門領域：解析学・幾何学・代数学、輪講・数学講究",
+   "source_url": "https://www.ocha.ac.jp/program/curriculum_policy/undergrad.html",
+   "department_url": "https://www.sci.ocha.ac.jp/ug/math/index.html",
+   "retrieved": "2026-12-23",
+   "core_source": "専門領域：解析学・幾何学・代数学、輪講・数学講究",
+   "features": [],
+   "weak_features": [],
+   "standard_type": true,
+   "shared_with_some": [
+    {
+     "concept": "geometry",
+     "label": "幾何学",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "kokyu",
+     "label": "講究・輪講（少人数で数学書を読む）",
+     "departments_with_it": 9
+    }
+   ]
   }
  ],
  "_analysis": {
-  "departments_with_data": 14,
+  "departments_with_data": 15,
   "base_threshold": 0.6,
   "rare_threshold": 3,
   "base": [
+   {
+    "concept": "seminar-thesis",
+    "label": "卒業研究が必修",
+    "departments_with_it": 10
+   },
    {
     "concept": "algebra",
     "label": "代数学（群・環・体）",
@@ -735,19 +782,14 @@
     "concept": "linear-algebra",
     "label": "線形代数",
     "departments_with_it": 9
-   },
-   {
-    "concept": "seminar-thesis",
-    "label": "卒業研究が必修",
-    "departments_with_it": 9
    }
   ],
   "concept_counts": {
+   "seminar-thesis": 10,
    "algebra": 9,
    "analysis": 9,
    "calculus": 9,
    "linear-algebra": 9,
-   "seminar-thesis": 9,
    "kokyu": 8,
    "programming": 8,
    "sets-topology": 7,

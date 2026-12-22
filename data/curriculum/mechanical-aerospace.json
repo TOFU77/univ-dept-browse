@@ -29,7 +29,10 @@
   "ethics": "技術者倫理・安全",
   "colloquium": "輪講・ゼミ",
   "seminar-thesis": "卒業研究が必修",
-  "research-project": "研究プロジェクト（学士課程の研究体験）"
+  "research-project": "研究プロジェクト（学士課程の研究体験）",
+  "navigation": "航海と操船",
+  "ship-control": "船の運動と制御",
+  "marine-power": "船を動かす機関と電力"
  },
  "departments": [
   {
@@ -393,6 +396,88 @@
     "mechatronics"
    ],
    "core_source": "系専門科目の選択必修A群（工業数学・弾塑性力学・実在流体力学・機械材料工学・ロボット機構学・電気電子工学基礎・計測工学・振動解析・伝熱学・モデリングと制御など）"
+  },
+  {
+   "university": "kaiyodai",
+   "faculty": "海洋工学部",
+   "department": "海事システム工学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "weak_tags": [
+    "navigation",
+    "ship-control",
+    "control"
+   ],
+   "core_tags": [],
+   "reference": [],
+   "note": "公式の授業例・専門領域：船舶実験Ⅰ・船舶制御。個別の必修指定は未確認。",
+   "source_url": "https://www.kaiyodai.ac.jp/faculty/e/MSE/",
+   "department_url": "https://www.kaiyodai.ac.jp/faculty/e/MSE/",
+   "retrieved": "2026-12-23"
+  },
+  {
+   "university": "kaiyodai",
+   "faculty": "海洋工学部",
+   "department": "海洋電子機械工学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "weak_tags": [
+    "marine-power",
+    "mechatronics",
+    "mech-lab"
+   ],
+   "core_tags": [],
+   "reference": [],
+   "note": "公式の授業例・専門領域：電子機械工学実験と船舶機関。個別の必修指定は未確認。",
+   "source_url": "https://www.kaiyodai.ac.jp/faculty/e/MEME/",
+   "department_url": "https://www.kaiyodai.ac.jp/faculty/e/MEME/",
+   "retrieved": "2026-12-23"
+  },
+  {
+   "university": "tuat",
+   "faculty": "工学部",
+   "department": "機械システム工学科",
+   "year": null,
+   "required": [
+    "機械工学の実験・CAD・設計製図"
+   ],
+   "tags": [
+    "mech-lab",
+    "shape-info",
+    "design-drawing"
+   ],
+   "weak_tags": [],
+   "core_tags": [],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.tuat.ac.jp/department/engineering/mech/curriculum.html",
+   "department_url": "https://www.tuat.ac.jp/department/engineering/mech/",
+   "retrieved": "2026-12-23"
+  },
+  {
+   "university": "uec",
+   "faculty": "情報理工学域",
+   "department": "Ⅲ類（理工系）・機械システムプログラム",
+   "year": 2026,
+   "required": [
+    "4年次の卒業研究"
+   ],
+   "tags": [
+    "seminar-thesis"
+   ],
+   "weak_tags": [],
+   "core_tags": [
+    "machining",
+    "shape-info"
+   ],
+   "reference": [],
+   "note": "類共通の履修体系は電通大のカリキュラムグラフを参照。https://www.uec.ac.jp/education/undergraduate/pdf/UEC_curriculum_graph2026.pdf",
+   "source_url": "https://www.uec.ac.jp/education/undergraduate/cluster3/program1.html",
+   "department_url": "https://www.uec.ac.jp/education/undergraduate/cluster3/program1.html",
+   "retrieved": "2026-12-23",
+   "core_source": "公式の専門科目・プログラム紹介"
   }
  ]
 }

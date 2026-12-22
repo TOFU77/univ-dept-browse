@@ -35,7 +35,9 @@
   "colloquium": "ゼミ・セミナー",
   "seminar-thesis": "卒業研究・卒業設計が必修",
   "research-project": "研究プロジェクト（学士課程の研究体験）",
-  "housing-life": "住居学・住生活学"
+  "housing-life": "住居学・住生活学",
+  "studio-final": "卒業制作・卒業研究",
+  "design-thinking": "ビジュアルシンキング・デザイン思考"
  },
  "departments": [
   {
@@ -580,11 +582,6 @@
      "departments_with_it": 5
     },
     {
-     "concept": "arch-planning",
-     "label": "建築計画・都市計画",
-     "departments_with_it": 6
-    },
-    {
      "concept": "environment-equip",
      "label": "建築環境・設備（熱・光・音・空気）",
      "departments_with_it": 6
@@ -600,9 +597,14 @@
      "departments_with_it": 6
     },
     {
+     "concept": "arch-planning",
+     "label": "建築計画・都市計画",
+     "departments_with_it": 7
+    },
+    {
      "concept": "design-studio",
      "label": "設計製図（スタジオ）",
-     "departments_with_it": 9
+     "departments_with_it": 10
     }
    ]
   },
@@ -1059,11 +1061,6 @@
      "departments_with_it": 5
     },
     {
-     "concept": "arch-planning",
-     "label": "建築計画・都市計画",
-     "departments_with_it": 6
-    },
-    {
      "concept": "environment-equip",
      "label": "建築環境・設備（熱・光・音・空気）",
      "departments_with_it": 6
@@ -1077,6 +1074,11 @@
      "concept": "structure",
      "label": "構造力学・建築構造",
      "departments_with_it": 6
+    },
+    {
+     "concept": "arch-planning",
+     "label": "建築計画・都市計画",
+     "departments_with_it": 7
     }
    ]
   },
@@ -1169,21 +1171,113 @@
      "departments_with_it": 5
     }
    ]
+  },
+  {
+   "university": "musabi",
+   "faculty": "造形学部",
+   "department": "建築学科",
+   "year": 2026,
+   "required": [
+    "最終年次の卒業制作・卒業研究（学科により形式が異なる）"
+   ],
+   "tags": [
+    "studio-final"
+   ],
+   "weak_tags": [],
+   "core_tags": [
+    "design-studio",
+    "drawing-intro"
+   ],
+   "reference": [],
+   "note": "授業例：設計計画・造形",
+   "source_url": "https://www.musabi.ac.jp/wp-content/uploads/2026/03/2026_syllabus_arc.pdf",
+   "department_url": "https://www.musabi.ac.jp/course/undergraduate/arc/",
+   "retrieved": "2026-12-23",
+   "core_source": "授業例：設計計画・造形",
+   "features": [
+    {
+     "concept": "studio-final",
+     "label": "卒業制作・卒業研究",
+     "departments_with_it": 1,
+     "from": "required"
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "drawing-intro",
+     "label": "図学・設計基礎",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "design-studio",
+     "label": "設計製図（スタジオ）",
+     "departments_with_it": 10
+    }
+   ]
+  },
+  {
+   "university": "ocha",
+   "faculty": "共創工学部",
+   "department": "人間環境工学科",
+   "year": null,
+   "required": [
+    "専門分野での卒業論文・卒業研究等"
+   ],
+   "tags": [
+    "seminar-thesis"
+   ],
+   "weak_tags": [],
+   "core_tags": [
+    "housing-life",
+    "arch-planning",
+    "design-thinking"
+   ],
+   "reference": [],
+   "note": "専門領域：生活環境・建築とデザイン",
+   "source_url": "https://www.ocha.ac.jp/program/curriculum_policy/undergrad.html",
+   "department_url": "https://www.te.ocha.ac.jp/ug/eng/index.html",
+   "retrieved": "2026-12-23",
+   "core_source": "専門領域：生活環境・建築とデザイン",
+   "features": [
+    {
+     "concept": "design-thinking",
+     "label": "ビジュアルシンキング・デザイン思考",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "housing-life",
+     "label": "住居学・住生活学",
+     "departments_with_it": 1,
+     "from": "core"
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "arch-planning",
+     "label": "建築計画・都市計画",
+     "departments_with_it": 7
+    }
+   ]
   }
  ],
  "_analysis": {
-  "departments_with_data": 15,
+  "departments_with_data": 17,
   "base_threshold": 0.6,
   "rare_threshold": 3,
   "base": [
    {
     "concept": "seminar-thesis",
     "label": "卒業研究・卒業設計が必修",
-    "departments_with_it": 15
+    "departments_with_it": 16
    }
   ],
   "concept_counts": {
-   "seminar-thesis": 15,
+   "seminar-thesis": 16,
    "design-studio": 8,
    "intro-overview": 8,
    "civil-lab": 6,
@@ -1210,7 +1304,8 @@
    "research-project": 2,
    "colloquium": 1,
    "digital-design": 1,
-   "earth-resources": 1
+   "earth-resources": 1,
+   "studio-final": 1
   }
  }
 }

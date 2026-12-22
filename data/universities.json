@@ -1463,6 +1463,249 @@
         }
       ],
       "display_order": 3
+    },
+    {
+      "id": "kaiyodai",
+      "name": "東京海洋大学",
+      "type": "national",
+      "homepage": "https://www.kaiyodai.ac.jp/",
+      "faculty_list_source": "https://www.kaiyodai.ac.jp/faculty/",
+      "retrieved": "2026-12-23",
+      "note": null,
+      "faculties": [
+        {
+          "name": "海洋生命科学部",
+          "url": "https://www.kaiyodai.ac.jp/faculty/s/",
+          "departments": [
+            "海洋生物資源学科",
+            "食品生産科学科",
+            "海洋政策文化学科"
+          ],
+          "departments_source": "https://www.kaiyodai.ac.jp/faculty/s/"
+        },
+        {
+          "name": "海洋工学部",
+          "url": "https://www.kaiyodai.ac.jp/faculty/e/",
+          "departments": [
+            "海事システム工学科",
+            "海洋電子機械工学科",
+            "流通情報工学科"
+          ],
+          "departments_source": "https://www.kaiyodai.ac.jp/faculty/e/"
+        },
+        {
+          "name": "海洋資源環境学部",
+          "url": "https://www.kaiyodai.ac.jp/faculty/r/",
+          "departments": [
+            "海洋環境科学科",
+            "海洋資源エネルギー学科"
+          ],
+          "departments_source": "https://www.kaiyodai.ac.jp/faculty/r/"
+        }
+      ],
+      "display_order": 16
+    },
+    {
+      "id": "tuat",
+      "name": "東京農工大学",
+      "type": "national",
+      "homepage": "https://www.tuat.ac.jp/",
+      "faculty_list_source": "https://www.tuat.ac.jp/department/",
+      "retrieved": "2026-12-23",
+      "note": null,
+      "faculties": [
+        {
+          "name": "農学部",
+          "url": "https://www.tuat.ac.jp/department/agriculture/",
+          "departments": [
+            "生物生産学科",
+            "応用生物科学科",
+            "環境資源科学科",
+            "地域生態システム学科",
+            "共同獣医学科"
+          ],
+          "departments_source": "https://www.tuat.ac.jp/department/agriculture/"
+        },
+        {
+          "name": "工学部",
+          "url": "https://www.tuat.ac.jp/department/engineering/",
+          "departments": [
+            "生命工学科",
+            "生体医用システム工学科",
+            "応用化学科",
+            "化学物理工学科",
+            "機械システム工学科",
+            "知能情報システム工学科"
+          ],
+          "departments_source": "https://www.tuat.ac.jp/department/engineering/"
+        }
+      ],
+      "display_order": 17
+    },
+    {
+      "id": "uec",
+      "name": "電気通信大学",
+      "type": "national",
+      "homepage": "https://www.uec.ac.jp/",
+      "faculty_list_source": "https://www.uec.ac.jp/education/undergraduate/",
+      "retrieved": "2026-12-23",
+      "note": "昼間は入学時の類ごとに、入学後に所属する専門プログラムを掲載。夜間主は課程単位。",
+      "faculties": [
+        {
+          "name": "情報理工学域",
+          "url": "https://www.uec.ac.jp/education/undergraduate/",
+          "departments": [
+            "Ⅰ類（情報系）・メディア情報学プログラム",
+            "Ⅰ類（情報系）・経営・社会情報学プログラム",
+            "Ⅰ類（情報系）・情報数理工学プログラム",
+            "Ⅰ類（情報系）・コンピュータサイエンスプログラム",
+            "Ⅰ類（情報系）・デザイン思考・データサイエンスプログラム",
+            "Ⅱ類（融合系）・セキュリティ情報学プログラム",
+            "Ⅱ類（融合系）・情報通信工学プログラム",
+            "Ⅱ類（融合系）・電子情報学プログラム",
+            "Ⅱ類（融合系）・計測・制御システムプログラム",
+            "Ⅱ類（融合系）・先端ロボティクスプログラム",
+            "Ⅲ類（理工系）・機械システムプログラム",
+            "Ⅲ類（理工系）・電子工学プログラム",
+            "Ⅲ類（理工系）・光工学プログラム",
+            "Ⅲ類（理工系）・物理工学プログラム",
+            "Ⅲ類（理工系）・化学生命工学プログラム",
+            "先端工学基礎課程（夜間主）"
+          ],
+          "departments_source": "https://www.uec.ac.jp/education/undergraduate/",
+          "unit_note": "昼間は入学時の類ごとに、入学後に所属する専門プログラムを掲載。夜間主は課程単位。 入試と卒業後の進路は類・課程の集計、業種は学域の集計です。"
+        }
+      ],
+      "display_order": 18
+    },
+    {
+      "id": "tufs",
+      "name": "東京外国語大学",
+      "type": "national",
+      "homepage": "https://www.tufs.ac.jp/",
+      "faculty_list_source": "https://www.tufs.ac.jp/education/",
+      "retrieved": "2026-12-23",
+      "note": null,
+      "faculties": [
+        {
+          "name": "言語文化学部",
+          "url": "https://www.tufs.ac.jp/education/lc/index.html",
+          "departments": [
+            "言語文化学科"
+          ],
+          "departments_source": "https://www.tufs.ac.jp/education/lc/index.html"
+        },
+        {
+          "name": "国際社会学部",
+          "url": "https://www.tufs.ac.jp/education/ia/index.html",
+          "departments": [
+            "国際社会学科"
+          ],
+          "departments_source": "https://www.tufs.ac.jp/education/ia/index.html"
+        },
+        {
+          "name": "国際日本学部",
+          "url": "https://www.tufs.ac.jp/education/js/index.html",
+          "departments": [
+            "国際日本学科"
+          ],
+          "departments_source": "https://www.tufs.ac.jp/education/js/index.html"
+        }
+      ],
+      "display_order": 19
+    },
+    {
+      "id": "musabi",
+      "name": "武蔵野美術大学",
+      "type": "private",
+      "homepage": "https://www.musabi.ac.jp/",
+      "faculty_list_source": "https://www.musabi.ac.jp/course/undergraduate/",
+      "retrieved": "2026-12-23",
+      "note": "通学課程を収録。",
+      "faculties": [
+        {
+          "name": "造形学部",
+          "url": "https://www.musabi.ac.jp/course/undergraduate/",
+          "departments": [
+            "日本画学科",
+            "油絵学科（油絵専攻）",
+            "油絵学科（グラフィックアーツ専攻）",
+            "彫刻学科",
+            "視覚伝達デザイン学科",
+            "工芸工業デザイン学科",
+            "空間演出デザイン学科",
+            "建築学科",
+            "基礎デザイン学科",
+            "芸術文化学科",
+            "デザイン情報学科"
+          ],
+          "departments_source": "https://www.musabi.ac.jp/course/undergraduate/"
+        },
+        {
+          "name": "造形構想学部",
+          "url": "https://www.musabi.ac.jp/course/undergraduate-ctsi/",
+          "departments": [
+            "クリエイティブイノベーション学科",
+            "映像学科"
+          ],
+          "departments_source": "https://www.musabi.ac.jp/course/undergraduate-ctsi/"
+        }
+      ],
+      "display_order": 20
+    },
+    {
+      "id": "ocha",
+      "name": "お茶の水女子大学",
+      "type": "national",
+      "homepage": "https://www.ocha.ac.jp/",
+      "faculty_list_source": "https://www.ocha.ac.jp/education/",
+      "retrieved": "2026-12-23",
+      "note": null,
+      "faculties": [
+        {
+          "name": "文教育学部",
+          "url": "https://www.li.ocha.ac.jp/",
+          "departments": [
+            "人文科学科",
+            "言語文化学科",
+            "人間社会科学科",
+            "芸術・表現行動学科"
+          ],
+          "departments_source": "https://www.li.ocha.ac.jp/"
+        },
+        {
+          "name": "理学部",
+          "url": "https://www.sci.ocha.ac.jp/",
+          "departments": [
+            "数学科",
+            "物理学科",
+            "化学科",
+            "生物学科",
+            "情報科学科"
+          ],
+          "departments_source": "https://www.sci.ocha.ac.jp/"
+        },
+        {
+          "name": "生活科学部",
+          "url": "https://www.hles.ocha.ac.jp/",
+          "departments": [
+            "食物栄養学科",
+            "人間生活学科",
+            "心理学科"
+          ],
+          "departments_source": "https://www.hles.ocha.ac.jp/"
+        },
+        {
+          "name": "共創工学部",
+          "url": "https://www.te.ocha.ac.jp/",
+          "departments": [
+            "人間環境工学科",
+            "文化情報工学科"
+          ],
+          "departments_source": "https://www.te.ocha.ac.jp/"
+        }
+      ],
+      "display_order": 21
     }
   ],
   "_meta": {

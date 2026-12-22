@@ -17,7 +17,10 @@
   "sustainability-policy": "持続可能な社会のための政策",
   "courses-tracks": "コースに分かれて学ぶ",
   "climate-carbon": "気候変動とカーボンニュートラル",
-  "biodiversity": "生物多様性とネイチャーポジティブ"
+  "biodiversity": "生物多様性とネイチャーポジティブ",
+  "ocean": "海洋観測",
+  "offshore": "海底資源と海のエネルギー",
+  "forest": "森林と地域の資源管理"
  },
  "departments": [
   {
@@ -96,6 +99,62 @@
    "reference": [],
    "note": "ICUの学科はアーツ・サイエンス学科の1つで、これは学科ではなくメジャー（専修分野）。2年次末までに選ぶ。必修は全学共通のものをタグにし、メジャーの分野（メジャー紹介ページ）を弱いタグにした。",
    "source_url": "https://www.icu.ac.jp/academics/undergraduate/major/major31/index.html"
+  },
+  {
+   "university": "kaiyodai",
+   "faculty": "海洋資源環境学部",
+   "department": "海洋環境科学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "weak_tags": [
+    "ocean",
+    "biodiversity",
+    "env-fieldstudy"
+   ],
+   "core_tags": [],
+   "reference": [],
+   "note": "公式の授業例・専門領域：臨海生物学実習・海洋学実習。個別の必修指定は未確認。",
+   "source_url": "https://www.kaiyodai.ac.jp/faculty/r/MES/",
+   "department_url": "https://www.kaiyodai.ac.jp/faculty/r/MES/",
+   "retrieved": "2026-12-23"
+  },
+  {
+   "university": "kaiyodai",
+   "faculty": "海洋資源環境学部",
+   "department": "海洋資源エネルギー学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "weak_tags": [
+    "offshore",
+    "ocean",
+    "fieldstudy"
+   ],
+   "core_tags": [],
+   "reference": [],
+   "note": "公式の授業例・専門領域：海洋資源エネルギー学実習Ⅰ・Ⅱ。個別の必修指定は未確認。",
+   "source_url": "https://www.kaiyodai.ac.jp/faculty/r/MRE/",
+   "department_url": "https://www.kaiyodai.ac.jp/faculty/r/MRE/",
+   "retrieved": "2026-12-23"
+  },
+  {
+   "university": "tuat",
+   "faculty": "農学部",
+   "department": "環境資源科学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "weak_tags": [
+    "env-science-intro",
+    "forest"
+   ],
+   "core_tags": [],
+   "reference": [],
+   "note": "公式の授業例・専門領域：生物・物理・化学・地学から環境と資源を考える。個別の必修指定は未確認。",
+   "source_url": "https://www.tuat.ac.jp/department/agriculture/enrs/curriculum.html",
+   "department_url": "https://www.tuat.ac.jp/department/agriculture/enrs/",
+   "retrieved": "2026-12-23"
   }
  ]
 }

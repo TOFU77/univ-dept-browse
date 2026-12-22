@@ -3326,5 +3326,525 @@
   "group": "歯学・口腔保健",
   "major": "保健",
   "group_id": "dentistry"
+ },
+ {
+  "univ": "東京海洋大学",
+  "faculty": "海洋生命科学部",
+  "dept": "海洋生物資源学科",
+  "group": "獣医・農学・食",
+  "major": "農学",
+  "group_id": "agriculture-food"
+ },
+ {
+  "univ": "東京海洋大学",
+  "faculty": "海洋生命科学部",
+  "dept": "食品生産科学科",
+  "group": "獣医・農学・食",
+  "major": "農学",
+  "group_id": "agriculture-food"
+ },
+ {
+  "univ": "東京海洋大学",
+  "faculty": "海洋生命科学部",
+  "dept": "海洋政策文化学科",
+  "group": "総合政策・学際社会科学",
+  "major": "社会科学",
+  "group_id": "policy-interdisciplinary-social"
+ },
+ {
+  "univ": "東京海洋大学",
+  "faculty": "海洋工学部",
+  "dept": "海事システム工学科",
+  "group": "機械・航空宇宙",
+  "major": "工学",
+  "group_id": "mechanical-aerospace"
+ },
+ {
+  "univ": "東京海洋大学",
+  "faculty": "海洋工学部",
+  "dept": "海洋電子機械工学科",
+  "group": "機械・航空宇宙",
+  "major": "工学",
+  "group_id": "mechanical-aerospace"
+ },
+ {
+  "univ": "東京海洋大学",
+  "faculty": "海洋工学部",
+  "dept": "流通情報工学科",
+  "group": "経営工学・システム",
+  "major": "工学",
+  "group_id": "systems-management-eng"
+ },
+ {
+  "univ": "東京海洋大学",
+  "faculty": "海洋資源環境学部",
+  "dept": "海洋環境科学科",
+  "group": "環境学",
+  "major": "その他",
+  "group_id": "environment"
+ },
+ {
+  "univ": "東京海洋大学",
+  "faculty": "海洋資源環境学部",
+  "dept": "海洋資源エネルギー学科",
+  "group": "環境学",
+  "major": "その他",
+  "group_id": "environment"
+ },
+ {
+  "univ": "東京農工大学",
+  "faculty": "農学部",
+  "dept": "生物生産学科",
+  "group": "獣医・農学・食",
+  "major": "農学",
+  "group_id": "agriculture-food"
+ },
+ {
+  "univ": "東京農工大学",
+  "faculty": "農学部",
+  "dept": "応用生物科学科",
+  "group": "獣医・農学・食",
+  "major": "農学",
+  "group_id": "agriculture-food"
+ },
+ {
+  "univ": "東京農工大学",
+  "faculty": "農学部",
+  "dept": "環境資源科学科",
+  "group": "環境学",
+  "major": "その他",
+  "group_id": "environment"
+ },
+ {
+  "univ": "東京農工大学",
+  "faculty": "農学部",
+  "dept": "地域生態システム学科",
+  "group": "獣医・農学・食",
+  "major": "農学",
+  "group_id": "agriculture-food"
+ },
+ {
+  "univ": "東京農工大学",
+  "faculty": "農学部",
+  "dept": "共同獣医学科",
+  "group": "獣医・農学・食",
+  "major": "農学",
+  "group_id": "agriculture-food"
+ },
+ {
+  "univ": "東京農工大学",
+  "faculty": "工学部",
+  "dept": "生命工学科",
+  "group": "生物・生命科学",
+  "major": "理学",
+  "group_id": "biology-life"
+ },
+ {
+  "univ": "東京農工大学",
+  "faculty": "工学部",
+  "dept": "生体医用システム工学科",
+  "group": "電気電子",
+  "major": "工学",
+  "group_id": "electrical-electronic"
+ },
+ {
+  "univ": "東京農工大学",
+  "faculty": "工学部",
+  "dept": "応用化学科",
+  "group": "応用化学・材料",
+  "major": "工学",
+  "group_id": "applied-chemistry-materials"
+ },
+ {
+  "univ": "東京農工大学",
+  "faculty": "工学部",
+  "dept": "化学物理工学科",
+  "group": "応用化学・材料",
+  "major": "工学",
+  "group_id": "applied-chemistry-materials"
+ },
+ {
+  "univ": "東京農工大学",
+  "faculty": "工学部",
+  "dept": "機械システム工学科",
+  "group": "機械・航空宇宙",
+  "major": "工学",
+  "group_id": "mechanical-aerospace"
+ },
+ {
+  "univ": "東京農工大学",
+  "faculty": "工学部",
+  "dept": "知能情報システム工学科",
+  "group": "情報・コンピュータ",
+  "major": "工学",
+  "group_id": "information-computer"
+ },
+ {
+  "univ": "電気通信大学",
+  "faculty": "情報理工学域",
+  "dept": "Ⅰ類（情報系）・メディア情報学プログラム",
+  "group": "情報・コンピュータ",
+  "major": "工学",
+  "group_id": "information-computer"
+ },
+ {
+  "univ": "電気通信大学",
+  "faculty": "情報理工学域",
+  "dept": "Ⅰ類（情報系）・経営・社会情報学プログラム",
+  "group": "経営工学・システム",
+  "major": "工学",
+  "group_id": "systems-management-eng"
+ },
+ {
+  "univ": "電気通信大学",
+  "faculty": "情報理工学域",
+  "dept": "Ⅰ類（情報系）・情報数理工学プログラム",
+  "group": "データサイエンス・統計",
+  "major": "工学",
+  "group_id": "data-science"
+ },
+ {
+  "univ": "電気通信大学",
+  "faculty": "情報理工学域",
+  "dept": "Ⅰ類（情報系）・コンピュータサイエンスプログラム",
+  "group": "情報・コンピュータ",
+  "major": "工学",
+  "group_id": "information-computer"
+ },
+ {
+  "univ": "電気通信大学",
+  "faculty": "情報理工学域",
+  "dept": "Ⅰ類（情報系）・デザイン思考・データサイエンスプログラム",
+  "group": "データサイエンス・統計",
+  "major": "工学",
+  "group_id": "data-science"
+ },
+ {
+  "univ": "電気通信大学",
+  "faculty": "情報理工学域",
+  "dept": "Ⅱ類（融合系）・セキュリティ情報学プログラム",
+  "group": "情報・コンピュータ",
+  "major": "工学",
+  "group_id": "information-computer"
+ },
+ {
+  "univ": "電気通信大学",
+  "faculty": "情報理工学域",
+  "dept": "Ⅱ類（融合系）・情報通信工学プログラム",
+  "group": "電気電子",
+  "major": "工学",
+  "group_id": "electrical-electronic"
+ },
+ {
+  "univ": "電気通信大学",
+  "faculty": "情報理工学域",
+  "dept": "Ⅱ類（融合系）・電子情報学プログラム",
+  "group": "電気電子",
+  "major": "工学",
+  "group_id": "electrical-electronic"
+ },
+ {
+  "univ": "電気通信大学",
+  "faculty": "情報理工学域",
+  "dept": "Ⅱ類（融合系）・計測・制御システムプログラム",
+  "group": "電気電子",
+  "major": "工学",
+  "group_id": "electrical-electronic"
+ },
+ {
+  "univ": "電気通信大学",
+  "faculty": "情報理工学域",
+  "dept": "Ⅱ類（融合系）・先端ロボティクスプログラム",
+  "group": "情報・コンピュータ",
+  "major": "工学",
+  "group_id": "information-computer"
+ },
+ {
+  "univ": "電気通信大学",
+  "faculty": "情報理工学域",
+  "dept": "Ⅲ類（理工系）・機械システムプログラム",
+  "group": "機械・航空宇宙",
+  "major": "工学",
+  "group_id": "mechanical-aerospace"
+ },
+ {
+  "univ": "電気通信大学",
+  "faculty": "情報理工学域",
+  "dept": "Ⅲ類（理工系）・電子工学プログラム",
+  "group": "電気電子",
+  "major": "工学",
+  "group_id": "electrical-electronic"
+ },
+ {
+  "univ": "電気通信大学",
+  "faculty": "情報理工学域",
+  "dept": "Ⅲ類（理工系）・光工学プログラム",
+  "group": "電気電子",
+  "major": "工学",
+  "group_id": "electrical-electronic"
+ },
+ {
+  "univ": "電気通信大学",
+  "faculty": "情報理工学域",
+  "dept": "Ⅲ類（理工系）・物理工学プログラム",
+  "group": "物理・天文・地球",
+  "major": "理学",
+  "group_id": "physics-astronomy-earth"
+ },
+ {
+  "univ": "電気通信大学",
+  "faculty": "情報理工学域",
+  "dept": "Ⅲ類（理工系）・化学生命工学プログラム",
+  "group": "応用化学・材料",
+  "major": "工学",
+  "group_id": "applied-chemistry-materials"
+ },
+ {
+  "univ": "電気通信大学",
+  "faculty": "情報理工学域",
+  "dept": "先端工学基礎課程（夜間主）",
+  "group": "情報・コンピュータ",
+  "major": "工学",
+  "group_id": "information-computer"
+ },
+ {
+  "univ": "東京外国語大学",
+  "faculty": "言語文化学部",
+  "dept": "言語文化学科",
+  "group": "外国語・外国文学・異文化",
+  "major": "人文科学",
+  "group_id": "foreign-languages"
+ },
+ {
+  "univ": "東京外国語大学",
+  "faculty": "国際社会学部",
+  "dept": "国際社会学科",
+  "group": "文化・国際文化研究",
+  "major": "人文科学",
+  "group_id": "cultural-studies"
+ },
+ {
+  "univ": "東京外国語大学",
+  "faculty": "国際日本学部",
+  "dept": "国際日本学科",
+  "group": "文化・国際文化研究",
+  "major": "人文科学",
+  "group_id": "cultural-studies"
+ },
+ {
+  "univ": "武蔵野美術大学",
+  "faculty": "造形学部",
+  "dept": "日本画学科",
+  "group": "芸術・表現",
+  "major": "芸術",
+  "group_id": "arts"
+ },
+ {
+  "univ": "武蔵野美術大学",
+  "faculty": "造形学部",
+  "dept": "油絵学科（油絵専攻）",
+  "group": "芸術・表現",
+  "major": "芸術",
+  "group_id": "arts"
+ },
+ {
+  "univ": "武蔵野美術大学",
+  "faculty": "造形学部",
+  "dept": "油絵学科（グラフィックアーツ専攻）",
+  "group": "芸術・表現",
+  "major": "芸術",
+  "group_id": "arts"
+ },
+ {
+  "univ": "武蔵野美術大学",
+  "faculty": "造形学部",
+  "dept": "彫刻学科",
+  "group": "芸術・表現",
+  "major": "芸術",
+  "group_id": "arts"
+ },
+ {
+  "univ": "武蔵野美術大学",
+  "faculty": "造形学部",
+  "dept": "視覚伝達デザイン学科",
+  "group": "芸術・表現",
+  "major": "芸術",
+  "group_id": "arts"
+ },
+ {
+  "univ": "武蔵野美術大学",
+  "faculty": "造形学部",
+  "dept": "工芸工業デザイン学科",
+  "group": "芸術・表現",
+  "major": "芸術",
+  "group_id": "arts"
+ },
+ {
+  "univ": "武蔵野美術大学",
+  "faculty": "造形学部",
+  "dept": "空間演出デザイン学科",
+  "group": "芸術・表現",
+  "major": "芸術",
+  "group_id": "arts"
+ },
+ {
+  "univ": "武蔵野美術大学",
+  "faculty": "造形学部",
+  "dept": "建築学科",
+  "group": "建築・都市・土木",
+  "major": "工学",
+  "group_id": "architecture-civil"
+ },
+ {
+  "univ": "武蔵野美術大学",
+  "faculty": "造形学部",
+  "dept": "基礎デザイン学科",
+  "group": "芸術・表現",
+  "major": "芸術",
+  "group_id": "arts"
+ },
+ {
+  "univ": "武蔵野美術大学",
+  "faculty": "造形学部",
+  "dept": "芸術文化学科",
+  "group": "芸術・表現",
+  "major": "芸術",
+  "group_id": "arts"
+ },
+ {
+  "univ": "武蔵野美術大学",
+  "faculty": "造形学部",
+  "dept": "デザイン情報学科",
+  "group": "芸術・表現",
+  "major": "芸術",
+  "group_id": "arts"
+ },
+ {
+  "univ": "武蔵野美術大学",
+  "faculty": "造形構想学部",
+  "dept": "クリエイティブイノベーション学科",
+  "group": "芸術・表現",
+  "major": "芸術",
+  "group_id": "arts"
+ },
+ {
+  "univ": "武蔵野美術大学",
+  "faculty": "造形構想学部",
+  "dept": "映像学科",
+  "group": "芸術・表現",
+  "major": "芸術",
+  "group_id": "arts"
+ },
+ {
+  "univ": "お茶の水女子大学",
+  "faculty": "文教育学部",
+  "dept": "人文科学科",
+  "group": "人文学（総合）",
+  "major": "人文科学",
+  "group_id": "humanities-general"
+ },
+ {
+  "univ": "お茶の水女子大学",
+  "faculty": "文教育学部",
+  "dept": "言語文化学科",
+  "group": "人文学（総合）",
+  "major": "人文科学",
+  "group_id": "humanities-general"
+ },
+ {
+  "univ": "お茶の水女子大学",
+  "faculty": "文教育学部",
+  "dept": "人間社会科学科",
+  "group": "社会学・メディア",
+  "major": "社会科学",
+  "group_id": "sociology-media"
+ },
+ {
+  "univ": "お茶の水女子大学",
+  "faculty": "文教育学部",
+  "dept": "芸術・表現行動学科",
+  "group": "芸術・表現",
+  "major": "芸術",
+  "group_id": "arts"
+ },
+ {
+  "univ": "お茶の水女子大学",
+  "faculty": "理学部",
+  "dept": "数学科",
+  "group": "数学・数理",
+  "major": "理学",
+  "group_id": "mathematics"
+ },
+ {
+  "univ": "お茶の水女子大学",
+  "faculty": "理学部",
+  "dept": "物理学科",
+  "group": "物理・天文・地球",
+  "major": "理学",
+  "group_id": "physics-astronomy-earth"
+ },
+ {
+  "univ": "お茶の水女子大学",
+  "faculty": "理学部",
+  "dept": "化学科",
+  "group": "化学",
+  "major": "理学",
+  "group_id": "chemistry"
+ },
+ {
+  "univ": "お茶の水女子大学",
+  "faculty": "理学部",
+  "dept": "生物学科",
+  "group": "生物・生命科学",
+  "major": "理学",
+  "group_id": "biology-life"
+ },
+ {
+  "univ": "お茶の水女子大学",
+  "faculty": "理学部",
+  "dept": "情報科学科",
+  "group": "情報・コンピュータ",
+  "major": "工学",
+  "group_id": "information-computer"
+ },
+ {
+  "univ": "お茶の水女子大学",
+  "faculty": "生活科学部",
+  "dept": "食物栄養学科",
+  "group": "獣医・農学・食",
+  "major": "農学",
+  "group_id": "agriculture-food"
+ },
+ {
+  "univ": "お茶の水女子大学",
+  "faculty": "生活科学部",
+  "dept": "人間生活学科",
+  "group": "家政・生活・デザイン",
+  "major": "家政",
+  "group_id": "home-economics"
+ },
+ {
+  "univ": "お茶の水女子大学",
+  "faculty": "生活科学部",
+  "dept": "心理学科",
+  "group": "心理学",
+  "major": "人文科学",
+  "group_id": "psychology"
+ },
+ {
+  "univ": "お茶の水女子大学",
+  "faculty": "共創工学部",
+  "dept": "人間環境工学科",
+  "group": "建築・都市・土木",
+  "major": "工学",
+  "group_id": "architecture-civil"
+ },
+ {
+  "univ": "お茶の水女子大学",
+  "faculty": "共創工学部",
+  "dept": "文化情報工学科",
+  "group": "情報・コンピュータ",
+  "major": "工学",
+  "group_id": "information-computer"
  }
 ]

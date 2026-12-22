@@ -27,7 +27,8 @@
   "seminar-thesis": "卒業研究が必修",
   "research-project": "研究プロジェクト（学士課程の研究体験）",
   "project-ladder": "プロジェクト科目を学年ごとに積み上げる",
-  "econ-theory": "ミクロ・マクロ経済学とゲーム理論"
+  "econ-theory": "ミクロ・マクロ経済学とゲーム理論",
+  "logistics": "物流と輸送計画"
  },
  "departments": [
   {
@@ -311,6 +312,48 @@
    "reference": [],
    "note": "学修案内2025の◎（必修）科目。科学大は全系で「研究プロジェクト」と「学士特定課題研究」が必修。 融合理工学系の付表は文字化けで◎科目を読み取れず、全系共通の必修だけ記入。",
    "source_url": "https://www.titech.ac.jp/guide/guide_2025/gakubu1/pdf/26-17.pdf"
+  },
+  {
+   "university": "kaiyodai",
+   "faculty": "海洋工学部",
+   "department": "流通情報工学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "weak_tags": [
+    "logistics",
+    "or",
+    "stats"
+   ],
+   "core_tags": [],
+   "reference": [],
+   "note": "公式の授業例・専門領域：流通経済論・データサイエンス。個別の必修指定は未確認。",
+   "source_url": "https://www.kaiyodai.ac.jp/faculty/e/LIE/",
+   "department_url": "https://www.kaiyodai.ac.jp/faculty/e/LIE/",
+   "retrieved": "2026-12-23"
+  },
+  {
+   "university": "uec",
+   "faculty": "情報理工学域",
+   "department": "Ⅰ類（情報系）・経営・社会情報学プログラム",
+   "year": 2026,
+   "required": [
+    "4年次の卒業研究"
+   ],
+   "tags": [
+    "seminar-thesis"
+   ],
+   "weak_tags": [],
+   "core_tags": [
+    "management",
+    "info-systems"
+   ],
+   "reference": [],
+   "note": "類共通の履修体系は電通大のカリキュラムグラフを参照。https://www.uec.ac.jp/education/undergraduate/pdf/UEC_curriculum_graph2026.pdf",
+   "source_url": "https://www.uec.ac.jp/education/undergraduate/cluster1/program2.html",
+   "department_url": "https://www.uec.ac.jp/education/undergraduate/cluster1/program2.html",
+   "retrieved": "2026-12-23",
+   "core_source": "公式の専門科目・プログラム紹介"
   }
  ]
 }

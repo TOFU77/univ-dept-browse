@@ -21,7 +21,8 @@
   "physics-chem-basics": "物理・化学の基礎と実験",
   "english-3yr": "英語が3年次まで必修",
   "pbl": "PBL演習（社会課題を扱う）",
-  "seminar-thesis": "ゼミ・卒業研究が必修"
+  "seminar-thesis": "ゼミ・卒業研究が必修",
+  "design-thinking": "ビジュアルシンキング・デザイン思考"
  },
  "departments": [
   {
@@ -96,6 +97,53 @@
     "pbl"
    ],
    "core_source": "PBL演習A〜F（選択必修・4単位以上）"
+  },
+  {
+   "university": "uec",
+   "faculty": "情報理工学域",
+   "department": "Ⅰ類（情報系）・情報数理工学プログラム",
+   "year": 2026,
+   "required": [
+    "4年次の卒業研究"
+   ],
+   "tags": [
+    "seminar-thesis"
+   ],
+   "weak_tags": [],
+   "core_tags": [
+    "modeling",
+    "algorithms"
+   ],
+   "reference": [],
+   "note": "類共通の履修体系は電通大のカリキュラムグラフを参照。https://www.uec.ac.jp/education/undergraduate/pdf/UEC_curriculum_graph2026.pdf",
+   "source_url": "https://www.uec.ac.jp/education/undergraduate/cluster1/program3.html",
+   "department_url": "https://www.uec.ac.jp/education/undergraduate/cluster1/program3.html",
+   "retrieved": "2026-12-23",
+   "core_source": "公式の専門科目・プログラム紹介"
+  },
+  {
+   "university": "uec",
+   "faculty": "情報理工学域",
+   "department": "Ⅰ類（情報系）・デザイン思考・データサイエンスプログラム",
+   "year": 2026,
+   "required": [
+    "4年次の卒業研究"
+   ],
+   "tags": [
+    "seminar-thesis"
+   ],
+   "weak_tags": [],
+   "core_tags": [
+    "stats",
+    "ds-lab",
+    "design-thinking"
+   ],
+   "reference": [],
+   "note": "類共通の履修体系は電通大のカリキュラムグラフを参照。https://www.uec.ac.jp/education/undergraduate/pdf/UEC_curriculum_graph2026.pdf",
+   "source_url": "https://www.uec.ac.jp/education/undergraduate/cluster1/program5.html",
+   "department_url": "https://www.uec.ac.jp/education/undergraduate/cluster1/program5.html",
+   "retrieved": "2026-12-23",
+   "core_source": "公式の専門科目・プログラム紹介"
   }
  ]
 }

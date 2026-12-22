@@ -82,6 +82,12 @@ def subjects_for(u, fac, dep):
     named = {r["department"]: r for r in fr if r["department"]}
     k = dep_match(list(named), dep.replace("食糧", "食料"))
     pre = [x for x in named if "－" in x and ndep(dep).startswith(ndep(x.split("－")[0])) and len(ndep(x.split("－")[0])) >= 1]
+    if u == "ocha" and dep in ("芸術・表現行動学科", "人間社会科学科"):
+        units = [r for r in fr if r["department"].startswith(dep[:2])]
+        if units:
+            return {"level": "department", "label": dep + "（募集単位別）", "methods": None,
+                    "groups": [{"label": r["department"], "methods": _slim(r["methods"])} for r in units],
+                    "source_url": su["url"]}
     if k:
         pick, lv = [named[k]], "department"
     elif pre:
@@ -90,7 +96,7 @@ def subjects_for(u, fac, dep):
         pick, lv = fr, "faculty"
     elif "" in named or any(not r["department"] for r in fr):
         pick, lv = [r for r in fr if not r["department"]], "faculty"  # 学部共通の方式（中央 文学部など）
-    elif "学科区分なし" in dep or all(re.match(r"(学門|学系)", r["department"]) for r in fr):
+    elif u == "tufs" or "学科区分なし" in dep or all(re.match(r"(学門|学系)", r["department"]) for r in fr):
         # 学科より大きい募集単位（慶應理工の学門、早稲田基幹理工の学系など）: 学部内の単位を並べる
         return {"level": "faculty", "label": f"{fr[0]['faculty']}（入試は {'・'.join(r['department'] for r in fr)} の単位で募集）",
                 "methods": None, "groups": [{"label": r["department"], "methods": _slim(r["methods"])} for r in fr],
@@ -106,6 +112,8 @@ def subjects_for(u, fac, dep):
 
 def nfac(s):
     s = unicodedata.normalize("NFKC", s or "").replace(" ", "")
+    if s.startswith("情報理工(") and s.endswith("学域"):
+        return s
     s = re.sub(r"\(([^)]*第二部[^)]*)\)", r"\1", s)        # 理(第二部)学部 → 理第二部学部
     s = re.sub(r"\([^)]*\)", "", s)                          # (フレックス)(GIS)(仮称) など
     s = s.replace("第一部", "")
@@ -156,6 +164,12 @@ def main():
     stats = {"border": {}, "students": 0, "progress": 0, "selection": 0}
     for d in CAT:
         u, fac, dep = d["university"], d["faculty"], d["department"]
+        catalog_key = f"{u}|{fac}|{dep}"
+        if u == "uec":
+            fac = "情報理工（夜間主）学域" if "夜間主" in dep else "情報理工（昼間）学域"
+            dep = dep.split("・", 1)[0]
+        if u == "musabi" and dep.startswith("油絵学科（"):
+            dep = dep.replace("学科（", "－").removesuffix("専攻）")
         ku = K["universities"].get(u)
         if not ku:
             continue
@@ -203,6 +217,8 @@ def main():
             stats["border"][b["level"]] = stats["border"].get(b["level"], 0) + 1
         # --- 学生数・男女 ---
         sf = find_fac(ku["students"], fac)
+        if u == "tuat" and fac == "農学部":
+            sf = "農学部（共同獣医学科）" if dep == "共同獣医学科" else "農学部（共同獣医学科以外）"
         lv = "faculty"
         if not sf and (u, nfac(fac)) in OLD_FACULTY:
             sf = find_fac(ku["students"], OLD_FACULTY[(u, nfac(fac))] + "学部")
@@ -259,7 +275,11 @@ def main():
                 continue
             named = [x for x in items if x["department"]]
             k = dep_match(sorted({x["department"] for x in named}), dep) if named else None
-            if k:
+            if u == "ocha" and dep in ("芸術・表現行動学科", "人間社会科学科"):
+                pick = [x for x in items if not x["department"] or x["department"].startswith(dep[:2])]
+            elif u == "tufs":
+                pick = items
+            elif k:
                 pick = [x for x in named if x["department"] == k]
             elif len({x["department"] for x in named}) == 1 and len(named) == len(items):
                 pick = named  # 学部に学科が1つだけ（ICUのメジャーなど）
@@ -278,8 +298,10 @@ def main():
             stats["subjects"] = stats.get("subjects", 0) + 1
         # --- 就職先の業種分布（学部単位。scripts/employment_build.py） ---
         eu = EMP.get(u, {})
-        ef = find_fac(eu, fac)
+        ef = find_fac(eu, "情報理工学域" if u == "uec" else fac)
         lv = "faculty"
+        if not ef and "全学" in eu:
+            ef, lv = "全学", "university"
         if f"{fac}|{dep}" in eu:  # 学科単位の値（日本女子など）
             ef, lv = f"{fac}|{dep}", "department"
         if not ef and (u, nfac(fac)) in OLD_FACULTY:
@@ -291,8 +313,10 @@ def main():
                                  "top5_only": e["top5_only"], "year": e["year"], "note": e["note"],
                                  "label": e.get("label") or ef + ("（改組前）" if lv == "旧学部" else ""), "level": lv,
                                  "source_url": e["url"]}
+            if lv == "university" and e["unit"] == "share":
+                rec["employment"]["original"] = e["items"]
             stats["employment"] = stats.get("employment", 0) + 1
-        out[f"{u}|{fac}|{dep}"] = rec
+        out[catalog_key] = rec
     meta = {"source": K["_meta"]["source"], "retrieved": K["_meta"]["retrieved"], "notes": K["_meta"]["notes"],
             "stats": stats, "departments": len(out)}
     json.dump({"_meta": meta, "departments": out},

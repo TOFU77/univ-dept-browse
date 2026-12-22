@@ -29,7 +29,8 @@
   "protein-genome": "タンパク質・ゲノム",
   "colloquium": "輪講",
   "seminar-thesis": "卒業研究が必修",
-  "research-project": "研究プロジェクト（学士課程の研究体験）"
+  "research-project": "研究プロジェクト（学士課程の研究体験）",
+  "biomed": "生体計測と医療機器"
  },
  "departments": [
   {
@@ -209,7 +210,7 @@
     {
      "concept": "molecular-bio",
      "label": "分子生物学",
-     "departments_with_it": 10
+     "departments_with_it": 11
     }
    ]
   },
@@ -301,7 +302,7 @@
     {
      "concept": "molecular-bio",
      "label": "分子生物学",
-     "departments_with_it": 10
+     "departments_with_it": 11
     }
    ]
   },
@@ -494,6 +495,11 @@
      "concept": "plant-medicine",
      "label": "植物医科学（植物の病気の診断と治療）",
      "departments_with_it": 1
+    },
+    {
+     "concept": "microbiology",
+     "label": "微生物学",
+     "departments_with_it": 3
     }
    ],
    "standard_type": true,
@@ -737,7 +743,7 @@
     {
      "concept": "molecular-bio",
      "label": "分子生物学",
-     "departments_with_it": 10
+     "departments_with_it": 11
     }
    ]
   },
@@ -768,6 +774,12 @@
      "label": "生態学・進化・多様性",
      "departments_with_it": 2,
      "from": "core"
+    },
+    {
+     "concept": "physiology",
+     "label": "生理学（動物・植物）",
+     "departments_with_it": 3,
+     "from": "core"
     }
    ],
    "weak_features": [
@@ -775,15 +787,15 @@
      "concept": "ecology-evolution",
      "label": "生態学・進化・多様性",
      "departments_with_it": 2
-    }
-   ],
-   "standard_type": false,
-   "shared_with_some": [
+    },
     {
      "concept": "physiology",
      "label": "生理学（動物・植物）",
      "departments_with_it": 3
-    },
+    }
+   ],
+   "standard_type": false,
+   "shared_with_some": [
     {
      "concept": "bioinformatics",
      "label": "生命情報・プログラミング",
@@ -792,20 +804,88 @@
     {
      "concept": "cell-bio",
      "label": "細胞生物学",
-     "departments_with_it": 7
+     "departments_with_it": 8
     },
     {
      "concept": "molecular-bio",
      "label": "分子生物学",
-     "departments_with_it": 10
+     "departments_with_it": 11
+    }
+   ]
+  },
+  {
+   "university": "tuat",
+   "faculty": "工学部",
+   "department": "生命工学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "weak_tags": [
+    "biochem",
+    "molecular-bio",
+    "biomed"
+   ],
+   "core_tags": [],
+   "reference": [],
+   "note": "公式の授業例・専門領域：生命化学・分子生物学・医工学。個別の必修指定は未確認。",
+   "source_url": "https://www.tuat.ac.jp/department/engineering/biolife/curriculum.html",
+   "department_url": "https://www.tuat.ac.jp/department/engineering/biolife/",
+   "retrieved": "2026-12-23",
+   "features": [],
+   "weak_features": [
+    {
+     "concept": "biomed",
+     "label": "生体計測と医療機器",
+     "departments_with_it": 1
+    }
+   ],
+   "standard_type": true,
+   "shared_with_some": []
+  },
+  {
+   "university": "ocha",
+   "faculty": "理学部",
+   "department": "生物学科",
+   "year": null,
+   "required": [
+    "専門分野での卒業論文・卒業研究等"
+   ],
+   "tags": [
+    "seminar-thesis"
+   ],
+   "weak_tags": [],
+   "core_tags": [
+    "bio-lab",
+    "molecular-bio",
+    "cell-bio"
+   ],
+   "reference": [],
+   "note": "専門領域：細胞や分子の働きを調べる実験",
+   "source_url": "https://www.ocha.ac.jp/program/curriculum_policy/undergrad.html",
+   "department_url": "https://www.sci.ocha.ac.jp/ug/bios/index.html",
+   "retrieved": "2026-12-23",
+   "core_source": "専門領域：細胞や分子の働きを調べる実験",
+   "features": [],
+   "weak_features": [],
+   "standard_type": true,
+   "shared_with_some": [
+    {
+     "concept": "cell-bio",
+     "label": "細胞生物学",
+     "departments_with_it": 8
+    },
+    {
+     "concept": "molecular-bio",
+     "label": "分子生物学",
+     "departments_with_it": 11
     }
    ]
   }
  ],
  "_analysis": {
-  "departments_with_data": 12,
+  "departments_with_data": 13,
   "base_threshold": 0.6,
-  "rare_threshold": 2,
+  "rare_threshold": 3,
   "base": [
    {
     "concept": "bio-lab",
@@ -815,12 +895,12 @@
    {
     "concept": "seminar-thesis",
     "label": "卒業研究が必修",
-    "departments_with_it": 8
+    "departments_with_it": 9
    }
   ],
   "concept_counts": {
    "bio-lab": 11,
-   "seminar-thesis": 8,
+   "seminar-thesis": 9,
    "cell-bio": 6,
    "molecular-bio": 6,
    "biochem": 5,

@@ -44,7 +44,7 @@ for f in sorted(glob.glob(os.path.join(ROOT, "data/curriculum/*.features.json"))
             if kw and kw not in seen and len(kw) <= 12 and not NOT_FIELD.search(c["label"]):
                 seen.add(kw); res.append({"concept": c["concept"], "label": c["label"], "keyword": kw, "url": kaken(d["university"], kw)})
         out.append({"group_id": gid, "university": d["university"], "faculty": d["faculty"], "department": d["department"],
-                    "faculty_page": fac_url.get((d["university"], d["faculty"])),
+                    "faculty_page": src.get(key, {}).get("department_url") or fac_url.get((d["university"], d["faculty"])),
                     "university_page": unis[d["university"]]["homepage"],
                     "curriculum": src.get(key, {}).get("source_url"),
                     "researchers": res, "syllabus": None})
@@ -52,7 +52,7 @@ for f in sorted(glob.glob(os.path.join(ROOT, "data/curriculum/*.features.json"))
 # features.json に無い学科（データ未取得）も学部ページだけは載せる
 have = {(x["university"], x["faculty"], x["department"]) for x in out}
 for f in sorted(glob.glob(os.path.join(ROOT, "data/curriculum/*.json"))):
-    if f.endswith(".features.json"): continue
+    if not os.path.isfile(f[:-5]+".features.json"): continue
     gid = os.path.basename(f)[:-5]
     for d in J(f"data/curriculum/{gid}.json")["departments"]:
         k = (d["university"], d["faculty"], d["department"])
