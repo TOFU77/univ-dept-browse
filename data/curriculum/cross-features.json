@@ -1080,7 +1080,7 @@
    {
     "field": "病理病態学、感染・免疫学",
     "kaken_mid": "49",
-    "departments_with_field": 4,
+    "departments_with_field": 7,
     "concepts": [
      {
       "concept": "microbiology",
@@ -1091,7 +1091,7 @@
    {
     "field": "基礎医学",
     "kaken_mid": "48",
-    "departments_with_field": 8,
+    "departments_with_field": 11,
     "concepts": [
      {
       "concept": "med-science",
@@ -1128,7 +1128,7 @@
    {
     "field": "病理病態学、感染・免疫学",
     "kaken_mid": "49",
-    "departments_with_field": 4,
+    "departments_with_field": 7,
     "concepts": [
      {
       "concept": "microbiology",
@@ -1139,7 +1139,7 @@
    {
     "field": "基礎医学",
     "kaken_mid": "48",
-    "departments_with_field": 8,
+    "departments_with_field": 11,
     "concepts": [
      {
       "concept": "med-science",
@@ -1191,17 +1191,6 @@
   ],
   "hosei|生命科学部|応用植物科学科": [
    {
-    "field": "病理病態学、感染・免疫学",
-    "kaken_mid": "49",
-    "departments_with_field": 4,
-    "concepts": [
-     {
-      "concept": "microbiology",
-      "label": "微生物学"
-     }
-    ]
-   },
-   {
     "field": "農学、園芸学、昆虫科学",
     "kaken_mid": "39",
     "departments_with_field": 7,
@@ -1209,6 +1198,17 @@
      {
       "concept": "plant-medicine",
       "label": "植物医科学（植物の病気の診断と治療）"
+     }
+    ]
+   },
+   {
+    "field": "病理病態学、感染・免疫学",
+    "kaken_mid": "49",
+    "departments_with_field": 7,
+    "concepts": [
+     {
+      "concept": "microbiology",
+      "label": "微生物学"
      }
     ]
    },
@@ -1995,7 +1995,7 @@
    {
     "field": "社会医学、看護学",
     "kaken_mid": "58",
-    "departments_with_field": 13,
+    "departments_with_field": 14,
     "concepts": [
      {
       "concept": "health-econ",
@@ -3960,7 +3960,7 @@
    {
     "field": "病理病態学、感染・免疫学",
     "kaken_mid": "49",
-    "departments_with_field": 4,
+    "departments_with_field": 7,
     "concepts": [
      {
       "concept": "lab-medicine",
@@ -4438,7 +4438,7 @@
    {
     "field": "ブレインサイエンス",
     "kaken_mid": "51",
-    "departments_with_field": 2,
+    "departments_with_field": 4,
     "concepts": [
      {
       "concept": "brain-science",
@@ -4479,7 +4479,7 @@
    {
     "field": "ブレインサイエンス",
     "kaken_mid": "51",
-    "departments_with_field": 2,
+    "departments_with_field": 4,
     "concepts": [
      {
       "concept": "brain-science",

@@ -657,12 +657,36 @@
    ]
   },
   "medicine": {
-   "departments": 2,
+   "departments": 3,
    "common": [
     {
-     "concept": "ipe",
-     "label": "他の医療職の学生と一緒に学ぶ（多職種連携）",
-     "departments_with_it": 2,
+     "concept": "public-health",
+     "label": "公衆衛生学",
+     "departments_with_it": 3,
+     "share": 1.0
+    },
+    {
+     "concept": "psychiatry",
+     "label": "精神医学",
+     "departments_with_it": 3,
+     "share": 1.0
+    },
+    {
+     "concept": "physiology",
+     "label": "生理学",
+     "departments_with_it": 3,
+     "share": 1.0
+    },
+    {
+     "concept": "pathology",
+     "label": "病理学",
+     "departments_with_it": 3,
+     "share": 1.0
+    },
+    {
+     "concept": "orthopedics",
+     "label": "整形外科学",
+     "departments_with_it": 3,
      "share": 1.0
     }
    ]
