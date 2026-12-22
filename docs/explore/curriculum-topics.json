@@ -1,0 +1,490 @@
+{
+  "excludeFromFeed": [
+    "seminar-thesis",
+    "research-project",
+    "intro-seminar",
+    "colloquium",
+    "courses-tracks",
+    "course-choice",
+    "graduation-project"
+  ],
+  "topics": [
+    {
+      "id": "topic/stats",
+      "label": "統計学・確率統計",
+      "explanation": "アンケートの差は偶然？データのばらつきから、どこまで確かなことが言えるかを考える。",
+      "members": [
+        "business/stats",
+        "economics/stats",
+        "information-computer/stats",
+        "mathematics/stats",
+        "policy-interdisciplinary-social/stats",
+        "politics-ir/stats",
+        "sociology-media/stats",
+        "systems-management-eng/stats",
+        "psychology/psych-stats",
+        "liberal-arts-interdisciplinary/data-literacy"
+      ]
+    },
+    {
+      "id": "topic/programming",
+      "label": "プログラミング",
+      "explanation": "面倒な作業を自動化するには？手順をコードにして、動かしながら直していく。",
+      "members": [
+        "architecture-civil/programming",
+        "chemistry/programming",
+        "electrical-electronic/programming",
+        "information-computer/programming",
+        "mathematics/programming",
+        "mechanical-aerospace/programming",
+        "physics-astronomy-earth/programming",
+        "environment/programming-required",
+        "liberal-arts-interdisciplinary/programming-required",
+        "economics/ict",
+        "systems-management-eng/info-systems"
+      ]
+    },
+    {
+      "id": "topic/data",
+      "label": "データサイエンス",
+      "explanation": "大量の記録を整理し、隠れたパターンを見つけて予測や判断に使う。",
+      "members": [
+        "business/data-science",
+        "cultural-studies/data-science",
+        "psychology/data-science",
+        "environment/data-science-required",
+        "liberal-arts-interdisciplinary/stats-ds"
+      ]
+    },
+    {
+      "id": "topic/math",
+      "label": "微積分と線形代数",
+      "explanation": "変化の速さや積み重ねを調べたり、たくさんの変数の関係を行列で扱ったりする。",
+      "members": [
+        "business/math",
+        "data-science/math-basics",
+        "electrical-electronic/math-basics",
+        "information-computer/math-basics",
+        "mechanical-aerospace/math-basics",
+        "systems-management-eng/math-basics"
+      ]
+    },
+    {
+      "id": "topic/models",
+      "label": "数理モデルとシミュレーション",
+      "explanation": "渋滞や流行の仕組みを数式で表し、条件を変えたらどうなるかを試す。",
+      "members": [
+        "data-science/modeling",
+        "information-computer/modeling",
+        "systems-management-eng/modeling"
+      ]
+    },
+    {
+      "id": "topic/algorithm",
+      "label": "アルゴリズムとデータ構造",
+      "explanation": "大量の情報を素早く探すために、データのしまい方と処理の手順を工夫する。",
+      "members": [
+        "data-science/algorithms",
+        "information-computer/algorithms"
+      ]
+    },
+    {
+      "id": "topic/optimization",
+      "label": "最適化",
+      "explanation": "限られた時間や予算の中で、最もよい組み合わせや順番を探す。",
+      "members": [
+        "data-science/or",
+        "systems-management-eng/or"
+      ]
+    },
+    {
+      "id": "topic/micro",
+      "label": "ミクロ経済学",
+      "explanation": "値段が変わると、買う人や売る人はどう動くかを考える。",
+      "members": [
+        "business/micro",
+        "economics/micro"
+      ]
+    },
+    {
+      "id": "topic/macro",
+      "label": "マクロ経済学",
+      "explanation": "景気や物価、雇用のつながりから経済全体の動きを読む。",
+      "members": [
+        "business/macro",
+        "economics/macro"
+      ]
+    },
+    {
+      "id": "topic/history",
+      "label": "経済史",
+      "explanation": "産業や暮らしの移り変わりから、今の経済ができた経緯をたどる。",
+      "members": [
+        "business/econ-history",
+        "economics/econ-history"
+      ]
+    },
+    {
+      "id": "topic/games",
+      "label": "ゲーム理論",
+      "explanation": "相手もこちらの出方を考えているとき、競争や協力がどう生まれるかを考える。",
+      "members": [
+        "business/game-theory",
+        "economics/game-theory",
+        "politics-ir/game-theory"
+      ]
+    },
+    {
+      "id": "topic/economics",
+      "label": "経済学入門",
+      "explanation": "個人の買い物から国全体の景気まで、お金やものが動く仕組みを学ぶ。",
+      "members": [
+        "law/economics",
+        "politics-ir/economics"
+      ]
+    },
+    {
+      "id": "topic/politics",
+      "label": "政治学",
+      "explanation": "社会の決まりを誰がどう決めるのか、権力や制度の働きを調べる。",
+      "members": [
+        "law/political-science",
+        "politics-ir/political-science"
+      ]
+    },
+    {
+      "id": "topic/admin",
+      "label": "行政学",
+      "explanation": "政策が実際に暮らしに届くまでの、役所の仕組みや仕事を調べる。",
+      "members": [
+        "economics/public-admin",
+        "politics-ir/public-admin"
+      ]
+    },
+    {
+      "id": "topic/constitution",
+      "label": "憲法",
+      "explanation": "国ができることの限界や、一人ひとりの権利を守る仕組みを考える。",
+      "members": [
+        "law/constitution",
+        "politics-ir/constitution"
+      ]
+    },
+    {
+      "id": "topic/social",
+      "label": "社会科学入門",
+      "explanation": "政治や経済など複数の視点から、社会の仕組みを読み解く。",
+      "members": [
+        "law/social-science-intro",
+        "policy-interdisciplinary-social/social-science-intro",
+        "sociology-media/social-science-intro"
+      ]
+    },
+    {
+      "id": "topic/survey",
+      "label": "社会調査",
+      "explanation": "聞き取りやアンケートを設計し、人々の暮らしや意識を調べる。",
+      "members": [
+        "cultural-studies/social-research",
+        "law/social-research",
+        "policy-interdisciplinary-social/social-research",
+        "sociology-media/social-research",
+        "welfare-community/social-research"
+      ]
+    },
+    {
+      "id": "topic/sociology",
+      "label": "社会学",
+      "explanation": "当たり前に見える行動の背景に、どんな人間関係や社会の仕組みがあるかを探る。",
+      "members": [
+        "humanities-general/sociology",
+        "politics-ir/sociology"
+      ]
+    },
+    {
+      "id": "topic/psych",
+      "label": "心理学入門",
+      "explanation": "人はどう感じ、覚え、行動するのかを観察や実験から考える。",
+      "members": [
+        "arts/psych-intro",
+        "psychology/psych-intro",
+        "humanities-general/psychology",
+        "sociology-media/psychology"
+      ]
+    },
+    {
+      "id": "topic/philosophy",
+      "label": "哲学",
+      "explanation": "知るとはどういうことか。言葉の意味や前提に立ち返って考える。",
+      "members": [
+        "humanities-general/philosophy",
+        "sociology-media/philosophy"
+      ]
+    },
+    {
+      "id": "topic/archaeology",
+      "label": "考古学",
+      "explanation": "遺跡や道具に残る痕跡から、昔の人の暮らしを復元する。",
+      "members": [
+        "history-geography/archaeology",
+        "humanities-general/archaeology"
+      ]
+    },
+    {
+      "id": "topic/area",
+      "label": "地域研究",
+      "explanation": "ある地域を、その土地の歴史や文化、社会のつながりから理解する。",
+      "members": [
+        "cultural-studies/area-studies-intro",
+        "foreign-languages/area-studies-intro"
+      ]
+    },
+    {
+      "id": "topic/welfare",
+      "label": "ソーシャルワーク",
+      "explanation": "困りごとを抱えた人と一緒に、生活を支える人や制度とのつながりをつくる。",
+      "members": [
+        "psychology/social-work",
+        "welfare-community/social-work"
+      ]
+    },
+    {
+      "id": "topic/learning",
+      "label": "生涯学習",
+      "explanation": "学校を出た後も人が学び続けられる場や仕組みを考える。",
+      "members": [
+        "education/lifelong-learning",
+        "welfare-community/lifelong-learning"
+      ]
+    },
+    {
+      "id": "topic/design",
+      "label": "デザイン思考",
+      "explanation": "使う人の様子から課題を見つけ、試作品を作って確かめる。",
+      "members": [
+        "applied-chemistry-materials/design-thinking",
+        "electrical-electronic/design-thinking",
+        "mechanical-aerospace/design-thinking"
+      ]
+    },
+    {
+      "id": "topic/writing",
+      "label": "学術的な文章の書き方",
+      "explanation": "自分の問いに対し、資料を引用しながら根拠と主張をつなげる。",
+      "members": [
+        "economics/writing",
+        "policy-interdisciplinary-social/writing",
+        "politics-ir/writing",
+        "humanities-general/academic-writing",
+        "japanese/academic-writing"
+      ]
+    },
+    {
+      "id": "topic/research",
+      "label": "研究法入門",
+      "explanation": "疑問を研究できる問いに変え、どんな資料や調査で確かめるかを考える。",
+      "members": [
+        "foreign-languages/research-methods",
+        "japanese/research-methods",
+        "psychology/research-methods"
+      ]
+    },
+    {
+      "id": "topic/english",
+      "label": "アカデミック英語",
+      "explanation": "英語で文献を読み、自分の考えを文章や発表で伝える。",
+      "members": [
+        "foreign-languages/english-academic",
+        "liberal-arts-interdisciplinary/english-academic"
+      ]
+    },
+    {
+      "id": "topic/science-english",
+      "label": "科学英語",
+      "explanation": "科学の専門用語や、実験の方法と結果を英語で表す方法を学ぶ。",
+      "members": [
+        "biology-life/sci-english",
+        "chemistry/sci-english"
+      ]
+    },
+    {
+      "id": "topic/language",
+      "label": "第二外国語",
+      "explanation": "新しい言語の音や文の仕組みに触れ、その言葉でやりとりする。",
+      "members": [
+        "cultural-studies/second-language",
+        "mathematics/second-language"
+      ]
+    },
+    {
+      "id": "topic/intensive",
+      "label": "集中英語",
+      "explanation": "短期間に英語を繰り返し使い、理解する力と伝える力を磨く。",
+      "members": [
+        "japanese/english-intensive",
+        "law/english-intensive",
+        "policy-interdisciplinary-social/english-intensive",
+        "politics-ir/english-intensive"
+      ]
+    },
+    {
+      "id": "topic/microbes",
+      "label": "微生物学",
+      "explanation": "細菌や酵母など、目に見えない生き物の働きを探る。",
+      "members": [
+        "agriculture-food/microbiology",
+        "biology-life/microbiology"
+      ]
+    },
+    {
+      "id": "topic/biology",
+      "label": "生物学の基礎",
+      "explanation": "細胞や遺伝など、生き物に共通する仕組みを学ぶ。",
+      "members": [
+        "applied-chemistry-materials/bio-basics",
+        "chemistry/bio-basics"
+      ]
+    },
+    {
+      "id": "topic/physiology",
+      "label": "生理学",
+      "explanation": "呼吸や血液循環など、体が働き続ける仕組みを調べる。",
+      "members": [
+        "biology-life/physiology",
+        "pharmacy/physiology"
+      ]
+    },
+    {
+      "id": "topic/biochem",
+      "label": "生化学・生命化学",
+      "explanation": "タンパク質などの分子が体内でどう働き、生命を支えるのかを調べる。",
+      "members": [
+        "applied-chemistry-materials/biochem",
+        "biology-life/biochem",
+        "chemistry/biochem"
+      ]
+    },
+    {
+      "id": "topic/analysis",
+      "label": "分析化学",
+      "explanation": "身の回りの物質に何がどれだけ含まれるかを測る。",
+      "members": [
+        "applied-chemistry-materials/analytical-chem",
+        "chemistry/analytical-chem"
+      ]
+    },
+    {
+      "id": "topic/inorganic",
+      "label": "無機化学",
+      "explanation": "金属や鉱物などの構造と性質の関係を探る。",
+      "members": [
+        "applied-chemistry-materials/inorganic-chem",
+        "chemistry/inorganic-chem"
+      ]
+    },
+    {
+      "id": "topic/organic",
+      "label": "有機化学",
+      "explanation": "炭素を骨格とする分子の形や反応を調べ、新しい物質を作る方法を学ぶ。",
+      "members": [
+        "applied-chemistry-materials/organic-chem",
+        "chemistry/organic-chem",
+        "pharmacy/organic-chem"
+      ]
+    },
+    {
+      "id": "topic/physical",
+      "label": "物理化学",
+      "explanation": "反応が進む向きや速さを、エネルギーや分子の動きから説明する。",
+      "members": [
+        "applied-chemistry-materials/physical-chem",
+        "chemistry/physical-chem"
+      ]
+    },
+    {
+      "id": "topic/lab",
+      "label": "化学実験",
+      "explanation": "物質を合成したり性質を測ったりしながら、実験の手順と結果の読み方を学ぶ。",
+      "members": [
+        "applied-chemistry-materials/chem-lab",
+        "chemistry/chem-lab"
+      ]
+    },
+    {
+      "id": "topic/quantum",
+      "label": "量子力学",
+      "explanation": "原子や電子のような小さな世界を支配する法則を学ぶ。",
+      "members": [
+        "electrical-electronic/quantum",
+        "physics-astronomy-earth/quantum"
+      ]
+    },
+    {
+      "id": "topic/em",
+      "label": "電磁気学",
+      "explanation": "電気と磁気が互いにどんな影響を及ぼすかを調べる。",
+      "members": [
+        "electrical-electronic/em",
+        "physics-astronomy-earth/em"
+      ]
+    },
+    {
+      "id": "topic/control",
+      "label": "制御工学",
+      "explanation": "温度や機械の動きを測り、目標に近づくよう自動で調整する仕組みを考える。",
+      "members": [
+        "electrical-electronic/control",
+        "information-computer/control",
+        "mechanical-aerospace/control"
+      ]
+    },
+    {
+      "id": "topic/electric",
+      "label": "電気工学の基礎",
+      "explanation": "電圧や電流の関係を学び、回路の働きを読み解く。",
+      "members": [
+        "information-computer/electrical-basics",
+        "mechanical-aerospace/electrical-basics"
+      ]
+    },
+    {
+      "id": "topic/measure",
+      "label": "電気計測とものづくり",
+      "explanation": "回路を組んで信号を測り、作ったものが意図どおりに動くかを確かめる。",
+      "members": [
+        "electrical-electronic/making",
+        "mechanical-aerospace/making",
+        "physics-astronomy-earth/measurement"
+      ]
+    },
+    {
+      "id": "topic/ethics",
+      "label": "技術者倫理",
+      "explanation": "技術が社会や安全に与える影響を、作り手の責任から考える。",
+      "members": [
+        "electrical-electronic/ethics",
+        "information-computer/ethics",
+        "mechanical-aerospace/ethics"
+      ]
+    },
+    {
+      "id": "topic/team",
+      "label": "チーム医療・多職種連携",
+      "explanation": "異なる医療職がそれぞれ何を見て、どう情報をつないで患者を支えるかを学ぶ。",
+      "members": [
+        "dentistry/ipe",
+        "medicine/ipe",
+        "nursing-health/ipe"
+      ]
+    },
+    {
+      "id": "topic/medical-ai",
+      "label": "医療とAI・ビッグデータ",
+      "explanation": "診療の記録や画像を分析して、病気の発見や治療に役立てる方法を探る。",
+      "members": [
+        "medicine/ai-bigdata",
+        "nursing-health/ai-bigdata"
+      ]
+    }
+  ]
+}
