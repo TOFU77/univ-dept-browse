@@ -90,6 +90,8 @@ body:has(dialog[open]){overflow:hidden}
 .saved-topic[open] .expand-label,.saved-topic:not([open]) .collapse-label{display:none}
 .saved-body{border-top:1px solid #344661;padding:0 12px 6px;font-size:14px}
 .saved-body p{margin:10px 0}
+.saved-body .sources>summary{display:list-item;cursor:pointer;color:#95ead8;padding:12px 0;text-decoration:underline;text-underline-offset:4px}
+.saved-body .sources{margin-bottom:6px}
 .saved-body button.department{margin:7px 0;padding:9px 30px 9px 11px;line-height:1.55}
 .saved-body .department small{font-size:12px}
 .external.quick{display:grid;grid-template-columns:1fr;gap:10px}
@@ -379,46 +381,70 @@ function recommendationPlan(){
    for(const k of keys)if(rate[k]===peak)anchors.add(k)
  }
  const ids=new Set(),near=[]
- for(const t of topics.values()){
-   if(t.hidden)continue
+ for(const t of routes){
    const primary=t.strengths.filter(k=>anchors.has(k))
-   if(!primary.length)continue
+   if(!primary.length){
+     // Some original courses only use traits rated in Q9–12. Keep the early
+     // gate on their original theme, then require two strong ratings on this course.
+     const parent=topics.get(aliases.get(t.id))
+     if(parent&&t.strengths.every(k=>ratings[k])&&
+        t.strengths.filter(k=>rate[k]>=0.75).length>=2&&
+        parent.parts.some(p=>p.strengths.some(k=>anchors.has(k))))ids.add(t.id)
+     continue
+   }
    const others=t.strengths.filter(k=>primary.some(a=>a!==k))
    if(others.some(k=>rate[k]>=(ratings[k] ? 0.75 : 0.5)))ids.add(t.id)
    else near.push({id:t.id,score:Math.max(0,...others.map(k=>rate[k]||0))})
  }
  // Sparse answers still get a small selection, always within the leading traits.
- if(ids.size<6){
+ const distinct=cardKeys(ids)
+ if(distinct.size<6){
    near.sort((a,b)=>b.score-a.score)
-   for(const t of near.slice(0,6-ids.size))ids.add(t.id)
+   for(const t of near){
+     if(distinct.has(cardKey(t.id)))continue
+     distinct.add(cardKey(t.id));ids.add(t.id)
+     if(distinct.size===6)break
+   }
  }
  // Keep separate cards for each strong but uncommon trait, rarest first.
- const reserved=new Map()
+ const reserved=new Map(),reservedCards=new Set()
  const rare=Object.keys(ratings).filter(k=>rate[k]>=0.75&&byTrait.has(k)&&rareTraits.has(k))
- rare.sort((a,b)=>byTrait.get(a).length-byTrait.get(b).length)
+ rare.sort((a,b)=>traitCounts.get(a)-traitCounts.get(b))
  const activeKeys=new Set(getType().active.flatMap(s=>strands[s.i].keys))
  for(const k of rare){
    let best=-Infinity,chosen
    for(const t of byTrait.get(k)){
-     if(reserved.has(t.id))continue
+     if(reservedCards.has(cardKey(t.id)))continue
      const overlap=t.strengths.some(j=>anchors.has(j))?2:t.strengths.some(j=>activeKeys.has(j))?1:0
      const score=overlap*10+t.strengths.reduce((sum,j)=>sum+(rate[j]||0),0)
      if(score>best){best=score;chosen=t.id}
    }
-   if(chosen){reserved.set(chosen,k);ids.add(chosen)}
+   if(chosen){reservedCards.add(cardKey(chosen));reserved.set(chosen,k);ids.add(chosen)}
  }
+ // Give the reserved path priority over other paths to the same card.
+ for(const id of ids)if(reservedCards.has(cardKey(id))&&!reserved.has(id))ids.delete(id)
  return {ids,reserved}
 }
 function remaining(){
- const ids=recommendations()
- for(const h of run.history)ids.delete(h.id)
- for(const id of run.queue||[])ids.delete(id)
+ const ids=cardKeys(recommendations())
+ for(const h of run.history)ids.delete(cardKey(h.id))
+ for(const id of run.queue||[])ids.delete(cardKey(id))
  return ids
 }
 function filterSavedQueue(){
  const {ids,reserved}=recommendationPlan()
- for(const h of run.history)ids.delete(h.id)
- run.queue=(run.queue||[run.current]).filter(id=>ids.has(id))
+ const done=cardKeys(run.history.map(h=>h.id))
+ const eligible=new Map()
+ for(const id of ids)if(!done.has(cardKey(id)))eligible.set(cardKey(id),id)
+ const resolve=id=>ids.has(id)&&!done.has(cardKey(id))?id:eligible.get(cardKey(id))
+ const queued=new Map()
+ for(const id of run.queue||[run.current]){
+   const path=resolve(id)
+   if(path&&!queued.has(cardKey(path)))queued.set(cardKey(path),path)
+ }
+ run.queue=[...queued.values()]
+ run.current=queued.get(cardKey(run.current))
+ run.detours=(run.detours||[]).map(id=>queued.get(cardKey(id))).filter(Boolean)
  if(!run.limit&&run.queue.length>batchSize){
    const start=Math.max(0,Math.min(run.queue.indexOf(run.current),run.queue.length-batchSize))
    run.queue=run.queue.slice(start,start+batchSize)
@@ -426,7 +452,7 @@ function filterSavedQueue(){
  // Older saves may already have a full batch. Defer ordinary cards if necessary.
  if((run.limit||batchSize)<=batchSize&&run.history.length<batchSize){
    const available=batchSize-run.history.length
-   const missing=[...reserved.keys()].filter(id=>ids.has(id)&&!run.queue.includes(id))
+   const missing=[...reserved.keys()].filter(id=>!done.has(cardKey(id))&&!run.queue.includes(id))
    for(let i=run.queue.length-1;i>=0&&missing.length&&run.queue.length+missing.length>available;i--){
      const id=run.queue[i]
      if(id!==run.current&&!reserved.has(id))run.queue.splice(i,1)
@@ -439,28 +465,35 @@ function filterSavedQueue(){
 }
 function next(queue=[]){
  const {ids:eligible,reserved}=recommendationPlan()
- const w=profile(true),seen=new Set(run.history.map(x=>x.id)),recent=run.history.slice(-4).map(x=>topics.get(x.id)?.g)
+ const w=profile(true),seen=cardKeys(run.history.map(x=>x.id)),recent=run.history.slice(-4).map(x=>topics.get(x.id)?.g)
  const count={}
  run.history.forEach(x=>{const g=topics.get(x.id)?.g;count[g]=(count[g]||0)+1})
  for(const id of queue){
-   seen.add(id)
+   seen.add(cardKey(id))
    const g=topics.get(id).g
    count[g]=(count[g]||0)+1
    recent.push(g)
  }
  // Spread reserved cards through the first batch without waiting until its end.
  const position=run.history.length+queue.length
- const pending=[...reserved.keys()].filter(id=>!seen.has(id))
+ const pending=[...reserved.keys()].filter(id=>!seen.has(cardKey(id)))
  if(pending.length&&(position>=Math.max(1,2*(reserved.size-pending.length))||position+pending.length>=batchSize))return pending[0]
  const surprise=position%4===3
  const {active}=getType(),focus=strands[active[(run.history.length+queue.length)%active.length].i]
- let best=-Infinity,id=null
- for(const t of topics.values()){
- if(!eligible.has(t.id)||seen.has(t.id))continue
+ // One draw per display card, regardless of how many source curricula it has.
+ const choices=new Map()
+ for(const t of routes){
+ if(!eligible.has(t.id)||seen.has(cardKey(t.id)))continue
  const match=t.strengths.reduce((a,k)=>a+(w[k]||0),0)/Math.sqrt(t.strengths.length||1)
  const affinity=t.strengths.some(k=>focus.keys.includes(k)&&w[k])?3:0
- const score=(surprise?-match:match+affinity)+Math.random()*1.7-(count[t.g]||0)*2-(recent.slice(-4).includes(t.g)?1000:0)
- if(score>best){best=score;id=t.id}
+ const score=(surprise?-match:match+affinity)-(count[t.g]||0)*2-(recent.slice(-4).includes(t.g)?1000:0)
+ const key=cardKey(t.id)
+ if(!choices.has(key)||score>choices.get(key).score)choices.set(key,{score,id:t.id})
+ }
+ let best=-Infinity,id=null
+ for(const choice of choices.values()){
+   const score=choice.score+Math.random()*1.7
+   if(score>best){best=score;id=choice.id}
  }
  return id
 }
@@ -484,7 +517,7 @@ function show(view){
  surveyPage(box)
  }else if(view==='result'){
  const t=getType()
- box.innerHTML='<section class="sheet"><b class="tag">今回の関心占い</b><h2>'+t.name+'</h2><p>'+t.active.map(s=>s.title).join(' × ')+'</p><p class="note">'+t.prompt+'</p>'+reflection()+'</section>'+action('おすすめを見る（'+Math.min(batchSize,recommendations().size)+'枚）','deck','primary')+btn('← 最後の質問に戻る','back')
+ box.innerHTML='<section class="sheet"><b class="tag">今回の関心占い</b><h2>'+t.name+'</h2><p>'+t.active.map(s=>s.title).join(' × ')+'</p><p class="note">'+t.prompt+'</p>'+reflection()+'</section>'+action('おすすめを見る（'+Math.min(batchSize,cardKeys(recommendations()).size)+'枚）','deck','primary')+btn('← 最後の質問に戻る','back')
  }else if(view==='deck'){
  mountFeed(box)
  }else if(view==='notes'){
@@ -509,14 +542,18 @@ function savedTopic(t,inFeed=false){
  const heading=inFeed?t.depts.length+'学科・専攻':nameOf(t)+'<small>'+t.depts.length+'学科・専攻</small>'
  const strengths=t.strengths.length?'<small>この学びで活かせる強み</small><div class="saved-strengths">'+chips(t.strengths)+'</div>':''
  const intro=inFeed?'':'<p>'+esc(t.explanation)+'</p>'+strengths
+ const sources=t.paths?'<details class="sources"><summary>元の科目と強みを見る（'+t.paths.length+'）</summary>'+
+   t.paths.map(path=>'<p><b>'+esc(groups[path.g].name)+' ｜ '+nameOf(path)+'</b><br>'+esc(path.explanation)+'</p>'+
+     '<div class="saved-strengths">'+chips(path.strengths)+'</div>').join('')+'</details>':''
+ const links=t.depts.map(d=>dept(d,t.paths?[...new Set(t.paths.filter(p=>p.depts.includes(d)).map(p=>p.label))].join('／'):''))
  return '<details class="saved-topic"><summary><span>'+heading+'</span>'+toggle+'</summary>'+
-   '<div class="saved-body">'+intro+t.depts.map(d=>dept(d)).join('')+'</div></details>'
+   '<div class="saved-body">'+intro+sources+links.join('')+'</div></details>'
 }
 function renderNotebook(box){
  const list=likes(),traits=strengthFrame()
  box.innerHTML='<section class="notebook"><div class="row"><h2>わたしの手帖</h2>'+btn('記録を切り替える','history','muted')+'</div>'+traits+
    '<h3>私におすすめのカリキュラム　'+list.length+'件</h3>'+
-   (list.map(t=>savedTopic(t)).join('')||'<p>カードを右にスワイプすると、ここに残ります。</p>')+
+   (list.map(t=>savedTopic(displayTopic(t))).join('')||'<p>カードを右にスワイプすると、ここに残ります。</p>')+
    action(run.size===12?'探索を続ける':'12問を始める',run.size===12?run.stage:'new','primary')+btn('入口へ','home')+'</section>'
 }
 function summary(x){if(x.size!==12)return "旧版の手帖";if(x.stage==='deck')return '学びのカード・お気に入り '+x.history.filter(h=>h.like).length+'件';return x.answers.length<x.size?'質問 '+(x.answers.length+1)+' / '+x.size:x.stage==='result'?'興味のタイプ':(x.history.length+1)+'枚目から'}
@@ -573,8 +610,8 @@ function fillFeed(){
 }
 function appendCard(id){
  const reason=recommendationPlan().reserved.get(id)
- const t=topics.get(id),keys=topKeys(true).filter(k=>t.strengths.includes(k))
- stream.insertAdjacentHTML('beforeend','<section class="sheet study"><div class="center"><b class="tag">'+caption(t)+'</b>'+artwork(t)+'<h2>'+nameOf(t)+'</h2></div><p>'+esc(t.explanation)+'</p>'+(t.social?'<p class="note">'+esc(t.social)+'</p>':'')+'<small>'+(reason?'「'+esc(db.strengths[reason])+'」からのおすすめ':run.detours.includes(t.id)?'少し遠くへ、よりみち':keys.length?'あなたの興味と重なるところ':'ここで活かせる強み')+'</small><div>'+chips(keys.length?keys:t.strengths)+'</div>'+savedTopic(t,true)+'<div class="row">'+btn('← 捨てる','pass','action')+btn('♡ お気に入り →','like','action primary')+'</div></section>')
+ const source=topics.get(id),t=displayTopic(source),keys=topKeys(true).filter(k=>t.strengths.includes(k))
+ stream.insertAdjacentHTML('beforeend','<section class="sheet study"><div class="center"><b class="tag">'+caption(t)+'</b>'+artwork(t)+'<h2>'+nameOf(t)+'</h2></div><p>'+esc(t.explanation)+'</p>'+(t.social?'<p class="note">'+esc(t.social)+'</p>':'')+(t.paths&&source.label!==t.label?'<p class="note">'+nameOf(source)+'</p>':'')+'<small>'+(reason?'「'+esc(db.strengths[reason])+'」からのおすすめ':run.detours.includes(t.id)?'少し遠くへ、よりみち':keys.length?'あなたの興味と重なるところ':'ここで活かせる強み')+'</small><div>'+chips(keys.length?keys:t.strengths)+'</div>'+savedTopic(t,true)+'<div class="row">'+btn('← 捨てる','pass','action')+btn('♡ お気に入り →','like','action primary')+'</div></section>')
  const card=stream.lastElementChild
  card.dataset.topic=id
  swipe(card)
@@ -719,17 +756,32 @@ document.addEventListener('click',e=>{
  default:show(act)
  }
 })
-const aliases=new Map()
+// Original curriculum ID → first merge → display group. Only originals are scored.
+// Older saves can still hold the middle ID when no original was recorded.
+const aliases=new Map(),displayGroups=new Map(),routes=[],traitCounts=new Map()
+const topicKey=id=>aliases.get(id)??id
+const cardKey=id=>displayGroups.get(topicKey(id))?.members[0]??topicKey(id)
+const cardKeys=ids=>new Set(Array.from(ids,cardKey))
+function displayTopic(t){
+ const parent=topics.get(topicKey(t.id))
+ const group=displayGroups.get(parent.id)
+ if(!group&&!parent.parts)return t
+ const heads=[parent,...(group?.members||[]).filter(id=>id!==parent.id).map(id=>topics.get(id))]
+ const parts=heads.flatMap(p=>p.parts||[p])
+ const paths=parts.includes(t)?[t,...parts.filter(p=>p!==t)]:parts
+ return {...t,label:group?.label||parent.label,explanation:parent.explanation,social:parent.social,
+   paths,depts:[...new Set(paths.flatMap(p=>p.depts))],parts}
+}
 function combine(config){
  const excluded=new Set(config.excludeFromFeed)
  for(const t of topics.values())t.hidden=excluded.has(t.id.split('/')[1])
  for(const spec of config.topics){
    const parts=spec.members.map(id=>topics.get(id)).filter(Boolean)
    if(!parts.length)continue
+   // The previous top three are only used for favourites saved without a source ID.
    const freq=new Map()
    for(const part of parts){
      aliases.set(part.id,spec.id)
-     topics.delete(part.id)
      for(const k of part.strengths)freq.set(k,(freq.get(k)||0)+1)
    }
    const strengths=[...freq.keys()].sort((a,b)=>freq.get(b)-freq.get(a)).slice(0,3)
@@ -737,36 +789,50 @@ function combine(config){
    for(const d of depts)d.search+=' '+spec.label.toLowerCase()
    topics.set(spec.id,{...spec,g:spec.id,parts,strengths,depts,social:''})
  }
- // Count each visible merged card once, not once per department.
+ for(const group of config.displayGroups||[]){
+   for(const id of group.members){
+     displayGroups.set(id,group)
+     for(const d of topics.get(id).depts)d.search+=' '+group.label.toLowerCase()
+   }
+ }
+ // Score each original separately. Rarity counts each display card once per trait.
+ routes.length=0
  byTrait.clear()
+ traitCounts.clear()
  for(const t of topics.values()){
-   if(t.hidden)continue
+   if(t.hidden||t.parts)continue
+   routes.push(t)
    for(const k of new Set(t.strengths)){
      if(!byTrait.has(k))byTrait.set(k,[])
      byTrait.get(k).push(t)
    }
  }
+ for(const [k,list] of byTrait)traitCounts.set(k,cardKeys(list.map(t=>t.id)).size)
  rareTraits.clear()
  const rated=[...new Set(scales.flatMap(s=>s[0].split(' ')))].filter(k=>byTrait.has(k))
- rated.sort((a,b)=>byTrait.get(a).length-byTrait.get(b).length)
+ rated.sort((a,b)=>traitCounts.get(a)-traitCounts.get(b))
  for(const k of rated.slice(0,5))rareTraits.add(k)
 }
 function restoreTopics(x){
- const resolve=id=>aliases.get(id)||id
  const decisions=new Map()
  for(const h of x.history){
-   const id=resolve(h.id)
+   const id=h.id
    if(!topics.has(id))continue
-   const like=h.like||decisions.get(id)?.like||false
-   decisions.delete(id)
-   decisions.set(id,{...h,id,like})
+   const card=cardKey(id)
+   if(decisions.get(card)?.like&&!h.like)continue
+   decisions.delete(card)
+   decisions.set(card,{...h,id})
  }
  x.history=[...decisions.values()]
- const pending=id=>topics.has(id)&&!topics.get(id).hidden&&!decisions.has(id)
- const current=resolve(x.current)
- const queue=[...new Set((x.queue||[current]).map(resolve))].filter(pending)
- x.detours=[...new Set((x.detours||[]).map(resolve))].filter(id=>queue.includes(id))
- x.current=queue.includes(current)?current:queue[0]
+ const current=x.current,pending=new Map()
+ for(const id of (x.queue||[current])){
+   const card=cardKey(id)
+   if(!topics.has(id)||topics.get(id).hidden||decisions.has(card))continue
+   if(!pending.has(card)||id===current)pending.set(card,id)
+ }
+ const queue=[...pending.values()]
+ x.detours=[...new Set((x.detours||[]).map(id=>pending.get(cardKey(id))).filter(Boolean))]
+ x.current=pending.get(cardKey(current))||queue[0]
  if(queue.length)x.queue=queue
  else delete x.queue
 }
@@ -797,7 +863,7 @@ async function init(){
  }
  d.search=[d.university_name,d.faculty,d.department,groups[g]?.name,...d.items.map(t=>t.label)].join(' ').toLowerCase()
  }
- const response=await fetch('./curriculum-topics.json')
+ const response=await fetch('./curriculum-topics.json',{cache:'no-cache'})
  if(!response.ok)throw Error('curriculum-topics')
  combine(await response.json())
  try{runs.push(...JSON.parse(localStorage.getItem(key)||'[]'))}catch{}
