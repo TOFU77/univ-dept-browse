@@ -25,7 +25,12 @@
   "food-development": "食品開発",
   "dietitian": "管理栄養士の養成（臨床・公衆栄養）",
   "human-physiology": "解剖生理学・生化学（人の体の仕組み）",
-  "vet-clinical": "獣医学の基礎から臨床（小動物・産業動物）までほぼ全科目が必修"
+  "vet-clinical": "獣医学の基礎から臨床（小動物・産業動物）までほぼ全科目が必修",
+  "aquaculture": "水族養殖と育種",
+  "marine-life": "海の生き物の野外観察",
+  "fish-processing": "水産食品の加工と保存",
+  "forest": "森林と地域の資源管理",
+  "veterinary": "動物の病気の診断と予防"
  },
  "departments": [
   {
@@ -70,11 +75,6 @@
      "departments_with_it": 2
     },
     {
-     "concept": "animal-science",
-     "label": "動物・畜産",
-     "departments_with_it": 2
-    },
-    {
      "concept": "landscape-ecology",
      "label": "ランドスケープ・保全生態",
      "departments_with_it": 2
@@ -114,18 +114,6 @@
     {
      "concept": "food-science",
      "label": "食品化学・食品科学",
-     "departments_with_it": 1,
-     "from": "core"
-    },
-    {
-     "concept": "life-molecular",
-     "label": "分子生物学・生化学",
-     "departments_with_it": 2,
-     "from": "core"
-    },
-    {
-     "concept": "microbiology",
-     "label": "微生物学",
      "departments_with_it": 2,
      "from": "core"
     },
@@ -144,7 +132,18 @@
     }
    ],
    "standard_type": false,
-   "shared_with_some": []
+   "shared_with_some": [
+    {
+     "concept": "life-molecular",
+     "label": "分子生物学・生化学",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "microbiology",
+     "label": "微生物学",
+     "departments_with_it": 3
+    }
+   ]
   },
   {
    "university": "meiji",
@@ -211,7 +210,18 @@
     }
    ],
    "standard_type": false,
-   "shared_with_some": []
+   "shared_with_some": [
+    {
+     "concept": "fieldwork",
+     "label": "フィールドワーク実習",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "seminar-thesis",
+     "label": "ゼミ・卒業論文（研究）が必修",
+     "departments_with_it": 5
+    }
+   ]
   },
   {
    "university": "jwu",
@@ -354,12 +364,6 @@
      "from": "required"
     },
     {
-     "concept": "agri-lab",
-     "label": "農学の実験を積み上げる",
-     "departments_with_it": 2,
-     "from": "required"
-    },
-    {
      "concept": "agri-chem",
      "label": "農芸化学（化学・生物の両方が必修）",
      "departments_with_it": 2,
@@ -374,7 +378,23 @@
    ],
    "weak_features": [],
    "standard_type": false,
-   "shared_with_some": []
+   "shared_with_some": [
+    {
+     "concept": "agri-lab",
+     "label": "農学の実験を積み上げる",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "fieldwork",
+     "label": "フィールドワーク実習",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "seminar-thesis",
+     "label": "ゼミ・卒業論文（研究）が必修",
+     "departments_with_it": 5
+    }
+   ]
   },
   {
    "university": "utokyo",
@@ -419,17 +439,27 @@
      "label": "ランドスケープ・保全生態",
      "departments_with_it": 1,
      "from": "required"
-    },
-    {
-     "concept": "agri-lab",
-     "label": "農学の実験を積み上げる",
-     "departments_with_it": 2,
-     "from": "required"
     }
    ],
    "weak_features": [],
    "standard_type": false,
-   "shared_with_some": []
+   "shared_with_some": [
+    {
+     "concept": "agri-lab",
+     "label": "農学の実験を積み上げる",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "fieldwork",
+     "label": "フィールドワーク実習",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "seminar-thesis",
+     "label": "ゼミ・卒業論文（研究）が必修",
+     "departments_with_it": 5
+    }
+   ]
   },
   {
    "university": "utokyo",
@@ -473,29 +503,302 @@
    ],
    "weak_features": [],
    "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "seminar-thesis",
+     "label": "ゼミ・卒業論文（研究）が必修",
+     "departments_with_it": 5
+    }
+   ]
+  },
+  {
+   "university": "kaiyodai",
+   "faculty": "海洋生命科学部",
+   "department": "海洋生物資源学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "weak_tags": [
+    "aquaculture",
+    "marine-life",
+    "fieldwork"
+   ],
+   "core_tags": [],
+   "reference": [],
+   "note": "公式の授業例・専門領域：海洋動植物学実習・水族養殖育種実習。個別の必修指定は未確認。",
+   "source_url": "https://www.kaiyodai.ac.jp/faculty/s/MB/",
+   "department_url": "https://www.kaiyodai.ac.jp/faculty/s/MB/",
+   "retrieved": "2026-12-23",
+   "features": [],
+   "weak_features": [
+    {
+     "concept": "aquaculture",
+     "label": "水族養殖と育種",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "marine-life",
+     "label": "海の生き物の野外観察",
+     "departments_with_it": 1
+    }
+   ],
+   "standard_type": true,
    "shared_with_some": []
+  },
+  {
+   "university": "kaiyodai",
+   "faculty": "海洋生命科学部",
+   "department": "食品生産科学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "weak_tags": [
+    "fish-processing",
+    "food-science",
+    "microbiology"
+   ],
+   "core_tags": [],
+   "reference": [],
+   "note": "公式の授業例・専門領域：食品工学実験・食品微生物学実験。個別の必修指定は未確認。",
+   "source_url": "https://www.kaiyodai.ac.jp/faculty/s/FST/",
+   "department_url": "https://www.kaiyodai.ac.jp/faculty/s/FST/",
+   "retrieved": "2026-12-23",
+   "features": [],
+   "weak_features": [
+    {
+     "concept": "fish-processing",
+     "label": "水産食品の加工と保存",
+     "departments_with_it": 1
+    }
+   ],
+   "standard_type": true,
+   "shared_with_some": []
+  },
+  {
+   "university": "tuat",
+   "faculty": "農学部",
+   "department": "生物生産学科",
+   "year": null,
+   "required": [
+    "生物生産学実験基礎・フィールド実験実習Ⅰ・Ⅱ"
+   ],
+   "tags": [
+    "agri-lab",
+    "fieldwork"
+   ],
+   "weak_tags": [],
+   "core_tags": [
+    "crop-horticulture"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.tuat.ac.jp/department/agriculture/aaseisan/curriculum.html",
+   "department_url": "https://www.tuat.ac.jp/department/agriculture/aaseisan/",
+   "retrieved": "2026-12-23",
+   "core_source": "公式の専門科目・プログラム紹介",
+   "features": [
+    {
+     "concept": "crop-horticulture",
+     "label": "作物・園芸・育種",
+     "departments_with_it": 1,
+     "from": "core"
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "agri-lab",
+     "label": "農学の実験を積み上げる",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "fieldwork",
+     "label": "フィールドワーク実習",
+     "departments_with_it": 5
+    }
+   ]
+  },
+  {
+   "university": "tuat",
+   "faculty": "農学部",
+   "department": "応用生物科学科",
+   "year": null,
+   "required": [
+    "応用生物科学共通実験Ⅰ・Ⅱ"
+   ],
+   "tags": [
+    "agri-lab"
+   ],
+   "weak_tags": [],
+   "core_tags": [
+    "life-molecular",
+    "microbiology"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.tuat.ac.jp/department/agriculture/bio/curriculum.html",
+   "department_url": "https://www.tuat.ac.jp/department/agriculture/bio/",
+   "retrieved": "2026-12-23",
+   "core_source": "公式の専門科目・プログラム紹介",
+   "features": [],
+   "weak_features": [],
+   "standard_type": true,
+   "shared_with_some": [
+    {
+     "concept": "agri-lab",
+     "label": "農学の実験を積み上げる",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "life-molecular",
+     "label": "分子生物学・生化学",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "microbiology",
+     "label": "微生物学",
+     "departments_with_it": 3
+    }
+   ]
+  },
+  {
+   "university": "tuat",
+   "faculty": "農学部",
+   "department": "地域生態システム学科",
+   "year": null,
+   "required": [
+    "地域生態システム学実習Ⅰ・Ⅱ、フィールド安全管理学"
+   ],
+   "tags": [
+    "fieldwork"
+   ],
+   "weak_tags": [],
+   "core_tags": [
+    "forest",
+    "landscape-ecology"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.tuat.ac.jp/department/agriculture/region/curriculum.html",
+   "department_url": "https://www.tuat.ac.jp/department/agriculture/region/",
+   "retrieved": "2026-12-23",
+   "core_source": "公式の専門科目・プログラム紹介",
+   "features": [
+    {
+     "concept": "forest",
+     "label": "森林と地域の資源管理",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "landscape-ecology",
+     "label": "ランドスケープ・保全生態",
+     "departments_with_it": 2,
+     "from": "core"
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "fieldwork",
+     "label": "フィールドワーク実習",
+     "departments_with_it": 5
+    }
+   ]
+  },
+  {
+   "university": "tuat",
+   "faculty": "農学部",
+   "department": "共同獣医学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "weak_tags": [
+    "veterinary",
+    "animal-science"
+   ],
+   "core_tags": [],
+   "reference": [],
+   "note": "公式の授業例・専門領域：獣医学の基礎・病態と動物の治療・予防。個別の必修指定は未確認。",
+   "source_url": "https://www.tuat.ac.jp/department/agriculture/co-vet/curriculum.html",
+   "department_url": "https://www.tuat.ac.jp/department/agriculture/co-vet/",
+   "retrieved": "2026-12-23",
+   "features": [],
+   "weak_features": [
+    {
+     "concept": "veterinary",
+     "label": "動物の病気の診断と予防",
+     "departments_with_it": 1
+    }
+   ],
+   "standard_type": true,
+   "shared_with_some": []
+  },
+  {
+   "university": "ocha",
+   "faculty": "生活科学部",
+   "department": "食物栄養学科",
+   "year": null,
+   "required": [
+    "専門分野での卒業論文・卒業研究等"
+   ],
+   "tags": [
+    "seminar-thesis"
+   ],
+   "weak_tags": [],
+   "core_tags": [
+    "dietitian",
+    "food-science",
+    "human-physiology"
+   ],
+   "reference": [],
+   "note": "専門領域：食品・人体と栄養、管理栄養士養成",
+   "source_url": "https://www.ocha.ac.jp/program/curriculum_policy/undergrad.html",
+   "department_url": "https://www.hles.ocha.ac.jp/ug/food/index.html",
+   "retrieved": "2026-12-23",
+   "core_source": "専門領域：食品・人体と栄養、管理栄養士養成",
+   "features": [
+    {
+     "concept": "dietitian",
+     "label": "管理栄養士の養成（臨床・公衆栄養）",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "human-physiology",
+     "label": "解剖生理学・生化学（人の体の仕組み）",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "food-science",
+     "label": "食品化学・食品科学",
+     "departments_with_it": 2,
+     "from": "core"
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "seminar-thesis",
+     "label": "ゼミ・卒業論文（研究）が必修",
+     "departments_with_it": 5
+    }
+   ]
   }
  ],
  "_analysis": {
-  "departments_with_data": 5,
+  "departments_with_data": 9,
   "base_threshold": 0.6,
   "rare_threshold": 2,
-  "base": [
-   {
-    "concept": "seminar-thesis",
-    "label": "ゼミ・卒業論文（研究）が必修",
-    "departments_with_it": 4
-   },
-   {
-    "concept": "fieldwork",
-    "label": "フィールドワーク実習",
-    "departments_with_it": 3
-   }
-  ],
+  "base": [],
   "concept_counts": {
-   "seminar-thesis": 4,
-   "fieldwork": 3,
-   "agri-lab": 2,
+   "fieldwork": 5,
+   "seminar-thesis": 5,
+   "agri-lab": 4,
    "agri-chem": 1,
    "agri-engineering": 1,
    "animal-science": 1,

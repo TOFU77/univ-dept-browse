@@ -180,6 +180,60 @@
    "target": "総合数理学部 現象数理学科 → 現象数理統計学科",
    "source_url": "https://www.meiji.ac.jp/koho/guidebook/univ/guide2027_01INTRODUCTION.pdf",
    "note": null
+  },
+  {
+   "university": "kaiyodai",
+   "year": 2017,
+   "kind": "改組",
+   "target": "海洋生命科学部・海洋資源環境学部",
+   "source_url": "https://www.kaiyodai.ac.jp/overview/summary/",
+   "note": null,
+   "retrieved": "2026-12-23"
+  },
+  {
+   "university": "tuat",
+   "year": 2019,
+   "kind": "改組",
+   "target": "工学部（6学科へ）",
+   "source_url": "https://www.tuat.ac.jp/department/kaiso/20180112_01.html",
+   "note": null,
+   "retrieved": "2026-12-23"
+  },
+  {
+   "university": "uec",
+   "year": 2016,
+   "kind": "改組",
+   "target": "情報理工学域",
+   "source_url": "https://www.uec.ac.jp/about/profile/history.html",
+   "note": null,
+   "retrieved": "2026-12-23"
+  },
+  {
+   "university": "tufs",
+   "year": 2019,
+   "kind": "新設",
+   "target": "国際日本学部",
+   "source_url": "https://www.tufs.ac.jp/NEWS/trend/180828_3.html",
+   "note": null,
+   "retrieved": "2026-12-23"
+  },
+  {
+   "university": "musabi",
+   "year": 2019,
+   "kind": "新設",
+   "target": "造形構想学部",
+   "source_url": "https://www.musabi.ac.jp/outline/about/history/",
+   "note": null,
+   "retrieved": "2026-12-23"
+  },
+  {
+   "university": "ocha",
+   "year": 2024,
+   "kind": "新設",
+   "target": "共創工学部",
+   "source_url": "https://www.ocha.ac.jp/news/20230623.html",
+   "note": null,
+   "retrieved": "2026-12-23"
   }
  ]
 }

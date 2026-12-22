@@ -382,6 +382,33 @@
    "reference": [],
    "note": "ICUの学科はアーツ・サイエンス学科の1つで、これは学科ではなくメジャー（専修分野）。2年次末までに選ぶ。必修は全学共通のものをタグにし、メジャーの分野（メジャー紹介ページ）を弱いタグにした。",
    "source_url": "https://www.icu.ac.jp/academics/undergraduate/major/major17/index.html"
+  },
+  {
+   "university": "ocha",
+   "faculty": "理学部",
+   "department": "数学科",
+   "year": null,
+   "required": [
+    "専門分野での卒業論文・卒業研究等"
+   ],
+   "tags": [
+    "seminar-thesis"
+   ],
+   "weak_tags": [],
+   "core_tags": [
+    "calculus",
+    "linear-algebra",
+    "analysis",
+    "algebra",
+    "geometry",
+    "kokyu"
+   ],
+   "reference": [],
+   "note": "専門領域：解析学・幾何学・代数学、輪講・数学講究",
+   "source_url": "https://www.ocha.ac.jp/program/curriculum_policy/undergrad.html",
+   "department_url": "https://www.sci.ocha.ac.jp/ug/math/index.html",
+   "retrieved": "2026-12-23",
+   "core_source": "専門領域：解析学・幾何学・代数学、輪講・数学講究"
   }
  ]
 }

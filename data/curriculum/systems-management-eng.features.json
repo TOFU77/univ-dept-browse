@@ -27,7 +27,8 @@
   "seminar-thesis": "卒業研究が必修",
   "research-project": "研究プロジェクト（学士課程の研究体験）",
   "project-ladder": "プロジェクト科目を学年ごとに積み上げる",
-  "econ-theory": "ミクロ・マクロ経済学とゲーム理論"
+  "econ-theory": "ミクロ・マクロ経済学とゲーム理論",
+  "logistics": "物流と輸送計画"
  },
  "departments": [
   {
@@ -194,7 +195,7 @@
     {
      "concept": "management",
      "label": "経営管理・経済性工学",
-     "departments_with_it": 4
+     "departments_with_it": 5
     },
     {
      "concept": "or",
@@ -204,7 +205,7 @@
     {
      "concept": "info-systems",
      "label": "情報システム・プログラミング",
-     "departments_with_it": 6
+     "departments_with_it": 7
     },
     {
      "concept": "stats",
@@ -696,7 +697,7 @@
     {
      "concept": "management",
      "label": "経営管理・経済性工学",
-     "departments_with_it": 4
+     "departments_with_it": 5
     },
     {
      "concept": "or",
@@ -706,7 +707,7 @@
     {
      "concept": "info-systems",
      "label": "情報システム・プログラミング",
-     "departments_with_it": 6
+     "departments_with_it": 7
     },
     {
      "concept": "stats",
@@ -740,21 +741,88 @@
      "departments_with_it": 4
     }
    ]
+  },
+  {
+   "university": "kaiyodai",
+   "faculty": "海洋工学部",
+   "department": "流通情報工学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "weak_tags": [
+    "logistics",
+    "or",
+    "stats"
+   ],
+   "core_tags": [],
+   "reference": [],
+   "note": "公式の授業例・専門領域：流通経済論・データサイエンス。個別の必修指定は未確認。",
+   "source_url": "https://www.kaiyodai.ac.jp/faculty/e/LIE/",
+   "department_url": "https://www.kaiyodai.ac.jp/faculty/e/LIE/",
+   "retrieved": "2026-12-23",
+   "features": [],
+   "weak_features": [
+    {
+     "concept": "logistics",
+     "label": "物流と輸送計画",
+     "departments_with_it": 1
+    }
+   ],
+   "standard_type": true,
+   "shared_with_some": []
+  },
+  {
+   "university": "uec",
+   "faculty": "情報理工学域",
+   "department": "Ⅰ類（情報系）・経営・社会情報学プログラム",
+   "year": 2026,
+   "required": [
+    "4年次の卒業研究"
+   ],
+   "tags": [
+    "seminar-thesis"
+   ],
+   "weak_tags": [],
+   "core_tags": [
+    "management",
+    "info-systems"
+   ],
+   "reference": [],
+   "note": "類共通の履修体系は電通大のカリキュラムグラフを参照。https://www.uec.ac.jp/education/undergraduate/pdf/UEC_curriculum_graph2026.pdf",
+   "source_url": "https://www.uec.ac.jp/education/undergraduate/cluster1/program2.html",
+   "department_url": "https://www.uec.ac.jp/education/undergraduate/cluster1/program2.html",
+   "retrieved": "2026-12-23",
+   "core_source": "公式の専門科目・プログラム紹介",
+   "features": [],
+   "weak_features": [],
+   "standard_type": true,
+   "shared_with_some": [
+    {
+     "concept": "management",
+     "label": "経営管理・経済性工学",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "info-systems",
+     "label": "情報システム・プログラミング",
+     "departments_with_it": 7
+    }
+   ]
   }
  ],
  "_analysis": {
-  "departments_with_data": 11,
+  "departments_with_data": 12,
   "base_threshold": 0.6,
   "rare_threshold": 2,
   "base": [
    {
     "concept": "seminar-thesis",
     "label": "卒業研究が必修",
-    "departments_with_it": 9
+    "departments_with_it": 10
    }
   ],
   "concept_counts": {
-   "seminar-thesis": 9,
+   "seminar-thesis": 10,
    "ie-lab": 5,
    "info-systems": 4,
    "intro-overview": 4,

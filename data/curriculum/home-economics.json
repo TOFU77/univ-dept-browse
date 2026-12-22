@@ -10,7 +10,9 @@
   "textile-materials": "衣材料学・繊維材料",
   "apparel-design": "アパレル設計・生産・企画",
   "clothing-culture": "衣生活文化論",
-  "kansei-ergonomics": "被服人間工学・感性工学"
+  "kansei-ergonomics": "被服人間工学・感性工学",
+  "seminar-thesis": "ゼミ・卒業研究が必修",
+  "living": "生活と社会制度"
  },
  "departments": [
   {
@@ -45,6 +47,28 @@
    "reference": [],
    "note": "学部のカリキュラムページがJavaScriptで表示され、科目一覧を取得できなかった。ファッションデザイン学部（仮称）は設置予定で未公開。",
    "source_url": null
+  },
+  {
+   "university": "ocha",
+   "faculty": "生活科学部",
+   "department": "人間生活学科",
+   "year": null,
+   "required": [
+    "専門分野での卒業論文・卒業研究等"
+   ],
+   "tags": [
+    "seminar-thesis"
+   ],
+   "weak_tags": [],
+   "core_tags": [
+    "living"
+   ],
+   "reference": [],
+   "note": "専門領域：生活社会科学・生活文化学",
+   "source_url": "https://www.ocha.ac.jp/program/curriculum_policy/undergrad.html",
+   "department_url": "https://www.hles.ocha.ac.jp/ug/humanlife/index.html",
+   "retrieved": "2026-12-23",
+   "core_source": "専門領域：生活社会科学・生活文化学"
   }
  ]
 }

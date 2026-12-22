@@ -1,7 +1,7 @@
 # KAKEN（科研費DB）から、対象大学の新規採択課題（研究開始2021〜2025年度）を一覧取得する。
 # 使い方: KAKEN_RAW=/tmp/kaken_raw python3 scripts/kaken_scrape.py [大学id ...]
 import os,re,json,sys,time,urllib.parse,subprocess,html
-UNIVS={"waseda":["早稲田大学"],"keio":["慶應義塾大学"],"sophia":["上智大学"],"tus":["東京理科大学"],"icu":["国際基督教大学"],"meiji":["明治大学"],"aoyama":["青山学院大学"],"rikkyo":["立教大学"],"chuo":["中央大学"],"hosei":["法政大学"],"gakushuin":["学習院大学"],"jwu":["日本女子大学"],"utokyo":["東京大学"],"hitotsubashi":["一橋大学"],"isct":["東京科学大学","東京工業大学","東京医科歯科大学"]}
+UNIVS={"waseda":["早稲田大学"],"keio":["慶應義塾大学"],"sophia":["上智大学"],"tus":["東京理科大学"],"icu":["国際基督教大学"],"meiji":["明治大学"],"aoyama":["青山学院大学"],"rikkyo":["立教大学"],"chuo":["中央大学"],"hosei":["法政大学"],"gakushuin":["学習院大学"],"jwu":["日本女子大学"],"utokyo":["東京大学"],"hitotsubashi":["一橋大学"],"kaiyodai":["東京海洋大学"],"tuat":["東京農工大学"],"uec":["電気通信大学"],"tufs":["東京外国語大学"],"musabi":["武蔵野美術大学"],"ocha":["お茶の水女子大学"],"isct":["東京科学大学","東京工業大学","東京医科歯科大学"]}
 def get(url):
   for i in range(3):
     r=subprocess.run(["curl","-sS","--max-time","120",url],capture_output=True,text=True)

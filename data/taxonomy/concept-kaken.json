@@ -2,9 +2,9 @@
  "_meta": {
   "description": "概念→科研費小区分の対応。2026-12-20に全622概念を人手（Claude）で付け直し、overrides.csv に保存（how=manual、空＝学び方の形式でつながない）。自動対応（文字の重なり。how=match:グループ内一致, cross:グループ外の強い一致, group:小区分不明でグループの中区分(mid)だけ, 学び方の形式は空, manual:人手）。要レビュー。",
   "generated_by": "scripts/concept_kaken_map.py",
-  "retrieved": "2026-12-21",
+  "retrieved": "2026-12-23",
   "stats": {
-   "override": 667,
+   "override": 712,
    "match": 0,
    "cross": 0,
    "fallback": 0,
@@ -4664,6 +4664,382 @@
     "how": "manual"
    }
   ],
-  "welfare-community/faculty-intro": []
+  "welfare-community/faculty-intro": [],
+  "agriculture-food/aquaculture": [
+   {
+    "code": "40030",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "agriculture-food/marine-life": [
+   {
+    "code": "40040",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "agriculture-food/fish-processing": [
+   {
+    "code": "38050",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "40040",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "policy-interdisciplinary-social/coastal-policy": [
+   {
+    "code": "40030",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "64060",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "mechanical-aerospace/navigation": [
+   {
+    "code": "24020",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "mechanical-aerospace/ship-control": [
+   {
+    "code": "24020",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "mechanical-aerospace/marine-power": [
+   {
+    "code": "24020",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "systems-management-eng/logistics": [
+   {
+    "code": "25010",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "environment/ocean": [
+   {
+    "code": "17020",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "environment/offshore": [
+   {
+    "code": "31020",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "24020",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "environment/forest": [
+   {
+    "code": "40010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "64060",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "agriculture-food/forest": [
+   {
+    "code": "40010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "64060",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "agriculture-food/veterinary": [
+   {
+    "code": "42020",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "biology-life/biomed": [
+   {
+    "code": "90110",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "90130",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "electrical-electronic/biomed": [
+   {
+    "code": "90110",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "90130",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "applied-chemistry-materials/project": [],
+  "information-computer/perception": [
+   {
+    "code": "61010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "61020",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "data-science/design-thinking": [
+   {
+    "code": "90010",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "information-computer/security": [
+   {
+    "code": "60070",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "electrical-electronic/circuits-design": [
+   {
+    "code": "21060",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "electrical-electronic/laser": [
+   {
+    "code": "30020",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "cultural-studies/multilingual": [
+   {
+    "code": "80010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "04030",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "cultural-studies/japanese-l2": [
+   {
+    "code": "02090",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "arts/studio-final": [],
+  "arts/pigment": [
+   {
+    "code": "01070",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "03060",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "arts/painting": [
+   {
+    "code": "01070",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "arts/print": [
+   {
+    "code": "01070",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "arts/sculpt": [
+   {
+    "code": "01070",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "arts/visual": [
+   {
+    "code": "90010",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "arts/signs": [
+   {
+    "code": "90010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "61060",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "arts/craft": [
+   {
+    "code": "90010",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "arts/space": [
+   {
+    "code": "90010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "01070",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "architecture-civil/studio-final": [],
+  "arts/curate": [
+   {
+    "code": "01050",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "01060",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "arts/art-history": [
+   {
+    "code": "01060",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "01050",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "arts/interactive": [
+   {
+    "code": "90010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "61020",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "arts/innovation": [
+   {
+    "code": "90010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "25010",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "arts/design-thinking": [
+   {
+    "code": "90010",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "arts/film": [
+   {
+    "code": "01070",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "90010",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "sociology-media/child-studies": [
+   {
+    "code": "09030",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "arts/perform": [
+   {
+    "code": "01070",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "home-economics/seminar-thesis": [],
+  "home-economics/living": [
+   {
+    "code": "08030",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "architecture-civil/design-thinking": [
+   {
+    "code": "90010",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "information-computer/culture-data": [
+   {
+    "code": "90020",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ]
  }
 }

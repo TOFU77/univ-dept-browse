@@ -557,6 +557,53 @@
    "reference": [],
    "note": "ICUの学科はアーツ・サイエンス学科の1つで、これは学科ではなくメジャー（専修分野）。2年次末までに選ぶ。必修は全学共通のものをタグにし、メジャーの分野（メジャー紹介ページ）を弱いタグにした。",
    "source_url": "https://www.icu.ac.jp/academics/undergraduate/major/major15/index.html"
+  },
+  {
+   "university": "uec",
+   "faculty": "情報理工学域",
+   "department": "Ⅲ類（理工系）・物理工学プログラム",
+   "year": 2026,
+   "required": [
+    "4年次の卒業研究"
+   ],
+   "tags": [
+    "seminar-thesis"
+   ],
+   "weak_tags": [],
+   "core_tags": [
+    "quantum",
+    "optics-solid"
+   ],
+   "reference": [],
+   "note": "類共通の履修体系は電通大のカリキュラムグラフを参照。https://www.uec.ac.jp/education/undergraduate/pdf/UEC_curriculum_graph2026.pdf",
+   "source_url": "https://www.uec.ac.jp/education/undergraduate/cluster3/program4.html",
+   "department_url": "https://www.uec.ac.jp/education/undergraduate/cluster3/program4.html",
+   "retrieved": "2026-12-23",
+   "core_source": "公式の専門科目・プログラム紹介"
+  },
+  {
+   "university": "ocha",
+   "faculty": "理学部",
+   "department": "物理学科",
+   "year": null,
+   "required": [
+    "専門分野での卒業論文・卒業研究等"
+   ],
+   "tags": [
+    "seminar-thesis"
+   ],
+   "weak_tags": [],
+   "core_tags": [
+    "mechanics",
+    "em",
+    "phys-lab"
+   ],
+   "reference": [],
+   "note": "専門領域：力学・電磁気学と物理学実験",
+   "source_url": "https://www.ocha.ac.jp/program/curriculum_policy/undergrad.html",
+   "department_url": "https://www.sci.ocha.ac.jp/ug/phc/index.html",
+   "retrieved": "2026-12-23",
+   "core_source": "専門領域：力学・電磁気学と物理学実験"
   }
  ]
 }

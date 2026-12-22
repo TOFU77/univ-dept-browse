@@ -25,7 +25,12 @@
   "food-development": "食品開発",
   "dietitian": "管理栄養士の養成（臨床・公衆栄養）",
   "human-physiology": "解剖生理学・生化学（人の体の仕組み）",
-  "vet-clinical": "獣医学の基礎から臨床（小動物・産業動物）までほぼ全科目が必修"
+  "vet-clinical": "獣医学の基礎から臨床（小動物・産業動物）までほぼ全科目が必修",
+  "aquaculture": "水族養殖と育種",
+  "marine-life": "海の生き物の野外観察",
+  "fish-processing": "水産食品の加工と保存",
+  "forest": "森林と地域の資源管理",
+  "veterinary": "動物の病気の診断と予防"
  },
  "departments": [
   {
@@ -250,6 +255,155 @@
    "reference": [],
    "note": "農学部便覧2026（全学サイトの一部掲載版）の専修ごとの授業科目表の◎（必修）から読んだ。課程の中で専修ごとに必修が違うので、どの専修にも共通する型を中心にタグにした。",
    "source_url": "https://www.u-tokyo.ac.jp/content/400283145.pdf"
+  },
+  {
+   "university": "kaiyodai",
+   "faculty": "海洋生命科学部",
+   "department": "海洋生物資源学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "weak_tags": [
+    "aquaculture",
+    "marine-life",
+    "fieldwork"
+   ],
+   "core_tags": [],
+   "reference": [],
+   "note": "公式の授業例・専門領域：海洋動植物学実習・水族養殖育種実習。個別の必修指定は未確認。",
+   "source_url": "https://www.kaiyodai.ac.jp/faculty/s/MB/",
+   "department_url": "https://www.kaiyodai.ac.jp/faculty/s/MB/",
+   "retrieved": "2026-12-23"
+  },
+  {
+   "university": "kaiyodai",
+   "faculty": "海洋生命科学部",
+   "department": "食品生産科学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "weak_tags": [
+    "fish-processing",
+    "food-science",
+    "microbiology"
+   ],
+   "core_tags": [],
+   "reference": [],
+   "note": "公式の授業例・専門領域：食品工学実験・食品微生物学実験。個別の必修指定は未確認。",
+   "source_url": "https://www.kaiyodai.ac.jp/faculty/s/FST/",
+   "department_url": "https://www.kaiyodai.ac.jp/faculty/s/FST/",
+   "retrieved": "2026-12-23"
+  },
+  {
+   "university": "tuat",
+   "faculty": "農学部",
+   "department": "生物生産学科",
+   "year": null,
+   "required": [
+    "生物生産学実験基礎・フィールド実験実習Ⅰ・Ⅱ"
+   ],
+   "tags": [
+    "agri-lab",
+    "fieldwork"
+   ],
+   "weak_tags": [],
+   "core_tags": [
+    "crop-horticulture"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.tuat.ac.jp/department/agriculture/aaseisan/curriculum.html",
+   "department_url": "https://www.tuat.ac.jp/department/agriculture/aaseisan/",
+   "retrieved": "2026-12-23",
+   "core_source": "公式の専門科目・プログラム紹介"
+  },
+  {
+   "university": "tuat",
+   "faculty": "農学部",
+   "department": "応用生物科学科",
+   "year": null,
+   "required": [
+    "応用生物科学共通実験Ⅰ・Ⅱ"
+   ],
+   "tags": [
+    "agri-lab"
+   ],
+   "weak_tags": [],
+   "core_tags": [
+    "life-molecular",
+    "microbiology"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.tuat.ac.jp/department/agriculture/bio/curriculum.html",
+   "department_url": "https://www.tuat.ac.jp/department/agriculture/bio/",
+   "retrieved": "2026-12-23",
+   "core_source": "公式の専門科目・プログラム紹介"
+  },
+  {
+   "university": "tuat",
+   "faculty": "農学部",
+   "department": "地域生態システム学科",
+   "year": null,
+   "required": [
+    "地域生態システム学実習Ⅰ・Ⅱ、フィールド安全管理学"
+   ],
+   "tags": [
+    "fieldwork"
+   ],
+   "weak_tags": [],
+   "core_tags": [
+    "forest",
+    "landscape-ecology"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.tuat.ac.jp/department/agriculture/region/curriculum.html",
+   "department_url": "https://www.tuat.ac.jp/department/agriculture/region/",
+   "retrieved": "2026-12-23",
+   "core_source": "公式の専門科目・プログラム紹介"
+  },
+  {
+   "university": "tuat",
+   "faculty": "農学部",
+   "department": "共同獣医学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "weak_tags": [
+    "veterinary",
+    "animal-science"
+   ],
+   "core_tags": [],
+   "reference": [],
+   "note": "公式の授業例・専門領域：獣医学の基礎・病態と動物の治療・予防。個別の必修指定は未確認。",
+   "source_url": "https://www.tuat.ac.jp/department/agriculture/co-vet/curriculum.html",
+   "department_url": "https://www.tuat.ac.jp/department/agriculture/co-vet/",
+   "retrieved": "2026-12-23"
+  },
+  {
+   "university": "ocha",
+   "faculty": "生活科学部",
+   "department": "食物栄養学科",
+   "year": null,
+   "required": [
+    "専門分野での卒業論文・卒業研究等"
+   ],
+   "tags": [
+    "seminar-thesis"
+   ],
+   "weak_tags": [],
+   "core_tags": [
+    "dietitian",
+    "food-science",
+    "human-physiology"
+   ],
+   "reference": [],
+   "note": "専門領域：食品・人体と栄養、管理栄養士養成",
+   "source_url": "https://www.ocha.ac.jp/program/curriculum_policy/undergrad.html",
+   "department_url": "https://www.hles.ocha.ac.jp/ug/food/index.html",
+   "retrieved": "2026-12-23",
+   "core_source": "専門領域：食品・人体と栄養、管理栄養士養成"
   }
  ]
 }

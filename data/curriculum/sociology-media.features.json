@@ -22,7 +22,8 @@
   "psychology": "心理学",
   "philosophy": "哲学",
   "faculty-intro": "学部の入門講義（総合人間科学入門など）",
-  "course-choice": "コース・専攻を選ぶ"
+  "course-choice": "コース・専攻を選ぶ",
+  "child-studies": "児童学（発達・社会臨床・創造文化）"
  },
  "departments": [
   {
@@ -536,7 +537,7 @@
     {
      "concept": "soc-theory",
      "label": "社会学理論・社会学原論",
-     "departments_with_it": 6
+     "departments_with_it": 7
     },
     {
      "concept": "social-research",
@@ -630,24 +631,64 @@
     {
      "concept": "soc-theory",
      "label": "社会学理論・社会学原論",
-     "departments_with_it": 6
+     "departments_with_it": 7
+    }
+   ]
+  },
+  {
+   "university": "ocha",
+   "faculty": "文教育学部",
+   "department": "人間社会科学科",
+   "year": null,
+   "required": [
+    "専門分野での卒業論文・卒業研究等"
+   ],
+   "tags": [
+    "seminar-thesis"
+   ],
+   "weak_tags": [],
+   "core_tags": [
+    "soc-theory",
+    "child-studies"
+   ],
+   "reference": [],
+   "note": "専門領域：社会学・教育科学・子ども学",
+   "source_url": "https://www.ocha.ac.jp/program/curriculum_policy/undergrad.html",
+   "department_url": "https://www.li.ocha.ac.jp/ug/hss/index.html",
+   "retrieved": "2026-12-23",
+   "core_source": "専門領域：社会学・教育科学・子ども学",
+   "features": [
+    {
+     "concept": "child-studies",
+     "label": "児童学（発達・社会臨床・創造文化）",
+     "departments_with_it": 1,
+     "from": "core"
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "soc-theory",
+     "label": "社会学理論・社会学原論",
+     "departments_with_it": 7
     }
    ]
   }
  ],
  "_analysis": {
-  "departments_with_data": 13,
+  "departments_with_data": 14,
   "base_threshold": 0.6,
   "rare_threshold": 3,
   "base": [
    {
     "concept": "seminar-thesis",
     "label": "ゼミ・卒業論文（研究）が必修",
-    "departments_with_it": 8
+    "departments_with_it": 9
    }
   ],
   "concept_counts": {
-   "seminar-thesis": 8,
+   "seminar-thesis": 9,
    "intro-seminar": 5,
    "social-research": 5,
    "soc-theory": 4,

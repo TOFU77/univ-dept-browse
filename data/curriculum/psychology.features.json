@@ -237,14 +237,14 @@
    "standard_type": false,
    "shared_with_some": [
     {
-     "concept": "experiment",
-     "label": "心理学実験・実習",
-     "departments_with_it": 6
-    },
-    {
      "concept": "psych-stats",
      "label": "心理学統計法",
      "departments_with_it": 6
+    },
+    {
+     "concept": "experiment",
+     "label": "心理学実験・実習",
+     "departments_with_it": 7
     },
     {
      "concept": "psych-intro",
@@ -321,14 +321,14 @@
    "standard_type": false,
    "shared_with_some": [
     {
-     "concept": "experiment",
-     "label": "心理学実験・実習",
-     "departments_with_it": 6
-    },
-    {
      "concept": "psych-stats",
      "label": "心理学統計法",
      "departments_with_it": 6
+    },
+    {
+     "concept": "experiment",
+     "label": "心理学実験・実習",
+     "departments_with_it": 7
     },
     {
      "concept": "psych-intro",
@@ -456,14 +456,14 @@
    "standard_type": false,
    "shared_with_some": [
     {
-     "concept": "experiment",
-     "label": "心理学実験・実習",
-     "departments_with_it": 6
-    },
-    {
      "concept": "psych-stats",
      "label": "心理学統計法",
      "departments_with_it": 6
+    },
+    {
+     "concept": "experiment",
+     "label": "心理学実験・実習",
+     "departments_with_it": 7
     },
     {
      "concept": "psych-intro",
@@ -471,27 +471,67 @@
      "departments_with_it": 7
     }
    ]
+  },
+  {
+   "university": "ocha",
+   "faculty": "生活科学部",
+   "department": "心理学科",
+   "year": null,
+   "required": [
+    "専門分野での卒業論文・卒業研究等"
+   ],
+   "tags": [
+    "seminar-thesis"
+   ],
+   "weak_tags": [],
+   "core_tags": [
+    "experiment",
+    "psych-theory"
+   ],
+   "reference": [],
+   "note": "専門領域：心理学の理論と実験",
+   "source_url": "https://www.ocha.ac.jp/program/curriculum_policy/undergrad.html",
+   "department_url": "https://www.hles.ocha.ac.jp/ug/psy/index.html",
+   "retrieved": "2026-12-23",
+   "core_source": "専門領域：心理学の理論と実験",
+   "features": [
+    {
+     "concept": "psych-theory",
+     "label": "心理学基礎論（理論の土台）",
+     "departments_with_it": 2,
+     "from": "core"
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "experiment",
+     "label": "心理学実験・実習",
+     "departments_with_it": 7
+    }
+   ]
   }
  ],
  "_analysis": {
-  "departments_with_data": 7,
+  "departments_with_data": 8,
   "base_threshold": 0.6,
   "rare_threshold": 2,
   "base": [
    {
-    "concept": "intro-seminar",
-    "label": "1年次の少人数演習（導入演習・基礎演習）",
-    "departments_with_it": 5
-   },
-   {
     "concept": "seminar-thesis",
     "label": "ゼミ・卒業論文（研究）が必修",
+    "departments_with_it": 6
+   },
+   {
+    "concept": "intro-seminar",
+    "label": "1年次の少人数演習（導入演習・基礎演習）",
     "departments_with_it": 5
    }
   ],
   "concept_counts": {
+   "seminar-thesis": 6,
    "intro-seminar": 5,
-   "seminar-thesis": 5,
    "psych-intro": 4,
    "experiment": 3,
    "psych-stats": 3,

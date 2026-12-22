@@ -69,7 +69,7 @@ for gid, d in data.items():
         cand += extra[: 3 - len(cand)]
     if len(cand) < 3:
         fmt = [(k, t, k) for t, k in cnt.items() if not LINKS.get(f"{gid}/{t}") and k >= 2 and not lang_req(t)
-               and not any(w in t for w in ("seminar", "thesis", "courses", "tracks")) and t not in {c[1] for c in cand}]
+               and not any(w in t for w in ("seminar", "thesis", "studio-final", "courses", "tracks")) and t not in {c[1] for c in cand}]
         cand += sorted(fmt, reverse=True)[: 3 - len(cand)]
     out[gid] = {"departments": n, "common": [{"concept": t, "label": d["concepts"][t], "departments_with_it": k, "share": round(k / n, 2)}
                                             for _, t, k in cand[:5]]}

@@ -29,7 +29,10 @@
   "ethics": "技術者倫理・安全",
   "colloquium": "輪講・ゼミ",
   "seminar-thesis": "卒業研究が必修",
-  "research-project": "研究プロジェクト（学士課程の研究体験）"
+  "research-project": "研究プロジェクト（学士課程の研究体験）",
+  "navigation": "航海と操船",
+  "ship-control": "船の運動と制御",
+  "marine-power": "船を動かす機関と電力"
  },
  "departments": [
   {
@@ -183,7 +186,7 @@
     {
      "concept": "shape-info",
      "label": "図形・形状情報処理（CAD）",
-     "departments_with_it": 2,
+     "departments_with_it": 3,
      "from": "required"
     }
    ],
@@ -778,7 +781,7 @@
     {
      "concept": "shape-info",
      "label": "図形・形状情報処理（CAD）",
-     "departments_with_it": 2,
+     "departments_with_it": 3,
      "from": "required"
     }
    ],
@@ -879,39 +882,177 @@
      "departments_with_it": 7
     }
    ]
+  },
+  {
+   "university": "kaiyodai",
+   "faculty": "海洋工学部",
+   "department": "海事システム工学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "weak_tags": [
+    "navigation",
+    "ship-control",
+    "control"
+   ],
+   "core_tags": [],
+   "reference": [],
+   "note": "公式の授業例・専門領域：船舶実験Ⅰ・船舶制御。個別の必修指定は未確認。",
+   "source_url": "https://www.kaiyodai.ac.jp/faculty/e/MSE/",
+   "department_url": "https://www.kaiyodai.ac.jp/faculty/e/MSE/",
+   "retrieved": "2026-12-23",
+   "features": [],
+   "weak_features": [
+    {
+     "concept": "navigation",
+     "label": "航海と操船",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "ship-control",
+     "label": "船の運動と制御",
+     "departments_with_it": 1
+    }
+   ],
+   "standard_type": true,
+   "shared_with_some": []
+  },
+  {
+   "university": "kaiyodai",
+   "faculty": "海洋工学部",
+   "department": "海洋電子機械工学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "weak_tags": [
+    "marine-power",
+    "mechatronics",
+    "mech-lab"
+   ],
+   "core_tags": [],
+   "reference": [],
+   "note": "公式の授業例・専門領域：電子機械工学実験と船舶機関。個別の必修指定は未確認。",
+   "source_url": "https://www.kaiyodai.ac.jp/faculty/e/MEME/",
+   "department_url": "https://www.kaiyodai.ac.jp/faculty/e/MEME/",
+   "retrieved": "2026-12-23",
+   "features": [],
+   "weak_features": [
+    {
+     "concept": "marine-power",
+     "label": "船を動かす機関と電力",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "mechatronics",
+     "label": "メカトロニクス",
+     "departments_with_it": 2
+    }
+   ],
+   "standard_type": true,
+   "shared_with_some": []
+  },
+  {
+   "university": "tuat",
+   "faculty": "工学部",
+   "department": "機械システム工学科",
+   "year": null,
+   "required": [
+    "機械工学の実験・CAD・設計製図"
+   ],
+   "tags": [
+    "mech-lab",
+    "shape-info",
+    "design-drawing"
+   ],
+   "weak_tags": [],
+   "core_tags": [],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.tuat.ac.jp/department/engineering/mech/curriculum.html",
+   "department_url": "https://www.tuat.ac.jp/department/engineering/mech/",
+   "retrieved": "2026-12-23",
+   "features": [
+    {
+     "concept": "shape-info",
+     "label": "図形・形状情報処理（CAD）",
+     "departments_with_it": 3,
+     "from": "required"
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": []
+  },
+  {
+   "university": "uec",
+   "faculty": "情報理工学域",
+   "department": "Ⅲ類（理工系）・機械システムプログラム",
+   "year": 2026,
+   "required": [
+    "4年次の卒業研究"
+   ],
+   "tags": [
+    "seminar-thesis"
+   ],
+   "weak_tags": [],
+   "core_tags": [
+    "machining",
+    "shape-info"
+   ],
+   "reference": [],
+   "note": "類共通の履修体系は電通大のカリキュラムグラフを参照。https://www.uec.ac.jp/education/undergraduate/pdf/UEC_curriculum_graph2026.pdf",
+   "source_url": "https://www.uec.ac.jp/education/undergraduate/cluster3/program1.html",
+   "department_url": "https://www.uec.ac.jp/education/undergraduate/cluster3/program1.html",
+   "retrieved": "2026-12-23",
+   "core_source": "公式の専門科目・プログラム紹介",
+   "features": [],
+   "weak_features": [],
+   "standard_type": true,
+   "shared_with_some": [
+    {
+     "concept": "shape-info",
+     "label": "図形・形状情報処理（CAD）",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "machining",
+     "label": "加工・工作実習",
+     "departments_with_it": 7
+    }
+   ]
   }
  ],
  "_analysis": {
-  "departments_with_data": 14,
+  "departments_with_data": 16,
   "base_threshold": 0.6,
   "rare_threshold": 3,
   "base": [
    {
     "concept": "seminar-thesis",
     "label": "卒業研究が必修",
-    "departments_with_it": 13
+    "departments_with_it": 14
    },
    {
     "concept": "design-drawing",
     "label": "機械設計・製図",
+    "departments_with_it": 12
+   },
+   {
+    "concept": "mech-lab",
+    "label": "機械工学実験を学期ごとに積み上げる",
     "departments_with_it": 11
    },
    {
     "concept": "mech-4",
     "label": "4力学（材料・流体・熱・機械力学）",
     "departments_with_it": 10
-   },
-   {
-    "concept": "mech-lab",
-    "label": "機械工学実験を学期ごとに積み上げる",
-    "departments_with_it": 10
    }
   ],
   "concept_counts": {
-   "seminar-thesis": 13,
-   "design-drawing": 11,
+   "seminar-thesis": 14,
+   "design-drawing": 12,
+   "mech-lab": 11,
    "mech-4": 10,
-   "mech-lab": 10,
    "math-basics": 8,
    "physics-chem-basics": 7,
    "programming": 7,
@@ -923,10 +1064,10 @@
    "colloquium": 4,
    "aero": 3,
    "heat-transfer": 3,
+   "shape-info": 3,
    "design-thinking": 2,
    "ethics": 2,
    "precision": 2,
-   "shape-info": 2,
    "electrical-basics": 1,
    "making": 1,
    "mechatronics": 1,

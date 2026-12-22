@@ -336,7 +336,7 @@ window.addEventListener("storage",e=>{if(e.key===null||e.key==="yorimichi.v1")sy
 const $ = s => document.querySelector(s);
 const state = {view:"group", filter:null, sel:null, data:null, groups:[], fav:new Set(JSON.parse(localStorage.getItem("fav")||"[]"))};
 const keyOf = d => `${d.university}|${d.faculty}|${d.department}`;
-const KIND = {group_base:["グループ共通の土台","base"], features:["特色","feature"], weak_features:["特色（選択必修・弱）","weak"], shared_with_some:["一部と共通","shared"]};
+const KIND = {group_base:["グループ共通の土台","base"], features:["特色","feature"], weak_features:["特色（専門領域・授業例）","weak"], shared_with_some:["一部と共通","shared"]};
 
 async function load(){
   const [cat, grp, uni] = await Promise.all([fetch("data/export/catalog.json").then(r=>r.json()), fetch("data/groups.json").then(r=>r.json()), fetch("data/universities.json").then(r=>r.json())]);
@@ -404,7 +404,7 @@ function renderList(){
     const cls = d.status==="required"?"":d.status==="weak_only"?"weak":"none";
     const f = (d.features.length? d.features : d.weak_features).slice(0,3).map(c=>labelOf(d.group_id,c)).join("・");
     h += `<button class="tile ${cls} ${state.sel===keyOf(d)?"sel":""}" data-k="${keyOf(d)}">
-      <div class="u">${d.faculty}${d.basic?.unit_note?"・メジャー":""}</div><div class="d">${d.department}</div>
+      <div class="u">${d.faculty}${d.university==="uec"?"":d.basic?.unit_note?"・メジャー":""}</div><div class="d">${d.department}</div>
       ${f?`<div class="f">${f}</div>`:d.standard_type?`<div class="f">標準型</div>`:""}</button>`;
   }
   list.innerHTML = h || `<div class="empty" style="font-size:12px;color:var(--mute);padding:10px">まだありません</div>`;
@@ -486,6 +486,7 @@ const EMPC = {"メーカー":"#7994d4","情報通信":"#79bee0","金融・保険
   "建設・不動産":"#63b04f","運輸・旅行":"#bd46b7","インフラ":"#4e4cc7","マスコミ":"#e06767","教育":"#5d74cf","医療・福祉":"#a13567","公務":"#d9d9cc","その他":"#515369"};
 function empRow(e){
   if(!e) return `<tr><th>就職先の業種</th><td>—</td></tr>`;
+  if(e.original) return `<tr><th>就職先の業種</th><td>${Object.entries(e.original).map(([k,v])=>k+" "+v+"%").join("、")}<br><small>${e.label}・卒業年度の明記なし <a href="${e.source_url}" target="_blank" rel="noopener">大学公式</a></small></td></tr>`;
   const c = e.categories;
   const bar = `<div class="bar emp">${c.map(x=>`<i style="width:${x.share}%;background:${EMPC[x.category]}" title="${x.category} ${x.share}%"></i>`).join("")}</div>`;
   const top = c.slice(0,4).map(x=>`<span class="ek"><i style="background:${EMPC[x.category]}"></i>${x.category} ${Math.round(x.share)}%</span>`).join("");
@@ -505,7 +506,7 @@ function admRows(d){
 // ---- 入試（難易度・選抜型・一般選抜の方式と科目。Kei-Net）----
 const SUBJ_ORDER = ["外","数","国","理","地公","情","小論","総合","面接","実技","英検"];
 const SUBJ_NAME = {"外":"外国語","数":"数学","国":"国語","理":"理科","地公":"地歴・公民","情":"情報","小論":"小論文","総合":"総合問題","面接":"面接","実技":"実技","英検":"英語資格"};
-const NATIONAL = new Set(["utokyo","hitotsubashi","isct"]);
+const NATIONAL = new Set(["utokyo","hitotsubashi","isct","kaiyodai","tuat","uec","tufs","ocha"]);
 function subjStrip(sm, w={}, tot=null, ct=false){
   // 配点の傾斜: 同じ試験の他教科の平均より25%以上重い教科は外周を太く（入試科目の行と同じ基準）
   const ks = Object.keys(w||{});
@@ -571,16 +572,16 @@ function simplePop(kind, title, html){
 function renderDetail(d){
   if(state.sel===keyOf(d)) saveLast();
   const g = state.gmap[d.group_id]; const fav = state.fav.has(keyOf(d));
-  let h = meters(d) + `<div class="dh">${icon(d.group_id)}<div class="dhm"><div class="u">${d.university_name}　${d.faculty}${d.basic?.unit_note?"（学科ではなくメジャー）":""}</div><h2>${d.department}</h2>
+  let h = meters(d) + `<div class="dh">${icon(d.group_id)}<div class="dhm"><div class="u">${d.university_name}　${d.faculty}${d.university==="uec"?"":d.basic?.unit_note?"（学科ではなくメジャー）":""}</div><h2>${d.department}</h2>
     <div class="g">${g?.major||""} › ${g?.name||""}</div></div>
     <button class="star ${fav?"on":""}" id="favBtn" aria-label="栞">${fav?"★":"☆"}</button></div>`;
   // 基本データ（資料集ふうの表）
   const b = d.basic||{}; const tr=(k,v)=>v?`<tr><th>${k}</th><td>${v}</td></tr>`:"";
   h += `<div class="blk"><h3>基本データ</h3><table class="spec">` +
-    tr("大学", `${d.university_name}（${b.type||""}）`) + tr("学部", d.faculty) + tr("学科", d.department) +
+    tr("大学", `${d.university_name}（${b.type||""}）`) + tr("学部", d.faculty) + tr(d.university==="uec"?"プログラム・課程":"学科", d.department) +
     tr("分野", `${b.major||""} › ${g?.name||""}`) +
-    tr("メジャーとは", b.unit_note||"") +
-    tr(b.unit_note?"同じ学部のメジャー":"同じ学部の学科", (b.faculty_departments||[]).filter(x=>x!==d.department).join("、") || (b.faculty_departments? "（この学科のみ）" : "")) +
+    tr(d.university==="uec"?"所属と集計":"メジャーとは", b.unit_note||"") +
+    tr(d.university==="uec"?"同じ学域の選択肢":b.unit_note?"同じ学部のメジャー":"同じ学部の学科", (b.faculty_departments||[]).filter(x=>x!==d.department).join("、") || (b.faculty_departments? "（この学科のみ）" : "")) +
     tr("新設・改組", (b.reorganizations||[]).map(e=>`${e.year??"年不明"} ${e.kind}：${e.target}`).join("<br>")) +
     tr("カリキュラム資料", d.year? `${d.year}年度` : "") +
     admRows(d) +
@@ -640,7 +641,7 @@ function showPop(gid,c,kind){
     more.append(box);
   }
   const hs = state.holders[gid+"|"+c]||[];
-  $("#popWho").textContent = `この分野でこれを学ぶ学科（必修・選択必修の科目群、${hs.length}）: ` + hs.map(d=>`${d.university_name.replace("大学","")} ${d.department}`).join("、");
+  $("#popWho").textContent = `この分野でこれを学ぶ学科（必修・専門領域・授業例、${hs.length}）: ` + hs.map(d=>`${d.university_name.replace("大学","")} ${d.department}`).join("、");
   $("#pop").classList.add("show");
 }
 

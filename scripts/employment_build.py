@@ -25,6 +25,8 @@ CACHE = sys.argv[1] if len(sys.argv) > 1 else "/tmp/employment"
 os.makedirs(CACHE, exist_ok=True)
 
 PORTRAITS = {
+    "ocha": {"文教育学部": "0204-1X05", "理学部": "0204-1E01", "生活科学部": "0204-1Q02"},
+    "uec": {"情報理工学域": "0216-1Y20"},
     "utokyo": {"文学部": "0172-1A01", "法学部": "0172-1C05", "経済学部": "0172-1C09", "教育学部": "0172-1S01",
                "教養学部": "0172-1X01", "理学部": "0172-1E01", "工学部": "0172-1G01", "農学部": "0172-1K01",
                "薬学部": "0172-1M10", "医学部": "0172-1M04"},
@@ -58,6 +60,13 @@ UNKNOWN = {"上記以外", "業種不明"}
 
 
 def cat(raw):
+    # 元の区分は分割できないため、複数分野を含む武蔵美の項目は「その他」にまとめる。
+    if raw in ("展示・装飾・ファッション・TV・映画", "出版・印刷・広告・デザイン事務所", "公務・教育系"):
+        return "その他"
+    if raw == "建築・インテリア・住宅":
+        return "建設・不動産"
+    if raw.endswith("製造業"):
+        return "メーカー"
     for c, pat in RULES:
         if re.search(pat, raw):
             return c
@@ -121,9 +130,13 @@ def main():
                                             "note": "明治大学 業種別就職状況（学部別）。日本標準産業分類。資料に年度の表記がない（2024年3月現在の版より新しい）。"}
     for r in csv.DictReader(open(os.path.join(ROOT, "data/employment/industries-official.csv"), encoding="utf-8")):
         e = res.setdefault(r["university"], {}).setdefault(r["faculty"], {
-            "url": r["source_url"], "year": int(r["year"]), "items": {},
+            "url": r["source_url"], "year": int(r["year"]) if r["year"] else None, "items": {},
             "unit": "count" if r["count"] else "share",
-            "note": {"sophia": "上智大学 卒業・修了者進路状況報告書（業種別進路状況）。",
+            "note": {"musabi": "全学の業種別就職状況。複数分野をまたぐ業種はその他に含む。卒業年度の明記なし。",
+                     "tuat": "学部別進路状況。製造業の内訳を合算。",
+                     "kaiyodai": "学部別就職者数の男女計。",
+                     "tufs": "大学概要データの進路状況、学部別男女計。",
+                     "sophia": "上智大学 卒業・修了者進路状況報告書（業種別進路状況）。",
                      "chuo": "中央大学 業種別就職状況（円グラフの割合を転記）。",
                      "waseda": "早稲田大学 学部別進路状況（各学部の上位5業種のみ）。",
                      "aoyama": "青山学院大学 就職決定者数【業種別】（学部）。日本標準産業分類の大分類に集計。",

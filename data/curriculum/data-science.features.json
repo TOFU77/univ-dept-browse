@@ -21,7 +21,8 @@
   "physics-chem-basics": "物理・化学の基礎と実験",
   "english-3yr": "英語が3年次まで必修",
   "pbl": "PBL演習（社会課題を扱う）",
-  "seminar-thesis": "ゼミ・卒業研究が必修"
+  "seminar-thesis": "ゼミ・卒業研究が必修",
+  "design-thinking": "ビジュアルシンキング・デザイン思考"
  },
  "departments": [
   {
@@ -162,6 +163,18 @@
      "from": "required"
     },
     {
+     "concept": "ds-intro",
+     "label": "データサイエンスの入門",
+     "departments_with_it": 2,
+     "from": "required"
+    },
+    {
+     "concept": "math-basics",
+     "label": "数学の基礎（微積・線形）",
+     "departments_with_it": 2,
+     "from": "required"
+    },
+    {
      "concept": "pbl",
      "label": "PBL演習（社会課題を扱う）",
      "departments_with_it": 1,
@@ -177,33 +190,110 @@
    ],
    "standard_type": false,
    "shared_with_some": []
+  },
+  {
+   "university": "uec",
+   "faculty": "情報理工学域",
+   "department": "Ⅰ類（情報系）・情報数理工学プログラム",
+   "year": 2026,
+   "required": [
+    "4年次の卒業研究"
+   ],
+   "tags": [
+    "seminar-thesis"
+   ],
+   "weak_tags": [],
+   "core_tags": [
+    "modeling",
+    "algorithms"
+   ],
+   "reference": [],
+   "note": "類共通の履修体系は電通大のカリキュラムグラフを参照。https://www.uec.ac.jp/education/undergraduate/pdf/UEC_curriculum_graph2026.pdf",
+   "source_url": "https://www.uec.ac.jp/education/undergraduate/cluster1/program3.html",
+   "department_url": "https://www.uec.ac.jp/education/undergraduate/cluster1/program3.html",
+   "retrieved": "2026-12-23",
+   "core_source": "公式の専門科目・プログラム紹介",
+   "features": [
+    {
+     "concept": "algorithms",
+     "label": "アルゴリズムとデータ構造",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "modeling",
+     "label": "現象のモデリングとシミュレーション",
+     "departments_with_it": 2,
+     "from": "core"
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": []
+  },
+  {
+   "university": "uec",
+   "faculty": "情報理工学域",
+   "department": "Ⅰ類（情報系）・デザイン思考・データサイエンスプログラム",
+   "year": 2026,
+   "required": [
+    "4年次の卒業研究"
+   ],
+   "tags": [
+    "seminar-thesis"
+   ],
+   "weak_tags": [],
+   "core_tags": [
+    "stats",
+    "ds-lab",
+    "design-thinking"
+   ],
+   "reference": [],
+   "note": "類共通の履修体系は電通大のカリキュラムグラフを参照。https://www.uec.ac.jp/education/undergraduate/pdf/UEC_curriculum_graph2026.pdf",
+   "source_url": "https://www.uec.ac.jp/education/undergraduate/cluster1/program5.html",
+   "department_url": "https://www.uec.ac.jp/education/undergraduate/cluster1/program5.html",
+   "retrieved": "2026-12-23",
+   "core_source": "公式の専門科目・プログラム紹介",
+   "features": [
+    {
+     "concept": "design-thinking",
+     "label": "ビジュアルシンキング・デザイン思考",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "ds-lab",
+     "label": "データサイエンス実験・演習",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "stats",
+     "label": "確率・統計",
+     "departments_with_it": 2,
+     "from": "core"
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": []
   }
  ],
  "_analysis": {
-  "departments_with_data": 3,
+  "departments_with_data": 5,
   "base_threshold": 0.6,
   "rare_threshold": 2,
   "base": [
    {
-    "concept": "ds-intro",
-    "label": "データサイエンスの入門",
-    "departments_with_it": 2
-   },
-   {
-    "concept": "math-basics",
-    "label": "数学の基礎（微積・線形）",
-    "departments_with_it": 2
-   },
-   {
     "concept": "seminar-thesis",
     "label": "ゼミ・卒業研究が必修",
-    "departments_with_it": 2
+    "departments_with_it": 4
    }
   ],
   "concept_counts": {
+   "seminar-thesis": 4,
    "ds-intro": 2,
    "math-basics": 2,
-   "seminar-thesis": 2,
    "algorithms": 1,
    "ds-lab": 1,
    "english-3yr": 1,

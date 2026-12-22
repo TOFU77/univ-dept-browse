@@ -12,7 +12,23 @@
   "seminar-thesis": "ゼミ・卒業論文（研究）が必修",
   "body-image": "映像と身体を一つの学問として学ぶ",
   "psych-intro": "現代心理学入門（学部共通）",
-  "career-link": "学びとキャリアをつなぐ科目"
+  "career-link": "学びとキャリアをつなぐ科目",
+  "studio-final": "卒業制作・卒業研究",
+  "pigment": "日本画の素材と技法",
+  "painting": "絵画の構成と色彩",
+  "print": "版画と複製表現",
+  "sculpt": "彫刻と立体造形",
+  "visual": "視覚伝達デザイン",
+  "signs": "色・形と記号の意味",
+  "craft": "素材と道具のデザイン",
+  "space": "空間演出と舞台",
+  "curate": "展覧会の企画と運営",
+  "art-history": "美学美術史",
+  "interactive": "情報と体験のデザイン",
+  "innovation": "デザインによる事業構想",
+  "design-thinking": "ビジュアルシンキング・デザイン思考",
+  "film": "映像の撮影と編集",
+  "perform": "身体表現と音楽"
  },
  "departments": [
   {
@@ -87,6 +103,301 @@
    "reference": [],
    "note": "ICUの学科はアーツ・サイエンス学科の1つで、これは学科ではなくメジャー（専修分野）。2年次末までに選ぶ。必修は全学共通のものをタグにし、メジャーの分野（メジャー紹介ページ）を弱いタグにした。",
    "source_url": "https://www.icu.ac.jp/academics/undergraduate/major/major02/index.html"
+  },
+  {
+   "university": "musabi",
+   "faculty": "造形学部",
+   "department": "日本画学科",
+   "year": 2026,
+   "required": [
+    "最終年次の卒業制作・卒業研究（学科により形式が異なる）"
+   ],
+   "tags": [
+    "studio-final"
+   ],
+   "weak_tags": [],
+   "core_tags": [
+    "pigment",
+    "painting"
+   ],
+   "reference": [],
+   "note": "授業例：日本画基礎・絵画実習",
+   "source_url": "https://www.musabi.ac.jp/wp-content/uploads/2026/03/2026_syllabus_jp.pdf",
+   "department_url": "https://www.musabi.ac.jp/course/undergraduate/jp/",
+   "retrieved": "2026-12-23",
+   "core_source": "授業例：日本画基礎・絵画実習"
+  },
+  {
+   "university": "musabi",
+   "faculty": "造形学部",
+   "department": "油絵学科（油絵専攻）",
+   "year": 2026,
+   "required": [
+    "最終年次の卒業制作・卒業研究（学科により形式が異なる）"
+   ],
+   "tags": [
+    "studio-final"
+   ],
+   "weak_tags": [],
+   "core_tags": [
+    "painting"
+   ],
+   "reference": [],
+   "note": "授業例：絵画基礎・絵画実習",
+   "source_url": "https://www.musabi.ac.jp/wp-content/uploads/2026/03/2026_syllabus_pa.pdf",
+   "department_url": "https://www.musabi.ac.jp/course/undergraduate/pa/",
+   "retrieved": "2026-12-23",
+   "core_source": "授業例：絵画基礎・絵画実習"
+  },
+  {
+   "university": "musabi",
+   "faculty": "造形学部",
+   "department": "油絵学科（グラフィックアーツ専攻）",
+   "year": 2026,
+   "required": [
+    "最終年次の卒業制作・卒業研究（学科により形式が異なる）"
+   ],
+   "tags": [
+    "studio-final"
+   ],
+   "weak_tags": [],
+   "core_tags": [
+    "print",
+    "painting"
+   ],
+   "reference": [],
+   "note": "授業例：版画実習",
+   "source_url": "https://www.musabi.ac.jp/wp-content/uploads/2026/03/2026_syllabus_pa.pdf",
+   "department_url": "https://www.musabi.ac.jp/course/undergraduate/pm/",
+   "retrieved": "2026-12-23",
+   "core_source": "授業例：版画実習"
+  },
+  {
+   "university": "musabi",
+   "faculty": "造形学部",
+   "department": "彫刻学科",
+   "year": 2026,
+   "required": [
+    "最終年次の卒業制作・卒業研究（学科により形式が異なる）"
+   ],
+   "tags": [
+    "studio-final"
+   ],
+   "weak_tags": [],
+   "core_tags": [
+    "sculpt"
+   ],
+   "reference": [],
+   "note": "授業例：塑造実習・表現演習",
+   "source_url": "https://www.musabi.ac.jp/wp-content/uploads/2026/03/2026_syllabus_scp.pdf",
+   "department_url": "https://www.musabi.ac.jp/course/undergraduate/scp/",
+   "retrieved": "2026-12-23",
+   "core_source": "授業例：塑造実習・表現演習"
+  },
+  {
+   "university": "musabi",
+   "faculty": "造形学部",
+   "department": "視覚伝達デザイン学科",
+   "year": 2026,
+   "required": [
+    "最終年次の卒業制作・卒業研究（学科により形式が異なる）"
+   ],
+   "tags": [
+    "studio-final"
+   ],
+   "weak_tags": [],
+   "core_tags": [
+    "visual",
+    "signs"
+   ],
+   "reference": [],
+   "note": "授業例：構成演習・メディア演習",
+   "source_url": "https://www.musabi.ac.jp/wp-content/uploads/2026/09/2026_syllabus_vcd_0.pdf",
+   "department_url": "https://www.musabi.ac.jp/course/undergraduate/vcd/",
+   "retrieved": "2026-12-23",
+   "core_source": "授業例：構成演習・メディア演習"
+  },
+  {
+   "university": "musabi",
+   "faculty": "造形学部",
+   "department": "工芸工業デザイン学科",
+   "year": 2026,
+   "required": [
+    "最終年次の卒業制作・卒業研究（学科により形式が異なる）"
+   ],
+   "tags": [
+    "studio-final"
+   ],
+   "weak_tags": [],
+   "core_tags": [
+    "craft",
+    "sculpt"
+   ],
+   "reference": [],
+   "note": "授業例：素材の基礎実習",
+   "source_url": "https://www.musabi.ac.jp/wp-content/uploads/2026/03/2026_syllabus_iic.pdf",
+   "department_url": "https://www.musabi.ac.jp/course/undergraduate/iic/",
+   "retrieved": "2026-12-23",
+   "core_source": "授業例：素材の基礎実習"
+  },
+  {
+   "university": "musabi",
+   "faculty": "造形学部",
+   "department": "空間演出デザイン学科",
+   "year": 2026,
+   "required": [
+    "最終年次の卒業制作・卒業研究（学科により形式が異なる）"
+   ],
+   "tags": [
+    "studio-final"
+   ],
+   "weak_tags": [],
+   "core_tags": [
+    "space",
+    "craft"
+   ],
+   "reference": [],
+   "note": "授業例：造空基礎・デザイン基礎",
+   "source_url": "https://www.musabi.ac.jp/wp-content/uploads/2026/03/2026_syllabus_sdf.pdf",
+   "department_url": "https://www.musabi.ac.jp/course/undergraduate/sdf/",
+   "retrieved": "2026-12-23",
+   "core_source": "授業例：造空基礎・デザイン基礎"
+  },
+  {
+   "university": "musabi",
+   "faculty": "造形学部",
+   "department": "基礎デザイン学科",
+   "year": 2026,
+   "required": [
+    "最終年次の卒業制作・卒業研究（学科により形式が異なる）"
+   ],
+   "tags": [
+    "studio-final"
+   ],
+   "weak_tags": [],
+   "core_tags": [
+    "signs",
+    "visual"
+   ],
+   "reference": [],
+   "note": "授業例：色彩論・記号論・形態論",
+   "source_url": "https://www.musabi.ac.jp/wp-content/uploads/2026/03/2026_syllabus_scd.pdf",
+   "department_url": "https://www.musabi.ac.jp/course/undergraduate/scd/",
+   "retrieved": "2026-12-23",
+   "core_source": "授業例：色彩論・記号論・形態論"
+  },
+  {
+   "university": "musabi",
+   "faculty": "造形学部",
+   "department": "芸術文化学科",
+   "year": 2026,
+   "required": [
+    "最終年次の卒業制作・卒業研究（学科により形式が異なる）"
+   ],
+   "tags": [
+    "studio-final"
+   ],
+   "weak_tags": [],
+   "core_tags": [
+    "curate",
+    "art-history"
+   ],
+   "reference": [],
+   "note": "授業例：芸術文化演習・ミュゼオロジー",
+   "source_url": "https://www.musabi.ac.jp/wp-content/uploads/2026/03/2026_syllabus_acds.pdf",
+   "department_url": "https://www.musabi.ac.jp/course/undergraduate/apm/",
+   "retrieved": "2026-12-23",
+   "core_source": "授業例：芸術文化演習・ミュゼオロジー"
+  },
+  {
+   "university": "musabi",
+   "faculty": "造形学部",
+   "department": "デザイン情報学科",
+   "year": 2026,
+   "required": [
+    "最終年次の卒業制作・卒業研究（学科により形式が異なる）"
+   ],
+   "tags": [
+    "studio-final"
+   ],
+   "weak_tags": [],
+   "core_tags": [
+    "interactive",
+    "visual"
+   ],
+   "reference": [],
+   "note": "授業例：デザイン情報学演習",
+   "source_url": "https://www.musabi.ac.jp/wp-content/uploads/2026/03/2026_syllabus_di.pdf",
+   "department_url": "https://www.musabi.ac.jp/course/undergraduate/di/",
+   "retrieved": "2026-12-23",
+   "core_source": "授業例：デザイン情報学演習"
+  },
+  {
+   "university": "musabi",
+   "faculty": "造形構想学部",
+   "department": "クリエイティブイノベーション学科",
+   "year": 2026,
+   "required": [
+    "最終年次の卒業制作・卒業研究（学科により形式が異なる）"
+   ],
+   "tags": [
+    "studio-final"
+   ],
+   "weak_tags": [],
+   "core_tags": [
+    "innovation",
+    "design-thinking"
+   ],
+   "reference": [],
+   "note": "授業例：造形実習・クリエイティブイノベーション演習",
+   "source_url": "https://www.musabi.ac.jp/wp-content/uploads/2026/04/2026_syllabus_ci_1.pdf",
+   "department_url": "https://www.musabi.ac.jp/course/undergraduate-ctsi/ci/",
+   "retrieved": "2026-12-23",
+   "core_source": "授業例：造形実習・クリエイティブイノベーション演習"
+  },
+  {
+   "university": "musabi",
+   "faculty": "造形構想学部",
+   "department": "映像学科",
+   "year": 2026,
+   "required": [
+    "最終年次の卒業制作・卒業研究（学科により形式が異なる）"
+   ],
+   "tags": [
+    "studio-final"
+   ],
+   "weak_tags": [],
+   "core_tags": [
+    "film"
+   ],
+   "reference": [],
+   "note": "授業例：イメージングアーツ論・イメージングサイエンス論",
+   "source_url": "https://www.musabi.ac.jp/wp-content/uploads/2026/03/2026_syllabus_ias.pdf",
+   "department_url": "https://www.musabi.ac.jp/course/undergraduate-ctsi/ias/",
+   "retrieved": "2026-12-23",
+   "core_source": "授業例：イメージングアーツ論・イメージングサイエンス論"
+  },
+  {
+   "university": "ocha",
+   "faculty": "文教育学部",
+   "department": "芸術・表現行動学科",
+   "year": null,
+   "required": [
+    "専門分野での卒業論文・卒業研究等"
+   ],
+   "tags": [
+    "seminar-thesis"
+   ],
+   "weak_tags": [],
+   "core_tags": [
+    "perform"
+   ],
+   "reference": [],
+   "note": "専門領域：舞踊教育・音楽表現",
+   "source_url": "https://www.ocha.ac.jp/program/curriculum_policy/undergrad.html",
+   "department_url": "https://www.li.ocha.ac.jp/ug/geijutsu/index.html",
+   "retrieved": "2026-12-23",
+   "core_source": "専門領域：舞踊教育・音楽表現"
   }
  ]
 }

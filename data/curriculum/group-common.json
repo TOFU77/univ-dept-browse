@@ -5,135 +5,128 @@
  },
  "groups": {
   "agriculture-food": {
-   "departments": 10,
+   "departments": 17,
    "common": [
     {
      "concept": "microbiology",
      "label": "微生物学",
-     "departments_with_it": 4,
-     "share": 0.4
+     "departments_with_it": 6,
+     "share": 0.35
     },
     {
      "concept": "food-science",
      "label": "食品化学・食品科学",
-     "departments_with_it": 3,
-     "share": 0.3
+     "departments_with_it": 5,
+     "share": 0.29
     },
     {
      "concept": "life-molecular",
      "label": "分子生物学・生化学",
-     "departments_with_it": 4,
-     "share": 0.4
+     "departments_with_it": 5,
+     "share": 0.29
     }
    ]
   },
   "applied-chemistry-materials": {
-   "departments": 17,
+   "departments": 20,
    "common": [
+    {
+     "concept": "chem-eng",
+     "label": "化学工学（プロセス・反応工学）",
+     "departments_with_it": 6,
+     "share": 0.3
+    },
     {
      "concept": "organic-chem",
      "label": "有機化学",
+     "departments_with_it": 10,
+     "share": 0.5
+    },
+    {
+     "concept": "physical-chem",
+     "label": "物理化学",
      "departments_with_it": 9,
-     "share": 0.53
+     "share": 0.45
     },
     {
      "concept": "analytical-chem",
      "label": "分析化学",
      "departments_with_it": 8,
-     "share": 0.47
-    },
-    {
-     "concept": "physical-chem",
-     "label": "物理化学",
-     "departments_with_it": 8,
-     "share": 0.47
+     "share": 0.4
     },
     {
      "concept": "inorganic-chem",
      "label": "無機化学",
      "departments_with_it": 6,
-     "share": 0.35
-    },
-    {
-     "concept": "chem-info",
-     "label": "化学情報処理・計算化学",
-     "departments_with_it": 6,
-     "share": 0.35
+     "share": 0.3
     }
    ]
   },
   "architecture-civil": {
-   "departments": 17,
+   "departments": 19,
    "common": [
     {
      "concept": "design-studio",
      "label": "設計製図（スタジオ）",
-     "departments_with_it": 11,
-     "share": 0.65
+     "departments_with_it": 12,
+     "share": 0.63
     },
     {
      "concept": "structure",
      "label": "構造力学・建築構造",
      "departments_with_it": 8,
-     "share": 0.47
+     "share": 0.42
+    },
+    {
+     "concept": "arch-planning",
+     "label": "建築計画・都市計画",
+     "departments_with_it": 7,
+     "share": 0.37
     },
     {
      "concept": "arch-history",
      "label": "建築史・意匠",
      "departments_with_it": 7,
-     "share": 0.41
+     "share": 0.37
     },
     {
      "concept": "environment-equip",
      "label": "建築環境・設備（熱・光・音・空気）",
      "departments_with_it": 6,
-     "share": 0.35
-    },
-    {
-     "concept": "arch-planning",
-     "label": "建築計画・都市計画",
-     "departments_with_it": 6,
-     "share": 0.35
+     "share": 0.32
     }
    ]
   },
   "arts": {
-   "departments": 4,
-   "common": [
-    {
-     "concept": "compare-arts",
-     "label": "美術・音楽・演劇映像を西洋と日本・東洋で比べる",
-     "departments_with_it": 3,
-     "share": 0.75
-    }
-   ]
+   "departments": 17,
+   "common": []
   },
   "biology-life": {
-   "departments": 14,
+   "departments": 16,
    "common": [
     {
      "concept": "cell-bio",
      "label": "細胞生物学",
-     "departments_with_it": 8,
-     "share": 0.57
+     "departments_with_it": 9,
+     "share": 0.56
     },
     {
      "concept": "molecular-bio",
      "label": "分子生物学",
-     "departments_with_it": 11,
-     "share": 0.79
+     "departments_with_it": 13,
+     "share": 0.81
     },
     {
      "concept": "biochem",
      "label": "生化学",
-     "departments_with_it": 8,
-     "share": 0.57
+     "departments_with_it": 9,
+     "share": 0.56
     },
     {
      "concept": "bioinformatics",
      "label": "生命情報・プログラミング",
      "departments_with_it": 6,
-     "share": 0.43
+     "share": 0.38
     }
    ]
   },
@@ -167,77 +160,95 @@
    ]
   },
   "chemistry": {
-   "departments": 11,
+   "departments": 12,
    "common": [
-    {
-     "concept": "physical-chem",
-     "label": "物理化学",
-     "departments_with_it": 10,
-     "share": 0.91
-    },
     {
      "concept": "organic-chem",
      "label": "有機化学",
-     "departments_with_it": 9,
-     "share": 0.82
+     "departments_with_it": 10,
+     "share": 0.83
     },
     {
      "concept": "inorganic-chem",
      "label": "無機化学",
-     "departments_with_it": 9,
-     "share": 0.82
+     "departments_with_it": 10,
+     "share": 0.83
+    },
+    {
+     "concept": "physical-chem",
+     "label": "物理化学",
+     "departments_with_it": 10,
+     "share": 0.83
     },
     {
      "concept": "analytical-chem",
      "label": "分析化学",
      "departments_with_it": 9,
-     "share": 0.82
+     "share": 0.75
     },
     {
      "concept": "biochem",
      "label": "生化学・生命化学",
      "departments_with_it": 5,
-     "share": 0.45
+     "share": 0.42
     }
    ]
   },
   "cultural-studies": {
-   "departments": 8,
+   "departments": 10,
    "common": [
     {
      "concept": "area-studies-intro",
      "label": "地域文化・民族と文化の入門",
-     "departments_with_it": 4,
+     "departments_with_it": 5,
      "share": 0.5
     },
     {
      "concept": "intl-society",
      "label": "国際社会",
-     "departments_with_it": 4,
+     "departments_with_it": 5,
      "share": 0.5
     },
     {
-     "concept": "cultural-anthropology",
-     "label": "文化人類学",
-     "departments_with_it": 2,
-     "share": 0.25
+     "concept": "language-culture",
+     "label": "言語文化",
+     "departments_with_it": 3,
+     "share": 0.3
     }
    ]
   },
   "data-science": {
-   "departments": 3,
+   "departments": 5,
    "common": [
     {
      "concept": "math-basics",
      "label": "数学の基礎（微積・線形）",
      "departments_with_it": 2,
-     "share": 0.67
+     "share": 0.4
+    },
+    {
+     "concept": "stats",
+     "label": "確率・統計",
+     "departments_with_it": 2,
+     "share": 0.4
+    },
+    {
+     "concept": "modeling",
+     "label": "現象のモデリングとシミュレーション",
+     "departments_with_it": 2,
+     "share": 0.4
     },
     {
      "concept": "ds-intro",
      "label": "データサイエンスの入門",
      "departments_with_it": 2,
-     "share": 0.67
+     "share": 0.4
+    },
+    {
+     "concept": "algorithms",
+     "label": "アルゴリズムとデータ構造",
+     "departments_with_it": 2,
+     "share": 0.4
     }
    ]
   },
@@ -311,83 +322,83 @@
    ]
   },
   "electrical-electronic": {
-   "departments": 10,
+   "departments": 16,
    "common": [
+    {
+     "concept": "electronic-circuits",
+     "label": "電子回路（アナログ・デジタル）",
+     "departments_with_it": 9,
+     "share": 0.56
+    },
     {
      "concept": "circuits",
      "label": "電気回路",
      "departments_with_it": 9,
-     "share": 0.9
-    },
-    {
-     "concept": "electronic-circuits",
-     "label": "電子回路（アナログ・デジタル）",
-     "departments_with_it": 8,
-     "share": 0.8
+     "share": 0.56
     },
     {
      "concept": "em",
      "label": "電磁気学",
      "departments_with_it": 8,
-     "share": 0.8
+     "share": 0.5
+    },
+    {
+     "concept": "semiconductor",
+     "label": "半導体・電子デバイス・電気物性",
+     "departments_with_it": 5,
+     "share": 0.31
     },
     {
      "concept": "programming",
      "label": "計算機・プログラミング",
-     "departments_with_it": 7,
-     "share": 0.7
-    },
-    {
-     "concept": "wave-eng",
-     "label": "波動工学",
-     "departments_with_it": 3,
-     "share": 0.3
+     "departments_with_it": 8,
+     "share": 0.5
     }
    ]
   },
   "environment": {
-   "departments": 4,
+   "departments": 7,
    "common": [
     {
-     "concept": "sustainability-policy",
-     "label": "持続可能な社会のための政策",
+     "concept": "env-science-intro",
+     "label": "環境科学入門（自然科学の基礎）",
      "departments_with_it": 2,
-     "share": 0.5
+     "share": 0.29
     },
     {
-     "concept": "env-principles",
-     "label": "環境学原論（リベラルアーツとしての環境学）",
+     "concept": "ocean",
+     "label": "海洋観測",
      "departments_with_it": 2,
-     "share": 0.5
+     "share": 0.29
     },
     {
-     "concept": "fieldstudy",
-     "label": "フィールドスタディ",
+     "concept": "biodiversity",
+     "label": "生物多様性とネイチャーポジティブ",
      "departments_with_it": 2,
-     "share": 0.5
+     "share": 0.29
     }
    ]
   },
   "foreign-languages": {
-   "departments": 22,
+   "departments": 23,
    "common": [
     {
      "concept": "lang-intensive",
      "label": "専攻語の集中訓練",
-     "departments_with_it": 14,
-     "share": 0.64
+     "departments_with_it": 15,
+     "share": 0.65
     },
     {
      "concept": "area-studies-intro",
      "label": "語圏の地域研究入門",
      "departments_with_it": 7,
-     "share": 0.32
+     "share": 0.3
     },
     {
      "concept": "linguistics-intro",
      "label": "言語学・英語学の概論",
-     "departments_with_it": 7,
-     "share": 0.32
+     "departments_with_it": 8,
+     "share": 0.35
     }
    ]
   },
@@ -427,64 +438,70 @@
    ]
   },
   "home-economics": {
-   "departments": 1,
+   "departments": 2,
    "common": []
   },
   "humanities-general": {
-   "departments": 8,
+   "departments": 10,
    "common": [
+    {
+     "concept": "history",
+     "label": "史学",
+     "departments_with_it": 3,
+     "share": 0.3
+    },
     {
      "concept": "japanese-lit",
      "label": "日本文学",
-     "departments_with_it": 5,
-     "share": 0.62
+     "departments_with_it": 6,
+     "share": 0.6
     },
     {
      "concept": "foreign-lit",
      "label": "外国文学",
-     "departments_with_it": 5,
-     "share": 0.62
+     "departments_with_it": 6,
+     "share": 0.6
     },
     {
-     "concept": "history",
-     "label": "史学",
-     "departments_with_it": 2,
-     "share": 0.25
+     "concept": "philosophy",
+     "label": "哲学",
+     "departments_with_it": 3,
+     "share": 0.3
     }
    ]
   },
   "information-computer": {
-   "departments": 27,
+   "departments": 35,
    "common": [
     {
      "concept": "programming",
      "label": "プログラミング（演習・実習つき）",
-     "departments_with_it": 23,
-     "share": 0.85
+     "departments_with_it": 24,
+     "share": 0.69
+    },
+    {
+     "concept": "math-basics",
+     "label": "工学のための数学（微積・線形）",
+     "departments_with_it": 16,
+     "share": 0.46
     },
     {
      "concept": "discrete-math",
      "label": "離散数学・情報数学・計算理論",
      "departments_with_it": 18,
-     "share": 0.67
-    },
-    {
-     "concept": "math-basics",
-     "label": "工学のための数学（微積・線形）",
-     "departments_with_it": 15,
-     "share": 0.56
+     "share": 0.51
     },
     {
      "concept": "computer-arch",
      "label": "コンピュータの仕組み（論理回路・アーキテクチャ）",
-     "departments_with_it": 14,
-     "share": 0.52
+     "departments_with_it": 17,
+     "share": 0.49
     },
     {
      "concept": "algorithms",
      "label": "アルゴリズムとデータ構造",
-     "departments_with_it": 13,
-     "share": 0.48
+     "departments_with_it": 14,
+     "share": 0.4
     }
    ]
   },
@@ -570,72 +587,72 @@
    ]
   },
   "mathematics": {
-   "departments": 16,
+   "departments": 17,
    "common": [
     {
      "concept": "algebra",
      "label": "代数学（群・環・体）",
-     "departments_with_it": 10,
-     "share": 0.62
-    },
-    {
-     "concept": "linear-algebra",
-     "label": "線形代数",
-     "departments_with_it": 12,
-     "share": 0.75
+     "departments_with_it": 11,
+     "share": 0.65
     },
     {
      "concept": "geometry",
      "label": "幾何学",
-     "departments_with_it": 5,
-     "share": 0.31
+     "departments_with_it": 6,
+     "share": 0.35
+    },
+    {
+     "concept": "linear-algebra",
+     "label": "線形代数",
+     "departments_with_it": 13,
+     "share": 0.76
     },
     {
      "concept": "calculus",
      "label": "微分積分・基礎解析",
-     "departments_with_it": 11,
-     "share": 0.69
+     "departments_with_it": 12,
+     "share": 0.71
     },
     {
      "concept": "analysis",
      "label": "解析学（複素関数・微分方程式）",
-     "departments_with_it": 10,
-     "share": 0.62
+     "departments_with_it": 11,
+     "share": 0.65
     }
    ]
   },
   "mechanical-aerospace": {
-   "departments": 14,
+   "departments": 18,
    "common": [
     {
      "concept": "design-drawing",
      "label": "機械設計・製図",
-     "departments_with_it": 11,
-     "share": 0.79
+     "departments_with_it": 12,
+     "share": 0.67
     },
     {
      "concept": "mech-4",
      "label": "4力学（材料・流体・熱・機械力学）",
      "departments_with_it": 10,
-     "share": 0.71
+     "share": 0.56
     },
     {
      "concept": "materials",
      "label": "機械材料",
      "departments_with_it": 7,
-     "share": 0.5
+     "share": 0.39
     },
     {
      "concept": "machining",
      "label": "加工・工作実習",
-     "departments_with_it": 6,
-     "share": 0.43
+     "departments_with_it": 7,
+     "share": 0.39
     },
     {
      "concept": "control",
      "label": "制御工学",
-     "departments_with_it": 6,
-     "share": 0.43
+     "departments_with_it": 7,
+     "share": 0.39
     }
    ]
   },
@@ -738,60 +755,60 @@
    ]
   },
   "physics-astronomy-earth": {
-   "departments": 22,
+   "departments": 24,
    "common": [
     {
      "concept": "quantum",
      "label": "量子力学",
+     "departments_with_it": 17,
+     "share": 0.71
+    },
+    {
+     "concept": "em",
+     "label": "電磁気学",
      "departments_with_it": 16,
-     "share": 0.73
+     "share": 0.67
     },
     {
      "concept": "stat-mech",
      "label": "熱力学・統計力学",
      "departments_with_it": 15,
-     "share": 0.68
-    },
-    {
-     "concept": "em",
-     "label": "電磁気学",
-     "departments_with_it": 15,
-     "share": 0.68
+     "share": 0.62
     },
     {
      "concept": "math-physics",
      "label": "物理数学（物理のための数学）",
      "departments_with_it": 16,
-     "share": 0.73
+     "share": 0.67
     },
     {
      "concept": "mechanics",
      "label": "力学",
-     "departments_with_it": 8,
-     "share": 0.36
+     "departments_with_it": 9,
+     "share": 0.38
     }
    ]
   },
   "policy-interdisciplinary-social": {
-   "departments": 9,
+   "departments": 10,
    "common": [
     {
      "concept": "policy-intro",
      "label": "政策学の入門",
-     "departments_with_it": 6,
-     "share": 0.67
+     "departments_with_it": 7,
+     "share": 0.7
     },
     {
      "concept": "social-research",
      "label": "社会調査",
-     "departments_with_it": 3,
-     "share": 0.33
+     "departments_with_it": 4,
+     "share": 0.4
     },
     {
      "concept": "stats",
      "label": "統計",
      "departments_with_it": 3,
-     "share": 0.33
+     "share": 0.3
     }
    ]
   },
@@ -811,68 +828,68 @@
      "share": 0.5
     },
     {
-     "concept": "political-theory",
-     "label": "政治理論・政治思想",
-     "departments_with_it": 7,
-     "share": 0.5
-    },
-    {
      "concept": "comparative-politics",
      "label": "比較政治・地域研究",
      "departments_with_it": 6,
      "share": 0.43
+    },
+    {
+     "concept": "political-theory",
+     "label": "政治理論・政治思想",
+     "departments_with_it": 7,
+     "share": 0.5
     }
    ]
   },
   "psychology": {
-   "departments": 8,
+   "departments": 9,
    "common": [
+    {
+     "concept": "experiment",
+     "label": "心理学実験・実習",
+     "departments_with_it": 8,
+     "share": 0.89
+    },
     {
      "concept": "psych-intro",
      "label": "心理学概論",
      "departments_with_it": 7,
-     "share": 0.88
-    },
-    {
-     "concept": "experiment",
-     "label": "心理学実験・実習",
-     "departments_with_it": 7,
-     "share": 0.88
+     "share": 0.78
     },
     {
      "concept": "research-methods",
      "label": "研究法・研究入門の講義",
      "departments_with_it": 4,
-     "share": 0.5
+     "share": 0.44
     },
     {
      "concept": "psych-stats",
      "label": "心理学統計法",
      "departments_with_it": 6,
-     "share": 0.75
+     "share": 0.67
     }
    ]
   },
   "sociology-media": {
-   "departments": 14,
+   "departments": 15,
    "common": [
     {
      "concept": "social-research",
      "label": "社会調査法",
      "departments_with_it": 8,
-     "share": 0.57
+     "share": 0.53
     },
     {
      "concept": "soc-theory",
      "label": "社会学理論・社会学原論",
-     "departments_with_it": 6,
-     "share": 0.43
+     "departments_with_it": 7,
+     "share": 0.47
     },
     {
      "concept": "social-science-intro",
      "label": "社会科学の概論",
      "departments_with_it": 3,
-     "share": 0.21
+     "share": 0.2
     }
    ]
   },
@@ -888,37 +905,37 @@
    ]
   },
   "systems-management-eng": {
-   "departments": 11,
+   "departments": 13,
    "common": [
+    {
+     "concept": "stats",
+     "label": "統計解析・確率",
+     "departments_with_it": 8,
+     "share": 0.62
+    },
     {
      "concept": "systems",
      "label": "システム工学・システム基礎",
      "departments_with_it": 4,
-     "share": 0.36
-    },
-    {
-     "concept": "stats",
-     "label": "統計解析・確率",
-     "departments_with_it": 7,
-     "share": 0.64
+     "share": 0.31
     },
     {
      "concept": "info-systems",
      "label": "情報システム・プログラミング",
-     "departments_with_it": 6,
-     "share": 0.55
+     "departments_with_it": 7,
+     "share": 0.54
     },
     {
      "concept": "or",
      "label": "オペレーションズ・リサーチ・最適化",
-     "departments_with_it": 5,
-     "share": 0.45
+     "departments_with_it": 6,
+     "share": 0.46
     },
     {
-     "concept": "math-basics",
-     "label": "数学の基礎",
+     "concept": "management",
+     "label": "経営管理・経済性工学",
      "departments_with_it": 5,
-     "share": 0.45
+     "share": 0.38
     }
    ]
   },

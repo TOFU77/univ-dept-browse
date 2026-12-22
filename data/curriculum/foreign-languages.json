@@ -459,6 +459,31 @@
    "reference": [],
    "note": "ICUの学科はアーツ・サイエンス学科の1つで、これは学科ではなくメジャー（専修分野）。2年次末までに選ぶ。必修は全学共通のものをタグにし、メジャーの分野（メジャー紹介ページ）を弱いタグにした。",
    "source_url": "https://www.icu.ac.jp/academics/undergraduate/major/major20/index.html"
+  },
+  {
+   "university": "tufs",
+   "faculty": "言語文化学部",
+   "department": "言語文化学科",
+   "year": 2026,
+   "required": [
+    "専攻言語の集中履修、コース選択と卒業研究"
+   ],
+   "tags": [
+    "lang-intensive",
+    "course-choice",
+    "seminar-thesis"
+   ],
+   "weak_tags": [],
+   "core_tags": [
+    "linguistics-intro",
+    "lit-culture-intro"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.tufs.ac.jp/documents/student/lesson_course/lc_rishu_2026.pdf",
+   "department_url": "https://www.tufs.ac.jp/education/lc/index.html",
+   "retrieved": "2026-12-23",
+   "core_source": "公式の専門科目・プログラム紹介"
   }
  ]
 }

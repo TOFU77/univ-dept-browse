@@ -112,15 +112,17 @@
    "reference": [],
    "note": "公開されている学部要項は2022年度版（最新版はMyWasedaのログインが必要）。",
    "source_url": "https://www.waseda.jp/fsci/assets/uploads/2022/02/28_Student-Handbook-2022.pdf",
-   "features": [],
-   "weak_features": [],
-   "standard_type": true,
-   "shared_with_some": [
+   "features": [
     {
      "concept": "waves",
      "label": "振動・波動",
-     "departments_with_it": 5
-    },
+     "departments_with_it": 5,
+     "from": "required"
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
     {
      "concept": "colloquium",
      "label": "輪講・特別講義・ゼミ",
@@ -184,16 +186,17 @@
      "label": "電気回路・電子回路",
      "departments_with_it": 2,
      "from": "required"
+    },
+    {
+     "concept": "waves",
+     "label": "振動・波動",
+     "departments_with_it": 5,
+     "from": "required"
     }
    ],
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": [
-    {
-     "concept": "waves",
-     "label": "振動・波動",
-     "departments_with_it": 5
-    },
     {
      "concept": "analytical-mech",
      "label": "解析力学",
@@ -392,19 +395,19 @@
      "departments_with_it": 13
     },
     {
-     "concept": "em",
-     "label": "電磁気学",
-     "departments_with_it": 15
-    },
-    {
      "concept": "stat-mech",
      "label": "熱力学・統計力学",
      "departments_with_it": 15
     },
     {
+     "concept": "em",
+     "label": "電磁気学",
+     "departments_with_it": 16
+    },
+    {
      "concept": "quantum",
      "label": "量子力学",
-     "departments_with_it": 16
+     "departments_with_it": 17
     }
    ]
   },
@@ -445,15 +448,17 @@
    "reference": [],
    "note": "創域理工学部。科目系統図（画像）から読み取り。",
    "source_url": "https://www.tus.ac.jp/academics/subject_system/files/riko_phy_fac_system_2026.pdf",
-   "features": [],
-   "weak_features": [],
-   "standard_type": true,
-   "shared_with_some": [
+   "features": [
     {
      "concept": "waves",
      "label": "振動・波動",
-     "departments_with_it": 5
-    },
+     "departments_with_it": 5,
+     "from": "required"
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
     {
      "concept": "colloquium",
      "label": "輪講・特別講義・ゼミ",
@@ -519,7 +524,7 @@
     {
      "concept": "optics-solid",
      "label": "物性・光学・半導体",
-     "departments_with_it": 3,
+     "departments_with_it": 4,
      "from": "core"
     }
    ],
@@ -570,16 +575,17 @@
      "label": "相対論",
      "departments_with_it": 1,
      "from": "required"
+    },
+    {
+     "concept": "waves",
+     "label": "振動・波動",
+     "departments_with_it": 5,
+     "from": "required"
     }
    ],
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": [
-    {
-     "concept": "waves",
-     "label": "振動・波動",
-     "departments_with_it": 5
-    },
     {
      "concept": "mechanics",
      "label": "力学",
@@ -651,7 +657,7 @@
     {
      "concept": "quantum",
      "label": "量子力学",
-     "departments_with_it": 16
+     "departments_with_it": 17
     }
    ]
   },
@@ -762,15 +768,17 @@
    "reference": [],
    "note": null,
    "source_url": "https://www.rikkyo.ac.jp/about/disclosure/educational_policy/qo9edr000000egc2-att/science_department_02.pdf",
-   "features": [],
-   "weak_features": [],
-   "standard_type": true,
-   "shared_with_some": [
+   "features": [
     {
      "concept": "waves",
      "label": "振動・波動",
-     "departments_with_it": 5
-    },
+     "departments_with_it": 5,
+     "from": "required"
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
     {
      "concept": "mechanics",
      "label": "力学",
@@ -851,17 +859,17 @@
     {
      "concept": "mechanics",
      "label": "力学",
-     "departments_with_it": 8
-    },
-    {
-     "concept": "em",
-     "label": "電磁気学",
-     "departments_with_it": 15
+     "departments_with_it": 9
     },
     {
      "concept": "stat-mech",
      "label": "熱力学・統計力学",
      "departments_with_it": 15
+    },
+    {
+     "concept": "em",
+     "label": "電磁気学",
+     "departments_with_it": 16
     },
     {
      "concept": "math-physics",
@@ -871,7 +879,7 @@
     {
      "concept": "quantum",
      "label": "量子力学",
-     "departments_with_it": 16
+     "departments_with_it": 17
     }
    ]
   },
@@ -1264,7 +1272,7 @@
     {
      "concept": "em",
      "label": "電磁気学",
-     "departments_with_it": 15
+     "departments_with_it": 16
     },
     {
      "concept": "math-physics",
@@ -1274,7 +1282,7 @@
     {
      "concept": "quantum",
      "label": "量子力学",
-     "departments_with_it": 16
+     "departments_with_it": 17
     }
    ]
   },
@@ -1305,12 +1313,7 @@
     {
      "concept": "mechanics",
      "label": "力学",
-     "departments_with_it": 8
-    },
-    {
-     "concept": "em",
-     "label": "電磁気学",
-     "departments_with_it": 15
+     "departments_with_it": 9
     },
     {
      "concept": "stat-mech",
@@ -1318,22 +1321,106 @@
      "departments_with_it": 15
     },
     {
+     "concept": "em",
+     "label": "電磁気学",
+     "departments_with_it": 16
+    },
+    {
      "concept": "quantum",
      "label": "量子力学",
+     "departments_with_it": 17
+    }
+   ]
+  },
+  {
+   "university": "uec",
+   "faculty": "情報理工学域",
+   "department": "Ⅲ類（理工系）・物理工学プログラム",
+   "year": 2026,
+   "required": [
+    "4年次の卒業研究"
+   ],
+   "tags": [
+    "seminar-thesis"
+   ],
+   "weak_tags": [],
+   "core_tags": [
+    "quantum",
+    "optics-solid"
+   ],
+   "reference": [],
+   "note": "類共通の履修体系は電通大のカリキュラムグラフを参照。https://www.uec.ac.jp/education/undergraduate/pdf/UEC_curriculum_graph2026.pdf",
+   "source_url": "https://www.uec.ac.jp/education/undergraduate/cluster3/program4.html",
+   "department_url": "https://www.uec.ac.jp/education/undergraduate/cluster3/program4.html",
+   "retrieved": "2026-12-23",
+   "core_source": "公式の専門科目・プログラム紹介",
+   "features": [
+    {
+     "concept": "optics-solid",
+     "label": "物性・光学・半導体",
+     "departments_with_it": 4,
+     "from": "core"
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "quantum",
+     "label": "量子力学",
+     "departments_with_it": 17
+    }
+   ]
+  },
+  {
+   "university": "ocha",
+   "faculty": "理学部",
+   "department": "物理学科",
+   "year": null,
+   "required": [
+    "専門分野での卒業論文・卒業研究等"
+   ],
+   "tags": [
+    "seminar-thesis"
+   ],
+   "weak_tags": [],
+   "core_tags": [
+    "mechanics",
+    "em",
+    "phys-lab"
+   ],
+   "reference": [],
+   "note": "専門領域：力学・電磁気学と物理学実験",
+   "source_url": "https://www.ocha.ac.jp/program/curriculum_policy/undergrad.html",
+   "department_url": "https://www.sci.ocha.ac.jp/ug/phc/index.html",
+   "retrieved": "2026-12-23",
+   "core_source": "専門領域：力学・電磁気学と物理学実験",
+   "features": [],
+   "weak_features": [],
+   "standard_type": true,
+   "shared_with_some": [
+    {
+     "concept": "mechanics",
+     "label": "力学",
+     "departments_with_it": 9
+    },
+    {
+     "concept": "em",
+     "label": "電磁気学",
      "departments_with_it": 16
     }
    ]
   }
  ],
  "_analysis": {
-  "departments_with_data": 22,
+  "departments_with_data": 24,
   "base_threshold": 0.6,
-  "rare_threshold": 4,
+  "rare_threshold": 5,
   "base": [
    {
     "concept": "seminar-thesis",
     "label": "卒業研究が必修",
-    "departments_with_it": 17
+    "departments_with_it": 19
    },
    {
     "concept": "phys-lab",
@@ -1342,7 +1429,7 @@
    }
   ],
   "concept_counts": {
-   "seminar-thesis": 17,
+   "seminar-thesis": 19,
    "phys-lab": 15,
    "math-physics": 13,
    "em": 11,

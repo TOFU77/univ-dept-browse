@@ -19,7 +19,8 @@
   "info-science": "情報・データの基礎",
   "free-choice": "1年次は科目を自由に選ぶ",
   "english-intensive": "英語の集中科目が必修",
-  "course-choice": "コースを選ぶ"
+  "course-choice": "コースを選ぶ",
+  "coastal-policy": "沿岸の資源と漁業政策"
  },
  "departments": [
   {
@@ -200,6 +201,25 @@
    "reference": [],
    "note": "ICUの学科はアーツ・サイエンス学科の1つで、これは学科ではなくメジャー（専修分野）。2年次末までに選ぶ。必修は全学共通のものをタグにし、メジャーの分野（メジャー紹介ページ）を弱いタグにした。",
    "source_url": "https://www.icu.ac.jp/academics/undergraduate/major/major28/index.html"
+  },
+  {
+   "university": "kaiyodai",
+   "faculty": "海洋生命科学部",
+   "department": "海洋政策文化学科",
+   "year": null,
+   "required": [],
+   "tags": [],
+   "weak_tags": [
+    "coastal-policy",
+    "social-research",
+    "policy-intro"
+   ],
+   "core_tags": [],
+   "reference": [],
+   "note": "公式の授業例・専門領域：水産調査・海洋政策文化セミナー。個別の必修指定は未確認。",
+   "source_url": "https://www.kaiyodai.ac.jp/faculty/s/MPC/",
+   "department_url": "https://www.kaiyodai.ac.jp/faculty/s/MPC/",
+   "retrieved": "2026-12-23"
   }
  ]
 }
