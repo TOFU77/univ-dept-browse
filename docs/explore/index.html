@@ -366,8 +366,8 @@ function profile(adapt=false){
 function topKeys(adapt=false){let w=profile(adapt);return Object.keys(w).filter(k=>w[k]>0).sort((a,b)=>w[b]-w[a])}
 // Filter by the quiz alone. Likes and detours only change order inside this set.
 const batchSize=24
-// The five low-frequency traits in the last four questions occur on 11–24 cards.
-const rareLimit=24
+// 後半4問で測る10特性のうち、カード数が少ない5特性を優先する。
+const rareTraits=new Set()
 const byTrait=new Map()
 function recommendations(){return recommendationPlan().ids}
 function recommendationPlan(){
@@ -394,7 +394,7 @@ function recommendationPlan(){
  }
  // Keep separate cards for each strong but uncommon trait, rarest first.
  const reserved=new Map()
- const rare=Object.keys(ratings).filter(k=>rate[k]>=0.75&&byTrait.has(k)&&byTrait.get(k).length<=rareLimit)
+ const rare=Object.keys(ratings).filter(k=>rate[k]>=0.75&&byTrait.has(k)&&rareTraits.has(k))
  rare.sort((a,b)=>byTrait.get(a).length-byTrait.get(b).length)
  const activeKeys=new Set(getType().active.flatMap(s=>strands[s.i].keys))
  for(const k of rare){
@@ -746,6 +746,10 @@ function combine(config){
      byTrait.get(k).push(t)
    }
  }
+ rareTraits.clear()
+ const rated=[...new Set(scales.flatMap(s=>s[0].split(' ')))].filter(k=>byTrait.has(k))
+ rated.sort((a,b)=>byTrait.get(a).length-byTrait.get(b).length)
+ for(const k of rated.slice(0,5))rareTraits.add(k)
 }
 function restoreTopics(x){
  const resolve=id=>aliases.get(id)||id
