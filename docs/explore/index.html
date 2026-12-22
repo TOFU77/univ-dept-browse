@@ -63,6 +63,27 @@ body:has(dialog[open]){overflow:hidden}
 .full{margin-top:20px}
 .full .row{font-size:14px;border-top:1px solid #324661;padding:6px 0}
 .full small{flex:none}
+
+.notebook .profile{margin:0 0 14px}
+.notebook .chip{font-size:12px;padding:2px 6px;margin:3px 4px 0 0}
+.notebook h3{margin:14px 0 9px}
+.saved-topic{padding:0;margin:8px 0;background:#17243b;border:1px solid #425775;border-radius:13px}
+.saved-topic[open]{border-color:#75cdbf}
+.saved-topic summary{list-style:none;display:flex;align-items:center;gap:10px;padding:13px 12px;line-height:1.5;min-height:54px;border-radius:12px}
+.saved-topic summary::-webkit-details-marker{display:none}
+.saved-topic summary:focus-visible{outline:2px solid #f7d581;outline-offset:2px}
+.saved-topic summary>span:first-child{flex:1;min-width:0}
+.saved-topic summary small{display:block;font-weight:400;font-size:12px;margin-top:3px}
+.fold-label{flex:none;display:flex;align-items:center;gap:6px;border:1px solid #537d83;color:#95ead8;background:#183f44;border-radius:8px;padding:6px 9px;font-size:12px}
+.fold-label::after{content:"";width:6px;height:6px;border:solid currentColor;border-width:0 2px 2px 0;transform:translateY(-2px) rotate(45deg)}
+.saved-topic[open] .fold-label::after{transform:translateY(2px) rotate(225deg)}
+.saved-topic[open] .expand-label,.saved-topic:not([open]) .collapse-label{display:none}
+.saved-body{border-top:1px solid #344661;padding:0 12px 6px;font-size:14px}
+.saved-body p{margin:10px 0}
+.saved-body button.department{margin:7px 0;padding:9px 30px 9px 11px;line-height:1.55}
+.saved-body .department small{font-size:12px}
+.external.quick{display:grid;grid-template-columns:1fr;gap:10px}
+.external.quick a{margin:0;padding:12px;font-size:15px}
 </style>
 <header></header><div class="warn" role="status"></div><main>学部カタログを読み込んでいます…</main>
 <script>
@@ -452,11 +473,7 @@ function show(view){
  mountFeed(box)
  }else if(view==='notes'){
  if(!run){box.innerHTML='<h2>わたしの手帖</h2><p>カードで「お気に入り」を選ぶと、ここに残ります。</p>'+action('12問ではじめる','new','primary');return}
- const list=likes(),freq={}
- list.forEach(t=>t.strengths.forEach(k=>freq[k]=(freq[k]||0)+1))
- const common=Object.keys(freq).filter(k=>freq[k]>1).sort((a,b)=>freq[b]-freq[a])
- const candidates=ds.map(d=>({d,ts:list.filter(t=>t.depts.includes(d))})).filter(x=>x.ts.length).sort((a,b)=>b.ts.length-a.ts.length)
- box.innerHTML='<div class="row"><h2>わたしの手帖</h2>'+btn('記録を切り替える','history','muted')+'</div>'+(run.size===12&&run.answers.length===12?'<b class="tag">'+getType().name+'</b>'+reflection():'')+'<div class="sheet">'+(common.length?'<h3>何度も出会った強み</h3>'+chips(common.slice(0,4)):'')+'<h3>気になる学び　'+list.length+' 件</h3>'+(list.map(t=>btn(nameOf(t)+'<small>'+caption(t)+' ・ '+t.depts.length+'学科</small>','topic','entry',t.id)).join('')||'<p>カードを右にスワイプすると、ここに残ります。</p>')+'</div>'+action(run.size===12?'探索を続ける':'12問を始める',run.size===12?run.stage:'new','primary')+(candidates.length?'<h3>選んだ学びがある学科（'+candidates.length+'）</h3>'+candidates.map(({d,ts})=>dept(d,ts.map(nameOf).join('・'))).join(''):'')+btn('入口へ','home')
+ renderNotebook(box)
  }else if(view==='history'){
  box.innerHTML='<h2>保存した記録</h2><p class="muted">このブラウザに保存しています。サイトデータを消すと記録も消えます。</p>'+runs.map((x,i)=>'<div class="row">'+btn(summary(x)+'<small>'+new Date(x.time).toLocaleString('ja-JP')+' ・ ♡ '+x.history.filter(h=>h.like).length+'件</small>','resume','entry',i)+btn('削除','delete','muted',i)+'</div>').join('')+action('新しくはじめる','new','primary')+btn('入口へ','home')
  }else if(view==='all'){
@@ -466,6 +483,19 @@ function show(view){
  search()
  }
  if(view!=='deck')window.scrollTo(0,0)
+}
+function savedTopic(t){
+ const toggle='<span class="fold-label"><span class="expand-label">学科を見る</span><span class="collapse-label">閉じる</span></span>'
+ return '<details class="saved-topic"><summary><span>'+nameOf(t)+'<small>'+t.depts.length+'学科・専攻</small></span>'+toggle+'</summary>'+
+   '<div class="saved-body"><p>'+esc(t.explanation)+'</p>'+t.depts.map(d=>dept(d)).join('')+'</div></details>'
+}
+function renderNotebook(box){
+ const list=likes(),complete=run.size===12&&run.answers.length===12
+ const traits=complete?'<div class="profile"><b class="tag">'+getType().name+'</b><div>'+chips(topKeys().slice(0,3))+'</div></div>':''
+ box.innerHTML='<section class="notebook"><div class="row"><h2>わたしの手帖</h2>'+btn('記録を切り替える','history','muted')+'</div>'+traits+
+   '<h3>気になるカリキュラム　'+list.length+'件</h3>'+
+   (list.map(savedTopic).join('')||'<p>カードを右にスワイプすると、ここに残ります。</p>')+
+   action(run.size===12?'探索を続ける':'12問を始める',run.size===12?run.stage:'new','primary')+btn('入口へ','home')+'</section>'
 }
 function summary(x){if(x.size!==12)return "旧版の手帖";if(x.stage==='deck')return '学びのカード・お気に入り '+x.history.filter(h=>h.like).length+'件';return x.answers.length<x.size?'質問 '+(x.answers.length+1)+' / '+x.size:x.stage==='result'?'興味のタイプ':(x.history.length+1)+'枚目から'}
 function dept(d,extra=''){return btn('<small>'+esc(d.university_name)+'　'+esc(d.faculty)+'</small>'+esc(d.department)+(extra?'<small>'+extra+'</small>':''),'dept','entry department',ds.indexOf(d))}
@@ -658,7 +688,9 @@ document.addEventListener('click',e=>{
  case 'dept':{
  const d=ds[+id]
  const url='../?dept='+encodeURIComponent([d.university,d.faculty,d.department].join('|'))
- detail('<small>'+esc(d.university_name)+'　'+esc(d.faculty)+'</small><h2>'+esc(d.department)+'</h2><div class="external">'+(/^https?:/.test(d.faculty_page)?'<a target="_blank" rel="noopener" href="'+esc(d.faculty_page)+'">学部公式ページ ↗</a>':'')+'<a href="'+url+'" target="_blank" rel="noopener">学部カタログ ↗</a></div>'+(d.items.length?'<h3>カリキュラムのキーワード</h3>':'<p>キーワードは未収録です。学部公式ページをご覧ください。</p>')+d.items.map(t=>'<details><summary>'+nameOf(t)+'</summary><p>'+esc(t.explanation)+'</p>'+chips(t.strengths)+'</details>').join(''));return}
+ const links='<small>'+esc(d.university_name)+'　'+esc(d.faculty)+'</small><h2>'+esc(d.department)+'</h2><div class="external'+(page==='notes'?' quick':'')+'">'+(/^https?:/.test(d.faculty_page)?'<a target="_blank" rel="noopener" href="'+esc(d.faculty_page)+'">'+(page==='notes'?'公式サイト':'学部公式ページ')+' ↗</a>':'')+'<a href="'+url+'" target="_blank" rel="noopener">'+(page==='notes'?'学科カタログ':'学部カタログ')+' ↗</a></div>'
+ if(page==='notes'){detail(links);return}
+ detail(links+(d.items.length?'<h3>カリキュラムのキーワード</h3>':'<p>キーワードは未収録です。学部公式ページをご覧ください。</p>')+d.items.map(t=>'<details><summary>'+nameOf(t)+'</summary><p>'+esc(t.explanation)+'</p>'+chips(t.strengths)+'</details>').join(''));return}
  default:show(act)
  }
 })
