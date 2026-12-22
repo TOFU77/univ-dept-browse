@@ -30,7 +30,7 @@ button:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid #ff
 .feedbar{position:sticky;top:0;z-index:2;background:#0c1425;padding:5px 0;border-bottom:1px solid #33465e}
 .feedbar button{font-size:13px;padding:8px 5px}
 .feedbar small{display:block;text-align:center;padding-bottom:5px}
-.stream{overflow:clip;overflow-anchor:none;padding:0 3px 18vh}
+.stream{overflow:clip;overflow-anchor:none;padding:0 3px 2vh}
 .study{touch-action:pan-y pinch-zoom;user-select:none;-webkit-user-select:none;position:relative;scroll-margin-top:95px}
 .study img{pointer-events:none;aspect-ratio:1}
 .study .row{gap:10px;margin-top:14px}
@@ -327,7 +327,53 @@ function profile(adapt=false){
  return weights
 }
 function topKeys(adapt=false){let w=profile(adapt);return Object.keys(w).filter(k=>w[k]>0).sort((a,b)=>w[b]-w[a])}
+// Filter by the quiz alone. Likes and detours only change order inside this set.
+const batchSize=24
+function recommendations(){
+ const {rate,ratings}=observed()
+ const anchors=new Set()
+ for(const {i} of getType().active){
+   const keys=strands[i].keys
+   const peak=Math.max(...keys.map(k=>rate[k]))
+   for(const k of keys)if(rate[k]===peak)anchors.add(k)
+ }
+ const ids=new Set(),near=[]
+ for(const t of topics.values()){
+   if(t.hidden)continue
+   const primary=t.strengths.filter(k=>anchors.has(k))
+   if(!primary.length)continue
+   const others=t.strengths.filter(k=>primary.some(a=>a!==k))
+   if(others.some(k=>rate[k]>=(ratings[k] ? 0.75 : 0.5)))ids.add(t.id)
+   else near.push({id:t.id,score:Math.max(0,...others.map(k=>rate[k]||0))})
+ }
+ // Sparse answers still get a small selection, always within the leading traits.
+ if(ids.size<6){
+   near.sort((a,b)=>b.score-a.score)
+   for(const t of near.slice(0,6-ids.size))ids.add(t.id)
+ }
+ return ids
+}
+function remaining(){
+ const ids=recommendations()
+ for(const h of run.history)ids.delete(h.id)
+ for(const id of run.queue||[])ids.delete(id)
+ return ids
+}
+function filterSavedQueue(){
+ const ids=recommendations()
+ for(const h of run.history)ids.delete(h.id)
+ run.queue=(run.queue||[run.current]).filter(id=>ids.has(id))
+ if(!run.limit&&run.queue.length>batchSize){
+   const start=Math.max(0,Math.min(run.queue.indexOf(run.current),run.queue.length-batchSize))
+   run.queue=run.queue.slice(start,start+batchSize)
+ }
+ run.detours=(run.detours||[]).filter(id=>run.queue.includes(id))
+ if(!run.queue.includes(run.current))run.current=run.queue[0]||next()
+ if(!run.queue.length&&run.current)run.queue.push(run.current)
+ run.limit=Math.max(run.limit||(run.history.length+batchSize),run.queue.length+run.history.length)
+}
 function next(queue=[]){
+ const eligible=recommendations()
  const w=profile(true),seen=new Set(run.history.map(x=>x.id)),recent=run.history.slice(-4).map(x=>topics.get(x.id)?.g)
  const count={}
  run.history.forEach(x=>{const g=topics.get(x.id)?.g;count[g]=(count[g]||0)+1})
@@ -341,7 +387,7 @@ function next(queue=[]){
  const {active}=getType(),focus=strands[active[(run.history.length+queue.length)%active.length].i]
  let best=-Infinity,id=null
  for(const t of topics.values()){
- if(t.hidden||seen.has(t.id))continue
+ if(!eligible.has(t.id)||seen.has(t.id))continue
  const match=t.strengths.reduce((a,k)=>a+(w[k]||0),0)/Math.sqrt(t.strengths.length||1)
  const affinity=t.strengths.some(k=>focus.keys.includes(k)&&w[k])?3:0
  const score=(surprise?-match:match+affinity)+Math.random()*1.7-(count[t.g]||0)*2-(recent.slice(-4).includes(t.g)?1000:0)
@@ -369,7 +415,7 @@ function show(view){
  surveyPage(box)
  }else if(view==='result'){
  const t=getType()
- box.innerHTML='<section class="sheet"><b class="tag">今回の関心占い</b><h2>'+t.name+'</h2><p>'+t.active.map(s=>s.title).join(' × ')+'</p><p class="note">'+t.prompt+'</p>'+reflection()+'</section>'+action('学びのカードを見る','deck','primary')+btn('← 最後の質問に戻る','back')
+ box.innerHTML='<section class="sheet"><b class="tag">今回の関心占い</b><h2>'+t.name+'</h2><p>'+t.active.map(s=>s.title).join(' × ')+'</p><p class="note">'+t.prompt+'</p>'+reflection()+'</section>'+action('おすすめを見る（'+Math.min(batchSize,recommendations().size)+'枚）','deck','primary')+btn('← 最後の質問に戻る','back')
  }else if(view==='deck'){
  mountFeed(box)
  }else if(view==='notes'){
@@ -399,14 +445,16 @@ function search(){
 // Browsing leaves a card undecided. Only explicit decisions enter history.
 let stream=null,frame=0,exiting=false
 function mountFeed(box){
- run.queue=(run.queue||[run.current]).filter(id=>topics.has(id))
+ run.limit??=batchSize
+ run.queue??=run.current?[run.current]:[]
  run.detours=(run.detours||[]).filter(id=>run.queue.includes(id))
  if(!run.detours.length&&run.queue.length===1&&run.history.length%4===3)run.detours.push(run.queue[0])
- box.innerHTML='<div class="feedbar"><div class="row">'+btn('入口へ','home')+btn('↶ １枚戻す','undo')+btn('♡ 手帖','notes','total')+'</div><small>縦にスクロール　｜　← 捨てる　お気に入り →</small></div><div class="stream"></div>'
+ box.innerHTML='<div class="feedbar"><div class="row">'+btn('入口へ','home')+btn('↶ １枚戻す','undo')+btn('♡ 手帖','notes','total')+'</div><small>縦にスクロール　｜　← 捨てる　お気に入り →</small></div><div class="stream"></div><div class="feedend"></div>'
  stream=$('.stream')
  // Restore the existing order before drawing new recommendations.
  for(const id of run.queue)appendCard(id)
  if(run.queue.length-run.queue.indexOf(run.current)<4)fillFeed()
+ else updateEnd()
  const current=stream.children[run.queue.indexOf(run.current)]
  if(current&&run.scrolled)current.scrollIntoView({block:'start'})
  else window.scrollTo(0,0)
@@ -417,15 +465,22 @@ function updateBar(){
  $('.total').textContent='♡ 手帖 '+likes().length+'件'
  $('.feedbar [data-act=undo]').disabled=!run.history.length
 }
+function slots(){
+ return Math.max(0,Math.min(run.limit-run.history.length-run.queue.length,remaining().size))
+}
+function updateEnd(){
+ const more=remaining().size
+ $('.feedend').innerHTML=slots()?'':'<section class="sheet"><h3>'+(more>0?'ここでひと休み':'今回のおすすめはここまで')+'</h3>'+action('手帖で気になる学科を見る','notes','primary')+(more>0?action('あと'+Math.min(batchSize,more)+'枚を見る','more'):'')+btn('学科一覧を見る','all')+'</section>'
+}
 function fillFeed(){
- for(let i=0;i<5;i++){
+ for(let i=0,n=Math.min(5,slots());i<n;i++){
    const id=next(run.queue)
    if(!id)break
    if((run.history.length+run.queue.length)%4===3)run.detours.push(id)
    run.queue.push(id)
    appendCard(id)
  }
- if(!run.queue.length)stream.innerHTML='<h2>すべてのカードを見ました</h2>'+action('手帖を開く','notes')
+ updateEnd()
 }
 function appendCard(id){
  const t=topics.get(id),keys=topKeys(true).filter(k=>t.strengths.includes(k))
@@ -445,7 +500,7 @@ function rememberPosition(){
  }
  const id=run.queue[i]
  if(run.current!==id){run.current=id;run.scrolled=true;save()}
- if(i+3>=run.queue.length&&run.queue.length+run.history.filter(h=>!topics.get(h.id).hidden).length<feedSize){fillFeed();save()}
+ if(i+3>=run.queue.length&&slots()>0){fillFeed();save()}
 }
 window.addEventListener('scroll',()=>{
  if(!stream||frame)return
@@ -539,6 +594,15 @@ document.addEventListener('click',e=>{
  const b=e.target.closest('[data-act]');if(!b)return
  const {act,id}=b.dataset
  switch(act){
+ case 'more':{
+   if(page!=='deck'||exiting)return
+   const start=run.queue.length
+   run.limit+=batchSize
+   fillFeed()
+   run.current=run.queue[start]||run.current
+   run.scrolled=true;save()
+   stream.children[start]?.scrollIntoView({block:'start'})
+   return}
  case 'close':b.closest('dialog').close();return
  case 'pick':{
    const p=run.draft.pick,i=p.indexOf(+id)
@@ -547,7 +611,7 @@ document.addEventListener('click',e=>{
  case 'advance':
    if(!run.draft||!ready(run.draft))return
    run.answers.push(run.draft);delete run.draft
-   if(run.answers.length===12){run.current=next();show('result')}else show('quiz')
+   if(run.answers.length===12){delete run.queue;delete run.detours;run.current=next();show('result')}else show('quiz')
    return
  case 'new':run={answers:[],history:[],size:12,priority:shuffle(6)};runs.unshift(run);show('quiz');return
  case 'back':run.draft=run.answers.pop();show('quiz');return
@@ -566,7 +630,6 @@ document.addEventListener('click',e=>{
  }
 })
 const aliases=new Map()
-let feedSize=0
 function combine(config){
  const excluded=new Set(config.excludeFromFeed)
  for(const t of topics.values())t.hidden=excluded.has(t.id.split('/')[1])
@@ -584,7 +647,6 @@ function combine(config){
    for(const d of depts)d.search+=' '+spec.label.toLowerCase()
    topics.set(spec.id,{...spec,g:spec.id,parts,strengths,depts,social:''})
  }
- feedSize=[...topics.values()].filter(t=>!t.hidden).length
 }
 function restoreTopics(x){
  const resolve=id=>aliases.get(id)||id
@@ -650,7 +712,7 @@ async function init(){
  restoreTopics(x)
  if(x.size!==12)continue
  run=x
- if((x.stage==='deck'||x.stage==='result')&&!topics.has(x.current))x.current=next()
+ if(x.stage==='deck'||x.stage==='result')filterSavedQueue()
  }
  run=runs[0];show('home')
 }
