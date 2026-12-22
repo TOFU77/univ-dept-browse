@@ -449,11 +449,14 @@
     },
     {
       "id": "topic/electric",
-      "label": "電気工学の基礎",
-      "explanation": "電圧や電流の関係を学び、回路の働きを読み解く。",
+      "label": "電気・電子回路",
+      "explanation": "イヤホンは小さな電気信号をどうやって音にする？電流の通り道や、信号を大きくする回路の働きを調べる。",
       "members": [
         "information-computer/electrical-basics",
-        "mechanical-aerospace/electrical-basics"
+        "mechanical-aerospace/electrical-basics",
+        "electrical-electronic/circuits",
+        "electrical-electronic/electronic-circuits",
+        "physics-astronomy-earth/electric-circuits"
       ]
     },
     {
@@ -499,11 +502,14 @@
     },
     {
       "id": "topic/molecular",
-      "label": "分子生物学",
-      "explanation": "DNAの情報からタンパク質が作られるまでをたどり、生き物の働きを分子の大きさで考える。",
+      "label": "生命の仕組み",
+      "explanation": "同じ人の皮膚と筋肉の細胞は、ほぼ同じDNAを持つのになぜ働きが違う？遺伝子とタンパク質の関係から探る。",
       "members": [
         "agriculture-food/life-molecular",
-        "biology-life/molecular-bio"
+        "biology-life/molecular-bio",
+        "biology-life/cell-bio",
+        "biology-life/genetics",
+        "biology-life/protein-genome"
       ]
     },
     {
@@ -802,11 +808,13 @@
     },
     {
       "id": "topic/global",
-      "label": "グローバル・スタディーズ",
-      "explanation": "国境を越える問題を、地域ごとの事情と国際関係の両方から読み解く。",
+      "label": "国際社会",
+      "explanation": "国境を越える問題に、立場の違う国々はどう向き合う？各地の事情や外交、国際機関の働きから考える。",
       "members": [
         "foreign-languages/global-studies",
-        "liberal-arts-interdisciplinary/global-studies-intro"
+        "liberal-arts-interdisciplinary/global-studies-intro",
+        "cultural-studies/intl-society",
+        "politics-ir/ir"
       ]
     },
     {
@@ -890,6 +898,77 @@
       "members": [
         "mathematics/gatekeeping",
         "systems-management-eng/gatekeeping"
+      ]
+    },
+    {
+      "id": "topic/networks",
+      "label": "情報通信",
+      "explanation": "ビデオ通話の声や映像は、どうやって相手に届く？音や光を信号に変え、ネットワークで送る仕組みをたどる。",
+      "members": [
+        "electrical-electronic/info-comm",
+        "information-computer/network",
+        "information-computer/signal",
+        "liberal-arts-interdisciplinary/info-tech-basics"
+      ]
+    },
+    {
+      "id": "topic/materials",
+      "label": "材料の科学",
+      "explanation": "自転車を軽く、丈夫にするなら何で作る？金属などの材料に力や熱を加え、性質を比べて使い道を考える。",
+      "members": [
+        "applied-chemistry-materials/materials-sci",
+        "mechanical-aerospace/materials",
+        "applied-chemistry-materials/materials-lab"
+      ]
+    },
+    {
+      "id": "topic/biodiversity",
+      "label": "環境と生物多様性",
+      "explanation": "近所の池から一種類の生き物がいなくなったら？生き物どうしのつながりを調べ、すみかを守る方法を考える。",
+      "members": [
+        "agriculture-food/landscape-ecology",
+        "biology-life/ecology-evolution",
+        "environment/biodiversity"
+      ]
+    },
+    {
+      "id": "topic/earth",
+      "label": "地球の成り立ち",
+      "explanation": "足元の石から、昔の地球の姿がわかる？岩石や海、大気に残る手がかりから、地球の歴史や内部の仕組みを探る。",
+      "members": [
+        "architecture-civil/earth-resources",
+        "physics-astronomy-earth/earth-planet",
+        "physics-astronomy-earth/geochemistry"
+      ]
+    },
+    {
+      "id": "topic/representation",
+      "label": "文化とメディア",
+      "explanation": "同じ街でも、映画とニュースで印象が変わるのはなぜ？何をどう映すかが、人の見方や社会に与える影響を探る。",
+      "members": [
+        "cultural-studies/representation-culture",
+        "sociology-media/media",
+        "policy-interdisciplinary-social/culture-policy"
+      ]
+    },
+    {
+      "id": "topic/community",
+      "label": "地域社会",
+      "explanation": "近所に誰でも立ち寄れる居場所を作るなら？住民や自治体、NPOが協力して暮らしを支える方法を考える。",
+      "members": [
+        "policy-interdisciplinary-social/community",
+        "welfare-community/community",
+        "politics-ir/local-govt"
+      ]
+    },
+    {
+      "id": "topic/ergonomics",
+      "label": "人間と道具のデザイン",
+      "explanation": "押し間違えにくいボタンと、動きやすい服に共通する工夫は？人の体の動きや感じ方から、使いやすさを考える。",
+      "members": [
+        "systems-management-eng/human-factors",
+        "information-computer/hci",
+        "home-economics/kansei-ergonomics"
       ]
     }
   ]
