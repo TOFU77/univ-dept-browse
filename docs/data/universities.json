@@ -674,7 +674,7 @@
           ]
         }
       ],
-      "display_order": 10
+      "display_order": 11
     },
     {
       "id": "rikkyo",
@@ -791,7 +791,7 @@
           "departments": []
         }
       ],
-      "display_order": 11
+      "display_order": 12
     },
     {
       "id": "chuo",
@@ -904,7 +904,7 @@
           "departments": null
         }
       ],
-      "display_order": 12
+      "display_order": 13
     },
     {
       "id": "hosei",
@@ -1059,7 +1059,7 @@
           "departments_source": "https://www.hosei.ac.jp/application/files/5817/8243/3878/712026.pdf"
         }
       ],
-      "display_order": 13
+      "display_order": 14
     },
     {
       "id": "gakushuin",
@@ -1133,7 +1133,7 @@
           "departments_source": "https://www.univ.gakushuin.ac.jp/academics/"
         }
       ],
-      "display_order": 14
+      "display_order": 15
     },
     {
       "id": "jwu",
@@ -1228,7 +1228,7 @@
           ]
         }
       ],
-      "display_order": 15
+      "display_order": 20
     },
     {
       "id": "utokyo",
@@ -1503,7 +1503,7 @@
           "departments_source": "https://www.kaiyodai.ac.jp/faculty/r/"
         }
       ],
-      "display_order": 16
+      "display_order": 18
     },
     {
       "id": "tuat",
@@ -1540,7 +1540,7 @@
           "departments_source": "https://www.tuat.ac.jp/department/engineering/"
         }
       ],
-      "display_order": 17
+      "display_order": 19
     },
     {
       "id": "uec",
@@ -1576,7 +1576,7 @@
           "unit_note": "昼間は入学時の類ごとに、入学後に所属する専門プログラムを掲載。夜間主は課程単位。 入試と卒業後の進路は類・課程の集計、業種は学域の集計です。"
         }
       ],
-      "display_order": 18
+      "display_order": 16
     },
     {
       "id": "tufs",
@@ -1612,7 +1612,7 @@
           "departments_source": "https://www.tufs.ac.jp/education/js/index.html"
         }
       ],
-      "display_order": 19
+      "display_order": 17
     },
     {
       "id": "musabi",
@@ -1651,7 +1651,7 @@
           "departments_source": "https://www.musabi.ac.jp/course/undergraduate-ctsi/"
         }
       ],
-      "display_order": 20
+      "display_order": 21
     },
     {
       "id": "ocha",
@@ -1705,12 +1705,12 @@
           "departments_source": "https://www.te.ocha.ac.jp/"
         }
       ],
-      "display_order": 21
+      "display_order": 10
     }
   ],
   "_meta": {
     "description": "対象15校と学部・学科一覧。departments が null の学部は、公式サイトで学科区分を確認できていない（学科なしの学部を含む可能性）。",
     "retrieved": "2026-12-20",
-    "display_order": "画面の大学の並び順。2026-12-20時点では一般的な難易度の目安による暫定（出典つきの偏差値ではない）。Kei-Netのボーダー偏差値を集めたら置き換える。"
+    "display_order": "Kei-Netの学部学科ランク等の中央値が高い順。同値は従来順。集計は scripts/university_order.py を参照。"
   }
 }
