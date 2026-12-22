@@ -341,7 +341,7 @@ function next(queue=[]){
  const {active}=getType(),focus=strands[active[(run.history.length+queue.length)%active.length].i]
  let best=-Infinity,id=null
  for(const t of topics.values()){
- if(seen.has(t.id))continue
+ if(t.hidden||seen.has(t.id))continue
  const match=t.strengths.reduce((a,k)=>a+(w[k]||0),0)/Math.sqrt(t.strengths.length||1)
  const affinity=t.strengths.some(k=>focus.keys.includes(k)&&w[k])?3:0
  const score=(surprise?-match:match+affinity)+Math.random()*1.7-(count[t.g]||0)*2-(recent.slice(-4).includes(t.g)?1000:0)
@@ -378,7 +378,7 @@ function show(view){
  list.forEach(t=>t.strengths.forEach(k=>freq[k]=(freq[k]||0)+1))
  const common=Object.keys(freq).filter(k=>freq[k]>1).sort((a,b)=>freq[b]-freq[a])
  const candidates=ds.map(d=>({d,ts:list.filter(t=>t.depts.includes(d))})).filter(x=>x.ts.length).sort((a,b)=>b.ts.length-a.ts.length)
- box.innerHTML='<div class="row"><h2>わたしの手帖</h2>'+btn('記録を切り替える','history','muted')+'</div>'+(run.size===12&&run.answers.length===12?'<b class="tag">'+getType().name+'</b>'+reflection():'')+'<div class="sheet">'+(common.length?'<h3>何度も出会った強み</h3>'+chips(common.slice(0,4)):'')+'<h3>気になる学び　'+list.length+' 件</h3>'+(list.map(t=>btn(nameOf(t)+'<small>'+esc(groups[t.g].name)+' ・ '+t.depts.length+'学科</small>','topic','entry',t.id)).join('')||'<p>カードを右にスワイプすると、ここに残ります。</p>')+'</div>'+action(run.size===12?'探索を続ける':'12問を始める',run.size===12?run.stage:'new','primary')+(candidates.length?'<h3>選んだ学びがある学科（'+candidates.length+'）</h3>'+candidates.map(({d,ts})=>dept(d,ts.map(nameOf).join('・'))).join(''):'')+btn('入口へ','home')
+ box.innerHTML='<div class="row"><h2>わたしの手帖</h2>'+btn('記録を切り替える','history','muted')+'</div>'+(run.size===12&&run.answers.length===12?'<b class="tag">'+getType().name+'</b>'+reflection():'')+'<div class="sheet">'+(common.length?'<h3>何度も出会った強み</h3>'+chips(common.slice(0,4)):'')+'<h3>気になる学び　'+list.length+' 件</h3>'+(list.map(t=>btn(nameOf(t)+'<small>'+caption(t)+' ・ '+t.depts.length+'学科</small>','topic','entry',t.id)).join('')||'<p>カードを右にスワイプすると、ここに残ります。</p>')+'</div>'+action(run.size===12?'探索を続ける':'12問を始める',run.size===12?run.stage:'new','primary')+(candidates.length?'<h3>選んだ学びがある学科（'+candidates.length+'）</h3>'+candidates.map(({d,ts})=>dept(d,ts.map(nameOf).join('・'))).join(''):'')+btn('入口へ','home')
  }else if(view==='history'){
  box.innerHTML='<h2>保存した記録</h2><p class="muted">このブラウザに保存しています。サイトデータを消すと記録も消えます。</p>'+runs.map((x,i)=>'<div class="row">'+btn(summary(x)+'<small>'+new Date(x.time).toLocaleString('ja-JP')+' ・ ♡ '+x.history.filter(h=>h.like).length+'件</small>','resume','entry',i)+btn('削除','delete','muted',i)+'</div>').join('')+action('新しくはじめる','new','primary')+btn('入口へ','home')
  }else if(view==='all'){
@@ -429,7 +429,7 @@ function fillFeed(){
 }
 function appendCard(id){
  const t=topics.get(id),keys=topKeys(true).filter(k=>t.strengths.includes(k))
- stream.insertAdjacentHTML('beforeend','<section class="sheet study"><div class="center"><b class="tag">'+esc(groups[t.g].name)+'</b><img class="art" loading="lazy" src="../'+esc(groups[t.g].icon)+'" alt=""><h2>'+nameOf(t)+'</h2></div><p>'+esc(t.explanation)+'</p>'+(t.social?'<p class="note">'+esc(t.social)+'</p>':'')+'<small>'+(run.detours.includes(t.id)?'少し遠くへ、よりみち':keys.length?'あなたの興味と重なるところ':'ここで活かせる強み')+'</small><div>'+chips(keys.length?keys:t.strengths)+'</div>'+btn('学べる学科を見る（'+t.depts.length+'） →','topic','entry',t.id)+'<div class="row">'+btn('← 捨てる','pass','action')+btn('♡ お気に入り →','like','action primary')+'</div></section>')
+ stream.insertAdjacentHTML('beforeend','<section class="sheet study"><div class="center"><b class="tag">'+caption(t)+'</b>'+artwork(t)+'<h2>'+nameOf(t)+'</h2></div><p>'+esc(t.explanation)+'</p>'+(t.social?'<p class="note">'+esc(t.social)+'</p>':'')+'<small>'+(run.detours.includes(t.id)?'少し遠くへ、よりみち':keys.length?'あなたの興味と重なるところ':'ここで活かせる強み')+'</small><div>'+chips(keys.length?keys:t.strengths)+'</div>'+btn('学べる学科を見る（'+t.depts.length+'） →','topic','entry',t.id)+'<div class="row">'+btn('← 捨てる','pass','action')+btn('♡ お気に入り →','like','action primary')+'</div></section>')
  const card=stream.lastElementChild
  card.dataset.topic=id
  swipe(card)
@@ -445,7 +445,7 @@ function rememberPosition(){
  }
  const id=run.queue[i]
  if(run.current!==id){run.current=id;run.scrolled=true;save()}
- if(i+3>=run.queue.length&&run.queue.length+run.history.length<topics.size){fillFeed();save()}
+ if(i+3>=run.queue.length&&run.queue.length+run.history.filter(h=>!topics.get(h.id).hidden).length<feedSize){fillFeed();save()}
 }
 window.addEventListener('scroll',()=>{
  if(!stream||frame)return
@@ -557,7 +557,7 @@ document.addEventListener('click',e=>{
  case 'undo':undo();return
  case 'topic':{
  const t=topics.get(id)
- detail('<b class="tag">'+esc(groups[t.g].name)+'</b><h2>'+nameOf(t)+'</h2><p>'+esc(t.explanation)+'</p><p>'+esc(t.social)+'</p>'+chips(t.strengths)+'<h3>学べる学科・専攻</h3>'+t.depts.map(d=>dept(d)).join(''));return}
+ detail('<b class="tag">'+caption(t)+'</b><h2>'+nameOf(t)+'</h2><p>'+esc(t.explanation)+'</p><p>'+esc(t.social)+'</p>'+chips(t.strengths)+'<h3>学べる学科・専攻（'+t.depts.length+'）</h3>'+departments(t));return}
  case 'dept':{
  const d=ds[+id]
  const url='../?dept='+encodeURIComponent([d.university,d.faculty,d.department].join('|'))
@@ -565,6 +565,67 @@ document.addEventListener('click',e=>{
  default:show(act)
  }
 })
+const aliases=new Map()
+let feedSize=0
+function combine(config){
+ const excluded=new Set(config.excludeFromFeed)
+ for(const t of topics.values())t.hidden=excluded.has(t.id.split('/')[1])
+ for(const spec of config.topics){
+   const parts=spec.members.map(id=>topics.get(id)).filter(Boolean)
+   if(!parts.length)continue
+   const freq=new Map()
+   for(const part of parts){
+     aliases.set(part.id,spec.id)
+     topics.delete(part.id)
+     for(const k of part.strengths)freq.set(k,(freq.get(k)||0)+1)
+   }
+   const strengths=[...freq.keys()].sort((a,b)=>freq.get(b)-freq.get(a)).slice(0,3)
+   const depts=[...new Set(parts.flatMap(p=>p.depts))]
+   for(const d of depts)d.search+=' '+spec.label.toLowerCase()
+   topics.set(spec.id,{...spec,g:spec.id,parts,strengths,depts,social:''})
+ }
+ feedSize=[...topics.values()].filter(t=>!t.hidden).length
+}
+function restoreTopics(x){
+ const resolve=id=>aliases.get(id)||id
+ const decisions=new Map()
+ for(const h of x.history){
+   const id=resolve(h.id)
+   if(!topics.has(id))continue
+   const like=h.like||decisions.get(id)?.like||false
+   decisions.delete(id)
+   decisions.set(id,{...h,id,like})
+ }
+ x.history=[...decisions.values()]
+ const pending=id=>topics.has(id)&&!topics.get(id).hidden&&!decisions.has(id)
+ const current=resolve(x.current)
+ const queue=[...new Set((x.queue||[current]).map(resolve))].filter(pending)
+ x.detours=[...new Set((x.detours||[]).map(resolve))].filter(id=>queue.includes(id))
+ x.current=queue.includes(current)?current:queue[0]
+ if(queue.length)x.queue=queue
+ else delete x.queue
+}
+function fields(t){
+ return t.parts?[...new Set(t.parts.map(p=>p.g))]:[t.g]
+}
+function caption(t){
+ return t.parts?fields(t).length+'分野に広がる学び':esc(groups[t.g].name)
+}
+function artwork(t){
+ const icons=fields(t).slice(0,4)
+ const size=icons.length===1?84:42
+ return '<div>'+icons.map(g=>'<img width="'+size+'" height="'+size+'" style="image-rendering:pixelated" loading="lazy" src="../'+esc(groups[g].icon)+'" alt="">').join('')+'</div>'
+}
+function departments(t){
+ if(!t.parts)return t.depts.map(d=>dept(d)).join('')
+ return fields(t).map(g=>{
+   const parts=t.parts.filter(p=>p.g===g)
+   const list=t.depts.filter(d=>d.group_id===g)
+   return '<details><summary>'+esc(groups[g].name)+'（'+list.length+'）</summary>'+
+     parts.map(p=>'<h3>'+nameOf(p)+'</h3><p>'+esc(p.explanation)+'</p>').join('')+
+     list.map(d=>dept(d,parts.filter(p=>p.depts.includes(d)).map(nameOf).join('・'))).join('')+'</details>'
+ }).join('')
+}
 async function init(){
  const [cat,grp]=await Promise.all(['export/catalog','groups'].map(async p=>{const res=await fetch('../data/'+p+'.json');if(!res.ok)throw Error(p);return res.json()}))
  db=cat;ds=db.departments
@@ -580,9 +641,12 @@ async function init(){
  }
  d.search=[d.university_name,d.faculty,d.department,groups[g]?.name,...d.items.map(t=>t.label)].join(' ').toLowerCase()
  }
+ const response=await fetch('./curriculum-topics.json')
+ if(!response.ok)throw Error('curriculum-topics')
+ combine(await response.json())
  try{runs.push(...JSON.parse(localStorage.getItem(key)||'[]'))}catch{}
  for(const x of runs){
- x.history=x.history.filter(h=>topics.has(h.id))
+ restoreTopics(x)
  if(x.size!==12)continue
  run=x
  if((x.stage==='deck'||x.stage==='result')&&!topics.has(x.current))x.current=next()
