@@ -53,7 +53,8 @@
         "cultural-studies/data-science",
         "psychology/data-science",
         "environment/data-science-required",
-        "liberal-arts-interdisciplinary/stats-ds"
+        "liberal-arts-interdisciplinary/stats-ds",
+        "data-science/ds-intro"
       ]
     },
     {
@@ -140,7 +141,8 @@
       "explanation": "個人の買い物から国全体の景気まで、お金やものが動く仕組みを学ぶ。",
       "members": [
         "law/economics",
-        "politics-ir/economics"
+        "politics-ir/economics",
+        "systems-management-eng/econ-theory"
       ]
     },
     {
@@ -158,7 +160,8 @@
       "explanation": "政策が実際に暮らしに届くまでの、役所の仕組みや仕事を調べる。",
       "members": [
         "economics/public-admin",
-        "politics-ir/public-admin"
+        "politics-ir/public-admin",
+        "welfare-community/administration"
       ]
     },
     {
@@ -177,7 +180,8 @@
       "members": [
         "law/social-science-intro",
         "policy-interdisciplinary-social/social-science-intro",
-        "sociology-media/social-science-intro"
+        "sociology-media/social-science-intro",
+        "data-science/social-science"
       ]
     },
     {
@@ -198,7 +202,9 @@
       "explanation": "当たり前に見える行動の背景に、どんな人間関係や社会の仕組みがあるかを探る。",
       "members": [
         "humanities-general/sociology",
-        "politics-ir/sociology"
+        "politics-ir/sociology",
+        "cultural-studies/sociology-theory",
+        "sociology-media/soc-theory"
       ]
     },
     {
@@ -209,7 +215,8 @@
         "arts/psych-intro",
         "psychology/psych-intro",
         "humanities-general/psychology",
-        "sociology-media/psychology"
+        "sociology-media/psychology",
+        "psychology/psych-theory"
       ]
     },
     {
@@ -218,7 +225,8 @@
       "explanation": "知るとはどういうことか。言葉の意味や前提に立ち返って考える。",
       "members": [
         "humanities-general/philosophy",
-        "sociology-media/philosophy"
+        "sociology-media/philosophy",
+        "philosophy-religion/philosophy-intro"
       ]
     },
     {
@@ -236,7 +244,8 @@
       "explanation": "ある地域を、その土地の歴史や文化、社会のつながりから理解する。",
       "members": [
         "cultural-studies/area-studies-intro",
-        "foreign-languages/area-studies-intro"
+        "foreign-languages/area-studies-intro",
+        "business/area-studies"
       ]
     },
     {
@@ -454,7 +463,8 @@
       "members": [
         "electrical-electronic/making",
         "mechanical-aerospace/making",
-        "physics-astronomy-earth/measurement"
+        "physics-astronomy-earth/measurement",
+        "chemistry/eng-practice"
       ]
     },
     {
@@ -464,7 +474,8 @@
       "members": [
         "electrical-electronic/ethics",
         "information-computer/ethics",
-        "mechanical-aerospace/ethics"
+        "mechanical-aerospace/ethics",
+        "architecture-civil/career-ethics"
       ]
     },
     {
@@ -484,6 +495,401 @@
       "members": [
         "medicine/ai-bigdata",
         "nursing-health/ai-bigdata"
+      ]
+    },
+    {
+      "id": "topic/molecular",
+      "label": "分子生物学",
+      "explanation": "DNAの情報からタンパク質が作られるまでをたどり、生き物の働きを分子の大きさで考える。",
+      "members": [
+        "agriculture-food/life-molecular",
+        "biology-life/molecular-bio"
+      ]
+    },
+    {
+      "id": "topic/agri-economy",
+      "label": "食料と農業の経済",
+      "explanation": "食べ物が畑から食卓に届くまでに、価格や貿易、政策がどう関わるかを調べる。",
+      "members": [
+        "agriculture-food/food-policy",
+        "economics/agri-food"
+      ]
+    },
+    {
+      "id": "topic/field",
+      "label": "フィールドワーク",
+      "explanation": "森や川、街に出かけ、自分の目で観察したことや現地で聞いた話を記録し、地域の特徴を探る。",
+      "members": [
+        "agriculture-food/fieldwork",
+        "environment/env-fieldstudy",
+        "environment/fieldstudy",
+        "history-geography/field-practice",
+        "physics-astronomy-earth/field-work"
+      ]
+    },
+    {
+      "id": "topic/math-physics",
+      "label": "理工系の数学と物理",
+      "explanation": "物体の動きや物質の変化を、数式と物理の法則を使って説明する練習をする。",
+      "members": [
+        "applied-chemistry-materials/math-physics-basics",
+        "architecture-civil/math-physics-basics",
+        "biology-life/physics-math-basics",
+        "chemistry/math-physics-basics"
+      ]
+    },
+    {
+      "id": "topic/quantum-chem",
+      "label": "量子化学",
+      "explanation": "原子が結びついて分子になるのはなぜ？電子のふるまいから化学結合を考える。",
+      "members": [
+        "applied-chemistry-materials/quantum-materials",
+        "chemistry/quantum-chem"
+      ]
+    },
+    {
+      "id": "topic/mechanics",
+      "label": "力学",
+      "explanation": "ボールの軌道や物体の回転を、加わった力と運動の関係から予測する。",
+      "members": [
+        "applied-chemistry-materials/mechanics-basics",
+        "physics-astronomy-earth/mechanics"
+      ]
+    },
+    {
+      "id": "topic/compute-chem",
+      "label": "計算化学・情報化学",
+      "explanation": "コンピュータで分子の形や反応を予測し、実験を始める前に見通しを立てる。",
+      "members": [
+        "applied-chemistry-materials/chem-info",
+        "chemistry/info-chem"
+      ]
+    },
+    {
+      "id": "topic/structures",
+      "label": "構造力学",
+      "explanation": "建物や橋に重さや揺れが加わったとき、どこにどんな力がかかるかを計算する。",
+      "members": [
+        "architecture-civil/structure",
+        "architecture-civil/structural-mech"
+      ]
+    },
+    {
+      "id": "topic/intro",
+      "label": "学科の入門講義",
+      "explanation": "一つの学科にどんな研究があるのか、教員の話や具体例から見渡し、深めたいテーマを探す。",
+      "members": [
+        "applied-chemistry-materials/intro-overview",
+        "architecture-civil/intro-overview",
+        "cultural-studies/faculty-intro",
+        "electrical-electronic/intro-overview",
+        "humanities-general/intro-lectures",
+        "information-computer/intro-overview",
+        "mechanical-aerospace/intro-overview",
+        "sociology-media/faculty-intro",
+        "systems-management-eng/intro-overview",
+        "welfare-community/faculty-intro"
+      ]
+    },
+    {
+      "id": "topic/career",
+      "label": "キャリアデザイン",
+      "explanation": "大学での経験をどんな働き方や暮らしにつなげたいか、自分の関心を手がかりに考える。",
+      "members": [
+        "arts/career-link",
+        "business/career",
+        "information-computer/career",
+        "pharmacy/career"
+      ]
+    },
+    {
+      "id": "topic/company-law",
+      "label": "商法・会社法",
+      "explanation": "会社をつくるときや取引をするときに、誰が何を決め、どんな責任を負うのかを学ぶ。",
+      "members": [
+        "business/business-law",
+        "law/commercial-law"
+      ]
+    },
+    {
+      "id": "topic/major",
+      "label": "入学後の専攻・コース選択",
+      "explanation": "入学してから分野を見比べ、どこを中心に学ぶかを選ぶ。選ぶ時期や条件は学科によって異なる。",
+      "members": [
+        "business/track-choice",
+        "economics/track-choice",
+        "humanities-general/major-choice",
+        "liberal-arts-interdisciplinary/major-choice-later"
+      ]
+    },
+    {
+      "id": "topic/breadth",
+      "label": "複数の分野から学ぶ",
+      "explanation": "一つの専門に絞る前に、異なる分野の科目を組み合わせて、ものの見方を増やす。",
+      "members": [
+        "business/field-spread",
+        "liberal-arts-interdisciplinary/clusters",
+        "liberal-arts-interdisciplinary/cross-discipline-ge",
+        "politics-ir/field-spread",
+        "sociology-media/field-spread"
+      ]
+    },
+    {
+      "id": "topic/english-medium",
+      "label": "英語で学ぶ専門科目",
+      "explanation": "英語で講義を聞きながら専門分野を学ぶ。英語で受ける授業の割合や必修条件は学科ごとに異なる。",
+      "members": [
+        "business/english-medium",
+        "economics/english-entry",
+        "economics/english-courses",
+        "liberal-arts-interdisciplinary/english-medium"
+      ]
+    },
+    {
+      "id": "topic/finance",
+      "label": "金融・ファイナンス",
+      "explanation": "誰かの貯金が会社の事業資金になるまで、銀行や株式市場が果たす役割をたどる。",
+      "members": [
+        "business/finance",
+        "economics/money-banking"
+      ]
+    },
+    {
+      "id": "topic/political-economy",
+      "label": "社会経済学・政治経済学",
+      "explanation": "働く人と企業の関係や富の分配に注目し、マルクス経済学などの視点から社会を見る。",
+      "members": [
+        "business/political-economy",
+        "economics/political-economy"
+      ]
+    },
+    {
+      "id": "topic/seminars",
+      "label": "少人数で学ぶゼミ",
+      "explanation": "自分で調べたことを持ち寄り、発表や議論を重ねながら一つの問いを掘り下げる。",
+      "members": [
+        "cultural-studies/seminar",
+        "education/seminar-4years",
+        "liberal-arts-interdisciplinary/seminar-4years"
+      ]
+    },
+    {
+      "id": "topic/english-core",
+      "label": "大学での必修英語",
+      "explanation": "大学で英語をどのくらい学ぶのか。必要な単位数や履修する学年を学科ごとに見比べられる。",
+      "members": [
+        "cultural-studies/english-required",
+        "data-science/english-3yr"
+      ]
+    },
+    {
+      "id": "topic/abroad",
+      "label": "海外留学・海外研修",
+      "explanation": "海外の大学や地域に身を置き、現地の言葉や暮らしに触れる。期間や行き先は学科によって異なる。",
+      "members": [
+        "cultural-studies/study-abroad",
+        "foreign-languages/study-abroad",
+        "liberal-arts-interdisciplinary/study-abroad-required",
+        "liberal-arts-interdisciplinary/asia-study-abroad",
+        "liberal-arts-interdisciplinary/overseas-training"
+      ]
+    },
+    {
+      "id": "topic/science-lab",
+      "label": "物理・化学の基礎実験",
+      "explanation": "教科書の法則を実際に測って確かめる。予想と測定値がずれたら、その原因も考える。",
+      "members": [
+        "data-science/physics-chem-basics",
+        "electrical-electronic/physics-chem-basics",
+        "information-computer/physics-chem-basics",
+        "mathematics/science-lab",
+        "mechanical-aerospace/physics-chem-basics",
+        "systems-management-eng/physics-basics"
+      ]
+    },
+    {
+      "id": "topic/project",
+      "label": "プロジェクト型学習",
+      "explanation": "チームで課題を見つけ、調査や試作を重ねて、解決策を形にして発表する。",
+      "members": [
+        "data-science/pbl",
+        "information-computer/pbl",
+        "mechanical-aerospace/pbl",
+        "systems-management-eng/project-ladder"
+      ]
+    },
+    {
+      "id": "topic/science-pbl",
+      "label": "医療の問題解決演習",
+      "explanation": "与えられた課題から疑問点を見つけ、自分たちで調べたことを持ち寄って議論する。",
+      "members": [
+        "dentistry/science-pbl",
+        "medicine/science-pbl"
+      ]
+    },
+    {
+      "id": "topic/clinical",
+      "label": "医療現場の早期体験",
+      "explanation": "入学して間もない時期に病院や薬局などを訪ね、患者さんに医療職がどう関わるかを観察する。",
+      "members": [
+        "dentistry/early-clinical",
+        "medicine/early-exposure",
+        "pharmacy/early-exposure"
+      ]
+    },
+    {
+      "id": "topic/tax-law",
+      "label": "経済法・租税法",
+      "explanation": "企業の競争を守るルールや税金の仕組みを、実際の経済活動に当てはめて考える。",
+      "members": [
+        "economics/law-econ",
+        "law/corporate-law"
+      ]
+    },
+    {
+      "id": "topic/security",
+      "label": "社会保障",
+      "explanation": "病気や失業、高齢になったときの暮らしを、保険や年金などの制度がどう支えるかを学ぶ。",
+      "members": [
+        "economics/social-policy",
+        "welfare-community/social-security"
+      ]
+    },
+    {
+      "id": "topic/public",
+      "label": "公共哲学",
+      "explanation": "何を公平と考えるか。立場の違う人が一緒に暮らす社会での正義を考える。",
+      "members": [
+        "economics/politics",
+        "politics-ir/public-philosophy"
+      ]
+    },
+    {
+      "id": "topic/psych-lab",
+      "label": "心理学実験",
+      "explanation": "注意や記憶の働きをどう測ればよいか。条件を変えて人の反応を記録し、仮説を確かめる。",
+      "members": [
+        "education/edu-psych-lab",
+        "psychology/experiment"
+      ]
+    },
+    {
+      "id": "topic/architecture",
+      "label": "論理回路とコンピュータの仕組み",
+      "explanation": "0と1を扱う小さな回路をどう組み合わせれば、計算や記憶ができるのかをたどる。",
+      "members": [
+        "electrical-electronic/logic-computer",
+        "information-computer/computer-arch"
+      ]
+    },
+    {
+      "id": "topic/language-training",
+      "label": "外国語の集中トレーニング",
+      "explanation": "一つの言語を集中的に学び、聞く・話す・読む・書く練習を繰り返す。",
+      "members": [
+        "foreign-languages/lang-intensive",
+        "humanities-general/foreign-language"
+      ]
+    },
+    {
+      "id": "topic/communication",
+      "label": "コミュニケーション論",
+      "explanation": "同じ言葉でも受け取り方が変わるのはなぜ？人と人が意味を伝え合う過程を調べる。",
+      "members": [
+        "foreign-languages/comm-theory",
+        "sociology-media/communication"
+      ]
+    },
+    {
+      "id": "topic/global",
+      "label": "グローバル・スタディーズ",
+      "explanation": "国境を越える問題を、地域ごとの事情と国際関係の両方から読み解く。",
+      "members": [
+        "foreign-languages/global-studies",
+        "liberal-arts-interdisciplinary/global-studies-intro"
+      ]
+    },
+    {
+      "id": "topic/study",
+      "label": "大学での学び方",
+      "explanation": "ノートの取り方から、資料を整理してレポートや発表にまとめる方法までを練習する。",
+      "members": [
+        "foreign-languages/academic-skills",
+        "humanities-general/academic-skills",
+        "philosophy-religion/academic-skills"
+      ]
+    },
+    {
+      "id": "topic/historiography",
+      "label": "歴史学入門",
+      "explanation": "昔の手紙や記録を手がかりに、当時の人々の生活や社会をどう描けるか考える。",
+      "members": [
+        "history-geography/history-intro",
+        "humanities-general/history"
+      ]
+    },
+    {
+      "id": "topic/ict",
+      "label": "情報活用の基礎",
+      "explanation": "パソコンやネットを使って情報を集め、データを整理し、人に伝わる資料にまとめる。",
+      "members": [
+        "humanities-general/info-processing",
+        "japanese/ict-literacy",
+        "policy-interdisciplinary-social/info-science"
+      ]
+    },
+    {
+      "id": "topic/literature",
+      "label": "日本文学",
+      "explanation": "古典から近現代の作品まで、表現の工夫や書かれた時代に注目して読む。",
+      "members": [
+        "humanities-general/japanese-lit",
+        "japanese/japanese-lit-survey"
+      ]
+    },
+    {
+      "id": "topic/robot",
+      "label": "ロボットとメカトロニクス",
+      "explanation": "センサーや電子回路、プログラムを組み合わせ、周囲の変化に応じて動く機械を作る。",
+      "members": [
+        "information-computer/robotics",
+        "mechanical-aerospace/mechatronics"
+      ]
+    },
+    {
+      "id": "topic/law",
+      "label": "法学入門",
+      "explanation": "身近なトラブルを例に、法律の条文をどう読み、現実の出来事に当てはめるかを学ぶ。",
+      "members": [
+        "law/legal-intro",
+        "politics-ir/law-basics"
+      ]
+    },
+    {
+      "id": "topic/critical",
+      "label": "批判的思考",
+      "explanation": "その結論を支える証拠は十分？前提や別の説明を探し、情報の確かさを判断する。",
+      "members": [
+        "liberal-arts-interdisciplinary/thinking-processes",
+        "nursing-health/critical-thinking"
+      ]
+    },
+    {
+      "id": "topic/christian",
+      "label": "キリスト教学入門",
+      "explanation": "キリスト教の基本的な考え方を学び、文化や人々の生き方との関係を考える。",
+      "members": [
+        "liberal-arts-interdisciplinary/christianity",
+        "philosophy-religion/christianity-intro"
+      ]
+    },
+    {
+      "id": "topic/progression",
+      "label": "進級の条件",
+      "explanation": "次の学年や専門課程に進むために、どの段階でどんな科目の修得が必要かを確認する。",
+      "members": [
+        "mathematics/gatekeeping",
+        "systems-management-eng/gatekeeping"
       ]
     }
   ]
