@@ -27,11 +27,11 @@ dialog>div:first-child{background:#17243b!important}
 
 button,summary,a{-webkit-tap-highlight-color:transparent}
 button:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid #ffcf70;outline-offset:3px}
-.feedbar{position:sticky;top:0;z-index:2;background:#0c1425;padding:5px 0;border-bottom:1px solid #33465e}
-.feedbar button{font-size:13px;padding:8px 5px}
-.feedbar small{display:block;text-align:center;padding-bottom:5px}
+.feedbar{position:sticky;top:env(safe-area-inset-top,0px);z-index:2;background:#0c1425;padding:5px 0;border-bottom:1px solid #33465e}
+.feedbar button{font-size:13px;padding:5px}
+.feedbar>small{display:block;text-align:center;padding-bottom:5px}
 .stream{overflow:clip;overflow-anchor:none;padding:0 3px 2vh}
-.study{touch-action:pan-y pinch-zoom;user-select:none;-webkit-user-select:none;position:relative;scroll-margin-top:95px}
+.study{touch-action:pan-y pinch-zoom;user-select:none;-webkit-user-select:none;position:relative;scroll-margin-top:calc(var(--bar-height,190px) + env(safe-area-inset-top,0px))}
 .study img{pointer-events:none;aspect-ratio:1}
 .study .row{gap:10px;margin-top:14px}
 .study .row button{font-size:14px;box-shadow:none}
@@ -69,10 +69,10 @@ body:has(dialog[open]){overflow:hidden}
 .strength-frame .row{margin-bottom:5px}
 .strength-frame small{font-size:11px;white-space:nowrap}
 .strength-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:3px 5px}
-.notebook .chip{font-size:12px;padding:2px 4px;margin:0;text-align:center;border-radius:5px}
+.strength-list .chip,.notebook .chip{font-size:12px;padding:2px 4px;margin:0;text-align:center;border-radius:5px}
 .notebook .saved-topic summary,.notebook button{scroll-margin-top:calc(132px + env(safe-area-inset-top,0px))}
 @media(min-width:460px){.strength-list{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media(max-height:450px){.notebook .profile{max-height:33dvh;overflow-y:auto}}
+@media(max-height:450px){.profile{max-height:33dvh;overflow-y:auto}}
 .notebook h3{margin:14px 0 9px}
 .saved-topic{padding:0;margin:8px 0;background:#17243b;border:1px solid #425775;border-radius:13px}
 .saved-topic[open]{border-color:#75cdbf}
@@ -91,6 +91,12 @@ body:has(dialog[open]){overflow:hidden}
 .saved-body .department small{font-size:12px}
 .external.quick{display:grid;grid-template-columns:1fr;gap:10px}
 .external.quick a{margin:0;padding:12px;font-size:15px}
+.feedbar .profile{line-height:1.4}
+.study .saved-topic{margin:14px 0 0;background:#1b2c46}
+.study .saved-topic summary{padding:9px 10px;min-height:46px;font-size:13px}
+.study :is(button,summary){scroll-margin-top:calc(var(--bar-height,190px) + env(safe-area-inset-top,0px))}
+.saved-strengths{display:flex;flex-wrap:wrap;gap:4px;margin:4px 0 12px}
+@media(max-height:450px){.feedbar>small{display:none}.feedbar .profile{max-height:28dvh}}
 </style>
 <header></header><div class="warn" role="status"></div><main>学部カタログを読み込んでいます…</main>
 <script>
@@ -491,17 +497,23 @@ function show(view){
  }
  if(view!=='deck')window.scrollTo(0,0)
 }
-function savedTopic(t){
+function strengthFrame(){
+ if(run.size!==12||run.answers.length!==12)return ''
+ return '<div class="profile"><div class="strength-frame"><div class="row"><b class="tag">'+getType().name+'</b><small>わたしの強み</small></div><div class="strength-list">'+chips(topKeys().slice(0,6))+'</div></div></div>'
+}
+function savedTopic(t,inFeed=false){
  const toggle='<span class="fold-label"><span class="expand-label">学科を見る</span><span class="collapse-label">閉じる</span></span>'
- return '<details class="saved-topic"><summary><span>'+nameOf(t)+'<small>'+t.depts.length+'学科・専攻</small></span>'+toggle+'</summary>'+
-   '<div class="saved-body"><p>'+esc(t.explanation)+'</p>'+t.depts.map(d=>dept(d)).join('')+'</div></details>'
+ const heading=inFeed?t.depts.length+'学科・専攻':nameOf(t)+'<small>'+t.depts.length+'学科・専攻</small>'
+ const strengths=t.strengths.length?'<small>この学びで活かせる強み</small><div class="saved-strengths">'+chips(t.strengths)+'</div>':''
+ const intro=inFeed?'':'<p>'+esc(t.explanation)+'</p>'+strengths
+ return '<details class="saved-topic"><summary><span>'+heading+'</span>'+toggle+'</summary>'+
+   '<div class="saved-body">'+intro+t.depts.map(d=>dept(d)).join('')+'</div></details>'
 }
 function renderNotebook(box){
- const list=likes(),complete=run.size===12&&run.answers.length===12
- const traits=complete?'<div class="profile"><div class="strength-frame"><div class="row"><b class="tag">'+getType().name+'</b><small>わたしの強み</small></div><div class="strength-list">'+chips(topKeys().slice(0,6))+'</div></div></div>':''
+ const list=likes(),traits=strengthFrame()
  box.innerHTML='<section class="notebook"><div class="row"><h2>わたしの手帖</h2>'+btn('記録を切り替える','history','muted')+'</div>'+traits+
-   '<h3>気になるカリキュラム　'+list.length+'件</h3>'+
-   (list.map(savedTopic).join('')||'<p>カードを右にスワイプすると、ここに残ります。</p>')+
+   '<h3>私におすすめのカリキュラム　'+list.length+'件</h3>'+
+   (list.map(t=>savedTopic(t)).join('')||'<p>カードを右にスワイプすると、ここに残ります。</p>')+
    action(run.size===12?'探索を続ける':'12問を始める',run.size===12?run.stage:'new','primary')+btn('入口へ','home')+'</section>'
 }
 function summary(x){if(x.size!==12)return "旧版の手帖";if(x.stage==='deck')return '学びのカード・お気に入り '+x.history.filter(h=>h.like).length+'件';return x.answers.length<x.size?'質問 '+(x.answers.length+1)+' / '+x.size:x.stage==='result'?'興味のタイプ':(x.history.length+1)+'枚目から'}
@@ -518,8 +530,9 @@ function mountFeed(box){
  run.queue??=run.current?[run.current]:[]
  run.detours=(run.detours||[]).filter(id=>run.queue.includes(id))
  if(!run.detours.length&&run.queue.length===1&&run.history.length%4===3)run.detours.push(run.queue[0])
- box.innerHTML='<div class="feedbar"><div class="row">'+btn('入口へ','home')+btn('↶ １枚戻す','undo')+btn('♡ 手帖','notes','total')+'</div><small>縦にスクロール　｜　← 捨てる　お気に入り →</small></div><div class="stream"></div><div class="feedend"></div>'
+ box.innerHTML='<div class="feedbar"><div class="row">'+btn('入口へ','home')+btn('↶ １枚戻す','undo')+btn('♡ 手帖','notes','total')+'</div><small>縦にスクロール　｜　← 捨てる　お気に入り →</small>'+strengthFrame()+'</div><div class="stream"></div><div class="feedend"></div>'
  stream=$('.stream')
+ syncBarHeight()
  // Restore the existing order before drawing new recommendations.
  for(const id of run.queue)appendCard(id)
  if(run.queue.length-run.queue.indexOf(run.current)<4)fillFeed()
@@ -530,6 +543,10 @@ function mountFeed(box){
  updateBar()
  save()
 }
+function syncBarHeight(){
+ if(stream?.style)stream.style.setProperty('--bar-height',($('.feedbar').offsetHeight+10)+'px')
+}
+window.addEventListener('resize',syncBarHeight)
 function updateBar(){
  $('.total').textContent='♡ 手帖 '+likes().length+'件'
  $('.feedbar [data-act=undo]').disabled=!run.history.length
@@ -554,7 +571,7 @@ function fillFeed(){
 function appendCard(id){
  const reason=recommendationPlan().reserved.get(id)
  const t=topics.get(id),keys=topKeys(true).filter(k=>t.strengths.includes(k))
- stream.insertAdjacentHTML('beforeend','<section class="sheet study"><div class="center"><b class="tag">'+caption(t)+'</b>'+artwork(t)+'<h2>'+nameOf(t)+'</h2></div><p>'+esc(t.explanation)+'</p>'+(t.social?'<p class="note">'+esc(t.social)+'</p>':'')+'<small>'+(reason?'「'+esc(db.strengths[reason])+'」からのおすすめ':run.detours.includes(t.id)?'少し遠くへ、よりみち':keys.length?'あなたの興味と重なるところ':'ここで活かせる強み')+'</small><div>'+chips(keys.length?keys:t.strengths)+'</div>'+btn('学べる学科を見る（'+t.depts.length+'） →','topic','entry',t.id)+'<div class="row">'+btn('← 捨てる','pass','action')+btn('♡ お気に入り →','like','action primary')+'</div></section>')
+ stream.insertAdjacentHTML('beforeend','<section class="sheet study"><div class="center"><b class="tag">'+caption(t)+'</b>'+artwork(t)+'<h2>'+nameOf(t)+'</h2></div><p>'+esc(t.explanation)+'</p>'+(t.social?'<p class="note">'+esc(t.social)+'</p>':'')+'<small>'+(reason?'「'+esc(db.strengths[reason])+'」からのおすすめ':run.detours.includes(t.id)?'少し遠くへ、よりみち':keys.length?'あなたの興味と重なるところ':'ここで活かせる強み')+'</small><div>'+chips(keys.length?keys:t.strengths)+'</div>'+savedTopic(t,true)+'<div class="row">'+btn('← 捨てる','pass','action')+btn('♡ お気に入り →','like','action primary')+'</div></section>')
  const card=stream.lastElementChild
  card.dataset.topic=id
  swipe(card)
@@ -586,7 +603,7 @@ function swipe(card){
    card.style.transform=''
  }
  card.onpointerdown=e=>{
-   if(exiting||!e.isPrimary||e.button!==0||e.target.closest('button,a'))return
+   if(exiting||!e.isPrimary||e.button!==0||e.target.closest('button,a,details'))return
    start={x:e.clientX,y:e.clientY,id:e.pointerId}
    horizontal=false
    card.style.transition='none'
@@ -689,14 +706,12 @@ document.addEventListener('click',e=>{
  case 'delete':if(confirm('この記録を削除しますか？')){runs.splice(+id,1);run=runs[0];save();show('history')}return
  case 'pass':case 'like':choose(b.closest('.study'),act==='like');return
  case 'undo':undo();return
- case 'topic':{
- const t=topics.get(id)
- detail('<b class="tag">'+caption(t)+'</b><h2>'+nameOf(t)+'</h2><p>'+esc(t.explanation)+'</p><p>'+esc(t.social)+'</p>'+chips(t.strengths)+'<h3>学べる学科・専攻（'+t.depts.length+'）</h3>'+departments(t));return}
  case 'dept':{
  const d=ds[+id]
  const url='../?dept='+encodeURIComponent([d.university,d.faculty,d.department].join('|'))
- const links='<small>'+esc(d.university_name)+'　'+esc(d.faculty)+'</small><h2>'+esc(d.department)+'</h2><div class="external'+(page==='notes'?' quick':'')+'">'+(/^https?:/.test(d.faculty_page)?'<a target="_blank" rel="noopener" href="'+esc(d.faculty_page)+'">'+(page==='notes'?'公式サイト':'学部公式ページ')+' ↗</a>':'')+'<a href="'+url+'" target="_blank" rel="noopener">'+(page==='notes'?'学科カタログ':'学部カタログ')+' ↗</a></div>'
- if(page==='notes'){detail(links);return}
+ const quick=page==='notes'||page==='deck'
+ const links='<small>'+esc(d.university_name)+'　'+esc(d.faculty)+'</small><h2>'+esc(d.department)+'</h2><div class="external'+(quick?' quick':'')+'">'+(/^https?:/.test(d.faculty_page)?'<a target="_blank" rel="noopener" href="'+esc(d.faculty_page)+'">'+(quick?'公式サイト':'学部公式ページ')+' ↗</a>':'')+'<a href="'+url+'" target="_blank" rel="noopener">'+(quick?'学科カタログ':'学部カタログ')+' ↗</a></div>'
+ if(quick){detail(links);return}
  detail(links+(d.items.length?'<h3>カリキュラムのキーワード</h3>':'<p>キーワードは未収録です。学部公式ページをご覧ください。</p>')+d.items.map(t=>'<details><summary>'+nameOf(t)+'</summary><p>'+esc(t.explanation)+'</p>'+chips(t.strengths)+'</details>').join(''));return}
  default:show(act)
  }
@@ -759,16 +774,6 @@ function artwork(t){
  const icons=fields(t).slice(0,4)
  const size=icons.length===1?84:42
  return '<div>'+icons.map(g=>'<img width="'+size+'" height="'+size+'" style="image-rendering:pixelated" loading="lazy" src="../'+esc(groups[g].icon)+'" alt="">').join('')+'</div>'
-}
-function departments(t){
- if(!t.parts)return t.depts.map(d=>dept(d)).join('')
- return fields(t).map(g=>{
-   const parts=t.parts.filter(p=>p.g===g)
-   const list=t.depts.filter(d=>d.group_id===g)
-   return '<details><summary>'+esc(groups[g].name)+'（'+list.length+'）</summary>'+
-     parts.map(p=>'<h3>'+nameOf(p)+'</h3><p>'+esc(p.explanation)+'</p>').join('')+
-     list.map(d=>dept(d,parts.filter(p=>p.depts.includes(d)).map(nameOf).join('・'))).join('')+'</details>'
- }).join('')
 }
 async function init(){
  const [cat,grp]=await Promise.all(['export/catalog','groups'].map(async p=>{const res=await fetch('../data/'+p+'.json');if(!res.ok)throw Error(p);return res.json()}))
