@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>よりみち学部帖｜学びを探す</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#faf8ef;color:#203653;font:15px/1.75 "Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;overflow-wrap:anywhere}button,a{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation}button{background:none;border:0;padding:9px;font-weight:700}button:hover,a:hover{color:#09756e}button:disabled{opacity:.4;cursor:default}button:active{transform:translateY(2px)}header,nav,.row,.brand,.action{display:flex;align-items:center;justify-content:space-between;gap:8px}header{max-width:1000px;margin:auto;padding:12px 20px}.brand{font-size:18px;letter-spacing:.06em;padding:0}.brand b{background:#18746d;color:#fff;width:31px;height:30px;display:grid;place-items:center;border-radius:7px}svg{width:21px;height:21px;vertical-align:middle;flex:none}nav button{font-size:13px;display:flex;align-items:center;gap:6px}nav .on{color:#126e66;background:#e0efe6;border-radius:12px}main{max-width:960px;margin:0 auto;padding:12px 18px 48px}.hero{overflow:hidden;position:relative;border-radius:24px;background:linear-gradient(#86cef7,#dcf5fc 55%);text-align:center;padding:40px 0 0}.hero canvas{display:block;width:100%;image-rendering:pixelated}.hero h1{font-family:"Yu Mincho","Hiragino Mincho ProN",serif;font-size:clamp(30px,5vw,49px);line-height:1.43;letter-spacing:.08em;margin:10px 0 0}.hero small{font-weight:bold;letter-spacing:.18em;color:#245772}.panel{width:min(92%,510px);margin:24px auto;text-align:center}.action{padding:15px 20px;border:1.5px solid #254056;border-radius:14px;box-shadow:0 3px #254056;margin:13px 0;background:white;width:100%;text-align:left}.primary{background:#ffce56;color:#203653;font-size:17px}.primary:hover{background:#ffdb83;color:#203653}.action span{flex:1}.muted,small{color:#52657a;font-size:13px}a{text-underline-offset:4px}.wrap{max-width:560px;margin:12px auto}.sheet{background:#fffefa;border:1px solid #d9dbd2;border-radius:22px;box-shadow:0 5px 0 #e8e6da;padding:24px;margin:14px 0 20px}h2{font-size:24px;line-height:1.5;margin:12px 0}h3{font-size:17px;margin:18px 0 6px}p{margin:9px 0 15px}.tag{color:#126b63;font-size:13px;font-weight:bold;letter-spacing:.06em}.chip{font-size:13px;background:#e1f1e9;color:#165e57;border-radius:8px;padding:5px 9px;margin:3px;display:inline-block}.choice{box-shadow:none;border-color:#d7dbd6;padding:10px 12px}.choice:hover{border-color:#16786d}.choice img{width:44px}.choice span{font-size:15px}.center{text-align:center}.art{width:94px;image-rendering:pixelated;margin:8px auto;display:block}.line{height:6px;border-radius:4px;background:#e5e4d9;margin:12px 0 24px}.line div{height:100%;border-radius:inherit;background:#248578}#card{touch-action:pan-y;user-select:none;position:relative}.row .action{justify-content:center;text-align:center;font-size:15px;margin:0;padding:13px 6px}.note{border-left:3px solid #e6b748;padding-left:12px;font-size:14px}.entry{display:block;text-align:left;width:100%;padding:14px 3px;border-bottom:1px dashed #bbc6c7}.entry small{display:block;font-weight:400}details{border-top:1px solid #ddd;padding:10px 0}summary{cursor:pointer;font-weight:bold}input,select{width:100%;padding:12px;font:inherit;color:inherit;border:1px solid #aab6b8;background:white;border-radius:10px;margin:4px 0}.warn{color:#a33923;text-align:center}#hint{font-weight:bold;min-height:25px;text-align:center;font-size:13px;margin:8px 0;color:#53667a}
+@media(max-width:600px){header{padding:15px 16px}.brand{font-size:16px}nav{gap:2px}nav button{font-size:12px;gap:4px;padding:7px}nav svg{width:18px}main{padding:4px 14px 28px}.hero{padding-top:35px;border-radius:19px}.hero canvas{width:160%;margin-left:-30%}.hero h1{font-size:clamp(25px,7.6vw,36px)}.panel{margin:20px auto;width:96%}.sheet{padding:19px}h2{font-size:21px}.wrap{margin:0 auto}.choice{margin:10px 0}.action{padding:14px}.hero small{font-size:12px}}
+@media(max-width:355px){.brand b{display:none}}
+
+:root{color-scheme:dark}
+body{background:#0c1425;color:#f3f1e9}
+.hero{background:linear-gradient(#111e43,#354476 49%,#bf7792 79%,#efaa74);border:1px solid #364867}
+.hero small,.muted,small,#hint{color:#b5c5db}
+.sheet,dialog,input,select,.choice{background:#17243b!important;color:#f3f1e9;border-color:#344661}
+.sheet{box-shadow:0 5px #070e1c}
+dialog::backdrop{background:#050916bb}
+dialog>div:first-child{background:#17243b!important}
+.action{background:#203350;border-color:#455879;box-shadow:0 3px #060d19}
+.primary{background:#ffcf70;border-color:#ffda94;color:#142039}
+.tag,button:hover,a:hover{color:#87e5d0}
+.chip,nav .on{background:#183f44;color:#94e9d2}
+.entry,details{border-color:#42536d}
+.warn{color:#ffb3a0}
+.art,.choice img{border-radius:12px}
+.choice{box-shadow:none}
+.note{border-color:#ffcf70}
+#card{overflow-wrap:anywhere}
+</style>
+<header></header><div class="warn" role="status"></div><main>学部カタログを読み込んでいます…</main>
+<script>
+const $=s=>document.querySelector(s), main=$('main')
+function icon(k){
+ const paths={book:'M12 6Q6 3 2 5V19Q7 17 12 20Q17 17 22 19V5Q17 3 12 6V20',heart:'M12 21L3 12C-2 4 8 0 12 7C16 0 26 4 21 12Z',arrow:'M4 12H20M13 5L20 12L13 19',star:'M12 2L15 9L22 12L15 15L12 22L9 15L2 12L9 9Z',search:'M17 17L22 22M18 10A8 8 0 1 1 2 10A8 8 0 1 1 18 10',undo:'M4 5V12H11M4 12Q8 3 16 7T18 20'}
+ return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="'+paths[k]+'"/></svg>'
+}
+// A seaside local train, painted on a low-resolution grid.
+function coast(){
+ const ctx=$('canvas').getContext('2d')
+ let seed=91
+ const rand=n=>Math.floor(((seed=seed*16807%2147483647)/2147483647)*n)
+ function r(x,y,w,h,c){ctx.fillStyle=c;ctx.fillRect(Math.floor(x),Math.floor(y),w,h)}
+ function oval(x,y,w,h,c){for(let j=-h;j<=h;j++){let a=Math.round(w*Math.sqrt(1-(j/h)**2));r(x-a,y+j,2*a+1,1,c)}}
+ const ink='#203c60',white='#fffcdf'
+ for(let i=0;i<90;i++)r(rand(340),rand(41),1,1,['#ffeec7','#adaecc','#f9d4b1'][rand(3)])
+ oval(207,17,10,10,'#ffdc8b')
+ oval(210,14,9,9,'#394774')
+ for(const [x,y,w] of [[80,21,38],[102,28,32],[224,37,29],[265,26,39],[138,45,26]]){
+   for(let j=0;j<8;j++)r(x+rand(w),y+rand(6),rand(20)+5,2,'#b77797')
+   r(x+10,y+7,w,1,'#ffb08b')
+ }
+ for(let x=0;x<340;x++){
+ let h=9+Math.sin(x/16)*5+Math.sin(x/8)*3+rand(2)
+ r(x,62-h,1,25,'#635b8b')
+ h=Math.max(0,Math.abs(x-185)/5+Math.sin(x/11)*4-10+rand(3))
+ r(x,63-h,1,Math.ceil(h)+2,'#353e71')
+ if(h>5)r(x,60-h,3,3,'#535584')}
+ r(0,62,340,40,'#214375');r(0,63,340,5,'#94628b')
+ for(let i=0;i<225;i++)r(rand(340),64+rand(34),1+rand(8),1,['#6685b1','#f3a57c','#172f5b'][rand(3)])
+ for(let i=0;i<42;i++)r(198+rand(18),63+rand(28),rand(7)+1,1,'#ffd796')
+ for(let x of [149,196,210]){r(x,71,7,2,ink);for(let j=1;j<7;j++)r(x+4-Math.floor(j/2),64+j,Math.floor(j/2),1,white)}
+ for(let x=0;x<340;x+=13){r(x,98,4,21,ink);r(x,102,1,17,'#618699')}
+ r(0,95,340,6,ink);r(0,96,340,2,'#a0a89e')
+ for(let x of [83,145,207]){
+ r(x+6,68,48,4,ink);r(x+1,71,59,22,ink);r(x,74,61,17,ink);r(x+2,73,57,18,'#ffbc43')
+ r(x+3,73,54,2,white);r(x+2,86,57,2,'#dc6743')
+ for(let i=0;i<6;i++){let a=x+4+i*9;r(a,76,7,8,ink);r(a+1,77,5,5,'#f69e4c');r(a+1,77,4,2,'#fff4ad');if(i===1||i===4)r(a,84,7,7,'#eb9630')}
+ r(x+7,93,11,2,ink);r(x+43,93,11,2,ink);r(x+57,86,2,2,white)}
+ for(let x of [58,180,302]){r(x,42,2,54,ink);r(x-6,45,14,2,ink);r(x-3,53,10,1,ink)}
+ for(let x=0;x<340;x++){r(x,46+5*Math.sin((x-58)*Math.PI/122)**2,1,1,ink);r(x,54,1,1,ink)}
+ for(let i=0;i<680;i++){let x=rand(340),y=114+rand(23)-Math.floor(Math.abs(x-170)*.135);oval(x,y,rand(8)+2,rand(6)+2,['#101c35','#14304b','#1e4556','#386569'][rand(4)])}
+ for(let i=0;i<430;i++){let x=rand(340);r(x,118+rand(17)-Math.abs(x-170)*.135,2,2,[white,'#ffd35d','#fc9873','#73ada1'][rand(4)])}
+}
+const quiz=[
+ ['知らない駅で降りた。最初にするのは？',['地名の由来を調べる','roots dig curious'],['地元の人におすすめを聞く','listen connect field'],['地図を見て街の形をつかむ','whole logic org'],['光のきれいな路地を撮る','beauty idea field']],
+ ['文化祭でカフェを開くなら？',['新しいレシピを試作する','try make curious'],['原価と売れそうな数を計算する','num precise future'],['みんなの得意を聞いて役割を決める','team lead listen'],['物語のある内装を考える','idea beauty cross']],
+ ['映画を観たあと、心に残るのは？',['脇役が言えなかったひと言','empathy listen grow'],['さりげなく置かれた伏線','dig logic precise'],['舞台の国の暮らしや習慣','abroad wide roots'],['結末を変える別のルール','doubt fair improve']],
+ ['図書室の空席が足りない。どうする？',['時間ごとに利用人数を記録する','num steady org'],['困っている人の声を集める','listen empathy fair'],['机を動かして配置を試す','make try improve'],['他の学校の工夫を探す','wide cross field']],
+ ['一日だけ、誰かに弟子入りできるなら？',['小さな変化を追い続ける研究者','curious dig steady'],['選手の可能性を引き出すコーチ','grow team empathy'],['世界を旅して記事を書く記者','abroad explain doubt'],['未来の街を描く設計者','future whole idea']]
+]
+const types=[
+ ['小さな謎の探偵','見過ごしそうな違和感を、納得できるまで追いかけたい。','dig curious doubt roots'],
+ ['しくみの読解者','ばらばらに見える出来事から、筋の通った説明を見つけたい。','logic num precise org steady'],
+ ['人の物語の聞き手','誰かの言葉や沈黙から、その人の背景を知りたい。','listen empathy grow connect team'],
+ ['境界を旅する人','違う場所の暮らしや考え方を行き来して、世界を広げたい。','wide cross abroad field'],
+ ['明日の編集者','全体を見渡し、もっと暮らしやすい仕組みを考えたい。','future whole fair lead improve'],
+ ['ひらめきの作り手','頭の中の風景を形にして、誰かに届けたい。','beauty idea make try explain']
+]
+const key='yorimichi.v1',topics=new Map(),groups={},runs=[]
+let db,ds,run,page='home',query='',group='',saved=true
+const esc=v=>String(v??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
+const btn=(label,act,cls='',id='')=>'<button class="'+cls+'" data-act="'+act+'" data-id="'+esc(id)+'">'+label+'</button>'
+const action=(label,act,cls='',id='',symbol='arrow')=>btn('<span>'+label+'</span>'+icon(symbol),act,'action '+cls,id)
+const img=(k,cls='art')=>'<img class="'+cls+'" alt="" src="../assets/strengths/'+k+'.png">'
+const chips=ks=>ks.map(k=>'<span class="chip">'+esc(db.strengths[k])+'</span>').join('')
+const nameOf=t=>esc(t.label)
+const likes=()=>run.history.filter(x=>x.like).map(x=>topics.get(x.id)).filter(Boolean)
+// Each pair has a shared question. The stronger side supplies the opening line.
+const pairs={
+ '01':['証拠を追う探偵','「なぜ？」を数字で確かめるなら、何を測ろう？'],
+ '02':['記憶の聞き手','古い写真を一枚選んで、写っていない話を誰に聞こう？'],
+ '03':['ルーツをたどる旅人','同じ昔話が、海を渡るとどう変わる？'],
+ '04':['常識を疑う改革者','学校のルールは、どんな困りごとから始まった？'],
+ '05':['実験好きな発明家','身近な道具を分解したら、次は何を作ってみたい？'],
+ '12':['人を読み解く観察者','アンケートの平均からこぼれた声を、どう拾おう？'],
+ '13':['世界を比べる地図職人','世界の街を家賃と通学時間で比べたら、何が見える？'],
+ '14':['暮らしの設計者','朝の混雑を減らすには、どこを変えると効きそう？'],
+ '15':['かたちの研究家','美しいと感じる形には、どんな規則が隠れている？'],
+ '23':['文化の通訳者','ほかの言葉に訳しにくい気持ちを、どう伝えよう？'],
+ '24':['居場所の企画者','初めて来た人も安心できる部室には、何が必要？'],
+ '25':['物語の表現者','友だちの思い出を短い映画にするなら、どんな一場面を撮ろう？'],
+ '34':['未来の街の案内人','旅先で出会った仕組みを地元で試すなら、何を変える？'],
+ '35':['異文化を結ぶ作り手','違う国の食卓をヒントに、新しいお弁当を作るなら？'],
+ '45':['明日を試すデザイナー','誰でも使いやすい券売機を、まず何で試作しよう？']
+}
+// Normalize for unequal chances to score across the five questions.
+// Under uniformly chosen answers, variances add across independent questions.
+const axes=types.map(([,line,ids],i)=>{
+ const keys=ids.split(' ')
+ let mean=0,variance=0
+ const scores=quiz.map(q=>{
+   const row=q.slice(1).map(([,tags])=>tags.split(' ').reduce((n,k,j)=>n+(keys.includes(k)?(j?1:2):0),0))
+   const m=row.reduce((a,b)=>a+b)/row.length
+   mean+=m
+   variance+=row.reduce((n,x)=>n+(x-m)**2,0)/row.length
+   return row
+ })
+ return {i,line,keys,mean,sd:Math.sqrt(variance),scores}
+})
+function getType(){
+ const [a,b]=axes.map(axis=>{
+   const total=run.answers.reduce((n,x,j)=>n+axis.scores[j][x-1],0)
+   return {...axis,value:(total-axis.mean)/axis.sd}
+ }).sort((a,b)=>b.value-a.value)
+ const [name,prompt]=pairs[[a.i,b.i].sort().join('')]
+ return {name,line:a.line,prompt,first:a.i,second:b.i}
+}
+function profile(adapt=false){
+ const weights={}
+ function add(k,n){weights[k]=(weights[k]||0)+n}
+ run.answers.forEach((a,i)=>quiz[i][a][1].split(' ').forEach((k,j)=>add(k,j?1:2)))
+ if(adapt)likes().forEach(t=>t.strengths.forEach(k=>add(k,2)))
+ return weights
+}
+function topKeys(adapt=false){let w=profile(adapt);return Object.keys(w).sort((a,b)=>w[b]-w[a])}
+function next(){
+ const w=profile(true),seen=new Set(run.history.map(x=>x.id)),recent=run.history.slice(-4).map(x=>topics.get(x.id)?.g)
+ const count={}
+ run.history.forEach(x=>{const g=topics.get(x.id)?.g;count[g]=(count[g]||0)+1})
+ const surprise=run.history.length%4===3
+ const type=getType(),focus=axes[run.history.length%2?type.second:type.first]
+ let best=-Infinity,id=null
+ for(const t of topics.values()){
+ if(seen.has(t.id))continue
+ const match=t.strengths.reduce((a,k)=>a+(w[k]||0),0)/Math.sqrt(t.strengths.length||1)
+ const affinity=t.strengths.some(k=>focus.keys.includes(k)&&w[k])?3:0
+ const score=(surprise?-match:match+affinity)+Math.random()*1.7-(count[t.g]||0)*2-(recent.includes(t.g)?1000:0)
+ if(score>best){best=score;id=t.id}
+ }
+ return id
+}
+function save(){
+ try{localStorage.setItem(key,JSON.stringify(runs));saved=true}catch{saved=false}
+ $('.warn').textContent=saved?'':'このブラウザでは保存できません。閉じると記録が消えます。'
+}
+function show(view){
+ page=view
+ if(run&&['quiz','result','deck'].includes(view)){run.stage=view;run.time=Date.now();save()}
+ $('header').innerHTML=btn('<b>'+icon('book')+'</b>よりみち学部帖','home','brand')+'<nav>'+btn(icon('search')+'学科一覧','all',view==='all'?'on':'')+btn(icon('heart')+'手帖','notes',view==='notes'?'on':'')+'</nav>'
+ main.innerHTML='<div class="wrap"></div>'
+ const box=$('.wrap')
+ if(view==='home'){
+ main.innerHTML='<section class="hero"><small>学びをめぐる、５つの質問</small><h1>きみの好奇心は、<br>どこへ向かう？</h1><canvas width="340" height="132" aria-label="海辺の鉄橋を渡る黄色い電車"></canvas></section><section class="panel"><p>いつもの自分に近い答えを選んで、<br>大学で学べることをのぞいてみよう。</p>'+action(runs.length?'新しくはじめる':'５問ではじめる','new','primary')+(runs.length?action('続きから　<small>'+summary(runs[0])+'</small>','resume','',0,'undo')+btn('保存した記録を見る（'+runs.length+'）','history'):'<small>約１分　・　このブラウザに自動保存</small>')+'<p class="muted">'+new Set(ds.map(d=>d.university)).size+'大学　／　'+ds.length+'の学科・専攻　　<a href="../">元の学部カタログ ↗</a></p></section>'
+ coast()
+ }else if(view==='quiz'){
+ const n=run.answers.length,q=quiz[n]
+ box.innerHTML='<div class="sheet"><div class="row"><strong class="tag">質問　'+(n+1)+' / '+quiz.length+'</strong>'+btn('入口へ','home','muted')+'</div><div class="line"><div style="width:'+((n+1)*20)+'%"></div></div><h2>'+q[0]+'</h2>'+q.slice(1).map(([label,t],i)=>btn(img(t.split(' ')[0],'')+'<span>'+label+'</span>', 'answer','action choice',i+1)).join('')+'</div>'+btn('← '+(n?'ひとつ戻る':'入口へ'),n?'back':'home')
+ }else if(view==='result'){
+ const t=getType(),keys=topKeys()
+ box.innerHTML='<div class="sheet center"><b class="tag">今日のあなたは</b>'+img(keys[0])+'<h2>'+t.name+'</h2><p>'+t.line+'</p><p class="note">'+t.prompt+'</p>'+chips(keys.slice(0,3))+'<p class="muted">５つの答えから、２つの興味を組み合わせました。<br>４枚に１枚は、少し遠い分野も出てきます。</p></div>'+action('学びのカードをめくる','deck','primary')+btn('← 最後の質問に戻る','back')
+ }else if(view==='deck'){
+ const t=topics.get(run.current)
+ box.innerHTML='<div class="row"><b class="tag">'+getType().name+' · '+(run.history.length+1)+'枚目</b>'+btn('♡ '+likes().length+' 件','notes')+'</div>'
+ if(!t){box.innerHTML+='<h2>すべてのカードを見ました</h2>'+action('手帖を開く','notes')+btn('入口へ','home');return}
+ const keys=topKeys(true).filter(k=>t.strengths.includes(k))
+ box.innerHTML+='<section class="sheet" id="card"><div class="center"><b class="tag">'+esc(groups[t.g].name)+'</b><img class="art" src="../'+esc(groups[t.g].icon)+'" alt=""><h2>'+nameOf(t)+'</h2></div><p>'+esc(t.explanation)+'</p>'+(t.social?'<p class="note">'+esc(t.social)+'</p>':'')+'<small>'+(run.history.length%4===3?'少し遠くへ、よりみち':keys.length?'あなたの興味と重なるところ':'ここで活かせる強み')+'</small><div>'+chips(keys.length?keys:t.strengths)+'</div>'+btn('学べる学科を見る（'+t.depts.length+'） →','topic','entry',t.id)+'</section><div id="hint">← 左右にスワイプ、またはボタンで選ぶ →</div><div class="row">'+btn('← 今はパス','pass','action')+btn('♡ 気になる →','like','action primary')+'</div><div class="row">'+(run.history.length?btn('↶ １枚戻す','undo'):'<span></span>')+btn('手帖で振り返る','notes')+'</div>'
+ swipe()
+ }else if(view==='notes'){
+ if(!run){box.innerHTML='<h2>わたしの手帖</h2><p>カードで「気になる」を選ぶと、ここに残ります。</p>'+action('５問ではじめる','new','primary');return}
+ const list=likes(),freq={}
+ list.forEach(t=>t.strengths.forEach(k=>freq[k]=(freq[k]||0)+1))
+ const common=Object.keys(freq).filter(k=>freq[k]>1).sort((a,b)=>freq[b]-freq[a])
+ const candidates=ds.map(d=>({d,ts:list.filter(t=>t.depts.includes(d))})).filter(x=>x.ts.length).sort((a,b)=>b.ts.length-a.ts.length)
+ box.innerHTML='<div class="row"><h2>わたしの手帖</h2>'+btn('記録を切り替える','history','muted')+'</div>'+(run.answers.length===5?'<b class="tag">'+getType().name+'</b>':'')+'<div class="sheet">'+(common.length?'<h3>何度も出会った強み</h3>'+chips(common.slice(0,4)):'')+'<h3>気になる学び　'+list.length+' 件</h3>'+(list.map(t=>btn(nameOf(t)+'<small>'+esc(groups[t.g].name)+' ・ '+t.depts.length+'学科</small>','topic','entry',t.id)).join('')||'<p>カードを右へ送ると、ここに残ります。</p>')+'</div>'+action('探索を続ける',run.stage,'primary')+(candidates.length?'<h3>選んだ学びがある学科（'+candidates.length+'）</h3>'+candidates.map(({d,ts})=>dept(d,ts.map(nameOf).join('・'))).join(''):'')+btn('入口へ','home')
+ }else if(view==='history'){
+ box.innerHTML='<h2>保存した記録</h2><p class="muted">このブラウザに保存しています。サイトデータを消すと記録も消えます。</p>'+runs.map((x,i)=>'<div class="row">'+btn(summary(x)+'<small>'+new Date(x.time).toLocaleString('ja-JP')+' ・ ♡ '+x.history.filter(h=>h.like).length+'件</small>','resume','entry',i)+btn('削除','delete','muted',i)+'</div>').join('')+action('新しくはじめる','new','primary')+btn('入口へ','home')
+ }else if(view==='all'){
+ box.innerHTML='<h2>学科一覧</h2><input type="search" aria-label="大学・学部・学科・学びを検索" placeholder="大学・学部・学科・学びを検索"><select aria-label="分野"><option value="">すべての分野</option>'+Object.values(groups).filter(g=>ds.some(d=>d.group_id===g.id)).map(g=>'<option value="'+esc(g.id)+'">'+esc(g.name)+'</option>').join('')+'</select><div id="matches"></div>'
+ $('input').value=query;$('select').value=group
+ $('input').oninput=$('select').onchange=search
+ search()
+ }
+ window.scrollTo(0,0)
+}
+function summary(x){return x.answers.length<5?'質問 '+(x.answers.length+1)+' / 5':x.stage==='result'?'興味のタイプ':(x.history.length+1)+'枚目から'}
+function dept(d,extra=''){return btn('<small>'+esc(d.university_name)+'　'+esc(d.faculty)+'</small>'+esc(d.department)+(extra?'<small>'+extra+'</small>':''),'dept','entry',ds.indexOf(d))}
+function search(){
+ query=$('input').value;group=$('select').value
+ const found=ds.filter(d=>(!group||group===d.group_id)&&d.search.includes(query.trim().toLowerCase()))
+ $('#matches').innerHTML='<p>'+found.length+'件</p>'+found.map(d=>dept(d)).join('')
+}
+function swipe(){
+ const card=$('#card')
+ let start
+ card.onpointerdown=e=>{
+ if(!e.isPrimary||e.target.closest('button')||e.button!==0)return
+ start=e.clientX;card.setPointerCapture(e.pointerId)
+ }
+ card.onpointermove=e=>{
+ if(start==null||!e.isPrimary)return
+ const x=e.clientX-start
+ card.style.transform='translateX('+x*.55+'px) rotate('+x/24+'deg)'
+ $('#hint').textContent=Math.abs(x)<55?'← 今はパス　　気になる →':x>0?'♡ 気になる':'← 今はパス'
+ }
+ card.onpointerup=e=>{
+ if(start==null||!e.isPrimary)return
+ const x=e.clientX-start;start=null
+ card.style.transform=''
+ if(Math.abs(x)>=55)choose(x>0)
+ }
+ card.onpointercancel=()=>{start=null;card.style.transform=''}
+}
+function choose(like){
+ run.history.push({id:run.current,like});run.current=next();show('deck')
+}
+function detail(html){
+ const el=document.createElement('dialog')
+ el.style='border:0;border-radius:20px;color:inherit;background:#fffefa;padding:20px;width:min(92%,540px);max-height:84dvh;overscroll-behavior:contain'
+ el.innerHTML='<div style="position:sticky;top:-20px;background:#fffefa;text-align:right">'+btn('閉じる ×','close')+'</div>'+html
+ document.body.append(el);el.onclose=()=>el.remove();el.showModal()
+}
+document.addEventListener('click',e=>{
+ const b=e.target.closest('[data-act]');if(!b)return
+ const {act,id}=b.dataset
+ switch(act){
+ case 'close':b.closest('dialog').close();return
+ case 'new':run={answers:[],history:[]};runs.unshift(run);show('quiz');return
+ case 'answer':run.answers.push(+id);if(run.answers.length===5){run.current=next();show('result')}else show('quiz');return
+ case 'back':run.answers.pop();show('quiz');return
+ case 'resume':run=runs.splice(+id,1)[0];runs.unshift(run);show(run.stage);return
+ case 'delete':if(confirm('この記録を削除しますか？')){runs.splice(+id,1);run=runs[0];save();show('history')}return
+ case 'pass':case 'like':choose(act==='like');return
+ case 'undo':run.current=run.history.pop().id;show('deck');return
+ case 'topic':{
+ const t=topics.get(id)
+ detail('<b class="tag">'+esc(groups[t.g].name)+'</b><h2>'+nameOf(t)+'</h2><p>'+esc(t.explanation)+'</p><p>'+esc(t.social)+'</p>'+chips(t.strengths)+'<h3>学べる学科・専攻</h3>'+t.depts.map(d=>dept(d)).join(''));return}
+ case 'dept':{
+ const d=ds[+id]
+ detail('<small>'+esc(d.university_name)+'　'+esc(d.faculty)+'</small><h2>'+esc(d.department)+'</h2>'+(/^https?:/.test(d.faculty_page)?'<a target="_blank" rel="noopener" href="'+esc(d.faculty_page)+'">学部公式ページ ↗</a>':'')+(d.items.length?'<h3>カリキュラムのキーワード</h3>':'<p>キーワードは未収録です。学部公式ページをご覧ください。</p>')+d.items.map(t=>'<details><summary>'+nameOf(t)+'</summary><p>'+esc(t.explanation)+'</p>'+chips(t.strengths)+'</details>').join(''));return}
+ default:show(act)
+ }
+})
+async function init(){
+ const [cat,grp]=await Promise.all(['export/catalog','groups'].map(async p=>{const res=await fetch('../data/'+p+'.json');if(!res.ok)throw Error(p);return res.json()}))
+ db=cat;ds=db.departments
+ for(const g of grp.groups)groups[g.id]=g
+ for(const d of ds){
+ const g=d.group_id
+ d.items=[]
+ for(const k of new Set(['features','shared_with_some','weak_features','group_base'].flatMap(a=>d[a]||[]))){
+ const id=g+'/'+k,info=db.glossary[g]?.[k]
+ if(!info?.explanation)continue
+ if(!topics.has(id))topics.set(id,{...info,id,g,depts:[],strengths:info.strengths||[]})
+ const t=topics.get(id);t.depts.push(d);d.items.push(t)
+ }
+ d.search=[d.university_name,d.faculty,d.department,groups[g]?.name,...d.items.map(t=>t.label)].join(' ').toLowerCase()
+ }
+ try{runs.push(...JSON.parse(localStorage.getItem(key)||'[]'))}catch{}
+ for(const x of runs){x.history=x.history.filter(h=>topics.has(h.id));run=x;if(x.stage==='deck'||x.stage==='result'){if(!topics.has(x.current))x.current=next()}}
+ run=runs[0];show('home')
+}
+init().catch(e=>{console.error(e);main.innerHTML='カタログを読み込めませんでした。<button onclick="location.reload()">再読み込み</button>　<a href="../">元のカタログへ</a>'})
+</script></html>
