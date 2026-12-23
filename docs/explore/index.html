@@ -82,7 +82,8 @@ body:has(dialog[open]){overflow:hidden}
 .saved-topic summary{list-style:none;display:flex;align-items:center;gap:10px;padding:13px 12px;line-height:1.5;min-height:54px;border-radius:12px}
 .saved-topic summary::-webkit-details-marker{display:none}
 .saved-topic summary:focus-visible{outline:2px solid #f7d581;outline-offset:2px}
-.saved-topic summary>span:first-child{flex:1;min-width:0}
+.saved-art{flex:none;width:44px;display:flex;flex-wrap:wrap;justify-content:center;line-height:0}
+.saved-topic summary>.saved-heading{flex:1;min-width:0}
 .saved-topic summary small{display:block;font-weight:400;font-size:12px;margin-top:3px}
 .fold-label{flex:none;display:flex;align-items:center;gap:6px;border:1px solid #537d83;color:#95ead8;background:#183f44;border-radius:8px;padding:6px 9px;font-size:12px}
 .fold-label::after{content:"";width:6px;height:6px;border:solid currentColor;border-width:0 2px 2px 0;transform:translateY(-2px) rotate(45deg)}
@@ -554,7 +555,7 @@ function savedTopic(t,inFeed=false){
    t.paths.map(path=>'<p><b>'+esc(groups[path.g].name)+' ｜ '+nameOf(path)+'</b><br>'+esc(path.explanation)+'</p>'+
      '<div class="saved-strengths">'+traitChips(path.strengths)+'</div>').join('')+'</details>':''
  const links=t.depts.map(d=>dept(d,t.paths?[...new Set(t.paths.filter(p=>p.depts.includes(d)).map(p=>p.label))].join('／'):''))
- return '<details class="saved-topic"><summary><span>'+heading+'</span>'+toggle+'</summary>'+
+ return '<details class="saved-topic"><summary>'+(inFeed?'':artwork(t,true))+'<span class="saved-heading">'+heading+'</span>'+toggle+'</summary>'+
    '<div class="saved-body">'+intro+sources+links.join('')+'</div></details>'
 }
 function renderNotebook(box){
@@ -852,10 +853,11 @@ function caption(t){
  const ids=fields(t)
  return ids.length>1?ids.length+'分野に広がる学び':esc(groups[ids[0]].name)
 }
-function artwork(t){
+function artwork(t,compact=false){
  const icons=fields(t).slice(0,4)
- const size=icons.length===1?84:42
- return '<div>'+icons.map(g=>'<img width="'+size+'" height="'+size+'" style="image-rendering:pixelated" loading="lazy" src="../'+esc(groups[g].icon)+'" alt="">').join('')+'</div>'
+ const size=(compact?44:84)/(icons.length===1?1:2)
+ const start=compact?'<span class="saved-art">':'<div>'
+ return start+icons.map(g=>'<img width="'+size+'" height="'+size+'" style="image-rendering:pixelated" loading="lazy" src="../'+esc(groups[g].icon)+'" alt="">').join('')+(compact?'</span>':'</div>')
 }
 async function init(){
  const [cat,grp]=await Promise.all(['export/catalog','groups'].map(async p=>{const res=await fetch('../data/'+p+'.json');if(!res.ok)throw Error(p);return res.json()}))
