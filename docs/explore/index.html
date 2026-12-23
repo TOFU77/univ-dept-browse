@@ -102,6 +102,13 @@ body:has(dialog[open]){overflow:hidden}
 .study :is(button,summary){scroll-margin-top:calc(var(--bar-height,190px) + env(safe-area-inset-top,0px))}
 .saved-strengths{display:flex;flex-wrap:wrap;gap:4px;margin:4px 0 12px}
 @media(max-height:450px){.feedbar>small{display:none}.feedbar .profile{max-height:28dvh}}
+
+.strength-frame .trait-switch{appearance:none;background:none;border:0;box-shadow:none;padding:0;width:100%;color:inherit;cursor:pointer}
+.trait-icon{display:none}
+main:has(.trait-switch):not(.text-traits) .strength-list{grid-template-columns:repeat(6,minmax(0,1fr));gap:3px}
+main:has(.trait-switch):not(.text-traits) .trait-icon{display:inline-block;width:40px;height:40px;vertical-align:middle;image-rendering:pixelated}
+main:has(.trait-switch):not(.text-traits) .strength-list .trait-icon{width:100%;max-width:48px;height:auto;justify-self:center}
+main:has(.trait-switch):not(.text-traits) .trait-icon+.chip{display:none}
 </style>
 <header></header><div class="warn" role="status"></div><main>学部カタログを読み込んでいます…</main>
 <script>
@@ -533,18 +540,19 @@ function show(view){
  }
  if(view!=='deck')window.scrollTo(0,0)
 }
+const traitChips=keys=>keys.map(k=>'<img class="trait-icon" src="../assets/strengths/'+esc(k)+'.png" alt="'+esc(db.strengths[k])+'">'+chips([k])).join('')
 function strengthFrame(){
  if(run.size!==12||run.answers.length!==12)return ''
- return '<div class="profile"><div class="strength-frame"><div class="row"><b class="tag">'+getType().name+'</b><small>わたしの強み</small></div><div class="strength-list">'+chips(topKeys().slice(0,6))+'</div></div></div>'
+ return '<div class="profile"><div class="strength-frame"><div class="row"><b class="tag">'+getType().name+'</b><small>わたしの強み</small></div><button class="strength-list trait-switch" data-act="traits" aria-label="強みをアイコンと文字で切り替える" aria-describedby="trait-items"><span id="trait-items" style="display:contents">'+traitChips(topKeys().slice(0,6))+'</span></button></div></div>'
 }
 function savedTopic(t,inFeed=false){
  const toggle='<span class="fold-label"><span class="expand-label">学科を見る</span><span class="collapse-label">閉じる</span></span>'
  const heading=inFeed?t.depts.length+'学科・専攻':nameOf(t)+'<small>'+t.depts.length+'学科・専攻</small>'
- const strengths=t.strengths.length?'<small>この学びで活かせる強み</small><div class="saved-strengths">'+chips(t.strengths)+'</div>':''
+ const strengths=t.strengths.length?'<small>この学びで活かせる強み</small><div class="saved-strengths">'+traitChips(t.strengths)+'</div>':''
  const intro=inFeed?'':'<p>'+esc(t.explanation)+'</p>'+strengths
  const sources=t.paths?'<details class="sources"><summary>元の科目と強みを見る（'+t.paths.length+'）</summary>'+
    t.paths.map(path=>'<p><b>'+esc(groups[path.g].name)+' ｜ '+nameOf(path)+'</b><br>'+esc(path.explanation)+'</p>'+
-     '<div class="saved-strengths">'+chips(path.strengths)+'</div>').join('')+'</details>':''
+     '<div class="saved-strengths">'+traitChips(path.strengths)+'</div>').join('')+'</details>':''
  const links=t.depts.map(d=>dept(d,t.paths?[...new Set(t.paths.filter(p=>p.depts.includes(d)).map(p=>p.label))].join('／'):''))
  return '<details class="saved-topic"><summary><span>'+heading+'</span>'+toggle+'</summary>'+
    '<div class="saved-body">'+intro+sources+links.join('')+'</div></details>'
@@ -611,7 +619,7 @@ function fillFeed(){
 function appendCard(id){
  const reason=recommendationPlan().reserved.get(id)
  const source=topics.get(id),t=displayTopic(source),keys=topKeys(true).filter(k=>t.strengths.includes(k))
- stream.insertAdjacentHTML('beforeend','<section class="sheet study"><div class="center"><b class="tag">'+caption(t)+'</b>'+artwork(t)+'<h2>'+nameOf(t)+'</h2></div><p>'+esc(t.explanation)+'</p>'+(t.social?'<p class="note">'+esc(t.social)+'</p>':'')+(t.paths&&source.label!==t.label?'<p class="note">'+nameOf(source)+'</p>':'')+'<small>'+(reason?'「'+esc(db.strengths[reason])+'」からのおすすめ':run.detours.includes(t.id)?'少し遠くへ、よりみち':keys.length?'あなたの興味と重なるところ':'ここで活かせる強み')+'</small><div>'+chips(keys.length?keys:t.strengths)+'</div>'+savedTopic(t,true)+'<div class="row">'+btn('← 捨てる','pass','action')+btn('♡ お気に入り →','like','action primary')+'</div></section>')
+ stream.insertAdjacentHTML('beforeend','<section class="sheet study"><div class="center"><b class="tag">'+caption(t)+'</b>'+artwork(t)+'<h2>'+nameOf(t)+'</h2></div><p>'+esc(t.explanation)+'</p>'+(t.social?'<p class="note">'+esc(t.social)+'</p>':'')+(t.paths&&source.label!==t.label?'<p class="note">'+nameOf(source)+'</p>':'')+'<small>'+(reason?'「'+esc(db.strengths[reason])+'」からのおすすめ':run.detours.includes(t.id)?'少し遠くへ、よりみち':keys.length?'あなたの興味と重なるところ':'ここで活かせる強み')+'</small><div>'+traitChips(keys.length?keys:t.strengths)+'</div>'+savedTopic(t,true)+'<div class="row">'+btn('← 捨てる','pass','action')+btn('♡ お気に入り →','like','action primary')+'</div></section>')
  const card=stream.lastElementChild
  card.dataset.topic=id
  swipe(card)
@@ -721,6 +729,7 @@ document.addEventListener('click',e=>{
  const b=e.target.closest('[data-act]');if(!b)return
  const {act,id}=b.dataset
  switch(act){
+ case 'traits':main.classList.toggle('text-traits');syncBarHeight();return
  case 'more':{
    if(page!=='deck'||exiting)return
    const start=run.queue.length
