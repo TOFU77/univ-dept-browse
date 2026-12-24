@@ -22,7 +22,21 @@
   "courses-tracks": "専修・コースに分かれて学ぶ",
   "child-studies": "児童学（発達・社会臨床・創造文化）",
   "childcare-training": "保育士・幼稚園教諭の養成（保育実習）",
-  "children-culture": "児童文化・児童文学・絵本"
+  "children-culture": "児童文化・児童文学・絵本",
+  "clinical-edu": "臨床教育と相談の心理学",
+  "special-needs": "特別支援教育",
+  "media-edu": "教育とメディア・学校図書館",
+  "edu-thought": "教育哲学・教育史",
+  "edu-society": "教育社会学・教育政策",
+  "career-counseling": "キャリアカウンセリングと生涯発達",
+  "org-hr": "組織・人材のマネジメント",
+  "arts-management": "地域文化とアートマネジメント",
+  "work-society": "労働市場と働き方",
+  "env-edu": "環境教育・国際理解・ボランティア学習",
+  "lesson-study": "授業研究・教育方法",
+  "women-edu": "女性教育の歴史と現在",
+  "edu-psych": "教育心理学・発達",
+  "body-edu": "身体教育学"
  },
  "departments": [
   {
@@ -85,7 +99,18 @@
    ],
    "reference": [],
    "note": null,
-   "source_url": "https://www.aoyama.ac.jp/wp-content/uploads/2026/03/2026授業要覧-教育人間科学部.pdf"
+   "source_url": "https://www.aoyama.ac.jp/wp-content/uploads/2026/03/2026授業要覧-教育人間科学部.pdf",
+   "core_tags": [
+    "clinical-edu",
+    "special-needs",
+    "media-edu",
+    "edu-thought",
+    "edu-society",
+    "lifelong-learning",
+    "intl-education",
+    "elementary-teacher"
+   ],
+   "core_source": "授業要覧の選択必修科目（A・B）と5コースの科目"
   },
   {
    "university": "rikkyo",
@@ -121,7 +146,12 @@
     "career-studies",
     "lifelong-learning",
     "experiential-learning",
-    "courses-tracks"
+    "courses-tracks",
+    "career-counseling",
+    "org-hr",
+    "arts-management",
+    "edu-society",
+    "work-society"
    ]
   },
   {
@@ -139,7 +169,16 @@
    ],
    "reference": [],
    "note": "文学部履修要覧（令和8年度入学者）の教育学科履修規定。",
-   "source_url": "https://www.univ.gakushuin.ac.jp/life/docs/2026%20%E5%AD%A6%E7%BF%92%E9%99%A2%E5%A4%A7%E5%AD%A6%203%E3%80%8C%E6%96%87%E5%AD%A6%E9%83%A8%20%E5%B1%A5%E4%BF%AE%E8%A6%81%E8%A6%A7%E3%80%8D.pdf"
+   "source_url": "https://www.univ.gakushuin.ac.jp/life/docs/2026%20%E5%AD%A6%E7%BF%92%E9%99%A2%E5%A4%A7%E5%AD%A6%203%E3%80%8C%E6%96%87%E5%AD%A6%E9%83%A8%20%E5%B1%A5%E4%BF%AE%E8%A6%81%E8%A6%A7%E3%80%8D.pdf",
+   "core_tags": [
+    "special-needs",
+    "env-edu",
+    "lesson-study",
+    "intl-education",
+    "lifelong-learning",
+    "edu-society"
+   ],
+   "core_source": "履修要覧の専門科目"
   },
   {
    "university": "jwu",
@@ -151,17 +190,30 @@
     "学校インターンシップ、教育フィールドワーク実践演習",
     "教育哲学、日本教育史、教育思想史"
    ],
-   "tags": [],
-   "reference": [],
-   "note": "科目ナンバリングの授業科目一覧から読んだ（必修の区別は載っていない）。一覧の先頭に並ぶ学科の基礎科目と、科目コードの分野の多さから分野を弱いタグにした。",
-   "source_url": null,
-   "weak_tags": [
+   "tags": [
     "research-methods-edu",
-    "edu-foundations",
-    "experiential-learning",
+    "seminar-4years",
     "seminar-thesis"
    ],
-   "source_note": "日本女子大学 科目ナンバリング（学科別の授業科目一覧、2026年度、ユーザー提供）"
+   "reference": [],
+   "note": "必修（教育学基礎演習、文献・質的・量的研究基礎演習、教育学演習Ⅰ・Ⅱ、卒業論文）と専門科目は、大学公開の開講科目一覧から読んだ。",
+   "source_url": "https://www3.jwu.ac.jp/fc/public/unvfile/academics/model/model_unv_63.pdf",
+   "weak_tags": [
+    "edu-foundations",
+    "experiential-learning"
+   ],
+   "source_note": "日本女子大学 科目ナンバリング（学科別の授業科目一覧、2026年度、ユーザー提供）",
+   "core_tags": [
+    "women-edu",
+    "edu-thought",
+    "edu-society",
+    "intl-education",
+    "lifelong-learning",
+    "elementary-teacher",
+    "special-needs",
+    "lesson-study"
+   ],
+   "core_source": "開講科目一覧の専門科目"
   },
   {
    "university": "jwu",
@@ -219,7 +271,16 @@
    ],
    "reference": [],
    "note": "5専修（基礎教育学、比較教育社会学、教育実践・政策学、教育心理学、身体教育学）。2025年度以前進学者の規則別表。",
-   "source_url": "https://www.p.u-tokyo.ac.jp/students/wp/wp-content/uploads/2026/03/2026requiredsubject1.pdf"
+   "source_url": "https://www.p.u-tokyo.ac.jp/students/wp/wp-content/uploads/2026/03/2026requiredsubject1.pdf",
+   "core_tags": [
+    "edu-thought",
+    "edu-society",
+    "lesson-study",
+    "edu-psych",
+    "body-edu",
+    "research-methods-edu"
+   ],
+   "core_source": "5コースの概論・コース科目"
   },
   {
    "university": "icu",

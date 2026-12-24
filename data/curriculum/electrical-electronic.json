@@ -34,7 +34,8 @@
   "research-project": "研究プロジェクト（学士課程の研究体験）",
   "biomed": "生体計測と医療機器",
   "circuits-design": "集積回路の設計",
-  "laser": "レーザーと光計測"
+  "laser": "レーザーと光計測",
+  "power": "電力工学・パワーエレクトロニクス"
  },
  "departments": [
   {
@@ -200,7 +201,20 @@
     "bio-life",
     "electronic-circuits",
     "signal-math"
-   ]
+   ],
+   "core_tags": [
+    "circuits",
+    "em",
+    "semiconductor",
+    "control",
+    "info-comm",
+    "programming",
+    "measurement",
+    "biomed",
+    "optics",
+    "power"
+   ],
+   "core_source": "選択必修・専門科目"
   },
   {
    "university": "aoyama",

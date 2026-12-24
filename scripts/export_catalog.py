@@ -71,15 +71,16 @@ for f in sorted(glob.glob(os.path.join(ROOT, "data/curriculum/*.features.json"))
             "university": d["university"], "university_name": unis.get(d["university"], {}).get("name"),
             "faculty": d["faculty"], "department": d["department"], "year": d.get("year"),
             "status": "required" if d.get("tags") else ("weak_only" if d.get("weak_tags") else "no_data"),
-            # 必修のない学科（weak_tags のみ）も、土台にあたる分野は「グループ共通の土台」に出す
-            "group_base": [x["concept"] for x in base if x["concept"] in ((d.get("tags") or d.get("weak_tags") or []) + (d.get("core_tags") or []))],
+            # 必修・選択必修・専門領域（weak_tags）のどれで登録していても、土台にあたる分野は「グループ共通の土台」に出す
+            "group_base": [x["concept"] for x in base if x["concept"] in d.get("tags", []) + (d.get("core_tags") or []) + (d.get("weak_tags") or [])],
             "features": [x["concept"] for x in ft.get("features", [])],
             # 選択必修・学科基幹の科目群から拾った特色（features の中で必修でないもの）
             "features_from_core": [x["concept"] for x in ft.get("features", []) if x.get("from") == "core"],
             "cross_features": [{"field": c["field"], "departments_with_field": c["departments_with_field"],
                                 "concepts": [x["concept"] for x in c["concepts"]]}
                                for c in cross.get(f'{d["university"]}|{d["faculty"]}|{d["department"]}', [])],
-            "weak_features": [x["concept"] for x in ft.get("weak_features", [])],
+            # 必修タグのある学科では weak_tags も features に入るので、同じ概念を二重に出さない
+            "weak_features": [x["concept"] for x in ft.get("weak_features", []) if x["concept"] not in {y["concept"] for y in ft.get("features", [])}],
             "standard_type": ft.get("standard_type", False) if d.get("tags") else None,
             # 弱いタグのうち土台・弱い特色に出ないものは「一部と共通」に出す（必修タグがある学科も同様。ICUのメジャーなど）
             "shared_with_some": [x["concept"] for x in ft.get("shared_with_some", [])] + [

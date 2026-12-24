@@ -34,7 +34,39 @@
   "clusters": "7つの科目群（クラスター）から学ぶ",
   "area-language": "地域研究と専門の外国語（言語専門科目）",
   "course-core": "コースごとの基礎論・基礎演習が必修（学科共通の必修はない）",
-  "integrated-seminar": "コースを越えた統合自然科学セミナー"
+  "integrated-seminar": "コースを越えた統合自然科学セミナー",
+  "env-human": "人間と環境の科学",
+  "health-welfare": "健康・医療・福祉の科学",
+  "info-cognition": "人間情報・認知科学",
+  "philosophy-history": "哲学・思想・歴史の探究",
+  "econ-business": "経済とビジネス",
+  "politics-peace": "政治・平和・国際関係",
+  "language-comm": "言語とコミュニケーション",
+  "arts-literature": "文学・芸術と表現",
+  "development": "国際協力・開発",
+  "asia-studies": "アジア地域研究",
+  "mideast-africa": "中東・アフリカ地域研究",
+  "civil-society": "市民社会・NGO・人の移動",
+  "society-anthropology": "社会学・文化人類学",
+  "art-visual": "美術史・視覚文化",
+  "religion-philosophy": "宗教・哲学",
+  "media-journalism": "メディア・ジャーナリズム",
+  "spatial-info": "空間情報学（地図データとGIS）",
+  "global-humanities": "グローバル人文学",
+  "citizenship": "シティズンシップ教育",
+  "linguistics-tesol": "言語学と英語教育（TESOL）",
+  "psychology-lib": "心理学（発達・社会・臨床）",
+  "japan-studies": "日本文化を世界から見る",
+  "sts-philosophy": "科学哲学・科学技術史",
+  "geography-space": "地理・空間の科学",
+  "info-math": "情報数理・情報工学",
+  "earth-life-system": "地球と生命のシステム",
+  "env-energy-studies": "国際環境学・エネルギー",
+  "math-phys-science": "数理科学・量子力学",
+  "matter-science": "物質の基礎科学",
+  "life-science": "分子・細胞の生命科学",
+  "cognitive-behavior": "認知・脳・行動の科学",
+  "sports-science": "スポーツと身体の科学"
  },
  "departments": [
   {
@@ -57,6 +89,12 @@
    "reference": [],
    "note": "人間環境科学科・健康福祉科学科・人間情報科学科の3学科（学部要項2025）。",
    "source_url": "https://www.waseda.jp/fhum/hum/assets/uploads/2025/03/19gakubuyoukou2025.pdf",
+   "core_tags": [
+    "env-human",
+    "health-welfare",
+    "info-cognition"
+   ],
+   "core_source": "3学科の専門分野",
    "features": [
     {
      "concept": "data-literacy",
@@ -75,6 +113,24 @@
      "label": "少人数のチュートリアル（英語の論文指導）",
      "departments_with_it": 2,
      "from": "required"
+    },
+    {
+     "concept": "env-human",
+     "label": "人間と環境の科学",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "health-welfare",
+     "label": "健康・医療・福祉の科学",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "info-cognition",
+     "label": "人間情報・認知科学",
+     "departments_with_it": 1,
+     "from": "core"
     }
    ],
    "weak_features": [],
@@ -100,11 +156,20 @@
    "tags": [
     "study-abroad-required",
     "english-medium",
-    "clusters"
+    "clusters",
+    "stats-ds"
    ],
    "reference": [],
    "note": "公開の学部概要ページによる。英語・基礎演習の必修科目名は未確認。",
    "source_url": "https://www.waseda.jp/fire/sils/about/overview/",
+   "core_tags": [
+    "philosophy-history",
+    "econ-business",
+    "politics-peace",
+    "language-comm",
+    "arts-literature"
+   ],
+   "core_source": "7つのクラスターの科目",
    "features": [
     {
      "concept": "clusters",
@@ -113,10 +178,28 @@
      "from": "required"
     },
     {
+     "concept": "stats-ds",
+     "label": "統計・データサイエンス・機械学習",
+     "departments_with_it": 2,
+     "from": "required"
+    },
+    {
      "concept": "study-abroad-required",
      "label": "海外留学が必修",
      "departments_with_it": 2,
      "from": "required"
+    },
+    {
+     "concept": "philosophy-history",
+     "label": "哲学・思想・歴史の探究",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "language-comm",
+     "label": "言語とコミュニケーション",
+     "departments_with_it": 2,
+     "from": "core"
     }
    ],
    "weak_features": [],
@@ -126,6 +209,21 @@
      "concept": "english-medium",
      "label": "授業のほとんどが英語",
      "departments_with_it": 4
+    },
+    {
+     "concept": "arts-literature",
+     "label": "文学・芸術と表現",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "econ-business",
+     "label": "経済とビジネス",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "politics-peace",
+     "label": "政治・平和・国際関係",
+     "departments_with_it": 8
     }
    ]
   },
@@ -145,12 +243,45 @@
    "reference": [],
    "note": null,
    "source_url": "https://piloti.sophia.ac.jp/assets/uploads/2026/03/c887e8dec1348492ddf4c44bab667a2a.pdf",
+   "core_tags": [
+    "politics-peace",
+    "development",
+    "asia-studies",
+    "mideast-africa",
+    "civil-society",
+    "society-anthropology"
+   ],
+   "core_source": "履修要覧の選択必修科目",
    "features": [
     {
      "concept": "global-studies-intro",
      "label": "グローバル・スタディーズ入門（国際関係・地域研究）",
      "departments_with_it": 1,
      "from": "required"
+    },
+    {
+     "concept": "civil-society",
+     "label": "市民社会・NGO・人の移動",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "mideast-africa",
+     "label": "中東・アフリカ地域研究",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "asia-studies",
+     "label": "アジア地域研究",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "development",
+     "label": "国際協力・開発",
+     "departments_with_it": 3,
+     "from": "core"
     }
    ],
    "weak_features": [],
@@ -160,6 +291,16 @@
      "concept": "seminar-thesis",
      "label": "ゼミ・卒業論文（研究）が必修",
      "departments_with_it": 6
+    },
+    {
+     "concept": "society-anthropology",
+     "label": "社会学・文化人類学",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "politics-peace",
+     "label": "政治・平和・国際関係",
+     "departments_with_it": 8
     }
    ]
   },
@@ -181,6 +322,15 @@
    "reference": [],
    "note": null,
    "source_url": "https://piloti.sophia.ac.jp/assets/uploads/2026/03/a5328ec6f6401503a3c4b6f70452265a.pdf",
+   "core_tags": [
+    "art-visual",
+    "arts-literature",
+    "religion-philosophy",
+    "econ-business",
+    "politics-peace",
+    "society-anthropology"
+   ],
+   "core_source": "3つの専攻の科目",
    "features": [
     {
      "concept": "thinking-processes",
@@ -193,6 +343,18 @@
      "label": "入学後にメジャー（専攻）を選ぶ",
      "departments_with_it": 2,
      "from": "required"
+    },
+    {
+     "concept": "art-visual",
+     "label": "美術史・視覚文化",
+     "departments_with_it": 3,
+     "from": "core"
+    },
+    {
+     "concept": "religion-philosophy",
+     "label": "宗教・哲学",
+     "departments_with_it": 3,
+     "from": "core"
     }
    ],
    "weak_features": [],
@@ -207,6 +369,26 @@
      "concept": "english-medium",
      "label": "授業のほとんどが英語",
      "departments_with_it": 4
+    },
+    {
+     "concept": "arts-literature",
+     "label": "文学・芸術と表現",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "econ-business",
+     "label": "経済とビジネス",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "society-anthropology",
+     "label": "社会学・文化人類学",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "politics-peace",
+     "label": "政治・平和・国際関係",
+     "departments_with_it": 8
     }
    ]
   },
@@ -238,12 +420,6 @@
      "from": "required"
     },
     {
-     "concept": "stats-ds",
-     "label": "統計・データサイエンス・機械学習",
-     "departments_with_it": 1,
-     "from": "required"
-    },
-    {
      "concept": "steam-lab",
      "label": "STEAM実験",
      "departments_with_it": 1,
@@ -252,6 +428,12 @@
     {
      "concept": "science-ethics-elsi",
      "label": "科学技術とELSI（倫理・法・社会）",
+     "departments_with_it": 2,
+     "from": "required"
+    },
+    {
+     "concept": "stats-ds",
+     "label": "統計・データサイエンス・機械学習",
      "departments_with_it": 2,
      "from": "required"
     }
@@ -283,6 +465,16 @@
    "reference": [],
    "note": null,
    "source_url": "https://www.aoyama.ac.jp/wp-content/uploads/2026/03/2026授業要覧-地球社会共生学部.pdf",
+   "core_tags": [
+    "media-journalism",
+    "spatial-info",
+    "society-anthropology",
+    "development",
+    "asia-studies",
+    "econ-business",
+    "politics-peace"
+   ],
+   "core_source": "専門基礎・専門応用科目",
    "features": [
     {
      "concept": "asia-study-abroad",
@@ -295,11 +487,51 @@
      "label": "海外留学が必修",
      "departments_with_it": 2,
      "from": "required"
+    },
+    {
+     "concept": "spatial-info",
+     "label": "空間情報学（地図データとGIS）",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "asia-studies",
+     "label": "アジア地域研究",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "media-journalism",
+     "label": "メディア・ジャーナリズム",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "development",
+     "label": "国際協力・開発",
+     "departments_with_it": 3,
+     "from": "core"
     }
    ],
    "weak_features": [],
    "standard_type": false,
-   "shared_with_some": []
+   "shared_with_some": [
+    {
+     "concept": "econ-business",
+     "label": "経済とビジネス",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "society-anthropology",
+     "label": "社会学・文化人類学",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "politics-peace",
+     "label": "政治・平和・国際関係",
+     "departments_with_it": 8
+    }
+   ]
   },
   {
    "university": "rikkyo",
@@ -313,12 +545,37 @@
     "tutorial-small",
     "leadership",
     "english-medium",
-    "seminar-thesis"
+    "seminar-thesis",
+    "global-humanities",
+    "citizenship",
+    "econ-business"
    ],
    "reference": [],
    "note": "英語で学ぶプログラム。2年次に留学。",
    "source_url": "https://www.rikkyo.ac.jp/about/disclosure/educational_policy/qo9edr000000hwt4-att/glap_department_01.pdf",
+   "core_tags": [
+    "politics-peace"
+   ],
+   "core_source": "選択科目",
    "features": [
+    {
+     "concept": "citizenship",
+     "label": "シティズンシップ教育",
+     "departments_with_it": 1,
+     "from": "required"
+    },
+    {
+     "concept": "econ-business",
+     "label": "経済とビジネス",
+     "departments_with_it": 1,
+     "from": "required"
+    },
+    {
+     "concept": "global-humanities",
+     "label": "グローバル人文学",
+     "departments_with_it": 1,
+     "from": "required"
+    },
     {
      "concept": "leadership",
      "label": "リーダーシップ科目",
@@ -344,6 +601,11 @@
      "concept": "seminar-thesis",
      "label": "ゼミ・卒業論文（研究）が必修",
      "departments_with_it": 6
+    },
+    {
+     "concept": "politics-peace",
+     "label": "政治・平和・国際関係",
+     "departments_with_it": 8
     }
    ]
   },
@@ -413,9 +675,52 @@
    "reference": [],
    "note": null,
    "source_url": "https://www.hosei.ac.jp/gis/shokai/curriculum/academic-skills-courses",
-   "features": [],
+   "core_tags": [
+    "arts-literature",
+    "linguistics-tesol",
+    "econ-business",
+    "politics-peace",
+    "society-anthropology",
+    "psychology-lib",
+    "media-journalism",
+    "art-visual",
+    "religion-philosophy"
+   ],
+   "core_source": "GISのCourse List",
+   "features": [
+    {
+     "concept": "linguistics-tesol",
+     "label": "言語学と英語教育（TESOL）",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "psychology-lib",
+     "label": "心理学（発達・社会・臨床）",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "media-journalism",
+     "label": "メディア・ジャーナリズム",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "art-visual",
+     "label": "美術史・視覚文化",
+     "departments_with_it": 3,
+     "from": "core"
+    },
+    {
+     "concept": "religion-philosophy",
+     "label": "宗教・哲学",
+     "departments_with_it": 3,
+     "from": "core"
+    }
+   ],
    "weak_features": [],
-   "standard_type": true,
+   "standard_type": false,
    "shared_with_some": [
     {
      "concept": "english-academic",
@@ -426,6 +731,26 @@
      "concept": "english-medium",
      "label": "授業のほとんどが英語",
      "departments_with_it": 4
+    },
+    {
+     "concept": "arts-literature",
+     "label": "文学・芸術と表現",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "econ-business",
+     "label": "経済とビジネス",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "society-anthropology",
+     "label": "社会学・文化人類学",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "politics-peace",
+     "label": "政治・平和・国際関係",
+     "departments_with_it": 8
     }
    ]
   },
@@ -490,6 +815,16 @@
    "reference": [],
    "note": "教養学部便覧Ⅱ（後期課程）2026の学科科目表（全学サイトの抜粋版、画像）から読んだ。必修はコースごとに決まっている。",
    "source_url": "https://www.u-tokyo.ac.jp/content/400283147.pdf",
+   "core_tags": [
+    "society-anthropology",
+    "art-visual",
+    "religion-philosophy",
+    "language-comm",
+    "politics-peace",
+    "arts-literature",
+    "japan-studies"
+   ],
+   "core_source": "学部便覧のコース別科目",
    "features": [
     {
      "concept": "area-language",
@@ -502,6 +837,30 @@
      "label": "コースごとの基礎論・基礎演習が必修（学科共通の必修はない）",
      "departments_with_it": 3,
      "from": "required"
+    },
+    {
+     "concept": "japan-studies",
+     "label": "日本文化を世界から見る",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "language-comm",
+     "label": "言語とコミュニケーション",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "art-visual",
+     "label": "美術史・視覚文化",
+     "departments_with_it": 3,
+     "from": "core"
+    },
+    {
+     "concept": "religion-philosophy",
+     "label": "宗教・哲学",
+     "departments_with_it": 3,
+     "from": "core"
     }
    ],
    "weak_features": [],
@@ -511,6 +870,21 @@
      "concept": "seminar-thesis",
      "label": "ゼミ・卒業論文（研究）が必修",
      "departments_with_it": 6
+    },
+    {
+     "concept": "arts-literature",
+     "label": "文学・芸術と表現",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "society-anthropology",
+     "label": "社会学・文化人類学",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "politics-peace",
+     "label": "政治・平和・国際関係",
+     "departments_with_it": 8
     }
    ]
   },
@@ -529,6 +903,14 @@
    "reference": [],
    "note": "教養学部便覧Ⅱ（後期課程）2026の学科科目表（全学サイトの抜粋版、画像）から読んだ。必修はコースごとに決まっている。",
    "source_url": "https://www.u-tokyo.ac.jp/content/400283147.pdf",
+   "core_tags": [
+    "sts-philosophy",
+    "geography-space",
+    "info-math",
+    "earth-life-system",
+    "env-energy-studies"
+   ],
+   "core_source": "学部便覧の5コースの科目",
    "features": [
     {
      "concept": "science-ethics-elsi",
@@ -541,6 +923,36 @@
      "label": "コースごとの基礎論・基礎演習が必修（学科共通の必修はない）",
      "departments_with_it": 3,
      "from": "required"
+    },
+    {
+     "concept": "earth-life-system",
+     "label": "地球と生命のシステム",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "env-energy-studies",
+     "label": "国際環境学・エネルギー",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "geography-space",
+     "label": "地理・空間の科学",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "info-math",
+     "label": "情報数理・情報工学",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "sts-philosophy",
+     "label": "科学哲学・科学技術史",
+     "departments_with_it": 1,
+     "from": "core"
     }
    ],
    "weak_features": [],
@@ -563,6 +975,14 @@
    "reference": [],
    "note": "教養学部便覧Ⅱ（後期課程）2026の学科科目表（全学サイトの抜粋版、画像）から読んだ。必修はコースごとに決まっている。",
    "source_url": "https://www.u-tokyo.ac.jp/content/400283147.pdf",
+   "core_tags": [
+    "math-phys-science",
+    "matter-science",
+    "life-science",
+    "cognitive-behavior",
+    "sports-science"
+   ],
+   "core_source": "学部便覧の5コースの科目",
    "features": [
     {
      "concept": "integrated-seminar",
@@ -575,6 +995,36 @@
      "label": "コースごとの基礎論・基礎演習が必修（学科共通の必修はない）",
      "departments_with_it": 3,
      "from": "required"
+    },
+    {
+     "concept": "cognitive-behavior",
+     "label": "認知・脳・行動の科学",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "life-science",
+     "label": "分子・細胞の生命科学",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "math-phys-science",
+     "label": "数理科学・量子力学",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "matter-science",
+     "label": "物質の基礎科学",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "sports-science",
+     "label": "スポーツと身体の科学",
+     "departments_with_it": 1,
+     "from": "core"
     }
    ],
    "weak_features": [],
@@ -602,6 +1052,12 @@
    "reference": [],
    "note": "ICUの学科はアーツ・サイエンス学科の1つで、これは学科ではなくメジャー（専修分野）。2年次末までに選ぶ。必修は全学共通のものをタグにし、メジャーの分野（メジャー紹介ページ）を弱いタグにした。",
    "source_url": "https://www.icu.ac.jp/academics/undergraduate/major/major29/index.html",
+   "core_tags": [
+    "politics-peace",
+    "development",
+    "society-anthropology"
+   ],
+   "core_source": "メジャーの基礎科目・専攻科目",
    "features": [
     {
      "concept": "christianity",
@@ -626,6 +1082,12 @@
      "label": "グローバル・スタディーズ入門（国際関係・地域研究）",
      "departments_with_it": 2,
      "from": "core"
+    },
+    {
+     "concept": "development",
+     "label": "国際協力・開発",
+     "departments_with_it": 3,
+     "from": "core"
     }
    ],
    "weak_features": [
@@ -646,6 +1108,16 @@
      "concept": "seminar-thesis",
      "label": "ゼミ・卒業論文（研究）が必修",
      "departments_with_it": 6
+    },
+    {
+     "concept": "society-anthropology",
+     "label": "社会学・文化人類学",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "politics-peace",
+     "label": "政治・平和・国際関係",
+     "departments_with_it": 8
     }
    ]
   }
@@ -662,15 +1134,19 @@
    "course-core": 3,
    "major-choice-later": 2,
    "science-ethics-elsi": 2,
+   "stats-ds": 2,
    "study-abroad-required": 2,
    "tutorial-small": 2,
    "area-language": 1,
    "asia-study-abroad": 1,
    "christianity": 1,
+   "citizenship": 1,
    "clusters": 1,
    "cross-discipline-ge": 1,
    "data-literacy": 1,
+   "econ-business": 1,
    "econ-issues-world": 1,
+   "global-humanities": 1,
    "global-studies-intro": 1,
    "human-sciences-intro": 1,
    "info-law": 1,
@@ -681,7 +1157,6 @@
    "programming-required": 1,
    "science-communication": 1,
    "seminar-4years": 1,
-   "stats-ds": 1,
    "steam-lab": 1,
    "thinking-processes": 1
   }

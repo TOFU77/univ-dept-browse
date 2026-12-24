@@ -30,7 +30,9 @@
   "colloquium": "輪講",
   "seminar-thesis": "卒業研究が必修",
   "research-project": "研究プロジェクト（学士課程の研究体験）",
-  "biomed": "生体計測と医療機器"
+  "biomed": "生体計測と医療機器",
+  "neuro-dev": "神経科学・発生生物学",
+  "medicinal-chem": "医薬品化学"
  },
  "departments": [
   {
@@ -81,7 +83,12 @@
    ],
    "reference": [],
    "note": "日吉（1・2年）の履修案内にある2年次の学科必修だけで判断（3・4年次の必修一覧は公開資料で見つからず）。全学科で基礎教育科目28単位と英語・もう1言語が必修。",
-   "source_url": "https://www.students.keio.ac.jp/hy/class/registration/files/h_rikou.pdf"
+   "source_url": "https://www.students.keio.ac.jp/hy/class/registration/files/h_rikou.pdf",
+   "core_tags": [
+    "biochem",
+    "biomed"
+   ],
+   "core_source": "専門基礎・専門科目"
   },
   {
    "university": "tus",
@@ -96,16 +103,25 @@
    "tags": [
     "bio-lab",
     "genetics",
-    "seminar-thesis"
+    "seminar-thesis",
+    "molecular-bio",
+    "biochem",
+    "cell-bio",
+    "microbiology",
+    "bioinformatics",
+    "chem-basics",
+    "physics-math-basics",
+    "organism-bio"
    ],
    "reference": [],
    "note": "創域理工学部。科目系統図（画像）から読み取り。講義の多くは選択必修で、実験が必修の中心。",
    "source_url": "https://www.tus.ac.jp/academics/subject_system/files/riko_app_bio_fac_system_2026.pdf",
-   "weak_tags": [
-    "molecular-bio",
-    "biochem",
-    "chem-basics"
-   ]
+   "weak_tags": [],
+   "core_tags": [
+    "protein-genome",
+    "neuro-dev"
+   ],
+   "core_source": "科目系統図の選択必修科目"
   },
   {
    "university": "tus",
@@ -330,9 +346,17 @@
    "core_tags": [
     "chem-basics",
     "biochem",
-    "molecular-bio"
+    "molecular-bio",
+    "cell-bio",
+    "genetics",
+    "physiology",
+    "microbiology",
+    "bioinformatics",
+    "protein-genome",
+    "neuro-dev",
+    "medicinal-chem"
    ],
-   "core_source": "系専門科目の選択必修（物理化学第一・生物化学第一・分子生物学第一）"
+   "core_source": "系専門科目の選択必修（物理化学第一・生物化学第一・分子生物学第一）／学修案内の系専門科目"
   },
   {
    "university": "icu",

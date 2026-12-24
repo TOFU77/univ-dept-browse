@@ -20,7 +20,12 @@
   "biodiversity": "生物多様性とネイチャーポジティブ",
   "ocean": "海洋観測",
   "offshore": "海底資源と海のエネルギー",
-  "forest": "森林と地域の資源管理"
+  "forest": "森林と地域の資源管理",
+  "env-law": "環境法・環境政策",
+  "env-economics": "環境経済・環境経営",
+  "env-humanities": "環境人類学・環境倫理・環境史",
+  "local-revitalization": "地域づくりと地方創生",
+  "development": "国際協力・開発"
  },
  "departments": [
   {
@@ -137,14 +142,56 @@
    "weak_tags": [
     "fieldstudy",
     "sustainability-policy",
-    "courses-tracks"
+    "courses-tracks",
+    "env-law",
+    "env-economics",
+    "env-humanities",
+    "local-revitalization",
+    "development",
+    "climate-carbon",
+    "biodiversity"
    ],
    "features": [],
    "weak_features": [
     {
+     "concept": "climate-carbon",
+     "label": "気候変動とカーボンニュートラル",
+     "departments_with_it": 1
+    },
+    {
      "concept": "courses-tracks",
      "label": "コースに分かれて学ぶ",
      "departments_with_it": 1
+    },
+    {
+     "concept": "development",
+     "label": "国際協力・開発",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "env-economics",
+     "label": "環境経済・環境経営",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "env-humanities",
+     "label": "環境人類学・環境倫理・環境史",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "env-law",
+     "label": "環境法・環境政策",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "local-revitalization",
+     "label": "地域づくりと地方創生",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "biodiversity",
+     "label": "生物多様性とネイチャーポジティブ",
+     "departments_with_it": 2
     },
     {
      "concept": "sustainability-policy",
@@ -211,7 +258,7 @@
     {
      "concept": "biodiversity",
      "label": "生物多様性とネイチャーポジティブ",
-     "departments_with_it": 1
+     "departments_with_it": 2
     },
     {
      "concept": "env-fieldstudy",

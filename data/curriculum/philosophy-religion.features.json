@@ -22,7 +22,11 @@
   "aesthetics": "美学",
   "classical-language": "古典語（ラテン語など）",
   "logic": "論理学",
-  "history-of-thought": "思想史"
+  "history-of-thought": "思想史",
+  "comparative-religion": "比較宗教学・宗教と社会",
+  "christian-arts": "キリスト教の美術・音楽",
+  "art-history": "美学美術史",
+  "comparative-thought": "比較思想"
  },
  "departments": [
   {
@@ -165,9 +169,56 @@
    "reference": [],
    "note": null,
    "source_url": "https://www.rikkyo.ac.jp/about/disclosure/educational_policy/qo9edr000000e4pn-att/arts_department_01.pdf",
-   "features": [],
+   "core_tags": [
+    "bible",
+    "church-history",
+    "christian-ethics",
+    "classical-language",
+    "history-of-thought",
+    "comparative-religion",
+    "christian-arts"
+   ],
+   "core_source": "カリキュラム・マップの選択科目",
+   "features": [
+    {
+     "concept": "christian-arts",
+     "label": "キリスト教の美術・音楽",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "comparative-religion",
+     "label": "比較宗教学・宗教と社会",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "bible",
+     "label": "聖書（旧約・新約）概説",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "christian-ethics",
+     "label": "キリスト教倫理",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "church-history",
+     "label": "キリスト教の歴史",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "classical-language",
+     "label": "古典語（ラテン語など）",
+     "departments_with_it": 2,
+     "from": "core"
+    }
+   ],
    "weak_features": [],
-   "standard_type": true,
+   "standard_type": false,
    "shared_with_some": [
     {
      "concept": "christianity-intro",
@@ -177,6 +228,11 @@
     {
      "concept": "intro-seminar",
      "label": "1年次の少人数演習（導入演習・基礎演習）",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "history-of-thought",
+     "label": "思想史",
      "departments_with_it": 3
     }
    ]
@@ -255,12 +311,44 @@
    "reference": [],
    "note": "哲学科は哲学系と美学美術史系に分かれ、ここは哲学系の規定。",
    "source_url": "https://www.univ.gakushuin.ac.jp/life/docs/2026%20%E5%AD%A6%E7%BF%92%E9%99%A2%E5%A4%A7%E5%AD%A6%203%E3%80%8C%E6%96%87%E5%AD%A6%E9%83%A8%20%E5%B1%A5%E4%BF%AE%E8%A6%81%E8%A6%A7%E3%80%8D.pdf",
+   "core_tags": [
+    "aesthetics",
+    "logic",
+    "philosophy-intro",
+    "art-history",
+    "comparative-thought"
+   ],
+   "core_source": "履修要覧の2つの系の科目",
    "features": [
     {
      "concept": "history-of-thought",
      "label": "思想史",
      "departments_with_it": 1,
      "from": "required"
+    },
+    {
+     "concept": "art-history",
+     "label": "美学美術史",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "comparative-thought",
+     "label": "比較思想",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "aesthetics",
+     "label": "美学",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "logic",
+     "label": "論理学",
+     "departments_with_it": 2,
+     "from": "core"
     }
    ],
    "weak_features": [],
@@ -275,6 +363,11 @@
      "concept": "intro-seminar",
      "label": "1年次の少人数演習（導入演習・基礎演習）",
      "departments_with_it": 3
+    },
+    {
+     "concept": "philosophy-intro",
+     "label": "哲学概論・哲学入門",
+     "departments_with_it": 4
     }
    ]
   },
@@ -298,14 +391,7 @@
    "reference": [],
    "note": "ICUの学科はアーツ・サイエンス学科の1つで、これは学科ではなくメジャー（専修分野）。2年次末までに選ぶ。必修は全学共通のものをタグにし、メジャーの分野（メジャー紹介ページ）を弱いタグにした。",
    "source_url": "https://www.icu.ac.jp/academics/undergraduate/major/major04/index.html",
-   "features": [
-    {
-     "concept": "history-of-thought",
-     "label": "思想史",
-     "departments_with_it": 2,
-     "from": "core"
-    }
-   ],
+   "features": [],
    "weak_features": [
     {
      "concept": "history-of-thought",
@@ -313,7 +399,7 @@
      "departments_with_it": 2
     }
    ],
-   "standard_type": false,
+   "standard_type": true,
    "shared_with_some": [
     {
      "concept": "christianity-intro",
@@ -326,9 +412,14 @@
      "departments_with_it": 3
     },
     {
+     "concept": "history-of-thought",
+     "label": "思想史",
+     "departments_with_it": 3
+    },
+    {
      "concept": "philosophy-intro",
      "label": "哲学概論・哲学入門",
-     "departments_with_it": 3
+     "departments_with_it": 4
     }
    ]
   }

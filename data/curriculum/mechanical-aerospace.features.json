@@ -32,7 +32,10 @@
   "research-project": "研究プロジェクト（学士課程の研究体験）",
   "navigation": "航海と操船",
   "ship-control": "船の運動と制御",
-  "marine-power": "船を動かす機関と電力"
+  "marine-power": "船を動かす機関と電力",
+  "power-energy": "電力とエネルギーの工学",
+  "quantum-devices": "量子力学と光・電子デバイス",
+  "biomech": "生体機械工学"
  },
  "departments": [
   {
@@ -231,9 +234,36 @@
    "reference": [],
    "note": "機械・電気電子・物理をまたぐ学科で、専門は群・系の選択で決まる。",
    "source_url": "https://piloti.sophia.ac.jp/assets/uploads/2026/03/726c373f027a5599252936fa4228a898.pdf",
-   "features": [],
+   "core_tags": [
+    "mech-4",
+    "electrical-basics",
+    "design-drawing",
+    "power-energy",
+    "quantum-devices"
+   ],
+   "core_source": "履修要覧の選択必修科目（1群・2群）",
+   "features": [
+    {
+     "concept": "power-energy",
+     "label": "電力とエネルギーの工学",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "quantum-devices",
+     "label": "量子力学と光・電子デバイス",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "electrical-basics",
+     "label": "電気工学の基礎も必修",
+     "departments_with_it": 3,
+     "from": "core"
+    }
+   ],
    "weak_features": [],
-   "standard_type": true,
+   "standard_type": false,
    "shared_with_some": [
     {
      "concept": "intro-overview",
@@ -693,14 +723,69 @@
    "reference": [],
    "note": "工学部便覧2026の「工学部専門科目 配当表」（全学サイトで公開）の◎（必修）から読んだ。○（限定選択）は含めない。",
    "source_url": "https://www.u-tokyo.ac.jp/content/400283135.pdf",
-   "features": [],
+   "core_tags": [
+    "mech-4",
+    "control",
+    "materials",
+    "mechatronics",
+    "machining",
+    "heat-transfer",
+    "math-basics",
+    "programming",
+    "biomech"
+   ],
+   "core_source": "学部便覧の限定選択科目",
+   "features": [
+    {
+     "concept": "biomech",
+     "label": "生体機械工学",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "mechatronics",
+     "label": "メカトロニクス",
+     "departments_with_it": 3,
+     "from": "core"
+    }
+   ],
    "weak_features": [],
-   "standard_type": true,
+   "standard_type": false,
    "shared_with_some": [
     {
      "concept": "pbl",
      "label": "プロジェクト型学習（PBL）",
      "departments_with_it": 5
+    },
+    {
+     "concept": "heat-transfer",
+     "label": "伝熱工学・熱物質移動",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "control",
+     "label": "制御工学",
+     "departments_with_it": 7
+    },
+    {
+     "concept": "machining",
+     "label": "加工・工作実習",
+     "departments_with_it": 8
+    },
+    {
+     "concept": "materials",
+     "label": "機械材料",
+     "departments_with_it": 8
+    },
+    {
+     "concept": "programming",
+     "label": "計算機・プログラミング",
+     "departments_with_it": 8
+    },
+    {
+     "concept": "math-basics",
+     "label": "工学のための数学（微積・線形・応用解析）",
+     "departments_with_it": 9
     }
    ]
   },
@@ -837,13 +922,13 @@
     {
      "concept": "electrical-basics",
      "label": "電気工学の基礎も必修",
-     "departments_with_it": 2,
+     "departments_with_it": 3,
      "from": "core"
     },
     {
      "concept": "mechatronics",
      "label": "メカトロニクス",
-     "departments_with_it": 2,
+     "departments_with_it": 3,
      "from": "core"
     },
     {
@@ -869,17 +954,17 @@
     {
      "concept": "heat-transfer",
      "label": "伝熱工学・熱物質移動",
-     "departments_with_it": 4
+     "departments_with_it": 5
     },
     {
      "concept": "control",
      "label": "制御工学",
-     "departments_with_it": 6
+     "departments_with_it": 7
     },
     {
      "concept": "materials",
      "label": "機械材料",
-     "departments_with_it": 7
+     "departments_with_it": 8
     }
    ]
   },
@@ -1017,7 +1102,7 @@
     {
      "concept": "machining",
      "label": "加工・工作実習",
-     "departments_with_it": 7
+     "departments_with_it": 8
     }
    ]
   }

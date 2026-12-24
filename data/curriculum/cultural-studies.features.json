@@ -24,7 +24,14 @@
   "language-culture": "言語文化",
   "intl-society": "国際社会",
   "multilingual": "多文化協働と地域調査",
-  "japanese-l2": "日本語を第二言語として教える"
+  "japanese-l2": "日本語を第二言語として教える",
+  "cultural-complexity": "文化の複合性と越境",
+  "pop-culture": "ポップカルチャー研究",
+  "urban-community": "都市とコミュニティの社会学",
+  "migration": "移民・エスニシティとグローバル化",
+  "env-info-society": "環境社会学・情報社会論",
+  "ds-society": "社会のデータサイエンス",
+  "gender": "ジェンダー・セクシュアリティ"
  },
  "departments": [
   {
@@ -44,6 +51,14 @@
    "reference": [],
    "note": "学部要項はログインが必要で、公開ページで確認できたのは外国語と学部共通科目の要件。",
    "source_url": "https://prj-edu-culture.w.waseda.jp/curriculum.html",
+   "core_tags": [
+    "language-culture",
+    "representation-culture",
+    "info-culture",
+    "cultural-complexity",
+    "pop-culture"
+   ],
+   "core_source": "学科の専門科目",
    "features": [
     {
      "concept": "cross-discipline",
@@ -56,11 +71,41 @@
      "label": "英語以外の外国語が必修",
      "departments_with_it": 2,
      "from": "required"
+    },
+    {
+     "concept": "cultural-complexity",
+     "label": "文化の複合性と越境",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "info-culture",
+     "label": "情報文化",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "language-culture",
+     "label": "言語文化",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "pop-culture",
+     "label": "ポップカルチャー研究",
+     "departments_with_it": 2,
+     "from": "core"
     }
    ],
    "weak_features": [],
    "standard_type": false,
-   "shared_with_some": []
+   "shared_with_some": [
+    {
+     "concept": "representation-culture",
+     "label": "表象文化",
+     "departments_with_it": 3
+    }
+   ]
   },
   {
    "university": "rikkyo",
@@ -80,6 +125,15 @@
    "reference": [],
    "note": null,
    "source_url": "https://www.rikkyo.ac.jp/about/disclosure/educational_policy/qo9edr000000enw1-att/sociology_department_02.pdf",
+   "core_tags": [
+    "urban-community",
+    "migration",
+    "env-info-society",
+    "ds-society",
+    "gender",
+    "pop-culture"
+   ],
+   "core_source": "カリキュラム・マップの領域別選択科目",
    "features": [
     {
      "concept": "social-research",
@@ -98,6 +152,42 @@
      "label": "1年次の少人数演習（導入演習・基礎演習）",
      "departments_with_it": 2,
      "from": "required"
+    },
+    {
+     "concept": "ds-society",
+     "label": "社会のデータサイエンス",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "env-info-society",
+     "label": "環境社会学・情報社会論",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "gender",
+     "label": "ジェンダー・セクシュアリティ",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "migration",
+     "label": "移民・エスニシティとグローバル化",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "urban-community",
+     "label": "都市とコミュニティの社会学",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "pop-culture",
+     "label": "ポップカルチャー研究",
+     "departments_with_it": 2,
+     "from": "core"
     }
    ],
    "weak_features": [],
@@ -214,18 +304,12 @@
     {
      "concept": "info-culture",
      "label": "情報文化",
-     "departments_with_it": 1,
+     "departments_with_it": 2,
      "from": "core"
     },
     {
      "concept": "language-culture",
      "label": "言語文化",
-     "departments_with_it": 1,
-     "from": "core"
-    },
-    {
-     "concept": "representation-culture",
-     "label": "表象文化",
      "departments_with_it": 2,
      "from": "core"
     }
@@ -247,6 +331,11 @@
     {
      "concept": "intl-society",
      "label": "国際社会",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "representation-culture",
+     "label": "表象文化",
      "departments_with_it": 3
     }
    ]
@@ -281,12 +370,6 @@
      "label": "英語以外の外国語が必修",
      "departments_with_it": 2,
      "from": "required"
-    },
-    {
-     "concept": "representation-culture",
-     "label": "表象文化",
-     "departments_with_it": 2,
-     "from": "core"
     }
    ],
    "weak_features": [],
@@ -295,6 +378,11 @@
     {
      "concept": "intro-seminar",
      "label": "1年次の少人数演習（導入演習・基礎演習）",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "representation-culture",
+     "label": "表象文化",
      "departments_with_it": 3
     },
     {

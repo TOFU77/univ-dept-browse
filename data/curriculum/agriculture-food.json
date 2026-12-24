@@ -30,7 +30,12 @@
   "marine-life": "海の生き物の野外観察",
   "fish-processing": "水産食品の加工と保存",
   "forest": "森林と地域の資源管理",
-  "veterinary": "動物の病気の診断と予防"
+  "veterinary": "動物の病気の診断と予防",
+  "env-resource-econ": "環境・資源の経済学",
+  "food-business": "食ビジネスとフードシステム",
+  "rural-society": "農村社会と地域づくり",
+  "intl-agri": "国際農業と食料貿易",
+  "sericulture-insects": "蚕糸学・昆虫利用学"
  },
  "departments": [
   {
@@ -116,9 +121,15 @@
    "reference": [],
    "note": "ガイドブックの「必」欄と学生の声（必修科目が少ない）から。",
    "source_url": "https://www.meiji.ac.jp/koho/guidebook/undergraduate/2027_06_agri.pdf",
-   "weak_tags": [
-    "food-policy"
-   ]
+   "weak_tags": [],
+   "core_tags": [
+    "food-policy",
+    "env-resource-econ",
+    "food-business",
+    "rural-society",
+    "intl-agri"
+   ],
+   "core_source": "専攻科目（食と農・環境と資源の分野）"
   },
   {
    "university": "jwu",
@@ -205,9 +216,14 @@
    "source_url": "https://www.u-tokyo.ac.jp/content/400283145.pdf",
    "core_tags": [
     "soil-nutrition",
-    "agri-chem"
+    "agri-chem",
+    "microbiology",
+    "food-science",
+    "crop-horticulture",
+    "forest",
+    "animal-science"
    ],
-   "core_source": "専修ごとの選択必修（環境土壌学・土壌生態学・生物無機化学・生物化学など）"
+   "core_source": "専修ごとの選択必修（環境土壌学・土壌生態学・生物無機化学・生物化学など）／農学基礎・課程専門・専修の科目"
   },
   {
    "university": "utokyo",
@@ -233,7 +249,13 @@
    ],
    "reference": [],
    "note": "農学部便覧2026（全学サイトの一部掲載版）の専修ごとの授業科目表の◎（必修）から読んだ。課程の中で専修ごとに必修が違うので、どの専修にも共通する型を中心にタグにした。",
-   "source_url": "https://www.u-tokyo.ac.jp/content/400283145.pdf"
+   "source_url": "https://www.u-tokyo.ac.jp/content/400283145.pdf",
+   "core_tags": [
+    "forest",
+    "intl-agri",
+    "crop-horticulture"
+   ],
+   "core_source": "専修の科目（森林環境資源・国際開発農学など）"
   },
   {
    "university": "utokyo",
@@ -308,14 +330,21 @@
    ],
    "weak_tags": [],
    "core_tags": [
-    "crop-horticulture"
+    "crop-horticulture",
+    "sericulture-insects",
+    "animal-science",
+    "soil-nutrition",
+    "plant-protection",
+    "agri-engineering",
+    "food-policy",
+    "life-molecular"
    ],
    "reference": [],
    "note": null,
    "source_url": "https://www.tuat.ac.jp/department/agriculture/aaseisan/curriculum.html",
    "department_url": "https://www.tuat.ac.jp/department/agriculture/aaseisan/",
    "retrieved": "2026-12-23",
-   "core_source": "公式の専門科目・プログラム紹介"
+   "core_source": "公式の専門科目・プログラム紹介／学科共通・学科専門の科目"
   },
   {
    "university": "tuat",

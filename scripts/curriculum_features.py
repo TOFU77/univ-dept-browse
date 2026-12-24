@@ -9,6 +9,7 @@ C=d["concepts"]; deps=[x for x in d["departments"] if x["tags"]]
 deps_all=[x for x in d["departments"] if x["tags"] or x.get("weak_tags")]
 n=len(deps); cnt=collections.Counter(t for x in deps for t in set(x["tags"]))
 BASE=0.6; RARE=max(2,round(n*0.2))
+MAX=10  # 特色として出す上限。選択必修・共通も含めて中身を見せる方針にあわせ、5件から広げた（2026-12-24）
 base=[t for t,k in cnt.items() if k/n>=BASE]
 # weak_tags: 学科別の必修がない学部で、学科専門科目群（選択必修の範囲）の分野を表す弱いタグ。
 # 珍しさは tags と weak_tags を合わせた学科数で数え、features とは別に weak_features に出す。
@@ -23,9 +24,9 @@ for x in deps_all:
   feats=sorted([t for t in x["tags"] if t not in base and cnt[t]<=RARE],key=lambda t:(cnt[t],t))
   feats+=sorted([t for t in core if t not in base and cnt_core[t]<=RARE],key=lambda t:(cnt_core[t],t))
   semi=sorted([t for t in x["tags"] if t not in base and cnt[t]>RARE],key=lambda t:(cnt[t],t))
-  x["features"]=[{"concept":t,"label":C[t],"departments_with_it":cnt[t] if t in x["tags"] else cnt_core[t],"from":"required" if t in x["tags"] else "core"} for t in feats[:5]]
+  x["features"]=[{"concept":t,"label":C[t],"departments_with_it":cnt[t] if t in x["tags"] else cnt_core[t],"from":"required" if t in x["tags"] else "core"} for t in feats[:MAX]]
   wf=sorted([t for t in x.get("weak_tags",[]) if t not in x["tags"] and t not in base and cnt_all[t]<=RARE],key=lambda t:(cnt_all[t],t))
-  x["weak_features"]=[{"concept":t,"label":C[t],"departments_with_it":cnt_all[t]} for t in wf[:5]]
+  x["weak_features"]=[{"concept":t,"label":C[t],"departments_with_it":cnt_all[t]} for t in wf[:MAX]]
   x["standard_type"]=not x["features"]  # 特色が無い学科は「標準型」と明示する（2026-12-20 ユーザー決定）
   semi+=sorted([t for t in core if t not in base and cnt_core[t]>RARE],key=lambda t:(cnt_core[t],t))
   x["shared_with_some"]=[{"concept":t,"label":C[t],"departments_with_it":cnt[t] if t in x["tags"] else cnt_core[t]} for t in semi]

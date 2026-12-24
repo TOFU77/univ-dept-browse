@@ -115,7 +115,7 @@ for(const group of spec.displayGroups){
 const reached=new Set(),chosenPaths=new Set(),restoredHits=new Set()
 for(const mode of [1,2,3]){
 const data=[]
-for(let i=0;i<200;i++){
+for(let i=0;i<270;i++){ // カードが約550枚に増えた分、200回から増やした（2026-12-24）
  run={answers:[],priority:[0,1,2,3,4,5],size:12,history:[]}
  for(let j=5;j>0;j--){const k=rnd(j+1);[run.priority[k],run.priority[j]]=[run.priority[j],run.priority[k]]}
  for(let n=0;n<12;n++){
@@ -169,7 +169,7 @@ console.log('PASS',mode,data.length,data.reduce((a,b)=>a+b))
 }
 const missed=selected.filter(d=>!reached.has(d)).map(d=>[d.university,d.faculty,d.department].join('|'))
 console.log('Reached',selected.length-missed.length,'/',ds.length,'カードなし',noCard,'未到達',missed)
-assert.equal(missed.length,0,'600回の模擬回答で一度も出ない学科')
+assert.equal(missed.length,0,'810回の模擬回答で一度も出ない学科')
 assert(chosenPaths.has('philosophy-religion/history-of-philosophy'))
 assert([...chosenPaths].some(id=>topicKey(id)==='topic/philosophy'))
 assert.equal([...restoredHits].filter(k=>!k.startsWith('topic/medicine-')).length,restored)

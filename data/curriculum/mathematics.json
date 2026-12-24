@@ -377,7 +377,9 @@
     "linear-algebra",
     "calculus",
     "algebra",
-    "analysis"
+    "analysis",
+    "sets-topology",
+    "geometry"
    ],
    "reference": [],
    "note": "ICUの学科はアーツ・サイエンス学科の1つで、これは学科ではなくメジャー（専修分野）。2年次末までに選ぶ。必修は全学共通のものをタグにし、メジャーの分野（メジャー紹介ページ）を弱いタグにした。",

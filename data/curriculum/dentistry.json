@@ -15,7 +15,16 @@
   "dental-hygiene": "歯科衛生学（予防・口腔ケア）",
   "dental-technology": "歯科技工・口腔保健工学（造形・材料）",
   "art-modeling": "造形美術概論実習",
-  "externship": "エクスターンシップ（学外実習）"
+  "externship": "エクスターンシップ（学外実習）",
+  "oral-anatomy": "口腔と頭頸部の構造・機能",
+  "infection-pathology": "感染・免疫・病理",
+  "oral-disease": "歯と歯周の病気の治療",
+  "prostho": "かみ合わせの回復（入れ歯・かぶせ物）",
+  "ortho": "歯並びと子どもの歯の発達",
+  "oral-surgery": "口腔外科",
+  "body-nutrition": "人体の構造と栄養・代謝",
+  "public-health": "公衆衛生学",
+  "ai-bigdata": "医療とAI・ビッグデータ"
  },
  "departments": [
   {
@@ -36,8 +45,18 @@
     "science-pbl"
    ],
    "reference": [],
-   "note": "国府台（1年次）の履修の手引き2026。全学科共通の必修と1年次の専門科目（必修・選択の区別なし）から。2年次以降は未確認。",
-   "source_url": "https://www.tmd.ac.jp/files/user/%E5%9B%BD%E5%BA%9C%E5%8F%B0%E5%B1%A5%E4%BF%AE%E3%81%AE%E6%89%8B%E5%BC%95%E3%81%8D2026.pdf"
+   "note": "1年次は国府台の履修の手引き2026から。2年次以降の専門科目は平成30年度のシラバス（大学公開で最新のもの）から読んだため、現在と科目名が違う場合がある。",
+   "source_url": "https://www.tmd.ac.jp/files/user/%E5%9B%BD%E5%BA%9C%E5%8F%B0%E5%B1%A5%E4%BF%AE%E3%81%AE%E6%89%8B%E5%BC%95%E3%81%8D2026.pdf",
+   "core_tags": [
+    "oral-anatomy",
+    "infection-pathology",
+    "oral-disease",
+    "prostho",
+    "ortho",
+    "oral-surgery"
+   ],
+   "core_source": "シラバスの専門科目（平成30年度）",
+   "core_source_url": "https://www.tmd.ac.jp/archive-tmdu/gakumukyoumu/%E5%B9%B3%E6%88%9030%E5%B9%B4%E5%BA%A6%E6%AD%AF%E5%AD%A6%E7%A7%91%E3%82%B7%E3%83%A9%E3%83%90%E3%82%B9.pdf"
   },
   {
    "university": "isct",
@@ -58,7 +77,14 @@
    ],
    "reference": [],
    "note": "国府台（1年次）の履修の手引き2026。全学科共通の必修と1年次の専門科目（必修・選択の区別なし）から。2年次以降は未確認。 2専攻の科目をまとめた。",
-   "source_url": "https://www.tmd.ac.jp/files/user/%E5%9B%BD%E5%BA%9C%E5%8F%B0%E5%B1%A5%E4%BF%AE%E3%81%AE%E6%89%8B%E5%BC%95%E3%81%8D2026.pdf"
+   "source_url": "https://www.tmd.ac.jp/files/user/%E5%9B%BD%E5%BA%9C%E5%8F%B0%E5%B1%A5%E4%BF%AE%E3%81%AE%E6%89%8B%E5%BC%95%E3%81%8D2026.pdf",
+   "core_tags": [
+    "body-nutrition",
+    "oral-anatomy",
+    "public-health",
+    "ai-bigdata"
+   ],
+   "core_source": "専門科目の教育要項"
   }
  ]
 }

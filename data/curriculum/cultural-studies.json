@@ -24,7 +24,14 @@
   "language-culture": "言語文化",
   "intl-society": "国際社会",
   "multilingual": "多文化協働と地域調査",
-  "japanese-l2": "日本語を第二言語として教える"
+  "japanese-l2": "日本語を第二言語として教える",
+  "cultural-complexity": "文化の複合性と越境",
+  "pop-culture": "ポップカルチャー研究",
+  "urban-community": "都市とコミュニティの社会学",
+  "migration": "移民・エスニシティとグローバル化",
+  "env-info-society": "環境社会学・情報社会論",
+  "ds-society": "社会のデータサイエンス",
+  "gender": "ジェンダー・セクシュアリティ"
  },
  "departments": [
   {
@@ -43,7 +50,15 @@
    ],
    "reference": [],
    "note": "学部要項はログインが必要で、公開ページで確認できたのは外国語と学部共通科目の要件。",
-   "source_url": "https://prj-edu-culture.w.waseda.jp/curriculum.html"
+   "source_url": "https://prj-edu-culture.w.waseda.jp/curriculum.html",
+   "core_tags": [
+    "language-culture",
+    "representation-culture",
+    "info-culture",
+    "cultural-complexity",
+    "pop-culture"
+   ],
+   "core_source": "学科の専門科目"
   },
   {
    "university": "rikkyo",
@@ -62,7 +77,16 @@
    ],
    "reference": [],
    "note": null,
-   "source_url": "https://www.rikkyo.ac.jp/about/disclosure/educational_policy/qo9edr000000enw1-att/sociology_department_02.pdf"
+   "source_url": "https://www.rikkyo.ac.jp/about/disclosure/educational_policy/qo9edr000000enw1-att/sociology_department_02.pdf",
+   "core_tags": [
+    "urban-community",
+    "migration",
+    "env-info-society",
+    "ds-society",
+    "gender",
+    "pop-culture"
+   ],
+   "core_source": "カリキュラム・マップの領域別選択科目"
   },
   {
    "university": "chuo",

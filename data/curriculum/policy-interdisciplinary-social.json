@@ -20,7 +20,17 @@
   "free-choice": "1年次は科目を自由に選ぶ",
   "english-intensive": "英語の集中科目が必修",
   "course-choice": "コースを選ぶ",
-  "coastal-policy": "沿岸の資源と漁業政策"
+  "coastal-policy": "沿岸の資源と漁業政策",
+  "peace-coop": "平和・国際協力",
+  "intl-coexist": "多文化共生とグローバル社会",
+  "sustainability": "環境と経済のサステナビリティ",
+  "social-innovation": "組織と社会のイノベーション",
+  "language-comm": "言語とコミュニケーション",
+  "econ-policy": "経済政策・財政",
+  "local-finance": "地方財政と自治体経営",
+  "urban-policy": "都市政策・地域行政",
+  "welfare-policy": "社会保障と福祉政策",
+  "regional-industry": "地域産業と中小企業"
  },
  "departments": [
   {
@@ -44,7 +54,15 @@
    ],
    "reference": [],
    "note": "入門科目は自動登録だが卒業必須ではない。",
-   "source_url": "https://www.waseda.jp/fsss/sss/assets/uploads/2026/01/34aac4af0cf73944e0bef8977a256230.pdf"
+   "source_url": "https://www.waseda.jp/fsss/sss/assets/uploads/2026/01/34aac4af0cf73944e0bef8977a256230.pdf",
+   "core_tags": [
+    "community",
+    "peace-coop",
+    "intl-coexist",
+    "sustainability",
+    "social-innovation"
+   ],
+   "core_source": "5つのコースの科目"
   },
   {
    "university": "keio",
@@ -62,7 +80,14 @@
    ],
    "reference": [],
    "note": "2014年度カリキュラムの説明ページ。必修の基盤科目の名前は確認できなかった。",
-   "source_url": "https://www.keio.ac.jp/ja/sfc-pem/pmei/curriculum/"
+   "source_url": "https://www.keio.ac.jp/ja/sfc-pem/pmei/curriculum/",
+   "core_tags": [
+    "policy-intro",
+    "stats",
+    "info-science",
+    "language-comm"
+   ],
+   "core_source": "基盤科目・先端科目"
   },
   {
    "university": "meiji",
@@ -74,11 +99,20 @@
     "2年次選択必修6単位: 行政学基礎、行政理論基礎、経済政策、政策研究総合講座"
    ],
    "tags": [
-    "policy-intro"
+    "policy-intro",
+    "social-science-intro"
    ],
    "reference": [],
    "note": "2026年度に地域行政学科から改組。PDFの表が崩れて1年次必修の科目名が読み切れなかった。",
-   "source_url": "https://www.meiji.ac.jp/seikei/outline/6t5h7p000000l858-att/a1785737306089.pdf"
+   "source_url": "https://www.meiji.ac.jp/seikei/outline/6t5h7p000000l858-att/a1785737306089.pdf",
+   "core_tags": [
+    "econ-policy",
+    "local-finance",
+    "urban-policy",
+    "welfare-policy",
+    "regional-industry"
+   ],
+   "core_source": "選択必修科目"
   },
   {
    "university": "aoyama",

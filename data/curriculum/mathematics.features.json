@@ -674,14 +674,14 @@
      "departments_with_it": 5
     },
     {
-     "concept": "geometry",
-     "label": "幾何学",
-     "departments_with_it": 6
-    },
-    {
      "concept": "stats",
      "label": "確率・統計",
      "departments_with_it": 6
+    },
+    {
+     "concept": "geometry",
+     "label": "幾何学",
+     "departments_with_it": 7
     }
    ]
   },
@@ -700,7 +700,9 @@
     "linear-algebra",
     "calculus",
     "algebra",
-    "analysis"
+    "analysis",
+    "sets-topology",
+    "geometry"
    ],
    "reference": [],
    "note": "ICUの学科はアーツ・サイエンス学科の1つで、これは学科ではなくメジャー（専修分野）。2年次末までに選ぶ。必修は全学共通のものをタグにし、メジャーの分野（メジャー紹介ページ）を弱いタグにした。",
@@ -708,7 +710,18 @@
    "features": [],
    "weak_features": [],
    "standard_type": true,
-   "shared_with_some": []
+   "shared_with_some": [
+    {
+     "concept": "geometry",
+     "label": "幾何学",
+     "departments_with_it": 7
+    },
+    {
+     "concept": "sets-topology",
+     "label": "集合・位相",
+     "departments_with_it": 8
+    }
+   ]
   },
   {
    "university": "ocha",
@@ -743,7 +756,7 @@
     {
      "concept": "geometry",
      "label": "幾何学",
-     "departments_with_it": 6
+     "departments_with_it": 7
     },
     {
      "concept": "kokyu",

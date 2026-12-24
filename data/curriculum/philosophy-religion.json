@@ -22,7 +22,11 @@
   "aesthetics": "美学",
   "classical-language": "古典語（ラテン語など）",
   "logic": "論理学",
-  "history-of-thought": "思想史"
+  "history-of-thought": "思想史",
+  "comparative-religion": "比較宗教学・宗教と社会",
+  "christian-arts": "キリスト教の美術・音楽",
+  "art-history": "美学美術史",
+  "comparative-thought": "比較思想"
  },
  "departments": [
   {
@@ -82,7 +86,17 @@
    ],
    "reference": [],
    "note": null,
-   "source_url": "https://www.rikkyo.ac.jp/about/disclosure/educational_policy/qo9edr000000e4pn-att/arts_department_01.pdf"
+   "source_url": "https://www.rikkyo.ac.jp/about/disclosure/educational_policy/qo9edr000000e4pn-att/arts_department_01.pdf",
+   "core_tags": [
+    "bible",
+    "church-history",
+    "christian-ethics",
+    "classical-language",
+    "history-of-thought",
+    "comparative-religion",
+    "christian-arts"
+   ],
+   "core_source": "カリキュラム・マップの選択科目"
   },
   {
    "university": "hosei",
@@ -123,7 +137,15 @@
    ],
    "reference": [],
    "note": "哲学科は哲学系と美学美術史系に分かれ、ここは哲学系の規定。",
-   "source_url": "https://www.univ.gakushuin.ac.jp/life/docs/2026%20%E5%AD%A6%E7%BF%92%E9%99%A2%E5%A4%A7%E5%AD%A6%203%E3%80%8C%E6%96%87%E5%AD%A6%E9%83%A8%20%E5%B1%A5%E4%BF%AE%E8%A6%81%E8%A6%A7%E3%80%8D.pdf"
+   "source_url": "https://www.univ.gakushuin.ac.jp/life/docs/2026%20%E5%AD%A6%E7%BF%92%E9%99%A2%E5%A4%A7%E5%AD%A6%203%E3%80%8C%E6%96%87%E5%AD%A6%E9%83%A8%20%E5%B1%A5%E4%BF%AE%E8%A6%81%E8%A6%A7%E3%80%8D.pdf",
+   "core_tags": [
+    "aesthetics",
+    "logic",
+    "philosophy-intro",
+    "art-history",
+    "comparative-thought"
+   ],
+   "core_source": "履修要覧の2つの系の科目"
   },
   {
    "university": "icu",

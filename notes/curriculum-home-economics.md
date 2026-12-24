@@ -23,7 +23,7 @@
 - 出典: https://www3.jwu.ac.jp/fc/public/unv/fashion_design/
 
 ## お茶の水女子大学 生活科学部 人間生活学科
-- 特色: 生活と社会制度（1）
+- 特色: 衣生活文化論（1）、家族とジェンダーの社会学（1）、民俗学と生活文化史（1）、暮らしの法・経済・政治（1）、生活と社会制度（1）、服飾・住居・工芸の生活文化史（1）
 - 根拠: 専門分野での卒業論文・卒業研究等
 - 注記: 専門領域：生活社会科学・生活文化学
 - 出典: https://www.ocha.ac.jp/program/curriculum_policy/undergrad.html

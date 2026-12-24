@@ -23,7 +23,26 @@
   "philosophy": "哲学",
   "faculty-intro": "学部の入門講義（総合人間科学入門など）",
   "course-choice": "コース・専攻を選ぶ",
-  "child-studies": "児童学（発達・社会臨床・創造文化）"
+  "child-studies": "児童学（発達・社会臨床・創造文化）",
+  "family-gender": "家族とジェンダーの社会学",
+  "urban-community": "都市とコミュニティの社会学",
+  "env-info-society": "環境社会学・情報社会論",
+  "soc-inequality": "格差・不平等の社会学",
+  "migration": "移民・エスニシティとグローバル化",
+  "clinical-psych": "臨床心理学（アセスメント・支援法）",
+  "social-systems": "社会システム（法・政治・経済と情報）",
+  "culture-representation": "文化と表象",
+  "human-environment": "人間と環境",
+  "journalism": "ジャーナリズムとニュース制作",
+  "advertising": "広告・消費文化論",
+  "media-production": "映像・メディア制作",
+  "social-network": "ソーシャルメディアと社会ネットワーク分析",
+  "history-thought": "歴史と社会思想",
+  "cultural-anthropology": "文化人類学",
+  "education": "教育学",
+  "sport-society": "スポーツ社会学",
+  "welfare-policy": "社会保障と福祉政策",
+  "gender": "ジェンダー・セクシュアリティ"
  },
  "departments": [
   {
@@ -62,7 +81,17 @@
    ],
    "reference": [],
    "note": null,
-   "source_url": "https://piloti.sophia.ac.jp/assets/uploads/2026/03/af9c1f5d61a41745111a658005a35144.pdf"
+   "source_url": "https://piloti.sophia.ac.jp/assets/uploads/2026/03/af9c1f5d61a41745111a658005a35144.pdf",
+   "core_tags": [
+    "family-gender",
+    "urban-community",
+    "env-info-society",
+    "soc-inequality",
+    "migration",
+    "psychology",
+    "stats"
+   ],
+   "core_source": "履修要覧の学科科目（A・B群の選択必修）"
   },
   {
    "university": "meiji",
@@ -86,7 +115,12 @@
     "psychology",
     "social-research",
     "philosophy"
-   ]
+   ],
+   "core_tags": [
+    "clinical-psych",
+    "env-info-society"
+   ],
+   "core_source": "3専攻の専門科目"
   },
   {
    "university": "meiji",
@@ -104,7 +138,13 @@
    ],
    "reference": [],
    "note": null,
-   "source_url": "https://www.meiji.ac.jp/infocom/office/6t5h7p000039xat0-att/2026_risyu_freshers.pdf"
+   "source_url": "https://www.meiji.ac.jp/infocom/office/6t5h7p000039xat0-att/2026_risyu_freshers.pdf",
+   "core_tags": [
+    "social-systems",
+    "culture-representation",
+    "human-environment"
+   ],
+   "core_source": "学際科目群"
   },
   {
    "university": "aoyama",
@@ -145,7 +185,16 @@
    "reference": [],
    "note": null,
    "source_url": "https://www.rikkyo.ac.jp/about/disclosure/educational_policy/qo9edr000000enw1-att/sociology_department_01.pdf",
-   "weak_tags": []
+   "weak_tags": [],
+   "core_tags": [
+    "media",
+    "communication",
+    "family-gender",
+    "env-info-society",
+    "urban-community",
+    "migration"
+   ],
+   "core_source": "カリキュラム・マップの選択科目"
   },
   {
    "university": "rikkyo",
@@ -206,7 +255,17 @@
    ],
    "reference": [],
    "note": "カリキュラム・ツリー（2024年度以降入学生用）の表から読んだ。",
-   "source_url": "https://www.hosei.ac.jp/application/files/5117/1192/7528/WEB2024.pdf"
+   "source_url": "https://www.hosei.ac.jp/application/files/5117/1192/7528/WEB2024.pdf",
+   "core_tags": [
+    "soc-theory",
+    "social-research",
+    "info-science",
+    "journalism",
+    "advertising",
+    "media-production",
+    "social-network"
+   ],
+   "core_source": "カリキュラム・ツリーの専門科目"
   },
   {
    "university": "jwu",
@@ -245,7 +304,19 @@
    ],
    "reference": [],
    "note": null,
-   "source_url": "https://mail.soc.hit-u.ac.jp/guide/fss_guide2025.pdf"
+   "source_url": "https://mail.soc.hit-u.ac.jp/guide/fss_guide2025.pdf",
+   "core_tags": [
+    "soc-theory",
+    "social-research",
+    "psychology",
+    "philosophy",
+    "history-thought",
+    "cultural-anthropology",
+    "education",
+    "sport-society",
+    "welfare-policy"
+   ],
+   "core_source": "学部基礎科目（4つの研究分野）"
   },
   {
    "university": "icu",
@@ -298,7 +369,10 @@
    ],
    "weak_tags": [
     "interdisciplinary-intro",
-    "soc-theory"
+    "soc-theory",
+    "gender",
+    "media",
+    "soc-inequality"
    ],
    "reference": [],
    "note": "ICUの学科はアーツ・サイエンス学科の1つで、これは学科ではなくメジャー（専修分野）。2年次末までに選ぶ。必修は全学共通のものをタグにし、メジャーの分野（メジャー紹介ページ）を弱いタグにした。",

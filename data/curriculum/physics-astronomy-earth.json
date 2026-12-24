@@ -29,7 +29,13 @@
   "field-work": "野外調査・実習",
   "data-analysis": "観測データ解析・シミュレーション",
   "biology-track": "生物学（形態学実験・生態学実習）",
-  "geochemistry": "地球化学・地球史（惑星科学序論・地球史概論）"
+  "geochemistry": "地球化学・地球史（惑星科学序論・地球史概論）",
+  "biophysics": "生物物理学",
+  "particle-nuclear": "素粒子・原子核物理",
+  "fluid-physics": "流体力学・連続体の物理",
+  "stars-galaxies": "恒星・銀河・宇宙論",
+  "celestial-mechanics": "位置天文学・天体力学",
+  "exoplanets": "系外惑星と星間物質"
  },
  "departments": [
   {
@@ -297,11 +303,21 @@
    "reference": [],
    "note": "ガイドブックの科目アイコン（必修・選択必修）を読み取り。力学・電磁気学は印のない主要科目。",
    "source_url": "https://www.meiji.ac.jp/koho/guidebook/undergraduate/2027_05_sst.pdf",
-   "weak_tags": [
+   "weak_tags": [],
+   "core_tags": [
+    "mechanics",
+    "em",
     "quantum",
     "stat-mech",
-    "math-physics"
-   ]
+    "math-physics",
+    "relativity",
+    "optics-solid",
+    "programming",
+    "earth-planet",
+    "biophysics",
+    "particle-nuclear"
+   ],
+   "core_source": "必修・選択必修科目"
   },
   {
    "university": "aoyama",
@@ -453,7 +469,20 @@
    ],
    "reference": [],
    "note": "東大理学部の必修科目名（理学部規則の別表）は公開PDFに載っていないため、理学部公式の学科紹介にある「必修」の記述から記入。",
-   "source_url": "https://www.s.u-tokyo.ac.jp/ja/overview/faculty02.html"
+   "source_url": "https://www.s.u-tokyo.ac.jp/ja/overview/faculty02.html",
+   "core_tags": [
+    "em",
+    "quantum",
+    "stat-mech",
+    "math-physics",
+    "optics-solid",
+    "relativity",
+    "programming",
+    "biophysics",
+    "particle-nuclear",
+    "fluid-physics"
+   ],
+   "core_source": "学科案内の専門科目"
   },
   {
    "university": "utokyo",
@@ -469,7 +498,14 @@
    ],
    "reference": [],
    "note": "東大理学部の必修科目名（理学部規則の別表）は公開PDFに載っていないため、理学部公式の学科紹介にある「必修」の記述から記入。",
-   "source_url": "https://www.s.u-tokyo.ac.jp/ja/overview/faculty02.html"
+   "source_url": "https://www.s.u-tokyo.ac.jp/ja/overview/faculty02.html",
+   "core_tags": [
+    "stars-galaxies",
+    "celestial-mechanics",
+    "exoplanets",
+    "programming"
+   ],
+   "core_source": "学科案内の選択必修科目"
   },
   {
    "university": "utokyo",
@@ -615,14 +651,22 @@
    "core_tags": [
     "mechanics",
     "em",
-    "phys-lab"
+    "phys-lab",
+    "quantum",
+    "stat-mech",
+    "math-physics",
+    "analytical-mech",
+    "relativity",
+    "optics-solid",
+    "particle-nuclear",
+    "fluid-physics"
    ],
    "reference": [],
    "note": "専門領域：力学・電磁気学と物理学実験",
    "source_url": "https://www.ocha.ac.jp/program/curriculum_policy/undergrad.html",
    "department_url": "https://www.sci.ocha.ac.jp/ug/phc/index.html",
    "retrieved": "2026-12-23",
-   "core_source": "専門領域：力学・電磁気学と物理学実験"
+   "core_source": "専門領域：力学・電磁気学と物理学実験／カリキュラム・ツリーの専門科目"
   }
  ]
 }

@@ -28,7 +28,19 @@
   "innovation": "デザインによる事業構想",
   "design-thinking": "ビジュアルシンキング・デザイン思考",
   "film": "映像の撮影と編集",
-  "perform": "身体表現と音楽"
+  "perform": "身体表現と音楽",
+  "archaeology": "考古学",
+  "music-history": "音楽史・音楽理論",
+  "painting-technique": "絵画の技法史と材料",
+  "mixed-expression": "現代美術と複合表現",
+  "sculpture-materials": "木・石・金属・粘土の実材制作",
+  "photography": "写真表現",
+  "animation-cg": "アニメーション・CG",
+  "media-art": "メディアアート・インスタレーション",
+  "film-history": "映画史・映像文化論",
+  "scenario": "シナリオ・ドキュメンタリー制作",
+  "dance-studies": "舞踊学・動作学",
+  "music-performance": "声楽・ピアノの演奏"
  },
  "departments": [
   {
@@ -80,7 +92,10 @@
     "seminar-thesis"
    ],
    "weak_tags": [
-    "compare-arts"
+    "compare-arts",
+    "art-history",
+    "curate",
+    "archaeology"
    ],
    "reference": [],
    "note": "ICUの学科はアーツ・サイエンス学科の1つで、これは学科ではなくメジャー（専修分野）。2年次末までに選ぶ。必修は全学共通のものをタグにし、メジャーの分野（メジャー紹介ページ）を弱いタグにした。",
@@ -98,7 +113,8 @@
     "seminar-thesis"
    ],
    "weak_tags": [
-    "compare-arts"
+    "compare-arts",
+    "music-history"
    ],
    "reference": [],
    "note": "ICUの学科はアーツ・サイエンス学科の1つで、これは学科ではなくメジャー（専修分野）。2年次末までに選ぶ。必修は全学共通のものをタグにし、メジャーの分野（メジャー紹介ページ）を弱いタグにした。",
@@ -136,18 +152,20 @@
     "最終年次の卒業制作・卒業研究（学科により形式が異なる）"
    ],
    "tags": [
-    "studio-final"
+    "studio-final",
+    "painting-technique"
    ],
    "weak_tags": [],
    "core_tags": [
-    "painting"
+    "painting",
+    "mixed-expression"
    ],
    "reference": [],
    "note": "授業例：絵画基礎・絵画実習",
    "source_url": "https://www.musabi.ac.jp/wp-content/uploads/2026/03/2026_syllabus_pa.pdf",
    "department_url": "https://www.musabi.ac.jp/course/undergraduate/pa/",
    "retrieved": "2026-12-23",
-   "core_source": "授業例：絵画基礎・絵画実習"
+   "core_source": "授業例：絵画基礎・絵画実習／専門科目（絵画の技法・複合表現の演習）"
   },
   {
    "university": "musabi",
@@ -181,18 +199,20 @@
     "最終年次の卒業制作・卒業研究（学科により形式が異なる）"
    ],
    "tags": [
-    "studio-final"
+    "studio-final",
+    "sculpture-materials"
    ],
    "weak_tags": [],
    "core_tags": [
-    "sculpt"
+    "sculpt",
+    "mixed-expression"
    ],
    "reference": [],
    "note": "授業例：塑造実習・表現演習",
    "source_url": "https://www.musabi.ac.jp/wp-content/uploads/2026/03/2026_syllabus_scp.pdf",
    "department_url": "https://www.musabi.ac.jp/course/undergraduate/scp/",
    "retrieved": "2026-12-23",
-   "core_source": "授業例：塑造実習・表現演習"
+   "core_source": "授業例：塑造実習・表現演習／専門科目（実材制作・複合表現の演習）"
   },
   {
    "university": "musabi",
@@ -368,14 +388,19 @@
    ],
    "weak_tags": [],
    "core_tags": [
-    "film"
+    "film",
+    "photography",
+    "animation-cg",
+    "media-art",
+    "film-history",
+    "scenario"
    ],
    "reference": [],
    "note": "授業例：イメージングアーツ論・イメージングサイエンス論",
    "source_url": "https://www.musabi.ac.jp/wp-content/uploads/2026/03/2026_syllabus_ias.pdf",
    "department_url": "https://www.musabi.ac.jp/course/undergraduate-ctsi/ias/",
    "retrieved": "2026-12-23",
-   "core_source": "授業例：イメージングアーツ論・イメージングサイエンス論"
+   "core_source": "授業例：イメージングアーツ論・イメージングサイエンス論／学科の専門科目"
   },
   {
    "university": "ocha",
@@ -390,14 +415,17 @@
    ],
    "weak_tags": [],
    "core_tags": [
-    "perform"
+    "perform",
+    "dance-studies",
+    "music-history",
+    "music-performance"
    ],
    "reference": [],
    "note": "専門領域：舞踊教育・音楽表現",
    "source_url": "https://www.ocha.ac.jp/program/curriculum_policy/undergrad.html",
    "department_url": "https://www.li.ocha.ac.jp/ug/geijutsu/index.html",
    "retrieved": "2026-12-23",
-   "core_source": "専門領域：舞踊教育・音楽表現"
+   "core_source": "専門領域：舞踊教育・音楽表現／舞踊教育学・音楽表現の専門科目"
   }
  ]
 }

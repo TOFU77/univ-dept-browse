@@ -98,7 +98,8 @@
       "explanation": "限られた時間や予算の中で、最もよい組み合わせや順番を探す。",
       "members": [
         "data-science/or",
-        "systems-management-eng/or"
+        "systems-management-eng/or",
+        "information-computer/optimization"
       ]
     },
     {
@@ -238,7 +239,8 @@
       "explanation": "遺跡や道具に残る痕跡から、昔の人の暮らしを復元する。",
       "members": [
         "history-geography/archaeology",
-        "humanities-general/archaeology"
+        "humanities-general/archaeology",
+        "arts/archaeology"
       ]
     },
     {
@@ -503,7 +505,8 @@
       "explanation": "診療の記録や画像を分析して、病気の発見や治療に役立てる方法を探る。",
       "members": [
         "medicine/ai-bigdata",
-        "nursing-health/ai-bigdata"
+        "nursing-health/ai-bigdata",
+        "dentistry/ai-bigdata"
       ]
     },
     {
@@ -766,7 +769,9 @@
       "explanation": "病気や失業、高齢になったときの暮らしを、保険や年金などの制度がどう支えるかを学ぶ。",
       "members": [
         "economics/social-policy",
-        "welfare-community/social-security"
+        "welfare-community/social-security",
+        "policy-interdisciplinary-social/welfare-policy",
+        "sociology-media/welfare-policy"
       ]
     },
     {
@@ -1004,7 +1009,9 @@
       "explanation": "絵画や彫刻などの美術作品を、その時代背景や美しさの意味から研究します。",
       "members": [
         "humanities-general/art-history",
-        "arts/art-history"
+        "arts/art-history",
+        "japanese/art-history",
+        "philosophy-religion/art-history"
       ]
     },
     {
@@ -1063,7 +1070,215 @@
       "explanation": "病気を防ぎ、医学の知識で人々の健康や公正な社会を支えるにはどうしたらいいだろう。",
       "members": [
         "medicine/public-health",
-        "medicine/forensic-medicine"
+        "medicine/forensic-medicine",
+        "dentistry/public-health"
+      ]
+    },
+    {
+      "id": "topic/neuro-dev",
+      "label": "神経科学・発生生物学",
+      "explanation": "脳はどう考え、1つの細胞からどう体ができるのか。生き物の複雑な仕組みを実験で探る。",
+      "members": [
+        "applied-chemistry-materials/neuro-dev",
+        "biology-life/neuro-dev"
+      ]
+    },
+    {
+      "id": "topic/spatial-info",
+      "label": "空間情報学（地図データとGIS）",
+      "explanation": "地図や人工衛星、位置情報を重ねると、街や自然の見えなかった姿が見えてくる。",
+      "members": [
+        "architecture-civil/spatial-info",
+        "liberal-arts-interdisciplinary/spatial-info"
+      ]
+    },
+    {
+      "id": "topic/cultural-complexity",
+      "label": "文化の複合性と越境",
+      "explanation": "文化は国ごとに分かれていない。混ざり合い、変わり続ける文化の姿を追いかける。",
+      "members": [
+        "cultural-studies/cultural-complexity",
+        "humanities-general/cultural-complexity"
+      ]
+    },
+    {
+      "id": "topic/pop-culture",
+      "label": "ポップカルチャー研究",
+      "explanation": "漫画やアニメ、流行はなぜ人をひきつける？好きなものを学問の目で読み解く。",
+      "members": [
+        "cultural-studies/pop-culture",
+        "japanese/pop-culture"
+      ]
+    },
+    {
+      "id": "topic/urban-community",
+      "label": "都市とコミュニティの社会学",
+      "explanation": "住みやすい街とは何だろう。都市の成り立ちと、そこに暮らす人のつながりを調べる。",
+      "members": [
+        "cultural-studies/urban-community",
+        "sociology-media/urban-community"
+      ]
+    },
+    {
+      "id": "topic/migration",
+      "label": "移民・エスニシティとグローバル化",
+      "explanation": "国境をこえて暮らす人々は何に出会い、何に困るのか。民族と文化の違いから社会を考える。",
+      "members": [
+        "cultural-studies/migration",
+        "sociology-media/migration"
+      ]
+    },
+    {
+      "id": "topic/env-info-society",
+      "label": "環境社会学・情報社会論",
+      "explanation": "環境問題やネット社会の問題は、暮らしの中でどう生まれるのか。社会の側から考える。",
+      "members": [
+        "cultural-studies/env-info-society",
+        "sociology-media/env-info-society"
+      ]
+    },
+    {
+      "id": "topic/gender",
+      "label": "ジェンダー・セクシュアリティ",
+      "explanation": "「男らしさ・女らしさ」は誰が決めた？性のあり方と社会の関係を問い直す。",
+      "members": [
+        "cultural-studies/gender",
+        "sociology-media/gender"
+      ]
+    },
+    {
+      "id": "topic/power",
+      "label": "電力工学・パワーエレクトロニクス",
+      "explanation": "電気をつくり、送り、むだなく使う。暮らしと産業を動かす電力の技術を学ぶ。",
+      "members": [
+        "electrical-electronic/power",
+        "information-computer/power"
+      ]
+    },
+    {
+      "id": "topic/development",
+      "label": "国際協力・開発",
+      "explanation": "貧困や教育などの途上国の課題を、現地の人とどう解決するかを考える。",
+      "members": [
+        "environment/development",
+        "liberal-arts-interdisciplinary/development"
+      ]
+    },
+    {
+      "id": "topic/family-gender",
+      "label": "家族とジェンダーの社会学",
+      "explanation": "結婚、子育て、介護。身近な家族の形は、時代とともにどう変わってきたのだろう。",
+      "members": [
+        "home-economics/family-gender",
+        "sociology-media/family-gender"
+      ]
+    },
+    {
+      "id": "topic/folklore-life",
+      "label": "民俗学と生活文化史",
+      "explanation": "年中行事や食べ物、昔話。ふつうの人々の暮らしがどう受け継がれてきたかを調べる。",
+      "members": [
+        "home-economics/folklore-life",
+        "japanese/folklore-life"
+      ]
+    },
+    {
+      "id": "topic/intl-coexist",
+      "label": "多文化共生とグローバル社会",
+      "explanation": "文化や言葉のちがう人どうしが、同じ社会で気持ちよく暮らすには何が必要かを考える。",
+      "members": [
+        "japanese/intl-coexist",
+        "policy-interdisciplinary-social/intl-coexist"
+      ]
+    },
+    {
+      "id": "topic/language-comm",
+      "label": "言語とコミュニケーション",
+      "explanation": "言葉の仕組みと、文化のちがう人どうしが分かり合う方法を学ぶ。",
+      "members": [
+        "liberal-arts-interdisciplinary/language-comm",
+        "policy-interdisciplinary-social/language-comm"
+      ]
+    },
+    {
+      "id": "topic/semiconductor",
+      "label": "半導体・電子デバイス・電気物性",
+      "explanation": "スマホの中の小さな部品は、なぜ計算や記憶ができるのか。電気を操る材料と部品を学ぶ。",
+      "members": [
+        "electrical-electronic/semiconductor",
+        "information-computer/semiconductor"
+      ]
+    },
+    {
+      "id": "topic/ai-ml",
+      "label": "知能情報・機械学習",
+      "explanation": "コンピュータはどうやって学ぶのか。データから予測や判断をするAIの仕組みを学ぶ。",
+      "members": [
+        "information-computer/ai-ml",
+        "data-science/ai-ml"
+      ]
+    },
+    {
+      "id": "topic/quality",
+      "label": "品質管理",
+      "explanation": "不良品はなぜ生まれる？データで原因を見つけ、よい製品やサービスを保つ方法を学ぶ。",
+      "members": [
+        "systems-management-eng/quality",
+        "data-science/quality"
+      ]
+    },
+    {
+      "id": "topic/industrial-org",
+      "label": "産業組織論",
+      "explanation": "会社どうしの競争は、値段や品質をどう変えるのか。市場のルールを経済学で考える。",
+      "members": [
+        "economics/industrial-org",
+        "business/industrial-org"
+      ]
+    },
+    {
+      "id": "topic/org-hr",
+      "label": "組織・人材のマネジメント",
+      "explanation": "人がやる気を出し、チームが力を発揮する組織とは何かを考える。",
+      "members": [
+        "business/org-hr",
+        "education/org-hr"
+      ]
+    },
+    {
+      "id": "topic/clinical-psych",
+      "label": "臨床心理学（アセスメント・支援法）",
+      "explanation": "心の悩みをどう理解し、どう支えるのか。人に寄り添う方法を学ぶ。",
+      "members": [
+        "psychology/clinical-psych",
+        "sociology-media/clinical-psych"
+      ]
+    },
+    {
+      "id": "topic/cultural-anthropology",
+      "label": "文化人類学",
+      "explanation": "知らない土地で共に過ごし、話を聞き、自分の「当たり前」を見直す。",
+      "members": [
+        "cultural-studies/cultural-anthropology",
+        "sociology-media/cultural-anthropology"
+      ]
+    },
+    {
+      "id": "topic/education",
+      "label": "教育学",
+      "explanation": "人はどう育ち、どう学ぶのか。学校だけでなく、社会全体の教育を考える。",
+      "members": [
+        "humanities-general/education",
+        "sociology-media/education"
+      ]
+    },
+    {
+      "id": "topic/polymer",
+      "label": "高分子化学",
+      "explanation": "プラスチックやゴム、繊維。長くつながった分子から、新しい素材を作り出す。",
+      "members": [
+        "applied-chemistry-materials/polymer",
+        "chemistry/polymer"
       ]
     }
   ],
@@ -1114,14 +1329,16 @@
       "label": "思想と文化の歴史",
       "members": [
         "philosophy-religion/history-of-thought",
-        "foreign-languages/cultural-history"
+        "foreign-languages/cultural-history",
+        "sociology-media/history-thought"
       ]
     },
     {
       "label": "心理学入門",
       "members": [
         "topic/psych",
-        "sociology-media/human-science"
+        "sociology-media/human-science",
+        "liberal-arts-interdisciplinary/psychology-lib"
       ]
     },
     {
@@ -1142,7 +1359,8 @@
       "label": "データ・AIと社会のルール",
       "members": [
         "data-science/law-ethics",
-        "liberal-arts-interdisciplinary/info-law"
+        "liberal-arts-interdisciplinary/info-law",
+        "law/info-ip-law"
       ]
     },
     {
@@ -1228,6 +1446,234 @@
       "members": [
         "business/mgmt-intro",
         "sports-health/mgmt-econ"
+      ]
+    },
+    {
+      "label": "環境法と環境政策",
+      "members": [
+        "law/environmental-law",
+        "environment/env-law"
+      ]
+    },
+    {
+      "label": "環境と経済のサステナビリティ",
+      "members": [
+        "economics/environment",
+        "environment/env-economics",
+        "policy-interdisciplinary-social/sustainability"
+      ]
+    },
+    {
+      "label": "地域づくりと農村の社会",
+      "members": [
+        "agriculture-food/rural-society",
+        "environment/local-revitalization"
+      ]
+    },
+    {
+      "label": "メディアとジャーナリズム",
+      "members": [
+        "liberal-arts-interdisciplinary/media-journalism",
+        "sociology-media/journalism"
+      ]
+    },
+    {
+      "label": "文化とメディア",
+      "members": [
+        "topic/representation",
+        "humanities-general/representation-media",
+        "sociology-media/culture-representation"
+      ]
+    },
+    {
+      "label": "中小企業と地域産業",
+      "members": [
+        "economics/sme-industry",
+        "policy-interdisciplinary-social/regional-industry"
+      ]
+    },
+    {
+      "label": "機械と流れの力学",
+      "members": [
+        "mechanical-aerospace/mech-4",
+        "systems-management-eng/mechanics-basics"
+      ]
+    },
+    {
+      "label": "電力とエネルギーの工学",
+      "members": [
+        "topic/power",
+        "mechanical-aerospace/power-energy"
+      ]
+    },
+    {
+      "label": "中東・イスラームとアフリカ",
+      "members": [
+        "humanities-general/middle-east",
+        "liberal-arts-interdisciplinary/mideast-africa"
+      ]
+    },
+    {
+      "label": "国際政治と平和",
+      "members": [
+        "liberal-arts-interdisciplinary/politics-peace",
+        "foreign-languages/ir-org",
+        "law/diplomacy"
+      ]
+    },
+    {
+      "label": "科学哲学と科学の歴史",
+      "members": [
+        "liberal-arts-interdisciplinary/sts-philosophy",
+        "systems-management-eng/sci-philosophy"
+      ]
+    },
+    {
+      "label": "認知と脳の科学",
+      "members": [
+        "liberal-arts-interdisciplinary/info-cognition",
+        "liberal-arts-interdisciplinary/cognitive-behavior",
+        "systems-management-eng/cognitive-brain"
+      ]
+    },
+    {
+      "label": "スポーツ医学と身体の科学",
+      "members": [
+        "sports-health/sports-medicine",
+        "liberal-arts-interdisciplinary/sports-science"
+      ]
+    },
+    {
+      "label": "医療と生体の工学",
+      "members": [
+        "applied-chemistry-materials/medical-eng",
+        "mechanical-aerospace/biomech"
+      ]
+    },
+    {
+      "label": "哲学・宗教と思想",
+      "members": [
+        "liberal-arts-interdisciplinary/philosophy-history",
+        "liberal-arts-interdisciplinary/religion-philosophy"
+      ]
+    },
+    {
+      "label": "社会学と文化人類学",
+      "members": [
+        "topic/cultural-anthropology",
+        "liberal-arts-interdisciplinary/society-anthropology"
+      ]
+    },
+    {
+      "label": "民俗学と生活文化",
+      "members": [
+        "topic/folklore-life",
+        "history-geography/folklore-religion"
+      ]
+    },
+    {
+      "label": "服飾と暮らしの文化史",
+      "members": [
+        "home-economics/clothing-culture",
+        "home-economics/living-culture"
+      ]
+    },
+    {
+      "label": "日本・アジア・欧米の歴史",
+      "members": [
+        "history-geography/survey-all-regions",
+        "history-geography/regional-history"
+      ]
+    },
+    {
+      "label": "半導体と電子デバイス",
+      "members": [
+        "topic/semiconductor",
+        "applied-chemistry-materials/semiconductor-materials"
+      ]
+    },
+    {
+      "label": "映像とメディアの制作",
+      "members": [
+        "information-computer/media",
+        "sociology-media/media-production"
+      ]
+    },
+    {
+      "label": "経営戦略とイノベーション",
+      "members": [
+        "business/strategy",
+        "policy-interdisciplinary-social/social-innovation"
+      ]
+    },
+    {
+      "label": "キャリアの心理と相談",
+      "members": [
+        "psychology/career-psych",
+        "education/career-counseling"
+      ]
+    },
+    {
+      "label": "金融と保険の数理",
+      "members": [
+        "economics/actuarial",
+        "data-science/finance-math"
+      ]
+    },
+    {
+      "label": "地理学と空間の科学",
+      "members": [
+        "history-geography/geography-intro",
+        "liberal-arts-interdisciplinary/geography-space"
+      ]
+    },
+    {
+      "label": "地図データと空間の分析",
+      "members": [
+        "topic/spatial-info",
+        "economics/geography"
+      ]
+    },
+    {
+      "label": "人体の仕組みと栄養",
+      "members": [
+        "agriculture-food/human-physiology",
+        "dentistry/body-nutrition"
+      ]
+    },
+    {
+      "label": "医学の基礎（解剖・生理・薬理）",
+      "members": [
+        "biology-life/med-science",
+        "nursing-health/body-pharma-genetics"
+      ]
+    },
+    {
+      "label": "財政と自治体の経営",
+      "members": [
+        "economics/public-finance",
+        "policy-interdisciplinary-social/local-finance"
+      ]
+    },
+    {
+      "label": "美術史と視覚文化",
+      "members": [
+        "topic/art-history",
+        "liberal-arts-interdisciplinary/art-visual"
+      ]
+    },
+    {
+      "label": "日本文化を学ぶ",
+      "members": [
+        "japanese/japanese-culture",
+        "liberal-arts-interdisciplinary/japan-studies"
+      ]
+    },
+    {
+      "label": "チームで取り組むデザイン",
+      "members": [
+        "business/design",
+        "systems-management-eng/global-design"
       ]
     }
   ]

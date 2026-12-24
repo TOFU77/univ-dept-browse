@@ -3,6 +3,7 @@
 使い方:
   python3 scripts/university_status.py            全大学の要約
   python3 scripts/university_status.py kaiyodai   1校の詳細（足りない学科名まで出す）
+  python3 scripts/university_status.py --thin     中身の概念（履修形式を除く）が2つ以下の学科。カリキュラムを厚くする候補
   python3 scripts/university_status.py --accept   いまの欠けを「承知している欠け」として data/known-gaps.json に記録
 
 「欠け」は、data/known-gaps.json に理由つきで記録したものと、そうでない（これから埋める）ものを分けて出す。
@@ -83,8 +84,27 @@ def new_gaps(gaps, accepted):
                       if (n := [x for x in v if x not in accepted.get(u, {}).get(k, {}).get("items", [])])})}
 
 
+def thin_departments(limit=2):
+    """中身の概念が limit 件以下の学科。小区分コードが空の概念（ゼミ・卒論・コース選択など）は履修形式とみなして数えない。"""
+    with open(ROOT / "data/taxonomy/concept-kaken-overrides.csv", encoding="utf-8") as f:
+        subject = {(r["group_id"], r["concept"]) for r in csv.DictReader(f) if r["codes"]}
+    out = []
+    for d in load("data/export/catalog.json")["departments"]:
+        ids = {c for k in ("group_base", "features", "weak_features", "shared_with_some") for c in d[k]}
+        n = sum((d["group_id"], c) in subject for c in ids)
+        if n <= limit:
+            out.append((d["group_id"], d["university"], d["department"], n, len(ids) - n))
+    return sorted(out)
+
+
 def main():
     args = sys.argv[1:]
+    if args == ["--thin"]:
+        rows = thin_departments()
+        print(f"中身の概念が2つ以下: {len(rows)}学科")
+        for g, u, dep, n, form in rows:
+            print(f"  {g:32}{u:12}{dep}  中身{n}・履修形式{form}")
+        return
     gaps, accepted = find_gaps(), known()
     todo = new_gaps(gaps, accepted)
     if args == ["--accept"]:

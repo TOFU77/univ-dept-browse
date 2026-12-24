@@ -30,7 +30,9 @@
   "colloquium": "輪講",
   "seminar-thesis": "卒業研究が必修",
   "research-project": "研究プロジェクト（学士課程の研究体験）",
-  "biomed": "生体計測と医療機器"
+  "biomed": "生体計測と医療機器",
+  "neuro-dev": "神経科学・発生生物学",
+  "medicinal-chem": "医薬品化学"
  },
  "departments": [
   {
@@ -73,15 +75,15 @@
      "from": "required"
     },
     {
-     "concept": "microbiology",
-     "label": "微生物学",
+     "concept": "physiology",
+     "label": "生理学（動物・植物）",
      "departments_with_it": 2,
      "from": "required"
     },
     {
-     "concept": "physiology",
-     "label": "生理学（動物・植物）",
-     "departments_with_it": 2,
+     "concept": "microbiology",
+     "label": "微生物学",
+     "departments_with_it": 3,
      "from": "required"
     }
    ],
@@ -91,22 +93,22 @@
     {
      "concept": "biochem",
      "label": "生化学",
-     "departments_with_it": 5
+     "departments_with_it": 6
     },
     {
      "concept": "chem-basics",
      "label": "化学（有機・物理化学）の基礎も必修",
-     "departments_with_it": 5
+     "departments_with_it": 6
     },
     {
      "concept": "cell-bio",
      "label": "細胞生物学",
-     "departments_with_it": 6
+     "departments_with_it": 7
     },
     {
      "concept": "molecular-bio",
      "label": "分子生物学",
-     "departments_with_it": 6
+     "departments_with_it": 7
     }
    ]
   },
@@ -132,12 +134,23 @@
    "reference": [],
    "note": "日吉（1・2年）の履修案内にある2年次の学科必修だけで判断（3・4年次の必修一覧は公開資料で見つからず）。全学科で基礎教育科目28単位と英語・もう1言語が必修。",
    "source_url": "https://www.students.keio.ac.jp/hy/class/registration/files/h_rikou.pdf",
+   "core_tags": [
+    "biochem",
+    "biomed"
+   ],
+   "core_source": "専門基礎・専門科目",
    "features": [
     {
      "concept": "physics-math-basics",
      "label": "数学・物理の基礎も必修",
-     "departments_with_it": 2,
+     "departments_with_it": 3,
      "from": "required"
+    },
+    {
+     "concept": "biomed",
+     "label": "生体計測と医療機器",
+     "departments_with_it": 1,
+     "from": "core"
     }
    ],
    "weak_features": [],
@@ -146,22 +159,27 @@
     {
      "concept": "bioinformatics",
      "label": "生命情報・プログラミング",
-     "departments_with_it": 5
+     "departments_with_it": 6
     },
     {
      "concept": "chem-basics",
      "label": "化学（有機・物理化学）の基礎も必修",
-     "departments_with_it": 5
+     "departments_with_it": 6
     },
     {
      "concept": "cell-bio",
      "label": "細胞生物学",
-     "departments_with_it": 6
+     "departments_with_it": 7
     },
     {
      "concept": "molecular-bio",
      "label": "分子生物学",
-     "departments_with_it": 6
+     "departments_with_it": 7
+    },
+    {
+     "concept": "biochem",
+     "label": "生化学",
+     "departments_with_it": 9
     }
    ]
   },
@@ -178,19 +196,59 @@
    "tags": [
     "bio-lab",
     "genetics",
-    "seminar-thesis"
+    "seminar-thesis",
+    "molecular-bio",
+    "biochem",
+    "cell-bio",
+    "microbiology",
+    "bioinformatics",
+    "chem-basics",
+    "physics-math-basics",
+    "organism-bio"
    ],
    "reference": [],
    "note": "創域理工学部。科目系統図（画像）から読み取り。講義の多くは選択必修で、実験が必修の中心。",
    "source_url": "https://www.tus.ac.jp/academics/subject_system/files/riko_app_bio_fac_system_2026.pdf",
-   "weak_tags": [
-    "molecular-bio",
-    "biochem",
-    "chem-basics"
+   "weak_tags": [],
+   "core_tags": [
+    "protein-genome",
+    "neuro-dev"
    ],
-   "features": [],
+   "core_source": "科目系統図の選択必修科目",
+   "features": [
+    {
+     "concept": "organism-bio",
+     "label": "動物・植物の個体の生物学",
+     "departments_with_it": 2,
+     "from": "required"
+    },
+    {
+     "concept": "microbiology",
+     "label": "微生物学",
+     "departments_with_it": 3,
+     "from": "required"
+    },
+    {
+     "concept": "physics-math-basics",
+     "label": "数学・物理の基礎も必修",
+     "departments_with_it": 3,
+     "from": "required"
+    },
+    {
+     "concept": "neuro-dev",
+     "label": "神経科学・発生生物学",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "protein-genome",
+     "label": "タンパク質・ゲノム",
+     "departments_with_it": 2,
+     "from": "core"
+    }
+   ],
    "weak_features": [],
-   "standard_type": true,
+   "standard_type": false,
    "shared_with_some": [
     {
      "concept": "genetics",
@@ -198,19 +256,29 @@
      "departments_with_it": 4
     },
     {
-     "concept": "chem-basics",
-     "label": "化学（有機・物理化学）の基礎も必修",
-     "departments_with_it": 7
-    },
-    {
      "concept": "biochem",
      "label": "生化学",
-     "departments_with_it": 8
+     "departments_with_it": 6
+    },
+    {
+     "concept": "bioinformatics",
+     "label": "生命情報・プログラミング",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "chem-basics",
+     "label": "化学（有機・物理化学）の基礎も必修",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "cell-bio",
+     "label": "細胞生物学",
+     "departments_with_it": 7
     },
     {
      "concept": "molecular-bio",
      "label": "分子生物学",
-     "departments_with_it": 11
+     "departments_with_it": 7
     }
    ]
   },
@@ -261,7 +329,7 @@
     {
      "concept": "microbiology",
      "label": "微生物学",
-     "departments_with_it": 2,
+     "departments_with_it": 3,
      "from": "required"
     },
     {
@@ -282,22 +350,22 @@
     {
      "concept": "bioinformatics",
      "label": "生命情報・プログラミング",
-     "departments_with_it": 5
+     "departments_with_it": 6
     },
     {
      "concept": "chem-basics",
      "label": "化学（有機・物理化学）の基礎も必修",
-     "departments_with_it": 5
+     "departments_with_it": 6
     },
     {
      "concept": "cell-bio",
      "label": "細胞生物学",
-     "departments_with_it": 6
+     "departments_with_it": 7
     },
     {
      "concept": "biochem",
      "label": "生化学",
-     "departments_with_it": 8
+     "departments_with_it": 9
     },
     {
      "concept": "molecular-bio",
@@ -344,27 +412,27 @@
     {
      "concept": "biochem",
      "label": "生化学",
-     "departments_with_it": 5
+     "departments_with_it": 6
     },
     {
      "concept": "bioinformatics",
      "label": "生命情報・プログラミング",
-     "departments_with_it": 5
+     "departments_with_it": 6
     },
     {
      "concept": "chem-basics",
      "label": "化学（有機・物理化学）の基礎も必修",
-     "departments_with_it": 5
+     "departments_with_it": 6
     },
     {
      "concept": "cell-bio",
      "label": "細胞生物学",
-     "departments_with_it": 6
+     "departments_with_it": 7
     },
     {
      "concept": "molecular-bio",
      "label": "分子生物学",
-     "departments_with_it": 6
+     "departments_with_it": 7
     }
    ]
   },
@@ -425,22 +493,22 @@
     {
      "concept": "biochem",
      "label": "生化学",
-     "departments_with_it": 5
+     "departments_with_it": 6
     },
     {
      "concept": "bioinformatics",
      "label": "生命情報・プログラミング",
-     "departments_with_it": 5
+     "departments_with_it": 6
     },
     {
      "concept": "cell-bio",
      "label": "細胞生物学",
-     "departments_with_it": 6
+     "departments_with_it": 7
     },
     {
      "concept": "molecular-bio",
      "label": "分子生物学",
-     "departments_with_it": 6
+     "departments_with_it": 7
     }
    ]
   },
@@ -495,11 +563,6 @@
      "concept": "plant-medicine",
      "label": "植物医科学（植物の病気の診断と治療）",
      "departments_with_it": 1
-    },
-    {
-     "concept": "microbiology",
-     "label": "微生物学",
-     "departments_with_it": 3
     }
    ],
    "standard_type": true,
@@ -531,21 +594,21 @@
    "source_url": "https://www.univ.gakushuin.ac.jp/life/docs/2026%20%E5%AD%A6%E7%BF%92%E9%99%A2%E5%A4%A7%E5%AD%A6%204%E3%80%8C%E7%90%86%E5%AD%A6%E9%83%A8%20%E5%B1%A5%E4%BF%AE%E8%A6%81%E8%A6%A7%E3%80%8D.pdf",
    "features": [
     {
-     "concept": "organism-bio",
-     "label": "動物・植物の個体の生物学",
-     "departments_with_it": 1,
-     "from": "required"
-    },
-    {
      "concept": "colloquium",
      "label": "輪講",
      "departments_with_it": 2,
      "from": "required"
     },
     {
+     "concept": "organism-bio",
+     "label": "動物・植物の個体の生物学",
+     "departments_with_it": 2,
+     "from": "required"
+    },
+    {
      "concept": "physics-math-basics",
      "label": "数学・物理の基礎も必修",
-     "departments_with_it": 2,
+     "departments_with_it": 3,
      "from": "required"
     }
    ],
@@ -555,22 +618,22 @@
     {
      "concept": "biochem",
      "label": "生化学",
-     "departments_with_it": 5
+     "departments_with_it": 6
     },
     {
      "concept": "chem-basics",
      "label": "化学（有機・物理化学）の基礎も必修",
-     "departments_with_it": 5
+     "departments_with_it": 6
     },
     {
      "concept": "cell-bio",
      "label": "細胞生物学",
-     "departments_with_it": 6
+     "departments_with_it": 7
     },
     {
      "concept": "molecular-bio",
      "label": "分子生物学",
-     "departments_with_it": 6
+     "departments_with_it": 7
     }
    ]
   },
@@ -598,12 +661,12 @@
     {
      "concept": "biochem",
      "label": "生化学",
-     "departments_with_it": 5
+     "departments_with_it": 6
     },
     {
      "concept": "molecular-bio",
      "label": "分子生物学",
-     "departments_with_it": 6
+     "departments_with_it": 7
     }
    ]
   },
@@ -636,7 +699,7 @@
     {
      "concept": "organism-bio",
      "label": "動物・植物の個体の生物学",
-     "departments_with_it": 2,
+     "departments_with_it": 3,
      "from": "core"
     }
    ],
@@ -649,7 +712,7 @@
     {
      "concept": "organism-bio",
      "label": "動物・植物の個体の生物学",
-     "departments_with_it": 2
+     "departments_with_it": 3
     }
    ],
    "standard_type": false,
@@ -684,7 +747,7 @@
     {
      "concept": "bioinformatics",
      "label": "生命情報・プログラミング",
-     "departments_with_it": 5
+     "departments_with_it": 6
     }
    ]
   },
@@ -710,9 +773,17 @@
    "core_tags": [
     "chem-basics",
     "biochem",
-    "molecular-bio"
+    "molecular-bio",
+    "cell-bio",
+    "genetics",
+    "physiology",
+    "microbiology",
+    "bioinformatics",
+    "protein-genome",
+    "neuro-dev",
+    "medicinal-chem"
    ],
-   "core_source": "系専門科目の選択必修（物理化学第一・生物化学第一・分子生物学第一）",
+   "core_source": "系専門科目の選択必修（物理化学第一・生物化学第一・分子生物学第一）／学修案内の系専門科目",
    "features": [
     {
      "concept": "research-project",
@@ -725,20 +796,63 @@
      "label": "生命倫理・研究公正",
      "departments_with_it": 2,
      "from": "required"
+    },
+    {
+     "concept": "medicinal-chem",
+     "label": "医薬品化学",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "neuro-dev",
+     "label": "神経科学・発生生物学",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "protein-genome",
+     "label": "タンパク質・ゲノム",
+     "departments_with_it": 2,
+     "from": "core"
     }
    ],
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": [
     {
+     "concept": "microbiology",
+     "label": "微生物学",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "physiology",
+     "label": "生理学（動物・植物）",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "genetics",
+     "label": "遺伝学・遺伝子工学",
+     "departments_with_it": 5
+    },
+    {
      "concept": "chem-basics",
      "label": "化学（有機・物理化学）の基礎も必修",
      "departments_with_it": 7
     },
     {
+     "concept": "bioinformatics",
+     "label": "生命情報・プログラミング",
+     "departments_with_it": 8
+    },
+    {
      "concept": "biochem",
      "label": "生化学",
-     "departments_with_it": 8
+     "departments_with_it": 9
+    },
+    {
+     "concept": "cell-bio",
+     "label": "細胞生物学",
+     "departments_with_it": 10
     },
     {
      "concept": "molecular-bio",
@@ -774,12 +888,6 @@
      "label": "生態学・進化・多様性",
      "departments_with_it": 2,
      "from": "core"
-    },
-    {
-     "concept": "physiology",
-     "label": "生理学（動物・植物）",
-     "departments_with_it": 3,
-     "from": "core"
     }
    ],
    "weak_features": [
@@ -797,14 +905,19 @@
    "standard_type": false,
    "shared_with_some": [
     {
+     "concept": "physiology",
+     "label": "生理学（動物・植物）",
+     "departments_with_it": 4
+    },
+    {
      "concept": "bioinformatics",
      "label": "生命情報・プログラミング",
-     "departments_with_it": 6
+     "departments_with_it": 8
     },
     {
      "concept": "cell-bio",
      "label": "細胞生物学",
-     "departments_with_it": 8
+     "departments_with_it": 10
     },
     {
      "concept": "molecular-bio",
@@ -872,7 +985,7 @@
     {
      "concept": "cell-bio",
      "label": "細胞生物学",
-     "departments_with_it": 8
+     "departments_with_it": 10
     },
     {
      "concept": "molecular-bio",
@@ -901,22 +1014,22 @@
   "concept_counts": {
    "bio-lab": 11,
    "seminar-thesis": 9,
-   "cell-bio": 6,
-   "molecular-bio": 6,
-   "biochem": 5,
-   "bioinformatics": 5,
-   "chem-basics": 5,
+   "cell-bio": 7,
+   "molecular-bio": 7,
+   "biochem": 6,
+   "bioinformatics": 6,
+   "chem-basics": 6,
    "genetics": 4,
+   "microbiology": 3,
+   "physics-math-basics": 3,
    "bioethics": 2,
    "colloquium": 2,
-   "microbiology": 2,
-   "physics-math-basics": 2,
+   "organism-bio": 2,
    "physiology": 2,
    "design-career": 1,
    "ecology-evolution": 1,
    "food-engineering": 1,
    "med-science": 1,
-   "organism-bio": 1,
    "research-project": 1,
    "sci-english": 1
   }

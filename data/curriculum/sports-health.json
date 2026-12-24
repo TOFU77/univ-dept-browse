@@ -19,7 +19,13 @@
   "sport-data": "スポーツデータサイエンス",
   "math-basics": "数学の基礎（微積・線形）",
   "programming": "アルゴリズムとプログラミング",
-  "mgmt-econ": "経営学・経済学の基礎"
+  "mgmt-econ": "経営学・経済学の基礎",
+  "coaching": "コーチングとトレーニング科学",
+  "athletic-training": "アスレティックトレーニングとリハビリ",
+  "sports-medicine": "スポーツ医学・生理学・バイオメカニクス",
+  "sport-culture": "スポーツ文化とジャーナリズム",
+  "adapted-sport": "アダプテッド・スポーツ",
+  "sport-nutrition": "運動・スポーツ栄養学"
  },
  "departments": [
   {
@@ -42,7 +48,16 @@
     "sport-science-core",
     "courses-tracks",
     "seminar-thesis"
-   ]
+   ],
+   "core_tags": [
+    "sport-business",
+    "health-design",
+    "coaching",
+    "athletic-training",
+    "sports-medicine",
+    "sport-culture"
+   ],
+   "core_source": "6つのコースの科目"
   },
   {
    "university": "rikkyo",
@@ -59,7 +74,18 @@
    ],
    "reference": [],
    "note": null,
-   "source_url": "https://www.rikkyo.ac.jp/about/disclosure/educational_policy/mknpps0000024x98-att/sw_department_01.pdf"
+   "source_url": "https://www.rikkyo.ac.jp/about/disclosure/educational_policy/mknpps0000024x98-att/sw_department_01.pdf",
+   "core_tags": [
+    "sports-medicine",
+    "coaching",
+    "athletic-training",
+    "health-design",
+    "sport-culture",
+    "sport-business",
+    "adapted-sport",
+    "sport-nutrition"
+   ],
+   "core_source": "カリキュラム・マップの専門科目"
   },
   {
    "university": "chuo",

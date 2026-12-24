@@ -51,12 +51,6 @@
    "curriculum": "https://www.meiji.ac.jp/koho/guidebook/undergraduate/2027_06_agri.pdf",
    "researchers": [
     {
-     "concept": "food-science",
-     "label": "食品化学・食品科学",
-     "keyword": "食品化学",
-     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%98%8E%E6%B2%BB%E5%A4%A7%E5%AD%A6&kw=%E9%A3%9F%E5%93%81%E5%8C%96%E5%AD%A6"
-    },
-    {
      "concept": "soil-nutrition",
      "label": "土壌・植物栄養",
      "keyword": "土壌",
@@ -86,10 +80,28 @@
    "curriculum": "https://www.meiji.ac.jp/koho/guidebook/undergraduate/2027_06_agri.pdf",
    "researchers": [
     {
-     "concept": "food-policy",
-     "label": "食料・環境の経済と政策",
-     "keyword": "食料",
-     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%98%8E%E6%B2%BB%E5%A4%A7%E5%AD%A6&kw=%E9%A3%9F%E6%96%99"
+     "concept": "env-resource-econ",
+     "label": "環境・資源の経済学",
+     "keyword": "環境経済学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%98%8E%E6%B2%BB%E5%A4%A7%E5%AD%A6&kw=%E7%92%B0%E5%A2%83%E7%B5%8C%E6%B8%88%E5%AD%A6"
+    },
+    {
+     "concept": "food-business",
+     "label": "食ビジネスとフードシステム",
+     "keyword": "フードシステム",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%98%8E%E6%B2%BB%E5%A4%A7%E5%AD%A6&kw=%E3%83%95%E3%83%BC%E3%83%89%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0"
+    },
+    {
+     "concept": "rural-society",
+     "label": "農村社会と地域づくり",
+     "keyword": "農村社会",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%98%8E%E6%B2%BB%E5%A4%A7%E5%AD%A6&kw=%E8%BE%B2%E6%9D%91%E7%A4%BE%E4%BC%9A"
+    },
+    {
+     "concept": "intl-agri",
+     "label": "国際農業と食料貿易",
+     "keyword": "農産物貿易",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%98%8E%E6%B2%BB%E5%A4%A7%E5%AD%A6&kw=%E8%BE%B2%E7%94%A3%E7%89%A9%E8%B2%BF%E6%98%93"
     }
    ],
    "syllabus": null
@@ -180,12 +192,6 @@
      "label": "分子生物学・生化学",
      "keyword": "分子生物学",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E5%88%86%E5%AD%90%E7%94%9F%E7%89%A9%E5%AD%A6"
-    },
-    {
-     "concept": "soil-nutrition",
-     "label": "土壌・植物栄養",
-     "keyword": "土壌",
-     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E5%9C%9F%E5%A3%8C"
     }
    ],
    "syllabus": null
@@ -216,6 +222,12 @@
      "label": "ランドスケープ・保全生態",
      "keyword": "ランドスケープ",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E3%83%A9%E3%83%B3%E3%83%89%E3%82%B9%E3%82%B1%E3%83%BC%E3%83%97"
+    },
+    {
+     "concept": "intl-agri",
+     "label": "国際農業と食料貿易",
+     "keyword": "農産物貿易",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E8%BE%B2%E7%94%A3%E7%89%A9%E8%B2%BF%E6%98%93"
     }
    ],
    "syllabus": null
@@ -296,10 +308,22 @@
    "curriculum": "https://www.tuat.ac.jp/department/agriculture/aaseisan/curriculum.html",
    "researchers": [
     {
-     "concept": "crop-horticulture",
-     "label": "作物・園芸・育種",
-     "keyword": "作物",
-     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E8%BE%B2%E5%B7%A5%E5%A4%A7%E5%AD%A6&kw=%E4%BD%9C%E7%89%A9"
+     "concept": "plant-protection",
+     "label": "植物病理・害虫・雑草（植物保護）",
+     "keyword": "植物病理",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E8%BE%B2%E5%B7%A5%E5%A4%A7%E5%AD%A6&kw=%E6%A4%8D%E7%89%A9%E7%97%85%E7%90%86"
+    },
+    {
+     "concept": "sericulture-insects",
+     "label": "蚕糸学・昆虫利用学",
+     "keyword": "蚕糸学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E8%BE%B2%E5%B7%A5%E5%A4%A7%E5%AD%A6&kw=%E8%9A%95%E7%B3%B8%E5%AD%A6"
+    },
+    {
+     "concept": "agri-engineering",
+     "label": "農地工学・水理・農村計画",
+     "keyword": "農地工学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E8%BE%B2%E5%B7%A5%E5%A4%A7%E5%AD%A6&kw=%E8%BE%B2%E5%9C%B0%E5%B7%A5%E5%AD%A6"
     }
    ],
    "syllabus": null
@@ -324,12 +348,6 @@
    "university_page": "https://www.tuat.ac.jp/",
    "curriculum": "https://www.tuat.ac.jp/department/agriculture/region/curriculum.html",
    "researchers": [
-    {
-     "concept": "forest",
-     "label": "森林と地域の資源管理",
-     "keyword": "森林と地域の資源管理",
-     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E8%BE%B2%E5%B7%A5%E5%A4%A7%E5%AD%A6&kw=%E6%A3%AE%E6%9E%97%E3%81%A8%E5%9C%B0%E5%9F%9F%E3%81%AE%E8%B3%87%E6%BA%90%E7%AE%A1%E7%90%86"
-    },
     {
      "concept": "landscape-ecology",
      "label": "ランドスケープ・保全生態",
@@ -377,12 +395,6 @@
      "label": "解剖生理学・生化学（人の体の仕組み）",
      "keyword": "解剖生理学",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E3%81%8A%E8%8C%B6%E3%81%AE%E6%B0%B4%E5%A5%B3%E5%AD%90%E5%A4%A7%E5%AD%A6&kw=%E8%A7%A3%E5%89%96%E7%94%9F%E7%90%86%E5%AD%A6"
-    },
-    {
-     "concept": "food-science",
-     "label": "食品化学・食品科学",
-     "keyword": "食品化学",
-     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E3%81%8A%E8%8C%B6%E3%81%AE%E6%B0%B4%E5%A5%B3%E5%AD%90%E5%A4%A7%E5%AD%A6&kw=%E9%A3%9F%E5%93%81%E5%8C%96%E5%AD%A6"
     }
    ],
    "syllabus": null
@@ -424,7 +436,20 @@
    "faculty_page": "https://www.sophia.ac.jp/jpn/academics/ug/ug_st/",
    "university_page": "https://www.sophia.ac.jp/",
    "curriculum": "https://piloti.sophia.ac.jp/assets/uploads/2026/03/726c373f027a5599252936fa4228a898.pdf",
-   "researchers": [],
+   "researchers": [
+    {
+     "concept": "neuro-dev",
+     "label": "神経科学・発生生物学",
+     "keyword": "神経科学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%8A%E6%99%BA%E5%A4%A7%E5%AD%A6&kw=%E7%A5%9E%E7%B5%8C%E7%A7%91%E5%AD%A6"
+    },
+    {
+     "concept": "green-env",
+     "label": "環境化学・グリーンケミストリ",
+     "keyword": "環境化学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%8A%E6%99%BA%E5%A4%A7%E5%AD%A6&kw=%E7%92%B0%E5%A2%83%E5%8C%96%E5%AD%A6"
+    }
+   ],
    "syllabus": null
   },
   {
@@ -594,6 +619,24 @@
      "label": "材料科学（材料の力学・物理・熱力学）",
      "keyword": "材料科学",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E6%9D%90%E6%96%99%E7%A7%91%E5%AD%A6"
+    },
+    {
+     "concept": "materials-informatics",
+     "label": "マテリアルズ・インフォマティクス",
+     "keyword": "マテリアルズ・インフォマティクス",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E3%83%9E%E3%83%86%E3%83%AA%E3%82%A2%E3%83%AB%E3%82%BA%E3%83%BB%E3%82%A4%E3%83%B3%E3%83%95%E3%82%A9%E3%83%9E%E3%83%86%E3%82%A3%E3%82%AF%E3%82%B9"
+    },
+    {
+     "concept": "semiconductor-materials",
+     "label": "半導体・デバイス材料",
+     "keyword": "半導体",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E5%8D%8A%E5%B0%8E%E4%BD%93"
+    },
+    {
+     "concept": "green-env",
+     "label": "環境化学・グリーンケミストリ",
+     "keyword": "環境化学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E7%92%B0%E5%A2%83%E5%8C%96%E5%AD%A6"
     }
    ],
    "syllabus": null
@@ -617,7 +660,14 @@
    "faculty_page": "https://www.t.u-tokyo.ac.jp/foe",
    "university_page": "https://www.u-tokyo.ac.jp/",
    "curriculum": "https://www.u-tokyo.ac.jp/content/400283135.pdf",
-   "researchers": [],
+   "researchers": [
+    {
+     "concept": "green-env",
+     "label": "環境化学・グリーンケミストリ",
+     "keyword": "環境化学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E7%92%B0%E5%A2%83%E5%8C%96%E5%AD%A6"
+    }
+   ],
    "syllabus": null
   },
   {
@@ -768,6 +818,18 @@
      "label": "地球科学・資源",
      "keyword": "地球科学",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A9%E7%A8%B2%E7%94%B0%E5%A4%A7%E5%AD%A6&kw=%E5%9C%B0%E7%90%83%E7%A7%91%E5%AD%A6"
+    },
+    {
+     "concept": "resource-development",
+     "label": "資源開発と地下の探査",
+     "keyword": "資源開発",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A9%E7%A8%B2%E7%94%B0%E5%A4%A7%E5%AD%A6&kw=%E8%B3%87%E6%BA%90%E9%96%8B%E7%99%BA"
+    },
+    {
+     "concept": "resource-recycling",
+     "label": "資源循環・リサイクル工学",
+     "keyword": "資源循環",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A9%E7%A8%B2%E7%94%B0%E5%A4%A7%E5%AD%A6&kw=%E8%B3%87%E6%BA%90%E5%BE%AA%E7%92%B0"
     }
    ],
    "syllabus": null
@@ -982,7 +1044,20 @@
    "faculty_page": "https://www.t.u-tokyo.ac.jp/foe",
    "university_page": "https://www.u-tokyo.ac.jp/",
    "curriculum": "https://www.u-tokyo.ac.jp/content/400283135.pdf",
-   "researchers": [],
+   "researchers": [
+    {
+     "concept": "spatial-info",
+     "label": "空間情報学（地図データとGIS）",
+     "keyword": "空間情報学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E7%A9%BA%E9%96%93%E6%83%85%E5%A0%B1%E5%AD%A6"
+    },
+    {
+     "concept": "disaster",
+     "label": "防災",
+     "keyword": "防災",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E9%98%B2%E7%81%BD"
+    }
+   ],
    "syllabus": null
   },
   {
@@ -1123,6 +1198,24 @@
    "curriculum": "https://www.icu.ac.jp/academics/undergraduate/major/major01/index.html",
    "researchers": [
     {
+     "concept": "archaeology",
+     "label": "考古学",
+     "keyword": "考古学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E5%9B%BD%E9%9A%9B%E5%9F%BA%E7%9D%A3%E6%95%99%E5%A4%A7%E5%AD%A6&kw=%E8%80%83%E5%8F%A4%E5%AD%A6"
+    },
+    {
+     "concept": "art-history",
+     "label": "美学美術史",
+     "keyword": "美学美術史",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E5%9B%BD%E9%9A%9B%E5%9F%BA%E7%9D%A3%E6%95%99%E5%A4%A7%E5%AD%A6&kw=%E7%BE%8E%E5%AD%A6%E7%BE%8E%E8%A1%93%E5%8F%B2"
+    },
+    {
+     "concept": "curate",
+     "label": "展覧会の企画と運営",
+     "keyword": "展覧会の企画と運営",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E5%9B%BD%E9%9A%9B%E5%9F%BA%E7%9D%A3%E6%95%99%E5%A4%A7%E5%AD%A6&kw=%E5%B1%95%E8%A6%A7%E4%BC%9A%E3%81%AE%E4%BC%81%E7%94%BB%E3%81%A8%E9%81%8B%E5%96%B6"
+    },
+    {
      "concept": "compare-arts",
      "label": "美術・音楽・演劇映像を西洋と日本・東洋で比べる",
      "keyword": "美術",
@@ -1140,6 +1233,12 @@
    "university_page": "https://www.icu.ac.jp/",
    "curriculum": "https://www.icu.ac.jp/academics/undergraduate/major/major02/index.html",
    "researchers": [
+    {
+     "concept": "music-history",
+     "label": "音楽史・音楽理論",
+     "keyword": "音楽史",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E5%9B%BD%E9%9A%9B%E5%9F%BA%E7%9D%A3%E6%95%99%E5%A4%A7%E5%AD%A6&kw=%E9%9F%B3%E6%A5%BD%E5%8F%B2"
+    },
     {
      "concept": "compare-arts",
      "label": "美術・音楽・演劇映像を西洋と日本・東洋で比べる",
@@ -1183,6 +1282,18 @@
    "curriculum": "https://www.musabi.ac.jp/wp-content/uploads/2026/03/2026_syllabus_pa.pdf",
    "researchers": [
     {
+     "concept": "painting-technique",
+     "label": "絵画の技法史と材料",
+     "keyword": "絵画技法",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%AD%A6%E8%94%B5%E9%87%8E%E7%BE%8E%E8%A1%93%E5%A4%A7%E5%AD%A6&kw=%E7%B5%B5%E7%94%BB%E6%8A%80%E6%B3%95"
+    },
+    {
+     "concept": "mixed-expression",
+     "label": "現代美術と複合表現",
+     "keyword": "現代美術",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%AD%A6%E8%94%B5%E9%87%8E%E7%BE%8E%E8%A1%93%E5%A4%A7%E5%AD%A6&kw=%E7%8F%BE%E4%BB%A3%E7%BE%8E%E8%A1%93"
+    },
+    {
      "concept": "painting",
      "label": "絵画の構成と色彩",
      "keyword": "絵画の構成と色彩",
@@ -1224,6 +1335,18 @@
    "university_page": "https://www.musabi.ac.jp/",
    "curriculum": "https://www.musabi.ac.jp/wp-content/uploads/2026/03/2026_syllabus_scp.pdf",
    "researchers": [
+    {
+     "concept": "sculpture-materials",
+     "label": "木・石・金属・粘土の実材制作",
+     "keyword": "彫刻",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%AD%A6%E8%94%B5%E9%87%8E%E7%BE%8E%E8%A1%93%E5%A4%A7%E5%AD%A6&kw=%E5%BD%AB%E5%88%BB"
+    },
+    {
+     "concept": "mixed-expression",
+     "label": "現代美術と複合表現",
+     "keyword": "現代美術",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%AD%A6%E8%94%B5%E9%87%8E%E7%BE%8E%E8%A1%93%E5%A4%A7%E5%AD%A6&kw=%E7%8F%BE%E4%BB%A3%E7%BE%8E%E8%A1%93"
+    },
     {
      "concept": "sculpt",
      "label": "彫刻と立体造形",
@@ -1405,10 +1528,40 @@
    "curriculum": "https://www.musabi.ac.jp/wp-content/uploads/2026/03/2026_syllabus_ias.pdf",
    "researchers": [
     {
+     "concept": "animation-cg",
+     "label": "アニメーション・CG",
+     "keyword": "アニメーション",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%AD%A6%E8%94%B5%E9%87%8E%E7%BE%8E%E8%A1%93%E5%A4%A7%E5%AD%A6&kw=%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3"
+    },
+    {
      "concept": "film",
      "label": "映像の撮影と編集",
      "keyword": "映像の撮影と編集",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%AD%A6%E8%94%B5%E9%87%8E%E7%BE%8E%E8%A1%93%E5%A4%A7%E5%AD%A6&kw=%E6%98%A0%E5%83%8F%E3%81%AE%E6%92%AE%E5%BD%B1%E3%81%A8%E7%B7%A8%E9%9B%86"
+    },
+    {
+     "concept": "film-history",
+     "label": "映画史・映像文化論",
+     "keyword": "映画史",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%AD%A6%E8%94%B5%E9%87%8E%E7%BE%8E%E8%A1%93%E5%A4%A7%E5%AD%A6&kw=%E6%98%A0%E7%94%BB%E5%8F%B2"
+    },
+    {
+     "concept": "media-art",
+     "label": "メディアアート・インスタレーション",
+     "keyword": "メディアアート",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%AD%A6%E8%94%B5%E9%87%8E%E7%BE%8E%E8%A1%93%E5%A4%A7%E5%AD%A6&kw=%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2%E3%82%A2%E3%83%BC%E3%83%88"
+    },
+    {
+     "concept": "photography",
+     "label": "写真表現",
+     "keyword": "写真表現",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%AD%A6%E8%94%B5%E9%87%8E%E7%BE%8E%E8%A1%93%E5%A4%A7%E5%AD%A6&kw=%E5%86%99%E7%9C%9F%E8%A1%A8%E7%8F%BE"
+    },
+    {
+     "concept": "scenario",
+     "label": "シナリオ・ドキュメンタリー制作",
+     "keyword": "シナリオ",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%AD%A6%E8%94%B5%E9%87%8E%E7%BE%8E%E8%A1%93%E5%A4%A7%E5%AD%A6&kw=%E3%82%B7%E3%83%8A%E3%83%AA%E3%82%AA"
     }
    ],
    "syllabus": null
@@ -1423,10 +1576,28 @@
    "curriculum": "https://www.ocha.ac.jp/program/curriculum_policy/undergrad.html",
    "researchers": [
     {
+     "concept": "dance-studies",
+     "label": "舞踊学・動作学",
+     "keyword": "舞踊学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E3%81%8A%E8%8C%B6%E3%81%AE%E6%B0%B4%E5%A5%B3%E5%AD%90%E5%A4%A7%E5%AD%A6&kw=%E8%88%9E%E8%B8%8A%E5%AD%A6"
+    },
+    {
+     "concept": "music-performance",
+     "label": "声楽・ピアノの演奏",
+     "keyword": "声楽",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E3%81%8A%E8%8C%B6%E3%81%AE%E6%B0%B4%E5%A5%B3%E5%AD%90%E5%A4%A7%E5%AD%A6&kw=%E5%A3%B0%E6%A5%BD"
+    },
+    {
      "concept": "perform",
      "label": "身体表現と音楽",
      "keyword": "身体表現と音楽",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E3%81%8A%E8%8C%B6%E3%81%AE%E6%B0%B4%E5%A5%B3%E5%AD%90%E5%A4%A7%E5%AD%A6&kw=%E8%BA%AB%E4%BD%93%E8%A1%A8%E7%8F%BE%E3%81%A8%E9%9F%B3%E6%A5%BD"
+    },
+    {
+     "concept": "music-history",
+     "label": "音楽史・音楽理論",
+     "keyword": "音楽史",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E3%81%8A%E8%8C%B6%E3%81%AE%E6%B0%B4%E5%A5%B3%E5%AD%90%E5%A4%A7%E5%AD%A6&kw=%E9%9F%B3%E6%A5%BD%E5%8F%B2"
     }
    ],
    "syllabus": null
@@ -1453,16 +1624,16 @@
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A9%E7%A8%B2%E7%94%B0%E5%A4%A7%E5%AD%A6&kw=%E7%94%9F%E5%91%BD%E5%80%AB%E7%90%86"
     },
     {
-     "concept": "microbiology",
-     "label": "微生物学",
-     "keyword": "微生物学",
-     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A9%E7%A8%B2%E7%94%B0%E5%A4%A7%E5%AD%A6&kw=%E5%BE%AE%E7%94%9F%E7%89%A9%E5%AD%A6"
-    },
-    {
      "concept": "physiology",
      "label": "生理学（動物・植物）",
      "keyword": "生理学",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A9%E7%A8%B2%E7%94%B0%E5%A4%A7%E5%AD%A6&kw=%E7%94%9F%E7%90%86%E5%AD%A6"
+    },
+    {
+     "concept": "microbiology",
+     "label": "微生物学",
+     "keyword": "微生物学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A9%E7%A8%B2%E7%94%B0%E5%A4%A7%E5%AD%A6&kw=%E5%BE%AE%E7%94%9F%E7%89%A9%E5%AD%A6"
     }
    ],
    "syllabus": null
@@ -1475,7 +1646,14 @@
    "faculty_page": "https://www.keio.ac.jp/ja/st/",
    "university_page": "https://www.keio.ac.jp/",
    "curriculum": "https://www.students.keio.ac.jp/hy/class/registration/files/h_rikou.pdf",
-   "researchers": [],
+   "researchers": [
+    {
+     "concept": "biomed",
+     "label": "生体計測と医療機器",
+     "keyword": "生体計測と医療機器",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%85%B6%E6%87%89%E7%BE%A9%E5%A1%BE%E5%A4%A7%E5%AD%A6&kw=%E7%94%9F%E4%BD%93%E8%A8%88%E6%B8%AC%E3%81%A8%E5%8C%BB%E7%99%82%E6%A9%9F%E5%99%A8"
+    }
+   ],
    "syllabus": null
   },
   {
@@ -1486,7 +1664,32 @@
    "faculty_page": "https://www.tus.ac.jp/academics/faculty/sciencetechnology/",
    "university_page": "https://www.tus.ac.jp/",
    "curriculum": "https://www.tus.ac.jp/academics/subject_system/files/riko_app_bio_fac_system_2026.pdf",
-   "researchers": [],
+   "researchers": [
+    {
+     "concept": "organism-bio",
+     "label": "動物・植物の個体の生物学",
+     "keyword": "動物",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%90%86%E7%A7%91%E5%A4%A7%E5%AD%A6&kw=%E5%8B%95%E7%89%A9"
+    },
+    {
+     "concept": "microbiology",
+     "label": "微生物学",
+     "keyword": "微生物学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%90%86%E7%A7%91%E5%A4%A7%E5%AD%A6&kw=%E5%BE%AE%E7%94%9F%E7%89%A9%E5%AD%A6"
+    },
+    {
+     "concept": "neuro-dev",
+     "label": "神経科学・発生生物学",
+     "keyword": "神経科学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%90%86%E7%A7%91%E5%A4%A7%E5%AD%A6&kw=%E7%A5%9E%E7%B5%8C%E7%A7%91%E5%AD%A6"
+    },
+    {
+     "concept": "protein-genome",
+     "label": "タンパク質・ゲノム",
+     "keyword": "タンパク質",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%90%86%E7%A7%91%E5%A4%A7%E5%AD%A6&kw=%E3%82%BF%E3%83%B3%E3%83%91%E3%82%AF%E8%B3%AA"
+    }
+   ],
    "syllabus": null
   },
   {
@@ -1599,12 +1802,6 @@
      "label": "植物医科学（植物の病気の診断と治療）",
      "keyword": "植物医科学",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%B3%95%E6%94%BF%E5%A4%A7%E5%AD%A6&kw=%E6%A4%8D%E7%89%A9%E5%8C%BB%E7%A7%91%E5%AD%A6"
-    },
-    {
-     "concept": "microbiology",
-     "label": "微生物学",
-     "keyword": "微生物学",
-     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%B3%95%E6%94%BF%E5%A4%A7%E5%AD%A6&kw=%E5%BE%AE%E7%94%9F%E7%89%A9%E5%AD%A6"
     }
    ],
    "syllabus": null
@@ -1619,16 +1816,16 @@
    "curriculum": "https://www.univ.gakushuin.ac.jp/life/docs/2026%20%E5%AD%A6%E7%BF%92%E9%99%A2%E5%A4%A7%E5%AD%A6%204%E3%80%8C%E7%90%86%E5%AD%A6%E9%83%A8%20%E5%B1%A5%E4%BF%AE%E8%A6%81%E8%A6%A7%E3%80%8D.pdf",
    "researchers": [
     {
-     "concept": "organism-bio",
-     "label": "動物・植物の個体の生物学",
-     "keyword": "動物",
-     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E5%AD%A6%E7%BF%92%E9%99%A2%E5%A4%A7%E5%AD%A6&kw=%E5%8B%95%E7%89%A9"
-    },
-    {
      "concept": "colloquium",
      "label": "輪講",
      "keyword": "輪講",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E5%AD%A6%E7%BF%92%E9%99%A2%E5%A4%A7%E5%AD%A6&kw=%E8%BC%AA%E8%AC%9B"
+    },
+    {
+     "concept": "organism-bio",
+     "label": "動物・植物の個体の生物学",
+     "keyword": "動物",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E5%AD%A6%E7%BF%92%E9%99%A2%E5%A4%A7%E5%AD%A6&kw=%E5%8B%95%E7%89%A9"
     }
    ],
    "syllabus": null
@@ -1693,6 +1890,24 @@
      "label": "生命倫理・研究公正",
      "keyword": "生命倫理",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%A7%91%E5%AD%A6%E5%A4%A7%E5%AD%A6&kw=%E7%94%9F%E5%91%BD%E5%80%AB%E7%90%86"
+    },
+    {
+     "concept": "medicinal-chem",
+     "label": "医薬品化学",
+     "keyword": "医薬品化学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%A7%91%E5%AD%A6%E5%A4%A7%E5%AD%A6&kw=%E5%8C%BB%E8%96%AC%E5%93%81%E5%8C%96%E5%AD%A6"
+    },
+    {
+     "concept": "neuro-dev",
+     "label": "神経科学・発生生物学",
+     "keyword": "神経科学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%A7%91%E5%AD%A6%E5%A4%A7%E5%AD%A6&kw=%E7%A5%9E%E7%B5%8C%E7%A7%91%E5%AD%A6"
+    },
+    {
+     "concept": "protein-genome",
+     "label": "タンパク質・ゲノム",
+     "keyword": "タンパク質",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%A7%91%E5%AD%A6%E5%A4%A7%E5%AD%A6&kw=%E3%82%BF%E3%83%B3%E3%83%91%E3%82%AF%E8%B3%AA"
     }
    ],
    "syllabus": null
@@ -1818,7 +2033,38 @@
    "faculty_page": "https://www.sophia.ac.jp/jpn/academics/ug/ug_econ/",
    "university_page": "https://www.sophia.ac.jp/",
    "curriculum": "https://piloti.sophia.ac.jp/assets/uploads/2026/03/b64b684a4ff8b1697f889eb826cae6d2.pdf",
-   "researchers": [],
+   "researchers": [
+    {
+     "concept": "consumer",
+     "label": "消費者心理・消費者行動",
+     "keyword": "消費者心理",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%8A%E6%99%BA%E5%A4%A7%E5%AD%A6&kw=%E6%B6%88%E8%B2%BB%E8%80%85%E5%BF%83%E7%90%86"
+    },
+    {
+     "concept": "csr-sustainability",
+     "label": "企業の社会的責任・サステナビリティ・ガバナンス",
+     "keyword": "企業の社会的責任",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%8A%E6%99%BA%E5%A4%A7%E5%AD%A6&kw=%E4%BC%81%E6%A5%AD%E3%81%AE%E7%A4%BE%E4%BC%9A%E7%9A%84%E8%B2%AC%E4%BB%BB"
+    },
+    {
+     "concept": "org-hr",
+     "label": "組織・人材のマネジメント",
+     "keyword": "組織",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%8A%E6%99%BA%E5%A4%A7%E5%AD%A6&kw=%E7%B5%84%E7%B9%94"
+    },
+    {
+     "concept": "international-business",
+     "label": "国際経営論",
+     "keyword": "国際経営論",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%8A%E6%99%BA%E5%A4%A7%E5%AD%A6&kw=%E5%9B%BD%E9%9A%9B%E7%B5%8C%E5%96%B6%E8%AB%96"
+    },
+    {
+     "concept": "strategy",
+     "label": "経営戦略・イノベーション",
+     "keyword": "経営戦略",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%8A%E6%99%BA%E5%A4%A7%E5%AD%A6&kw=%E7%B5%8C%E5%96%B6%E6%88%A6%E7%95%A5"
+    }
+   ],
    "syllabus": null
   },
   {
@@ -1835,6 +2081,18 @@
      "label": "数学（微積分・線形代数）",
      "keyword": "数学",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%90%86%E7%A7%91%E5%A4%A7%E5%AD%A6&kw=%E6%95%B0%E5%AD%A6"
+    },
+    {
+     "concept": "stats",
+     "label": "統計学",
+     "keyword": "統計学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%90%86%E7%A7%91%E5%A4%A7%E5%AD%A6&kw=%E7%B5%B1%E8%A8%88%E5%AD%A6"
+    },
+    {
+     "concept": "data-science",
+     "label": "データサイエンス・プログラミング・データ分析",
+     "keyword": "データサイエンス",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%90%86%E7%A7%91%E5%A4%A7%E5%AD%A6&kw=%E3%83%87%E3%83%BC%E3%82%BF%E3%82%B5%E3%82%A4%E3%82%A8%E3%83%B3%E3%82%B9"
     }
    ],
    "syllabus": null
@@ -2172,6 +2430,12 @@
      "label": "データサイエンス・プログラミング・データ分析",
      "keyword": "データサイエンス",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%A6&kw=%E3%83%87%E3%83%BC%E3%82%BF%E3%82%B5%E3%82%A4%E3%82%A8%E3%83%B3%E3%82%B9"
+    },
+    {
+     "concept": "stats",
+     "label": "統計学",
+     "keyword": "統計学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%A6&kw=%E7%B5%B1%E8%A8%88%E5%AD%A6"
     }
    ],
    "syllabus": null
@@ -2256,7 +2520,50 @@
    "faculty_page": "https://www.hosei.ac.jp/keizai",
    "university_page": "https://www.hosei.ac.jp/",
    "curriculum": "https://www.hosei.ac.jp/application/files/7317/7494/6884/2026.pdf",
-   "researchers": [],
+   "researchers": [
+    {
+     "concept": "industrial-org",
+     "label": "産業組織論",
+     "keyword": "産業組織論",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%B3%95%E6%94%BF%E5%A4%A7%E5%AD%A6&kw=%E7%94%A3%E6%A5%AD%E7%B5%84%E7%B9%94%E8%AB%96"
+    },
+    {
+     "concept": "banking-insurance",
+     "label": "銀行・保険・証券のしくみ（金融機関論・保険論）",
+     "keyword": "銀行",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%B3%95%E6%94%BF%E5%A4%A7%E5%AD%A6&kw=%E9%8A%80%E8%A1%8C"
+    },
+    {
+     "concept": "political-economy",
+     "label": "社会経済学（政治経済学）",
+     "keyword": "社会経済学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%B3%95%E6%94%BF%E5%A4%A7%E5%AD%A6&kw=%E7%A4%BE%E4%BC%9A%E7%B5%8C%E6%B8%88%E5%AD%A6"
+    },
+    {
+     "concept": "financial-reporting",
+     "label": "財務会計・監査・会計基準",
+     "keyword": "財務会計",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%B3%95%E6%94%BF%E5%A4%A7%E5%AD%A6&kw=%E8%B2%A1%E5%8B%99%E4%BC%9A%E8%A8%88"
+    },
+    {
+     "concept": "csr-sustainability",
+     "label": "企業の社会的責任・サステナビリティ・ガバナンス",
+     "keyword": "企業の社会的責任",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%B3%95%E6%94%BF%E5%A4%A7%E5%AD%A6&kw=%E4%BC%81%E6%A5%AD%E3%81%AE%E7%A4%BE%E4%BC%9A%E7%9A%84%E8%B2%AC%E4%BB%BB"
+    },
+    {
+     "concept": "econ-history",
+     "label": "経済史・経営史",
+     "keyword": "経済史",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%B3%95%E6%94%BF%E5%A4%A7%E5%AD%A6&kw=%E7%B5%8C%E6%B8%88%E5%8F%B2"
+    },
+    {
+     "concept": "data-science",
+     "label": "データサイエンス・プログラミング・データ分析",
+     "keyword": "データサイエンス",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%B3%95%E6%94%BF%E5%A4%A7%E5%AD%A6&kw=%E3%83%87%E3%83%BC%E3%82%BF%E3%82%B5%E3%82%A4%E3%82%A8%E3%83%B3%E3%82%B9"
+    }
+   ],
    "syllabus": null
   },
   {
@@ -2395,7 +2702,14 @@
    "faculty_page": "https://www.tus.ac.jp/academics/faculty/sciencedivision2/",
    "university_page": "https://www.tus.ac.jp/",
    "curriculum": "https://www.tus.ac.jp/academics/subject_system/files/ri2_che_fac_system_2026.pdf",
-   "researchers": [],
+   "researchers": [
+    {
+     "concept": "polymer",
+     "label": "高分子化学",
+     "keyword": "高分子化学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%90%86%E7%A7%91%E5%A4%A7%E5%AD%A6&kw=%E9%AB%98%E5%88%86%E5%AD%90%E5%8C%96%E5%AD%A6"
+    }
+   ],
    "syllabus": null
   },
   {
@@ -2412,6 +2726,18 @@
      "label": "情報処理・プログラミング",
      "keyword": "情報処理",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E9%9D%92%E5%B1%B1%E5%AD%A6%E9%99%A2%E5%A4%A7%E5%AD%A6&kw=%E6%83%85%E5%A0%B1%E5%87%A6%E7%90%86"
+    },
+    {
+     "concept": "biotech",
+     "label": "バイオテクノロジー・ケミカルバイオロジー",
+     "keyword": "バイオテクノロジー",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E9%9D%92%E5%B1%B1%E5%AD%A6%E9%99%A2%E5%A4%A7%E5%AD%A6&kw=%E3%83%90%E3%82%A4%E3%82%AA%E3%83%86%E3%82%AF%E3%83%8E%E3%83%AD%E3%82%B8%E3%83%BC"
+    },
+    {
+     "concept": "quantum-chem",
+     "label": "量子化学",
+     "keyword": "量子化学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E9%9D%92%E5%B1%B1%E5%AD%A6%E9%99%A2%E5%A4%A7%E5%AD%A6&kw=%E9%87%8F%E5%AD%90%E5%8C%96%E5%AD%A6"
     }
    ],
    "syllabus": null
@@ -2493,7 +2819,14 @@
    "faculty_page": "https://www.icu.ac.jp/academics/undergraduate/",
    "university_page": "https://www.icu.ac.jp/",
    "curriculum": "https://www.icu.ac.jp/academics/undergraduate/major/major16/index.html",
-   "researchers": [],
+   "researchers": [
+    {
+     "concept": "chem-society",
+     "label": "化学と環境・社会",
+     "keyword": "環境化学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E5%9B%BD%E9%9A%9B%E5%9F%BA%E7%9D%A3%E6%95%99%E5%A4%A7%E5%AD%A6&kw=%E7%92%B0%E5%A2%83%E5%8C%96%E5%AD%A6"
+    }
+   ],
    "syllabus": null
   },
   {
@@ -2515,7 +2848,32 @@
    "faculty_page": "https://www.waseda.jp/fedu/edu/",
    "university_page": "https://www.waseda.jp/",
    "curriculum": "https://prj-edu-culture.w.waseda.jp/curriculum.html",
-   "researchers": [],
+   "researchers": [
+    {
+     "concept": "cultural-complexity",
+     "label": "文化の複合性と越境",
+     "keyword": "越境文化",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A9%E7%A8%B2%E7%94%B0%E5%A4%A7%E5%AD%A6&kw=%E8%B6%8A%E5%A2%83%E6%96%87%E5%8C%96"
+    },
+    {
+     "concept": "info-culture",
+     "label": "情報文化",
+     "keyword": "情報文化",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A9%E7%A8%B2%E7%94%B0%E5%A4%A7%E5%AD%A6&kw=%E6%83%85%E5%A0%B1%E6%96%87%E5%8C%96"
+    },
+    {
+     "concept": "language-culture",
+     "label": "言語文化",
+     "keyword": "言語文化",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A9%E7%A8%B2%E7%94%B0%E5%A4%A7%E5%AD%A6&kw=%E8%A8%80%E8%AA%9E%E6%96%87%E5%8C%96"
+    },
+    {
+     "concept": "pop-culture",
+     "label": "ポップカルチャー研究",
+     "keyword": "ポップカルチャー",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A9%E7%A8%B2%E7%94%B0%E5%A4%A7%E5%AD%A6&kw=%E3%83%9D%E3%83%83%E3%83%97%E3%82%AB%E3%83%AB%E3%83%81%E3%83%A3%E3%83%BC"
+    }
+   ],
    "syllabus": null
   },
   {
@@ -2538,6 +2896,42 @@
      "label": "社会学原論",
      "keyword": "社会学原論",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E7%AB%8B%E6%95%99%E5%A4%A7%E5%AD%A6&kw=%E7%A4%BE%E4%BC%9A%E5%AD%A6%E5%8E%9F%E8%AB%96"
+    },
+    {
+     "concept": "ds-society",
+     "label": "社会のデータサイエンス",
+     "keyword": "計算社会科学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E7%AB%8B%E6%95%99%E5%A4%A7%E5%AD%A6&kw=%E8%A8%88%E7%AE%97%E7%A4%BE%E4%BC%9A%E7%A7%91%E5%AD%A6"
+    },
+    {
+     "concept": "env-info-society",
+     "label": "環境社会学・情報社会論",
+     "keyword": "環境社会学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E7%AB%8B%E6%95%99%E5%A4%A7%E5%AD%A6&kw=%E7%92%B0%E5%A2%83%E7%A4%BE%E4%BC%9A%E5%AD%A6"
+    },
+    {
+     "concept": "gender",
+     "label": "ジェンダー・セクシュアリティ",
+     "keyword": "ジェンダー",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E7%AB%8B%E6%95%99%E5%A4%A7%E5%AD%A6&kw=%E3%82%B8%E3%82%A7%E3%83%B3%E3%83%80%E3%83%BC"
+    },
+    {
+     "concept": "migration",
+     "label": "移民・エスニシティとグローバル化",
+     "keyword": "移民",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E7%AB%8B%E6%95%99%E5%A4%A7%E5%AD%A6&kw=%E7%A7%BB%E6%B0%91"
+    },
+    {
+     "concept": "urban-community",
+     "label": "都市とコミュニティの社会学",
+     "keyword": "都市社会学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E7%AB%8B%E6%95%99%E5%A4%A7%E5%AD%A6&kw=%E9%83%BD%E5%B8%82%E7%A4%BE%E4%BC%9A%E5%AD%A6"
+    },
+    {
+     "concept": "pop-culture",
+     "label": "ポップカルチャー研究",
+     "keyword": "ポップカルチャー",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E7%AB%8B%E6%95%99%E5%A4%A7%E5%AD%A6&kw=%E3%83%9D%E3%83%83%E3%83%97%E3%82%AB%E3%83%AB%E3%83%81%E3%83%A3%E3%83%BC"
     }
    ],
    "syllabus": null
@@ -2604,14 +2998,7 @@
    "faculty_page": "https://www.jwu.ac.jp/unv/academics/integrated_arts_and_social_sciences/index.html",
    "university_page": "https://www.jwu.ac.jp/",
    "curriculum": "https://www.jwu.ac.jp/unv/academics/integrated_arts_and_social_sciences/humanities_and_cultures/index.html",
-   "researchers": [
-    {
-     "concept": "representation-culture",
-     "label": "表象文化",
-     "keyword": "表象文化",
-     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A5%E6%9C%AC%E5%A5%B3%E5%AD%90%E5%A4%A7%E5%AD%A6&kw=%E8%A1%A8%E8%B1%A1%E6%96%87%E5%8C%96"
-    }
-   ],
+   "researchers": [],
    "syllabus": null
   },
   {
@@ -2709,7 +3096,32 @@
    "faculty_page": "https://www.meiji.ac.jp/ims/index.html",
    "university_page": "https://www.meiji.ac.jp/",
    "curriculum": "https://www.meiji.ac.jp/koho/guidebook/undergraduate/2027_010_ims.pdf",
-   "researchers": [],
+   "researchers": [
+    {
+     "concept": "finance-math",
+     "label": "金融の数理",
+     "keyword": "金融の数理",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%98%8E%E6%B2%BB%E5%A4%A7%E5%AD%A6&kw=%E9%87%91%E8%9E%8D%E3%81%AE%E6%95%B0%E7%90%86"
+    },
+    {
+     "concept": "math-bio",
+     "label": "数理生物学",
+     "keyword": "数理生物学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%98%8E%E6%B2%BB%E5%A4%A7%E5%AD%A6&kw=%E6%95%B0%E7%90%86%E7%94%9F%E7%89%A9%E5%AD%A6"
+    },
+    {
+     "concept": "or",
+     "label": "オペレーションズ・リサーチ",
+     "keyword": "オペレーションズ",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%98%8E%E6%B2%BB%E5%A4%A7%E5%AD%A6&kw=%E3%82%AA%E3%83%9A%E3%83%AC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%BA"
+    },
+    {
+     "concept": "programming",
+     "label": "プログラミング",
+     "keyword": "プログラミング",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%98%8E%E6%B2%BB%E5%A4%A7%E5%AD%A6&kw=%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%9F%E3%83%B3%E3%82%B0"
+    }
+   ],
    "syllabus": null
   },
   {
@@ -2738,6 +3150,24 @@
      "label": "プレゼンテーション",
      "keyword": "プレゼンテーション",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%A6&kw=%E3%83%97%E3%83%AC%E3%82%BC%E3%83%B3%E3%83%86%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3"
+    },
+    {
+     "concept": "programming",
+     "label": "プログラミング",
+     "keyword": "プログラミング",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%A6&kw=%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%9F%E3%83%B3%E3%82%B0"
+    },
+    {
+     "concept": "stats",
+     "label": "確率・統計",
+     "keyword": "確率",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%A6&kw=%E7%A2%BA%E7%8E%87"
+    },
+    {
+     "concept": "business-data",
+     "label": "ビジネスへのデータ応用",
+     "keyword": "ビジネスデータ",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%A6&kw=%E3%83%93%E3%82%B8%E3%83%8D%E3%82%B9%E3%83%87%E3%83%BC%E3%82%BF"
     }
    ],
    "syllabus": null
@@ -2792,12 +3222,6 @@
      "label": "ビジュアルシンキング・デザイン思考",
      "keyword": "ビジュアルシンキング",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E9%9B%BB%E6%B0%97%E9%80%9A%E4%BF%A1%E5%A4%A7%E5%AD%A6&kw=%E3%83%93%E3%82%B8%E3%83%A5%E3%82%A2%E3%83%AB%E3%82%B7%E3%83%B3%E3%82%AD%E3%83%B3%E3%82%B0"
-    },
-    {
-     "concept": "stats",
-     "label": "確率・統計",
-     "keyword": "確率",
-     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E9%9B%BB%E6%B0%97%E9%80%9A%E4%BF%A1%E5%A4%A7%E5%AD%A6&kw=%E7%A2%BA%E7%8E%87"
     }
    ],
    "syllabus": null
@@ -2810,7 +3234,44 @@
    "faculty_page": "https://www.dent.tmd.ac.jp/index.html",
    "university_page": "https://www.isct.ac.jp/",
    "curriculum": "https://www.tmd.ac.jp/files/user/%E5%9B%BD%E5%BA%9C%E5%8F%B0%E5%B1%A5%E4%BF%AE%E3%81%AE%E6%89%8B%E5%BC%95%E3%81%8D2026.pdf",
-   "researchers": [],
+   "researchers": [
+    {
+     "concept": "infection-pathology",
+     "label": "感染・免疫・病理",
+     "keyword": "感染",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%A7%91%E5%AD%A6%E5%A4%A7%E5%AD%A6&kw=%E6%84%9F%E6%9F%93"
+    },
+    {
+     "concept": "oral-disease",
+     "label": "歯と歯周の病気の治療",
+     "keyword": "歯周病",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%A7%91%E5%AD%A6%E5%A4%A7%E5%AD%A6&kw=%E6%AD%AF%E5%91%A8%E7%97%85"
+    },
+    {
+     "concept": "oral-surgery",
+     "label": "口腔外科",
+     "keyword": "口腔外科",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%A7%91%E5%AD%A6%E5%A4%A7%E5%AD%A6&kw=%E5%8F%A3%E8%85%94%E5%A4%96%E7%A7%91"
+    },
+    {
+     "concept": "ortho",
+     "label": "歯並びと子どもの歯の発達",
+     "keyword": "歯科矯正",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%A7%91%E5%AD%A6%E5%A4%A7%E5%AD%A6&kw=%E6%AD%AF%E7%A7%91%E7%9F%AF%E6%AD%A3"
+    },
+    {
+     "concept": "prostho",
+     "label": "かみ合わせの回復（入れ歯・かぶせ物）",
+     "keyword": "補綴",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%A7%91%E5%AD%A6%E5%A4%A7%E5%AD%A6&kw=%E8%A3%9C%E7%B6%B4"
+    },
+    {
+     "concept": "oral-anatomy",
+     "label": "口腔と頭頸部の構造・機能",
+     "keyword": "口腔解剖学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%A7%91%E5%AD%A6%E5%A4%A7%E5%AD%A6&kw=%E5%8F%A3%E8%85%94%E8%A7%A3%E5%89%96%E5%AD%A6"
+    }
+   ],
    "syllabus": null
   },
   {
@@ -2833,6 +3294,30 @@
      "label": "歯科技工・口腔保健工学（造形・材料）",
      "keyword": "歯科技工",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%A7%91%E5%AD%A6%E5%A4%A7%E5%AD%A6&kw=%E6%AD%AF%E7%A7%91%E6%8A%80%E5%B7%A5"
+    },
+    {
+     "concept": "ai-bigdata",
+     "label": "医療とAI・ビッグデータ",
+     "keyword": "医療とAI",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%A7%91%E5%AD%A6%E5%A4%A7%E5%AD%A6&kw=%E5%8C%BB%E7%99%82%E3%81%A8AI"
+    },
+    {
+     "concept": "body-nutrition",
+     "label": "人体の構造と栄養・代謝",
+     "keyword": "栄養学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%A7%91%E5%AD%A6%E5%A4%A7%E5%AD%A6&kw=%E6%A0%84%E9%A4%8A%E5%AD%A6"
+    },
+    {
+     "concept": "public-health",
+     "label": "公衆衛生学",
+     "keyword": "公衆衛生学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%A7%91%E5%AD%A6%E5%A4%A7%E5%AD%A6&kw=%E5%85%AC%E8%A1%86%E8%A1%9B%E7%94%9F%E5%AD%A6"
+    },
+    {
+     "concept": "oral-anatomy",
+     "label": "口腔と頭頸部の構造・機能",
+     "keyword": "口腔解剖学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%A7%91%E5%AD%A6%E5%A4%A7%E5%AD%A6&kw=%E5%8F%A3%E8%85%94%E8%A7%A3%E5%89%96%E5%AD%A6"
     }
    ],
    "syllabus": null
@@ -2930,16 +3415,22 @@
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%8A%E6%99%BA%E5%A4%A7%E5%AD%A6&kw=%E3%82%B2%E3%83%BC%E3%83%A0%E7%90%86%E8%AB%96"
     },
     {
-     "concept": "development",
-     "label": "開発経済学",
-     "keyword": "開発経済学",
-     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%8A%E6%99%BA%E5%A4%A7%E5%AD%A6&kw=%E9%96%8B%E7%99%BA%E7%B5%8C%E6%B8%88%E5%AD%A6"
-    },
-    {
      "concept": "environment",
      "label": "環境経済・環境科学",
      "keyword": "環境経済",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%8A%E6%99%BA%E5%A4%A7%E5%AD%A6&kw=%E7%92%B0%E5%A2%83%E7%B5%8C%E6%B8%88"
+    },
+    {
+     "concept": "industrial-org",
+     "label": "産業組織論",
+     "keyword": "産業組織論",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%8A%E6%99%BA%E5%A4%A7%E5%AD%A6&kw=%E7%94%A3%E6%A5%AD%E7%B5%84%E7%B9%94%E8%AB%96"
+    },
+    {
+     "concept": "labor",
+     "label": "労働経済学",
+     "keyword": "労働経済学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%8A%E6%99%BA%E5%A4%A7%E5%AD%A6&kw=%E5%8A%B4%E5%83%8D%E7%B5%8C%E6%B8%88%E5%AD%A6"
     }
    ],
    "syllabus": null
@@ -3018,6 +3509,12 @@
      "label": "環境経済・環境科学",
      "keyword": "環境経済",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E7%AB%8B%E6%95%99%E5%A4%A7%E5%AD%A6&kw=%E7%92%B0%E5%A2%83%E7%B5%8C%E6%B8%88"
+    },
+    {
+     "concept": "public-regional",
+     "label": "公共経済・地域経済",
+     "keyword": "公共経済",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E7%AB%8B%E6%95%99%E5%A4%A7%E5%AD%A6&kw=%E5%85%AC%E5%85%B1%E7%B5%8C%E6%B8%88"
     }
    ],
    "syllabus": null
@@ -3108,12 +3605,6 @@
      "label": "地域研究としての各国経済（アジア・米国・EU）",
      "keyword": "地域研究としての各国経済",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%A6&kw=%E5%9C%B0%E5%9F%9F%E7%A0%94%E7%A9%B6%E3%81%A8%E3%81%97%E3%81%A6%E3%81%AE%E5%90%84%E5%9B%BD%E7%B5%8C%E6%B8%88"
-    },
-    {
-     "concept": "development",
-     "label": "開発経済学",
-     "keyword": "開発経済学",
-     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%A6&kw=%E9%96%8B%E7%99%BA%E7%B5%8C%E6%B8%88%E5%AD%A6"
     }
    ],
    "syllabus": null
@@ -3212,10 +3703,22 @@
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%98%8E%E6%B2%BB%E5%A4%A7%E5%AD%A6&kw=%E4%B8%AD%E5%B0%8F%E4%BC%81%E6%A5%AD"
     },
     {
-     "concept": "development",
-     "label": "開発経済学",
-     "keyword": "開発経済学",
-     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%98%8E%E6%B2%BB%E5%A4%A7%E5%AD%A6&kw=%E9%96%8B%E7%99%BA%E7%B5%8C%E6%B8%88%E5%AD%A6"
+     "concept": "environment",
+     "label": "環境経済・環境科学",
+     "keyword": "環境経済",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%98%8E%E6%B2%BB%E5%A4%A7%E5%AD%A6&kw=%E7%92%B0%E5%A2%83%E7%B5%8C%E6%B8%88"
+    },
+    {
+     "concept": "industrial-org",
+     "label": "産業組織論",
+     "keyword": "産業組織論",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%98%8E%E6%B2%BB%E5%A4%A7%E5%AD%A6&kw=%E7%94%A3%E6%A5%AD%E7%B5%84%E7%B9%94%E8%AB%96"
+    },
+    {
+     "concept": "labor",
+     "label": "労働経済学",
+     "keyword": "労働経済学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%98%8E%E6%B2%BB%E5%A4%A7%E5%AD%A6&kw=%E5%8A%B4%E5%83%8D%E7%B5%8C%E6%B8%88%E5%AD%A6"
     }
    ],
    "syllabus": null
@@ -3269,12 +3772,6 @@
      "label": "国際経済・開発",
      "keyword": "国際経済",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E9%9D%92%E5%B1%B1%E5%AD%A6%E9%99%A2%E5%A4%A7%E5%AD%A6&kw=%E5%9B%BD%E9%9A%9B%E7%B5%8C%E6%B8%88"
-    },
-    {
-     "concept": "development",
-     "label": "開発経済学",
-     "keyword": "開発経済学",
-     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E9%9D%92%E5%B1%B1%E5%AD%A6%E9%99%A2%E5%A4%A7%E5%AD%A6&kw=%E9%96%8B%E7%99%BA%E7%B5%8C%E6%B8%88%E5%AD%A6"
     }
    ],
    "syllabus": null
@@ -3311,6 +3808,12 @@
      "label": "国際経済・開発",
      "keyword": "国際経済",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%B3%95%E6%94%BF%E5%A4%A7%E5%AD%A6&kw=%E5%9B%BD%E9%9A%9B%E7%B5%8C%E6%B8%88"
+    },
+    {
+     "concept": "area-economy",
+     "label": "地域研究としての各国経済（アジア・米国・EU）",
+     "keyword": "地域研究としての各国経済",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%B3%95%E6%94%BF%E5%A4%A7%E5%AD%A6&kw=%E5%9C%B0%E5%9F%9F%E7%A0%94%E7%A9%B6%E3%81%A8%E3%81%97%E3%81%A6%E3%81%AE%E5%90%84%E5%9B%BD%E7%B5%8C%E6%B8%88"
     }
    ],
    "syllabus": null
@@ -3448,7 +3951,20 @@
    "faculty_page": "https://www.aoyama.ac.jp/faculty/ephs/",
    "university_page": "https://www.aoyama.ac.jp/",
    "curriculum": "https://www.aoyama.ac.jp/wp-content/uploads/2026/03/2026授業要覧-教育人間科学部.pdf",
-   "researchers": [],
+   "researchers": [
+    {
+     "concept": "clinical-edu",
+     "label": "臨床教育と相談の心理学",
+     "keyword": "教育相談",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E9%9D%92%E5%B1%B1%E5%AD%A6%E9%99%A2%E5%A4%A7%E5%AD%A6&kw=%E6%95%99%E8%82%B2%E7%9B%B8%E8%AB%87"
+    },
+    {
+     "concept": "media-edu",
+     "label": "教育とメディア・学校図書館",
+     "keyword": "教育メディア",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E9%9D%92%E5%B1%B1%E5%AD%A6%E9%99%A2%E5%A4%A7%E5%AD%A6&kw=%E6%95%99%E8%82%B2%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2"
+    }
+   ],
    "syllabus": null
   },
   {
@@ -3479,6 +3995,30 @@
    "curriculum": "https://www.hosei.ac.jp/application/files/5117/3691/6974/241119_HP2025CD_.pdf",
    "researchers": [
     {
+     "concept": "arts-management",
+     "label": "地域文化とアートマネジメント",
+     "keyword": "アートマネジメント",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%B3%95%E6%94%BF%E5%A4%A7%E5%AD%A6&kw=%E3%82%A2%E3%83%BC%E3%83%88%E3%83%9E%E3%83%8D%E3%82%B8%E3%83%A1%E3%83%B3%E3%83%88"
+    },
+    {
+     "concept": "edu-society",
+     "label": "教育社会学・教育政策",
+     "keyword": "教育社会学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%B3%95%E6%94%BF%E5%A4%A7%E5%AD%A6&kw=%E6%95%99%E8%82%B2%E7%A4%BE%E4%BC%9A%E5%AD%A6"
+    },
+    {
+     "concept": "org-hr",
+     "label": "組織・人材のマネジメント",
+     "keyword": "組織",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%B3%95%E6%94%BF%E5%A4%A7%E5%AD%A6&kw=%E7%B5%84%E7%B9%94"
+    },
+    {
+     "concept": "work-society",
+     "label": "労働市場と働き方",
+     "keyword": "労働市場",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%B3%95%E6%94%BF%E5%A4%A7%E5%AD%A6&kw=%E5%8A%B4%E5%83%8D%E5%B8%82%E5%A0%B4"
+    },
+    {
      "concept": "lifelong-learning",
      "label": "生涯学習・社会教育",
      "keyword": "生涯学習",
@@ -3501,6 +4041,12 @@
      "label": "小学校教員養成（初等教育）が学科の柱",
      "keyword": "小学校教員養成が学科の柱",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E5%AD%A6%E7%BF%92%E9%99%A2%E5%A4%A7%E5%AD%A6&kw=%E5%B0%8F%E5%AD%A6%E6%A0%A1%E6%95%99%E5%93%A1%E9%A4%8A%E6%88%90%E3%81%8C%E5%AD%A6%E7%A7%91%E3%81%AE%E6%9F%B1"
+    },
+    {
+     "concept": "env-edu",
+     "label": "環境教育・国際理解・ボランティア学習",
+     "keyword": "環境教育",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E5%AD%A6%E7%BF%92%E9%99%A2%E5%A4%A7%E5%AD%A6&kw=%E7%92%B0%E5%A2%83%E6%95%99%E8%82%B2"
     }
    ],
    "syllabus": null
@@ -3512,8 +4058,15 @@
    "department": "教育学科",
    "faculty_page": "https://www.jwu.ac.jp/unv/academics/integrated_arts_and_social_sciences/index.html",
    "university_page": "https://www.jwu.ac.jp/",
-   "curriculum": null,
-   "researchers": [],
+   "curriculum": "https://www3.jwu.ac.jp/fc/public/unvfile/academics/model/model_unv_63.pdf",
+   "researchers": [
+    {
+     "concept": "women-edu",
+     "label": "女性教育の歴史と現在",
+     "keyword": "女性教育",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A5%E6%9C%AC%E5%A5%B3%E5%AD%90%E5%A4%A7%E5%AD%A6&kw=%E5%A5%B3%E6%80%A7%E6%95%99%E8%82%B2"
+    }
+   ],
    "syllabus": null
   },
   {
@@ -3572,7 +4125,20 @@
    "faculty_page": "https://www.p.u-tokyo.ac.jp/",
    "university_page": "https://www.u-tokyo.ac.jp/",
    "curriculum": "https://www.p.u-tokyo.ac.jp/students/wp/wp-content/uploads/2026/03/2026requiredsubject1.pdf",
-   "researchers": [],
+   "researchers": [
+    {
+     "concept": "body-edu",
+     "label": "身体教育学",
+     "keyword": "身体教育学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E8%BA%AB%E4%BD%93%E6%95%99%E8%82%B2%E5%AD%A6"
+    },
+    {
+     "concept": "edu-psych",
+     "label": "教育心理学・発達",
+     "keyword": "教育心理学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E6%95%99%E8%82%B2%E5%BF%83%E7%90%86%E5%AD%A6"
+    }
+   ],
    "syllabus": null
   },
   {
@@ -3757,10 +4323,28 @@
    "curriculum": "https://www.meiji.ac.jp/koho/guidebook/undergraduate/2027_05_sst.pdf",
    "researchers": [
     {
+     "concept": "biomed",
+     "label": "生体計測と医療機器",
+     "keyword": "生体計測と医療機器",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%98%8E%E6%B2%BB%E5%A4%A7%E5%AD%A6&kw=%E7%94%9F%E4%BD%93%E8%A8%88%E6%B8%AC%E3%81%A8%E5%8C%BB%E7%99%82%E6%A9%9F%E5%99%A8"
+    },
+    {
+     "concept": "power",
+     "label": "電力工学・パワーエレクトロニクス",
+     "keyword": "電力工学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%98%8E%E6%B2%BB%E5%A4%A7%E5%AD%A6&kw=%E9%9B%BB%E5%8A%9B%E5%B7%A5%E5%AD%A6"
+    },
+    {
      "concept": "bio-life",
      "label": "生命科学（電気と生命の融合）",
      "keyword": "生命科学",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%98%8E%E6%B2%BB%E5%A4%A7%E5%AD%A6&kw=%E7%94%9F%E5%91%BD%E7%A7%91%E5%AD%A6"
+    },
+    {
+     "concept": "info-comm",
+     "label": "情報理論・通信",
+     "keyword": "情報理論",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%98%8E%E6%B2%BB%E5%A4%A7%E5%AD%A6&kw=%E6%83%85%E5%A0%B1%E7%90%86%E8%AB%96"
     },
     {
      "concept": "signal-math",
@@ -3935,12 +4519,6 @@
      "label": "情報理論・通信",
      "keyword": "情報理論",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E9%9B%BB%E6%B0%97%E9%80%9A%E4%BF%A1%E5%A4%A7%E5%AD%A6&kw=%E6%83%85%E5%A0%B1%E7%90%86%E8%AB%96"
-    },
-    {
-     "concept": "optics",
-     "label": "光エレクトロニクス",
-     "keyword": "光エレクトロニクス",
-     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E9%9B%BB%E6%B0%97%E9%80%9A%E4%BF%A1%E5%A4%A7%E5%AD%A6&kw=%E5%85%89%E3%82%A8%E3%83%AC%E3%82%AF%E3%83%88%E3%83%AD%E3%83%8B%E3%82%AF%E3%82%B9"
     }
    ],
    "syllabus": null
@@ -3964,14 +4542,7 @@
    "faculty_page": "https://www.uec.ac.jp/education/undergraduate/cluster2/program4.html",
    "university_page": "https://www.uec.ac.jp/",
    "curriculum": "https://www.uec.ac.jp/education/undergraduate/cluster2/program4.html",
-   "researchers": [
-    {
-     "concept": "measurement",
-     "label": "電気電子計測",
-     "keyword": "電気電子計測",
-     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E9%9B%BB%E6%B0%97%E9%80%9A%E4%BF%A1%E5%A4%A7%E5%AD%A6&kw=%E9%9B%BB%E6%B0%97%E9%9B%BB%E5%AD%90%E8%A8%88%E6%B8%AC"
-    }
-   ],
+   "researchers": [],
    "syllabus": null
   },
   {
@@ -4006,12 +4577,6 @@
      "label": "レーザーと光計測",
      "keyword": "レーザーと光計測",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E9%9B%BB%E6%B0%97%E9%80%9A%E4%BF%A1%E5%A4%A7%E5%AD%A6&kw=%E3%83%AC%E3%83%BC%E3%82%B6%E3%83%BC%E3%81%A8%E5%85%89%E8%A8%88%E6%B8%AC"
-    },
-    {
-     "concept": "optics",
-     "label": "光エレクトロニクス",
-     "keyword": "光エレクトロニクス",
-     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E9%9B%BB%E6%B0%97%E9%80%9A%E4%BF%A1%E5%A4%A7%E5%AD%A6&kw=%E5%85%89%E3%82%A8%E3%83%AC%E3%82%AF%E3%83%88%E3%83%AD%E3%83%8B%E3%82%AF%E3%82%B9"
     }
    ],
    "syllabus": null
@@ -4053,7 +4618,38 @@
    "faculty_page": "https://www.hosei.ac.jp/ningenkankyo",
    "university_page": "https://www.hosei.ac.jp/",
    "curriculum": "https://gakububbs.hosei.ac.jp/wp-content/uploads/2026jinkancurrivulumtree.pdf",
-   "researchers": [],
+   "researchers": [
+    {
+     "concept": "development",
+     "label": "国際協力・開発",
+     "keyword": "国際協力",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%B3%95%E6%94%BF%E5%A4%A7%E5%AD%A6&kw=%E5%9B%BD%E9%9A%9B%E5%8D%94%E5%8A%9B"
+    },
+    {
+     "concept": "env-economics",
+     "label": "環境経済・環境経営",
+     "keyword": "環境経済",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%B3%95%E6%94%BF%E5%A4%A7%E5%AD%A6&kw=%E7%92%B0%E5%A2%83%E7%B5%8C%E6%B8%88"
+    },
+    {
+     "concept": "env-humanities",
+     "label": "環境人類学・環境倫理・環境史",
+     "keyword": "環境人類学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%B3%95%E6%94%BF%E5%A4%A7%E5%AD%A6&kw=%E7%92%B0%E5%A2%83%E4%BA%BA%E9%A1%9E%E5%AD%A6"
+    },
+    {
+     "concept": "env-law",
+     "label": "環境法・環境政策",
+     "keyword": "環境法",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%B3%95%E6%94%BF%E5%A4%A7%E5%AD%A6&kw=%E7%92%B0%E5%A2%83%E6%B3%95"
+    },
+    {
+     "concept": "local-revitalization",
+     "label": "地域づくりと地方創生",
+     "keyword": "地域づくり",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%B3%95%E6%94%BF%E5%A4%A7%E5%AD%A6&kw=%E5%9C%B0%E5%9F%9F%E3%81%A5%E3%81%8F%E3%82%8A"
+    }
+   ],
    "syllabus": null
   },
   {
@@ -4195,6 +4791,12 @@
      "label": "文学史",
      "keyword": "文学史",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%8A%E6%99%BA%E5%A4%A7%E5%AD%A6&kw=%E6%96%87%E5%AD%A6%E5%8F%B2"
+    },
+    {
+     "concept": "film-stage",
+     "label": "映画・舞台・美術で知る語圏の文化",
+     "keyword": "映画",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%8A%E6%99%BA%E5%A4%A7%E5%AD%A6&kw=%E6%98%A0%E7%94%BB"
     }
    ],
    "syllabus": null
@@ -4370,7 +4972,20 @@
    "faculty_page": "https://www.hosei.ac.jp/bungaku",
    "university_page": "https://www.hosei.ac.jp/",
    "curriculum": "https://www.hosei.ac.jp/application/files/4917/7434/7549/06_2026-2024.pdf",
-   "researchers": [],
+   "researchers": [
+    {
+     "concept": "comp-lit",
+     "label": "比較文学・世界文学",
+     "keyword": "比較文学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%B3%95%E6%94%BF%E5%A4%A7%E5%AD%A6&kw=%E6%AF%94%E8%BC%83%E6%96%87%E5%AD%A6"
+    },
+    {
+     "concept": "applied-ling",
+     "label": "社会言語学・応用言語学",
+     "keyword": "社会言語学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%B3%95%E6%94%BF%E5%A4%A7%E5%AD%A6&kw=%E7%A4%BE%E4%BC%9A%E8%A8%80%E8%AA%9E%E5%AD%A6"
+    }
+   ],
    "syllabus": null
   },
   {
@@ -4423,7 +5038,20 @@
    "faculty_page": "https://www.univ.gakushuin.ac.jp/academics/let/",
    "university_page": "https://www.univ.gakushuin.ac.jp/",
    "curriculum": "https://www.univ.gakushuin.ac.jp/life/docs/2026%20%E5%AD%A6%E7%BF%92%E9%99%A2%E5%A4%A7%E5%AD%A6%203%E3%80%8C%E6%96%87%E5%AD%A6%E9%83%A8%20%E5%B1%A5%E4%BF%AE%E8%A6%81%E8%A6%A7%E3%80%8D.pdf",
-   "researchers": [],
+   "researchers": [
+    {
+     "concept": "cultural-history",
+     "label": "文化・思想史",
+     "keyword": "文化",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E5%AD%A6%E7%BF%92%E9%99%A2%E5%A4%A7%E5%AD%A6&kw=%E6%96%87%E5%8C%96"
+    },
+    {
+     "concept": "film-stage",
+     "label": "映画・舞台・美術で知る語圏の文化",
+     "keyword": "映画",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E5%AD%A6%E7%BF%92%E9%99%A2%E5%A4%A7%E5%AD%A6&kw=%E6%98%A0%E7%94%BB"
+    }
+   ],
    "syllabus": null
   },
   {
@@ -4434,7 +5062,32 @@
    "faculty_page": "https://www.univ.gakushuin.ac.jp/academics/icr/",
    "university_page": "https://www.univ.gakushuin.ac.jp/",
    "curriculum": "https://www.univ.gakushuin.ac.jp/life/docs/2026%20%E5%AD%A6%E7%BF%92%E9%99%A2%E5%A4%A7%E5%AD%A6%206-1%E3%80%8C%E5%B1%A5%E4%BF%AE%E8%A6%81%E8%A6%A7%20%E5%9B%BD%E9%9A%9B%E6%96%87%E5%8C%96%E4%BA%A4%E6%B5%81%E5%AD%A6%E9%83%A8%E3%80%8D.pdf",
-   "researchers": [],
+   "researchers": [
+    {
+     "concept": "intl-economy",
+     "label": "国際経済と国際開発",
+     "keyword": "国際経済",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E5%AD%A6%E7%BF%92%E9%99%A2%E5%A4%A7%E5%AD%A6&kw=%E5%9B%BD%E9%9A%9B%E7%B5%8C%E6%B8%88"
+    },
+    {
+     "concept": "ir-org",
+     "label": "国際政治と国際機構",
+     "keyword": "国際政治",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E5%AD%A6%E7%BF%92%E9%99%A2%E5%A4%A7%E5%AD%A6&kw=%E5%9B%BD%E9%9A%9B%E6%94%BF%E6%B2%BB"
+    },
+    {
+     "concept": "media-comm",
+     "label": "メディアコミュニケーション論",
+     "keyword": "メディアコミュニケーション",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E5%AD%A6%E7%BF%92%E9%99%A2%E5%A4%A7%E5%AD%A6&kw=%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2%E3%82%B3%E3%83%9F%E3%83%A5%E3%83%8B%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3"
+    },
+    {
+     "concept": "applied-ling",
+     "label": "社会言語学・応用言語学",
+     "keyword": "社会言語学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E5%AD%A6%E7%BF%92%E9%99%A2%E5%A4%A7%E5%AD%A6&kw=%E7%A4%BE%E4%BC%9A%E8%A8%80%E8%AA%9E%E5%AD%A6"
+    }
+   ],
    "syllabus": null
   },
   {
@@ -4451,6 +5104,18 @@
      "label": "ビジネス英語",
      "keyword": "ビジネス英語",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E5%AD%A6%E7%BF%92%E9%99%A2%E5%A4%A7%E5%AD%A6&kw=%E3%83%93%E3%82%B8%E3%83%8D%E3%82%B9%E8%8B%B1%E8%AA%9E"
+    },
+    {
+     "concept": "media-comm",
+     "label": "メディアコミュニケーション論",
+     "keyword": "メディアコミュニケーション",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E5%AD%A6%E7%BF%92%E9%99%A2%E5%A4%A7%E5%AD%A6&kw=%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2%E3%82%B3%E3%83%9F%E3%83%A5%E3%83%8B%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3"
+    },
+    {
+     "concept": "applied-ling",
+     "label": "社会言語学・応用言語学",
+     "keyword": "社会言語学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E5%AD%A6%E7%BF%92%E9%99%A2%E5%A4%A7%E5%AD%A6&kw=%E7%A4%BE%E4%BC%9A%E8%A8%80%E8%AA%9E%E5%AD%A6"
     }
    ],
    "syllabus": null
@@ -4527,6 +5192,18 @@
      "label": "現代歴史学の課題",
      "keyword": "現代歴史学の課題",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%8A%E6%99%BA%E5%A4%A7%E5%AD%A6&kw=%E7%8F%BE%E4%BB%A3%E6%AD%B4%E5%8F%B2%E5%AD%A6%E3%81%AE%E8%AA%B2%E9%A1%8C"
+    },
+    {
+     "concept": "global-history",
+     "label": "グローバル・ヒストリー",
+     "keyword": "グローバル・ヒストリー",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%8A%E6%99%BA%E5%A4%A7%E5%AD%A6&kw=%E3%82%B0%E3%83%AD%E3%83%BC%E3%83%90%E3%83%AB%E3%83%BB%E3%83%92%E3%82%B9%E3%83%88%E3%83%AA%E3%83%BC"
+    },
+    {
+     "concept": "regional-history",
+     "label": "日本・アジア・欧米の歴史",
+     "keyword": "地域史",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%8A%E6%99%BA%E5%A4%A7%E5%AD%A6&kw=%E5%9C%B0%E5%9F%9F%E5%8F%B2"
     }
    ],
    "syllabus": null
@@ -4580,7 +5257,38 @@
    "faculty_page": "https://www.rikkyo.ac.jp/undergraduate/arts/index.html",
    "university_page": "https://www.rikkyo.ac.jp/",
    "curriculum": "https://www.rikkyo.ac.jp/about/disclosure/educational_policy/qo9edr000000e4pn-att/arts_department_07.pdf",
-   "researchers": [],
+   "researchers": [
+    {
+     "concept": "folklore-religion",
+     "label": "民俗学・宗教学・文化人類学の方法",
+     "keyword": "民俗学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E7%AB%8B%E6%95%99%E5%A4%A7%E5%AD%A6&kw=%E6%B0%91%E4%BF%97%E5%AD%A6"
+    },
+    {
+     "concept": "social-history",
+     "label": "社会史（都市・村・女性・少数者）",
+     "keyword": "社会史",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E7%AB%8B%E6%95%99%E5%A4%A7%E5%AD%A6&kw=%E7%A4%BE%E4%BC%9A%E5%8F%B2"
+    },
+    {
+     "concept": "transcultural-env",
+     "label": "超域文化学（人類学・地理学・環境）",
+     "keyword": "文化人類学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E7%AB%8B%E6%95%99%E5%A4%A7%E5%AD%A6&kw=%E6%96%87%E5%8C%96%E4%BA%BA%E9%A1%9E%E5%AD%A6"
+    },
+    {
+     "concept": "war-peace",
+     "label": "戦争と平和の近現代史",
+     "keyword": "戦争 近現代史",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E7%AB%8B%E6%95%99%E5%A4%A7%E5%AD%A6&kw=%E6%88%A6%E4%BA%89+%E8%BF%91%E7%8F%BE%E4%BB%A3%E5%8F%B2"
+    },
+    {
+     "concept": "regional-history",
+     "label": "日本・アジア・欧米の歴史",
+     "keyword": "地域史",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E7%AB%8B%E6%95%99%E5%A4%A7%E5%AD%A6&kw=%E5%9C%B0%E5%9F%9F%E5%8F%B2"
+    }
+   ],
    "syllabus": null
   },
   {
@@ -4760,10 +5468,40 @@
    "curriculum": "https://www.ocha.ac.jp/program/curriculum_policy/undergrad.html",
    "researchers": [
     {
+     "concept": "clothing-culture",
+     "label": "衣生活文化論",
+     "keyword": "衣生活文化論",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E3%81%8A%E8%8C%B6%E3%81%AE%E6%B0%B4%E5%A5%B3%E5%AD%90%E5%A4%A7%E5%AD%A6&kw=%E8%A1%A3%E7%94%9F%E6%B4%BB%E6%96%87%E5%8C%96%E8%AB%96"
+    },
+    {
+     "concept": "family-gender",
+     "label": "家族とジェンダーの社会学",
+     "keyword": "家族社会学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E3%81%8A%E8%8C%B6%E3%81%AE%E6%B0%B4%E5%A5%B3%E5%AD%90%E5%A4%A7%E5%AD%A6&kw=%E5%AE%B6%E6%97%8F%E7%A4%BE%E4%BC%9A%E5%AD%A6"
+    },
+    {
+     "concept": "folklore-life",
+     "label": "民俗学と生活文化史",
+     "keyword": "民俗学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E3%81%8A%E8%8C%B6%E3%81%AE%E6%B0%B4%E5%A5%B3%E5%AD%90%E5%A4%A7%E5%AD%A6&kw=%E6%B0%91%E4%BF%97%E5%AD%A6"
+    },
+    {
+     "concept": "life-social",
+     "label": "暮らしの法・経済・政治",
+     "keyword": "生活経済",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E3%81%8A%E8%8C%B6%E3%81%AE%E6%B0%B4%E5%A5%B3%E5%AD%90%E5%A4%A7%E5%AD%A6&kw=%E7%94%9F%E6%B4%BB%E7%B5%8C%E6%B8%88"
+    },
+    {
      "concept": "living",
      "label": "生活と社会制度",
      "keyword": "生活と社会制度",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E3%81%8A%E8%8C%B6%E3%81%AE%E6%B0%B4%E5%A5%B3%E5%AD%90%E5%A4%A7%E5%AD%A6&kw=%E7%94%9F%E6%B4%BB%E3%81%A8%E7%A4%BE%E4%BC%9A%E5%88%B6%E5%BA%A6"
+    },
+    {
+     "concept": "living-culture",
+     "label": "服飾・住居・工芸の生活文化史",
+     "keyword": "生活文化",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E3%81%8A%E8%8C%B6%E3%81%AE%E6%B0%B4%E5%A5%B3%E5%AD%90%E5%A4%A7%E5%AD%A6&kw=%E7%94%9F%E6%B4%BB%E6%96%87%E5%8C%96"
     }
    ],
    "syllabus": null
@@ -4782,6 +5520,42 @@
      "label": "学術的文章の作成",
      "keyword": "学術的文章の作成",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A9%E7%A8%B2%E7%94%B0%E5%A4%A7%E5%AD%A6&kw=%E5%AD%A6%E8%A1%93%E7%9A%84%E6%96%87%E7%AB%A0%E3%81%AE%E4%BD%9C%E6%88%90"
+    },
+    {
+     "concept": "cultural-complexity",
+     "label": "文化の複合性と越境",
+     "keyword": "越境文化",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A9%E7%A8%B2%E7%94%B0%E5%A4%A7%E5%AD%A6&kw=%E8%B6%8A%E5%A2%83%E6%96%87%E5%8C%96"
+    },
+    {
+     "concept": "modern-human",
+     "label": "現代人間論",
+     "keyword": "現代人間論",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A9%E7%A8%B2%E7%94%B0%E5%A4%A7%E5%AD%A6&kw=%E7%8F%BE%E4%BB%A3%E4%BA%BA%E9%96%93%E8%AB%96"
+    },
+    {
+     "concept": "multi-culture",
+     "label": "多元文化（世界の地域文化）",
+     "keyword": "多元文化",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A9%E7%A8%B2%E7%94%B0%E5%A4%A7%E5%AD%A6&kw=%E5%A4%9A%E5%85%83%E6%96%87%E5%8C%96"
+    },
+    {
+     "concept": "representation-media",
+     "label": "表象・メディア論",
+     "keyword": "表象",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A9%E7%A8%B2%E7%94%B0%E5%A4%A7%E5%AD%A6&kw=%E8%A1%A8%E8%B1%A1"
+    },
+    {
+     "concept": "social-construct",
+     "label": "社会構築論",
+     "keyword": "社会構築論",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A9%E7%A8%B2%E7%94%B0%E5%A4%A7%E5%AD%A6&kw=%E7%A4%BE%E4%BC%9A%E6%A7%8B%E7%AF%89%E8%AB%96"
+    },
+    {
+     "concept": "media-culture",
+     "label": "文芸・メディア",
+     "keyword": "文芸",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A9%E7%A8%B2%E7%94%B0%E5%A4%A7%E5%AD%A6&kw=%E6%96%87%E8%8A%B8"
     }
    ],
    "syllabus": null
@@ -4800,6 +5574,24 @@
      "label": "学術的文章の作成",
      "keyword": "学術的文章の作成",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A9%E7%A8%B2%E7%94%B0%E5%A4%A7%E5%AD%A6&kw=%E5%AD%A6%E8%A1%93%E7%9A%84%E6%96%87%E7%AB%A0%E3%81%AE%E4%BD%9C%E6%88%90"
+    },
+    {
+     "concept": "eastern-philosophy",
+     "label": "東洋哲学",
+     "keyword": "東洋哲学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A9%E7%A8%B2%E7%94%B0%E5%A4%A7%E5%AD%A6&kw=%E6%9D%B1%E6%B4%8B%E5%93%B2%E5%AD%A6"
+    },
+    {
+     "concept": "middle-east",
+     "label": "中東・イスラーム研究",
+     "keyword": "イスラーム",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A9%E7%A8%B2%E7%94%B0%E5%A4%A7%E5%AD%A6&kw=%E3%82%A4%E3%82%B9%E3%83%A9%E3%83%BC%E3%83%A0"
+    },
+    {
+     "concept": "theatre",
+     "label": "演劇学",
+     "keyword": "演劇学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A9%E7%A8%B2%E7%94%B0%E5%A4%A7%E5%AD%A6&kw=%E6%BC%94%E5%8A%87%E5%AD%A6"
     }
    ],
    "syllabus": null
@@ -4812,7 +5604,14 @@
    "faculty_page": "https://www.keio.ac.jp/ja/flet/",
    "university_page": "https://www.keio.ac.jp/",
    "curriculum": "https://www.students.keio.ac.jp/hy/class/registration/files/%EF%BD%88_bun_2026.pdf",
-   "researchers": [],
+   "researchers": [
+    {
+     "concept": "library-info",
+     "label": "図書館情報学",
+     "keyword": "図書館情報学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%85%B6%E6%87%89%E7%BE%A9%E5%A1%BE%E5%A4%A7%E5%AD%A6&kw=%E5%9B%B3%E6%9B%B8%E9%A4%A8%E6%83%85%E5%A0%B1%E5%AD%A6"
+    }
+   ],
    "syllabus": null
   },
   {
@@ -4873,28 +5672,16 @@
    "curriculum": "https://www.chuo-u.ac.jp/academics/faculties/letters/guide/curriculum/",
    "researchers": [
     {
-     "concept": "education",
-     "label": "教育学",
-     "keyword": "教育学",
-     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%A6&kw=%E6%95%99%E8%82%B2%E5%AD%A6"
-    },
-    {
      "concept": "library-info",
      "label": "図書館情報学",
      "keyword": "図書館情報学",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%A6&kw=%E5%9B%B3%E6%9B%B8%E9%A4%A8%E6%83%85%E5%A0%B1%E5%AD%A6"
     },
     {
-     "concept": "psychology",
-     "label": "心理学",
-     "keyword": "心理学",
-     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%A6&kw=%E5%BF%83%E7%90%86%E5%AD%A6"
-    },
-    {
-     "concept": "sociology",
-     "label": "社会学",
-     "keyword": "社会学",
-     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%A6&kw=%E7%A4%BE%E4%BC%9A%E5%AD%A6"
+     "concept": "education",
+     "label": "教育学",
+     "keyword": "教育学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%A6&kw=%E6%95%99%E8%82%B2%E5%AD%A6"
     },
     {
      "concept": "history",
@@ -4907,6 +5694,18 @@
      "label": "哲学",
      "keyword": "哲学",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%A6&kw=%E5%93%B2%E5%AD%A6"
+    },
+    {
+     "concept": "psychology",
+     "label": "心理学",
+     "keyword": "心理学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%A6&kw=%E5%BF%83%E7%90%86%E5%AD%A6"
+    },
+    {
+     "concept": "sociology",
+     "label": "社会学",
+     "keyword": "社会学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%A6&kw=%E7%A4%BE%E4%BC%9A%E5%AD%A6"
     }
    ],
    "syllabus": null
@@ -4933,18 +5732,6 @@
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E7%BE%8E%E5%AD%A6%E7%BE%8E%E8%A1%93%E5%8F%B2"
     },
     {
-     "concept": "psychology",
-     "label": "心理学",
-     "keyword": "心理学",
-     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E5%BF%83%E7%90%86%E5%AD%A6"
-    },
-    {
-     "concept": "sociology",
-     "label": "社会学",
-     "keyword": "社会学",
-     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E7%A4%BE%E4%BC%9A%E5%AD%A6"
-    },
-    {
      "concept": "history",
      "label": "史学",
      "keyword": "史学",
@@ -4955,6 +5742,18 @@
      "label": "哲学",
      "keyword": "哲学",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E5%93%B2%E5%AD%A6"
+    },
+    {
+     "concept": "psychology",
+     "label": "心理学",
+     "keyword": "心理学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E5%BF%83%E7%90%86%E5%AD%A6"
+    },
+    {
+     "concept": "sociology",
+     "label": "社会学",
+     "keyword": "社会学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E7%A4%BE%E4%BC%9A%E5%AD%A6"
     }
    ],
    "syllabus": null
@@ -4985,14 +5784,7 @@
    "faculty_page": "https://www.li.ocha.ac.jp/ug/hum/index.html",
    "university_page": "https://www.ocha.ac.jp/",
    "curriculum": "https://www.ocha.ac.jp/program/curriculum_policy/undergrad.html",
-   "researchers": [
-    {
-     "concept": "art-history",
-     "label": "美学美術史",
-     "keyword": "美学美術史",
-     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E3%81%8A%E8%8C%B6%E3%81%AE%E6%B0%B4%E5%A5%B3%E5%AD%90%E5%A4%A7%E5%AD%A6&kw=%E7%BE%8E%E5%AD%A6%E7%BE%8E%E8%A1%93%E5%8F%B2"
-    }
-   ],
+   "researchers": [],
    "syllabus": null
   },
   {
@@ -5198,7 +5990,38 @@
    "faculty_page": "https://www.tus.ac.jp/academics/faculty/sciencetechnology/",
    "university_page": "https://www.tus.ac.jp/",
    "curriculum": "https://www.tus.ac.jp/academics/subject_system/files/riko_ele_fac_system_2026.pdf",
-   "researchers": [],
+   "researchers": [
+    {
+     "concept": "power",
+     "label": "電力工学・パワーエレクトロニクス",
+     "keyword": "電力工学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%90%86%E7%A7%91%E5%A4%A7%E5%AD%A6&kw=%E9%9B%BB%E5%8A%9B%E5%B7%A5%E5%AD%A6"
+    },
+    {
+     "concept": "semiconductor",
+     "label": "半導体・電子デバイス・電気物性",
+     "keyword": "半導体",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%90%86%E7%A7%91%E5%A4%A7%E5%AD%A6&kw=%E5%8D%8A%E5%B0%8E%E4%BD%93"
+    },
+    {
+     "concept": "control",
+     "label": "制御工学",
+     "keyword": "制御工学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%90%86%E7%A7%91%E5%A4%A7%E5%AD%A6&kw=%E5%88%B6%E5%BE%A1%E5%B7%A5%E5%AD%A6"
+    },
+    {
+     "concept": "signal",
+     "label": "信号処理・通信理論",
+     "keyword": "信号処理",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%90%86%E7%A7%91%E5%A4%A7%E5%AD%A6&kw=%E4%BF%A1%E5%8F%B7%E5%87%A6%E7%90%86"
+    },
+    {
+     "concept": "robotics",
+     "label": "ロボット・機械（ハードとソフトの融合）",
+     "keyword": "ロボット",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%90%86%E7%A7%91%E5%A4%A7%E5%AD%A6&kw=%E3%83%AD%E3%83%9C%E3%83%83%E3%83%88"
+    }
+   ],
    "syllabus": null
   },
   {
@@ -5287,7 +6110,26 @@
    "faculty_page": "https://www.meiji.ac.jp/ims/index.html",
    "university_page": "https://www.meiji.ac.jp/",
    "curriculum": "https://www.meiji.ac.jp/koho/guidebook/undergraduate/2027_010_ims.pdf",
-   "researchers": [],
+   "researchers": [
+    {
+     "concept": "bio-network",
+     "label": "生体ネットワーク・バイオインフォマティクス",
+     "keyword": "生体ネットワーク",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%98%8E%E6%B2%BB%E5%A4%A7%E5%AD%A6&kw=%E7%94%9F%E4%BD%93%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF"
+    },
+    {
+     "concept": "energy-sensor-network",
+     "label": "エネルギーとセンサのネットワーク",
+     "keyword": "センサネットワーク",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%98%8E%E6%B2%BB%E5%A4%A7%E5%AD%A6&kw=%E3%82%BB%E3%83%B3%E3%82%B5%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF"
+    },
+    {
+     "concept": "optimization",
+     "label": "最適化と意思決定の数理",
+     "keyword": "最適化",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%98%8E%E6%B2%BB%E5%A4%A7%E5%AD%A6&kw=%E6%9C%80%E9%81%A9%E5%8C%96"
+    }
+   ],
    "syllabus": null
   },
   {
@@ -5322,6 +6164,12 @@
      "label": "ロボット・機械（ハードとソフトの融合）",
      "keyword": "ロボット",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E9%9D%92%E5%B1%B1%E5%AD%A6%E9%99%A2%E5%A4%A7%E5%AD%A6&kw=%E3%83%AD%E3%83%9C%E3%83%83%E3%83%88"
+    },
+    {
+     "concept": "software-eng",
+     "label": "ソフトウェア設計・データベース・言語処理系",
+     "keyword": "ソフトウェア設計",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E9%9D%92%E5%B1%B1%E5%AD%A6%E9%99%A2%E5%A4%A7%E5%AD%A6&kw=%E3%82%BD%E3%83%95%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A2%E8%A8%AD%E8%A8%88"
     }
    ],
    "syllabus": null
@@ -5388,6 +6236,12 @@
      "label": "ネットワーク・通信",
      "keyword": "ネットワーク",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%A6&kw=%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF"
+    },
+    {
+     "concept": "software-eng",
+     "label": "ソフトウェア設計・データベース・言語処理系",
+     "keyword": "ソフトウェア設計",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%A6&kw=%E3%82%BD%E3%83%95%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A2%E8%A8%AD%E8%A8%88"
     }
    ],
    "syllabus": null
@@ -5529,14 +6383,7 @@
    "faculty_page": "https://www.s.u-tokyo.ac.jp/ja/",
    "university_page": "https://www.u-tokyo.ac.jp/",
    "curriculum": "https://www.s.u-tokyo.ac.jp/ja/overview/faculty02.html",
-   "researchers": [
-    {
-     "concept": "os-systems",
-     "label": "OS・システムソフトウェア",
-     "keyword": "OS",
-     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=OS"
-    }
-   ],
+   "researchers": [],
    "syllabus": null
   },
   {
@@ -5813,6 +6660,30 @@
      "label": "ICTリテラシー",
      "keyword": "ICTリテラシー",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%98%8E%E6%B2%BB%E5%A4%A7%E5%AD%A6&kw=ICT%E3%83%AA%E3%83%86%E3%83%A9%E3%82%B7%E3%83%BC"
+    },
+    {
+     "concept": "intl-coexist",
+     "label": "多文化共生とグローバル社会",
+     "keyword": "多文化共生",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%98%8E%E6%B2%BB%E5%A4%A7%E5%AD%A6&kw=%E5%A4%9A%E6%96%87%E5%8C%96%E5%85%B1%E7%94%9F"
+    },
+    {
+     "concept": "media-industry",
+     "label": "メディアとコンテンツ産業",
+     "keyword": "コンテンツ産業",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%98%8E%E6%B2%BB%E5%A4%A7%E5%AD%A6&kw=%E3%82%B3%E3%83%B3%E3%83%86%E3%83%B3%E3%83%84%E7%94%A3%E6%A5%AD"
+    },
+    {
+     "concept": "pop-culture",
+     "label": "ポップカルチャー研究",
+     "keyword": "ポップカルチャー",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%98%8E%E6%B2%BB%E5%A4%A7%E5%AD%A6&kw=%E3%83%9D%E3%83%83%E3%83%97%E3%82%AB%E3%83%AB%E3%83%81%E3%83%A3%E3%83%BC"
+    },
+    {
+     "concept": "japanese-thought",
+     "label": "日本の思想と伝統文化",
+     "keyword": "日本思想",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%98%8E%E6%B2%BB%E5%A4%A7%E5%AD%A6&kw=%E6%97%A5%E6%9C%AC%E6%80%9D%E6%83%B3"
     }
    ],
    "syllabus": null
@@ -5878,6 +6749,42 @@
      "label": "比較文化",
      "keyword": "比較文化",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E5%AD%A6%E7%BF%92%E9%99%A2%E5%A4%A7%E5%AD%A6&kw=%E6%AF%94%E8%BC%83%E6%96%87%E5%8C%96"
+    },
+    {
+     "concept": "art-history",
+     "label": "美学美術史",
+     "keyword": "美学美術史",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E5%AD%A6%E7%BF%92%E9%99%A2%E5%A4%A7%E5%AD%A6&kw=%E7%BE%8E%E5%AD%A6%E7%BE%8E%E8%A1%93%E5%8F%B2"
+    },
+    {
+     "concept": "contemporary-culture",
+     "label": "現代文化論（都市・ファッション・メディア）",
+     "keyword": "現代文化論",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E5%AD%A6%E7%BF%92%E9%99%A2%E5%A4%A7%E5%AD%A6&kw=%E7%8F%BE%E4%BB%A3%E6%96%87%E5%8C%96%E8%AB%96"
+    },
+    {
+     "concept": "folklore-life",
+     "label": "民俗学と生活文化史",
+     "keyword": "民俗学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E5%AD%A6%E7%BF%92%E9%99%A2%E5%A4%A7%E5%AD%A6&kw=%E6%B0%91%E4%BF%97%E5%AD%A6"
+    },
+    {
+     "concept": "japanese-history",
+     "label": "日本史と歴史資料",
+     "keyword": "日本史",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E5%AD%A6%E7%BF%92%E9%99%A2%E5%A4%A7%E5%AD%A6&kw=%E6%97%A5%E6%9C%AC%E5%8F%B2"
+    },
+    {
+     "concept": "traditional-arts",
+     "label": "花・茶・書・芸能などの伝統文化",
+     "keyword": "伝統文化",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E5%AD%A6%E7%BF%92%E9%99%A2%E5%A4%A7%E5%AD%A6&kw=%E4%BC%9D%E7%B5%B1%E6%96%87%E5%8C%96"
+    },
+    {
+     "concept": "japanese-thought",
+     "label": "日本の思想と伝統文化",
+     "keyword": "日本思想",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E5%AD%A6%E7%BF%92%E9%99%A2%E5%A4%A7%E5%AD%A6&kw=%E6%97%A5%E6%9C%AC%E6%80%9D%E6%83%B3"
     }
    ],
    "syllabus": null
@@ -6007,6 +6914,24 @@
      "label": "法律文章・日本語表現の訓練",
      "keyword": "法律文章",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%98%8E%E6%B2%BB%E5%A4%A7%E5%AD%A6&kw=%E6%B3%95%E5%BE%8B%E6%96%87%E7%AB%A0"
+    },
+    {
+     "concept": "info-ip-law",
+     "label": "情報法・知的財産法",
+     "keyword": "情報法",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%98%8E%E6%B2%BB%E5%A4%A7%E5%AD%A6&kw=%E6%83%85%E5%A0%B1%E6%B3%95"
+    },
+    {
+     "concept": "corporate-law",
+     "label": "企業法務・税法・経済法",
+     "keyword": "企業法務",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%98%8E%E6%B2%BB%E5%A4%A7%E5%AD%A6&kw=%E4%BC%81%E6%A5%AD%E6%B3%95%E5%8B%99"
+    },
+    {
+     "concept": "administrative-law",
+     "label": "行政法",
+     "keyword": "行政法",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%98%8E%E6%B2%BB%E5%A4%A7%E5%AD%A6&kw=%E8%A1%8C%E6%94%BF%E6%B3%95"
     }
    ],
    "syllabus": null
@@ -6074,16 +6999,16 @@
    "curriculum": "https://www.rikkyo.ac.jp/about/disclosure/educational_policy/qo9edr000000eq8s-att/lp_department_02.pdf",
    "researchers": [
     {
-     "concept": "corporate-law",
-     "label": "企業法務・税法・経済法",
-     "keyword": "企業法務",
-     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E7%AB%8B%E6%95%99%E5%A4%A7%E5%AD%A6&kw=%E4%BC%81%E6%A5%AD%E6%B3%95%E5%8B%99"
-    },
-    {
      "concept": "intl-business-law",
      "label": "国際ビジネス法・国際私法",
      "keyword": "国際ビジネス法",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E7%AB%8B%E6%95%99%E5%A4%A7%E5%AD%A6&kw=%E5%9B%BD%E9%9A%9B%E3%83%93%E3%82%B8%E3%83%8D%E3%82%B9%E6%B3%95"
+    },
+    {
+     "concept": "corporate-law",
+     "label": "企業法務・税法・経済法",
+     "keyword": "企業法務",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E7%AB%8B%E6%95%99%E5%A4%A7%E5%AD%A6&kw=%E4%BC%81%E6%A5%AD%E6%B3%95%E5%8B%99"
     },
     {
      "concept": "commercial-law",
@@ -6233,6 +7158,42 @@
      "label": "政治学",
      "keyword": "政治学",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%80%E6%A9%8B%E5%A4%A7%E5%AD%A6&kw=%E6%94%BF%E6%B2%BB%E5%AD%A6"
+    },
+    {
+     "concept": "diplomacy",
+     "label": "国際関係論・外交史",
+     "keyword": "国際関係論",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%80%E6%A9%8B%E5%A4%A7%E5%AD%A6&kw=%E5%9B%BD%E9%9A%9B%E9%96%A2%E4%BF%82%E8%AB%96"
+    },
+    {
+     "concept": "environmental-law",
+     "label": "環境法",
+     "keyword": "環境法",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%80%E6%A9%8B%E5%A4%A7%E5%AD%A6&kw=%E7%92%B0%E5%A2%83%E6%B3%95"
+    },
+    {
+     "concept": "info-ip-law",
+     "label": "情報法・知的財産法",
+     "keyword": "情報法",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%80%E6%A9%8B%E5%A4%A7%E5%AD%A6&kw=%E6%83%85%E5%A0%B1%E6%B3%95"
+    },
+    {
+     "concept": "legal-history",
+     "label": "法制史（日本法制史・西洋法制史）",
+     "keyword": "法制史",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%80%E6%A9%8B%E5%A4%A7%E5%AD%A6&kw=%E6%B3%95%E5%88%B6%E5%8F%B2"
+    },
+    {
+     "concept": "corporate-law",
+     "label": "企業法務・税法・経済法",
+     "keyword": "企業法務",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%80%E6%A9%8B%E5%A4%A7%E5%AD%A6&kw=%E4%BC%81%E6%A5%AD%E6%B3%95%E5%8B%99"
+    },
+    {
+     "concept": "administrative-law",
+     "label": "行政法",
+     "keyword": "行政法",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%80%E6%A9%8B%E5%A4%A7%E5%AD%A6&kw=%E8%A1%8C%E6%94%BF%E6%B3%95"
     }
    ],
    "syllabus": null
@@ -6275,6 +7236,24 @@
      "label": "人間科学概論（文理融合）",
      "keyword": "人間科学概論",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A9%E7%A8%B2%E7%94%B0%E5%A4%A7%E5%AD%A6&kw=%E4%BA%BA%E9%96%93%E7%A7%91%E5%AD%A6%E6%A6%82%E8%AB%96"
+    },
+    {
+     "concept": "env-human",
+     "label": "人間と環境の科学",
+     "keyword": "人間環境",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A9%E7%A8%B2%E7%94%B0%E5%A4%A7%E5%AD%A6&kw=%E4%BA%BA%E9%96%93%E7%92%B0%E5%A2%83"
+    },
+    {
+     "concept": "health-welfare",
+     "label": "健康・医療・福祉の科学",
+     "keyword": "健康",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A9%E7%A8%B2%E7%94%B0%E5%A4%A7%E5%AD%A6&kw=%E5%81%A5%E5%BA%B7"
+    },
+    {
+     "concept": "info-cognition",
+     "label": "人間情報・認知科学",
+     "keyword": "認知科学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A9%E7%A8%B2%E7%94%B0%E5%A4%A7%E5%AD%A6&kw=%E8%AA%8D%E7%9F%A5%E7%A7%91%E5%AD%A6"
     }
    ],
    "syllabus": null
@@ -6287,7 +7266,26 @@
    "faculty_page": "https://www.waseda.jp/fire/sils/",
    "university_page": "https://www.waseda.jp/",
    "curriculum": "https://www.waseda.jp/fire/sils/about/overview/",
-   "researchers": [],
+   "researchers": [
+    {
+     "concept": "stats-ds",
+     "label": "統計・データサイエンス・機械学習",
+     "keyword": "統計",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A9%E7%A8%B2%E7%94%B0%E5%A4%A7%E5%AD%A6&kw=%E7%B5%B1%E8%A8%88"
+    },
+    {
+     "concept": "philosophy-history",
+     "label": "哲学・思想・歴史の探究",
+     "keyword": "哲学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A9%E7%A8%B2%E7%94%B0%E5%A4%A7%E5%AD%A6&kw=%E5%93%B2%E5%AD%A6"
+    },
+    {
+     "concept": "language-comm",
+     "label": "言語とコミュニケーション",
+     "keyword": "異文化コミュニケーション",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A9%E7%A8%B2%E7%94%B0%E5%A4%A7%E5%AD%A6&kw=%E7%95%B0%E6%96%87%E5%8C%96%E3%82%B3%E3%83%9F%E3%83%A5%E3%83%8B%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3"
+    }
+   ],
    "syllabus": null
   },
   {
@@ -6298,7 +7296,32 @@
    "faculty_page": "https://www.sophia.ac.jp/jpn/academics/ug/ug_gs/",
    "university_page": "https://www.sophia.ac.jp/",
    "curriculum": "https://piloti.sophia.ac.jp/assets/uploads/2026/03/c887e8dec1348492ddf4c44bab667a2a.pdf",
-   "researchers": [],
+   "researchers": [
+    {
+     "concept": "civil-society",
+     "label": "市民社会・NGO・人の移動",
+     "keyword": "市民社会",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%8A%E6%99%BA%E5%A4%A7%E5%AD%A6&kw=%E5%B8%82%E6%B0%91%E7%A4%BE%E4%BC%9A"
+    },
+    {
+     "concept": "mideast-africa",
+     "label": "中東・アフリカ地域研究",
+     "keyword": "中東",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%8A%E6%99%BA%E5%A4%A7%E5%AD%A6&kw=%E4%B8%AD%E6%9D%B1"
+    },
+    {
+     "concept": "asia-studies",
+     "label": "アジア地域研究",
+     "keyword": "アジア地域研究",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%8A%E6%99%BA%E5%A4%A7%E5%AD%A6&kw=%E3%82%A2%E3%82%B8%E3%82%A2%E5%9C%B0%E5%9F%9F%E7%A0%94%E7%A9%B6"
+    },
+    {
+     "concept": "development",
+     "label": "国際協力・開発",
+     "keyword": "国際協力",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%8A%E6%99%BA%E5%A4%A7%E5%AD%A6&kw=%E5%9B%BD%E9%9A%9B%E5%8D%94%E5%8A%9B"
+    }
+   ],
    "syllabus": null
   },
   {
@@ -6315,6 +7338,18 @@
      "label": "思考法（Thinking Processes）・批判的思考",
      "keyword": "思考法",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%8A%E6%99%BA%E5%A4%A7%E5%AD%A6&kw=%E6%80%9D%E8%80%83%E6%B3%95"
+    },
+    {
+     "concept": "art-visual",
+     "label": "美術史・視覚文化",
+     "keyword": "美術史",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%8A%E6%99%BA%E5%A4%A7%E5%AD%A6&kw=%E7%BE%8E%E8%A1%93%E5%8F%B2"
+    },
+    {
+     "concept": "religion-philosophy",
+     "label": "宗教・哲学",
+     "keyword": "宗教",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%8A%E6%99%BA%E5%A4%A7%E5%AD%A6&kw=%E5%AE%97%E6%95%99"
     }
    ],
    "syllabus": null
@@ -6335,12 +7370,6 @@
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%90%86%E7%A7%91%E5%A4%A7%E5%AD%A6&kw=%E7%A7%91%E5%AD%A6%E3%82%B3%E3%83%9F%E3%83%A5%E3%83%8B%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3"
     },
     {
-     "concept": "stats-ds",
-     "label": "統計・データサイエンス・機械学習",
-     "keyword": "統計",
-     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%90%86%E7%A7%91%E5%A4%A7%E5%AD%A6&kw=%E7%B5%B1%E8%A8%88"
-    },
-    {
      "concept": "steam-lab",
      "label": "STEAM実験",
      "keyword": "STEAM実験",
@@ -6351,6 +7380,12 @@
      "label": "科学技術とELSI（倫理・法・社会）",
      "keyword": "科学技術とELSI",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%90%86%E7%A7%91%E5%A4%A7%E5%AD%A6&kw=%E7%A7%91%E5%AD%A6%E6%8A%80%E8%A1%93%E3%81%A8ELSI"
+    },
+    {
+     "concept": "stats-ds",
+     "label": "統計・データサイエンス・機械学習",
+     "keyword": "統計",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%90%86%E7%A7%91%E5%A4%A7%E5%AD%A6&kw=%E7%B5%B1%E8%A8%88"
     }
    ],
    "syllabus": null
@@ -6363,7 +7398,32 @@
    "faculty_page": "https://www.aoyama.ac.jp/faculty/gsc/",
    "university_page": "https://www.aoyama.ac.jp/",
    "curriculum": "https://www.aoyama.ac.jp/wp-content/uploads/2026/03/2026授業要覧-地球社会共生学部.pdf",
-   "researchers": [],
+   "researchers": [
+    {
+     "concept": "spatial-info",
+     "label": "空間情報学（地図データとGIS）",
+     "keyword": "空間情報学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E9%9D%92%E5%B1%B1%E5%AD%A6%E9%99%A2%E5%A4%A7%E5%AD%A6&kw=%E7%A9%BA%E9%96%93%E6%83%85%E5%A0%B1%E5%AD%A6"
+    },
+    {
+     "concept": "asia-studies",
+     "label": "アジア地域研究",
+     "keyword": "アジア地域研究",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E9%9D%92%E5%B1%B1%E5%AD%A6%E9%99%A2%E5%A4%A7%E5%AD%A6&kw=%E3%82%A2%E3%82%B8%E3%82%A2%E5%9C%B0%E5%9F%9F%E7%A0%94%E7%A9%B6"
+    },
+    {
+     "concept": "media-journalism",
+     "label": "メディア・ジャーナリズム",
+     "keyword": "メディア",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E9%9D%92%E5%B1%B1%E5%AD%A6%E9%99%A2%E5%A4%A7%E5%AD%A6&kw=%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2"
+    },
+    {
+     "concept": "development",
+     "label": "国際協力・開発",
+     "keyword": "国際協力",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E9%9D%92%E5%B1%B1%E5%AD%A6%E9%99%A2%E5%A4%A7%E5%AD%A6&kw=%E5%9B%BD%E9%9A%9B%E5%8D%94%E5%8A%9B"
+    }
+   ],
    "syllabus": null
   },
   {
@@ -6374,7 +7434,26 @@
    "faculty_page": "https://www.rikkyo.ac.jp/undergraduate/glap/index.html",
    "university_page": "https://www.rikkyo.ac.jp/",
    "curriculum": "https://www.rikkyo.ac.jp/about/disclosure/educational_policy/qo9edr000000hwt4-att/glap_department_01.pdf",
-   "researchers": [],
+   "researchers": [
+    {
+     "concept": "citizenship",
+     "label": "シティズンシップ教育",
+     "keyword": "シティズンシップ教育",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E7%AB%8B%E6%95%99%E5%A4%A7%E5%AD%A6&kw=%E3%82%B7%E3%83%86%E3%82%A3%E3%82%BA%E3%83%B3%E3%82%B7%E3%83%83%E3%83%97%E6%95%99%E8%82%B2"
+    },
+    {
+     "concept": "econ-business",
+     "label": "経済とビジネス",
+     "keyword": "国際経営",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E7%AB%8B%E6%95%99%E5%A4%A7%E5%AD%A6&kw=%E5%9B%BD%E9%9A%9B%E7%B5%8C%E5%96%B6"
+    },
+    {
+     "concept": "global-humanities",
+     "label": "グローバル人文学",
+     "keyword": "グローバル人文学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E7%AB%8B%E6%95%99%E5%A4%A7%E5%AD%A6&kw=%E3%82%B0%E3%83%AD%E3%83%BC%E3%83%90%E3%83%AB%E4%BA%BA%E6%96%87%E5%AD%A6"
+    }
+   ],
    "syllabus": null
   },
   {
@@ -6403,7 +7482,38 @@
    "faculty_page": "https://www.hosei.ac.jp/gis",
    "university_page": "https://www.hosei.ac.jp/",
    "curriculum": "https://www.hosei.ac.jp/gis/shokai/curriculum/academic-skills-courses",
-   "researchers": [],
+   "researchers": [
+    {
+     "concept": "linguistics-tesol",
+     "label": "言語学と英語教育（TESOL）",
+     "keyword": "英語教育",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%B3%95%E6%94%BF%E5%A4%A7%E5%AD%A6&kw=%E8%8B%B1%E8%AA%9E%E6%95%99%E8%82%B2"
+    },
+    {
+     "concept": "psychology-lib",
+     "label": "心理学（発達・社会・臨床）",
+     "keyword": "心理学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%B3%95%E6%94%BF%E5%A4%A7%E5%AD%A6&kw=%E5%BF%83%E7%90%86%E5%AD%A6"
+    },
+    {
+     "concept": "media-journalism",
+     "label": "メディア・ジャーナリズム",
+     "keyword": "メディア",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%B3%95%E6%94%BF%E5%A4%A7%E5%AD%A6&kw=%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2"
+    },
+    {
+     "concept": "art-visual",
+     "label": "美術史・視覚文化",
+     "keyword": "美術史",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%B3%95%E6%94%BF%E5%A4%A7%E5%AD%A6&kw=%E7%BE%8E%E8%A1%93%E5%8F%B2"
+    },
+    {
+     "concept": "religion-philosophy",
+     "label": "宗教・哲学",
+     "keyword": "宗教",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%B3%95%E6%94%BF%E5%A4%A7%E5%AD%A6&kw=%E5%AE%97%E6%95%99"
+    }
+   ],
    "syllabus": null
   },
   {
@@ -6431,6 +7541,30 @@
      "label": "地域研究と専門の外国語（言語専門科目）",
      "keyword": "地域研究と専門の外国語",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E5%9C%B0%E5%9F%9F%E7%A0%94%E7%A9%B6%E3%81%A8%E5%B0%82%E9%96%80%E3%81%AE%E5%A4%96%E5%9B%BD%E8%AA%9E"
+    },
+    {
+     "concept": "japan-studies",
+     "label": "日本文化を世界から見る",
+     "keyword": "日本文化",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E6%97%A5%E6%9C%AC%E6%96%87%E5%8C%96"
+    },
+    {
+     "concept": "language-comm",
+     "label": "言語とコミュニケーション",
+     "keyword": "異文化コミュニケーション",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E7%95%B0%E6%96%87%E5%8C%96%E3%82%B3%E3%83%9F%E3%83%A5%E3%83%8B%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3"
+    },
+    {
+     "concept": "art-visual",
+     "label": "美術史・視覚文化",
+     "keyword": "美術史",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E7%BE%8E%E8%A1%93%E5%8F%B2"
+    },
+    {
+     "concept": "religion-philosophy",
+     "label": "宗教・哲学",
+     "keyword": "宗教",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E5%AE%97%E6%95%99"
     }
    ],
    "syllabus": null
@@ -6449,6 +7583,36 @@
      "label": "科学技術とELSI（倫理・法・社会）",
      "keyword": "科学技術とELSI",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E7%A7%91%E5%AD%A6%E6%8A%80%E8%A1%93%E3%81%A8ELSI"
+    },
+    {
+     "concept": "earth-life-system",
+     "label": "地球と生命のシステム",
+     "keyword": "地球システム",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E5%9C%B0%E7%90%83%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0"
+    },
+    {
+     "concept": "env-energy-studies",
+     "label": "国際環境学・エネルギー",
+     "keyword": "国際環境学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E5%9B%BD%E9%9A%9B%E7%92%B0%E5%A2%83%E5%AD%A6"
+    },
+    {
+     "concept": "geography-space",
+     "label": "地理・空間の科学",
+     "keyword": "地理",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E5%9C%B0%E7%90%86"
+    },
+    {
+     "concept": "info-math",
+     "label": "情報数理・情報工学",
+     "keyword": "情報数理",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E6%83%85%E5%A0%B1%E6%95%B0%E7%90%86"
+    },
+    {
+     "concept": "sts-philosophy",
+     "label": "科学哲学・科学技術史",
+     "keyword": "科学哲学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E7%A7%91%E5%AD%A6%E5%93%B2%E5%AD%A6"
     }
    ],
    "syllabus": null
@@ -6461,7 +7625,32 @@
    "faculty_page": "https://www.c.u-tokyo.ac.jp/",
    "university_page": "https://www.u-tokyo.ac.jp/",
    "curriculum": "https://www.u-tokyo.ac.jp/content/400283147.pdf",
-   "researchers": [],
+   "researchers": [
+    {
+     "concept": "cognitive-behavior",
+     "label": "認知・脳・行動の科学",
+     "keyword": "認知科学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E8%AA%8D%E7%9F%A5%E7%A7%91%E5%AD%A6"
+    },
+    {
+     "concept": "life-science",
+     "label": "分子・細胞の生命科学",
+     "keyword": "分子生物学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E5%88%86%E5%AD%90%E7%94%9F%E7%89%A9%E5%AD%A6"
+    },
+    {
+     "concept": "math-phys-science",
+     "label": "数理科学・量子力学",
+     "keyword": "数理科学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E6%95%B0%E7%90%86%E7%A7%91%E5%AD%A6"
+    },
+    {
+     "concept": "sports-science",
+     "label": "スポーツと身体の科学",
+     "keyword": "スポーツ科学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E3%82%B9%E3%83%9D%E3%83%BC%E3%83%84%E7%A7%91%E5%AD%A6"
+    }
+   ],
    "syllabus": null
   },
   {
@@ -6472,7 +7661,14 @@
    "faculty_page": "https://www.icu.ac.jp/academics/undergraduate/",
    "university_page": "https://www.icu.ac.jp/",
    "curriculum": "https://www.icu.ac.jp/academics/undergraduate/major/major29/index.html",
-   "researchers": [],
+   "researchers": [
+    {
+     "concept": "development",
+     "label": "国際協力・開発",
+     "keyword": "国際協力",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E5%9B%BD%E9%9A%9B%E5%9F%BA%E7%9D%A3%E6%95%99%E5%A4%A7%E5%AD%A6&kw=%E5%9B%BD%E9%9A%9B%E5%8D%94%E5%8A%9B"
+    }
+   ],
    "syllabus": null
   },
   {
@@ -6737,7 +7933,20 @@
    "faculty_page": "https://www.sophia.ac.jp/jpn/academics/ug/ug_st/",
    "university_page": "https://www.sophia.ac.jp/",
    "curriculum": "https://piloti.sophia.ac.jp/assets/uploads/2026/03/726c373f027a5599252936fa4228a898.pdf",
-   "researchers": [],
+   "researchers": [
+    {
+     "concept": "power-energy",
+     "label": "電力とエネルギーの工学",
+     "keyword": "電力工学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%8A%E6%99%BA%E5%A4%A7%E5%AD%A6&kw=%E9%9B%BB%E5%8A%9B%E5%B7%A5%E5%AD%A6"
+    },
+    {
+     "concept": "quantum-devices",
+     "label": "量子力学と光・電子デバイス",
+     "keyword": "光デバイス",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%8A%E6%99%BA%E5%A4%A7%E5%AD%A6&kw=%E5%85%89%E3%83%87%E3%83%90%E3%82%A4%E3%82%B9"
+    }
+   ],
    "syllabus": null
   },
   {
@@ -6861,7 +8070,20 @@
    "faculty_page": "https://www.t.u-tokyo.ac.jp/foe",
    "university_page": "https://www.u-tokyo.ac.jp/",
    "curriculum": "https://www.u-tokyo.ac.jp/content/400283135.pdf",
-   "researchers": [],
+   "researchers": [
+    {
+     "concept": "biomech",
+     "label": "生体機械工学",
+     "keyword": "生体機械工学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E7%94%9F%E4%BD%93%E6%A9%9F%E6%A2%B0%E5%B7%A5%E5%AD%A6"
+    },
+    {
+     "concept": "mechatronics",
+     "label": "メカトロニクス",
+     "keyword": "メカトロニクス",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E3%83%A1%E3%82%AB%E3%83%88%E3%83%AD%E3%83%8B%E3%82%AF%E3%82%B9"
+    }
+   ],
    "syllabus": null
   },
   {
@@ -7123,10 +8345,34 @@
    "curriculum": "https://www.c.u-tokyo.ac.jp/info/about/booklet-gazette/bulletin/663/open/663-4-01.html",
    "researchers": [
     {
+     "concept": "body-pharma-genetics",
+     "label": "解剖・生理・薬理と人類遺伝",
+     "keyword": "薬理学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E8%96%AC%E7%90%86%E5%AD%A6"
+    },
+    {
      "concept": "env-public-health",
      "label": "環境生命科学・公共健康科学",
      "keyword": "環境生命科学",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E7%92%B0%E5%A2%83%E7%94%9F%E5%91%BD%E7%A7%91%E5%AD%A6"
+    },
+    {
+     "concept": "epidemiology",
+     "label": "疫学・生物統計学",
+     "keyword": "疫学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E7%96%AB%E5%AD%A6"
+    },
+    {
+     "concept": "mental-health",
+     "label": "健康心理と精神保健",
+     "keyword": "精神保健",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E7%B2%BE%E7%A5%9E%E4%BF%9D%E5%81%A5"
+    },
+    {
+     "concept": "nursing-core",
+     "label": "看護学（成人・老年・母性・地域など）",
+     "keyword": "看護学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E7%9C%8B%E8%AD%B7%E5%AD%A6"
     }
    ],
    "syllabus": null
@@ -7327,7 +8573,44 @@
    "faculty_page": "https://www.rikkyo.ac.jp/undergraduate/arts/index.html",
    "university_page": "https://www.rikkyo.ac.jp/",
    "curriculum": "https://www.rikkyo.ac.jp/about/disclosure/educational_policy/qo9edr000000e4pn-att/arts_department_01.pdf",
-   "researchers": [],
+   "researchers": [
+    {
+     "concept": "christian-arts",
+     "label": "キリスト教の美術・音楽",
+     "keyword": "キリスト教美術",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E7%AB%8B%E6%95%99%E5%A4%A7%E5%AD%A6&kw=%E3%82%AD%E3%83%AA%E3%82%B9%E3%83%88%E6%95%99%E7%BE%8E%E8%A1%93"
+    },
+    {
+     "concept": "comparative-religion",
+     "label": "比較宗教学・宗教と社会",
+     "keyword": "比較宗教学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E7%AB%8B%E6%95%99%E5%A4%A7%E5%AD%A6&kw=%E6%AF%94%E8%BC%83%E5%AE%97%E6%95%99%E5%AD%A6"
+    },
+    {
+     "concept": "bible",
+     "label": "聖書（旧約・新約）概説",
+     "keyword": "聖書概説",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E7%AB%8B%E6%95%99%E5%A4%A7%E5%AD%A6&kw=%E8%81%96%E6%9B%B8%E6%A6%82%E8%AA%AC"
+    },
+    {
+     "concept": "christian-ethics",
+     "label": "キリスト教倫理",
+     "keyword": "キリスト教倫理",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E7%AB%8B%E6%95%99%E5%A4%A7%E5%AD%A6&kw=%E3%82%AD%E3%83%AA%E3%82%B9%E3%83%88%E6%95%99%E5%80%AB%E7%90%86"
+    },
+    {
+     "concept": "church-history",
+     "label": "キリスト教の歴史",
+     "keyword": "キリスト教の歴史",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E7%AB%8B%E6%95%99%E5%A4%A7%E5%AD%A6&kw=%E3%82%AD%E3%83%AA%E3%82%B9%E3%83%88%E6%95%99%E3%81%AE%E6%AD%B4%E5%8F%B2"
+    },
+    {
+     "concept": "classical-language",
+     "label": "古典語（ラテン語など）",
+     "keyword": "古典語",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E7%AB%8B%E6%95%99%E5%A4%A7%E5%AD%A6&kw=%E5%8F%A4%E5%85%B8%E8%AA%9E"
+    }
+   ],
    "syllabus": null
   },
   {
@@ -7368,6 +8651,30 @@
      "label": "思想史",
      "keyword": "思想史",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E5%AD%A6%E7%BF%92%E9%99%A2%E5%A4%A7%E5%AD%A6&kw=%E6%80%9D%E6%83%B3%E5%8F%B2"
+    },
+    {
+     "concept": "art-history",
+     "label": "美学美術史",
+     "keyword": "美学美術史",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E5%AD%A6%E7%BF%92%E9%99%A2%E5%A4%A7%E5%AD%A6&kw=%E7%BE%8E%E5%AD%A6%E7%BE%8E%E8%A1%93%E5%8F%B2"
+    },
+    {
+     "concept": "comparative-thought",
+     "label": "比較思想",
+     "keyword": "比較思想",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E5%AD%A6%E7%BF%92%E9%99%A2%E5%A4%A7%E5%AD%A6&kw=%E6%AF%94%E8%BC%83%E6%80%9D%E6%83%B3"
+    },
+    {
+     "concept": "aesthetics",
+     "label": "美学",
+     "keyword": "美学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E5%AD%A6%E7%BF%92%E9%99%A2%E5%A4%A7%E5%AD%A6&kw=%E7%BE%8E%E5%AD%A6"
+    },
+    {
+     "concept": "logic",
+     "label": "論理学",
+     "keyword": "論理学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E5%AD%A6%E7%BF%92%E9%99%A2%E5%A4%A7%E5%AD%A6&kw=%E8%AB%96%E7%90%86%E5%AD%A6"
     }
    ],
    "syllabus": null
@@ -7576,7 +8883,32 @@
    "faculty_page": "https://www.meiji.ac.jp/sst/index.html",
    "university_page": "https://www.meiji.ac.jp/",
    "curriculum": "https://www.meiji.ac.jp/koho/guidebook/undergraduate/2027_05_sst.pdf",
-   "researchers": [],
+   "researchers": [
+    {
+     "concept": "biophysics",
+     "label": "生物物理学",
+     "keyword": "生物物理学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%98%8E%E6%B2%BB%E5%A4%A7%E5%AD%A6&kw=%E7%94%9F%E7%89%A9%E7%89%A9%E7%90%86%E5%AD%A6"
+    },
+    {
+     "concept": "particle-nuclear",
+     "label": "素粒子・原子核物理",
+     "keyword": "素粒子",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%98%8E%E6%B2%BB%E5%A4%A7%E5%AD%A6&kw=%E7%B4%A0%E7%B2%92%E5%AD%90"
+    },
+    {
+     "concept": "earth-planet",
+     "label": "地球惑星科学",
+     "keyword": "地球惑星科学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%98%8E%E6%B2%BB%E5%A4%A7%E5%AD%A6&kw=%E5%9C%B0%E7%90%83%E6%83%91%E6%98%9F%E7%A7%91%E5%AD%A6"
+    },
+    {
+     "concept": "relativity",
+     "label": "相対論",
+     "keyword": "相対論",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%98%8E%E6%B2%BB%E5%A4%A7%E5%AD%A6&kw=%E7%9B%B8%E5%AF%BE%E8%AB%96"
+    }
+   ],
    "syllabus": null
   },
   {
@@ -7663,7 +8995,32 @@
    "faculty_page": "https://www.s.u-tokyo.ac.jp/ja/",
    "university_page": "https://www.u-tokyo.ac.jp/",
    "curriculum": "https://www.s.u-tokyo.ac.jp/ja/overview/faculty02.html",
-   "researchers": [],
+   "researchers": [
+    {
+     "concept": "biophysics",
+     "label": "生物物理学",
+     "keyword": "生物物理学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E7%94%9F%E7%89%A9%E7%89%A9%E7%90%86%E5%AD%A6"
+    },
+    {
+     "concept": "fluid-physics",
+     "label": "流体力学・連続体の物理",
+     "keyword": "流体力学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E6%B5%81%E4%BD%93%E5%8A%9B%E5%AD%A6"
+    },
+    {
+     "concept": "particle-nuclear",
+     "label": "素粒子・原子核物理",
+     "keyword": "素粒子",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E7%B4%A0%E7%B2%92%E5%AD%90"
+    },
+    {
+     "concept": "relativity",
+     "label": "相対論",
+     "keyword": "相対論",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E7%9B%B8%E5%AF%BE%E8%AB%96"
+    }
+   ],
    "syllabus": null
   },
   {
@@ -7674,7 +9031,26 @@
    "faculty_page": "https://www.s.u-tokyo.ac.jp/ja/",
    "university_page": "https://www.u-tokyo.ac.jp/",
    "curriculum": "https://www.s.u-tokyo.ac.jp/ja/overview/faculty02.html",
-   "researchers": [],
+   "researchers": [
+    {
+     "concept": "celestial-mechanics",
+     "label": "位置天文学・天体力学",
+     "keyword": "位置天文学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E4%BD%8D%E7%BD%AE%E5%A4%A9%E6%96%87%E5%AD%A6"
+    },
+    {
+     "concept": "exoplanets",
+     "label": "系外惑星と星間物質",
+     "keyword": "系外惑星",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E7%B3%BB%E5%A4%96%E6%83%91%E6%98%9F"
+    },
+    {
+     "concept": "stars-galaxies",
+     "label": "恒星・銀河・宇宙論",
+     "keyword": "恒星",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E6%81%92%E6%98%9F"
+    }
+   ],
    "syllabus": null
   },
   {
@@ -7779,14 +9155,7 @@
    "faculty_page": "https://www.uec.ac.jp/education/undergraduate/cluster3/program4.html",
    "university_page": "https://www.uec.ac.jp/",
    "curriculum": "https://www.uec.ac.jp/education/undergraduate/cluster3/program4.html",
-   "researchers": [
-    {
-     "concept": "optics-solid",
-     "label": "物性・光学・半導体",
-     "keyword": "物性",
-     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E9%9B%BB%E6%B0%97%E9%80%9A%E4%BF%A1%E5%A4%A7%E5%AD%A6&kw=%E7%89%A9%E6%80%A7"
-    }
-   ],
+   "researchers": [],
    "syllabus": null
   },
   {
@@ -7797,7 +9166,26 @@
    "faculty_page": "https://www.sci.ocha.ac.jp/ug/phc/index.html",
    "university_page": "https://www.ocha.ac.jp/",
    "curriculum": "https://www.ocha.ac.jp/program/curriculum_policy/undergrad.html",
-   "researchers": [],
+   "researchers": [
+    {
+     "concept": "fluid-physics",
+     "label": "流体力学・連続体の物理",
+     "keyword": "流体力学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E3%81%8A%E8%8C%B6%E3%81%AE%E6%B0%B4%E5%A5%B3%E5%AD%90%E5%A4%A7%E5%AD%A6&kw=%E6%B5%81%E4%BD%93%E5%8A%9B%E5%AD%A6"
+    },
+    {
+     "concept": "particle-nuclear",
+     "label": "素粒子・原子核物理",
+     "keyword": "素粒子",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E3%81%8A%E8%8C%B6%E3%81%AE%E6%B0%B4%E5%A5%B3%E5%AD%90%E5%A4%A7%E5%AD%A6&kw=%E7%B4%A0%E7%B2%92%E5%AD%90"
+    },
+    {
+     "concept": "relativity",
+     "label": "相対論",
+     "keyword": "相対論",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E3%81%8A%E8%8C%B6%E3%81%AE%E6%B0%B4%E5%A5%B3%E5%AD%90%E5%A4%A7%E5%AD%A6&kw=%E7%9B%B8%E5%AF%BE%E8%AB%96"
+    }
+   ],
    "syllabus": null
   },
   {
@@ -7820,6 +9208,36 @@
      "label": "統計",
      "keyword": "統計",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A9%E7%A8%B2%E7%94%B0%E5%A4%A7%E5%AD%A6&kw=%E7%B5%B1%E8%A8%88"
+    },
+    {
+     "concept": "intl-coexist",
+     "label": "多文化共生とグローバル社会",
+     "keyword": "多文化共生",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A9%E7%A8%B2%E7%94%B0%E5%A4%A7%E5%AD%A6&kw=%E5%A4%9A%E6%96%87%E5%8C%96%E5%85%B1%E7%94%9F"
+    },
+    {
+     "concept": "peace-coop",
+     "label": "平和・国際協力",
+     "keyword": "平和",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A9%E7%A8%B2%E7%94%B0%E5%A4%A7%E5%AD%A6&kw=%E5%B9%B3%E5%92%8C"
+    },
+    {
+     "concept": "social-innovation",
+     "label": "組織と社会のイノベーション",
+     "keyword": "イノベーション",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A9%E7%A8%B2%E7%94%B0%E5%A4%A7%E5%AD%A6&kw=%E3%82%A4%E3%83%8E%E3%83%99%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3"
+    },
+    {
+     "concept": "sustainability",
+     "label": "環境と経済のサステナビリティ",
+     "keyword": "サステナビリティ",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A9%E7%A8%B2%E7%94%B0%E5%A4%A7%E5%AD%A6&kw=%E3%82%B5%E3%82%B9%E3%83%86%E3%83%8A%E3%83%93%E3%83%AA%E3%83%86%E3%82%A3"
+    },
+    {
+     "concept": "community",
+     "label": "コミュニティ論",
+     "keyword": "コミュニティ論",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A9%E7%A8%B2%E7%94%B0%E5%A4%A7%E5%AD%A6&kw=%E3%82%B3%E3%83%9F%E3%83%A5%E3%83%8B%E3%83%86%E3%82%A3%E8%AB%96"
     }
    ],
    "syllabus": null
@@ -7838,6 +9256,12 @@
      "label": "1年次は科目を自由に選ぶ",
      "keyword": "1年次は科目を自由に選ぶ",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%85%B6%E6%87%89%E7%BE%A9%E5%A1%BE%E5%A4%A7%E5%AD%A6&kw=1%E5%B9%B4%E6%AC%A1%E3%81%AF%E7%A7%91%E7%9B%AE%E3%82%92%E8%87%AA%E7%94%B1%E3%81%AB%E9%81%B8%E3%81%B6"
+    },
+    {
+     "concept": "language-comm",
+     "label": "言語とコミュニケーション",
+     "keyword": "異文化コミュニケーション",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%85%B6%E6%87%89%E7%BE%A9%E5%A1%BE%E5%A4%A7%E5%AD%A6&kw=%E7%95%B0%E6%96%87%E5%8C%96%E3%82%B3%E3%83%9F%E3%83%A5%E3%83%8B%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3"
     }
    ],
    "syllabus": null
@@ -7850,7 +9274,38 @@
    "faculty_page": "https://www.meiji.ac.jp/seikei/index.html",
    "university_page": "https://www.meiji.ac.jp/",
    "curriculum": "https://www.meiji.ac.jp/seikei/outline/6t5h7p000000l858-att/a1785737306089.pdf",
-   "researchers": [],
+   "researchers": [
+    {
+     "concept": "econ-policy",
+     "label": "経済政策・財政",
+     "keyword": "経済政策",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%98%8E%E6%B2%BB%E5%A4%A7%E5%AD%A6&kw=%E7%B5%8C%E6%B8%88%E6%94%BF%E7%AD%96"
+    },
+    {
+     "concept": "local-finance",
+     "label": "地方財政と自治体経営",
+     "keyword": "地方財政",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%98%8E%E6%B2%BB%E5%A4%A7%E5%AD%A6&kw=%E5%9C%B0%E6%96%B9%E8%B2%A1%E6%94%BF"
+    },
+    {
+     "concept": "regional-industry",
+     "label": "地域産業と中小企業",
+     "keyword": "中小企業",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%98%8E%E6%B2%BB%E5%A4%A7%E5%AD%A6&kw=%E4%B8%AD%E5%B0%8F%E4%BC%81%E6%A5%AD"
+    },
+    {
+     "concept": "urban-policy",
+     "label": "都市政策・地域行政",
+     "keyword": "都市政策",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%98%8E%E6%B2%BB%E5%A4%A7%E5%AD%A6&kw=%E9%83%BD%E5%B8%82%E6%94%BF%E7%AD%96"
+    },
+    {
+     "concept": "welfare-policy",
+     "label": "社会保障と福祉政策",
+     "keyword": "社会保障",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%98%8E%E6%B2%BB%E5%A4%A7%E5%AD%A6&kw=%E7%A4%BE%E4%BC%9A%E4%BF%9D%E9%9A%9C"
+    }
+   ],
    "syllabus": null
   },
   {
@@ -8009,6 +9464,12 @@
      "label": "比較政治・地域研究",
      "keyword": "比較政治",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A9%E7%A8%B2%E7%94%B0%E5%A4%A7%E5%AD%A6&kw=%E6%AF%94%E8%BC%83%E6%94%BF%E6%B2%BB"
+    },
+    {
+     "concept": "economics",
+     "label": "経済学（ミクロ・マクロ）",
+     "keyword": "経済学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A9%E7%A8%B2%E7%94%B0%E5%A4%A7%E5%AD%A6&kw=%E7%B5%8C%E6%B8%88%E5%AD%A6"
     }
    ],
    "syllabus": null
@@ -8051,6 +9512,12 @@
      "label": "学術的文章の作成",
      "keyword": "学術的文章の作成",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A9%E7%A8%B2%E7%94%B0%E5%A4%A7%E5%AD%A6&kw=%E5%AD%A6%E8%A1%93%E7%9A%84%E6%96%87%E7%AB%A0%E3%81%AE%E4%BD%9C%E6%88%90"
+    },
+    {
+     "concept": "economics",
+     "label": "経済学（ミクロ・マクロ）",
+     "keyword": "経済学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A9%E7%A8%B2%E7%94%B0%E5%A4%A7%E5%AD%A6&kw=%E7%B5%8C%E6%B8%88%E5%AD%A6"
     }
    ],
    "syllabus": null
@@ -8093,6 +9560,12 @@
      "label": "経済学（ミクロ・マクロ）",
      "keyword": "経済学",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%85%B6%E6%87%89%E7%BE%A9%E5%A1%BE%E5%A4%A7%E5%AD%A6&kw=%E7%B5%8C%E6%B8%88%E5%AD%A6"
+    },
+    {
+     "concept": "sociology",
+     "label": "社会学・社会心理学",
+     "keyword": "社会学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%85%B6%E6%87%89%E7%BE%A9%E5%A1%BE%E5%A4%A7%E5%AD%A6&kw=%E7%A4%BE%E4%BC%9A%E5%AD%A6"
     }
    ],
    "syllabus": null
@@ -8178,16 +9651,16 @@
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%A6&kw=%E6%AF%94%E8%BC%83%E6%94%BF%E6%B2%BB"
     },
     {
-     "concept": "local-govt",
-     "label": "地方自治・まちづくり・NPO",
-     "keyword": "地方自治",
-     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%A6&kw=%E5%9C%B0%E6%96%B9%E8%87%AA%E6%B2%BB"
-    },
-    {
      "concept": "law-basics",
      "label": "法学",
      "keyword": "法学",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%A6&kw=%E6%B3%95%E5%AD%A6"
+    },
+    {
+     "concept": "local-govt",
+     "label": "地方自治・まちづくり・NPO",
+     "keyword": "地方自治",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%A6&kw=%E5%9C%B0%E6%96%B9%E8%87%AA%E6%B2%BB"
     }
    ],
    "syllabus": null
@@ -8200,7 +9673,26 @@
    "faculty_page": "https://www.hosei.ac.jp/hogaku",
    "university_page": "https://www.hosei.ac.jp/",
    "curriculum": "https://gakububbs.hosei.ac.jp/wp-content/uploads/zaigakusei_gaidansu_law.pdf",
-   "researchers": [],
+   "researchers": [
+    {
+     "concept": "env-welfare-policy",
+     "label": "環境政策・福祉政策",
+     "keyword": "環境政策",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%B3%95%E6%94%BF%E5%A4%A7%E5%AD%A6&kw=%E7%92%B0%E5%A2%83%E6%94%BF%E7%AD%96"
+    },
+    {
+     "concept": "gender-politics",
+     "label": "フェミニズム思想とジェンダーの政治",
+     "keyword": "フェミニズム",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%B3%95%E6%94%BF%E5%A4%A7%E5%AD%A6&kw=%E3%83%95%E3%82%A7%E3%83%9F%E3%83%8B%E3%82%BA%E3%83%A0"
+    },
+    {
+     "concept": "local-govt",
+     "label": "地方自治・まちづくり・NPO",
+     "keyword": "地方自治",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%B3%95%E6%94%BF%E5%A4%A7%E5%AD%A6&kw=%E5%9C%B0%E6%96%B9%E8%87%AA%E6%B2%BB"
+    }
+   ],
    "syllabus": null
   },
   {
@@ -8228,6 +9720,12 @@
      "label": "社会学・社会心理学",
      "keyword": "社会学",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E5%AD%A6%E7%BF%92%E9%99%A2%E5%A4%A7%E5%AD%A6&kw=%E7%A4%BE%E4%BC%9A%E5%AD%A6"
+    },
+    {
+     "concept": "local-govt",
+     "label": "地方自治・まちづくり・NPO",
+     "keyword": "地方自治",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E5%AD%A6%E7%BF%92%E9%99%A2%E5%A4%A7%E5%AD%A6&kw=%E5%9C%B0%E6%96%B9%E8%87%AA%E6%B2%BB"
     }
    ],
    "syllabus": null
@@ -8485,7 +9983,50 @@
    "faculty_page": "https://www.sophia.ac.jp/jpn/academics/ug/ug_hs/",
    "university_page": "https://www.sophia.ac.jp/",
    "curriculum": "https://piloti.sophia.ac.jp/assets/uploads/2026/03/af9c1f5d61a41745111a658005a35144.pdf",
-   "researchers": [],
+   "researchers": [
+    {
+     "concept": "family-gender",
+     "label": "家族とジェンダーの社会学",
+     "keyword": "家族社会学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%8A%E6%99%BA%E5%A4%A7%E5%AD%A6&kw=%E5%AE%B6%E6%97%8F%E7%A4%BE%E4%BC%9A%E5%AD%A6"
+    },
+    {
+     "concept": "migration",
+     "label": "移民・エスニシティとグローバル化",
+     "keyword": "移民",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%8A%E6%99%BA%E5%A4%A7%E5%AD%A6&kw=%E7%A7%BB%E6%B0%91"
+    },
+    {
+     "concept": "soc-inequality",
+     "label": "格差・不平等の社会学",
+     "keyword": "格差",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%8A%E6%99%BA%E5%A4%A7%E5%AD%A6&kw=%E6%A0%BC%E5%B7%AE"
+    },
+    {
+     "concept": "stats",
+     "label": "統計",
+     "keyword": "統計",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%8A%E6%99%BA%E5%A4%A7%E5%AD%A6&kw=%E7%B5%B1%E8%A8%88"
+    },
+    {
+     "concept": "urban-community",
+     "label": "都市とコミュニティの社会学",
+     "keyword": "都市社会学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%8A%E6%99%BA%E5%A4%A7%E5%AD%A6&kw=%E9%83%BD%E5%B8%82%E7%A4%BE%E4%BC%9A%E5%AD%A6"
+    },
+    {
+     "concept": "env-info-society",
+     "label": "環境社会学・情報社会論",
+     "keyword": "環境社会学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%8A%E6%99%BA%E5%A4%A7%E5%AD%A6&kw=%E7%92%B0%E5%A2%83%E7%A4%BE%E4%BC%9A%E5%AD%A6"
+    },
+    {
+     "concept": "psychology",
+     "label": "心理学",
+     "keyword": "心理学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%8A%E6%99%BA%E5%A4%A7%E5%AD%A6&kw=%E5%BF%83%E7%90%86%E5%AD%A6"
+    }
+   ],
    "syllabus": null
   },
   {
@@ -8498,10 +10039,22 @@
    "curriculum": "https://www.meiji.ac.jp/koho/guidebook/undergraduate/2027_04_bungaku.pdf",
    "researchers": [
     {
+     "concept": "clinical-psych",
+     "label": "臨床心理学（アセスメント・支援法）",
+     "keyword": "臨床心理学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%98%8E%E6%B2%BB%E5%A4%A7%E5%AD%A6&kw=%E8%87%A8%E5%BA%8A%E5%BF%83%E7%90%86%E5%AD%A6"
+    },
+    {
      "concept": "philosophy",
      "label": "哲学",
      "keyword": "哲学",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%98%8E%E6%B2%BB%E5%A4%A7%E5%AD%A6&kw=%E5%93%B2%E5%AD%A6"
+    },
+    {
+     "concept": "env-info-society",
+     "label": "環境社会学・情報社会論",
+     "keyword": "環境社会学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%98%8E%E6%B2%BB%E5%A4%A7%E5%AD%A6&kw=%E7%92%B0%E5%A2%83%E7%A4%BE%E4%BC%9A%E5%AD%A6"
     },
     {
      "concept": "psychology",
@@ -8526,6 +10079,24 @@
      "label": "人文・社会・自然の各分野から選ぶ",
      "keyword": "人文",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%98%8E%E6%B2%BB%E5%A4%A7%E5%AD%A6&kw=%E4%BA%BA%E6%96%87"
+    },
+    {
+     "concept": "culture-representation",
+     "label": "文化と表象",
+     "keyword": "文化と表象",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%98%8E%E6%B2%BB%E5%A4%A7%E5%AD%A6&kw=%E6%96%87%E5%8C%96%E3%81%A8%E8%A1%A8%E8%B1%A1"
+    },
+    {
+     "concept": "human-environment",
+     "label": "人間と環境",
+     "keyword": "人間と環境",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%98%8E%E6%B2%BB%E5%A4%A7%E5%AD%A6&kw=%E4%BA%BA%E9%96%93%E3%81%A8%E7%92%B0%E5%A2%83"
+    },
+    {
+     "concept": "social-systems",
+     "label": "社会システム（法・政治・経済と情報）",
+     "keyword": "社会システム",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%98%8E%E6%B2%BB%E5%A4%A7%E5%AD%A6&kw=%E7%A4%BE%E4%BC%9A%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0"
     }
    ],
    "syllabus": null
@@ -8574,7 +10145,38 @@
    "faculty_page": "https://www.rikkyo.ac.jp/undergraduate/sociology/index.html",
    "university_page": "https://www.rikkyo.ac.jp/",
    "curriculum": "https://www.rikkyo.ac.jp/about/disclosure/educational_policy/qo9edr000000enw1-att/sociology_department_01.pdf",
-   "researchers": [],
+   "researchers": [
+    {
+     "concept": "family-gender",
+     "label": "家族とジェンダーの社会学",
+     "keyword": "家族社会学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E7%AB%8B%E6%95%99%E5%A4%A7%E5%AD%A6&kw=%E5%AE%B6%E6%97%8F%E7%A4%BE%E4%BC%9A%E5%AD%A6"
+    },
+    {
+     "concept": "migration",
+     "label": "移民・エスニシティとグローバル化",
+     "keyword": "移民",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E7%AB%8B%E6%95%99%E5%A4%A7%E5%AD%A6&kw=%E7%A7%BB%E6%B0%91"
+    },
+    {
+     "concept": "urban-community",
+     "label": "都市とコミュニティの社会学",
+     "keyword": "都市社会学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E7%AB%8B%E6%95%99%E5%A4%A7%E5%AD%A6&kw=%E9%83%BD%E5%B8%82%E7%A4%BE%E4%BC%9A%E5%AD%A6"
+    },
+    {
+     "concept": "communication",
+     "label": "コミュニケーション論",
+     "keyword": "コミュニケーション論",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E7%AB%8B%E6%95%99%E5%A4%A7%E5%AD%A6&kw=%E3%82%B3%E3%83%9F%E3%83%A5%E3%83%8B%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E8%AB%96"
+    },
+    {
+     "concept": "env-info-society",
+     "label": "環境社会学・情報社会論",
+     "keyword": "環境社会学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E7%AB%8B%E6%95%99%E5%A4%A7%E5%AD%A6&kw=%E7%92%B0%E5%A2%83%E7%A4%BE%E4%BC%9A%E5%AD%A6"
+    }
+   ],
    "syllabus": null
   },
   {
@@ -8585,14 +10187,7 @@
    "faculty_page": "https://www.rikkyo.ac.jp/undergraduate/sociology/index.html",
    "university_page": "https://www.rikkyo.ac.jp/",
    "curriculum": "https://www.rikkyo.ac.jp/about/disclosure/educational_policy/qo9edr000000enw1-att/sociology_department_03.pdf",
-   "researchers": [
-    {
-     "concept": "media",
-     "label": "メディア社会論",
-     "keyword": "メディア社会論",
-     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E7%AB%8B%E6%95%99%E5%A4%A7%E5%AD%A6&kw=%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2%E7%A4%BE%E4%BC%9A%E8%AB%96"
-    }
-   ],
+   "researchers": [],
    "syllabus": null
   },
   {
@@ -8620,6 +10215,36 @@
      "label": "メディア社会論",
      "keyword": "メディア社会論",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%B3%95%E6%94%BF%E5%A4%A7%E5%AD%A6&kw=%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2%E7%A4%BE%E4%BC%9A%E8%AB%96"
+    },
+    {
+     "concept": "advertising",
+     "label": "広告・消費文化論",
+     "keyword": "広告",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%B3%95%E6%94%BF%E5%A4%A7%E5%AD%A6&kw=%E5%BA%83%E5%91%8A"
+    },
+    {
+     "concept": "journalism",
+     "label": "ジャーナリズムとニュース制作",
+     "keyword": "ジャーナリズム",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%B3%95%E6%94%BF%E5%A4%A7%E5%AD%A6&kw=%E3%82%B8%E3%83%A3%E3%83%BC%E3%83%8A%E3%83%AA%E3%82%BA%E3%83%A0"
+    },
+    {
+     "concept": "media-production",
+     "label": "映像・メディア制作",
+     "keyword": "映像",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%B3%95%E6%94%BF%E5%A4%A7%E5%AD%A6&kw=%E6%98%A0%E5%83%8F"
+    },
+    {
+     "concept": "social-network",
+     "label": "ソーシャルメディアと社会ネットワーク分析",
+     "keyword": "ソーシャルメディア",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%B3%95%E6%94%BF%E5%A4%A7%E5%AD%A6&kw=%E3%82%BD%E3%83%BC%E3%82%B7%E3%83%A3%E3%83%AB%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2"
+    },
+    {
+     "concept": "info-science",
+     "label": "情報科学・コンピューティング",
+     "keyword": "情報科学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%B3%95%E6%94%BF%E5%A4%A7%E5%AD%A6&kw=%E6%83%85%E5%A0%B1%E7%A7%91%E5%AD%A6"
     }
    ],
    "syllabus": null
@@ -8662,6 +10287,48 @@
      "label": "社会科学の概論",
      "keyword": "社会科学の概論",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%80%E6%A9%8B%E5%A4%A7%E5%AD%A6&kw=%E7%A4%BE%E4%BC%9A%E7%A7%91%E5%AD%A6%E3%81%AE%E6%A6%82%E8%AB%96"
+    },
+    {
+     "concept": "cultural-anthropology",
+     "label": "文化人類学",
+     "keyword": "文化人類学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%80%E6%A9%8B%E5%A4%A7%E5%AD%A6&kw=%E6%96%87%E5%8C%96%E4%BA%BA%E9%A1%9E%E5%AD%A6"
+    },
+    {
+     "concept": "education",
+     "label": "教育学",
+     "keyword": "教育学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%80%E6%A9%8B%E5%A4%A7%E5%AD%A6&kw=%E6%95%99%E8%82%B2%E5%AD%A6"
+    },
+    {
+     "concept": "history-thought",
+     "label": "歴史と社会思想",
+     "keyword": "社会思想史",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%80%E6%A9%8B%E5%A4%A7%E5%AD%A6&kw=%E7%A4%BE%E4%BC%9A%E6%80%9D%E6%83%B3%E5%8F%B2"
+    },
+    {
+     "concept": "sport-society",
+     "label": "スポーツ社会学",
+     "keyword": "スポーツ社会学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%80%E6%A9%8B%E5%A4%A7%E5%AD%A6&kw=%E3%82%B9%E3%83%9D%E3%83%BC%E3%83%84%E7%A4%BE%E4%BC%9A%E5%AD%A6"
+    },
+    {
+     "concept": "welfare-policy",
+     "label": "社会保障と福祉政策",
+     "keyword": "社会保障",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%80%E6%A9%8B%E5%A4%A7%E5%AD%A6&kw=%E7%A4%BE%E4%BC%9A%E4%BF%9D%E9%9A%9C"
+    },
+    {
+     "concept": "philosophy",
+     "label": "哲学",
+     "keyword": "哲学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%80%E6%A9%8B%E5%A4%A7%E5%AD%A6&kw=%E5%93%B2%E5%AD%A6"
+    },
+    {
+     "concept": "psychology",
+     "label": "心理学",
+     "keyword": "心理学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%80%E6%A9%8B%E5%A4%A7%E5%AD%A6&kw=%E5%BF%83%E7%90%86%E5%AD%A6"
     }
    ],
    "syllabus": null
@@ -8691,12 +10358,6 @@
      "label": "コミュニケーション論",
      "keyword": "コミュニケーション論",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E5%9B%BD%E9%9A%9B%E5%9F%BA%E7%9D%A3%E6%95%99%E5%A4%A7%E5%AD%A6&kw=%E3%82%B3%E3%83%9F%E3%83%A5%E3%83%8B%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E8%AB%96"
-    },
-    {
-     "concept": "media",
-     "label": "メディア社会論",
-     "keyword": "メディア社会論",
-     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E5%9B%BD%E9%9A%9B%E5%9F%BA%E7%9D%A3%E6%95%99%E5%A4%A7%E5%AD%A6&kw=%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2%E7%A4%BE%E4%BC%9A%E8%AB%96"
     }
    ],
    "syllabus": null
@@ -8709,7 +10370,20 @@
    "faculty_page": "https://www.icu.ac.jp/academics/undergraduate/",
    "university_page": "https://www.icu.ac.jp/",
    "curriculum": "https://www.icu.ac.jp/academics/undergraduate/major/major27/index.html",
-   "researchers": [],
+   "researchers": [
+    {
+     "concept": "gender",
+     "label": "ジェンダー・セクシュアリティ",
+     "keyword": "ジェンダー",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E5%9B%BD%E9%9A%9B%E5%9F%BA%E7%9D%A3%E6%95%99%E5%A4%A7%E5%AD%A6&kw=%E3%82%B8%E3%82%A7%E3%83%B3%E3%83%80%E3%83%BC"
+    },
+    {
+     "concept": "soc-inequality",
+     "label": "格差・不平等の社会学",
+     "keyword": "格差",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E5%9B%BD%E9%9A%9B%E5%9F%BA%E7%9D%A3%E6%95%99%E5%A4%A7%E5%AD%A6&kw=%E6%A0%BC%E5%B7%AE"
+    }
+   ],
    "syllabus": null
   },
   {
@@ -8738,7 +10412,32 @@
    "faculty_page": "https://www.waseda.jp/fsps/sps/",
    "university_page": "https://www.waseda.jp/",
    "curriculum": "https://www.waseda.jp/fsps/sps/about/curriculum/",
-   "researchers": [],
+   "researchers": [
+    {
+     "concept": "athletic-training",
+     "label": "アスレティックトレーニングとリハビリ",
+     "keyword": "アスレティックトレーニング",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A9%E7%A8%B2%E7%94%B0%E5%A4%A7%E5%AD%A6&kw=%E3%82%A2%E3%82%B9%E3%83%AC%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF%E3%83%88%E3%83%AC%E3%83%BC%E3%83%8B%E3%83%B3%E3%82%B0"
+    },
+    {
+     "concept": "coaching",
+     "label": "コーチングとトレーニング科学",
+     "keyword": "コーチング",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A9%E7%A8%B2%E7%94%B0%E5%A4%A7%E5%AD%A6&kw=%E3%82%B3%E3%83%BC%E3%83%81%E3%83%B3%E3%82%B0"
+    },
+    {
+     "concept": "sport-culture",
+     "label": "スポーツ文化とジャーナリズム",
+     "keyword": "スポーツ文化",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A9%E7%A8%B2%E7%94%B0%E5%A4%A7%E5%AD%A6&kw=%E3%82%B9%E3%83%9D%E3%83%BC%E3%83%84%E6%96%87%E5%8C%96"
+    },
+    {
+     "concept": "sports-medicine",
+     "label": "スポーツ医学・生理学・バイオメカニクス",
+     "keyword": "スポーツ医学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A9%E7%A8%B2%E7%94%B0%E5%A4%A7%E5%AD%A6&kw=%E3%82%B9%E3%83%9D%E3%83%BC%E3%83%84%E5%8C%BB%E5%AD%A6"
+    }
+   ],
    "syllabus": null
   },
   {
@@ -8749,7 +10448,44 @@
    "faculty_page": "https://www.rikkyo.ac.jp/undergraduate/sw/index.html",
    "university_page": "https://www.rikkyo.ac.jp/",
    "curriculum": "https://www.rikkyo.ac.jp/about/disclosure/educational_policy/mknpps0000024x98-att/sw_department_01.pdf",
-   "researchers": [],
+   "researchers": [
+    {
+     "concept": "adapted-sport",
+     "label": "アダプテッド・スポーツ",
+     "keyword": "障害者スポーツ",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E7%AB%8B%E6%95%99%E5%A4%A7%E5%AD%A6&kw=%E9%9A%9C%E5%AE%B3%E8%80%85%E3%82%B9%E3%83%9D%E3%83%BC%E3%83%84"
+    },
+    {
+     "concept": "sport-nutrition",
+     "label": "運動・スポーツ栄養学",
+     "keyword": "スポーツ栄養",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E7%AB%8B%E6%95%99%E5%A4%A7%E5%AD%A6&kw=%E3%82%B9%E3%83%9D%E3%83%BC%E3%83%84%E6%A0%84%E9%A4%8A"
+    },
+    {
+     "concept": "athletic-training",
+     "label": "アスレティックトレーニングとリハビリ",
+     "keyword": "アスレティックトレーニング",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E7%AB%8B%E6%95%99%E5%A4%A7%E5%AD%A6&kw=%E3%82%A2%E3%82%B9%E3%83%AC%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF%E3%83%88%E3%83%AC%E3%83%BC%E3%83%8B%E3%83%B3%E3%82%B0"
+    },
+    {
+     "concept": "coaching",
+     "label": "コーチングとトレーニング科学",
+     "keyword": "コーチング",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E7%AB%8B%E6%95%99%E5%A4%A7%E5%AD%A6&kw=%E3%82%B3%E3%83%BC%E3%83%81%E3%83%B3%E3%82%B0"
+    },
+    {
+     "concept": "sport-culture",
+     "label": "スポーツ文化とジャーナリズム",
+     "keyword": "スポーツ文化",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E7%AB%8B%E6%95%99%E5%A4%A7%E5%AD%A6&kw=%E3%82%B9%E3%83%9D%E3%83%BC%E3%83%84%E6%96%87%E5%8C%96"
+    },
+    {
+     "concept": "sports-medicine",
+     "label": "スポーツ医学・生理学・バイオメカニクス",
+     "keyword": "スポーツ医学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E7%AB%8B%E6%95%99%E5%A4%A7%E5%AD%A6&kw=%E3%82%B9%E3%83%9D%E3%83%BC%E3%83%84%E5%8C%BB%E5%AD%A6"
+    }
+   ],
    "syllabus": null
   },
   {
@@ -8832,6 +10568,12 @@
      "label": "経営管理・経済性工学",
      "keyword": "経営管理",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A9%E7%A8%B2%E7%94%B0%E5%A4%A7%E5%AD%A6&kw=%E7%B5%8C%E5%96%B6%E7%AE%A1%E7%90%86"
+    },
+    {
+     "concept": "or",
+     "label": "オペレーションズ・リサーチ・最適化",
+     "keyword": "オペレーションズ",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A9%E7%A8%B2%E7%94%B0%E5%A4%A7%E5%AD%A6&kw=%E3%82%AA%E3%83%9A%E3%83%AC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%BA"
     }
    ],
    "syllabus": null
@@ -8971,16 +10713,16 @@
    "curriculum": "https://www.hosei.ac.jp/documents/gaiyo/johokokai/gakusoku/daigaku/18_dekou.pdf",
    "researchers": [
     {
-     "concept": "design",
-     "label": "デザイン・ものづくり（機械・電気をまたぐ）",
-     "keyword": "デザイン",
-     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%B3%95%E6%94%BF%E5%A4%A7%E5%AD%A6&kw=%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3"
-    },
-    {
      "concept": "management",
      "label": "経営管理・経済性工学",
      "keyword": "経営管理",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%B3%95%E6%94%BF%E5%A4%A7%E5%AD%A6&kw=%E7%B5%8C%E5%96%B6%E7%AE%A1%E7%90%86"
+    },
+    {
+     "concept": "design",
+     "label": "デザイン・ものづくり（機械・電気をまたぐ）",
+     "keyword": "デザイン",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%B3%95%E6%94%BF%E5%A4%A7%E5%AD%A6&kw=%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3"
     }
    ],
    "syllabus": null
@@ -9017,6 +10759,30 @@
      "label": "モデル化・分析・最適化の技術",
      "keyword": "モデル化",
      "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%B3%95%E6%94%BF%E5%A4%A7%E5%AD%A6&kw=%E3%83%A2%E3%83%87%E3%83%AB%E5%8C%96"
+    },
+    {
+     "concept": "language-math",
+     "label": "言語の数理・人文社会のリサーチ",
+     "keyword": "言語の数理",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%B3%95%E6%94%BF%E5%A4%A7%E5%AD%A6&kw=%E8%A8%80%E8%AA%9E%E3%81%AE%E6%95%B0%E7%90%86"
+    },
+    {
+     "concept": "remote-sensing",
+     "label": "宇宙と地球の計測・リモートセンシング",
+     "keyword": "リモートセンシング",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%B3%95%E6%94%BF%E5%A4%A7%E5%AD%A6&kw=%E3%83%AA%E3%83%A2%E3%83%BC%E3%83%88%E3%82%BB%E3%83%B3%E3%82%B7%E3%83%B3%E3%82%B0"
+    },
+    {
+     "concept": "sci-philosophy",
+     "label": "科学哲学と知識の方法",
+     "keyword": "科学哲学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%B3%95%E6%94%BF%E5%A4%A7%E5%AD%A6&kw=%E7%A7%91%E5%AD%A6%E5%93%B2%E5%AD%A6"
+    },
+    {
+     "concept": "cognitive-brain",
+     "label": "認知科学・脳科学",
+     "keyword": "認知科学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%B3%95%E6%94%BF%E5%A4%A7%E5%AD%A6&kw=%E8%AA%8D%E7%9F%A5%E7%A7%91%E5%AD%A6"
     }
    ],
    "syllabus": null
@@ -9029,7 +10795,38 @@
    "faculty_page": "https://www.t.u-tokyo.ac.jp/foe",
    "university_page": "https://www.u-tokyo.ac.jp/",
    "curriculum": "https://www.u-tokyo.ac.jp/content/400283135.pdf",
-   "researchers": [],
+   "researchers": [
+    {
+     "concept": "mechanics-basics",
+     "label": "材料力学・流体力学",
+     "keyword": "材料力学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E6%9D%90%E6%96%99%E5%8A%9B%E5%AD%A6"
+    },
+    {
+     "concept": "social-simulation",
+     "label": "金融・災害・社会のシミュレーション",
+     "keyword": "社会シミュレーション",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E7%A4%BE%E4%BC%9A%E3%82%B7%E3%83%9F%E3%83%A5%E3%83%AC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3"
+    },
+    {
+     "concept": "econ-theory",
+     "label": "ミクロ・マクロ経済学とゲーム理論",
+     "keyword": "ミクロ",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E3%83%9F%E3%82%AF%E3%83%AD"
+    },
+    {
+     "concept": "env-energy",
+     "label": "環境とエネルギーの工学",
+     "keyword": "環境とエネルギーの工学",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E7%92%B0%E5%A2%83%E3%81%A8%E3%82%A8%E3%83%8D%E3%83%AB%E3%82%AE%E3%83%BC%E3%81%AE%E5%B7%A5%E5%AD%A6"
+    },
+    {
+     "concept": "modeling",
+     "label": "モデル化・分析・最適化の技術",
+     "keyword": "モデル化",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E3%83%A2%E3%83%87%E3%83%AB%E5%8C%96"
+    }
+   ],
    "syllabus": null
   },
   {
@@ -9088,7 +10885,14 @@
    "faculty_page": "https://www.titech.ac.jp/about/organization/schools/organization06",
    "university_page": "https://www.isct.ac.jp/",
    "curriculum": "https://www.titech.ac.jp/guide/guide_2025/gakubu1/pdf/26-17.pdf",
-   "researchers": [],
+   "researchers": [
+    {
+     "concept": "design",
+     "label": "デザイン・ものづくり（機械・電気をまたぐ）",
+     "keyword": "デザイン",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%A7%91%E5%AD%A6%E5%A4%A7%E5%AD%A6&kw=%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3"
+    }
+   ],
    "syllabus": null
   },
   {
@@ -9254,7 +11058,56 @@
    "faculty_page": "https://www.hosei.ac.jp/gendaifukushi",
    "university_page": "https://www.hosei.ac.jp/",
    "curriculum": "https://www.hosei.ac.jp/application/files/6417/7491/6347/264.pdf",
-   "researchers": [],
+   "researchers": [
+    {
+     "concept": "care-support",
+     "label": "高齢者・障害者・子ども家庭の福祉",
+     "keyword": "高齢者福祉",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%B3%95%E6%94%BF%E5%A4%A7%E5%AD%A6&kw=%E9%AB%98%E9%BD%A2%E8%80%85%E7%A6%8F%E7%A5%89"
+    },
+    {
+     "concept": "npo-business",
+     "label": "NPO・社会的企業とコミュニティビジネス",
+     "keyword": "NPO",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%B3%95%E6%94%BF%E5%A4%A7%E5%AD%A6&kw=NPO"
+    },
+    {
+     "concept": "regional-culture",
+     "label": "地域文化・ツーリズムとまちづくり",
+     "keyword": "地域文化",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%B3%95%E6%94%BF%E5%A4%A7%E5%AD%A6&kw=%E5%9C%B0%E5%9F%9F%E6%96%87%E5%8C%96"
+    },
+    {
+     "concept": "welfare-psych",
+     "label": "福祉と心理の支援",
+     "keyword": "福祉心理",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%B3%95%E6%94%BF%E5%A4%A7%E5%AD%A6&kw=%E7%A6%8F%E7%A5%89%E5%BF%83%E7%90%86"
+    },
+    {
+     "concept": "administration",
+     "label": "地域行政",
+     "keyword": "地域行政",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%B3%95%E6%94%BF%E5%A4%A7%E5%AD%A6&kw=%E5%9C%B0%E5%9F%9F%E8%A1%8C%E6%94%BF"
+    },
+    {
+     "concept": "social-research",
+     "label": "社会調査",
+     "keyword": "社会調査",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%B3%95%E6%94%BF%E5%A4%A7%E5%AD%A6&kw=%E7%A4%BE%E4%BC%9A%E8%AA%BF%E6%9F%BB"
+    },
+    {
+     "concept": "social-security",
+     "label": "社会保障論",
+     "keyword": "社会保障論",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%B3%95%E6%94%BF%E5%A4%A7%E5%AD%A6&kw=%E7%A4%BE%E4%BC%9A%E4%BF%9D%E9%9A%9C%E8%AB%96"
+    },
+    {
+     "concept": "social-work",
+     "label": "ソーシャルワーク論",
+     "keyword": "ソーシャルワーク論",
+     "url": "https://kaken.nii.ac.jp/ja/search/?qe=%E6%B3%95%E6%94%BF%E5%A4%A7%E5%AD%A6&kw=%E3%82%BD%E3%83%BC%E3%82%B7%E3%83%A3%E3%83%AB%E3%83%AF%E3%83%BC%E3%82%AF%E8%AB%96"
+    }
+   ],
    "syllabus": null
   },
   {

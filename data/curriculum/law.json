@@ -30,7 +30,9 @@
   "legal-writing": "法律文章・日本語表現の訓練",
   "intl-business-law": "国際ビジネス法・国際私法",
   "corporate-law": "企業法務・税法・経済法",
-  "legal-history": "法制史（日本法制史・西洋法制史）"
+  "legal-history": "法制史（日本法制史・西洋法制史）",
+  "info-ip-law": "情報法・知的財産法",
+  "diplomacy": "国際関係論・外交史"
  },
  "departments": [
   {
@@ -164,7 +166,16 @@
    ],
    "reference": [],
    "note": null,
-   "source_url": "https://www.meiji.ac.jp/koho/guidebook/undergraduate/2027_01_hogaku.pdf"
+   "source_url": "https://www.meiji.ac.jp/koho/guidebook/undergraduate/2027_01_hogaku.pdf",
+   "core_tags": [
+    "corporate-law",
+    "commercial-law",
+    "intl-law",
+    "administrative-law",
+    "procedure",
+    "info-ip-law"
+   ],
+   "core_source": "5コースの専門科目"
   },
   {
    "university": "aoyama",
@@ -414,7 +425,23 @@
    ],
    "reference": [],
    "note": null,
-   "source_url": "https://www.hit-u.ac.jp/guide/information/pdf/25_4law.pdf"
+   "source_url": "https://www.hit-u.ac.jp/guide/information/pdf/25_4law.pdf",
+   "core_tags": [
+    "constitution",
+    "civil-law",
+    "criminal-law",
+    "commercial-law",
+    "procedure",
+    "intl-law",
+    "administrative-law",
+    "basic-legal-studies",
+    "legal-history",
+    "environmental-law",
+    "corporate-law",
+    "diplomacy",
+    "info-ip-law"
+   ],
+   "core_source": "前期指定基礎科目と7部門の科目"
   },
   {
    "university": "icu",

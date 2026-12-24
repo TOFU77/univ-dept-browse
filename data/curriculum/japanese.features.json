@@ -23,7 +23,16 @@
   "creative-writing": "文芸創作・文章表現",
   "japanese-lit-survey": "日本文学の概論・講義",
   "japanese-culture": "日本文化の基礎科目",
-  "comparative-culture": "比較文化"
+  "comparative-culture": "比較文化",
+  "pop-culture": "ポップカルチャー研究",
+  "media-industry": "メディアとコンテンツ産業",
+  "intl-coexist": "多文化共生とグローバル社会",
+  "japanese-thought": "日本の思想と伝統文化",
+  "japanese-history": "日本史と歴史資料",
+  "folklore-life": "民俗学と生活文化史",
+  "traditional-arts": "花・茶・書・芸能などの伝統文化",
+  "art-history": "美学美術史",
+  "contemporary-culture": "現代文化論（都市・ファッション・メディア）"
  },
  "departments": [
   {
@@ -46,14 +55,7 @@
     "classical-chinese",
     "japanese-teaching"
    ],
-   "features": [
-    {
-     "concept": "classical-chinese",
-     "label": "漢文学",
-     "departments_with_it": 2,
-     "from": "core"
-    }
-   ],
+   "features": [],
    "weak_features": [
     {
      "concept": "classical-chinese",
@@ -61,17 +63,22 @@
      "departments_with_it": 2
     }
    ],
-   "standard_type": false,
+   "standard_type": true,
    "shared_with_some": [
+    {
+     "concept": "classical-chinese",
+     "label": "漢文学",
+     "departments_with_it": 3
+    },
     {
      "concept": "japanese-teaching",
      "label": "日本語教育",
-     "departments_with_it": 3
+     "departments_with_it": 4
     },
     {
      "concept": "japanese-linguistics",
      "label": "日本語学（国語学）",
-     "departments_with_it": 5
+     "departments_with_it": 7
     }
    ]
   },
@@ -154,6 +161,17 @@
    "reference": [],
    "note": "ゼミと留学は必修ではない（公式Q&A）。",
    "source_url": "https://www.meiji.ac.jp/koho/guidebook/undergraduate/2027_09_gjs.pdf",
+   "core_tags": [
+    "pop-culture",
+    "media-industry",
+    "intl-coexist",
+    "japanese-thought",
+    "japanese-linguistics",
+    "japanese-teaching",
+    "modern-lit",
+    "comparative-culture"
+   ],
+   "core_source": "7つの研究領域の専門科目",
    "features": [
     {
      "concept": "academic-writing",
@@ -166,6 +184,30 @@
      "label": "ICTリテラシー",
      "departments_with_it": 1,
      "from": "required"
+    },
+    {
+     "concept": "intl-coexist",
+     "label": "多文化共生とグローバル社会",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "media-industry",
+     "label": "メディアとコンテンツ産業",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "pop-culture",
+     "label": "ポップカルチャー研究",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "japanese-thought",
+     "label": "日本の思想と伝統文化",
+     "departments_with_it": 2,
+     "from": "core"
     }
    ],
    "weak_features": [],
@@ -180,6 +222,26 @@
      "concept": "intro-seminar",
      "label": "1年次の少人数演習（導入演習・基礎演習）",
      "departments_with_it": 3
+    },
+    {
+     "concept": "comparative-culture",
+     "label": "比較文化",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "japanese-teaching",
+     "label": "日本語教育",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "modern-lit",
+     "label": "近代文学の基礎",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "japanese-linguistics",
+     "label": "日本語学（国語学）",
+     "departments_with_it": 7
     }
    ]
   },
@@ -206,6 +268,12 @@
     "japanese-linguistics",
     "japanese-teaching"
    ],
+   "core_tags": [
+    "classical-lit",
+    "modern-lit",
+    "classical-chinese"
+   ],
+   "core_source": "授業要覧の概論科目群",
    "features": [
     {
      "concept": "research-methods",
@@ -228,14 +296,29 @@
      "departments_with_it": 4
     },
     {
+     "concept": "classical-chinese",
+     "label": "漢文学",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "classical-lit",
+     "label": "古典文学の基礎",
+     "departments_with_it": 3
+    },
+    {
      "concept": "japanese-teaching",
      "label": "日本語教育",
-     "departments_with_it": 3
+     "departments_with_it": 4
+    },
+    {
+     "concept": "modern-lit",
+     "label": "近代文学の基礎",
+     "departments_with_it": 4
     },
     {
      "concept": "japanese-linguistics",
      "label": "日本語学（国語学）",
-     "departments_with_it": 5
+     "departments_with_it": 7
     }
    ]
   },
@@ -346,7 +429,7 @@
     {
      "concept": "japanese-teaching",
      "label": "日本語教育",
-     "departments_with_it": 3
+     "departments_with_it": 4
     }
    ]
   },
@@ -374,6 +457,18 @@
    "reference": [],
    "note": null,
    "source_url": "https://www.univ.gakushuin.ac.jp/life/docs/2026%20%E5%AD%A6%E7%BF%92%E9%99%A2%E5%A4%A7%E5%AD%A6%206-1%E3%80%8C%E5%B1%A5%E4%BF%AE%E8%A6%81%E8%A6%A7%20%E5%9B%BD%E9%9A%9B%E6%96%87%E5%8C%96%E4%BA%A4%E6%B5%81%E5%AD%A6%E9%83%A8%E3%80%8D.pdf",
+   "core_tags": [
+    "classical-lit",
+    "modern-lit",
+    "japanese-linguistics",
+    "japanese-thought",
+    "japanese-history",
+    "folklore-life",
+    "traditional-arts",
+    "art-history",
+    "contemporary-culture"
+   ],
+   "core_source": "履修要覧の専門科目",
    "features": [
     {
      "concept": "comparative-culture",
@@ -386,6 +481,42 @@
      "label": "日本文化の基礎科目",
      "departments_with_it": 1,
      "from": "required"
+    },
+    {
+     "concept": "art-history",
+     "label": "美学美術史",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "contemporary-culture",
+     "label": "現代文化論（都市・ファッション・メディア）",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "folklore-life",
+     "label": "民俗学と生活文化史",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "japanese-history",
+     "label": "日本史と歴史資料",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "traditional-arts",
+     "label": "花・茶・書・芸能などの伝統文化",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "japanese-thought",
+     "label": "日本の思想と伝統文化",
+     "departments_with_it": 2,
+     "from": "core"
     }
    ],
    "weak_features": [],
@@ -405,6 +536,21 @@
      "concept": "intro-seminar",
      "label": "1年次の少人数演習（導入演習・基礎演習）",
      "departments_with_it": 3
+    },
+    {
+     "concept": "classical-lit",
+     "label": "古典文学の基礎",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "modern-lit",
+     "label": "近代文学の基礎",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "japanese-linguistics",
+     "label": "日本語学（国語学）",
+     "departments_with_it": 7
     }
    ]
   },
@@ -466,12 +612,6 @@
    "source_url": "https://www.icu.ac.jp/academics/undergraduate/major/major24/index.html",
    "features": [
     {
-     "concept": "comparative-culture",
-     "label": "比較文化",
-     "departments_with_it": 2,
-     "from": "core"
-    },
-    {
      "concept": "japanese-culture",
      "label": "日本文化の基礎科目",
      "departments_with_it": 2,
@@ -495,6 +635,11 @@
     {
      "concept": "english-intensive",
      "label": "英語の集中科目が必修",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "comparative-culture",
+     "label": "比較文化",
      "departments_with_it": 3
     }
    ]

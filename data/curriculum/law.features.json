@@ -30,7 +30,9 @@
   "legal-writing": "法律文章・日本語表現の訓練",
   "intl-business-law": "国際ビジネス法・国際私法",
   "corporate-law": "企業法務・税法・経済法",
-  "legal-history": "法制史（日本法制史・西洋法制史）"
+  "legal-history": "法制史（日本法制史・西洋法制史）",
+  "info-ip-law": "情報法・知的財産法",
+  "diplomacy": "国際関係論・外交史"
  },
  "departments": [
   {
@@ -304,6 +306,15 @@
    "reference": [],
    "note": null,
    "source_url": "https://www.meiji.ac.jp/koho/guidebook/undergraduate/2027_01_hogaku.pdf",
+   "core_tags": [
+    "corporate-law",
+    "commercial-law",
+    "intl-law",
+    "administrative-law",
+    "procedure",
+    "info-ip-law"
+   ],
+   "core_source": "5コースの専門科目",
    "features": [
     {
      "concept": "legal-writing",
@@ -316,6 +327,24 @@
      "label": "コースを選ぶ",
      "departments_with_it": 4,
      "from": "required"
+    },
+    {
+     "concept": "info-ip-law",
+     "label": "情報法・知的財産法",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "corporate-law",
+     "label": "企業法務・税法・経済法",
+     "departments_with_it": 3,
+     "from": "core"
+    },
+    {
+     "concept": "administrative-law",
+     "label": "行政法",
+     "departments_with_it": 4,
+     "from": "core"
     }
    ],
    "weak_features": [],
@@ -330,6 +359,21 @@
      "concept": "criminal-law",
      "label": "刑法",
      "departments_with_it": 9
+    },
+    {
+     "concept": "intl-law",
+     "label": "国際法",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "procedure",
+     "label": "訴訟法・裁判の入門",
+     "departments_with_it": 7
+    },
+    {
+     "concept": "commercial-law",
+     "label": "商法・会社法",
+     "departments_with_it": 8
     }
    ]
   },
@@ -495,24 +539,24 @@
      "departments_with_it": 10
     },
     {
-     "concept": "procedure",
-     "label": "訴訟法・裁判の入門",
-     "departments_with_it": 5
-    },
-    {
      "concept": "basic-legal-studies",
      "label": "基礎法学（法哲学・法社会学・比較法など）",
-     "departments_with_it": 6
+     "departments_with_it": 7
+    },
+    {
+     "concept": "procedure",
+     "label": "訴訟法・裁判の入門",
+     "departments_with_it": 7
     },
     {
      "concept": "commercial-law",
      "label": "商法・会社法",
-     "departments_with_it": 6
+     "departments_with_it": 8
     },
     {
      "concept": "criminal-law",
      "label": "刑法",
-     "departments_with_it": 11
+     "departments_with_it": 12
     }
    ]
   },
@@ -538,15 +582,15 @@
    ],
    "features": [
     {
-     "concept": "corporate-law",
-     "label": "企業法務・税法・経済法",
-     "departments_with_it": 1,
-     "from": "core"
-    },
-    {
      "concept": "intl-business-law",
      "label": "国際ビジネス法・国際私法",
      "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "corporate-law",
+     "label": "企業法務・税法・経済法",
+     "departments_with_it": 3,
      "from": "core"
     }
    ],
@@ -577,7 +621,7 @@
     {
      "concept": "commercial-law",
      "label": "商法・会社法",
-     "departments_with_it": 6
+     "departments_with_it": 8
     }
    ]
   },
@@ -619,13 +663,13 @@
     {
      "concept": "legal-history",
      "label": "法制史（日本法制史・西洋法制史）",
-     "departments_with_it": 1,
+     "departments_with_it": 2,
      "from": "core"
     },
     {
      "concept": "administrative-law",
      "label": "行政法",
-     "departments_with_it": 2,
+     "departments_with_it": 4,
      "from": "core"
     }
    ],
@@ -643,19 +687,19 @@
      "departments_with_it": 9
     },
     {
-     "concept": "procedure",
-     "label": "訴訟法・裁判の入門",
-     "departments_with_it": 5
-    },
-    {
      "concept": "basic-legal-studies",
      "label": "基礎法学（法哲学・法社会学・比較法など）",
-     "departments_with_it": 6
+     "departments_with_it": 7
+    },
+    {
+     "concept": "procedure",
+     "label": "訴訟法・裁判の入門",
+     "departments_with_it": 7
     },
     {
      "concept": "commercial-law",
      "label": "商法・会社法",
-     "departments_with_it": 6
+     "departments_with_it": 8
     }
    ]
   },
@@ -723,7 +767,7 @@
     {
      "concept": "commercial-law",
      "label": "商法・会社法",
-     "departments_with_it": 6
+     "departments_with_it": 8
     }
    ]
   },
@@ -767,12 +811,12 @@
     {
      "concept": "procedure",
      "label": "訴訟法・裁判の入門",
-     "departments_with_it": 5
+     "departments_with_it": 7
     },
     {
      "concept": "criminal-law",
      "label": "刑法",
-     "departments_with_it": 11
+     "departments_with_it": 12
     }
    ]
   },
@@ -919,6 +963,22 @@
    "reference": [],
    "note": null,
    "source_url": "https://www.hit-u.ac.jp/guide/information/pdf/25_4law.pdf",
+   "core_tags": [
+    "constitution",
+    "civil-law",
+    "criminal-law",
+    "commercial-law",
+    "procedure",
+    "intl-law",
+    "administrative-law",
+    "basic-legal-studies",
+    "legal-history",
+    "environmental-law",
+    "corporate-law",
+    "diplomacy",
+    "info-ip-law"
+   ],
+   "core_source": "前期指定基礎科目と7部門の科目",
    "features": [
     {
      "concept": "political-science",
@@ -931,6 +991,42 @@
      "label": "コースを選ぶ",
      "departments_with_it": 4,
      "from": "required"
+    },
+    {
+     "concept": "diplomacy",
+     "label": "国際関係論・外交史",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "environmental-law",
+     "label": "環境法",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "info-ip-law",
+     "label": "情報法・知的財産法",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "legal-history",
+     "label": "法制史（日本法制史・西洋法制史）",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "corporate-law",
+     "label": "企業法務・税法・経済法",
+     "departments_with_it": 3,
+     "from": "core"
+    },
+    {
+     "concept": "administrative-law",
+     "label": "行政法",
+     "departments_with_it": 4,
+     "from": "core"
     }
    ],
    "weak_features": [],
@@ -950,6 +1046,31 @@
      "concept": "intro-seminar",
      "label": "1年次の少人数演習（導入演習・基礎演習）",
      "departments_with_it": 10
+    },
+    {
+     "concept": "intl-law",
+     "label": "国際法",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "basic-legal-studies",
+     "label": "基礎法学（法哲学・法社会学・比較法など）",
+     "departments_with_it": 7
+    },
+    {
+     "concept": "procedure",
+     "label": "訴訟法・裁判の入門",
+     "departments_with_it": 7
+    },
+    {
+     "concept": "commercial-law",
+     "label": "商法・会社法",
+     "departments_with_it": 8
+    },
+    {
+     "concept": "criminal-law",
+     "label": "刑法",
+     "departments_with_it": 12
     }
    ]
   },
@@ -986,12 +1107,6 @@
      "label": "人権（人権法・人権問題の現場）",
      "departments_with_it": 2,
      "from": "core"
-    },
-    {
-     "concept": "intl-law",
-     "label": "国際法",
-     "departments_with_it": 3,
-     "from": "core"
     }
    ],
    "weak_features": [
@@ -1014,9 +1129,14 @@
      "departments_with_it": 6
     },
     {
+     "concept": "intl-law",
+     "label": "国際法",
+     "departments_with_it": 5
+    },
+    {
      "concept": "basic-legal-studies",
      "label": "基礎法学（法哲学・法社会学・比較法など）",
-     "departments_with_it": 6
+     "departments_with_it": 7
     }
    ]
   }

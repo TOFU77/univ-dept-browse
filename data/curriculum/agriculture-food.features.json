@@ -30,7 +30,12 @@
   "marine-life": "海の生き物の野外観察",
   "fish-processing": "水産食品の加工と保存",
   "forest": "森林と地域の資源管理",
-  "veterinary": "動物の病気の診断と予防"
+  "veterinary": "動物の病気の診断と予防",
+  "env-resource-econ": "環境・資源の経済学",
+  "food-business": "食ビジネスとフードシステム",
+  "rural-society": "農村社会と地域づくり",
+  "intl-agri": "国際農業と食料貿易",
+  "sericulture-insects": "蚕糸学・昆虫利用学"
  },
  "departments": [
   {
@@ -110,18 +115,6 @@
      "label": "農芸化学（化学・生物の両方が必修）",
      "departments_with_it": 1,
      "from": "required"
-    },
-    {
-     "concept": "food-science",
-     "label": "食品化学・食品科学",
-     "departments_with_it": 2,
-     "from": "core"
-    },
-    {
-     "concept": "soil-nutrition",
-     "label": "土壌・植物栄養",
-     "departments_with_it": 2,
-     "from": "core"
     }
    ],
    "weak_features": [
@@ -134,14 +127,24 @@
    "standard_type": false,
    "shared_with_some": [
     {
+     "concept": "food-science",
+     "label": "食品化学・食品科学",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "soil-nutrition",
+     "label": "土壌・植物栄養",
+     "departments_with_it": 3
+    },
+    {
      "concept": "life-molecular",
      "label": "分子生物学・生化学",
-     "departments_with_it": 3
+     "departments_with_it": 4
     },
     {
      "concept": "microbiology",
      "label": "微生物学",
-     "departments_with_it": 3
+     "departments_with_it": 4
     }
    ]
   },
@@ -185,9 +188,15 @@
    "reference": [],
    "note": "ガイドブックの「必」欄と学生の声（必修科目が少ない）から。",
    "source_url": "https://www.meiji.ac.jp/koho/guidebook/undergraduate/2027_06_agri.pdf",
-   "weak_tags": [
-    "food-policy"
+   "weak_tags": [],
+   "core_tags": [
+    "food-policy",
+    "env-resource-econ",
+    "food-business",
+    "rural-society",
+    "intl-agri"
    ],
+   "core_source": "専攻科目（食と農・環境と資源の分野）",
    "features": [
     {
      "concept": "farm-stay",
@@ -196,19 +205,31 @@
      "from": "required"
     },
     {
-     "concept": "food-policy",
-     "label": "食料・環境の経済と政策",
+     "concept": "env-resource-econ",
+     "label": "環境・資源の経済学",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "food-business",
+     "label": "食ビジネスとフードシステム",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "rural-society",
+     "label": "農村社会と地域づくり",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "intl-agri",
+     "label": "国際農業と食料貿易",
      "departments_with_it": 2,
      "from": "core"
     }
    ],
-   "weak_features": [
-    {
-     "concept": "food-policy",
-     "label": "食料・環境の経済と政策",
-     "departments_with_it": 2
-    }
-   ],
+   "weak_features": [],
    "standard_type": false,
    "shared_with_some": [
     {
@@ -220,6 +241,11 @@
      "concept": "seminar-thesis",
      "label": "ゼミ・卒業論文（研究）が必修",
      "departments_with_it": 5
+    },
+    {
+     "concept": "food-policy",
+     "label": "食料・環境の経済と政策",
+     "departments_with_it": 3
     }
    ]
   },
@@ -353,9 +379,14 @@
    "source_url": "https://www.u-tokyo.ac.jp/content/400283145.pdf",
    "core_tags": [
     "soil-nutrition",
-    "agri-chem"
+    "agri-chem",
+    "microbiology",
+    "food-science",
+    "crop-horticulture",
+    "forest",
+    "animal-science"
    ],
-   "core_source": "専修ごとの選択必修（環境土壌学・土壌生態学・生物無機化学・生物化学など）",
+   "core_source": "専修ごとの選択必修（環境土壌学・土壌生態学・生物無機化学・生物化学など）／農学基礎・課程専門・専修の科目",
    "features": [
     {
      "concept": "life-molecular",
@@ -366,12 +397,6 @@
     {
      "concept": "agri-chem",
      "label": "農芸化学（化学・生物の両方が必修）",
-     "departments_with_it": 2,
-     "from": "core"
-    },
-    {
-     "concept": "soil-nutrition",
-     "label": "土壌・植物栄養",
      "departments_with_it": 2,
      "from": "core"
     }
@@ -393,6 +418,36 @@
      "concept": "seminar-thesis",
      "label": "ゼミ・卒業論文（研究）が必修",
      "departments_with_it": 5
+    },
+    {
+     "concept": "animal-science",
+     "label": "動物・畜産",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "crop-horticulture",
+     "label": "作物・園芸・育種",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "food-science",
+     "label": "食品化学・食品科学",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "forest",
+     "label": "森林と地域の資源管理",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "soil-nutrition",
+     "label": "土壌・植物栄養",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "microbiology",
+     "label": "微生物学",
+     "departments_with_it": 4
     }
    ]
   },
@@ -421,6 +476,12 @@
    "reference": [],
    "note": "農学部便覧2026（全学サイトの一部掲載版）の専修ごとの授業科目表の◎（必修）から読んだ。課程の中で専修ごとに必修が違うので、どの専修にも共通する型を中心にタグにした。",
    "source_url": "https://www.u-tokyo.ac.jp/content/400283145.pdf",
+   "core_tags": [
+    "forest",
+    "intl-agri",
+    "crop-horticulture"
+   ],
+   "core_source": "専修の科目（森林環境資源・国際開発農学など）",
    "features": [
     {
      "concept": "agri-engineering",
@@ -439,6 +500,12 @@
      "label": "ランドスケープ・保全生態",
      "departments_with_it": 1,
      "from": "required"
+    },
+    {
+     "concept": "intl-agri",
+     "label": "国際農業と食料貿易",
+     "departments_with_it": 2,
+     "from": "core"
     }
    ],
    "weak_features": [],
@@ -458,6 +525,16 @@
      "concept": "seminar-thesis",
      "label": "ゼミ・卒業論文（研究）が必修",
      "departments_with_it": 5
+    },
+    {
+     "concept": "crop-horticulture",
+     "label": "作物・園芸・育種",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "forest",
+     "label": "森林と地域の資源管理",
+     "departments_with_it": 3
     }
    ]
   },
@@ -588,19 +665,38 @@
    ],
    "weak_tags": [],
    "core_tags": [
-    "crop-horticulture"
+    "crop-horticulture",
+    "sericulture-insects",
+    "animal-science",
+    "soil-nutrition",
+    "plant-protection",
+    "agri-engineering",
+    "food-policy",
+    "life-molecular"
    ],
    "reference": [],
    "note": null,
    "source_url": "https://www.tuat.ac.jp/department/agriculture/aaseisan/curriculum.html",
    "department_url": "https://www.tuat.ac.jp/department/agriculture/aaseisan/",
    "retrieved": "2026-12-23",
-   "core_source": "公式の専門科目・プログラム紹介",
+   "core_source": "公式の専門科目・プログラム紹介／学科共通・学科専門の科目",
    "features": [
     {
-     "concept": "crop-horticulture",
-     "label": "作物・園芸・育種",
+     "concept": "plant-protection",
+     "label": "植物病理・害虫・雑草（植物保護）",
      "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "sericulture-insects",
+     "label": "蚕糸学・昆虫利用学",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "agri-engineering",
+     "label": "農地工学・水理・農村計画",
+     "departments_with_it": 2,
      "from": "core"
     }
    ],
@@ -616,6 +712,31 @@
      "concept": "fieldwork",
      "label": "フィールドワーク実習",
      "departments_with_it": 5
+    },
+    {
+     "concept": "animal-science",
+     "label": "動物・畜産",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "crop-horticulture",
+     "label": "作物・園芸・育種",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "food-policy",
+     "label": "食料・環境の経済と政策",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "soil-nutrition",
+     "label": "土壌・植物栄養",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "life-molecular",
+     "label": "分子生物学・生化学",
+     "departments_with_it": 4
     }
    ]
   },
@@ -653,12 +774,12 @@
     {
      "concept": "life-molecular",
      "label": "分子生物学・生化学",
-     "departments_with_it": 3
+     "departments_with_it": 4
     },
     {
      "concept": "microbiology",
      "label": "微生物学",
-     "departments_with_it": 3
+     "departments_with_it": 4
     }
    ]
   },
@@ -686,12 +807,6 @@
    "core_source": "公式の専門科目・プログラム紹介",
    "features": [
     {
-     "concept": "forest",
-     "label": "森林と地域の資源管理",
-     "departments_with_it": 1,
-     "from": "core"
-    },
-    {
      "concept": "landscape-ecology",
      "label": "ランドスケープ・保全生態",
      "departments_with_it": 2,
@@ -705,6 +820,11 @@
      "concept": "fieldwork",
      "label": "フィールドワーク実習",
      "departments_with_it": 5
+    },
+    {
+     "concept": "forest",
+     "label": "森林と地域の資源管理",
+     "departments_with_it": 3
     }
    ]
   },
@@ -771,12 +891,6 @@
      "label": "解剖生理学・生化学（人の体の仕組み）",
      "departments_with_it": 1,
      "from": "core"
-    },
-    {
-     "concept": "food-science",
-     "label": "食品化学・食品科学",
-     "departments_with_it": 2,
-     "from": "core"
     }
    ],
    "weak_features": [],
@@ -786,6 +900,11 @@
      "concept": "seminar-thesis",
      "label": "ゼミ・卒業論文（研究）が必修",
      "departments_with_it": 5
+    },
+    {
+     "concept": "food-science",
+     "label": "食品化学・食品科学",
+     "departments_with_it": 3
     }
    ]
   }

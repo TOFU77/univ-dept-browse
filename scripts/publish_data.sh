@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # 元データの変更を公開データ（docs/）まで反映し、検査する。どの元データを直したときも、これ1つでよい。
-# 使い方: scripts/publish_data.sh          全部（約15秒）
+# 使い方: scripts/publish_data.sh          全部（約30秒）
 #         scripts/publish_data.sh --no-check  反映だけ。未記入の学科があっても止めない（記入の途中で残作業や画面を見るとき）
 # 就職先業種（data/employment/ の sources.json・industries-official.csv）を直したときは、先に employment_build.py を実行する。
 set -euo pipefail

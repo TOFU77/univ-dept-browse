@@ -22,7 +22,12 @@
   "english-3yr": "英語が3年次まで必修",
   "pbl": "PBL演習（社会課題を扱う）",
   "seminar-thesis": "ゼミ・卒業研究が必修",
-  "design-thinking": "ビジュアルシンキング・デザイン思考"
+  "design-thinking": "ビジュアルシンキング・デザイン思考",
+  "ai-ml": "知能情報・機械学習",
+  "finance-math": "金融の数理",
+  "math-bio": "数理生物学",
+  "quality": "品質管理",
+  "business-data": "ビジネスへのデータ応用"
  },
  "departments": [
   {
@@ -41,6 +46,16 @@
    "reference": [],
    "note": "総合数理学部。ガイドブックの記述から。必修科目の一覧は未確認。",
    "source_url": "https://www.meiji.ac.jp/koho/guidebook/undergraduate/2027_010_ims.pdf",
+   "core_tags": [
+    "math-basics",
+    "stats",
+    "or",
+    "programming",
+    "ai-ml",
+    "finance-math",
+    "math-bio"
+   ],
+   "core_source": "学科の専門科目",
    "features": [
     {
      "concept": "english-3yr",
@@ -53,11 +68,51 @@
      "label": "現象のモデリングとシミュレーション",
      "departments_with_it": 1,
      "from": "required"
+    },
+    {
+     "concept": "finance-math",
+     "label": "金融の数理",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "math-bio",
+     "label": "数理生物学",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "or",
+     "label": "オペレーションズ・リサーチ",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "programming",
+     "label": "プログラミング",
+     "departments_with_it": 2,
+     "from": "core"
     }
    ],
    "weak_features": [],
    "standard_type": false,
-   "shared_with_some": []
+   "shared_with_some": [
+    {
+     "concept": "ai-ml",
+     "label": "知能情報・機械学習",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "math-basics",
+     "label": "数学の基礎（微積・線形）",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "stats",
+     "label": "確率・統計",
+     "departments_with_it": 3
+    }
+   ]
   },
   {
    "university": "chuo",
@@ -85,6 +140,12 @@
    "reference": [],
    "note": "旧理工学部の2024年度入学生用カリキュラムマップ（画像）から。2026年度の改組後の版は未確認。 2026年度から社会理工学部。",
    "source_url": "https://www.chuo-u.ac.jp/uploads/2024/03/academics_faculties_science_guide_curriculum_2024curriculum_08_02.pdf",
+   "core_tags": [
+    "ai-ml",
+    "quality",
+    "business-data"
+   ],
+   "core_source": "選択必修科目",
    "features": [
     {
      "concept": "algorithms",
@@ -115,11 +176,47 @@
      "label": "プレゼンテーション",
      "departments_with_it": 1,
      "from": "required"
+    },
+    {
+     "concept": "programming",
+     "label": "プログラミング",
+     "departments_with_it": 1,
+     "from": "required"
+    },
+    {
+     "concept": "stats",
+     "label": "確率・統計",
+     "departments_with_it": 1,
+     "from": "required"
+    },
+    {
+     "concept": "ds-intro",
+     "label": "データサイエンスの入門",
+     "departments_with_it": 2,
+     "from": "required"
+    },
+    {
+     "concept": "math-basics",
+     "label": "数学の基礎（微積・線形）",
+     "departments_with_it": 2,
+     "from": "required"
+    },
+    {
+     "concept": "business-data",
+     "label": "ビジネスへのデータ応用",
+     "departments_with_it": 1,
+     "from": "core"
     }
    ],
    "weak_features": [],
    "standard_type": false,
-   "shared_with_some": []
+   "shared_with_some": [
+    {
+     "concept": "ai-ml",
+     "label": "知能情報・機械学習",
+     "departments_with_it": 3
+    }
+   ]
   },
   {
    "university": "hitotsubashi",
@@ -219,17 +316,17 @@
      "label": "アルゴリズムとデータ構造",
      "departments_with_it": 2,
      "from": "core"
-    },
-    {
-     "concept": "modeling",
-     "label": "現象のモデリングとシミュレーション",
-     "departments_with_it": 2,
-     "from": "core"
     }
    ],
    "weak_features": [],
    "standard_type": false,
-   "shared_with_some": []
+   "shared_with_some": [
+    {
+     "concept": "modeling",
+     "label": "現象のモデリングとシミュレーション",
+     "departments_with_it": 3
+    }
+   ]
   },
   {
    "university": "uec",
@@ -246,14 +343,16 @@
    "core_tags": [
     "stats",
     "ds-lab",
-    "design-thinking"
+    "design-thinking",
+    "ai-ml",
+    "modeling"
    ],
    "reference": [],
    "note": "類共通の履修体系は電通大のカリキュラムグラフを参照。https://www.uec.ac.jp/education/undergraduate/pdf/UEC_curriculum_graph2026.pdf",
    "source_url": "https://www.uec.ac.jp/education/undergraduate/cluster1/program5.html",
    "department_url": "https://www.uec.ac.jp/education/undergraduate/cluster1/program5.html",
    "retrieved": "2026-12-23",
-   "core_source": "公式の専門科目・プログラム紹介",
+   "core_source": "公式の専門科目・プログラム紹介／プログラムの専門科目",
    "features": [
     {
      "concept": "design-thinking",
@@ -266,17 +365,27 @@
      "label": "データサイエンス実験・演習",
      "departments_with_it": 2,
      "from": "core"
-    },
-    {
-     "concept": "stats",
-     "label": "確率・統計",
-     "departments_with_it": 2,
-     "from": "core"
     }
    ],
    "weak_features": [],
    "standard_type": false,
-   "shared_with_some": []
+   "shared_with_some": [
+    {
+     "concept": "ai-ml",
+     "label": "知能情報・機械学習",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "modeling",
+     "label": "現象のモデリングとシミュレーション",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "stats",
+     "label": "確率・統計",
+     "departments_with_it": 3
+    }
+   ]
   }
  ],
  "_analysis": {

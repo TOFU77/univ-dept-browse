@@ -499,7 +499,22 @@
     "international"
    ],
    "note": "新入生ガイダンス資料のみで、選択必修の科目名は未取得。",
-   "source_url": "https://www.hosei.ac.jp/application/files/5817/8243/3878/712026.pdf"
+   "source_url": "https://www.hosei.ac.jp/application/files/5817/8243/3878/712026.pdf",
+   "core_tags": [
+    "micro",
+    "macro",
+    "stats",
+    "econometrics",
+    "political-economy",
+    "econ-history",
+    "money-banking",
+    "public-finance",
+    "area-economy",
+    "development",
+    "english-courses",
+    "ict"
+   ],
+   "core_source": "履修要綱の科目群（国際投資・開発／地域経済研究／共通）"
   },
   {
    "university": "gakushuin",

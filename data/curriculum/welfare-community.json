@@ -18,7 +18,11 @@
   "lifelong-learning": "地域学習・社会教育",
   "administration": "地域行政",
   "intersectionality": "社会問題のインターセクショナリティ",
-  "faculty-intro": "学部の入門講義"
+  "faculty-intro": "学部の入門講義",
+  "npo-business": "NPO・社会的企業とコミュニティビジネス",
+  "care-support": "高齢者・障害者・子ども家庭の福祉",
+  "regional-culture": "地域文化・ツーリズムとまちづくり",
+  "welfare-psych": "福祉と心理の支援"
  },
  "departments": [
   {
@@ -100,8 +104,22 @@
     "seminar-thesis"
    ],
    "reference": [],
-   "note": "2026年度新4年生ガイダンス資料（2021年度以降入学者の卒業所要単位）。専門基礎・基幹の科目名は資料になし。",
-   "source_url": "https://www.hosei.ac.jp/application/files/6417/7491/6347/264.pdf"
+   "note": "必修と所要単位は2026年度ガイダンス資料、専門科目の中身は2018年度のカリキュラム・ツリーから。",
+   "source_url": "https://www.hosei.ac.jp/application/files/6417/7491/6347/264.pdf",
+   "core_tags": [
+    "welfare-principles",
+    "social-work",
+    "social-security",
+    "community",
+    "social-research",
+    "administration",
+    "npo-business",
+    "care-support",
+    "regional-culture",
+    "welfare-psych"
+   ],
+   "core_source": "カリキュラム・ツリーの専門科目",
+   "core_source_url": "https://www.hosei.ac.jp/application/files/9115/6989/9465/fuku18curriculum_tree.pdf"
   },
   {
    "university": "jwu",

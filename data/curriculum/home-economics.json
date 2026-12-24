@@ -13,7 +13,11 @@
   "kansei-ergonomics": "被服人間工学・感性工学",
   "seminar-thesis": "ゼミ・卒業研究が必修",
   "living": "生活と社会制度",
-  "fashion-business": "ファッションビジネス・消費科学"
+  "fashion-business": "ファッションビジネス・消費科学",
+  "family-gender": "家族とジェンダーの社会学",
+  "life-social": "暮らしの法・経済・政治",
+  "living-culture": "服飾・住居・工芸の生活文化史",
+  "folklore-life": "民俗学と生活文化史"
  },
  "departments": [
   {
@@ -72,14 +76,19 @@
    ],
    "weak_tags": [],
    "core_tags": [
-    "living"
+    "living",
+    "family-gender",
+    "life-social",
+    "clothing-culture",
+    "living-culture",
+    "folklore-life"
    ],
    "reference": [],
    "note": "専門領域：生活社会科学・生活文化学",
    "source_url": "https://www.ocha.ac.jp/program/curriculum_policy/undergrad.html",
    "department_url": "https://www.hles.ocha.ac.jp/ug/humanlife/index.html",
    "retrieved": "2026-12-23",
-   "core_source": "専門領域：生活社会科学・生活文化学"
+   "core_source": "専門領域：生活社会科学・生活文化学／生活社会科学・生活文化学の専門科目"
   }
  ]
 }

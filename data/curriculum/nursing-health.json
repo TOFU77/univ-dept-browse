@@ -17,7 +17,11 @@
   "ai-bigdata": "医療とAI・ビッグデータ",
   "lab-medicine": "臨床検査学（検査技術学専攻）",
   "courses-tracks": "専修・専攻に分かれて学ぶ",
-  "env-public-health": "環境生命科学・公共健康科学"
+  "env-public-health": "環境生命科学・公共健康科学",
+  "epidemiology": "疫学・生物統計学",
+  "body-pharma-genetics": "解剖・生理・薬理と人類遺伝",
+  "nursing-core": "看護学（成人・老年・母性・地域など）",
+  "mental-health": "健康心理と精神保健"
  },
  "departments": [
   {
@@ -73,7 +77,11 @@
    "source_url": "https://www.c.u-tokyo.ac.jp/info/about/booklet-gazette/bulletin/663/open/663-4-01.html",
    "weak_tags": [
     "courses-tracks",
-    "env-public-health"
+    "env-public-health",
+    "epidemiology",
+    "body-pharma-genetics",
+    "nursing-core",
+    "mental-health"
    ]
   },
   {

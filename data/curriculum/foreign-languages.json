@@ -29,7 +29,14 @@
   "academic-skills": "アカデミック・スキルズ",
   "translation": "翻訳（卒業翻訳）",
   "study-abroad": "海外研修が必修",
-  "business-english": "ビジネス英語"
+  "business-english": "ビジネス英語",
+  "interpretation": "翻訳・通訳の演習",
+  "film-stage": "映画・舞台・美術で知る語圏の文化",
+  "comp-lit": "比較文学・世界文学",
+  "applied-ling": "社会言語学・応用言語学",
+  "ir-org": "国際政治と国際機構",
+  "intl-economy": "国際経済と国際開発",
+  "media-comm": "メディアコミュニケーション論"
  },
  "departments": [
   {
@@ -106,7 +113,14 @@
    ],
    "reference": [],
    "note": null,
-   "source_url": "https://piloti.sophia.ac.jp/assets/uploads/2026/03/82b2b9ae6065bd19a917c793a1535b49.pdf"
+   "source_url": "https://piloti.sophia.ac.jp/assets/uploads/2026/03/82b2b9ae6065bd19a917c793a1535b49.pdf",
+   "core_tags": [
+    "linguistics-intro",
+    "culture-society",
+    "interpretation",
+    "film-stage"
+   ],
+   "core_source": "履修要覧の選択必修・選択科目"
   },
   {
    "university": "sophia",
@@ -308,7 +322,14 @@
    "weak_tags": [
     "lit-history",
     "linguistics-intro"
-   ]
+   ],
+   "core_tags": [
+    "english-academic",
+    "culture-society",
+    "comp-lit",
+    "applied-ling"
+   ],
+   "core_source": "選択必修科目（A・B）"
   },
   {
    "university": "gakushuin",
@@ -371,7 +392,14 @@
    ],
    "reference": [],
    "note": null,
-   "source_url": "https://www.univ.gakushuin.ac.jp/life/docs/2026%20%E5%AD%A6%E7%BF%92%E9%99%A2%E5%A4%A7%E5%AD%A6%203%E3%80%8C%E6%96%87%E5%AD%A6%E9%83%A8%20%E5%B1%A5%E4%BF%AE%E8%A6%81%E8%A6%A7%E3%80%8D.pdf"
+   "source_url": "https://www.univ.gakushuin.ac.jp/life/docs/2026%20%E5%AD%A6%E7%BF%92%E9%99%A2%E5%A4%A7%E5%AD%A6%203%E3%80%8C%E6%96%87%E5%AD%A6%E9%83%A8%20%E5%B1%A5%E4%BF%AE%E8%A6%81%E8%A6%A7%E3%80%8D.pdf",
+   "core_tags": [
+    "lit-culture-intro",
+    "culture-society",
+    "film-stage",
+    "cultural-history"
+   ],
+   "core_source": "履修要覧の選択必修（言語・翻訳／舞台・映像／広域文化／文学・思想）"
   },
   {
    "university": "gakushuin",
@@ -394,7 +422,16 @@
    ],
    "reference": [],
    "note": null,
-   "source_url": "https://www.univ.gakushuin.ac.jp/life/docs/2026%20%E5%AD%A6%E7%BF%92%E9%99%A2%E5%A4%A7%E5%AD%A6%206-1%E3%80%8C%E5%B1%A5%E4%BF%AE%E8%A6%81%E8%A6%A7%20%E5%9B%BD%E9%9A%9B%E6%96%87%E5%8C%96%E4%BA%A4%E6%B5%81%E5%AD%A6%E9%83%A8%E3%80%8D.pdf"
+   "source_url": "https://www.univ.gakushuin.ac.jp/life/docs/2026%20%E5%AD%A6%E7%BF%92%E9%99%A2%E5%A4%A7%E5%AD%A6%206-1%E3%80%8C%E5%B1%A5%E4%BF%AE%E8%A6%81%E8%A6%A7%20%E5%9B%BD%E9%9A%9B%E6%96%87%E5%8C%96%E4%BA%A4%E6%B5%81%E5%AD%A6%E9%83%A8%E3%80%8D.pdf",
+   "core_tags": [
+    "linguistics-intro",
+    "applied-ling",
+    "culture-society",
+    "ir-org",
+    "intl-economy",
+    "media-comm"
+   ],
+   "core_source": "履修要覧の専門科目"
   },
   {
    "university": "gakushuin",
@@ -418,7 +455,14 @@
    ],
    "reference": [],
    "note": null,
-   "source_url": "https://www.univ.gakushuin.ac.jp/life/docs/2026%20%E5%AD%A6%E7%BF%92%E9%99%A2%E5%A4%A7%E5%AD%A6%206-1%E3%80%8C%E5%B1%A5%E4%BF%AE%E8%A6%81%E8%A6%A7%20%E5%9B%BD%E9%9A%9B%E6%96%87%E5%8C%96%E4%BA%A4%E6%B5%81%E5%AD%A6%E9%83%A8%E3%80%8D.pdf"
+   "source_url": "https://www.univ.gakushuin.ac.jp/life/docs/2026%20%E5%AD%A6%E7%BF%92%E9%99%A2%E5%A4%A7%E5%AD%A6%206-1%E3%80%8C%E5%B1%A5%E4%BF%AE%E8%A6%81%E8%A6%A7%20%E5%9B%BD%E9%9A%9B%E6%96%87%E5%8C%96%E4%BA%A4%E6%B5%81%E5%AD%A6%E9%83%A8%E3%80%8D.pdf",
+   "core_tags": [
+    "linguistics-intro",
+    "applied-ling",
+    "culture-society",
+    "media-comm"
+   ],
+   "core_source": "履修要覧の専門科目"
   },
   {
    "university": "jwu",

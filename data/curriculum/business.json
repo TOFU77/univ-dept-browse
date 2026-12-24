@@ -41,7 +41,9 @@
   "business-analysis": "経営史・経営分析",
   "info-tech": "情報・技術のマネジメント",
   "banking-insurance": "銀行・保険・証券のしくみ（金融機関論・保険論）",
-  "csr-sustainability": "企業の社会的責任・サステナビリティ・ガバナンス"
+  "csr-sustainability": "企業の社会的責任・サステナビリティ・ガバナンス",
+  "consumer": "消費者心理・消費者行動",
+  "industrial-org": "産業組織論"
  },
  "departments": [
   {
@@ -110,7 +112,20 @@
     "SPSF（英語学位プログラム）"
    ],
    "note": "B群は範囲が広く、どの科目も全員必修ではないので、分野ごとのタグにしていない。",
-   "source_url": "https://piloti.sophia.ac.jp/assets/uploads/2026/03/b64b684a4ff8b1697f889eb826cae6d2.pdf"
+   "source_url": "https://piloti.sophia.ac.jp/assets/uploads/2026/03/b64b684a4ff8b1697f889eb826cae6d2.pdf",
+   "core_tags": [
+    "accounting",
+    "marketing",
+    "strategy",
+    "org-hr",
+    "finance",
+    "international-business",
+    "business-law",
+    "stats",
+    "csr-sustainability",
+    "consumer"
+   ],
+   "core_source": "学科科目（経営・会計・マーケティング分野）"
   },
   {
    "university": "tus",
@@ -588,8 +603,24 @@
     "intro-seminar"
    ],
    "reference": [],
-   "note": "選択必修の具体的な科目名は履修要綱にあり、このガイダンス資料には載っていない。",
-   "source_url": "https://www.hosei.ac.jp/application/files/7317/7494/6884/2026.pdf"
+   "note": "必修は2026年度ガイダンス資料、選択必修の中身は2025年度カリキュラム・ツリーから。",
+   "source_url": "https://www.hosei.ac.jp/application/files/7317/7494/6884/2026.pdf",
+   "core_tags": [
+    "mgmt-intro",
+    "accounting",
+    "financial-reporting",
+    "finance",
+    "stats",
+    "data-science",
+    "econ-history",
+    "business-law",
+    "political-economy",
+    "csr-sustainability",
+    "banking-insurance",
+    "industrial-org"
+   ],
+   "core_source": "カリキュラム・ツリーの学科専門科目",
+   "core_source_url": "https://www.hosei.ac.jp/application/files/2517/5126/8024/tree2025_business.pdf"
   },
   {
    "university": "gakushuin",

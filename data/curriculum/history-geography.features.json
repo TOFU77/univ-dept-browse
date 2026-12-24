@@ -20,7 +20,12 @@
   "geography-intro": "地理学概論",
   "field-practice": "地理実習・現地研究",
   "civics-intro": "法・政治・経済・社会・哲学の概論",
-  "folklore-religion": "民俗学・宗教学・文化人類学の方法"
+  "folklore-religion": "民俗学・宗教学・文化人類学の方法",
+  "regional-history": "日本・アジア・欧米の歴史",
+  "global-history": "グローバル・ヒストリー",
+  "transcultural-env": "超域文化学（人類学・地理学・環境）",
+  "war-peace": "戦争と平和の近現代史",
+  "social-history": "社会史（都市・村・女性・少数者）"
  },
  "departments": [
   {
@@ -95,12 +100,30 @@
    "reference": [],
    "note": null,
    "source_url": "https://piloti.sophia.ac.jp/assets/uploads/2026/03/82b2b9ae6065bd19a917c793a1535b49.pdf",
+   "core_tags": [
+    "source-reading",
+    "regional-history",
+    "global-history"
+   ],
+   "core_source": "履修要覧の選択必修科目",
    "features": [
     {
      "concept": "contemporary-history",
      "label": "現代歴史学の課題",
      "departments_with_it": 1,
      "from": "required"
+    },
+    {
+     "concept": "global-history",
+     "label": "グローバル・ヒストリー",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "regional-history",
+     "label": "日本・アジア・欧米の歴史",
+     "departments_with_it": 2,
+     "from": "core"
     }
    ],
    "weak_features": [],
@@ -114,6 +137,11 @@
     {
      "concept": "intro-seminar",
      "label": "1年次の少人数演習（導入演習・基礎演習）",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "source-reading",
+     "label": "史料講読・史料学",
      "departments_with_it": 5
     }
    ]
@@ -170,19 +198,19 @@
      "departments_with_it": 5
     },
     {
-     "concept": "archaeology",
-     "label": "考古学",
-     "departments_with_it": 3
-    },
-    {
      "concept": "geography-intro",
      "label": "地理学概論",
      "departments_with_it": 3
     },
     {
+     "concept": "archaeology",
+     "label": "考古学",
+     "departments_with_it": 4
+    },
+    {
      "concept": "source-reading",
      "label": "史料講読・史料学",
-     "departments_with_it": 3
+     "departments_with_it": 5
     },
     {
      "concept": "history-intro",
@@ -275,13 +303,64 @@
    "reference": [],
    "note": null,
    "source_url": "https://www.rikkyo.ac.jp/about/disclosure/educational_policy/qo9edr000000e4pn-att/arts_department_07.pdf",
-   "features": [],
+   "core_tags": [
+    "source-reading",
+    "regional-history",
+    "archaeology",
+    "transcultural-env",
+    "war-peace",
+    "social-history",
+    "folklore-religion"
+   ],
+   "core_source": "カリキュラム・マップの史学講義・超域文化学講義・方法論",
+   "features": [
+    {
+     "concept": "folklore-religion",
+     "label": "民俗学・宗教学・文化人類学の方法",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "social-history",
+     "label": "社会史（都市・村・女性・少数者）",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "transcultural-env",
+     "label": "超域文化学（人類学・地理学・環境）",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "war-peace",
+     "label": "戦争と平和の近現代史",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "regional-history",
+     "label": "日本・アジア・欧米の歴史",
+     "departments_with_it": 2,
+     "from": "core"
+    }
+   ],
    "weak_features": [],
-   "standard_type": true,
+   "standard_type": false,
    "shared_with_some": [
     {
      "concept": "intro-seminar",
      "label": "1年次の少人数演習（導入演習・基礎演習）",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "archaeology",
+     "label": "考古学",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "source-reading",
+     "label": "史料講読・史料学",
      "departments_with_it": 5
     }
    ]
@@ -311,14 +390,14 @@
    "standard_type": true,
    "shared_with_some": [
     {
-     "concept": "archaeology",
-     "label": "考古学",
-     "departments_with_it": 3
-    },
-    {
      "concept": "survey-all-regions",
      "label": "日本・東洋・西洋史の概説を全員が学ぶ",
      "departments_with_it": 3
+    },
+    {
+     "concept": "archaeology",
+     "label": "考古学",
+     "departments_with_it": 4
     },
     {
      "concept": "history-intro",

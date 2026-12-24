@@ -39,7 +39,12 @@
   "pure-math": "純粋数学（集合と位相・代数系・複素解析）",
   "perception": "五感と情報メディア",
   "security": "情報セキュリティ",
-  "culture-data": "文化資料とデータ分析"
+  "culture-data": "文化資料とデータ分析",
+  "power": "電力工学・パワーエレクトロニクス",
+  "semiconductor": "半導体・電子デバイス・電気物性",
+  "bio-network": "生体ネットワーク・バイオインフォマティクス",
+  "energy-sensor-network": "エネルギーとセンサのネットワーク",
+  "optimization": "最適化と意思決定の数理"
  },
  "departments": [
   {
@@ -279,7 +284,16 @@
    ],
    "reference": [],
    "note": "創域理工学部。科目系統図（画像）から読み取り。電気電子寄りの必修構成。",
-   "source_url": "https://www.tus.ac.jp/academics/subject_system/files/riko_ele_fac_system_2026.pdf"
+   "source_url": "https://www.tus.ac.jp/academics/subject_system/files/riko_ele_fac_system_2026.pdf",
+   "core_tags": [
+    "control",
+    "network",
+    "signal",
+    "robotics",
+    "power",
+    "semiconductor"
+   ],
+   "core_source": "科目系統図の選択必修・専門科目"
   },
   {
    "university": "meiji",
@@ -364,7 +378,16 @@
    "source_url": "https://www.meiji.ac.jp/koho/guidebook/undergraduate/2027_010_ims.pdf",
    "weak_tags": [
     "colloquium",
-    "network"
+    "network",
+    "programming",
+    "os-systems",
+    "computer-arch",
+    "ai-ml",
+    "stats",
+    "electrical-basics",
+    "bio-network",
+    "energy-sensor-network",
+    "optimization"
    ]
   },
   {

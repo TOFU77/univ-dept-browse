@@ -34,7 +34,8 @@
   "research-project": "研究プロジェクト（学士課程の研究体験）",
   "biomed": "生体計測と医療機器",
   "circuits-design": "集積回路の設計",
-  "laser": "レーザーと光計測"
+  "laser": "レーザーと光計測",
+  "power": "電力工学・パワーエレクトロニクス"
  },
  "departments": [
   {
@@ -186,7 +187,7 @@
     {
      "concept": "em",
      "label": "電磁気学",
-     "departments_with_it": 8
+     "departments_with_it": 9
     }
    ]
   },
@@ -442,11 +443,42 @@
     "electronic-circuits",
     "signal-math"
    ],
+   "core_tags": [
+    "circuits",
+    "em",
+    "semiconductor",
+    "control",
+    "info-comm",
+    "programming",
+    "measurement",
+    "biomed",
+    "optics",
+    "power"
+   ],
+   "core_source": "選択必修・専門科目",
    "features": [
+    {
+     "concept": "biomed",
+     "label": "生体計測と医療機器",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "power",
+     "label": "電力工学・パワーエレクトロニクス",
+     "departments_with_it": 1,
+     "from": "core"
+    },
     {
      "concept": "bio-life",
      "label": "生命科学（電気と生命の融合）",
      "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "info-comm",
+     "label": "情報理論・通信",
+     "departments_with_it": 3,
      "from": "core"
     },
     {
@@ -476,8 +508,38 @@
      "departments_with_it": 6
     },
     {
+     "concept": "measurement",
+     "label": "電気電子計測",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "optics",
+     "label": "光エレクトロニクス",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "control",
+     "label": "制御工学",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "semiconductor",
+     "label": "半導体・電子デバイス・電気物性",
+     "departments_with_it": 6
+    },
+    {
      "concept": "electronic-circuits",
      "label": "電子回路（アナログ・デジタル）",
+     "departments_with_it": 9
+    },
+    {
+     "concept": "em",
+     "label": "電磁気学",
+     "departments_with_it": 9
+    },
+    {
+     "concept": "programming",
+     "label": "計算機・プログラミング",
      "departments_with_it": 9
     }
    ]
@@ -832,19 +894,19 @@
     {
      "concept": "info-comm",
      "label": "情報理論・通信",
-     "departments_with_it": 2,
-     "from": "core"
-    },
-    {
-     "concept": "optics",
-     "label": "光エレクトロニクス",
      "departments_with_it": 3,
      "from": "core"
     }
    ],
    "weak_features": [],
    "standard_type": false,
-   "shared_with_some": []
+   "shared_with_some": [
+    {
+     "concept": "optics",
+     "label": "光エレクトロニクス",
+     "departments_with_it": 4
+    }
+   ]
   },
   {
    "university": "uec",
@@ -876,16 +938,16 @@
     {
      "concept": "semiconductor",
      "label": "半導体・電子デバイス・電気物性",
-     "departments_with_it": 5
-    },
-    {
-     "concept": "programming",
-     "label": "計算機・プログラミング",
-     "departments_with_it": 8
+     "departments_with_it": 6
     },
     {
      "concept": "electronic-circuits",
      "label": "電子回路（アナログ・デジタル）",
+     "departments_with_it": 9
+    },
+    {
+     "concept": "programming",
+     "label": "計算機・プログラミング",
      "departments_with_it": 9
     }
    ]
@@ -912,21 +974,19 @@
    "department_url": "https://www.uec.ac.jp/education/undergraduate/cluster2/program4.html",
    "retrieved": "2026-12-23",
    "core_source": "公式の専門科目・プログラム紹介",
-   "features": [
+   "features": [],
+   "weak_features": [],
+   "standard_type": true,
+   "shared_with_some": [
     {
      "concept": "measurement",
      "label": "電気電子計測",
-     "departments_with_it": 3,
-     "from": "core"
-    }
-   ],
-   "weak_features": [],
-   "standard_type": false,
-   "shared_with_some": [
+     "departments_with_it": 4
+    },
     {
      "concept": "control",
      "label": "制御工学",
-     "departments_with_it": 4
+     "departments_with_it": 5
     }
    ]
   },
@@ -966,7 +1026,7 @@
     {
      "concept": "semiconductor",
      "label": "半導体・電子デバイス・電気物性",
-     "departments_with_it": 5
+     "departments_with_it": 6
     }
    ]
   },
@@ -998,17 +1058,17 @@
      "label": "レーザーと光計測",
      "departments_with_it": 1,
      "from": "core"
-    },
-    {
-     "concept": "optics",
-     "label": "光エレクトロニクス",
-     "departments_with_it": 3,
-     "from": "core"
     }
    ],
    "weak_features": [],
    "standard_type": false,
-   "shared_with_some": []
+   "shared_with_some": [
+    {
+     "concept": "optics",
+     "label": "光エレクトロニクス",
+     "departments_with_it": 4
+    }
+   ]
   }
  ],
  "_analysis": {

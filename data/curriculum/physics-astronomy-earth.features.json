@@ -29,7 +29,13 @@
   "field-work": "野外調査・実習",
   "data-analysis": "観測データ解析・シミュレーション",
   "biology-track": "生物学（形態学実験・生態学実習）",
-  "geochemistry": "地球化学・地球史（惑星科学序論・地球史概論）"
+  "geochemistry": "地球化学・地球史（惑星科学序論・地球史概論）",
+  "biophysics": "生物物理学",
+  "particle-nuclear": "素粒子・原子核物理",
+  "fluid-physics": "流体力学・連続体の物理",
+  "stars-galaxies": "恒星・銀河・宇宙論",
+  "celestial-mechanics": "位置天文学・天体力学",
+  "exoplanets": "系外惑星と星間物質"
  },
  "departments": [
   {
@@ -68,7 +74,7 @@
     {
      "concept": "earth-planet",
      "label": "地球惑星科学",
-     "departments_with_it": 4,
+     "departments_with_it": 5,
      "from": "core"
     }
    ],
@@ -371,7 +377,7 @@
     {
      "concept": "relativity",
      "label": "相対論",
-     "departments_with_it": 2,
+     "departments_with_it": 5,
      "from": "core"
     }
    ],
@@ -397,17 +403,17 @@
     {
      "concept": "stat-mech",
      "label": "熱力学・統計力学",
-     "departments_with_it": 16
+     "departments_with_it": 18
     },
     {
      "concept": "em",
      "label": "電磁気学",
-     "departments_with_it": 17
+     "departments_with_it": 19
     },
     {
      "concept": "quantum",
      "label": "量子力学",
-     "departments_with_it": 18
+     "departments_with_it": 20
     }
    ]
   },
@@ -581,14 +587,7 @@
    "weak_tags": [
     "optics-solid"
    ],
-   "features": [
-    {
-     "concept": "optics-solid",
-     "label": "物性・光学・半導体",
-     "departments_with_it": 4,
-     "from": "core"
-    }
-   ],
+   "features": [],
    "weak_features": [
     {
      "concept": "optics-solid",
@@ -596,12 +595,17 @@
      "departments_with_it": 3
     }
    ],
-   "standard_type": false,
+   "standard_type": true,
    "shared_with_some": [
     {
      "concept": "programming",
      "label": "計算機・プログラミング",
      "departments_with_it": 9
+    },
+    {
+     "concept": "optics-solid",
+     "label": "物性・光学・半導体",
+     "departments_with_it": 7
     }
    ]
   },
@@ -691,14 +695,49 @@
    "reference": [],
    "note": "ガイドブックの科目アイコン（必修・選択必修）を読み取り。力学・電磁気学は印のない主要科目。",
    "source_url": "https://www.meiji.ac.jp/koho/guidebook/undergraduate/2027_05_sst.pdf",
-   "weak_tags": [
+   "weak_tags": [],
+   "core_tags": [
+    "mechanics",
+    "em",
     "quantum",
     "stat-mech",
-    "math-physics"
+    "math-physics",
+    "relativity",
+    "optics-solid",
+    "programming",
+    "earth-planet",
+    "biophysics",
+    "particle-nuclear"
    ],
-   "features": [],
+   "core_source": "必修・選択必修科目",
+   "features": [
+    {
+     "concept": "biophysics",
+     "label": "生物物理学",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "particle-nuclear",
+     "label": "素粒子・原子核物理",
+     "departments_with_it": 3,
+     "from": "core"
+    },
+    {
+     "concept": "earth-planet",
+     "label": "地球惑星科学",
+     "departments_with_it": 5,
+     "from": "core"
+    },
+    {
+     "concept": "relativity",
+     "label": "相対論",
+     "departments_with_it": 5,
+     "from": "core"
+    }
+   ],
    "weak_features": [],
-   "standard_type": true,
+   "standard_type": false,
    "shared_with_some": [
     {
      "concept": "colloquium",
@@ -706,19 +745,39 @@
      "departments_with_it": 6
     },
     {
+     "concept": "optics-solid",
+     "label": "物性・光学・半導体",
+     "departments_with_it": 7
+    },
+    {
+     "concept": "mechanics",
+     "label": "力学",
+     "departments_with_it": 11
+    },
+    {
+     "concept": "programming",
+     "label": "計算機・プログラミング",
+     "departments_with_it": 12
+    },
+    {
      "concept": "stat-mech",
      "label": "熱力学・統計力学",
-     "departments_with_it": 16
+     "departments_with_it": 18
+    },
+    {
+     "concept": "em",
+     "label": "電磁気学",
+     "departments_with_it": 19
     },
     {
      "concept": "math-physics",
      "label": "物理数学（物理のための数学）",
-     "departments_with_it": 17
+     "departments_with_it": 19
     },
     {
      "concept": "quantum",
      "label": "量子力学",
-     "departments_with_it": 18
+     "departments_with_it": 20
     }
    ]
   },
@@ -920,27 +979,27 @@
     {
      "concept": "mechanics",
      "label": "力学",
-     "departments_with_it": 10
+     "departments_with_it": 11
     },
     {
      "concept": "stat-mech",
      "label": "熱力学・統計力学",
-     "departments_with_it": 16
+     "departments_with_it": 18
     },
     {
      "concept": "em",
      "label": "電磁気学",
-     "departments_with_it": 17
+     "departments_with_it": 19
     },
     {
      "concept": "math-physics",
      "label": "物理数学（物理のための数学）",
-     "departments_with_it": 17
+     "departments_with_it": 19
     },
     {
      "concept": "quantum",
      "label": "量子力学",
-     "departments_with_it": 18
+     "departments_with_it": 20
     }
    ]
   },
@@ -1103,10 +1162,79 @@
    "reference": [],
    "note": "東大理学部の必修科目名（理学部規則の別表）は公開PDFに載っていないため、理学部公式の学科紹介にある「必修」の記述から記入。",
    "source_url": "https://www.s.u-tokyo.ac.jp/ja/overview/faculty02.html",
-   "features": [],
+   "core_tags": [
+    "em",
+    "quantum",
+    "stat-mech",
+    "math-physics",
+    "optics-solid",
+    "relativity",
+    "programming",
+    "biophysics",
+    "particle-nuclear",
+    "fluid-physics"
+   ],
+   "core_source": "学科案内の専門科目",
+   "features": [
+    {
+     "concept": "biophysics",
+     "label": "生物物理学",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "fluid-physics",
+     "label": "流体力学・連続体の物理",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "particle-nuclear",
+     "label": "素粒子・原子核物理",
+     "departments_with_it": 3,
+     "from": "core"
+    },
+    {
+     "concept": "relativity",
+     "label": "相対論",
+     "departments_with_it": 5,
+     "from": "core"
+    }
+   ],
    "weak_features": [],
-   "standard_type": true,
-   "shared_with_some": []
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "optics-solid",
+     "label": "物性・光学・半導体",
+     "departments_with_it": 7
+    },
+    {
+     "concept": "programming",
+     "label": "計算機・プログラミング",
+     "departments_with_it": 12
+    },
+    {
+     "concept": "stat-mech",
+     "label": "熱力学・統計力学",
+     "departments_with_it": 18
+    },
+    {
+     "concept": "em",
+     "label": "電磁気学",
+     "departments_with_it": 19
+    },
+    {
+     "concept": "math-physics",
+     "label": "物理数学（物理のための数学）",
+     "departments_with_it": 19
+    },
+    {
+     "concept": "quantum",
+     "label": "量子力学",
+     "departments_with_it": 20
+    }
+   ]
   },
   {
    "university": "utokyo",
@@ -1123,17 +1251,48 @@
    "reference": [],
    "note": "東大理学部の必修科目名（理学部規則の別表）は公開PDFに載っていないため、理学部公式の学科紹介にある「必修」の記述から記入。",
    "source_url": "https://www.s.u-tokyo.ac.jp/ja/overview/faculty02.html",
+   "core_tags": [
+    "stars-galaxies",
+    "celestial-mechanics",
+    "exoplanets",
+    "programming"
+   ],
+   "core_source": "学科案内の選択必修科目",
    "features": [
     {
      "concept": "astronomy",
      "label": "天文学と観測実習",
      "departments_with_it": 1,
      "from": "required"
+    },
+    {
+     "concept": "celestial-mechanics",
+     "label": "位置天文学・天体力学",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "exoplanets",
+     "label": "系外惑星と星間物質",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "stars-galaxies",
+     "label": "恒星・銀河・宇宙論",
+     "departments_with_it": 1,
+     "from": "core"
     }
    ],
    "weak_features": [],
    "standard_type": false,
-   "shared_with_some": []
+   "shared_with_some": [
+    {
+     "concept": "programming",
+     "label": "計算機・プログラミング",
+     "departments_with_it": 12
+    }
+   ]
   },
   {
    "university": "utokyo",
@@ -1328,22 +1487,22 @@
     {
      "concept": "analytical-mech",
      "label": "解析力学",
-     "departments_with_it": 8
+     "departments_with_it": 9
     },
     {
      "concept": "em",
      "label": "電磁気学",
-     "departments_with_it": 17
+     "departments_with_it": 19
     },
     {
      "concept": "math-physics",
      "label": "物理数学（物理のための数学）",
-     "departments_with_it": 17
+     "departments_with_it": 19
     },
     {
      "concept": "quantum",
      "label": "量子力学",
-     "departments_with_it": 18
+     "departments_with_it": 20
     }
    ]
   },
@@ -1374,22 +1533,22 @@
     {
      "concept": "mechanics",
      "label": "力学",
-     "departments_with_it": 10
+     "departments_with_it": 11
     },
     {
      "concept": "stat-mech",
      "label": "熱力学・統計力学",
-     "departments_with_it": 16
+     "departments_with_it": 18
     },
     {
      "concept": "em",
      "label": "電磁気学",
-     "departments_with_it": 17
+     "departments_with_it": 19
     },
     {
      "concept": "quantum",
      "label": "量子力学",
-     "departments_with_it": 18
+     "departments_with_it": 20
     }
    ]
   },
@@ -1415,21 +1574,19 @@
    "department_url": "https://www.uec.ac.jp/education/undergraduate/cluster3/program4.html",
    "retrieved": "2026-12-23",
    "core_source": "公式の専門科目・プログラム紹介",
-   "features": [
+   "features": [],
+   "weak_features": [],
+   "standard_type": true,
+   "shared_with_some": [
     {
      "concept": "optics-solid",
      "label": "物性・光学・半導体",
-     "departments_with_it": 4,
-     "from": "core"
-    }
-   ],
-   "weak_features": [],
-   "standard_type": false,
-   "shared_with_some": [
+     "departments_with_it": 7
+    },
     {
      "concept": "quantum",
      "label": "量子力学",
-     "departments_with_it": 18
+     "departments_with_it": 20
     }
    ]
   },
@@ -1448,27 +1605,79 @@
    "core_tags": [
     "mechanics",
     "em",
-    "phys-lab"
+    "phys-lab",
+    "quantum",
+    "stat-mech",
+    "math-physics",
+    "analytical-mech",
+    "relativity",
+    "optics-solid",
+    "particle-nuclear",
+    "fluid-physics"
    ],
    "reference": [],
    "note": "専門領域：力学・電磁気学と物理学実験",
    "source_url": "https://www.ocha.ac.jp/program/curriculum_policy/undergrad.html",
    "department_url": "https://www.sci.ocha.ac.jp/ug/phc/index.html",
    "retrieved": "2026-12-23",
-   "core_source": "専門領域：力学・電磁気学と物理学実験",
-   "features": [],
+   "core_source": "専門領域：力学・電磁気学と物理学実験／カリキュラム・ツリーの専門科目",
+   "features": [
+    {
+     "concept": "fluid-physics",
+     "label": "流体力学・連続体の物理",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "particle-nuclear",
+     "label": "素粒子・原子核物理",
+     "departments_with_it": 3,
+     "from": "core"
+    },
+    {
+     "concept": "relativity",
+     "label": "相対論",
+     "departments_with_it": 5,
+     "from": "core"
+    }
+   ],
    "weak_features": [],
-   "standard_type": true,
+   "standard_type": false,
    "shared_with_some": [
+    {
+     "concept": "optics-solid",
+     "label": "物性・光学・半導体",
+     "departments_with_it": 7
+    },
+    {
+     "concept": "analytical-mech",
+     "label": "解析力学",
+     "departments_with_it": 9
+    },
     {
      "concept": "mechanics",
      "label": "力学",
-     "departments_with_it": 10
+     "departments_with_it": 11
+    },
+    {
+     "concept": "stat-mech",
+     "label": "熱力学・統計力学",
+     "departments_with_it": 18
     },
     {
      "concept": "em",
      "label": "電磁気学",
-     "departments_with_it": 17
+     "departments_with_it": 19
+    },
+    {
+     "concept": "math-physics",
+     "label": "物理数学（物理のための数学）",
+     "departments_with_it": 19
+    },
+    {
+     "concept": "quantum",
+     "label": "量子力学",
+     "departments_with_it": 20
     }
    ]
   }

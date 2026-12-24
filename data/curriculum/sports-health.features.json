@@ -19,7 +19,13 @@
   "sport-data": "スポーツデータサイエンス",
   "math-basics": "数学の基礎（微積・線形）",
   "programming": "アルゴリズムとプログラミング",
-  "mgmt-econ": "経営学・経済学の基礎"
+  "mgmt-econ": "経営学・経済学の基礎",
+  "coaching": "コーチングとトレーニング科学",
+  "athletic-training": "アスレティックトレーニングとリハビリ",
+  "sports-medicine": "スポーツ医学・生理学・バイオメカニクス",
+  "sport-culture": "スポーツ文化とジャーナリズム",
+  "adapted-sport": "アダプテッド・スポーツ",
+  "sport-nutrition": "運動・スポーツ栄養学"
  },
  "departments": [
   {
@@ -43,12 +49,33 @@
     "courses-tracks",
     "seminar-thesis"
    ],
+   "core_tags": [
+    "sport-business",
+    "health-design",
+    "coaching",
+    "athletic-training",
+    "sports-medicine",
+    "sport-culture"
+   ],
+   "core_source": "6つのコースの科目",
    "features": [
     {
      "concept": "tutorial-english",
      "label": "チュートリアル・イングリッシュ（少人数英語）",
      "departments_with_it": 1,
      "from": "required"
+    },
+    {
+     "concept": "athletic-training",
+     "label": "アスレティックトレーニングとリハビリ",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "coaching",
+     "label": "コーチングとトレーニング科学",
+     "departments_with_it": 2,
+     "from": "core"
     },
     {
      "concept": "courses-tracks",
@@ -63,8 +90,20 @@
      "from": "core"
     },
     {
+     "concept": "sport-culture",
+     "label": "スポーツ文化とジャーナリズム",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
      "concept": "sport-science-core",
      "label": "スポーツ科学の基礎（生理学・解剖学・心理学・社会学など）を全員が学ぶ",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "sports-medicine",
+     "label": "スポーツ医学・生理学・バイオメカニクス",
      "departments_with_it": 2,
      "from": "core"
     }
@@ -87,7 +126,18 @@
     }
    ],
    "standard_type": false,
-   "shared_with_some": []
+   "shared_with_some": [
+    {
+     "concept": "health-design",
+     "label": "ヘルスデザイン（健康づくり）",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "sport-business",
+     "label": "スポーツビジネス・マネジメント",
+     "departments_with_it": 4
+    }
+   ]
   },
   {
    "university": "rikkyo",
@@ -105,6 +155,17 @@
    "reference": [],
    "note": null,
    "source_url": "https://www.rikkyo.ac.jp/about/disclosure/educational_policy/mknpps0000024x98-att/sw_department_01.pdf",
+   "core_tags": [
+    "sports-medicine",
+    "coaching",
+    "athletic-training",
+    "health-design",
+    "sport-culture",
+    "sport-business",
+    "adapted-sport",
+    "sport-nutrition"
+   ],
+   "core_source": "カリキュラム・マップの専門科目",
    "features": [
     {
      "concept": "seminar-thesis",
@@ -123,11 +184,58 @@
      "label": "少人数のワークショップ（実践）を3学期続ける",
      "departments_with_it": 1,
      "from": "required"
+    },
+    {
+     "concept": "adapted-sport",
+     "label": "アダプテッド・スポーツ",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "sport-nutrition",
+     "label": "運動・スポーツ栄養学",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "athletic-training",
+     "label": "アスレティックトレーニングとリハビリ",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "coaching",
+     "label": "コーチングとトレーニング科学",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "sport-culture",
+     "label": "スポーツ文化とジャーナリズム",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "sports-medicine",
+     "label": "スポーツ医学・生理学・バイオメカニクス",
+     "departments_with_it": 2,
+     "from": "core"
     }
    ],
    "weak_features": [],
    "standard_type": false,
-   "shared_with_some": []
+   "shared_with_some": [
+    {
+     "concept": "health-design",
+     "label": "ヘルスデザイン（健康づくり）",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "sport-business",
+     "label": "スポーツビジネス・マネジメント",
+     "departments_with_it": 4
+    }
+   ]
   },
   {
    "university": "chuo",

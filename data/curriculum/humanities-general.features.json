@@ -28,7 +28,14 @@
   "education": "教育学",
   "library-info": "図書館情報学",
   "archaeology": "考古学",
-  "art-history": "美学美術史"
+  "art-history": "美学美術史",
+  "multi-culture": "多元文化（世界の地域文化）",
+  "cultural-complexity": "文化の複合性と越境",
+  "representation-media": "表象・メディア論",
+  "modern-human": "現代人間論",
+  "social-construct": "社会構築論",
+  "middle-east": "中東・イスラーム研究",
+  "eastern-philosophy": "東洋哲学"
  },
  "departments": [
   {
@@ -51,6 +58,15 @@
    "reference": [],
    "note": null,
    "source_url": "https://www.waseda.jp/flas/cms/about/curriculum/",
+   "core_tags": [
+    "media-culture",
+    "multi-culture",
+    "cultural-complexity",
+    "representation-media",
+    "modern-human",
+    "social-construct"
+   ],
+   "core_source": "6つの論系の専門科目",
    "features": [
     {
      "concept": "academic-writing",
@@ -63,6 +79,42 @@
      "label": "入門講義",
      "departments_with_it": 2,
      "from": "required"
+    },
+    {
+     "concept": "cultural-complexity",
+     "label": "文化の複合性と越境",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "modern-human",
+     "label": "現代人間論",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "multi-culture",
+     "label": "多元文化（世界の地域文化）",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "representation-media",
+     "label": "表象・メディア論",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "social-construct",
+     "label": "社会構築論",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "media-culture",
+     "label": "文芸・メディア",
+     "departments_with_it": 2,
+     "from": "core"
     }
    ],
    "weak_features": [],
@@ -105,6 +157,21 @@
    "reference": [],
    "note": null,
    "source_url": "https://www.waseda.jp/flas/hss/about/curriculum/",
+   "core_tags": [
+    "japanese-lit",
+    "foreign-lit",
+    "theatre",
+    "history",
+    "philosophy",
+    "sociology",
+    "psychology",
+    "education",
+    "archaeology",
+    "art-history",
+    "middle-east",
+    "eastern-philosophy"
+   ],
+   "core_source": "18コースの専門科目",
    "features": [
     {
      "concept": "academic-writing",
@@ -117,6 +184,24 @@
      "label": "入門講義",
      "departments_with_it": 2,
      "from": "required"
+    },
+    {
+     "concept": "eastern-philosophy",
+     "label": "東洋哲学",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "middle-east",
+     "label": "中東・イスラーム研究",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "theatre",
+     "label": "演劇学",
+     "departments_with_it": 2,
+     "from": "core"
     }
    ],
    "weak_features": [],
@@ -136,6 +221,51 @@
      "concept": "intro-seminar",
      "label": "1年次の少人数演習（導入演習・基礎演習）",
      "departments_with_it": 5
+    },
+    {
+     "concept": "archaeology",
+     "label": "考古学",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "education",
+     "label": "教育学",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "art-history",
+     "label": "美学美術史",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "psychology",
+     "label": "心理学",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "sociology",
+     "label": "社会学",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "history",
+     "label": "史学",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "philosophy",
+     "label": "哲学",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "foreign-lit",
+     "label": "外国文学",
+     "departments_with_it": 8
+    },
+    {
+     "concept": "japanese-lit",
+     "label": "日本文学",
+     "departments_with_it": 8
     }
    ]
   },
@@ -159,12 +289,31 @@
    "reference": [],
    "note": null,
    "source_url": "https://www.students.keio.ac.jp/hy/class/registration/files/%EF%BD%88_bun_2026.pdf",
+   "core_tags": [
+    "philosophy",
+    "art-history",
+    "history",
+    "archaeology",
+    "japanese-lit",
+    "foreign-lit",
+    "library-info",
+    "sociology",
+    "psychology",
+    "education"
+   ],
+   "core_source": "17専攻の専門科目",
    "features": [
     {
      "concept": "info-processing",
      "label": "基礎情報処理",
      "departments_with_it": 1,
      "from": "required"
+    },
+    {
+     "concept": "library-info",
+     "label": "図書館情報学",
+     "departments_with_it": 2,
+     "from": "core"
     }
    ],
    "weak_features": [],
@@ -179,6 +328,51 @@
      "concept": "major-choice",
      "label": "入学後に専攻・コース・論系を選ぶ",
      "departments_with_it": 4
+    },
+    {
+     "concept": "archaeology",
+     "label": "考古学",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "education",
+     "label": "教育学",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "art-history",
+     "label": "美学美術史",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "psychology",
+     "label": "心理学",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "sociology",
+     "label": "社会学",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "history",
+     "label": "史学",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "philosophy",
+     "label": "哲学",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "foreign-lit",
+     "label": "外国文学",
+     "departments_with_it": 8
+    },
+    {
+     "concept": "japanese-lit",
+     "label": "日本文学",
+     "departments_with_it": 8
     }
    ]
   },
@@ -209,13 +403,13 @@
     {
      "concept": "media-culture",
      "label": "文芸・メディア",
-     "departments_with_it": 1,
+     "departments_with_it": 2,
      "from": "core"
     },
     {
      "concept": "theatre",
      "label": "演劇学",
-     "departments_with_it": 1,
+     "departments_with_it": 2,
      "from": "core"
     }
    ],
@@ -241,12 +435,12 @@
     {
      "concept": "foreign-lit",
      "label": "外国文学",
-     "departments_with_it": 6
+     "departments_with_it": 8
     },
     {
      "concept": "japanese-lit",
      "label": "日本文学",
-     "departments_with_it": 6
+     "departments_with_it": 8
     }
    ]
   },
@@ -306,12 +500,12 @@
     {
      "concept": "foreign-lit",
      "label": "外国文学",
-     "departments_with_it": 6
+     "departments_with_it": 8
     },
     {
      "concept": "japanese-lit",
      "label": "日本文学",
-     "departments_with_it": 6
+     "departments_with_it": 8
     }
    ]
   },
@@ -350,26 +544,8 @@
      "from": "required"
     },
     {
-     "concept": "education",
-     "label": "教育学",
-     "departments_with_it": 1,
-     "from": "core"
-    },
-    {
      "concept": "library-info",
      "label": "図書館情報学",
-     "departments_with_it": 1,
-     "from": "core"
-    },
-    {
-     "concept": "psychology",
-     "label": "心理学",
-     "departments_with_it": 2,
-     "from": "core"
-    },
-    {
-     "concept": "sociology",
-     "label": "社会学",
      "departments_with_it": 2,
      "from": "core"
     }
@@ -399,6 +575,11 @@
      "concept": "psychology",
      "label": "心理学",
      "departments_with_it": 2
+    },
+    {
+     "concept": "sociology",
+     "label": "社会学",
+     "departments_with_it": 2
     }
    ],
    "standard_type": false,
@@ -409,24 +590,39 @@
      "departments_with_it": 5
     },
     {
+     "concept": "education",
+     "label": "教育学",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "psychology",
+     "label": "心理学",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "sociology",
+     "label": "社会学",
+     "departments_with_it": 4
+    },
+    {
      "concept": "history",
      "label": "史学",
-     "departments_with_it": 3
+     "departments_with_it": 5
     },
     {
      "concept": "philosophy",
      "label": "哲学",
-     "departments_with_it": 3
+     "departments_with_it": 5
     },
     {
      "concept": "foreign-lit",
      "label": "外国文学",
-     "departments_with_it": 6
+     "departments_with_it": 8
     },
     {
      "concept": "japanese-lit",
      "label": "日本文学",
-     "departments_with_it": 6
+     "departments_with_it": 8
     }
    ]
   },
@@ -457,32 +653,7 @@
     "archaeology",
     "art-history"
    ],
-   "features": [
-    {
-     "concept": "archaeology",
-     "label": "考古学",
-     "departments_with_it": 1,
-     "from": "core"
-    },
-    {
-     "concept": "art-history",
-     "label": "美学美術史",
-     "departments_with_it": 2,
-     "from": "core"
-    },
-    {
-     "concept": "psychology",
-     "label": "心理学",
-     "departments_with_it": 2,
-     "from": "core"
-    },
-    {
-     "concept": "sociology",
-     "label": "社会学",
-     "departments_with_it": 2,
-     "from": "core"
-    }
-   ],
+   "features": [],
    "weak_features": [
     {
      "concept": "archaeology",
@@ -508,9 +679,14 @@
      "concept": "psychology",
      "label": "心理学",
      "departments_with_it": 2
+    },
+    {
+     "concept": "sociology",
+     "label": "社会学",
+     "departments_with_it": 2
     }
    ],
-   "standard_type": false,
+   "standard_type": true,
    "shared_with_some": [
     {
      "concept": "major-choice",
@@ -518,24 +694,44 @@
      "departments_with_it": 4
     },
     {
+     "concept": "archaeology",
+     "label": "考古学",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "art-history",
+     "label": "美学美術史",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "psychology",
+     "label": "心理学",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "sociology",
+     "label": "社会学",
+     "departments_with_it": 4
+    },
+    {
      "concept": "history",
      "label": "史学",
-     "departments_with_it": 3
+     "departments_with_it": 5
     },
     {
      "concept": "philosophy",
      "label": "哲学",
-     "departments_with_it": 3
+     "departments_with_it": 5
     },
     {
      "concept": "foreign-lit",
      "label": "外国文学",
-     "departments_with_it": 6
+     "departments_with_it": 8
     },
     {
      "concept": "japanese-lit",
      "label": "日本文学",
-     "departments_with_it": 6
+     "departments_with_it": 8
     }
    ]
   },
@@ -578,12 +774,12 @@
     {
      "concept": "foreign-lit",
      "label": "外国文学",
-     "departments_with_it": 6
+     "departments_with_it": 8
     },
     {
      "concept": "japanese-lit",
      "label": "日本文学",
-     "departments_with_it": 6
+     "departments_with_it": 8
     }
    ]
   },
@@ -610,26 +806,24 @@
    "department_url": "https://www.li.ocha.ac.jp/ug/hum/index.html",
    "retrieved": "2026-12-23",
    "core_source": "専門領域：哲学・歴史・芸術学などの専門領域",
-   "features": [
+   "features": [],
+   "weak_features": [],
+   "standard_type": true,
+   "shared_with_some": [
     {
      "concept": "art-history",
      "label": "美学美術史",
-     "departments_with_it": 2,
-     "from": "core"
-    }
-   ],
-   "weak_features": [],
-   "standard_type": false,
-   "shared_with_some": [
+     "departments_with_it": 4
+    },
     {
      "concept": "history",
      "label": "史学",
-     "departments_with_it": 3
+     "departments_with_it": 5
     },
     {
      "concept": "philosophy",
      "label": "哲学",
-     "departments_with_it": 3
+     "departments_with_it": 5
     }
    ]
   },
@@ -670,12 +864,12 @@
     {
      "concept": "foreign-lit",
      "label": "外国文学",
-     "departments_with_it": 6
+     "departments_with_it": 8
     },
     {
      "concept": "japanese-lit",
      "label": "日本文学",
-     "departments_with_it": 6
+     "departments_with_it": 8
     }
    ]
   }
