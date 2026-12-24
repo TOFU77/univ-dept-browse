@@ -15,7 +15,11 @@
   "sport-business": "スポーツビジネス・マネジメント",
   "health-design": "ヘルスデザイン（健康づくり）",
   "sport-practice-intro": "スポーツ実習入門（実技）",
-  "tutorial-english": "チュートリアル・イングリッシュ（少人数英語）"
+  "tutorial-english": "チュートリアル・イングリッシュ（少人数英語）",
+  "sport-data": "スポーツデータサイエンス",
+  "math-basics": "数学の基礎（微積・線形）",
+  "programming": "アルゴリズムとプログラミング",
+  "mgmt-econ": "経営学・経済学の基礎"
  },
  "departments": [
   {
@@ -129,12 +133,60 @@
    "university": "chuo",
    "faculty": "スポーツ情報学部",
    "department": "スポーツ情報学部（学科区分なし）",
-   "year": null,
-   "required": [],
-   "tags": [],
+   "year": 2027,
+   "required": [
+    "数理基礎: スポーツと数学、微分積分Ⅰと演習、線形代数Ⅰと演習",
+    "情報・データサイエンス基礎: デジタルコミュニケーションⅠ、アルゴリズムとプログラミングⅠ、スポーツデータ測定入門、スポーツと統計学、データサイエンス基礎技術Ⅰ・Ⅱ、AI・データサイエンス応用基礎",
+    "経営学・経済学基礎: 経営学、マーケティング論Ⅰ・Ⅱ、財務会計論、経営戦略論、ミクロ経済学",
+    "専門展開: 多変量解析Ⅰ・Ⅱ、スポーツテックとデータ活用、ビジネスデータサイエンス、スポーツビジネス論、スポーツマーケティング",
+    "基礎演習、専門演習A1・A2・B1・B2（2年間）",
+    "データサイエンスコースとスポーツビジネスコースのどちらかに1年次から所属"
+   ],
+   "tags": [
+    "sport-data",
+    "math-basics",
+    "programming",
+    "mgmt-econ",
+    "sport-business"
+   ],
    "reference": [],
-   "note": "2027年4月設置予定（届出）。公開資料で教育課程の必修科目を確認できなかった。",
-   "source_url": "https://www.chuo-u.ac.jp/media/public_info/public_info11_2025_11.pdf"
+   "note": "スポーツ情報学科。2027年4月開設。カリキュラム表の◎（両コース必修）から。3・4年次の専門演習は必修だが、卒業論文は選択（卒業論文か研究レポートにまとめる）ので「卒業論文が必修」のタグは付けない。",
+   "source_url": "https://www.chuo-u.ac.jp/uploads/2026/09/academics_faculties_sdb_guide_curriculum_01.pdf",
+   "features": [
+    {
+     "concept": "math-basics",
+     "label": "数学の基礎（微積・線形）",
+     "departments_with_it": 1,
+     "from": "required"
+    },
+    {
+     "concept": "mgmt-econ",
+     "label": "経営学・経済学の基礎",
+     "departments_with_it": 1,
+     "from": "required"
+    },
+    {
+     "concept": "programming",
+     "label": "アルゴリズムとプログラミング",
+     "departments_with_it": 1,
+     "from": "required"
+    },
+    {
+     "concept": "sport-data",
+     "label": "スポーツデータサイエンス",
+     "departments_with_it": 1,
+     "from": "required"
+    },
+    {
+     "concept": "sport-business",
+     "label": "スポーツビジネス・マネジメント",
+     "departments_with_it": 2,
+     "from": "required"
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": []
   },
   {
    "university": "hosei",
@@ -172,12 +224,6 @@
      "from": "required"
     },
     {
-     "concept": "sport-business",
-     "label": "スポーツビジネス・マネジメント",
-     "departments_with_it": 1,
-     "from": "required"
-    },
-    {
      "concept": "sport-practice-intro",
      "label": "スポーツ実習入門（実技）",
      "departments_with_it": 1,
@@ -188,6 +234,12 @@
      "label": "スポーツ科学の基礎（生理学・解剖学・心理学・社会学など）を全員が学ぶ",
      "departments_with_it": 1,
      "from": "required"
+    },
+    {
+     "concept": "sport-business",
+     "label": "スポーツビジネス・マネジメント",
+     "departments_with_it": 2,
+     "from": "required"
     }
    ],
    "weak_features": [],
@@ -196,15 +248,19 @@
   }
  ],
  "_analysis": {
-  "departments_with_data": 3,
+  "departments_with_data": 4,
   "base_threshold": 0.6,
   "rare_threshold": 2,
   "base": [],
   "concept_counts": {
+   "sport-business": 2,
    "courses-tracks": 1,
    "health-design": 1,
+   "math-basics": 1,
+   "mgmt-econ": 1,
+   "programming": 1,
    "seminar-thesis": 1,
-   "sport-business": 1,
+   "sport-data": 1,
    "sport-practice-intro": 1,
    "sport-science-core": 1,
    "sportsmanship-leadership": 1,

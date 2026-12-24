@@ -528,13 +528,25 @@
    "faculty": "経済学部",
    "department": "経済学科",
    "year": 2027,
-   "required": [],
+   "required": [
+    "全員が3年次からゼミに所属し、卒業論文を書く（教育課程編成方針）",
+    "専門科目は「経済」「経営・起業」「生活・公共」の3領域。選択必修は領域ごとに履修条件がある"
+   ],
    "tags": [],
    "reference": [
     "2つの学び: 「経営・起業」領域、「生活・公共」領域"
    ],
-   "note": "2027年開設予定。必修科目の一覧は未公開（公式の学部ページに領域の説明のみ）。",
-   "source_url": "https://www.jwu.ac.jp/unv/academics/economics/index.html"
+   "note": "2027年度開設。カリキュラム紹介PDF（2026年7月版）の◎必修・★選択必修の記号を科目に対応づけて読めなかったため、専門領域・授業例として登録。大学サイトの開講科目一覧は準備中。",
+   "source_url": "https://www.jwu-economics.jp/faculty/education/curriculum/",
+   "weak_tags": [
+    "seminar-thesis",
+    "micro",
+    "macro",
+    "household-economics",
+    "social-policy",
+    "labor",
+    "accounting-finance"
+   ]
   },
   {
    "university": "jwu",

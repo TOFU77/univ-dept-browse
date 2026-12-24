@@ -112,22 +112,22 @@
     {
      "concept": "physics-chem-basics",
      "label": "物理・化学の基礎と実験",
-     "departments_with_it": 11
+     "departments_with_it": 12
     },
     {
      "concept": "discrete-math",
      "label": "離散数学・情報数学・計算理論",
-     "departments_with_it": 12
+     "departments_with_it": 13
     },
     {
      "concept": "info-lab",
      "label": "情報系の実験・実習を積み上げる",
-     "departments_with_it": 13
+     "departments_with_it": 14
     },
     {
      "concept": "math-basics",
      "label": "工学のための数学（微積・線形）",
-     "departments_with_it": 14
+     "departments_with_it": 15
     }
    ]
   },
@@ -208,22 +208,22 @@
     {
      "concept": "physics-chem-basics",
      "label": "物理・化学の基礎と実験",
-     "departments_with_it": 11
+     "departments_with_it": 12
     },
     {
      "concept": "discrete-math",
      "label": "離散数学・情報数学・計算理論",
-     "departments_with_it": 12
+     "departments_with_it": 13
     },
     {
      "concept": "info-lab",
      "label": "情報系の実験・実習を積み上げる",
-     "departments_with_it": 13
+     "departments_with_it": 14
     },
     {
      "concept": "math-basics",
      "label": "工学のための数学（微積・線形）",
-     "departments_with_it": 14
+     "departments_with_it": 15
     }
    ]
   },
@@ -279,8 +279,8 @@
      "from": "required"
     },
     {
-     "concept": "pbl",
-     "label": "プロジェクト型学習（PBL・探究）",
+     "concept": "robotics",
+     "label": "ロボット・機械（ハードとソフトの融合）",
      "departments_with_it": 4,
      "from": "required"
     }
@@ -291,12 +291,12 @@
     {
      "concept": "physics-chem-basics",
      "label": "物理・化学の基礎と実験",
-     "departments_with_it": 11
+     "departments_with_it": 12
     },
     {
      "concept": "math-basics",
      "label": "工学のための数学（微積・線形）",
-     "departments_with_it": 14
+     "departments_with_it": 15
     }
    ]
   },
@@ -328,7 +328,7 @@
     {
      "concept": "physics-chem-basics",
      "label": "物理・化学の基礎と実験",
-     "departments_with_it": 11
+     "departments_with_it": 12
     }
    ]
   },
@@ -360,7 +360,7 @@
     {
      "concept": "colloquium",
      "label": "輪講・ゼミ",
-     "departments_with_it": 5,
+     "departments_with_it": 6,
      "from": "required"
     },
     {
@@ -381,22 +381,22 @@
     {
      "concept": "physics-chem-basics",
      "label": "物理・化学の基礎と実験",
-     "departments_with_it": 11
+     "departments_with_it": 12
     },
     {
      "concept": "discrete-math",
      "label": "離散数学・情報数学・計算理論",
-     "departments_with_it": 12
+     "departments_with_it": 13
     },
     {
      "concept": "info-lab",
      "label": "情報系の実験・実習を積み上げる",
-     "departments_with_it": 13
+     "departments_with_it": 14
     },
     {
      "concept": "math-basics",
      "label": "工学のための数学（微積・線形）",
-     "departments_with_it": 14
+     "departments_with_it": 15
     }
    ]
   },
@@ -432,29 +432,22 @@
     {
      "concept": "pbl",
      "label": "プロジェクト型学習（PBL・探究）",
-     "departments_with_it": 4,
+     "departments_with_it": 5,
      "from": "required"
-    },
-    {
-     "concept": "stats",
-     "label": "確率統計・データサイエンス",
-     "departments_with_it": 6,
-     "from": "required"
-    },
-    {
-     "concept": "colloquium",
-     "label": "輪講・ゼミ",
-     "departments_with_it": 6,
-     "from": "core"
     }
    ],
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": [
     {
+     "concept": "stats",
+     "label": "確率統計・データサイエンス",
+     "departments_with_it": 7
+    },
+    {
      "concept": "intro-overview",
      "label": "学科の概論（入口の科目）",
-     "departments_with_it": 9
+     "departments_with_it": 10
     },
     {
      "concept": "computer-arch",
@@ -464,17 +457,22 @@
     {
      "concept": "discrete-math",
      "label": "離散数学・情報数学・計算理論",
-     "departments_with_it": 12
+     "departments_with_it": 13
     },
     {
      "concept": "info-lab",
      "label": "情報系の実験・実習を積み上げる",
-     "departments_with_it": 13
+     "departments_with_it": 14
     },
     {
      "concept": "math-basics",
      "label": "工学のための数学（微積・線形）",
-     "departments_with_it": 14
+     "departments_with_it": 15
+    },
+    {
+     "concept": "colloquium",
+     "label": "輪講・ゼミ",
+     "departments_with_it": 7
     }
    ]
   },
@@ -532,25 +530,24 @@
      "label": "ソフトウェア設計・データベース・言語処理系",
      "departments_with_it": 6,
      "from": "required"
-    },
-    {
-     "concept": "stats",
-     "label": "確率統計・データサイエンス",
-     "departments_with_it": 6,
-     "from": "required"
     }
    ],
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": [
     {
-     "concept": "intro-overview",
-     "label": "学科の概論（入口の科目）",
-     "departments_with_it": 9
+     "concept": "stats",
+     "label": "確率統計・データサイエンス",
+     "departments_with_it": 7
     },
     {
      "concept": "algorithms",
      "label": "アルゴリズムとデータ構造",
+     "departments_with_it": 10
+    },
+    {
+     "concept": "intro-overview",
+     "label": "学科の概論（入口の科目）",
      "departments_with_it": 10
     },
     {
@@ -561,22 +558,22 @@
     {
      "concept": "physics-chem-basics",
      "label": "物理・化学の基礎と実験",
-     "departments_with_it": 11
+     "departments_with_it": 12
     },
     {
      "concept": "discrete-math",
      "label": "離散数学・情報数学・計算理論",
-     "departments_with_it": 12
+     "departments_with_it": 13
     },
     {
      "concept": "info-lab",
      "label": "情報系の実験・実習を積み上げる",
-     "departments_with_it": 13
+     "departments_with_it": 14
     },
     {
      "concept": "math-basics",
      "label": "工学のための数学（微積・線形）",
-     "departments_with_it": 14
+     "departments_with_it": 15
     }
    ]
   },
@@ -584,12 +581,75 @@
    "university": "tus",
    "faculty": "創域理工学部",
    "department": "情報計算科学科",
-   "year": null,
-   "required": [],
-   "tags": [],
+   "year": 2025,
+   "required": [
+    "専門基礎（必修）: 解析学1・2及び演習、線形代数1・2及び演習、情報数学1A・1B及び演習、計算機科学入門及び演習",
+    "関連専門基礎（必修）: 物理学1・2、物理学実験A・B、化学、化学実験",
+    "専門必修: 情報数学2A及び演習、確率論1及び演習、計算機科学基礎実験、計算機科学基礎演習、計算機科学応用演習、プロジェクト実験、情報科学コロキューム1・2、情報科学ゼミナール、卒業研究"
+   ],
+   "tags": [
+    "math-basics",
+    "discrete-math",
+    "stats",
+    "physics-chem-basics",
+    "intro-overview",
+    "programming",
+    "info-lab",
+    "pbl",
+    "colloquium",
+    "seminar-thesis"
+   ],
    "reference": [],
-   "note": "2026年度の科目系統図に掲載がない（2025年度の創域情報学部の開設で改組されたとみられる）。要確認。",
-   "source_url": null
+   "note": "創域理工学部。2025年度の科目系統図から。2026年4月から募集停止（創域情報学部 情報理工学科が開設）。",
+   "source_url": "https://www.tus.ac.jp/academics/subject_system/files/riko_info_fac_system_2025.pdf",
+   "features": [
+    {
+     "concept": "pbl",
+     "label": "プロジェクト型学習（PBL・探究）",
+     "departments_with_it": 5,
+     "from": "required"
+    },
+    {
+     "concept": "colloquium",
+     "label": "輪講・ゼミ",
+     "departments_with_it": 6,
+     "from": "required"
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "stats",
+     "label": "確率統計・データサイエンス",
+     "departments_with_it": 7
+    },
+    {
+     "concept": "intro-overview",
+     "label": "学科の概論（入口の科目）",
+     "departments_with_it": 10
+    },
+    {
+     "concept": "physics-chem-basics",
+     "label": "物理・化学の基礎と実験",
+     "departments_with_it": 12
+    },
+    {
+     "concept": "discrete-math",
+     "label": "離散数学・情報数学・計算理論",
+     "departments_with_it": 13
+    },
+    {
+     "concept": "info-lab",
+     "label": "情報系の実験・実習を積み上げる",
+     "departments_with_it": 14
+    },
+    {
+     "concept": "math-basics",
+     "label": "工学のための数学（微積・線形）",
+     "departments_with_it": 15
+    }
+   ]
   },
   {
    "university": "tus",
@@ -617,14 +677,14 @@
    "source_url": "https://www.tus.ac.jp/academics/subject_system/files/riko_ele_fac_system_2026.pdf",
    "features": [
     {
-     "concept": "pbl",
-     "label": "プロジェクト型学習（PBL・探究）",
-     "departments_with_it": 4,
+     "concept": "electrical-basics",
+     "label": "電気回路・電磁気・電子回路も必修",
+     "departments_with_it": 5,
      "from": "required"
     },
     {
-     "concept": "electrical-basics",
-     "label": "電気回路・電磁気・電子回路も必修",
+     "concept": "pbl",
+     "label": "プロジェクト型学習（PBL・探究）",
      "departments_with_it": 5,
      "from": "required"
     }
@@ -635,22 +695,22 @@
     {
      "concept": "intro-overview",
      "label": "学科の概論（入口の科目）",
-     "departments_with_it": 9
+     "departments_with_it": 10
     },
     {
      "concept": "physics-chem-basics",
      "label": "物理・化学の基礎と実験",
-     "departments_with_it": 11
+     "departments_with_it": 12
     },
     {
      "concept": "info-lab",
      "label": "情報系の実験・実習を積み上げる",
-     "departments_with_it": 13
+     "departments_with_it": 14
     },
     {
      "concept": "math-basics",
      "label": "工学のための数学（微積・線形）",
-     "departments_with_it": 14
+     "departments_with_it": 15
     }
    ]
   },
@@ -700,7 +760,7 @@
     {
      "concept": "colloquium",
      "label": "輪講・ゼミ",
-     "departments_with_it": 5,
+     "departments_with_it": 6,
      "from": "required"
     }
    ],
@@ -710,7 +770,7 @@
     {
      "concept": "info-lab",
      "label": "情報系の実験・実習を積み上げる",
-     "departments_with_it": 13
+     "departments_with_it": 14
     },
     {
      "concept": "ai-ml",
@@ -747,7 +807,7 @@
     {
      "concept": "colloquium",
      "label": "輪講・ゼミ",
-     "departments_with_it": 5,
+     "departments_with_it": 6,
      "from": "required"
     },
     {
@@ -779,12 +839,12 @@
     {
      "concept": "discrete-math",
      "label": "離散数学・情報数学・計算理論",
-     "departments_with_it": 12
+     "departments_with_it": 13
     },
     {
      "concept": "info-lab",
      "label": "情報系の実験・実習を積み上げる",
-     "departments_with_it": 13
+     "departments_with_it": 14
     }
    ]
   },
@@ -904,7 +964,7 @@
     {
      "concept": "colloquium",
      "label": "輪講・ゼミ",
-     "departments_with_it": 5,
+     "departments_with_it": 6,
      "from": "required"
     }
    ],
@@ -912,13 +972,18 @@
    "standard_type": false,
    "shared_with_some": [
     {
-     "concept": "intro-overview",
-     "label": "学科の概論（入口の科目）",
-     "departments_with_it": 9
+     "concept": "stats",
+     "label": "確率統計・データサイエンス",
+     "departments_with_it": 7
     },
     {
      "concept": "algorithms",
      "label": "アルゴリズムとデータ構造",
+     "departments_with_it": 10
+    },
+    {
+     "concept": "intro-overview",
+     "label": "学科の概論（入口の科目）",
      "departments_with_it": 10
     },
     {
@@ -929,22 +994,22 @@
     {
      "concept": "physics-chem-basics",
      "label": "物理・化学の基礎と実験",
-     "departments_with_it": 11
+     "departments_with_it": 12
     },
     {
      "concept": "discrete-math",
      "label": "離散数学・情報数学・計算理論",
-     "departments_with_it": 12
+     "departments_with_it": 13
     },
     {
      "concept": "info-lab",
      "label": "情報系の実験・実習を積み上げる",
-     "departments_with_it": 13
+     "departments_with_it": 14
     },
     {
      "concept": "math-basics",
      "label": "工学のための数学（微積・線形）",
-     "departments_with_it": 14
+     "departments_with_it": 15
     }
    ]
   },
@@ -1000,27 +1065,27 @@
     {
      "concept": "intro-overview",
      "label": "学科の概論（入口の科目）",
-     "departments_with_it": 9
+     "departments_with_it": 10
     },
     {
      "concept": "physics-chem-basics",
      "label": "物理・化学の基礎と実験",
-     "departments_with_it": 11
+     "departments_with_it": 12
     },
     {
      "concept": "discrete-math",
      "label": "離散数学・情報数学・計算理論",
-     "departments_with_it": 12
+     "departments_with_it": 13
     },
     {
      "concept": "info-lab",
      "label": "情報系の実験・実習を積み上げる",
-     "departments_with_it": 13
+     "departments_with_it": 14
     },
     {
      "concept": "math-basics",
      "label": "工学のための数学（微積・線形）",
-     "departments_with_it": 14
+     "departments_with_it": 15
     }
    ]
   },
@@ -1090,13 +1155,13 @@
    "standard_type": false,
    "shared_with_some": [
     {
-     "concept": "intro-overview",
-     "label": "学科の概論（入口の科目）",
-     "departments_with_it": 9
-    },
-    {
      "concept": "algorithms",
      "label": "アルゴリズムとデータ構造",
+     "departments_with_it": 10
+    },
+    {
+     "concept": "intro-overview",
+     "label": "学科の概論（入口の科目）",
      "departments_with_it": 10
     },
     {
@@ -1107,17 +1172,17 @@
     {
      "concept": "physics-chem-basics",
      "label": "物理・化学の基礎と実験",
-     "departments_with_it": 11
+     "departments_with_it": 12
     },
     {
      "concept": "discrete-math",
      "label": "離散数学・情報数学・計算理論",
-     "departments_with_it": 12
+     "departments_with_it": 13
     },
     {
      "concept": "math-basics",
      "label": "工学のための数学（微積・線形）",
-     "departments_with_it": 14
+     "departments_with_it": 15
     }
    ]
   },
@@ -1159,12 +1224,6 @@
      "from": "required"
     },
     {
-     "concept": "stats",
-     "label": "確率統計・データサイエンス",
-     "departments_with_it": 6,
-     "from": "required"
-    },
-    {
      "concept": "hci",
      "label": "人とコンピュータ（HCI・認知科学）",
      "departments_with_it": 4,
@@ -1192,13 +1251,18 @@
    "standard_type": false,
    "shared_with_some": [
     {
-     "concept": "intro-overview",
-     "label": "学科の概論（入口の科目）",
-     "departments_with_it": 9
+     "concept": "stats",
+     "label": "確率統計・データサイエンス",
+     "departments_with_it": 7
     },
     {
      "concept": "algorithms",
      "label": "アルゴリズムとデータ構造",
+     "departments_with_it": 10
+    },
+    {
+     "concept": "intro-overview",
+     "label": "学科の概論（入口の科目）",
      "departments_with_it": 10
     },
     {
@@ -1209,12 +1273,12 @@
     {
      "concept": "discrete-math",
      "label": "離散数学・情報数学・計算理論",
-     "departments_with_it": 12
+     "departments_with_it": 13
     },
     {
      "concept": "math-basics",
      "label": "工学のための数学（微積・線形）",
-     "departments_with_it": 14
+     "departments_with_it": 15
     },
     {
      "concept": "software-eng",
@@ -1265,12 +1329,6 @@
      "from": "required"
     },
     {
-     "concept": "stats",
-     "label": "確率統計・データサイエンス",
-     "departments_with_it": 6,
-     "from": "required"
-    },
-    {
      "concept": "signal",
      "label": "信号処理・通信理論",
      "departments_with_it": 3,
@@ -1298,13 +1356,18 @@
    "standard_type": false,
    "shared_with_some": [
     {
-     "concept": "intro-overview",
-     "label": "学科の概論（入口の科目）",
-     "departments_with_it": 9
+     "concept": "stats",
+     "label": "確率統計・データサイエンス",
+     "departments_with_it": 7
     },
     {
      "concept": "algorithms",
      "label": "アルゴリズムとデータ構造",
+     "departments_with_it": 10
+    },
+    {
+     "concept": "intro-overview",
+     "label": "学科の概論（入口の科目）",
      "departments_with_it": 10
     },
     {
@@ -1315,17 +1378,17 @@
     {
      "concept": "physics-chem-basics",
      "label": "物理・化学の基礎と実験",
-     "departments_with_it": 11
+     "departments_with_it": 12
     },
     {
      "concept": "discrete-math",
      "label": "離散数学・情報数学・計算理論",
-     "departments_with_it": 12
+     "departments_with_it": 13
     },
     {
      "concept": "math-basics",
      "label": "工学のための数学（微積・線形）",
-     "departments_with_it": 14
+     "departments_with_it": 15
     }
    ]
   },
@@ -1359,24 +1422,18 @@
     {
      "concept": "pbl",
      "label": "プロジェクト型学習（PBL・探究）",
-     "departments_with_it": 4,
+     "departments_with_it": 5,
      "from": "required"
     },
     {
      "concept": "colloquium",
      "label": "輪講・ゼミ",
-     "departments_with_it": 5,
+     "departments_with_it": 6,
      "from": "required"
     },
     {
      "concept": "network",
      "label": "ネットワーク・通信",
-     "departments_with_it": 6,
-     "from": "required"
-    },
-    {
-     "concept": "stats",
-     "label": "確率統計・データサイエンス",
      "departments_with_it": 6,
      "from": "required"
     }
@@ -1385,13 +1442,18 @@
    "standard_type": false,
    "shared_with_some": [
     {
-     "concept": "intro-overview",
-     "label": "学科の概論（入口の科目）",
-     "departments_with_it": 9
+     "concept": "stats",
+     "label": "確率統計・データサイエンス",
+     "departments_with_it": 7
     },
     {
      "concept": "algorithms",
      "label": "アルゴリズムとデータ構造",
+     "departments_with_it": 10
+    },
+    {
+     "concept": "intro-overview",
+     "label": "学科の概論（入口の科目）",
      "departments_with_it": 10
     },
     {
@@ -1402,12 +1464,12 @@
     {
      "concept": "discrete-math",
      "label": "離散数学・情報数学・計算理論",
-     "departments_with_it": 12
+     "departments_with_it": 13
     },
     {
      "concept": "info-lab",
      "label": "情報系の実験・実習を積み上げる",
-     "departments_with_it": 13
+     "departments_with_it": 14
     }
    ]
   },
@@ -1501,12 +1563,12 @@
     {
      "concept": "info-lab",
      "label": "情報系の実験・実習を積み上げる",
-     "departments_with_it": 13
+     "departments_with_it": 14
     },
     {
      "concept": "math-basics",
      "label": "工学のための数学（微積・線形）",
-     "departments_with_it": 14
+     "departments_with_it": 15
     }
    ]
   },
@@ -1533,7 +1595,7 @@
     {
      "concept": "math-basics",
      "label": "工学のための数学（微積・線形）",
-     "departments_with_it": 14
+     "departments_with_it": 15
     }
    ]
   },
@@ -1621,12 +1683,12 @@
     {
      "concept": "info-lab",
      "label": "情報系の実験・実習を積み上げる",
-     "departments_with_it": 13
+     "departments_with_it": 14
     },
     {
      "concept": "stats",
      "label": "確率統計・データサイエンス",
-     "departments_with_it": 8
+     "departments_with_it": 9
     },
     {
      "concept": "computer-arch",
@@ -1636,7 +1698,7 @@
     {
      "concept": "discrete-math",
      "label": "離散数学・情報数学・計算理論",
-     "departments_with_it": 16
+     "departments_with_it": 17
     }
    ]
   },
@@ -1691,7 +1753,7 @@
     {
      "concept": "stats",
      "label": "確率統計・データサイエンス",
-     "departments_with_it": 8
+     "departments_with_it": 9
     },
     {
      "concept": "algorithms",
@@ -1701,7 +1763,7 @@
     {
      "concept": "discrete-math",
      "label": "離散数学・情報数学・計算理論",
-     "departments_with_it": 16
+     "departments_with_it": 17
     }
    ]
   },
@@ -1785,7 +1847,7 @@
     {
      "concept": "discrete-math",
      "label": "離散数学・情報数学・計算理論",
-     "departments_with_it": 16
+     "departments_with_it": 17
     }
    ]
   },
@@ -1826,7 +1888,7 @@
     {
      "concept": "discrete-math",
      "label": "離散数学・情報数学・計算理論",
-     "departments_with_it": 16
+     "departments_with_it": 17
     }
    ]
   },
@@ -2100,7 +2162,7 @@
     {
      "concept": "math-basics",
      "label": "工学のための数学（微積・線形）",
-     "departments_with_it": 15
+     "departments_with_it": 16
     }
    ]
   },
@@ -2146,39 +2208,39 @@
   }
  ],
  "_analysis": {
-  "departments_with_data": 29,
+  "departments_with_data": 30,
   "base_threshold": 0.6,
   "rare_threshold": 6,
   "base": [
    {
     "concept": "seminar-thesis",
     "label": "卒業研究が必修",
-    "departments_with_it": 27
+    "departments_with_it": 28
    },
    {
     "concept": "programming",
     "label": "プログラミング（演習・実習つき）",
-    "departments_with_it": 19
+    "departments_with_it": 20
    }
   ],
   "concept_counts": {
-   "seminar-thesis": 27,
-   "programming": 19,
-   "math-basics": 14,
-   "info-lab": 13,
-   "discrete-math": 12,
+   "seminar-thesis": 28,
+   "programming": 20,
+   "math-basics": 15,
+   "info-lab": 14,
+   "discrete-math": 13,
+   "physics-chem-basics": 12,
    "computer-arch": 11,
-   "physics-chem-basics": 11,
    "algorithms": 10,
-   "intro-overview": 9,
+   "intro-overview": 10,
+   "stats": 7,
+   "colloquium": 6,
    "network": 6,
    "software-eng": 6,
-   "stats": 6,
-   "colloquium": 5,
    "electrical-basics": 5,
+   "pbl": 5,
    "media": 4,
    "os-systems": 4,
-   "pbl": 4,
    "robotics": 4,
    "ai-ml": 3,
    "research-project": 3,

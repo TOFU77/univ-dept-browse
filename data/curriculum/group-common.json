@@ -31,16 +31,16 @@
    "departments": 20,
    "common": [
     {
-     "concept": "chem-eng",
-     "label": "化学工学（プロセス・反応工学）",
-     "departments_with_it": 6,
-     "share": 0.3
-    },
-    {
      "concept": "organic-chem",
      "label": "有機化学",
      "departments_with_it": 10,
      "share": 0.5
+    },
+    {
+     "concept": "chem-eng",
+     "label": "化学工学（プロセス・反応工学）",
+     "departments_with_it": 6,
+     "share": 0.3
     },
     {
      "concept": "physical-chem",
@@ -195,25 +195,25 @@
    ]
   },
   "cultural-studies": {
-   "departments": 10,
+   "departments": 11,
    "common": [
     {
      "concept": "area-studies-intro",
      "label": "地域文化・民族と文化の入門",
-     "departments_with_it": 5,
-     "share": 0.5
+     "departments_with_it": 6,
+     "share": 0.55
     },
     {
      "concept": "intl-society",
      "label": "国際社会",
      "departments_with_it": 5,
-     "share": 0.5
+     "share": 0.45
     },
     {
-     "concept": "language-culture",
-     "label": "言語文化",
+     "concept": "representation-culture",
+     "label": "表象文化",
      "departments_with_it": 3,
-     "share": 0.3
+     "share": 0.27
     }
    ]
   },
@@ -264,60 +264,60 @@
    ]
   },
   "economics": {
-   "departments": 21,
+   "departments": 22,
    "common": [
     {
      "concept": "macro",
      "label": "マクロ経済学",
-     "departments_with_it": 20,
+     "departments_with_it": 21,
      "share": 0.95
     },
     {
      "concept": "micro",
      "label": "ミクロ経済学",
-     "departments_with_it": 19,
-     "share": 0.9
+     "departments_with_it": 20,
+     "share": 0.91
     },
     {
      "concept": "stats",
      "label": "統計学",
      "departments_with_it": 11,
-     "share": 0.52
+     "share": 0.5
     },
     {
      "concept": "econometrics",
      "label": "計量経済学を基礎段階で学ぶ",
      "departments_with_it": 8,
-     "share": 0.38
+     "share": 0.36
     },
     {
      "concept": "money-banking",
      "label": "金融論・ファイナンス",
      "departments_with_it": 7,
-     "share": 0.33
+     "share": 0.32
     }
    ]
   },
   "education": {
-   "departments": 11,
+   "departments": 12,
    "common": [
     {
      "concept": "edu-foundations",
      "label": "教育学の基礎領域（教育学・教育心理・教育社会・教育史・教育哲学）を全員が学ぶ",
      "departments_with_it": 7,
-     "share": 0.64
+     "share": 0.58
     },
     {
      "concept": "intl-education",
      "label": "国際教育学・国際教育開発学",
      "departments_with_it": 3,
-     "share": 0.27
+     "share": 0.25
     },
     {
      "concept": "elementary-teacher",
      "label": "小学校教員養成（初等教育）が学科の柱",
      "departments_with_it": 3,
-     "share": 0.27
+     "share": 0.25
     }
    ]
   },
@@ -438,8 +438,33 @@
    ]
   },
   "home-economics": {
-   "departments": 2,
-   "common": []
+   "departments": 3,
+   "common": [
+    {
+     "concept": "textile-materials",
+     "label": "衣材料学・繊維材料",
+     "departments_with_it": 2,
+     "share": 0.67
+    },
+    {
+     "concept": "kansei-ergonomics",
+     "label": "被服人間工学・感性工学",
+     "departments_with_it": 2,
+     "share": 0.67
+    },
+    {
+     "concept": "clothing-culture",
+     "label": "衣生活文化論",
+     "departments_with_it": 2,
+     "share": 0.67
+    },
+    {
+     "concept": "apparel-design",
+     "label": "アパレル設計・生産・企画",
+     "departments_with_it": 2,
+     "share": 0.67
+    }
+   ]
   },
   "humanities-general": {
    "departments": 10,
@@ -471,37 +496,37 @@
    ]
   },
   "information-computer": {
-   "departments": 35,
+   "departments": 36,
    "common": [
     {
      "concept": "programming",
      "label": "プログラミング（演習・実習つき）",
-     "departments_with_it": 24,
+     "departments_with_it": 25,
      "share": 0.69
     },
     {
      "concept": "math-basics",
      "label": "工学のための数学（微積・線形）",
-     "departments_with_it": 16,
-     "share": 0.46
+     "departments_with_it": 17,
+     "share": 0.47
     },
     {
      "concept": "discrete-math",
      "label": "離散数学・情報数学・計算理論",
-     "departments_with_it": 18,
-     "share": 0.51
+     "departments_with_it": 19,
+     "share": 0.53
     },
     {
      "concept": "computer-arch",
      "label": "コンピュータの仕組み（論理回路・アーキテクチャ）",
      "departments_with_it": 17,
-     "share": 0.49
+     "share": 0.47
     },
     {
      "concept": "algorithms",
      "label": "アルゴリズムとデータ構造",
      "departments_with_it": 14,
-     "share": 0.4
+     "share": 0.39
     }
    ]
   },
@@ -779,37 +804,37 @@
    ]
   },
   "physics-astronomy-earth": {
-   "departments": 24,
+   "departments": 25,
    "common": [
     {
      "concept": "quantum",
      "label": "量子力学",
-     "departments_with_it": 17,
-     "share": 0.71
+     "departments_with_it": 18,
+     "share": 0.72
     },
     {
      "concept": "em",
      "label": "電磁気学",
-     "departments_with_it": 16,
-     "share": 0.67
+     "departments_with_it": 17,
+     "share": 0.68
     },
     {
      "concept": "stat-mech",
      "label": "熱力学・統計力学",
-     "departments_with_it": 15,
-     "share": 0.62
+     "departments_with_it": 16,
+     "share": 0.64
     },
     {
      "concept": "math-physics",
      "label": "物理数学（物理のための数学）",
-     "departments_with_it": 16,
-     "share": 0.67
+     "departments_with_it": 17,
+     "share": 0.68
     },
     {
      "concept": "mechanics",
      "label": "力学",
-     "departments_with_it": 9,
-     "share": 0.38
+     "departments_with_it": 10,
+     "share": 0.4
     }
    ]
   },
@@ -866,31 +891,37 @@
    ]
   },
   "psychology": {
-   "departments": 9,
+   "departments": 10,
    "common": [
     {
      "concept": "experiment",
      "label": "心理学実験・実習",
-     "departments_with_it": 8,
-     "share": 0.89
+     "departments_with_it": 9,
+     "share": 0.9
     },
     {
      "concept": "psych-intro",
      "label": "心理学概論",
      "departments_with_it": 7,
-     "share": 0.78
+     "share": 0.7
     },
     {
      "concept": "research-methods",
      "label": "研究法・研究入門の講義",
      "departments_with_it": 4,
-     "share": 0.44
+     "share": 0.4
     },
     {
      "concept": "psych-stats",
      "label": "心理学統計法",
      "departments_with_it": 6,
-     "share": 0.67
+     "share": 0.6
+    },
+    {
+     "concept": "clinical-psych",
+     "label": "臨床心理学（アセスメント・支援法）",
+     "departments_with_it": 3,
+     "share": 0.3
     }
    ]
   },
@@ -918,48 +949,54 @@
    ]
   },
   "sports-health": {
-   "departments": 3,
+   "departments": 4,
    "common": [
     {
      "concept": "sport-science-core",
      "label": "スポーツ科学の基礎（生理学・解剖学・心理学・社会学など）を全員が学ぶ",
      "departments_with_it": 2,
-     "share": 0.67
+     "share": 0.5
+    },
+    {
+     "concept": "sport-business",
+     "label": "スポーツビジネス・マネジメント",
+     "departments_with_it": 2,
+     "share": 0.5
     }
    ]
   },
   "systems-management-eng": {
-   "departments": 13,
+   "departments": 15,
    "common": [
     {
      "concept": "stats",
      "label": "統計解析・確率",
-     "departments_with_it": 8,
-     "share": 0.62
-    },
-    {
-     "concept": "systems",
-     "label": "システム工学・システム基礎",
-     "departments_with_it": 4,
-     "share": 0.31
+     "departments_with_it": 10,
+     "share": 0.67
     },
     {
      "concept": "info-systems",
      "label": "情報システム・プログラミング",
-     "departments_with_it": 7,
-     "share": 0.54
+     "departments_with_it": 9,
+     "share": 0.6
+    },
+    {
+     "concept": "systems",
+     "label": "システム工学・システム基礎",
+     "departments_with_it": 5,
+     "share": 0.33
     },
     {
      "concept": "or",
      "label": "オペレーションズ・リサーチ・最適化",
-     "departments_with_it": 6,
-     "share": 0.46
+     "departments_with_it": 7,
+     "share": 0.47
     },
     {
-     "concept": "management",
-     "label": "経営管理・経済性工学",
-     "departments_with_it": 5,
-     "share": 0.38
+     "concept": "math-basics",
+     "label": "数学の基礎",
+     "departments_with_it": 7,
+     "share": 0.47
     }
    ]
   },

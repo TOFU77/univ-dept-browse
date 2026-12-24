@@ -181,12 +181,31 @@
    "university": "tus",
    "faculty": "理学部第一部",
    "department": "応用物理学科",
-   "year": null,
-   "required": [],
-   "tags": [],
+   "year": 2022,
+   "required": [
+    "物理数学1A・1B、微積分学A・B、数学A・B、解析学A・B",
+    "基礎物理学実験A・B、物理学実験A・B、応用物理学実験A・B",
+    "力学1A・1B・2、電磁気学1A・1B・2、熱力学、量子力学1A・1B、統計力学A・B",
+    "コンピュータ基礎A・B、卒業研究（量子物理系、先端デバイス物理系、数理・統計物理系）",
+    "選択必修: 化学1・2、生物学1・2"
+   ],
+   "tags": [
+    "math-physics",
+    "phys-lab",
+    "mechanics",
+    "em",
+    "stat-mech",
+    "quantum",
+    "programming",
+    "seminar-thesis"
+   ],
    "reference": [],
-   "note": "2023年度から募集停止（先進工学部 物理工学科に改組）。集計から外した。",
-   "source_url": null
+   "note": "2022年度の科目系統図（色分け）から。2023年度から募集停止（先進工学部 物理工学科に改組）。",
+   "source_url": "https://www.tus.ac.jp/academics/subject_system/files/science_division1_applied_physics_system_2022.pdf",
+   "core_tags": [
+    "chem-bio-basics"
+   ],
+   "core_source": "https://www.tus.ac.jp/academics/subject_system/files/science_division1_applied_physics_system_2022.pdf"
   },
   {
    "university": "tus",

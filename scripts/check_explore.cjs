@@ -41,11 +41,11 @@ const old={history:[{id:'humanities-general/art-history',like:true},{id:'arts/ar
 restoreTopics(old)
 assert.deepEqual(old.history,[{id:'humanities-general/art-history',like:true}])
 assert.deepEqual(old.queue,['arts/design-thinking'])
-assert.equal(pool.length,426)
-assert.equal(routes.length,647)
-assert.equal(cardKeys(routes.map(t=>t.id)).size,406)
+assert.equal(pool.length,432)
+assert.equal(routes.length,657)
+assert.equal(cardKeys(routes.map(t=>t.id)).size,412)
 assert.equal(traitCounts.size,28)
-assert.deepEqual([...rareTraits],['lead','org','grow','team','idea'])
+assert.deepEqual([...rareTraits],['org','lead','grow','team','idea'])
 let restored=0,changed=0
 for(const specTopic of spec.topics){
  const parent=topics.get(specTopic.id)
@@ -75,14 +75,14 @@ for(const route of routes){
  assert.equal(card.depts.length,new Set(card.depts).size)
  assert(card.depts.every(d=>d.items.some(p=>cardKey(p.id)===cardKey(route.id))))
 }
-assert.equal(traitCounts.get('idea'),33)
+assert.equal(traitCounts.get('idea'),34)
 assert.equal(traitCounts.get('roots'),36)
 const legacy={history:[{id:'topic/programming',like:true}],queue:['economics/ict','topic/stats','data-science/stats']}
 restoreTopics(legacy)
 assert.deepEqual(legacy.queue,['topic/stats'])
 assert.equal(legacy.history[0].id,'topic/programming')
 assert.equal(spec.displayGroups.length,19)
-assert.equal(cardKeys(pool.map(t=>t.id)).size,406)
+assert.equal(cardKeys(pool.map(t=>t.id)).size,412)
 assert.equal(displayGroups.size,39)
 for(const group of spec.displayGroups){
  for(const id of group.members){
@@ -182,7 +182,7 @@ for(const t of medicineGroups){
  }
 }
 console.log('Restored combinations seen:',restoredHits.size)
-console.log('406 display cards; both philosophy paths reached')
+console.log('412 display cards; both philosophy paths reached')
 }
 init().then(check).catch(e=>{console.error(e);process.exitCode=1})
 `)

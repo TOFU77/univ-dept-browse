@@ -311,11 +311,6 @@
      "concept": "social-work",
      "label": "ソーシャルワーク",
      "departments_with_it": 1
-    },
-    {
-     "concept": "clinical-psych",
-     "label": "臨床心理学（アセスメント・支援法）",
-     "departments_with_it": 2
     }
    ],
    "standard_type": false,
@@ -397,13 +392,7 @@
    ],
    "source_note": "日本女子大学 科目ナンバリング（学科別の授業科目一覧、2026年度、ユーザー提供）",
    "features": [],
-   "weak_features": [
-    {
-     "concept": "clinical-psych",
-     "label": "臨床心理学（アセスメント・支援法）",
-     "departments_with_it": 2
-    }
-   ],
+   "weak_features": [],
    "standard_type": true,
    "shared_with_some": []
   },
@@ -412,11 +401,21 @@
    "faculty": "人間科学部（仮称）",
    "department": "心理学科（仮称）",
    "year": null,
-   "required": [],
+   "required": [
+    "特徴的な科目として紹介: 心理学実験Ⅰ（1年次）・Ⅱ（2年次）、人工知能（AI）と心理学、心理的アセスメント"
+   ],
    "tags": [],
    "reference": [],
-   "note": "2027年度開設予定の新学部で、公式ページにカリキュラムの科目一覧がまだない。",
-   "source_url": "https://www.jwu.ac.jp/unv/academics/human_sciences/index.html"
+   "note": "2028年4月開設構想中。必修の一覧は未公開。学部の特設サイトの紹介科目だけを授業例として登録。",
+   "source_url": "https://www3.jwu.ac.jp/fc/public/unv/human_sciences/",
+   "weak_tags": [
+    "experiment",
+    "clinical-psych"
+   ],
+   "features": [],
+   "weak_features": [],
+   "standard_type": true,
+   "shared_with_some": []
   },
   {
    "university": "icu",

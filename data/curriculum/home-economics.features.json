@@ -12,7 +12,8 @@
   "clothing-culture": "衣生活文化論",
   "kansei-ergonomics": "被服人間工学・感性工学",
   "seminar-thesis": "ゼミ・卒業研究が必修",
-  "living": "生活と社会制度"
+  "living": "生活と社会制度",
+  "fashion-business": "ファッションビジネス・消費科学"
  },
  "departments": [
   {
@@ -41,22 +42,22 @@
     {
      "concept": "apparel-design",
      "label": "アパレル設計・生産・企画",
-     "departments_with_it": 1
+     "departments_with_it": 2
     },
     {
      "concept": "clothing-culture",
      "label": "衣生活文化論",
-     "departments_with_it": 1
+     "departments_with_it": 2
     },
     {
      "concept": "kansei-ergonomics",
      "label": "被服人間工学・感性工学",
-     "departments_with_it": 1
+     "departments_with_it": 2
     },
     {
      "concept": "textile-materials",
      "label": "衣材料学・繊維材料",
-     "departments_with_it": 1
+     "departments_with_it": 2
     }
    ],
    "standard_type": true,
@@ -67,11 +68,51 @@
    "faculty": "ファッションデザイン学部（仮称）",
    "department": "ファッションデザイン学科（仮称）",
    "year": null,
-   "required": [],
+   "required": [
+    "初年度にデザイン・テキスタイル・アート・ビジネスの4分野の基礎を学ぶ",
+    "科目例: 繊維材料学、西洋服飾文化史、染織文化史、アパレル設計・生産論、基礎感性工学、衣環境学、ファッションビジネス、マーケティング、消費科学、ファッション専門英語"
+   ],
    "tags": [],
    "reference": [],
-   "note": "学部のカリキュラムページがJavaScriptで表示され、科目一覧を取得できなかった。ファッションデザイン学部（仮称）は設置予定で未公開。",
-   "source_url": null
+   "note": "2028年4月開設構想中。必修の一覧は未公開。学部の特設サイトの紹介科目を授業例として登録。",
+   "source_url": "https://www3.jwu.ac.jp/fc/public/unv/fashion_design/",
+   "weak_tags": [
+    "textile-materials",
+    "apparel-design",
+    "clothing-culture",
+    "kansei-ergonomics",
+    "fashion-business"
+   ],
+   "features": [],
+   "weak_features": [
+    {
+     "concept": "fashion-business",
+     "label": "ファッションビジネス・消費科学",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "apparel-design",
+     "label": "アパレル設計・生産・企画",
+     "departments_with_it": 2
+    },
+    {
+     "concept": "clothing-culture",
+     "label": "衣生活文化論",
+     "departments_with_it": 2
+    },
+    {
+     "concept": "kansei-ergonomics",
+     "label": "被服人間工学・感性工学",
+     "departments_with_it": 2
+    },
+    {
+     "concept": "textile-materials",
+     "label": "衣材料学・繊維材料",
+     "departments_with_it": 2
+    }
+   ],
+   "standard_type": true,
+   "shared_with_some": []
   },
   {
    "university": "ocha",

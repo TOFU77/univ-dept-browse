@@ -234,12 +234,27 @@
    "university": "tus",
    "faculty": "創域理工学部",
    "department": "情報計算科学科",
-   "year": null,
-   "required": [],
-   "tags": [],
+   "year": 2025,
+   "required": [
+    "専門基礎（必修）: 解析学1・2及び演習、線形代数1・2及び演習、情報数学1A・1B及び演習、計算機科学入門及び演習",
+    "関連専門基礎（必修）: 物理学1・2、物理学実験A・B、化学、化学実験",
+    "専門必修: 情報数学2A及び演習、確率論1及び演習、計算機科学基礎実験、計算機科学基礎演習、計算機科学応用演習、プロジェクト実験、情報科学コロキューム1・2、情報科学ゼミナール、卒業研究"
+   ],
+   "tags": [
+    "math-basics",
+    "discrete-math",
+    "stats",
+    "physics-chem-basics",
+    "intro-overview",
+    "programming",
+    "info-lab",
+    "pbl",
+    "colloquium",
+    "seminar-thesis"
+   ],
    "reference": [],
-   "note": "2026年度の科目系統図に掲載がない（2025年度の創域情報学部の開設で改組されたとみられる）。要確認。",
-   "source_url": null
+   "note": "創域理工学部。2025年度の科目系統図から。2026年4月から募集停止（創域情報学部 情報理工学科が開設）。",
+   "source_url": "https://www.tus.ac.jp/academics/subject_system/files/riko_info_fac_system_2025.pdf"
   },
   {
    "university": "tus",

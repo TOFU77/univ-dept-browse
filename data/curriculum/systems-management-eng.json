@@ -28,7 +28,12 @@
   "research-project": "研究プロジェクト（学士課程の研究体験）",
   "project-ladder": "プロジェクト科目を学年ごとに積み上げる",
   "econ-theory": "ミクロ・マクロ経済学とゲーム理論",
-  "logistics": "物流と輸送計画"
+  "logistics": "物流と輸送計画",
+  "cognitive-brain": "認知科学・脳科学",
+  "health-body": "健康科学と人体のしくみ",
+  "ecology": "生態学と自然の保全",
+  "env-energy": "環境とエネルギーの工学",
+  "urban-env": "都市環境のデザイン"
  },
  "departments": [
   {
@@ -113,12 +118,33 @@
    "university": "tus",
    "faculty": "創域理工学部",
    "department": "経営システム工学科",
-   "year": null,
-   "required": [],
-   "tags": [],
+   "year": 2025,
+   "required": [
+    "基幹基礎（必修14単位）: 線形代数学1・2、微分積分学1・2と演習、物理学1・2",
+    "専門基礎（必修16単位）: 経営工学概論1・2、統計及び演習1・2、情報工学及び演習1・2、線形代数演習、プログラミング基礎実習A・B",
+    "専門必修（14単位）: 経営工学実験A〜D、プログラミング応用実習A・B、統計及び演習3・4、経営工学演習1A・1B",
+    "物理学実験A・B（必修）、卒業研究1・2（必修）",
+    "選択必修（20単位）: オペレーションズ・リサーチA〜D、生産管理1、生産システム工学1、原価管理1・2、簿記及び演習、社会システム工学など"
+   ],
+   "tags": [
+    "math-basics",
+    "physics-basics",
+    "intro-overview",
+    "stats",
+    "info-systems",
+    "ie-lab",
+    "seminar-thesis"
+   ],
    "reference": [],
-   "note": "2026年度の科目系統図一覧に創域理工学部 経営システム工学科が見当たらない（改組の可能性）。要確認。",
-   "source_url": null
+   "note": "創域理工学部。2025年度の科目系統図から。2026年4月から募集停止（創域情報学部 情報理工学科が開設）。",
+   "source_url": "https://www.tus.ac.jp/academics/subject_system/files/riko_ind_fac_system_2025.pdf",
+   "core_tags": [
+    "or",
+    "production",
+    "management",
+    "systems"
+   ],
+   "core_source": "https://www.tus.ac.jp/academics/subject_system/files/riko_ind_fac_system_2025.pdf"
   },
   {
    "university": "aoyama",
@@ -150,12 +176,31 @@
    "university": "chuo",
    "faculty": "社会理工学部",
    "department": "人間総合理工学科",
-   "year": null,
-   "required": [],
-   "tags": [],
+   "year": 2026,
+   "required": [
+    "基礎科目: 微分・積分1・2、線形代数1（10単位必修）、物理・化学・実験から6単位",
+    "コア科目（61単位必修）: 認知脳科学、実用認知心理学、認知科学・健康科学実習",
+    "人体の構造と機能、健康科学概論、救急理論・実習、生命倫理",
+    "基礎生態学、保全生態学概論、都市生態学概論、応用生態工学",
+    "基礎エネルギー制御学、水環境システム学、土壌環境制御学、環境物理化学、環境エネルギー・自然誌実習",
+    "都市環境デザイン、環境デザイン概論・実習",
+    "確率・統計、生物統計学、情報処理と演習、プログラミング言語1、人間総合理工学演習1・2、卒業研究Ⅰ・Ⅱ"
+   ],
+   "tags": [
+    "math-basics",
+    "physics-basics",
+    "cognitive-brain",
+    "health-body",
+    "ecology",
+    "env-energy",
+    "urban-env",
+    "stats",
+    "info-systems",
+    "seminar-thesis"
+   ],
    "reference": [],
-   "note": "2024年度入学生用マップのURLが見つからず未取得。",
-   "source_url": null
+   "note": "社会理工学部（2026年度に理工学部から再編）のカリキュラム表から。",
+   "source_url": "https://www.chuo-u.ac.jp/uploads/2026/03/academics_faculties_society_guide_curriculum_2026hyou_03.pdf"
   },
   {
    "university": "hosei",

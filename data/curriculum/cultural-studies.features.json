@@ -54,7 +54,7 @@
     {
      "concept": "second-language",
      "label": "英語以外の外国語が必修",
-     "departments_with_it": 1,
+     "departments_with_it": 2,
      "from": "required"
     }
    ],
@@ -102,13 +102,7 @@
    ],
    "weak_features": [],
    "standard_type": false,
-   "shared_with_some": [
-    {
-     "concept": "seminar",
-     "label": "専門演習（ゼミ）が必修",
-     "departments_with_it": 4
-    }
-   ]
+   "shared_with_some": []
   },
   {
    "university": "chuo",
@@ -177,7 +171,7 @@
     {
      "concept": "area-studies-intro",
      "label": "地域文化・民族と文化の入門",
-     "departments_with_it": 4
+     "departments_with_it": 5
     }
    ]
   },
@@ -232,7 +226,7 @@
     {
      "concept": "representation-culture",
      "label": "表象文化",
-     "departments_with_it": 1,
+     "departments_with_it": 2,
      "from": "core"
     }
    ],
@@ -262,11 +256,53 @@
    "faculty": "人間社会学部",
    "department": "文化学科",
    "year": null,
-   "required": [],
-   "tags": [],
+   "required": [
+    "必ず履修: 二つの外国語、卒業研究",
+    "選択必修: 文化論Ⅰ（地域）・文化論Ⅲ（視覚）、基礎演習、文化学演習Ⅰ・Ⅱ",
+    "2年次に地域文化・視覚文化・比較文化の3コースから選び、3年次からゼミに所属"
+   ],
+   "tags": [
+    "second-language",
+    "seminar"
+   ],
    "reference": [],
-   "note": "公式サイトのカリキュラムのページは学科名だけを表示し、科目の一覧を取得できなかった。",
-   "source_url": "https://www.jwu.ac.jp/unv/academics/integrated_arts_and_social_sciences/curriculum/curriculum.html"
+   "note": "学科ページの説明と開講科目一覧から。資料に年度の記載なし。2023年4月から募集停止し、国際文化学部国際文化学科に移行。科目表の区分はPDFの文字抽出で読んだため、列の対応は一部要確認。",
+   "source_url": "https://www.jwu.ac.jp/unv/academics/integrated_arts_and_social_sciences/humanities_and_cultures/index.html",
+   "weak_tags": [],
+   "core_tags": [
+    "intro-seminar",
+    "representation-culture",
+    "area-studies-intro"
+   ],
+   "core_source": "https://www3.jwu.ac.jp/fc/public/unvfile/academics/model/model_unv_65.pdf",
+   "features": [
+    {
+     "concept": "second-language",
+     "label": "英語以外の外国語が必修",
+     "departments_with_it": 2,
+     "from": "required"
+    },
+    {
+     "concept": "representation-culture",
+     "label": "表象文化",
+     "departments_with_it": 2,
+     "from": "core"
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "intro-seminar",
+     "label": "1年次の少人数演習（導入演習・基礎演習）",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "area-studies-intro",
+     "label": "地域文化・民族と文化の入門",
+     "departments_with_it": 5
+    }
+   ]
   },
   {
    "university": "jwu",
@@ -347,14 +383,9 @@
      "departments_with_it": 4
     },
     {
-     "concept": "seminar",
-     "label": "専門演習（ゼミ）が必修",
-     "departments_with_it": 4
-    },
-    {
      "concept": "area-studies-intro",
      "label": "地域文化・民族と文化の入門",
-     "departments_with_it": 4
+     "departments_with_it": 5
     }
    ]
   },
@@ -388,11 +419,6 @@
      "departments_with_it": 4
     },
     {
-     "concept": "seminar",
-     "label": "専門演習（ゼミ）が必修",
-     "departments_with_it": 4
-    },
-    {
      "concept": "intl-society",
      "label": "国際社会",
      "departments_with_it": 3
@@ -400,7 +426,7 @@
     {
      "concept": "area-studies-intro",
      "label": "地域文化・民族と文化の入門",
-     "departments_with_it": 4
+     "departments_with_it": 5
     }
    ]
   },
@@ -433,11 +459,6 @@
      "departments_with_it": 4
     },
     {
-     "concept": "seminar",
-     "label": "専門演習（ゼミ）が必修",
-     "departments_with_it": 4
-    },
-    {
      "concept": "intl-society",
      "label": "国際社会",
      "departments_with_it": 3
@@ -445,7 +466,7 @@
     {
      "concept": "area-studies-intro",
      "label": "地域文化・民族と文化の入門",
-     "departments_with_it": 4
+     "departments_with_it": 5
     }
    ]
   },
@@ -507,18 +528,24 @@
   }
  ],
  "_analysis": {
-  "departments_with_data": 7,
+  "departments_with_data": 8,
   "base_threshold": 0.6,
   "rare_threshold": 2,
-  "base": [],
+  "base": [
+   {
+    "concept": "seminar",
+    "label": "専門演習（ゼミ）が必修",
+    "departments_with_it": 5
+   }
+  ],
   "concept_counts": {
+   "seminar": 5,
    "english-required": 4,
-   "seminar": 4,
    "faculty-intro": 2,
    "intro-seminar": 2,
+   "second-language": 2,
    "cross-discipline": 1,
    "data-science": 1,
-   "second-language": 1,
    "social-research": 1,
    "sociology-theory": 1,
    "study-abroad": 1

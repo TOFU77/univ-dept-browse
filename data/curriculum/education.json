@@ -190,11 +190,18 @@
    "faculty": "人間科学部（仮称）",
    "department": "人間発達学科（仮称）",
    "year": null,
-   "required": [],
+   "required": [
+    "特徴的な科目として紹介: フィールドワーク演習、世界の教育と多文化理解、絵本と出版文化",
+    "児童学を基盤に、保育・教育・福祉・文化・環境を横断する"
+   ],
    "tags": [],
    "reference": [],
-   "note": "学部のカリキュラムページがJavaScriptで表示され、科目一覧を取得できなかった。人間科学部（仮称）は設置予定で未公開。",
-   "source_url": null
+   "note": "2028年4月開設構想中。必修の一覧は未公開。学部の特設サイトの紹介科目だけを授業例として登録。",
+   "source_url": "https://www3.jwu.ac.jp/fc/public/unv/human_sciences/",
+   "weak_tags": [
+    "child-studies",
+    "children-culture"
+   ]
   },
   {
    "university": "utokyo",

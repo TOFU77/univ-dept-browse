@@ -136,22 +136,22 @@
     {
      "concept": "em",
      "label": "電磁気学",
-     "departments_with_it": 11
+     "departments_with_it": 12
     },
     {
      "concept": "quantum",
      "label": "量子力学",
-     "departments_with_it": 11
+     "departments_with_it": 12
     },
     {
      "concept": "stat-mech",
      "label": "熱力学・統計力学",
-     "departments_with_it": 11
+     "departments_with_it": 12
     },
     {
      "concept": "math-physics",
      "label": "物理数学（物理のための数学）",
-     "departments_with_it": 13
+     "departments_with_it": 14
     }
    ]
   },
@@ -205,27 +205,27 @@
     {
      "concept": "programming",
      "label": "計算機・プログラミング",
-     "departments_with_it": 8
+     "departments_with_it": 9
     },
     {
      "concept": "em",
      "label": "電磁気学",
-     "departments_with_it": 11
+     "departments_with_it": 12
     },
     {
      "concept": "quantum",
      "label": "量子力学",
-     "departments_with_it": 11
+     "departments_with_it": 12
     },
     {
      "concept": "stat-mech",
      "label": "熱力学・統計力学",
-     "departments_with_it": 11
+     "departments_with_it": 12
     },
     {
      "concept": "math-physics",
      "label": "物理数学（物理のための数学）",
-     "departments_with_it": 13
+     "departments_with_it": 14
     }
    ]
   },
@@ -263,27 +263,27 @@
     {
      "concept": "programming",
      "label": "計算機・プログラミング",
-     "departments_with_it": 8
+     "departments_with_it": 9
     },
     {
      "concept": "em",
      "label": "電磁気学",
-     "departments_with_it": 11
+     "departments_with_it": 12
     },
     {
      "concept": "quantum",
      "label": "量子力学",
-     "departments_with_it": 11
+     "departments_with_it": 12
     },
     {
      "concept": "stat-mech",
      "label": "熱力学・統計力学",
-     "departments_with_it": 11
+     "departments_with_it": 12
     },
     {
      "concept": "math-physics",
      "label": "物理数学（物理のための数学）",
-     "departments_with_it": 13
+     "departments_with_it": 14
     }
    ]
   },
@@ -318,22 +318,22 @@
     {
      "concept": "em",
      "label": "電磁気学",
-     "departments_with_it": 11
+     "departments_with_it": 12
     },
     {
      "concept": "quantum",
      "label": "量子力学",
-     "departments_with_it": 11
+     "departments_with_it": 12
     },
     {
      "concept": "stat-mech",
      "label": "熱力学・統計力学",
-     "departments_with_it": 11
+     "departments_with_it": 12
     },
     {
      "concept": "math-physics",
      "label": "物理数学（物理のための数学）",
-     "departments_with_it": 13
+     "departments_with_it": 14
     }
    ]
   },
@@ -387,27 +387,27 @@
     {
      "concept": "mechanics",
      "label": "力学",
-     "departments_with_it": 6
+     "departments_with_it": 7
     },
     {
      "concept": "math-physics",
      "label": "物理数学（物理のための数学）",
-     "departments_with_it": 13
+     "departments_with_it": 14
     },
     {
      "concept": "stat-mech",
      "label": "熱力学・統計力学",
-     "departments_with_it": 15
+     "departments_with_it": 16
     },
     {
      "concept": "em",
      "label": "電磁気学",
-     "departments_with_it": 16
+     "departments_with_it": 17
     },
     {
      "concept": "quantum",
      "label": "量子力学",
-     "departments_with_it": 17
+     "departments_with_it": 18
     }
    ]
   },
@@ -415,12 +415,73 @@
    "university": "tus",
    "faculty": "理学部第一部",
    "department": "応用物理学科",
-   "year": null,
-   "required": [],
-   "tags": [],
+   "year": 2022,
+   "required": [
+    "物理数学1A・1B、微積分学A・B、数学A・B、解析学A・B",
+    "基礎物理学実験A・B、物理学実験A・B、応用物理学実験A・B",
+    "力学1A・1B・2、電磁気学1A・1B・2、熱力学、量子力学1A・1B、統計力学A・B",
+    "コンピュータ基礎A・B、卒業研究（量子物理系、先端デバイス物理系、数理・統計物理系）",
+    "選択必修: 化学1・2、生物学1・2"
+   ],
+   "tags": [
+    "math-physics",
+    "phys-lab",
+    "mechanics",
+    "em",
+    "stat-mech",
+    "quantum",
+    "programming",
+    "seminar-thesis"
+   ],
    "reference": [],
-   "note": "2023年度から募集停止（先進工学部 物理工学科に改組）。集計から外した。",
-   "source_url": null
+   "note": "2022年度の科目系統図（色分け）から。2023年度から募集停止（先進工学部 物理工学科に改組）。",
+   "source_url": "https://www.tus.ac.jp/academics/subject_system/files/science_division1_applied_physics_system_2022.pdf",
+   "core_tags": [
+    "chem-bio-basics"
+   ],
+   "core_source": "https://www.tus.ac.jp/academics/subject_system/files/science_division1_applied_physics_system_2022.pdf",
+   "features": [
+    {
+     "concept": "chem-bio-basics",
+     "label": "化学・生命科学の基礎も必修",
+     "departments_with_it": 3,
+     "from": "core"
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "mechanics",
+     "label": "力学",
+     "departments_with_it": 7
+    },
+    {
+     "concept": "programming",
+     "label": "計算機・プログラミング",
+     "departments_with_it": 9
+    },
+    {
+     "concept": "em",
+     "label": "電磁気学",
+     "departments_with_it": 12
+    },
+    {
+     "concept": "quantum",
+     "label": "量子力学",
+     "departments_with_it": 12
+    },
+    {
+     "concept": "stat-mech",
+     "label": "熱力学・統計力学",
+     "departments_with_it": 12
+    },
+    {
+     "concept": "math-physics",
+     "label": "物理数学（物理のための数学）",
+     "departments_with_it": 14
+    }
+   ]
   },
   {
    "university": "tus",
@@ -465,39 +526,39 @@
      "departments_with_it": 6
     },
     {
-     "concept": "mechanics",
-     "label": "力学",
-     "departments_with_it": 6
-    },
-    {
      "concept": "analytical-mech",
      "label": "解析力学",
      "departments_with_it": 7
     },
     {
+     "concept": "mechanics",
+     "label": "力学",
+     "departments_with_it": 7
+    },
+    {
      "concept": "programming",
      "label": "計算機・プログラミング",
-     "departments_with_it": 8
+     "departments_with_it": 9
     },
     {
      "concept": "em",
      "label": "電磁気学",
-     "departments_with_it": 11
+     "departments_with_it": 12
     },
     {
      "concept": "quantum",
      "label": "量子力学",
-     "departments_with_it": 11
+     "departments_with_it": 12
     },
     {
      "concept": "stat-mech",
      "label": "熱力学・統計力学",
-     "departments_with_it": 11
+     "departments_with_it": 12
     },
     {
      "concept": "math-physics",
      "label": "物理数学（物理のための数学）",
-     "departments_with_it": 13
+     "departments_with_it": 14
     }
    ]
   },
@@ -540,7 +601,7 @@
     {
      "concept": "programming",
      "label": "計算機・プログラミング",
-     "departments_with_it": 8
+     "departments_with_it": 9
     }
    ]
   },
@@ -589,27 +650,27 @@
     {
      "concept": "mechanics",
      "label": "力学",
-     "departments_with_it": 6
+     "departments_with_it": 7
     },
     {
      "concept": "em",
      "label": "電磁気学",
-     "departments_with_it": 11
+     "departments_with_it": 12
     },
     {
      "concept": "quantum",
      "label": "量子力学",
-     "departments_with_it": 11
+     "departments_with_it": 12
     },
     {
      "concept": "stat-mech",
      "label": "熱力学・統計力学",
-     "departments_with_it": 11
+     "departments_with_it": 12
     },
     {
      "concept": "math-physics",
      "label": "物理数学（物理のための数学）",
-     "departments_with_it": 13
+     "departments_with_it": 14
     }
    ]
   },
@@ -647,17 +708,17 @@
     {
      "concept": "stat-mech",
      "label": "熱力学・統計力学",
-     "departments_with_it": 15
+     "departments_with_it": 16
     },
     {
      "concept": "math-physics",
      "label": "物理数学（物理のための数学）",
-     "departments_with_it": 16
+     "departments_with_it": 17
     },
     {
      "concept": "quantum",
      "label": "量子力学",
-     "departments_with_it": 17
+     "departments_with_it": 18
     }
    ]
   },
@@ -713,32 +774,32 @@
     {
      "concept": "mechanics",
      "label": "力学",
-     "departments_with_it": 6
+     "departments_with_it": 7
     },
     {
      "concept": "programming",
      "label": "計算機・プログラミング",
-     "departments_with_it": 8
+     "departments_with_it": 9
     },
     {
      "concept": "em",
      "label": "電磁気学",
-     "departments_with_it": 11
+     "departments_with_it": 12
     },
     {
      "concept": "quantum",
      "label": "量子力学",
-     "departments_with_it": 11
+     "departments_with_it": 12
     },
     {
      "concept": "stat-mech",
      "label": "熱力学・統計力学",
-     "departments_with_it": 11
+     "departments_with_it": 12
     },
     {
      "concept": "math-physics",
      "label": "物理数学（物理のための数学）",
-     "departments_with_it": 13
+     "departments_with_it": 14
     }
    ]
   },
@@ -780,39 +841,39 @@
    "standard_type": false,
    "shared_with_some": [
     {
-     "concept": "mechanics",
-     "label": "力学",
-     "departments_with_it": 6
-    },
-    {
      "concept": "analytical-mech",
      "label": "解析力学",
      "departments_with_it": 7
     },
     {
+     "concept": "mechanics",
+     "label": "力学",
+     "departments_with_it": 7
+    },
+    {
      "concept": "programming",
      "label": "計算機・プログラミング",
-     "departments_with_it": 8
+     "departments_with_it": 9
     },
     {
      "concept": "em",
      "label": "電磁気学",
-     "departments_with_it": 11
+     "departments_with_it": 12
     },
     {
      "concept": "quantum",
      "label": "量子力学",
-     "departments_with_it": 11
+     "departments_with_it": 12
     },
     {
      "concept": "stat-mech",
      "label": "熱力学・統計力学",
-     "departments_with_it": 11
+     "departments_with_it": 12
     },
     {
      "concept": "math-physics",
      "label": "物理数学（物理のための数学）",
-     "departments_with_it": 13
+     "departments_with_it": 14
     }
    ]
   },
@@ -854,32 +915,32 @@
     {
      "concept": "programming",
      "label": "計算機・プログラミング",
-     "departments_with_it": 8
+     "departments_with_it": 9
     },
     {
      "concept": "mechanics",
      "label": "力学",
-     "departments_with_it": 9
+     "departments_with_it": 10
     },
     {
      "concept": "stat-mech",
      "label": "熱力学・統計力学",
-     "departments_with_it": 15
+     "departments_with_it": 16
     },
     {
      "concept": "em",
      "label": "電磁気学",
-     "departments_with_it": 16
+     "departments_with_it": 17
     },
     {
      "concept": "math-physics",
      "label": "物理数学（物理のための数学）",
-     "departments_with_it": 16
+     "departments_with_it": 17
     },
     {
      "concept": "quantum",
      "label": "量子力学",
-     "departments_with_it": 17
+     "departments_with_it": 18
     }
    ]
   },
@@ -934,39 +995,39 @@
      "departments_with_it": 6
     },
     {
-     "concept": "mechanics",
-     "label": "力学",
-     "departments_with_it": 6
-    },
-    {
      "concept": "analytical-mech",
      "label": "解析力学",
      "departments_with_it": 7
     },
     {
+     "concept": "mechanics",
+     "label": "力学",
+     "departments_with_it": 7
+    },
+    {
      "concept": "programming",
      "label": "計算機・プログラミング",
-     "departments_with_it": 8
+     "departments_with_it": 9
     },
     {
      "concept": "em",
      "label": "電磁気学",
-     "departments_with_it": 11
+     "departments_with_it": 12
     },
     {
      "concept": "quantum",
      "label": "量子力学",
-     "departments_with_it": 11
+     "departments_with_it": 12
     },
     {
      "concept": "stat-mech",
      "label": "熱力学・統計力学",
-     "departments_with_it": 11
+     "departments_with_it": 12
     },
     {
      "concept": "math-physics",
      "label": "物理数学（物理のための数学）",
-     "departments_with_it": 13
+     "departments_with_it": 14
     }
    ]
   },
@@ -1007,22 +1068,22 @@
     {
      "concept": "em",
      "label": "電磁気学",
-     "departments_with_it": 11
+     "departments_with_it": 12
     },
     {
      "concept": "quantum",
      "label": "量子力学",
-     "departments_with_it": 11
+     "departments_with_it": 12
     },
     {
      "concept": "stat-mech",
      "label": "熱力学・統計力学",
-     "departments_with_it": 11
+     "departments_with_it": 12
     },
     {
      "concept": "math-physics",
      "label": "物理数学（物理のための数学）",
-     "departments_with_it": 13
+     "departments_with_it": 14
     }
    ]
   },
@@ -1111,7 +1172,7 @@
     {
      "concept": "math-physics",
      "label": "物理数学（物理のための数学）",
-     "departments_with_it": 13
+     "departments_with_it": 14
     }
    ]
   },
@@ -1190,22 +1251,22 @@
     {
      "concept": "em",
      "label": "電磁気学",
-     "departments_with_it": 11
+     "departments_with_it": 12
     },
     {
      "concept": "quantum",
      "label": "量子力学",
-     "departments_with_it": 11
+     "departments_with_it": 12
     },
     {
      "concept": "stat-mech",
      "label": "熱力学・統計力学",
-     "departments_with_it": 11
+     "departments_with_it": 12
     },
     {
      "concept": "math-physics",
      "label": "物理数学（物理のための数学）",
-     "departments_with_it": 13
+     "departments_with_it": 14
     }
    ]
   },
@@ -1272,17 +1333,17 @@
     {
      "concept": "em",
      "label": "電磁気学",
-     "departments_with_it": 16
+     "departments_with_it": 17
     },
     {
      "concept": "math-physics",
      "label": "物理数学（物理のための数学）",
-     "departments_with_it": 16
+     "departments_with_it": 17
     },
     {
      "concept": "quantum",
      "label": "量子力学",
-     "departments_with_it": 17
+     "departments_with_it": 18
     }
    ]
   },
@@ -1313,22 +1374,22 @@
     {
      "concept": "mechanics",
      "label": "力学",
-     "departments_with_it": 9
+     "departments_with_it": 10
     },
     {
      "concept": "stat-mech",
      "label": "熱力学・統計力学",
-     "departments_with_it": 15
+     "departments_with_it": 16
     },
     {
      "concept": "em",
      "label": "電磁気学",
-     "departments_with_it": 16
+     "departments_with_it": 17
     },
     {
      "concept": "quantum",
      "label": "量子力学",
-     "departments_with_it": 17
+     "departments_with_it": 18
     }
    ]
   },
@@ -1368,7 +1429,7 @@
     {
      "concept": "quantum",
      "label": "量子力学",
-     "departments_with_it": 17
+     "departments_with_it": 18
     }
    ]
   },
@@ -1402,43 +1463,43 @@
     {
      "concept": "mechanics",
      "label": "力学",
-     "departments_with_it": 9
+     "departments_with_it": 10
     },
     {
      "concept": "em",
      "label": "電磁気学",
-     "departments_with_it": 16
+     "departments_with_it": 17
     }
    ]
   }
  ],
  "_analysis": {
-  "departments_with_data": 24,
+  "departments_with_data": 25,
   "base_threshold": 0.6,
   "rare_threshold": 5,
   "base": [
    {
     "concept": "seminar-thesis",
     "label": "卒業研究が必修",
-    "departments_with_it": 19
+    "departments_with_it": 20
    },
    {
     "concept": "phys-lab",
     "label": "物理学実験を学期ごとに積み上げる",
-    "departments_with_it": 15
+    "departments_with_it": 16
    }
   ],
   "concept_counts": {
-   "seminar-thesis": 19,
-   "phys-lab": 15,
-   "math-physics": 13,
-   "em": 11,
-   "quantum": 11,
-   "stat-mech": 11,
-   "programming": 8,
+   "seminar-thesis": 20,
+   "phys-lab": 16,
+   "math-physics": 14,
+   "em": 12,
+   "quantum": 12,
+   "stat-mech": 12,
+   "programming": 9,
    "analytical-mech": 7,
+   "mechanics": 7,
    "colloquium": 6,
-   "mechanics": 6,
    "waves": 5,
    "earth-planet": 3,
    "chem-bio-basics": 2,

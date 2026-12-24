@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "generated": "2026-12-23",
+  "generated": "2026-12-24",
   "count": 481,
   "description": "学科ごとのカリキュラム特色と研究の厚みの一覧（scripts/export_catalog.py で生成）。",
   "note": "group_base/features/weak_features/shared_with_some は概念ID。表示名と用語解説は glossary[group_id][概念ID]（label, explanation, social=社会での役立ち, strengths=強みラベルID）を引く。"
@@ -1112,7 +1112,7 @@
    "cross_features": [
     {
      "field": "リハビリテーション科学、スポーツ科学、健康科学",
-     "departments_with_field": 6,
+     "departments_with_field": 8,
      "concepts": [
       "dietitian",
       "human-physiology"
@@ -1540,7 +1540,7 @@
    "cross_features": [
     {
      "field": "リハビリテーション科学、スポーツ科学、健康科学",
-     "departments_with_field": 6,
+     "departments_with_field": 8,
      "concepts": [
       "dietitian",
       "human-physiology"
@@ -3516,7 +3516,7 @@
     },
     {
      "field": "環境保全対策",
-     "departments_with_field": 18,
+     "departments_with_field": 19,
      "concepts": [
       "forest"
      ]
@@ -4039,7 +4039,7 @@
    "cross_features": [
     {
      "field": "リハビリテーション科学、スポーツ科学、健康科学",
-     "departments_with_field": 6,
+     "departments_with_field": 8,
      "concepts": [
       "dietitian",
       "human-physiology"
@@ -5322,7 +5322,14 @@
     "unit_note": null,
     "faculty_list_source": "https://www.tus.ac.jp/about/digest/",
     "retrieved": "2026-12-20",
-    "reorganizations": []
+    "reorganizations": [
+     {
+      "year": 2023,
+      "kind": "募集停止",
+      "target": "応用物理学科（先進工学部 物理工学科に改組）",
+      "source_url": "https://www.tus.ac.jp/academics/faculty/sciencedivision1/applied_physics/"
+     }
+    ]
    },
    "admissions": {
     "border": {
@@ -5492,7 +5499,7 @@
     },
     {
      "field": "物性物理学",
-     "departments_with_field": 37,
+     "departments_with_field": 38,
      "concepts": [
       "quantum-materials"
      ]
@@ -5709,7 +5716,7 @@
    "cross_features": [
     {
      "field": "物性物理学",
-     "departments_with_field": 37,
+     "departments_with_field": 38,
      "concepts": [
       "mechanics-basics",
       "quantum-materials"
@@ -5717,7 +5724,7 @@
     },
     {
      "field": "思想、芸術",
-     "departments_with_field": 64,
+     "departments_with_field": 66,
      "concepts": [
       "design-thinking"
      ]
@@ -5766,7 +5773,14 @@
     "unit_note": null,
     "faculty_list_source": "https://www.tus.ac.jp/about/digest/",
     "retrieved": "2026-12-20",
-    "reorganizations": []
+    "reorganizations": [
+     {
+      "year": 2023,
+      "kind": "募集停止",
+      "target": "応用物理学科（先進工学部 物理工学科に改組）",
+      "source_url": "https://www.tus.ac.jp/academics/faculty/sciencedivision1/applied_physics/"
+     }
+    ]
    },
    "admissions": {
     "border": {
@@ -5994,7 +6008,14 @@
     "unit_note": null,
     "faculty_list_source": "https://www.tus.ac.jp/about/digest/",
     "retrieved": "2026-12-20",
-    "reorganizations": []
+    "reorganizations": [
+     {
+      "year": 2023,
+      "kind": "募集停止",
+      "target": "応用物理学科（先進工学部 物理工学科に改組）",
+      "source_url": "https://www.tus.ac.jp/academics/faculty/sciencedivision1/applied_physics/"
+     }
+    ]
    },
    "admissions": {
     "border": {
@@ -6171,7 +6192,7 @@
     },
     {
      "field": "情報科学、情報工学",
-     "departments_with_field": 124,
+     "departments_with_field": 129,
      "concepts": [
       "chem-info"
      ]
@@ -6452,7 +6473,7 @@
     },
     {
      "field": "情報科学、情報工学",
-     "departments_with_field": 124,
+     "departments_with_field": 129,
      "concepts": [
       "chem-info"
      ]
@@ -6734,7 +6755,7 @@
     },
     {
      "field": "環境保全対策",
-     "departments_with_field": 18,
+     "departments_with_field": 19,
      "concepts": [
       "green-env"
      ]
@@ -7168,7 +7189,7 @@
    "cross_features": [
     {
      "field": "情報科学、情報工学",
-     "departments_with_field": 124,
+     "departments_with_field": 129,
      "concepts": [
       "chem-info"
      ]
@@ -7400,7 +7421,7 @@
     },
     {
      "field": "情報科学、情報工学",
-     "departments_with_field": 124,
+     "departments_with_field": 129,
      "concepts": [
       "chem-info"
      ]
@@ -7630,7 +7651,7 @@
     },
     {
      "field": "情報科学、情報工学",
-     "departments_with_field": 124,
+     "departments_with_field": 129,
      "concepts": [
       "chem-info"
      ]
@@ -7869,14 +7890,14 @@
     },
     {
      "field": "物性物理学",
-     "departments_with_field": 37,
+     "departments_with_field": 38,
      "concepts": [
       "quantum-materials"
      ]
     },
     {
      "field": "情報科学、情報工学",
-     "departments_with_field": 124,
+     "departments_with_field": 129,
      "concepts": [
       "chem-info"
      ]
@@ -8422,7 +8443,7 @@
     },
     {
      "field": "物性物理学",
-     "departments_with_field": 37,
+     "departments_with_field": 38,
      "concepts": [
       "mechanics-basics"
      ]
@@ -8960,7 +8981,7 @@
    "cross_features": [
     {
      "field": "社会システム工学、安全工学、防災工学",
-     "departments_with_field": 23,
+     "departments_with_field": 24,
      "concepts": [
       "disaster"
      ]
@@ -9135,7 +9156,7 @@
    "cross_features": [
     {
      "field": "環境保全対策",
-     "departments_with_field": 18,
+     "departments_with_field": 19,
      "concepts": [
       "water-env"
      ]
@@ -9320,7 +9341,7 @@
     },
     {
      "field": "環境保全対策",
-     "departments_with_field": 18,
+     "departments_with_field": 19,
      "concepts": [
       "water-env"
      ]
@@ -9490,7 +9511,7 @@
    "cross_features": [
     {
      "field": "情報科学、情報工学",
-     "departments_with_field": 124,
+     "departments_with_field": 129,
      "concepts": [
       "programming"
      ]
@@ -9546,7 +9567,14 @@
     "unit_note": null,
     "faculty_list_source": "https://www.tus.ac.jp/about/digest/",
     "retrieved": "2026-12-20",
-    "reorganizations": []
+    "reorganizations": [
+     {
+      "year": 2023,
+      "kind": "募集停止",
+      "target": "応用物理学科（先進工学部 物理工学科に改組）",
+      "source_url": "https://www.tus.ac.jp/academics/faculty/sciencedivision1/applied_physics/"
+     }
+    ]
    },
    "admissions": {
     "border": {
@@ -9708,7 +9736,7 @@
    "cross_features": [
     {
      "field": "社会システム工学、安全工学、防災工学",
-     "departments_with_field": 23,
+     "departments_with_field": 24,
      "concepts": [
       "disaster"
      ]
@@ -9930,14 +9958,14 @@
    "cross_features": [
     {
      "field": "環境保全対策",
-     "departments_with_field": 18,
+     "departments_with_field": 19,
      "concepts": [
       "water-env"
      ]
     },
     {
      "field": "情報科学、情報工学",
-     "departments_with_field": 124,
+     "departments_with_field": 129,
      "concepts": [
       "programming"
      ]
@@ -10415,14 +10443,14 @@
    "cross_features": [
     {
      "field": "社会システム工学、安全工学、防災工学",
-     "departments_with_field": 23,
+     "departments_with_field": 24,
      "concepts": [
       "career-ethics"
      ]
     },
     {
      "field": "情報科学、情報工学",
-     "departments_with_field": 124,
+     "departments_with_field": 129,
      "concepts": [
       "programming"
      ]
@@ -10916,7 +10944,7 @@
    "cross_features": [
     {
      "field": "環境保全対策",
-     "departments_with_field": 18,
+     "departments_with_field": 19,
      "concepts": [
       "water-env"
      ]
@@ -11138,7 +11166,7 @@
    "cross_features": [
     {
      "field": "社会学",
-     "departments_with_field": 46,
+     "departments_with_field": 48,
      "concepts": [
       "housing-life"
      ]
@@ -11430,7 +11458,7 @@
    "cross_features": [
     {
      "field": "社会学",
-     "departments_with_field": 46,
+     "departments_with_field": 48,
      "concepts": [
       "housing-life"
      ]
@@ -11997,7 +12025,7 @@
    "cross_features": [
     {
      "field": "環境保全対策",
-     "departments_with_field": 18,
+     "departments_with_field": 19,
      "concepts": [
       "water-env"
      ]
@@ -12370,7 +12398,7 @@
    "cross_features": [
     {
      "field": "社会システム工学、安全工学、防災工学",
-     "departments_with_field": 23,
+     "departments_with_field": 24,
      "concepts": [
       "career-ethics"
      ]
@@ -12765,14 +12793,14 @@
    "cross_features": [
     {
      "field": "社会学",
-     "departments_with_field": 46,
+     "departments_with_field": 48,
      "concepts": [
       "housing-life"
      ]
     },
     {
      "field": "思想、芸術",
-     "departments_with_field": 64,
+     "departments_with_field": 66,
      "concepts": [
       "design-thinking"
      ]
@@ -13211,7 +13239,7 @@
    "cross_features": [
     {
      "field": "心理学",
-     "departments_with_field": 35,
+     "departments_with_field": 37,
      "concepts": [
       "psych-intro"
      ]
@@ -16134,7 +16162,7 @@
    "cross_features": [
     {
      "field": "社会システム工学、安全工学、防災工学",
-     "departments_with_field": 23,
+     "departments_with_field": 24,
      "concepts": [
       "innovation"
      ]
@@ -17153,7 +17181,7 @@
    "cross_features": [
     {
      "field": "応用情報学",
-     "departments_with_field": 34,
+     "departments_with_field": 36,
      "concepts": [
       "bioinformatics"
      ]
@@ -17728,7 +17756,14 @@
     "unit_note": null,
     "faculty_list_source": "https://www.tus.ac.jp/about/digest/",
     "retrieved": "2026-12-20",
-    "reorganizations": []
+    "reorganizations": [
+     {
+      "year": 2023,
+      "kind": "募集停止",
+      "target": "応用物理学科（先進工学部 物理工学科に改組）",
+      "source_url": "https://www.tus.ac.jp/academics/faculty/sciencedivision1/applied_physics/"
+     }
+    ]
    },
    "admissions": {
     "border": {
@@ -17889,7 +17924,7 @@
    "cross_features": [
     {
      "field": "応用情報学",
-     "departments_with_field": 34,
+     "departments_with_field": 36,
      "concepts": [
       "bioinformatics"
      ]
@@ -18074,7 +18109,7 @@
    "cross_features": [
     {
      "field": "応用情報学",
-     "departments_with_field": 34,
+     "departments_with_field": 36,
      "concepts": [
       "bioinformatics"
      ]
@@ -19365,7 +19400,7 @@
    "cross_features": [
     {
      "field": "応用情報学",
-     "departments_with_field": 34,
+     "departments_with_field": 36,
      "concepts": [
       "bioinformatics"
      ]
@@ -19577,7 +19612,7 @@
    "cross_features": [
     {
      "field": "思想、芸術",
-     "departments_with_field": 64,
+     "departments_with_field": 66,
      "concepts": [
       "bioethics"
      ]
@@ -19733,7 +19768,7 @@
    "cross_features": [
     {
      "field": "応用情報学",
-     "departments_with_field": 34,
+     "departments_with_field": 36,
      "concepts": [
       "bioinformatics"
      ]
@@ -20484,14 +20519,14 @@
     },
     {
      "field": "応用情報学",
-     "departments_with_field": 34,
+     "departments_with_field": 36,
      "concepts": [
       "data-science"
      ]
     },
     {
      "field": "解析学、応用数学",
-     "departments_with_field": 95,
+     "departments_with_field": 100,
      "concepts": [
       "math"
      ]
@@ -20670,14 +20705,14 @@
    "cross_features": [
     {
      "field": "解析学、応用数学",
-     "departments_with_field": 95,
+     "departments_with_field": 100,
      "concepts": [
       "math"
      ]
     },
     {
      "field": "情報科学、情報工学",
-     "departments_with_field": 124,
+     "departments_with_field": 129,
      "concepts": [
       "stats"
      ]
@@ -21181,21 +21216,21 @@
    "cross_features": [
     {
      "field": "応用情報学",
-     "departments_with_field": 34,
+     "departments_with_field": 36,
      "concepts": [
       "data-science"
      ]
     },
     {
      "field": "解析学、応用数学",
-     "departments_with_field": 95,
+     "departments_with_field": 100,
      "concepts": [
       "math"
      ]
     },
     {
      "field": "情報科学、情報工学",
-     "departments_with_field": 124,
+     "departments_with_field": 129,
      "concepts": [
       "stats",
       "data-science"
@@ -21399,21 +21434,21 @@
    "cross_features": [
     {
      "field": "応用情報学",
-     "departments_with_field": 34,
+     "departments_with_field": 36,
      "concepts": [
       "data-science"
      ]
     },
     {
      "field": "解析学、応用数学",
-     "departments_with_field": 95,
+     "departments_with_field": 100,
      "concepts": [
       "math"
      ]
     },
     {
      "field": "情報科学、情報工学",
-     "departments_with_field": 124,
+     "departments_with_field": 129,
      "concepts": [
       "stats",
       "data-science"
@@ -21619,21 +21654,21 @@
    "cross_features": [
     {
      "field": "応用情報学",
-     "departments_with_field": 34,
+     "departments_with_field": 36,
      "concepts": [
       "data-science"
      ]
     },
     {
      "field": "思想、芸術",
-     "departments_with_field": 64,
+     "departments_with_field": 66,
      "concepts": [
       "design"
      ]
     },
     {
      "field": "解析学、応用数学",
-     "departments_with_field": 95,
+     "departments_with_field": 100,
      "concepts": [
       "math"
      ]
@@ -22864,17 +22899,17 @@
    ],
    "cross_features": [
     {
-     "field": "社会学",
-     "departments_with_field": 46,
-     "concepts": [
-      "public-nonprofit"
-     ]
-    },
-    {
      "field": "政治学",
      "departments_with_field": 47,
      "concepts": [
       "public-management"
+     ]
+    },
+    {
+     "field": "社会学",
+     "departments_with_field": 48,
+     "concepts": [
+      "public-nonprofit"
      ]
     }
    ],
@@ -24877,7 +24912,7 @@
    "cross_features": [
     {
      "field": "地理学、文化人類学、民俗学",
-     "departments_with_field": 46,
+     "departments_with_field": 47,
      "concepts": [
       "area-studies"
      ]
@@ -25443,21 +25478,21 @@
    "cross_features": [
     {
      "field": "応用情報学",
-     "departments_with_field": 34,
+     "departments_with_field": 36,
      "concepts": [
       "data-science"
      ]
     },
     {
      "field": "地理学、文化人類学、民俗学",
-     "departments_with_field": 46,
+     "departments_with_field": 47,
      "concepts": [
       "area-studies"
      ]
     },
     {
      "field": "情報科学、情報工学",
-     "departments_with_field": 124,
+     "departments_with_field": 129,
      "concepts": [
       "stats",
       "data-science"
@@ -26223,7 +26258,7 @@
    "cross_features": [
     {
      "field": "応用情報学",
-     "departments_with_field": 34,
+     "departments_with_field": 36,
      "concepts": [
       "info-tech"
      ]
@@ -26810,7 +26845,7 @@
    "cross_features": [
     {
      "field": "情報科学、情報工学",
-     "departments_with_field": 124,
+     "departments_with_field": 129,
      "concepts": [
       "stats"
      ]
@@ -28280,7 +28315,7 @@
     },
     {
      "field": "情報科学、情報工学",
-     "departments_with_field": 124,
+     "departments_with_field": 129,
      "concepts": [
       "programming"
      ]
@@ -29180,7 +29215,7 @@
    "cross_features": [
     {
      "field": "情報科学、情報工学",
-     "departments_with_field": 124,
+     "departments_with_field": 129,
      "concepts": [
       "info-chem"
      ]
@@ -30210,7 +30245,9 @@
    "department": "現代文化学科",
    "year": 2026,
    "status": "required",
-   "group_base": [],
+   "group_base": [
+    "seminar"
+   ],
    "features": [
     "social-research",
     "sociology-theory",
@@ -30220,7 +30257,7 @@
    "cross_features": [
     {
      "field": "社会学",
-     "departments_with_field": 46,
+     "departments_with_field": 48,
      "concepts": [
       "sociology-theory",
       "social-research"
@@ -30229,9 +30266,7 @@
    ],
    "weak_features": [],
    "standard_type": false,
-   "shared_with_some": [
-    "seminar"
-   ],
+   "shared_with_some": [],
    "required": [
     "社会学部共通の1年次必修: 社会学原論1・2、社会調査法1・2、基礎演習",
     "専門演習1"
@@ -30410,7 +30445,7 @@
    "cross_features": [
     {
      "field": "情報科学、情報工学",
-     "departments_with_field": 124,
+     "departments_with_field": 129,
      "concepts": [
       "data-science"
      ]
@@ -30722,14 +30757,14 @@
    "cross_features": [
     {
      "field": "応用情報学",
-     "departments_with_field": 34,
+     "departments_with_field": 36,
      "concepts": [
       "info-culture"
      ]
     },
     {
      "field": "思想、芸術",
-     "departments_with_field": 64,
+     "departments_with_field": 66,
      "concepts": [
       "representation-culture"
      ]
@@ -30925,22 +30960,44 @@
    "faculty": "人間社会学部",
    "department": "文化学科",
    "year": null,
-   "status": "no_data",
-   "group_base": [],
-   "features": [],
-   "features_from_core": [],
-   "cross_features": [],
+   "status": "required",
+   "group_base": [
+    "seminar"
+   ],
+   "features": [
+    "second-language",
+    "representation-culture"
+   ],
+   "features_from_core": [
+    "representation-culture"
+   ],
+   "cross_features": [
+    {
+     "field": "思想、芸術",
+     "departments_with_field": 66,
+     "concepts": [
+      "representation-culture"
+     ]
+    }
+   ],
    "weak_features": [],
-   "standard_type": null,
-   "shared_with_some": [],
-   "required": [],
-   "core_source": null,
+   "standard_type": false,
+   "shared_with_some": [
+    "intro-seminar",
+    "area-studies-intro"
+   ],
+   "required": [
+    "必ず履修: 二つの外国語、卒業研究",
+    "選択必修: 文化論Ⅰ（地域）・文化論Ⅲ（視覚）、基礎演習、文化学演習Ⅰ・Ⅱ",
+    "2年次に地域文化・視覚文化・比較文化の3コースから選び、3年次からゼミに所属"
+   ],
+   "core_source": "https://www3.jwu.ac.jp/fc/public/unvfile/academics/model/model_unv_65.pdf",
    "research_focus": [
     "複合領域（地域研究・観光学・ジェンダー等の小区分80xxx）"
    ],
    "national_top10": [],
-   "note": "公式サイトのカリキュラムのページは学科名だけを表示し、科目の一覧を取得できなかった。",
-   "source_url": "https://www.jwu.ac.jp/unv/academics/integrated_arts_and_social_sciences/curriculum/curriculum.html",
+   "note": "学科ページの説明と開講科目一覧から。資料に年度の記載なし。2023年4月から募集停止し、国際文化学部国際文化学科に移行。科目表の区分はPDFの文字抽出で読んだため、列の対応は一部要確認。",
+   "source_url": "https://www.jwu.ac.jp/unv/academics/integrated_arts_and_social_sciences/humanities_and_cultures/index.html",
    "faculty_page": "https://www.jwu.ac.jp/unv/academics/integrated_arts_and_social_sciences/index.html",
    "researcher_search": [],
    "basic": {
@@ -30957,7 +31014,14 @@
     "unit_note": null,
     "faculty_list_source": "https://www.jwu.ac.jp/unv/academics/index.html",
     "retrieved": "2026-12-20",
-    "reorganizations": []
+    "reorganizations": [
+     {
+      "year": 2023,
+      "kind": "募集停止",
+      "target": "文化学科（国際文化学部 国際文化学科に移行）",
+      "source_url": "https://www.jwu.ac.jp/unv/academics/integrated_arts_and_social_sciences/humanities_and_cultures/index.html"
+     }
+    ]
    },
    "admissions": {
     "border": {
@@ -31063,7 +31127,7 @@
    "cross_features": [
     {
      "field": "思想、芸術",
-     "departments_with_field": 64,
+     "departments_with_field": 66,
      "concepts": [
       "representation-culture"
      ]
@@ -31110,6 +31174,12 @@
       "kind": "新設",
       "target": "国際文化学部",
       "source_url": "https://www.jwu.ac.jp/unv/academics/index.html"
+     },
+     {
+      "year": 2023,
+      "kind": "募集停止",
+      "target": "文化学科（国際文化学部 国際文化学科に移行）",
+      "source_url": "https://www.jwu.ac.jp/unv/academics/integrated_arts_and_social_sciences/humanities_and_cultures/index.html"
      }
     ]
    },
@@ -31291,7 +31361,9 @@
    "department": "文化人類学メジャー",
    "year": 2026,
    "status": "required",
-   "group_base": [],
+   "group_base": [
+    "seminar"
+   ],
    "features": [
     "cultural-anthropology"
    ],
@@ -31305,7 +31377,6 @@
    "standard_type": false,
    "shared_with_some": [
     "english-required",
-    "seminar",
     "area-studies-intro"
    ],
    "required": [
@@ -31545,7 +31616,9 @@
    "department": "アメリカ研究メジャー",
    "year": 2026,
    "status": "required",
-   "group_base": [],
+   "group_base": [
+    "seminar"
+   ],
    "features": [],
    "features_from_core": [],
    "cross_features": [],
@@ -31553,7 +31626,6 @@
    "standard_type": true,
    "shared_with_some": [
     "english-required",
-    "seminar",
     "intl-society",
     "area-studies-intro"
    ],
@@ -31793,7 +31865,9 @@
    "department": "アジア研究メジャー",
    "year": 2026,
    "status": "required",
-   "group_base": [],
+   "group_base": [
+    "seminar"
+   ],
    "features": [],
    "features_from_core": [],
    "cross_features": [],
@@ -31801,7 +31875,6 @@
    "standard_type": true,
    "shared_with_some": [
     "english-required",
-    "seminar",
     "intl-society",
     "area-studies-intro"
    ],
@@ -33793,7 +33866,7 @@
    "cross_features": [
     {
      "field": "社会システム工学、安全工学、防災工学",
-     "departments_with_field": 23,
+     "departments_with_field": 24,
      "concepts": [
       "or"
      ]
@@ -34080,14 +34153,14 @@
     },
     {
      "field": "社会学",
-     "departments_with_field": 46,
+     "departments_with_field": 48,
      "concepts": [
       "social-science"
      ]
     },
     {
      "field": "経済学、経営学",
-     "departments_with_field": 76,
+     "departments_with_field": 80,
      "concepts": [
       "social-science"
      ]
@@ -34570,7 +34643,7 @@
    "cross_features": [
     {
      "field": "思想、芸術",
-     "departments_with_field": 64,
+     "departments_with_field": 66,
      "concepts": [
       "design-thinking"
      ]
@@ -35380,14 +35453,14 @@
    "cross_features": [
     {
      "field": "解析学、応用数学",
-     "departments_with_field": 95,
+     "departments_with_field": 100,
      "concepts": [
       "actuarial"
      ]
     },
     {
      "field": "情報科学、情報工学",
-     "departments_with_field": 124,
+     "departments_with_field": 129,
      "concepts": [
       "ict"
      ]
@@ -35600,7 +35673,7 @@
    "cross_features": [
     {
      "field": "解析学、応用数学",
-     "departments_with_field": 95,
+     "departments_with_field": 100,
      "concepts": [
       "math"
      ]
@@ -35850,7 +35923,7 @@
    "cross_features": [
     {
      "field": "解析学、応用数学",
-     "departments_with_field": 95,
+     "departments_with_field": 100,
      "concepts": [
       "math"
      ]
@@ -36063,21 +36136,21 @@
    "cross_features": [
     {
      "field": "環境保全対策",
-     "departments_with_field": 18,
+     "departments_with_field": 19,
      "concepts": [
       "environment"
      ]
     },
     {
      "field": "地理学、文化人類学、民俗学",
-     "departments_with_field": 46,
+     "departments_with_field": 47,
      "concepts": [
       "development"
      ]
     },
     {
      "field": "社会学",
-     "departments_with_field": 46,
+     "departments_with_field": 48,
      "concepts": [
       "social-policy"
      ]
@@ -36376,7 +36449,7 @@
     },
     {
      "field": "地理学、文化人類学、民俗学",
-     "departments_with_field": 46,
+     "departments_with_field": 47,
      "concepts": [
       "geography"
      ]
@@ -36576,7 +36649,7 @@
    "cross_features": [
     {
      "field": "環境保全対策",
-     "departments_with_field": 18,
+     "departments_with_field": 19,
      "concepts": [
       "environment"
      ]
@@ -36589,10 +36662,10 @@
      ]
     },
     {
-     "field": "社会学",
-     "departments_with_field": 46,
+     "field": "政治学",
+     "departments_with_field": 47,
      "concepts": [
-      "social-policy"
+      "public-admin"
      ]
     }
    ],
@@ -36786,7 +36859,7 @@
    "cross_features": [
     {
      "field": "社会学",
-     "departments_with_field": 46,
+     "departments_with_field": 48,
      "concepts": [
       "social-policy"
      ]
@@ -37162,14 +37235,14 @@
    "cross_features": [
     {
      "field": "地理学、文化人類学、民俗学",
-     "departments_with_field": 46,
+     "departments_with_field": 47,
      "concepts": [
       "geography"
      ]
     },
     {
      "field": "情報科学、情報工学",
-     "departments_with_field": 124,
+     "departments_with_field": 129,
      "concepts": [
       "ict"
      ]
@@ -37538,7 +37611,7 @@
    "cross_features": [
     {
      "field": "地理学、文化人類学、民俗学",
-     "departments_with_field": 46,
+     "departments_with_field": 47,
      "concepts": [
       "development",
       "area-economy"
@@ -37906,23 +37979,23 @@
    "cross_features": [
     {
      "field": "社会医学、看護学",
-     "departments_with_field": 14,
+     "departments_with_field": 15,
      "concepts": [
       "health-econ"
      ]
     },
     {
      "field": "環境保全対策",
-     "departments_with_field": 18,
+     "departments_with_field": 19,
      "concepts": [
       "environment"
      ]
     },
     {
-     "field": "社会学",
-     "departments_with_field": 46,
+     "field": "政治学",
+     "departments_with_field": 47,
      "concepts": [
-      "social-policy"
+      "public-admin"
      ]
     }
    ],
@@ -38291,14 +38364,14 @@
     },
     {
      "field": "思想、芸術",
-     "departments_with_field": 64,
+     "departments_with_field": 66,
      "concepts": [
       "politics"
      ]
     },
     {
      "field": "解析学、応用数学",
-     "departments_with_field": 95,
+     "departments_with_field": 100,
      "concepts": [
       "math"
      ]
@@ -38524,14 +38597,14 @@
     },
     {
      "field": "環境保全対策",
-     "departments_with_field": 18,
+     "departments_with_field": 19,
      "concepts": [
       "environment"
      ]
     },
     {
      "field": "地理学、文化人類学、民俗学",
-     "departments_with_field": 46,
+     "departments_with_field": 47,
      "concepts": [
       "development"
      ]
@@ -38807,7 +38880,7 @@
    "cross_features": [
     {
      "field": "解析学、応用数学",
-     "departments_with_field": 95,
+     "departments_with_field": 100,
      "concepts": [
       "math"
      ]
@@ -39091,14 +39164,14 @@
    "cross_features": [
     {
      "field": "地理学、文化人類学、民俗学",
-     "departments_with_field": 46,
+     "departments_with_field": 47,
      "concepts": [
       "geography"
      ]
     },
     {
      "field": "情報科学、情報工学",
-     "departments_with_field": 124,
+     "departments_with_field": 129,
      "concepts": [
       "ict"
      ]
@@ -39359,7 +39432,7 @@
    "cross_features": [
     {
      "field": "地理学、文化人類学、民俗学",
-     "departments_with_field": 46,
+     "departments_with_field": 47,
      "concepts": [
       "development"
      ]
@@ -39373,7 +39446,7 @@
     },
     {
      "field": "思想、芸術",
-     "departments_with_field": 64,
+     "departments_with_field": 66,
      "concepts": [
       "politics"
      ]
@@ -39695,7 +39768,7 @@
    "cross_features": [
     {
      "field": "情報科学、情報工学",
-     "departments_with_field": 124,
+     "departments_with_field": 129,
      "concepts": [
       "ict"
      ]
@@ -40121,7 +40194,7 @@
    "cross_features": [
     {
      "field": "情報科学、情報工学",
-     "departments_with_field": 124,
+     "departments_with_field": 129,
      "concepts": [
       "ict"
      ]
@@ -40313,20 +40386,42 @@
    "faculty": "経済学部",
    "department": "経済学科",
    "year": 2027,
-   "status": "no_data",
-   "group_base": [],
+   "status": "weak_only",
+   "group_base": [
+    "macro",
+    "micro"
+   ],
    "features": [],
    "features_from_core": [],
-   "cross_features": [],
-   "weak_features": [],
+   "cross_features": [
+    {
+     "field": "社会学",
+     "departments_with_field": 48,
+     "concepts": [
+      "household-economics",
+      "social-policy"
+     ]
+    }
+   ],
+   "weak_features": [
+    "labor",
+    "social-policy",
+    "household-economics",
+    "seminar-thesis"
+   ],
    "standard_type": null,
-   "shared_with_some": [],
-   "required": [],
+   "shared_with_some": [
+    "accounting-finance"
+   ],
+   "required": [
+    "全員が3年次からゼミに所属し、卒業論文を書く（教育課程編成方針）",
+    "専門科目は「経済」「経営・起業」「生活・公共」の3領域。選択必修は領域ごとに履修条件がある"
+   ],
    "core_source": null,
    "research_focus": [],
    "national_top10": [],
-   "note": "2027年開設予定。必修科目の一覧は未公開（公式の学部ページに領域の説明のみ）。",
-   "source_url": "https://www.jwu.ac.jp/unv/academics/economics/index.html",
+   "note": "2027年度開設。カリキュラム紹介PDF（2026年7月版）の◎必修・★選択必修の記号を科目に対応づけて読めなかったため、専門領域・授業例として登録。大学サイトの開講科目一覧は準備中。",
+   "source_url": "https://www.jwu-economics.jp/faculty/education/curriculum/",
    "faculty_page": "https://www.jwu.ac.jp/unv/academics/economics/index.html",
    "researcher_search": [],
    "basic": {
@@ -40593,7 +40688,7 @@
    "cross_features": [
     {
      "field": "社会学",
-     "departments_with_field": 46,
+     "departments_with_field": 48,
      "concepts": [
       "household-economics"
      ]
@@ -42611,15 +42706,15 @@
    "cross_features": [
     {
      "field": "文学、言語学",
-     "departments_with_field": 78,
+     "departments_with_field": 80,
      "concepts": [
       "children-culture"
      ]
     }
    ],
    "weak_features": [
-    "child-studies",
     "childcare-training",
+    "child-studies",
     "children-culture"
    ],
    "standard_type": null,
@@ -42999,22 +43094,36 @@
    "faculty": "人間科学部（仮称）",
    "department": "人間発達学科（仮称）",
    "year": null,
-   "status": "no_data",
+   "status": "weak_only",
    "group_base": [],
    "features": [],
    "features_from_core": [],
-   "cross_features": [],
-   "weak_features": [],
+   "cross_features": [
+    {
+     "field": "文学、言語学",
+     "departments_with_field": 80,
+     "concepts": [
+      "children-culture"
+     ]
+    }
+   ],
+   "weak_features": [
+    "child-studies",
+    "children-culture"
+   ],
    "standard_type": null,
    "shared_with_some": [],
-   "required": [],
+   "required": [
+    "特徴的な科目として紹介: フィールドワーク演習、世界の教育と多文化理解、絵本と出版文化",
+    "児童学を基盤に、保育・教育・福祉・文化・環境を横断する"
+   ],
    "core_source": null,
    "research_focus": [
     "教育学およびその関連分野"
    ],
    "national_top10": [],
-   "note": "学部のカリキュラムページがJavaScriptで表示され、科目一覧を取得できなかった。人間科学部（仮称）は設置予定で未公開。",
-   "source_url": null,
+   "note": "2028年4月開設構想中。必修の一覧は未公開。学部の特設サイトの紹介科目だけを授業例として登録。",
+   "source_url": "https://www3.jwu.ac.jp/fc/public/unv/human_sciences/",
    "faculty_page": "https://www.jwu.ac.jp/unv/academics/human_sciences/index.html",
    "researcher_search": [],
    "basic": {
@@ -43030,10 +43139,10 @@
     "retrieved": "2026-12-20",
     "reorganizations": [
      {
-      "year": null,
+      "year": 2028,
       "kind": "設置構想中",
       "target": "ファッションデザイン学部（仮称）、人間科学部（仮称）",
-      "source_url": "https://www.jwu.ac.jp/unv/academics/index.html"
+      "source_url": "https://www.jwu.ac.jp/unv/academics/human_sciences/index.html"
      }
     ]
    },
@@ -44018,7 +44127,7 @@
     },
     {
      "field": "社会システム工学、安全工学、防災工学",
-     "departments_with_field": 23,
+     "departments_with_field": 24,
      "concepts": [
       "ethics"
      ]
@@ -44530,7 +44639,14 @@
     "unit_note": null,
     "faculty_list_source": "https://www.tus.ac.jp/about/digest/",
     "retrieved": "2026-12-20",
-    "reorganizations": []
+    "reorganizations": [
+     {
+      "year": 2023,
+      "kind": "募集停止",
+      "target": "応用物理学科（先進工学部 物理工学科に改組）",
+      "source_url": "https://www.tus.ac.jp/academics/faculty/sciencedivision1/applied_physics/"
+     }
+    ]
    },
    "admissions": {
     "border": {
@@ -44697,7 +44813,7 @@
    "cross_features": [
     {
      "field": "思想、芸術",
-     "departments_with_field": 64,
+     "departments_with_field": 66,
      "concepts": [
       "design-thinking"
      ]
@@ -44748,7 +44864,14 @@
     "unit_note": null,
     "faculty_list_source": "https://www.tus.ac.jp/about/digest/",
     "retrieved": "2026-12-20",
-    "reorganizations": []
+    "reorganizations": [
+     {
+      "year": 2023,
+      "kind": "募集停止",
+      "target": "応用物理学科（先進工学部 物理工学科に改組）",
+      "source_url": "https://www.tus.ac.jp/academics/faculty/sciencedivision1/applied_physics/"
+     }
+    ]
    },
    "admissions": {
     "border": {
@@ -45918,7 +46041,7 @@
    "cross_features": [
     {
      "field": "社会システム工学、安全工学、防災工学",
-     "departments_with_field": 23,
+     "departments_with_field": 24,
      "concepts": [
       "ethics"
      ]
@@ -47731,14 +47854,14 @@
    "cross_features": [
     {
      "field": "解析学、応用数学",
-     "departments_with_field": 95,
+     "departments_with_field": 100,
      "concepts": [
       "data-science-required"
      ]
     },
     {
      "field": "情報科学、情報工学",
-     "departments_with_field": 124,
+     "departments_with_field": 129,
      "concepts": [
       "programming-required",
       "data-science-required"
@@ -47973,7 +48096,7 @@
     },
     {
      "field": "遺伝学、進化生物学、生態学、人類学",
-     "departments_with_field": 10,
+     "departments_with_field": 11,
      "concepts": [
       "biodiversity"
      ]
@@ -48651,7 +48774,7 @@
     },
     {
      "field": "遺伝学、進化生物学、生態学、人類学",
-     "departments_with_field": 10,
+     "departments_with_field": 11,
      "concepts": [
       "biodiversity"
      ]
@@ -49844,7 +49967,7 @@
     },
     {
      "field": "思想、芸術",
-     "departments_with_field": 64,
+     "departments_with_field": 66,
      "concepts": [
       "cultural-history"
      ]
@@ -51896,7 +52019,7 @@
    "cross_features": [
     {
      "field": "心理学",
-     "departments_with_field": 35,
+     "departments_with_field": 37,
      "concepts": [
       "comm-theory"
      ]
@@ -52514,7 +52637,7 @@
    "cross_features": [
     {
      "field": "心理学",
-     "departments_with_field": 35,
+     "departments_with_field": 37,
      "concepts": [
       "comm-theory"
      ]
@@ -52807,7 +52930,7 @@
    "cross_features": [
     {
      "field": "心理学",
-     "departments_with_field": 35,
+     "departments_with_field": 37,
      "concepts": [
       "intercultural",
       "comm-theory"
@@ -55443,15 +55566,15 @@
      ]
     },
     {
-     "field": "社会学",
-     "departments_with_field": 46,
+     "field": "政治学",
+     "departments_with_field": 47,
      "concepts": [
       "civics-intro"
      ]
     },
     {
-     "field": "政治学",
-     "departments_with_field": 47,
+     "field": "社会学",
+     "departments_with_field": 48,
      "concepts": [
       "civics-intro"
      ]
@@ -57062,7 +57185,7 @@
    "cross_features": [
     {
      "field": "文学、言語学",
-     "departments_with_field": 78,
+     "departments_with_field": 80,
      "concepts": [
       "archives"
      ]
@@ -57218,7 +57341,7 @@
    "cross_features": [
     {
      "field": "思想、芸術",
-     "departments_with_field": 64,
+     "departments_with_field": 66,
      "concepts": [
       "folklore-religion"
      ]
@@ -57749,15 +57872,7 @@
    "group_base": [],
    "features": [],
    "features_from_core": [],
-   "cross_features": [
-    {
-     "field": "思想、芸術",
-     "departments_with_field": 64,
-     "concepts": [
-      "apparel-design"
-     ]
-    }
-   ],
+   "cross_features": [],
    "weak_features": [
     "apparel-design",
     "clothing-culture",
@@ -58136,20 +58251,37 @@
    "faculty": "ファッションデザイン学部（仮称）",
    "department": "ファッションデザイン学科（仮称）",
    "year": null,
-   "status": "no_data",
+   "status": "weak_only",
    "group_base": [],
    "features": [],
    "features_from_core": [],
-   "cross_features": [],
-   "weak_features": [],
+   "cross_features": [
+    {
+     "field": "経済学、経営学",
+     "departments_with_field": 80,
+     "concepts": [
+      "fashion-business"
+     ]
+    }
+   ],
+   "weak_features": [
+    "fashion-business",
+    "apparel-design",
+    "clothing-culture",
+    "kansei-ergonomics",
+    "textile-materials"
+   ],
    "standard_type": null,
    "shared_with_some": [],
-   "required": [],
+   "required": [
+    "初年度にデザイン・テキスタイル・アート・ビジネスの4分野の基礎を学ぶ",
+    "科目例: 繊維材料学、西洋服飾文化史、染織文化史、アパレル設計・生産論、基礎感性工学、衣環境学、ファッションビジネス、マーケティング、消費科学、ファッション専門英語"
+   ],
    "core_source": null,
    "research_focus": [],
    "national_top10": [],
-   "note": "学部のカリキュラムページがJavaScriptで表示され、科目一覧を取得できなかった。ファッションデザイン学部（仮称）は設置予定で未公開。",
-   "source_url": null,
+   "note": "2028年4月開設構想中。必修の一覧は未公開。学部の特設サイトの紹介科目を授業例として登録。",
+   "source_url": "https://www3.jwu.ac.jp/fc/public/unv/fashion_design/",
    "faculty_page": "https://www.jwu.ac.jp/unv/academics/fashion_design/index.html",
    "researcher_search": [],
    "basic": {
@@ -58164,10 +58296,10 @@
     "retrieved": "2026-12-20",
     "reorganizations": [
      {
-      "year": null,
+      "year": 2028,
       "kind": "設置構想中",
       "target": "ファッションデザイン学部（仮称）、人間科学部（仮称）",
-      "source_url": "https://www.jwu.ac.jp/unv/academics/index.html"
+      "source_url": "https://www.jwu.ac.jp/unv/academics/human_sciences/index.html"
      }
     ]
    },
@@ -58807,7 +58939,7 @@
    "cross_features": [
     {
      "field": "情報科学、情報工学",
-     "departments_with_field": 124,
+     "departments_with_field": 129,
      "concepts": [
       "info-processing"
      ]
@@ -59477,7 +59609,7 @@
    "cross_features": [
     {
      "field": "教育学",
-     "departments_with_field": 14,
+     "departments_with_field": 15,
      "concepts": [
       "education"
      ]
@@ -59491,7 +59623,7 @@
     },
     {
      "field": "心理学",
-     "departments_with_field": 35,
+     "departments_with_field": 37,
      "concepts": [
       "psychology"
      ]
@@ -59716,14 +59848,14 @@
     },
     {
      "field": "心理学",
-     "departments_with_field": 35,
+     "departments_with_field": 37,
      "concepts": [
       "psychology"
      ]
     },
     {
      "field": "社会学",
-     "departments_with_field": 46,
+     "departments_with_field": 48,
      "concepts": [
       "sociology"
      ]
@@ -60656,7 +60788,7 @@
    "cross_features": [
     {
      "field": "電気電子工学",
-     "departments_with_field": 39,
+     "departments_with_field": 40,
      "concepts": [
       "electrical-basics"
      ]
@@ -60924,14 +61056,14 @@
    "cross_features": [
     {
      "field": "応用情報学",
-     "departments_with_field": 34,
+     "departments_with_field": 36,
      "concepts": [
       "media"
      ]
     },
     {
      "field": "電気電子工学",
-     "departments_with_field": 39,
+     "departments_with_field": 40,
      "concepts": [
       "electrical-basics",
       "signal"
@@ -61195,7 +61327,7 @@
     "career",
     "hci",
     "media",
-    "pbl"
+    "robotics"
    ],
    "features_from_core": [],
    "cross_features": [
@@ -61208,14 +61340,14 @@
     },
     {
      "field": "応用情報学",
-     "departments_with_field": 34,
+     "departments_with_field": 36,
      "concepts": [
       "media"
      ]
     },
     {
      "field": "心理学",
-     "departments_with_field": 35,
+     "departments_with_field": 37,
      "concepts": [
       "hci"
      ]
@@ -62034,22 +62166,20 @@
     "programming"
    ],
    "features": [
-    "pbl",
-    "stats",
-    "colloquium"
+    "pbl"
    ],
-   "features_from_core": [
-    "colloquium"
-   ],
+   "features_from_core": [],
    "cross_features": [],
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": [
+    "stats",
     "intro-overview",
     "computer-arch",
     "discrete-math",
     "info-lab",
-    "math-basics"
+    "math-basics",
+    "colloquium"
    ],
    "required": [
     "基幹基礎（必修）: 線形代数1・2及び演習、解析学1・2及び演習、情報数学及び演習、確率統計1、統計的方法及び演習1、計算機概論、プログラミング基礎1A・1B、情報理工学概論、データサイエンス概論、計測実験",
@@ -62085,6 +62215,18 @@
       "kind": "新設",
       "target": "創域情報学部 情報理工学科",
       "source_url": "https://www.tus.ac.jp/reorganization/2026/"
+     },
+     {
+      "year": 2026,
+      "kind": "募集停止",
+      "target": "情報計算科学科（創域情報学部 情報理工学科の開設に伴う）",
+      "source_url": "https://www.tus.ac.jp/academics/faculty/sciencetechnology/information_sciences/"
+     },
+     {
+      "year": 2026,
+      "kind": "募集停止",
+      "target": "経営システム工学科（創域情報学部 情報理工学科の開設に伴う）",
+      "source_url": "https://www.tus.ac.jp/academics/faculty/sciencetechnology/industrial_administration/"
      }
     ]
    },
@@ -62178,16 +62320,16 @@
     "career",
     "os-systems",
     "network",
-    "software-eng",
-    "stats"
+    "software-eng"
    ],
    "features_from_core": [],
    "cross_features": [],
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": [
-    "intro-overview",
+    "stats",
     "algorithms",
+    "intro-overview",
     "computer-arch",
     "physics-chem-basics",
     "discrete-math",
@@ -62229,7 +62371,14 @@
     "unit_note": null,
     "faculty_list_source": "https://www.tus.ac.jp/about/digest/",
     "retrieved": "2026-12-20",
-    "reorganizations": []
+    "reorganizations": [
+     {
+      "year": 2023,
+      "kind": "募集停止",
+      "target": "応用物理学科（先進工学部 物理工学科に改組）",
+      "source_url": "https://www.tus.ac.jp/academics/faculty/sciencedivision1/applied_physics/"
+     }
+    ]
    },
    "admissions": {
     "border": {
@@ -62377,24 +62526,41 @@
    "university_name": "東京理科大学",
    "faculty": "創域理工学部",
    "department": "情報計算科学科",
-   "year": null,
-   "status": "no_data",
-   "group_base": [],
-   "features": [],
+   "year": 2025,
+   "status": "required",
+   "group_base": [
+    "seminar-thesis",
+    "programming"
+   ],
+   "features": [
+    "pbl",
+    "colloquium"
+   ],
    "features_from_core": [],
    "cross_features": [],
    "weak_features": [],
-   "standard_type": null,
-   "shared_with_some": [],
-   "required": [],
+   "standard_type": false,
+   "shared_with_some": [
+    "stats",
+    "intro-overview",
+    "physics-chem-basics",
+    "discrete-math",
+    "info-lab",
+    "math-basics"
+   ],
+   "required": [
+    "専門基礎（必修）: 解析学1・2及び演習、線形代数1・2及び演習、情報数学1A・1B及び演習、計算機科学入門及び演習",
+    "関連専門基礎（必修）: 物理学1・2、物理学実験A・B、化学、化学実験",
+    "専門必修: 情報数学2A及び演習、確率論1及び演習、計算機科学基礎実験、計算機科学基礎演習、計算機科学応用演習、プロジェクト実験、情報科学コロキューム1・2、情報科学ゼミナール、卒業研究"
+   ],
    "core_source": null,
    "research_focus": [
     "情報科学、情報工学およびその関連分野",
     "人間情報学およびその関連分野"
    ],
    "national_top10": [],
-   "note": "2026年度の科目系統図に掲載がない（2025年度の創域情報学部の開設で改組されたとみられる）。要確認。",
-   "source_url": null,
+   "note": "創域理工学部。2025年度の科目系統図から。2026年4月から募集停止（創域情報学部 情報理工学科が開設）。",
+   "source_url": "https://www.tus.ac.jp/academics/subject_system/files/riko_info_fac_system_2025.pdf",
    "faculty_page": "https://www.tus.ac.jp/academics/faculty/sciencetechnology/",
    "researcher_search": [],
    "basic": {
@@ -62416,7 +62582,14 @@
     "unit_note": null,
     "faculty_list_source": "https://www.tus.ac.jp/about/digest/",
     "retrieved": "2026-12-20",
-    "reorganizations": []
+    "reorganizations": [
+     {
+      "year": 2026,
+      "kind": "募集停止",
+      "target": "情報計算科学科（創域情報学部 情報理工学科の開設に伴う）",
+      "source_url": "https://www.tus.ac.jp/academics/faculty/sciencetechnology/information_sciences/"
+     }
+    ]
    },
    "admissions": {
     "border": {
@@ -62469,14 +62642,14 @@
     "programming"
    ],
    "features": [
-    "pbl",
-    "electrical-basics"
+    "electrical-basics",
+    "pbl"
    ],
    "features_from_core": [],
    "cross_features": [
     {
      "field": "電気電子工学",
-     "departments_with_field": 39,
+     "departments_with_field": 40,
      "concepts": [
       "electrical-basics"
      ]
@@ -62718,14 +62891,14 @@
     },
     {
      "field": "社会システム工学、安全工学、防災工学",
-     "departments_with_field": 23,
+     "departments_with_field": 24,
      "concepts": [
       "ethics"
      ]
     },
     {
      "field": "電気電子工学",
-     "departments_with_field": 39,
+     "departments_with_field": 40,
      "concepts": [
       "control"
      ]
@@ -63270,14 +63443,14 @@
    "cross_features": [
     {
      "field": "応用情報学",
-     "departments_with_field": 34,
+     "departments_with_field": 36,
      "concepts": [
       "media"
      ]
     },
     {
      "field": "心理学",
-     "departments_with_field": 35,
+     "departments_with_field": 37,
      "concepts": [
       "hci"
      ]
@@ -63837,14 +64010,14 @@
     },
     {
      "field": "応用情報学",
-     "departments_with_field": 34,
+     "departments_with_field": 36,
      "concepts": [
       "media"
      ]
     },
     {
      "field": "心理学",
-     "departments_with_field": 35,
+     "departments_with_field": 37,
      "concepts": [
       "hci"
      ]
@@ -63853,8 +64026,9 @@
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": [
-    "intro-overview",
+    "stats",
     "algorithms",
+    "intro-overview",
     "computer-arch",
     "physics-chem-basics",
     "discrete-math",
@@ -64121,7 +64295,7 @@
    "cross_features": [
     {
      "field": "電気電子工学",
-     "departments_with_field": 39,
+     "departments_with_field": 40,
      "concepts": [
       "electrical-basics",
       "control"
@@ -64408,7 +64582,7 @@
    "cross_features": [
     {
      "field": "応用情報学",
-     "departments_with_field": 34,
+     "departments_with_field": 36,
      "concepts": [
       "media",
       "social-info"
@@ -64416,7 +64590,7 @@
     },
     {
      "field": "文学、言語学",
-     "departments_with_field": 78,
+     "departments_with_field": 80,
      "concepts": [
       "social-info"
      ]
@@ -64425,8 +64599,8 @@
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": [
-    "intro-overview",
     "algorithms",
+    "intro-overview",
     "computer-arch",
     "physics-chem-basics",
     "discrete-math",
@@ -64697,7 +64871,6 @@
    ],
    "features": [
     "ai-ml",
-    "stats",
     "hci",
     "os-systems"
    ],
@@ -64708,7 +64881,7 @@
    "cross_features": [
     {
      "field": "心理学",
-     "departments_with_field": 35,
+     "departments_with_field": 37,
      "concepts": [
       "hci"
      ]
@@ -64720,8 +64893,9 @@
    ],
    "standard_type": false,
    "shared_with_some": [
-    "intro-overview",
+    "stats",
     "algorithms",
+    "intro-overview",
     "computer-arch",
     "discrete-math",
     "math-basics",
@@ -64937,7 +65111,6 @@
    ],
    "features": [
     "ai-ml",
-    "stats",
     "signal",
     "media"
    ],
@@ -64948,14 +65121,14 @@
    "cross_features": [
     {
      "field": "応用情報学",
-     "departments_with_field": 34,
+     "departments_with_field": 36,
      "concepts": [
       "media"
      ]
     },
     {
      "field": "電気電子工学",
-     "departments_with_field": 39,
+     "departments_with_field": 40,
      "concepts": [
       "signal"
      ]
@@ -64967,8 +65140,9 @@
    ],
    "standard_type": false,
    "shared_with_some": [
-    "intro-overview",
+    "stats",
     "algorithms",
+    "intro-overview",
     "computer-arch",
     "physics-chem-basics",
     "discrete-math",
@@ -65182,16 +65356,16 @@
    "features": [
     "pbl",
     "colloquium",
-    "network",
-    "stats"
+    "network"
    ],
    "features_from_core": [],
    "cross_features": [],
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": [
-    "intro-overview",
+    "stats",
     "algorithms",
+    "intro-overview",
     "computer-arch",
     "discrete-math",
     "info-lab"
@@ -65928,7 +66102,7 @@
    "cross_features": [
     {
      "field": "電気電子工学",
-     "departments_with_field": 39,
+     "departments_with_field": 40,
      "concepts": [
       "electrical-basics"
      ]
@@ -66565,7 +66739,7 @@
    "cross_features": [
     {
      "field": "電気電子工学",
-     "departments_with_field": 39,
+     "departments_with_field": 40,
      "concepts": [
       "signal",
       "electrical-basics"
@@ -67519,7 +67693,7 @@
    "cross_features": [
     {
      "field": "応用情報学",
-     "departments_with_field": 34,
+     "departments_with_field": 36,
      "concepts": [
       "media"
      ]
@@ -68375,14 +68549,14 @@
     },
     {
      "field": "心理学",
-     "departments_with_field": 35,
+     "departments_with_field": 37,
      "concepts": [
       "hci"
      ]
     },
     {
      "field": "電気電子工学",
-     "departments_with_field": 39,
+     "departments_with_field": 40,
      "concepts": [
       "control"
      ]
@@ -68664,7 +68838,7 @@
    "cross_features": [
     {
      "field": "電気電子工学",
-     "departments_with_field": 39,
+     "departments_with_field": 40,
      "concepts": [
       "signal"
      ]
@@ -69069,14 +69243,14 @@
    "cross_features": [
     {
      "field": "応用情報学",
-     "departments_with_field": 34,
+     "departments_with_field": 36,
      "concepts": [
       "social-info"
      ]
     },
     {
      "field": "文学、言語学",
-     "departments_with_field": 78,
+     "departments_with_field": 80,
      "concepts": [
       "culture-data",
       "social-info"
@@ -69681,7 +69855,7 @@
    "cross_features": [
     {
      "field": "情報科学、情報工学",
-     "departments_with_field": 124,
+     "departments_with_field": 129,
      "concepts": [
       "ict-literacy"
      ]
@@ -70673,7 +70847,7 @@
    "cross_features": [
     {
      "field": "地理学、文化人類学、民俗学",
-     "departments_with_field": 46,
+     "departments_with_field": 47,
      "concepts": [
       "japanese-culture",
       "comparative-culture"
@@ -71106,7 +71280,7 @@
    "cross_features": [
     {
      "field": "地理学、文化人類学、民俗学",
-     "departments_with_field": 46,
+     "departments_with_field": 47,
      "concepts": [
       "japanese-culture",
       "comparative-culture"
@@ -71977,7 +72151,7 @@
    "cross_features": [
     {
      "field": "文学、言語学",
-     "departments_with_field": 78,
+     "departments_with_field": 80,
      "concepts": [
       "english-intensive"
      ]
@@ -72243,7 +72417,7 @@
    "cross_features": [
     {
      "field": "環境保全対策",
-     "departments_with_field": 18,
+     "departments_with_field": 19,
      "concepts": [
       "environmental-law"
      ]
@@ -73119,13 +73293,6 @@
    "features_from_core": [],
    "cross_features": [
     {
-     "field": "社会学",
-     "departments_with_field": 46,
-     "concepts": [
-      "social-research"
-     ]
-    },
-    {
      "field": "政治学",
      "departments_with_field": 47,
      "concepts": [
@@ -73133,8 +73300,15 @@
      ]
     },
     {
+     "field": "社会学",
+     "departments_with_field": 48,
+     "concepts": [
+      "social-research"
+     ]
+    },
+    {
      "field": "経済学、経営学",
-     "departments_with_field": 76,
+     "departments_with_field": 80,
      "concepts": [
       "social-science-intro"
      ]
@@ -74224,17 +74398,17 @@
    ],
    "cross_features": [
     {
-     "field": "経済学、経営学",
-     "departments_with_field": 76,
+     "field": "文学、言語学",
+     "departments_with_field": 80,
      "concepts": [
-      "economics"
+      "english-intensive"
      ]
     },
     {
-     "field": "文学、言語学",
-     "departments_with_field": 78,
+     "field": "経済学、経営学",
+     "departments_with_field": 80,
      "concepts": [
-      "english-intensive"
+      "economics"
      ]
     }
    ],
@@ -75027,7 +75201,7 @@
     },
     {
      "field": "経済学、経営学",
-     "departments_with_field": 76,
+     "departments_with_field": 80,
      "concepts": [
       "economics"
      ]
@@ -75655,7 +75829,7 @@
    "cross_features": [
     {
      "field": "文学、言語学",
-     "departments_with_field": 78,
+     "departments_with_field": 80,
      "concepts": [
       "english-intensive"
      ]
@@ -75916,21 +76090,21 @@
    "cross_features": [
     {
      "field": "心理学",
-     "departments_with_field": 35,
+     "departments_with_field": 37,
      "concepts": [
       "human-sciences-intro"
      ]
     },
     {
      "field": "社会学",
-     "departments_with_field": 46,
+     "departments_with_field": 48,
      "concepts": [
       "human-sciences-intro"
      ]
     },
     {
      "field": "情報科学、情報工学",
-     "departments_with_field": 124,
+     "departments_with_field": 129,
      "concepts": [
       "data-literacy"
      ]
@@ -76708,7 +76882,7 @@
    "cross_features": [
     {
      "field": "地理学、文化人類学、民俗学",
-     "departments_with_field": 46,
+     "departments_with_field": 47,
      "concepts": [
       "global-studies-intro"
      ]
@@ -76970,14 +77144,14 @@
    "cross_features": [
     {
      "field": "思想、芸術",
-     "departments_with_field": 64,
+     "departments_with_field": 66,
      "concepts": [
       "thinking-processes"
      ]
     },
     {
      "field": "文学、言語学",
-     "departments_with_field": 78,
+     "departments_with_field": 80,
      "concepts": [
       "english-academic"
      ]
@@ -77132,7 +77306,7 @@
     },
     {
      "field": "思想、芸術",
-     "departments_with_field": 64,
+     "departments_with_field": 66,
      "concepts": [
       "science-communication",
       "science-ethics-elsi"
@@ -77140,7 +77314,7 @@
     },
     {
      "field": "情報科学、情報工学",
-     "departments_with_field": 124,
+     "departments_with_field": 129,
      "concepts": [
       "stats-ds"
      ]
@@ -77351,7 +77525,7 @@
    "cross_features": [
     {
      "field": "地理学、文化人類学、民俗学",
-     "departments_with_field": 46,
+     "departments_with_field": 47,
      "concepts": [
       "asia-study-abroad"
      ]
@@ -77662,7 +77836,7 @@
     },
     {
      "field": "情報科学、情報工学",
-     "departments_with_field": 124,
+     "departments_with_field": 129,
      "concepts": [
       "programming-required",
       "info-tech-basics"
@@ -77992,7 +78166,7 @@
    "cross_features": [
     {
      "field": "文学、言語学",
-     "departments_with_field": 78,
+     "departments_with_field": 80,
      "concepts": [
       "english-academic"
      ]
@@ -78172,17 +78346,17 @@
      ]
     },
     {
-     "field": "経済学、経営学",
-     "departments_with_field": 76,
+     "field": "文学、言語学",
+     "departments_with_field": 80,
      "concepts": [
-      "econ-issues-world"
+      "english-academic"
      ]
     },
     {
-     "field": "文学、言語学",
-     "departments_with_field": 78,
+     "field": "経済学、経営学",
+     "departments_with_field": 80,
      "concepts": [
-      "english-academic"
+      "econ-issues-world"
      ]
     }
    ],
@@ -78353,14 +78527,14 @@
    "cross_features": [
     {
      "field": "地理学、文化人類学、民俗学",
-     "departments_with_field": 46,
+     "departments_with_field": 47,
      "concepts": [
       "area-language"
      ]
     },
     {
      "field": "文学、言語学",
-     "departments_with_field": 78,
+     "departments_with_field": 80,
      "concepts": [
       "area-language"
      ]
@@ -78785,7 +78959,7 @@
    "cross_features": [
     {
      "field": "思想、芸術",
-     "departments_with_field": 64,
+     "departments_with_field": 66,
      "concepts": [
       "science-ethics-elsi"
      ]
@@ -79213,7 +79387,7 @@
     },
     {
      "field": "物性物理学",
-     "departments_with_field": 37,
+     "departments_with_field": 38,
      "concepts": [
       "integrated-seminar"
      ]
@@ -79637,7 +79811,7 @@
    "cross_features": [
     {
      "field": "地理学、文化人類学、民俗学",
-     "departments_with_field": 46,
+     "departments_with_field": 47,
      "concepts": [
       "global-studies-intro"
      ]
@@ -79651,7 +79825,7 @@
     },
     {
      "field": "思想、芸術",
-     "departments_with_field": 64,
+     "departments_with_field": 66,
      "concepts": [
       "christianity"
      ]
@@ -79906,7 +80080,7 @@
    "cross_features": [
     {
      "field": "教育学",
-     "departments_with_field": 14,
+     "departments_with_field": 15,
      "concepts": [
       "math-ed"
      ]
@@ -82618,7 +82792,7 @@
    "cross_features": [
     {
      "field": "文学、言語学",
-     "departments_with_field": 78,
+     "departments_with_field": 80,
      "concepts": [
       "second-language"
      ]
@@ -83559,7 +83733,7 @@
    "cross_features": [
     {
      "field": "情報科学、情報工学",
-     "departments_with_field": 124,
+     "departments_with_field": 129,
      "concepts": [
       "programming"
      ]
@@ -83819,7 +83993,7 @@
    "cross_features": [
     {
      "field": "思想、芸術",
-     "departments_with_field": 64,
+     "departments_with_field": 66,
      "concepts": [
       "design-thinking"
      ]
@@ -84286,7 +84460,7 @@
    "cross_features": [
     {
      "field": "情報科学、情報工学",
-     "departments_with_field": 124,
+     "departments_with_field": 129,
      "concepts": [
       "programming"
      ]
@@ -84558,7 +84732,7 @@
    "cross_features": [
     {
      "field": "情報科学、情報工学",
-     "departments_with_field": 124,
+     "departments_with_field": 129,
      "concepts": [
       "programming"
      ]
@@ -84607,7 +84781,14 @@
     "unit_note": null,
     "faculty_list_source": "https://www.tus.ac.jp/about/digest/",
     "retrieved": "2026-12-20",
-    "reorganizations": []
+    "reorganizations": [
+     {
+      "year": 2023,
+      "kind": "募集停止",
+      "target": "応用物理学科（先進工学部 物理工学科に改組）",
+      "source_url": "https://www.tus.ac.jp/academics/faculty/sciencedivision1/applied_physics/"
+     }
+    ]
    },
    "admissions": {
     "border": {
@@ -84777,7 +84958,7 @@
     },
     {
      "field": "情報科学、情報工学",
-     "departments_with_field": 124,
+     "departments_with_field": 129,
      "concepts": [
       "programming"
      ]
@@ -84996,7 +85177,7 @@
    "cross_features": [
     {
      "field": "社会システム工学、安全工学、防災工学",
-     "departments_with_field": 23,
+     "departments_with_field": 24,
      "concepts": [
       "ethics"
      ]
@@ -85263,7 +85444,7 @@
    "cross_features": [
     {
      "field": "情報科学、情報工学",
-     "departments_with_field": 124,
+     "departments_with_field": 129,
      "concepts": [
       "programming"
      ]
@@ -85534,7 +85715,7 @@
    "cross_features": [
     {
      "field": "情報科学、情報工学",
-     "departments_with_field": 124,
+     "departments_with_field": 129,
      "concepts": [
       "programming"
      ]
@@ -86266,7 +86447,7 @@
     },
     {
      "field": "社会システム工学、安全工学、防災工学",
-     "departments_with_field": 23,
+     "departments_with_field": 24,
      "concepts": [
       "ethics"
      ]
@@ -86493,7 +86674,7 @@
    "cross_features": [
     {
      "field": "思想、芸術",
-     "departments_with_field": 64,
+     "departments_with_field": 66,
      "concepts": [
       "design-thinking"
      ]
@@ -86730,7 +86911,7 @@
    "cross_features": [
     {
      "field": "情報科学、情報工学",
-     "departments_with_field": 124,
+     "departments_with_field": 129,
      "concepts": [
       "programming"
      ]
@@ -88295,7 +88476,7 @@
    "cross_features": [
     {
      "field": "応用情報学",
-     "departments_with_field": 34,
+     "departments_with_field": 36,
      "concepts": [
       "ai-bigdata"
      ]
@@ -88657,7 +88838,7 @@
    "cross_features": [
     {
      "field": "地理学、文化人類学、民俗学",
-     "departments_with_field": 46,
+     "departments_with_field": 47,
      "concepts": [
       "cross-cultural-health"
      ]
@@ -89147,7 +89328,7 @@
     },
     {
      "field": "応用情報学",
-     "departments_with_field": 34,
+     "departments_with_field": 36,
      "concepts": [
       "ai-bigdata"
      ]
@@ -90671,7 +90852,7 @@
    "cross_features": [
     {
      "field": "文学、言語学",
-     "departments_with_field": 78,
+     "departments_with_field": 80,
      "concepts": [
       "classical-language"
      ]
@@ -91135,7 +91316,7 @@
    "cross_features": [
     {
      "field": "解析学、応用数学",
-     "departments_with_field": 95,
+     "departments_with_field": 100,
      "concepts": [
       "logic"
      ]
@@ -91769,14 +91950,14 @@
      ]
     },
     {
-     "field": "遺伝学、進化生物学、生態学、人類学",
-     "departments_with_field": 10,
+     "field": "細胞生物学、発生生物学、植物生理学",
+     "departments_with_field": 11,
      "concepts": [
       "biology-track"
      ]
     },
     {
-     "field": "細胞生物学、発生生物学、植物生理学",
+     "field": "遺伝学、進化生物学、生態学、人類学",
      "departments_with_field": 11,
      "concepts": [
       "biology-track"
@@ -92144,7 +92325,7 @@
    "cross_features": [
     {
      "field": "電気電子工学",
-     "departments_with_field": 39,
+     "departments_with_field": 40,
      "concepts": [
       "electric-circuits"
      ]
@@ -92308,7 +92489,7 @@
    "cross_features": [
     {
      "field": "電気電子工学",
-     "departments_with_field": 39,
+     "departments_with_field": 40,
      "concepts": [
       "electric-circuits"
      ]
@@ -92973,6 +93154,12 @@
       "kind": "学科新設",
       "target": "理学部第一部 科学コミュニケーション学科",
       "source_url": "https://www.tus.ac.jp/reorganization/2026/"
+     },
+     {
+      "year": 2023,
+      "kind": "募集停止",
+      "target": "応用物理学科（先進工学部 物理工学科に改組）",
+      "source_url": "https://www.tus.ac.jp/academics/faculty/sciencedivision1/applied_physics/"
      }
     ]
    },
@@ -93121,21 +93308,41 @@
    "university_name": "東京理科大学",
    "faculty": "理学部第一部",
    "department": "応用物理学科",
-   "year": null,
-   "status": "no_data",
-   "group_base": [],
-   "features": [],
-   "features_from_core": [],
+   "year": 2022,
+   "status": "required",
+   "group_base": [
+    "seminar-thesis",
+    "phys-lab"
+   ],
+   "features": [
+    "chem-bio-basics"
+   ],
+   "features_from_core": [
+    "chem-bio-basics"
+   ],
    "cross_features": [],
    "weak_features": [],
-   "standard_type": null,
-   "shared_with_some": [],
-   "required": [],
-   "core_source": null,
+   "standard_type": false,
+   "shared_with_some": [
+    "mechanics",
+    "programming",
+    "em",
+    "quantum",
+    "stat-mech",
+    "math-physics"
+   ],
+   "required": [
+    "物理数学1A・1B、微積分学A・B、数学A・B、解析学A・B",
+    "基礎物理学実験A・B、物理学実験A・B、応用物理学実験A・B",
+    "力学1A・1B・2、電磁気学1A・1B・2、熱力学、量子力学1A・1B、統計力学A・B",
+    "コンピュータ基礎A・B、卒業研究（量子物理系、先端デバイス物理系、数理・統計物理系）",
+    "選択必修: 化学1・2、生物学1・2"
+   ],
+   "core_source": "https://www.tus.ac.jp/academics/subject_system/files/science_division1_applied_physics_system_2022.pdf",
    "research_focus": [],
    "national_top10": [],
-   "note": "2023年度から募集停止（先進工学部 物理工学科に改組）。集計から外した。",
-   "source_url": null,
+   "note": "2022年度の科目系統図（色分け）から。2023年度から募集停止（先進工学部 物理工学科に改組）。",
+   "source_url": "https://www.tus.ac.jp/academics/subject_system/files/science_division1_applied_physics_system_2022.pdf",
    "faculty_page": "https://www.tus.ac.jp/academics/faculty/sciencedivision1/",
    "researcher_search": [],
    "basic": {
@@ -93160,6 +93367,12 @@
       "kind": "学科新設",
       "target": "理学部第一部 科学コミュニケーション学科",
       "source_url": "https://www.tus.ac.jp/reorganization/2026/"
+     },
+     {
+      "year": 2023,
+      "kind": "募集停止",
+      "target": "応用物理学科（先進工学部 物理工学科に改組）",
+      "source_url": "https://www.tus.ac.jp/academics/faculty/sciencedivision1/applied_physics/"
      }
     ]
    },
@@ -93323,8 +93536,8 @@
    "standard_type": false,
    "shared_with_some": [
     "colloquium",
-    "mechanics",
     "analytical-mech",
+    "mechanics",
     "programming",
     "em",
     "quantum",
@@ -93557,7 +93770,14 @@
     "unit_note": null,
     "faculty_list_source": "https://www.tus.ac.jp/about/digest/",
     "retrieved": "2026-12-20",
-    "reorganizations": []
+    "reorganizations": [
+     {
+      "year": 2023,
+      "kind": "募集停止",
+      "target": "応用物理学科（先進工学部 物理工学科に改組）",
+      "source_url": "https://www.tus.ac.jp/academics/faculty/sciencedivision1/applied_physics/"
+     }
+    ]
    },
    "admissions": {
     "border": {
@@ -93760,7 +93980,14 @@
     "unit_note": null,
     "faculty_list_source": "https://www.tus.ac.jp/about/digest/",
     "retrieved": "2026-12-20",
-    "reorganizations": []
+    "reorganizations": [
+     {
+      "year": 2023,
+      "kind": "募集停止",
+      "target": "応用物理学科（先進工学部 物理工学科に改組）",
+      "source_url": "https://www.tus.ac.jp/academics/faculty/sciencedivision1/applied_physics/"
+     }
+    ]
    },
    "admissions": {
     "border": {
@@ -94387,8 +94614,8 @@
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": [
-    "mechanics",
     "analytical-mech",
+    "mechanics",
     "programming",
     "em",
     "quantum",
@@ -94838,8 +95065,8 @@
    "standard_type": false,
    "shared_with_some": [
     "colloquium",
-    "mechanics",
     "analytical-mech",
+    "mechanics",
     "programming",
     "em",
     "quantum",
@@ -97117,7 +97344,7 @@
    "cross_features": [
     {
      "field": "情報科学、情報工学",
-     "departments_with_field": 124,
+     "departments_with_field": 129,
      "concepts": [
       "stats"
      ]
@@ -97804,7 +98031,7 @@
    "cross_features": [
     {
      "field": "思想、芸術",
-     "departments_with_field": 64,
+     "departments_with_field": 66,
      "concepts": [
       "culture-policy"
      ]
@@ -98311,7 +98538,7 @@
    "cross_features": [
     {
      "field": "情報科学、情報工学",
-     "departments_with_field": 124,
+     "departments_with_field": 129,
      "concepts": [
       "info-science",
       "stats"
@@ -98831,7 +99058,7 @@
    "cross_features": [
     {
      "field": "情報科学、情報工学",
-     "departments_with_field": 124,
+     "departments_with_field": 129,
      "concepts": [
       "stats"
      ]
@@ -99336,7 +99563,7 @@
     },
     {
      "field": "環境保全対策",
-     "departments_with_field": 18,
+     "departments_with_field": 19,
      "concepts": [
       "coastal-policy"
      ]
@@ -99589,7 +99816,7 @@
    "cross_features": [
     {
      "field": "経済学、経営学",
-     "departments_with_field": 76,
+     "departments_with_field": 80,
      "concepts": [
       "economics",
       "stats"
@@ -99597,7 +99824,7 @@
     },
     {
      "field": "情報科学、情報工学",
-     "departments_with_field": 124,
+     "departments_with_field": 129,
      "concepts": [
       "stats"
      ]
@@ -99816,7 +100043,7 @@
    "cross_features": [
     {
      "field": "経済学、経営学",
-     "departments_with_field": 76,
+     "departments_with_field": 80,
      "concepts": [
       "economics",
       "stats",
@@ -99825,14 +100052,14 @@
     },
     {
      "field": "解析学、応用数学",
-     "departments_with_field": 95,
+     "departments_with_field": 100,
      "concepts": [
       "math"
      ]
     },
     {
      "field": "情報科学、情報工学",
-     "departments_with_field": 124,
+     "departments_with_field": 129,
      "concepts": [
       "stats"
      ]
@@ -100050,21 +100277,21 @@
    "cross_features": [
     {
      "field": "心理学",
-     "departments_with_field": 35,
+     "departments_with_field": 37,
      "concepts": [
       "sociology"
      ]
     },
     {
      "field": "社会学",
-     "departments_with_field": 46,
+     "departments_with_field": 48,
      "concepts": [
       "sociology"
      ]
     },
     {
      "field": "経済学、経営学",
-     "departments_with_field": 76,
+     "departments_with_field": 80,
      "concepts": [
       "economics"
      ]
@@ -100255,14 +100482,14 @@
    "cross_features": [
     {
      "field": "心理学",
-     "departments_with_field": 35,
+     "departments_with_field": 37,
      "concepts": [
       "sociology"
      ]
     },
     {
      "field": "社会学",
-     "departments_with_field": 46,
+     "departments_with_field": 48,
      "concepts": [
       "sociology"
      ]
@@ -101855,14 +102082,14 @@
    "cross_features": [
     {
      "field": "心理学",
-     "departments_with_field": 35,
+     "departments_with_field": 37,
      "concepts": [
       "sociology"
      ]
     },
     {
      "field": "社会学",
-     "departments_with_field": 46,
+     "departments_with_field": 48,
      "concepts": [
       "sociology"
      ]
@@ -103702,7 +103929,7 @@
     },
     {
      "field": "ブレインサイエンス",
-     "departments_with_field": 4,
+     "departments_with_field": 5,
      "concepts": [
       "brain-science"
      ]
@@ -103924,7 +104151,7 @@
    "cross_features": [
     {
      "field": "社会学",
-     "departments_with_field": 46,
+     "departments_with_field": 48,
      "concepts": [
       "community-psych",
       "social-work"
@@ -103933,8 +104160,7 @@
    ],
    "weak_features": [
     "community-psych",
-    "social-work",
-    "clinical-psych"
+    "social-work"
    ],
    "standard_type": false,
    "shared_with_some": [
@@ -104302,13 +104528,12 @@
    "features": [],
    "features_from_core": [],
    "cross_features": [],
-   "weak_features": [
-    "clinical-psych"
-   ],
+   "weak_features": [],
    "standard_type": null,
    "shared_with_some": [
     "research-methods",
-    "experiment"
+    "experiment",
+    "clinical-psych"
    ],
    "required": [
     "（必修の区別なし）科目一覧から: 心理学研究法、心理学実験、心理学中級演習、特別演習",
@@ -104580,22 +104805,27 @@
    "faculty": "人間科学部（仮称）",
    "department": "心理学科（仮称）",
    "year": null,
-   "status": "no_data",
+   "status": "weak_only",
    "group_base": [],
    "features": [],
    "features_from_core": [],
    "cross_features": [],
    "weak_features": [],
    "standard_type": null,
-   "shared_with_some": [],
-   "required": [],
+   "shared_with_some": [
+    "experiment",
+    "clinical-psych"
+   ],
+   "required": [
+    "特徴的な科目として紹介: 心理学実験Ⅰ（1年次）・Ⅱ（2年次）、人工知能（AI）と心理学、心理的アセスメント"
+   ],
    "core_source": null,
    "research_focus": [
     "心理学およびその関連分野"
    ],
    "national_top10": [],
-   "note": "2027年度開設予定の新学部で、公式ページにカリキュラムの科目一覧がまだない。",
-   "source_url": "https://www.jwu.ac.jp/unv/academics/human_sciences/index.html",
+   "note": "2028年4月開設構想中。必修の一覧は未公開。学部の特設サイトの紹介科目だけを授業例として登録。",
+   "source_url": "https://www3.jwu.ac.jp/fc/public/unv/human_sciences/",
    "faculty_page": "https://www.jwu.ac.jp/unv/academics/human_sciences/index.html",
    "researcher_search": [],
    "basic": {
@@ -104611,10 +104841,10 @@
     "retrieved": "2026-12-20",
     "reorganizations": [
      {
-      "year": null,
+      "year": 2028,
       "kind": "設置構想中",
       "target": "ファッションデザイン学部（仮称）、人間科学部（仮称）",
-      "source_url": "https://www.jwu.ac.jp/unv/academics/index.html"
+      "source_url": "https://www.jwu.ac.jp/unv/academics/human_sciences/index.html"
      }
     ]
    },
@@ -104656,7 +104886,7 @@
     },
     {
      "field": "ブレインサイエンス",
-     "departments_with_field": 4,
+     "departments_with_field": 5,
      "concepts": [
       "brain-science"
      ]
@@ -105110,7 +105340,7 @@
    "cross_features": [
     {
      "field": "心理学",
-     "departments_with_field": 35,
+     "departments_with_field": 37,
      "concepts": [
       "communication"
      ]
@@ -105632,14 +105862,14 @@
    "cross_features": [
     {
      "field": "心理学",
-     "departments_with_field": 35,
+     "departments_with_field": 37,
      "concepts": [
       "psychology"
      ]
     },
     {
      "field": "思想、芸術",
-     "departments_with_field": 64,
+     "departments_with_field": 66,
      "concepts": [
       "philosophy"
      ]
@@ -106174,7 +106404,7 @@
    "cross_features": [
     {
      "field": "心理学",
-     "departments_with_field": 35,
+     "departments_with_field": 37,
      "concepts": [
       "human-science"
      ]
@@ -106188,7 +106418,7 @@
     },
     {
      "field": "経済学、経営学",
-     "departments_with_field": 76,
+     "departments_with_field": 80,
      "concepts": [
       "social-science-intro"
      ]
@@ -106695,7 +106925,7 @@
    "cross_features": [
     {
      "field": "文学、言語学",
-     "departments_with_field": 78,
+     "departments_with_field": 80,
      "concepts": [
       "media"
      ]
@@ -107105,7 +107335,7 @@
    "cross_features": [
     {
      "field": "文学、言語学",
-     "departments_with_field": 78,
+     "departments_with_field": 80,
      "concepts": [
       "media"
      ]
@@ -107335,14 +107565,14 @@
     },
     {
      "field": "経済学、経営学",
-     "departments_with_field": 76,
+     "departments_with_field": 80,
      "concepts": [
       "social-science-intro"
      ]
     },
     {
      "field": "情報科学、情報工学",
-     "departments_with_field": 124,
+     "departments_with_field": 129,
      "concepts": [
       "stats"
      ]
@@ -107645,7 +107875,7 @@
     },
     {
      "field": "経済学、経営学",
-     "departments_with_field": 76,
+     "departments_with_field": 80,
      "concepts": [
       "social-science-intro"
      ]
@@ -108099,14 +108329,14 @@
    "cross_features": [
     {
      "field": "心理学",
-     "departments_with_field": 35,
+     "departments_with_field": 37,
      "concepts": [
       "communication"
      ]
     },
     {
      "field": "文学、言語学",
-     "departments_with_field": 78,
+     "departments_with_field": 80,
      "concepts": [
       "media"
      ]
@@ -108616,7 +108846,7 @@
    "cross_features": [
     {
      "field": "教育学",
-     "departments_with_field": 14,
+     "departments_with_field": 15,
      "concepts": [
       "child-studies"
      ]
@@ -109369,21 +109599,50 @@
    "university_name": "中央大学",
    "faculty": "スポーツ情報学部",
    "department": "スポーツ情報学部（学科区分なし）",
-   "year": null,
-   "status": "no_data",
+   "year": 2027,
+   "status": "required",
    "group_base": [],
-   "features": [],
+   "features": [
+    "math-basics",
+    "mgmt-econ",
+    "programming",
+    "sport-data",
+    "sport-business"
+   ],
    "features_from_core": [],
-   "cross_features": [],
+   "cross_features": [
+    {
+     "field": "解析学、応用数学",
+     "departments_with_field": 100,
+     "concepts": [
+      "math-basics"
+     ]
+    },
+    {
+     "field": "情報科学、情報工学",
+     "departments_with_field": 129,
+     "concepts": [
+      "sport-data",
+      "programming"
+     ]
+    }
+   ],
    "weak_features": [],
-   "standard_type": null,
+   "standard_type": false,
    "shared_with_some": [],
-   "required": [],
+   "required": [
+    "数理基礎: スポーツと数学、微分積分Ⅰと演習、線形代数Ⅰと演習",
+    "情報・データサイエンス基礎: デジタルコミュニケーションⅠ、アルゴリズムとプログラミングⅠ、スポーツデータ測定入門、スポーツと統計学、データサイエンス基礎技術Ⅰ・Ⅱ、AI・データサイエンス応用基礎",
+    "経営学・経済学基礎: 経営学、マーケティング論Ⅰ・Ⅱ、財務会計論、経営戦略論、ミクロ経済学",
+    "専門展開: 多変量解析Ⅰ・Ⅱ、スポーツテックとデータ活用、ビジネスデータサイエンス、スポーツビジネス論、スポーツマーケティング",
+    "基礎演習、専門演習A1・A2・B1・B2（2年間）",
+    "データサイエンスコースとスポーツビジネスコースのどちらかに1年次から所属"
+   ],
    "core_source": null,
    "research_focus": [],
    "national_top10": [],
-   "note": "2027年4月設置予定（届出）。公開資料で教育課程の必修科目を確認できなかった。",
-   "source_url": "https://www.chuo-u.ac.jp/media/public_info/public_info11_2025_11.pdf",
+   "note": "スポーツ情報学科。2027年4月開設。カリキュラム表の◎（両コース必修）から。3・4年次の専門演習は必修だが、卒業論文は選択（卒業論文か研究レポートにまとめる）ので「卒業論文が必修」のタグは付けない。",
+   "source_url": "https://www.chuo-u.ac.jp/uploads/2026/09/academics_faculties_sdb_guide_curriculum_01.pdf",
    "faculty_page": "https://www.chuo-u.ac.jp/academics/faculties/sdb/",
    "researcher_search": [],
    "basic": {
@@ -109396,10 +109655,10 @@
     "retrieved": "2026-12-20",
     "reorganizations": [
      {
-      "year": null,
+      "year": 2027,
       "kind": "新設",
       "target": "スポーツ情報学部",
-      "source_url": "https://www.chuo-u.ac.jp/academics/faculties/sdb/"
+      "source_url": "https://www.chuo-u.ac.jp/connect/aboutus/faculty/sdb/"
      }
     ]
    },
@@ -109687,20 +109946,12 @@
    "features": [
     "courses-tracks",
     "health-design",
-    "sport-business",
     "sport-practice-intro",
-    "sport-science-core"
+    "sport-science-core",
+    "sport-business"
    ],
    "features_from_core": [],
-   "cross_features": [
-    {
-     "field": "経済学、経営学",
-     "departments_with_field": 76,
-     "concepts": [
-      "sport-business"
-     ]
-    }
-   ],
+   "cross_features": [],
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": [],
@@ -109921,17 +110172,11 @@
     "human-factors",
     "production",
     "quality",
-    "management"
+    "management",
+    "colloquium"
    ],
    "features_from_core": [],
    "cross_features": [
-    {
-     "field": "材料力学、生産工学、設計工学",
-     "departments_with_field": 20,
-     "concepts": [
-      "production"
-     ]
-    },
     {
      "field": "人間情報学",
      "departments_with_field": 24,
@@ -109941,7 +110186,7 @@
     },
     {
      "field": "電気電子工学",
-     "departments_with_field": 39,
+     "departments_with_field": 40,
      "concepts": [
       "systems"
      ]
@@ -109950,13 +110195,10 @@
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": [
-    "colloquium",
-    "or",
-    "systems",
-    "info-systems",
     "intro-overview",
-    "stats",
-    "ie-lab"
+    "ie-lab",
+    "info-systems",
+    "stats"
    ],
    "required": [
     "創造理工リテラシー、経営システム工学総論、経営システム工学入門実験、システム基礎、情報数理基礎",
@@ -110104,41 +110346,30 @@
    "status": "required",
    "group_base": [],
    "features": [
-    "gatekeeping"
+    "gatekeeping",
+    "human-factors"
    ],
-   "features_from_core": [],
+   "features_from_core": [
+    "human-factors"
+   ],
    "cross_features": [
-    {
-     "field": "材料力学、生産工学、設計工学",
-     "departments_with_field": 20,
-     "concepts": [
-      "production"
-     ]
-    },
     {
      "field": "人間情報学",
      "departments_with_field": 24,
      "concepts": [
       "human-factors"
      ]
-    },
-    {
-     "field": "経済学、経営学",
-     "departments_with_field": 76,
-     "concepts": [
-      "management"
-     ]
     }
    ],
    "weak_features": [
     "human-factors",
-    "production"
+    "production",
+    "management"
    ],
    "standard_type": false,
    "shared_with_some": [
-    "physics-basics",
     "ie-lab",
-    "human-factors",
+    "physics-basics",
     "production",
     "management",
     "or",
@@ -110435,27 +110666,21 @@
    "status": "required",
    "group_base": [],
    "features": [
-    "design"
+    "design",
+    "systems"
    ],
    "features_from_core": [],
    "cross_features": [
     {
-     "field": "材料力学、生産工学、設計工学",
-     "departments_with_field": 20,
-     "concepts": [
-      "design"
-     ]
-    },
-    {
      "field": "電気電子工学",
-     "departments_with_field": 39,
+     "departments_with_field": 40,
      "concepts": [
       "systems"
      ]
     },
     {
      "field": "思想、芸術",
-     "departments_with_field": 64,
+     "departments_with_field": 66,
      "concepts": [
       "design"
      ]
@@ -110464,12 +110689,11 @@
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": [
-    "systems",
-    "info-systems",
     "intro-overview",
+    "ie-lab",
+    "info-systems",
     "math-basics",
-    "physics-basics",
-    "ie-lab"
+    "physics-basics"
    ],
    "required": [
     "2年次の学科必修: システムデザイン工学概論、デザインリテラシー演習、システムデザイン工学基礎演習",
@@ -110757,21 +110981,48 @@
    "university_name": "東京理科大学",
    "faculty": "創域理工学部",
    "department": "経営システム工学科",
-   "year": null,
-   "status": "no_data",
-   "group_base": [],
+   "year": 2025,
+   "status": "required",
+   "group_base": [
+    "seminar-thesis"
+   ],
    "features": [],
    "features_from_core": [],
-   "cross_features": [],
+   "cross_features": [
+    {
+     "field": "電気電子工学",
+     "departments_with_field": 40,
+     "concepts": [
+      "systems"
+     ]
+    }
+   ],
    "weak_features": [],
-   "standard_type": null,
-   "shared_with_some": [],
-   "required": [],
-   "core_source": null,
+   "standard_type": true,
+   "shared_with_some": [
+    "intro-overview",
+    "ie-lab",
+    "info-systems",
+    "math-basics",
+    "physics-basics",
+    "stats",
+    "production",
+    "systems",
+    "management",
+    "or"
+   ],
+   "required": [
+    "基幹基礎（必修14単位）: 線形代数学1・2、微分積分学1・2と演習、物理学1・2",
+    "専門基礎（必修16単位）: 経営工学概論1・2、統計及び演習1・2、情報工学及び演習1・2、線形代数演習、プログラミング基礎実習A・B",
+    "専門必修（14単位）: 経営工学実験A〜D、プログラミング応用実習A・B、統計及び演習3・4、経営工学演習1A・1B",
+    "物理学実験A・B（必修）、卒業研究1・2（必修）",
+    "選択必修（20単位）: オペレーションズ・リサーチA〜D、生産管理1、生産システム工学1、原価管理1・2、簿記及び演習、社会システム工学など"
+   ],
+   "core_source": "https://www.tus.ac.jp/academics/subject_system/files/riko_ind_fac_system_2025.pdf",
    "research_focus": [],
    "national_top10": [],
-   "note": "2026年度の科目系統図一覧に創域理工学部 経営システム工学科が見当たらない（改組の可能性）。要確認。",
-   "source_url": null,
+   "note": "創域理工学部。2025年度の科目系統図から。2026年4月から募集停止（創域情報学部 情報理工学科が開設）。",
+   "source_url": "https://www.tus.ac.jp/academics/subject_system/files/riko_ind_fac_system_2025.pdf",
    "faculty_page": "https://www.tus.ac.jp/academics/faculty/sciencetechnology/",
    "researcher_search": [],
    "basic": {
@@ -110793,7 +111044,14 @@
     "unit_note": null,
     "faculty_list_source": "https://www.tus.ac.jp/about/digest/",
     "retrieved": "2026-12-20",
-    "reorganizations": []
+    "reorganizations": [
+     {
+      "year": 2026,
+      "kind": "募集停止",
+      "target": "経営システム工学科（創域情報学部 情報理工学科の開設に伴う）",
+      "source_url": "https://www.tus.ac.jp/academics/faculty/sciencetechnology/industrial_administration/"
+     }
+    ]
    },
    "admissions": {
     "border": {
@@ -110845,20 +111103,20 @@
     "seminar-thesis"
    ],
    "features": [
-    "modeling"
+    "modeling",
+    "colloquium",
+    "or"
    ],
    "features_from_core": [],
    "cross_features": [],
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": [
-    "colloquium",
-    "or",
+    "ie-lab",
     "info-systems",
     "math-basics",
     "physics-basics",
-    "stats",
-    "ie-lab"
+    "stats"
    ],
    "required": [
     "理工学部共通の必修: 解析学ⅠA・B、線形代数ⅠA・B、物理基礎実験Ⅰ・Ⅱ、化学基礎実験、電気計測実験、ものづくり実習、情報処理実習",
@@ -111099,23 +111357,66 @@
    "university_name": "中央大学",
    "faculty": "社会理工学部",
    "department": "人間総合理工学科",
-   "year": null,
-   "status": "no_data",
-   "group_base": [],
-   "features": [],
+   "year": 2026,
+   "status": "required",
+   "group_base": [
+    "seminar-thesis"
+   ],
+   "features": [
+    "cognitive-brain",
+    "ecology",
+    "env-energy",
+    "health-body",
+    "urban-env"
+   ],
    "features_from_core": [],
-   "cross_features": [],
+   "cross_features": [
+    {
+     "field": "ブレインサイエンス",
+     "departments_with_field": 5,
+     "concepts": [
+      "cognitive-brain"
+     ]
+    },
+    {
+     "field": "リハビリテーション科学、スポーツ科学、健康科学",
+     "departments_with_field": 8,
+     "concepts": [
+      "health-body"
+     ]
+    },
+    {
+     "field": "遺伝学、進化生物学、生態学、人類学",
+     "departments_with_field": 11,
+     "concepts": [
+      "ecology"
+     ]
+    }
+   ],
    "weak_features": [],
-   "standard_type": null,
-   "shared_with_some": [],
-   "required": [],
+   "standard_type": false,
+   "shared_with_some": [
+    "info-systems",
+    "math-basics",
+    "physics-basics",
+    "stats"
+   ],
+   "required": [
+    "基礎科目: 微分・積分1・2、線形代数1（10単位必修）、物理・化学・実験から6単位",
+    "コア科目（61単位必修）: 認知脳科学、実用認知心理学、認知科学・健康科学実習",
+    "人体の構造と機能、健康科学概論、救急理論・実習、生命倫理",
+    "基礎生態学、保全生態学概論、都市生態学概論、応用生態工学",
+    "基礎エネルギー制御学、水環境システム学、土壌環境制御学、環境物理化学、環境エネルギー・自然誌実習",
+    "都市環境デザイン、環境デザイン概論・実習",
+    "確率・統計、生物統計学、情報処理と演習、プログラミング言語1、人間総合理工学演習1・2、卒業研究Ⅰ・Ⅱ"
+   ],
    "core_source": null,
    "research_focus": [
     "社会システム工学、安全工学、防災工学およびその関連分野"
    ],
    "national_top10": [],
-   "note": "2024年度入学生用マップのURLが見つからず未取得。",
-   "source_url": null,
+   "note": "社会理工学部（2026年度に理工学部から再編）のカリキュラム表から。",
+   "source_url": "https://www.chuo-u.ac.jp/uploads/2026/03/academics_faculties_society_guide_curriculum_2026hyou_03.pdf",
    "faculty_page": "https://www.chuo-u.ac.jp/academics/faculties/society/",
    "researcher_search": [],
    "basic": {
@@ -111362,27 +111663,22 @@
    "features": [
     "design",
     "management",
-    "project-ladder"
+    "project-ladder",
+    "colloquium",
+    "systems"
    ],
    "features_from_core": [],
    "cross_features": [
     {
-     "field": "材料力学、生産工学、設計工学",
-     "departments_with_field": 20,
-     "concepts": [
-      "design"
-     ]
-    },
-    {
      "field": "電気電子工学",
-     "departments_with_field": 39,
+     "departments_with_field": 40,
      "concepts": [
       "systems"
      ]
     },
     {
      "field": "思想、芸術",
-     "departments_with_field": 64,
+     "departments_with_field": 66,
      "concepts": [
       "design"
      ]
@@ -111391,8 +111687,6 @@
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": [
-    "colloquium",
-    "systems",
     "intro-overview"
    ],
    "required": [
@@ -111596,17 +111890,18 @@
    "group_base": [
     "seminar-thesis"
    ],
-   "features": [],
+   "features": [
+    "or"
+   ],
    "features_from_core": [],
    "cross_features": [],
    "weak_features": [],
-   "standard_type": true,
+   "standard_type": false,
    "shared_with_some": [
-    "or",
+    "ie-lab",
     "info-systems",
     "math-basics",
-    "stats",
-    "ie-lab"
+    "stats"
    ],
    "required": [
     "基礎数学、確率統計、数理統計学",
@@ -111818,10 +112113,10 @@
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": [
+    "research-project",
     "intro-overview",
     "math-basics",
     "physics-basics",
-    "research-project",
     "stats"
    ],
    "required": [
@@ -112243,7 +112538,7 @@
    "cross_features": [
     {
      "field": "電気電子工学",
-     "departments_with_field": 39,
+     "departments_with_field": 40,
      "concepts": [
       "cps",
       "systems"
@@ -112391,33 +112686,20 @@
    ],
    "features": [
     "econ-theory",
-    "quality"
+    "quality",
+    "human-factors"
    ],
    "features_from_core": [
     "econ-theory",
-    "quality"
+    "quality",
+    "human-factors"
    ],
    "cross_features": [
-    {
-     "field": "材料力学、生産工学、設計工学",
-     "departments_with_field": 20,
-     "concepts": [
-      "production"
-     ]
-    },
     {
      "field": "人間情報学",
      "departments_with_field": 24,
      "concepts": [
       "human-factors"
-     ]
-    },
-    {
-     "field": "経済学、経営学",
-     "departments_with_field": 76,
-     "concepts": [
-      "econ-theory",
-      "management"
      ]
     }
    ],
@@ -112425,7 +112707,6 @@
    "standard_type": false,
    "shared_with_some": [
     "research-project",
-    "human-factors",
     "production",
     "management",
     "or",
@@ -112930,15 +113211,7 @@
    ],
    "features": [],
    "features_from_core": [],
-   "cross_features": [
-    {
-     "field": "経済学、経営学",
-     "departments_with_field": 76,
-     "concepts": [
-      "management"
-     ]
-    }
-   ],
+   "cross_features": [],
    "weak_features": [],
    "standard_type": true,
    "shared_with_some": [
@@ -113846,7 +114119,7 @@
    "cross_features": [
     {
      "field": "教育学",
-     "departments_with_field": 14,
+     "departments_with_field": 15,
      "concepts": [
       "lifelong-learning"
      ]
@@ -114177,7 +114450,7 @@
    "cross_features": [
     {
      "field": "地理学、文化人類学、民俗学",
-     "departments_with_field": 46,
+     "departments_with_field": 47,
      "concepts": [
       "intersectionality"
      ]
@@ -118419,6 +118692,16 @@
      "listen",
      "whole"
     ]
+   },
+   "fashion-business": {
+    "label": "ファッションビジネス・消費科学",
+    "explanation": "服がどう企画され、売られ、選ばれるかを、市場と買う人の両方から考えます。",
+    "social": "アパレルや小売での商品企画・店づくり、作りすぎを減らす販売計画に役立ちます。",
+    "strengths": [
+     "empathy",
+     "future",
+     "idea"
+    ]
    }
   },
   "humanities-general": {
@@ -121678,6 +121961,45 @@
      "abroad",
      "explain"
     ]
+   },
+   "sport-data": {
+    "label": "スポーツデータサイエンス",
+    "explanation": "試合や選手の動きをデータとして測り、統計やAIを使って読み解く方法を学びます。",
+    "social": "チームの戦術づくり、けがの予防、観客を楽しませるサービスの開発に役立ちます。",
+    "strengths": [
+     "num",
+     "curious",
+     "improve"
+    ]
+   },
+   "math-basics": {
+    "label": "数学の基礎（微積・線形）",
+    "explanation": "工学に必要な微分積分と線形代数（行列）を学びます。",
+    "social": "微分積分や線形代数は、設計・解析・データ処理など理工系のあらゆる仕事で使う基本の道具です。",
+    "strengths": [
+     "logic",
+     "steady"
+    ]
+   },
+   "programming": {
+    "label": "アルゴリズムとプログラミング",
+    "explanation": "コンピュータに指示を出すプログラムの書き方を学びます。",
+    "social": "コンピュータに仕事をさせる力は、今やほぼすべての業界で業務の自動化やサービス開発に使われています。",
+    "strengths": [
+     "make",
+     "try",
+     "logic"
+    ]
+   },
+   "mgmt-econ": {
+    "label": "経営学・経済学の基礎",
+    "explanation": "会社の戦略や会計、お客さんの行動や市場の動きを、経営学と経済学の両方から学びます。",
+    "social": "クラブや企業の運営、新しい事業の計画、限られた予算の使い道を決める仕事に役立ちます。",
+    "strengths": [
+     "whole",
+     "lead",
+     "cross"
+    ]
    }
   },
   "systems-management-eng": {
@@ -121895,6 +122217,56 @@
      "org",
      "improve"
     ]
+   },
+   "cognitive-brain": {
+    "label": "認知科学・脳科学",
+    "explanation": "人がものを見て、覚え、判断するしくみを、脳と心の両面から調べます。",
+    "social": "使いやすい画面や標識の設計、運転の支援、学習を助ける道具の開発に役立ちます。",
+    "strengths": [
+     "curious",
+     "empathy",
+     "try"
+    ]
+   },
+   "health-body": {
+    "label": "健康科学と人体のしくみ",
+    "explanation": "体の構造と働きを知り、健康を保つ方法を科学的に考えます。",
+    "social": "健康を見守る機器やサービス、働きやすい職場、高齢者が暮らしやすいまちづくりを支えます。",
+    "strengths": [
+     "empathy",
+     "grow",
+     "num"
+    ]
+   },
+   "ecology": {
+    "label": "生態学と自然の保全",
+    "explanation": "生き物どうしや環境とのつながりを調べ、都市や開発の中で自然を守る方法を学びます。",
+    "social": "川や緑地の再生、開発前の環境調査、生き物と共存するまちの計画に役立ちます。",
+    "strengths": [
+     "field",
+     "whole",
+     "roots"
+    ]
+   },
+   "env-energy": {
+    "label": "環境とエネルギーの工学",
+    "explanation": "水や土、エネルギーの流れを調べ、環境への負担を減らす技術を学びます。",
+    "social": "水の浄化、省エネルギーの設備、資源を循環させるしくみづくりを支えます。",
+    "strengths": [
+     "improve",
+     "num",
+     "future"
+    ]
+   },
+   "urban-env": {
+    "label": "都市環境のデザイン",
+    "explanation": "人の暮らしと自然の両方に目を配りながら、まちや公共の空間を計画します。",
+    "social": "公園や駅前の整備、災害に強く歩きやすいまちの計画に役立ちます。",
+    "strengths": [
+     "whole",
+     "listen",
+     "beauty"
+    ]
    }
   },
   "tourism": {
@@ -122087,8 +122459,8 @@
    "life-molecular"
   ],
   "applied-chemistry-materials": [
-   "chem-eng",
    "organic-chem",
+   "chem-eng",
    "physical-chem",
    "analytical-chem",
    "inorganic-chem"
@@ -122123,7 +122495,7 @@
   "cultural-studies": [
    "area-studies-intro",
    "intl-society",
-   "language-culture"
+   "representation-culture"
   ],
   "data-science": [
    "math-basics",
@@ -122171,7 +122543,12 @@
    "source-reading",
    "geography-intro"
   ],
-  "home-economics": [],
+  "home-economics": [
+   "textile-materials",
+   "kansei-ergonomics",
+   "clothing-culture",
+   "apparel-design"
+  ],
   "humanities-general": [
    "history",
    "japanese-lit",
@@ -122263,7 +122640,8 @@
    "experiment",
    "psych-intro",
    "research-methods",
-   "psych-stats"
+   "psych-stats",
+   "clinical-psych"
   ],
   "sociology-media": [
    "social-research",
@@ -122271,14 +122649,15 @@
    "social-science-intro"
   ],
   "sports-health": [
-   "sport-science-core"
+   "sport-science-core",
+   "sport-business"
   ],
   "systems-management-eng": [
    "stats",
-   "systems",
    "info-systems",
+   "systems",
    "or",
-   "management"
+   "math-basics"
   ],
   "tourism": [
    "tourism-intro"

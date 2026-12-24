@@ -103,11 +103,11 @@
   },
   {
    "university": "jwu",
-   "year": null,
+   "year": 2028,
    "kind": "設置構想中",
    "target": "ファッションデザイン学部（仮称）、人間科学部（仮称）",
-   "source_url": "https://www.jwu.ac.jp/unv/academics/index.html",
-   "note": "開設年は公式ページに記載なし"
+   "source_url": "https://www.jwu.ac.jp/unv/academics/human_sciences/index.html",
+   "note": "公式ページに「2028年4月開設構想中」と記載（2026-12-24確認）"
   },
   {
    "university": "gakushuin",
@@ -127,11 +127,11 @@
   },
   {
    "university": "chuo",
-   "year": null,
+   "year": 2027,
    "kind": "新設",
    "target": "スポーツ情報学部",
-   "source_url": "https://www.chuo-u.ac.jp/academics/faculties/sdb/",
-   "note": "開設年は公式ページで要確認（報道では2027年度）"
+   "source_url": "https://www.chuo-u.ac.jp/connect/aboutus/faculty/sdb/",
+   "note": "公式ページに「2027年4月開設」と記載（2026-12-24確認）"
   },
   {
    "university": "chuo",
@@ -234,6 +234,38 @@
    "source_url": "https://www.ocha.ac.jp/news/20230623.html",
    "note": null,
    "retrieved": "2026-12-23"
+  },
+  {
+   "university": "tus",
+   "year": 2026,
+   "kind": "募集停止",
+   "target": "情報計算科学科（創域情報学部 情報理工学科の開設に伴う）",
+   "source_url": "https://www.tus.ac.jp/academics/faculty/sciencetechnology/information_sciences/",
+   "note": null
+  },
+  {
+   "university": "tus",
+   "year": 2026,
+   "kind": "募集停止",
+   "target": "経営システム工学科（創域情報学部 情報理工学科の開設に伴う）",
+   "source_url": "https://www.tus.ac.jp/academics/faculty/sciencetechnology/industrial_administration/",
+   "note": null
+  },
+  {
+   "university": "tus",
+   "year": 2023,
+   "kind": "募集停止",
+   "target": "応用物理学科（先進工学部 物理工学科に改組）",
+   "source_url": "https://www.tus.ac.jp/academics/faculty/sciencedivision1/applied_physics/",
+   "note": null
+  },
+  {
+   "university": "jwu",
+   "year": 2023,
+   "kind": "募集停止",
+   "target": "文化学科（国際文化学部 国際文化学科に移行）",
+   "source_url": "https://www.jwu.ac.jp/unv/academics/integrated_arts_and_social_sciences/humanities_and_cultures/index.html",
+   "note": null
   }
  ]
 }

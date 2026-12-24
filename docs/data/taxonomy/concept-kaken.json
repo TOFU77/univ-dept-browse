@@ -4,7 +4,7 @@
   "generated_by": "scripts/concept_kaken_map.py",
   "retrieved": "2026-12-23",
   "stats": {
-   "override": 725,
+   "override": 735,
    "match": 0,
    "cross": 0,
    "fallback": 0,
@@ -173,6 +173,51 @@
    },
    {
     "code": "42010",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "agriculture-food/aquaculture": [
+   {
+    "code": "40030",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "agriculture-food/marine-life": [
+   {
+    "code": "40040",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "agriculture-food/fish-processing": [
+   {
+    "code": "38050",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "40040",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "agriculture-food/forest": [
+   {
+    "code": "40010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "64060",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "agriculture-food/veterinary": [
+   {
+    "code": "42020",
     "score": 1.0,
     "how": "manual"
    }
@@ -361,6 +406,7 @@
     "how": "manual"
    }
   ],
+  "applied-chemistry-materials/project": [],
   "architecture-civil/design-studio": [
    {
     "code": "23030",
@@ -551,6 +597,14 @@
     "how": "manual"
    }
   ],
+  "architecture-civil/studio-final": [],
+  "architecture-civil/design-thinking": [
+   {
+    "code": "90010",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
   "arts/compare-arts": [
    {
     "code": "01060",
@@ -596,6 +650,152 @@
    }
   ],
   "arts/career-link": [],
+  "arts/studio-final": [],
+  "arts/pigment": [
+   {
+    "code": "01070",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "03060",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "arts/painting": [
+   {
+    "code": "01070",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "arts/print": [
+   {
+    "code": "01070",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "arts/sculpt": [
+   {
+    "code": "01070",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "arts/visual": [
+   {
+    "code": "90010",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "arts/signs": [
+   {
+    "code": "90010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "61060",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "arts/craft": [
+   {
+    "code": "90010",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "arts/space": [
+   {
+    "code": "90010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "01070",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "arts/curate": [
+   {
+    "code": "01050",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "01060",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "arts/art-history": [
+   {
+    "code": "01060",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "01050",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "arts/interactive": [
+   {
+    "code": "90010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "61020",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "arts/innovation": [
+   {
+    "code": "90010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "25010",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "arts/design-thinking": [
+   {
+    "code": "90010",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "arts/film": [
+   {
+    "code": "01070",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "90010",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "arts/perform": [
+   {
+    "code": "01070",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
   "biology-life/molecular-bio": [
    {
     "code": "43010",
@@ -759,6 +959,18 @@
   "biology-life/colloquium": [],
   "biology-life/seminar-thesis": [],
   "biology-life/research-project": [],
+  "biology-life/biomed": [
+   {
+    "code": "90110",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "90130",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
   "business/mgmt-intro": [
    {
     "code": "07080",
@@ -1187,6 +1399,25 @@
     "how": "manual"
    }
   ],
+  "cultural-studies/multilingual": [
+   {
+    "code": "80010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "04030",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "cultural-studies/japanese-l2": [
+   {
+    "code": "02090",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
   "data-science/stats": [
    {
     "code": "60030",
@@ -1276,6 +1507,13 @@
   "data-science/english-3yr": [],
   "data-science/pbl": [],
   "data-science/seminar-thesis": [],
+  "data-science/design-thinking": [
+   {
+    "code": "90010",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
   "dentistry/early-clinical": [],
   "dentistry/research-intro": [],
   "dentistry/molecular-lab": [
@@ -1901,6 +2139,32 @@
   "electrical-electronic/colloquium": [],
   "electrical-electronic/seminar-thesis": [],
   "electrical-electronic/research-project": [],
+  "electrical-electronic/biomed": [
+   {
+    "code": "90110",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "90130",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "electrical-electronic/circuits-design": [
+   {
+    "code": "21060",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "electrical-electronic/laser": [
+   {
+    "code": "30020",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
   "environment/env-principles": [
    {
     "code": "64060",
@@ -1976,6 +2240,37 @@
    },
    {
     "code": "39060",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "environment/ocean": [
+   {
+    "code": "17020",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "environment/offshore": [
+   {
+    "code": "31020",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "24020",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "environment/forest": [
+   {
+    "code": "40010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "64060",
     "score": 1.0,
     "how": "manual"
    }
@@ -2290,6 +2585,26 @@
    }
   ],
   "home-economics/kansei-ergonomics": [
+   {
+    "code": "08030",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "home-economics/seminar-thesis": [],
+  "home-economics/living": [
+   {
+    "code": "08030",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "home-economics/fashion-business": [
+   {
+    "code": "07090",
+    "score": 1.0,
+    "how": "manual"
+   },
    {
     "code": "08030",
     "score": 1.0,
@@ -2666,6 +2981,32 @@
    },
    {
     "code": "12010",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "information-computer/perception": [
+   {
+    "code": "61010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "61020",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "information-computer/security": [
+   {
+    "code": "60070",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "information-computer/culture-data": [
+   {
+    "code": "90020",
     "score": 1.0,
     "how": "manual"
    }
@@ -3342,6 +3683,27 @@
   "mechanical-aerospace/colloquium": [],
   "mechanical-aerospace/seminar-thesis": [],
   "mechanical-aerospace/research-project": [],
+  "mechanical-aerospace/navigation": [
+   {
+    "code": "24020",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "mechanical-aerospace/ship-control": [
+   {
+    "code": "24020",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "mechanical-aerospace/marine-power": [
+   {
+    "code": "24020",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
   "medicine/early-exposure": [],
   "medicine/student-research": [],
   "medicine/ipe": [
@@ -4055,6 +4417,18 @@
    }
   ],
   "policy-interdisciplinary-social/course-choice": [],
+  "policy-interdisciplinary-social/coastal-policy": [
+   {
+    "code": "40030",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "64060",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
   "politics-ir/political-science": [
    {
     "code": "06010",
@@ -4431,6 +4805,13 @@
   ],
   "sociology-media/faculty-intro": [],
   "sociology-media/course-choice": [],
+  "sociology-media/child-studies": [
+   {
+    "code": "09030",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
   "sports-health/sport-science-core": [
    {
     "code": "59020",
@@ -4480,6 +4861,44 @@
    }
   ],
   "sports-health/tutorial-english": [],
+  "sports-health/sport-data": [
+   {
+    "code": "59020",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "60030",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "sports-health/math-basics": [
+   {
+    "code": "12040",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "sports-health/programming": [
+   {
+    "code": "60050",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "sports-health/mgmt-econ": [
+   {
+    "code": "07080",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "07010",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
   "systems-management-eng/or": [
    {
     "code": "25010",
@@ -4640,6 +5059,73 @@
     "how": "manual"
    }
   ],
+  "systems-management-eng/logistics": [
+   {
+    "code": "25010",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "systems-management-eng/cognitive-brain": [
+   {
+    "code": "51020",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "90030",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "systems-management-eng/health-body": [
+   {
+    "code": "59040",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "58080",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "systems-management-eng/ecology": [
+   {
+    "code": "45040",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "64040",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "systems-management-eng/env-energy": [
+   {
+    "code": "64020",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "64050",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "systems-management-eng/urban-env": [
+   {
+    "code": "23030",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "22050",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
   "tourism/tourism-intro": [
    {
     "code": "80020",
@@ -4755,382 +5241,6 @@
     "how": "manual"
    }
   ],
-  "welfare-community/faculty-intro": [],
-  "agriculture-food/aquaculture": [
-   {
-    "code": "40030",
-    "score": 1.0,
-    "how": "manual"
-   }
-  ],
-  "agriculture-food/marine-life": [
-   {
-    "code": "40040",
-    "score": 1.0,
-    "how": "manual"
-   }
-  ],
-  "agriculture-food/fish-processing": [
-   {
-    "code": "38050",
-    "score": 1.0,
-    "how": "manual"
-   },
-   {
-    "code": "40040",
-    "score": 1.0,
-    "how": "manual"
-   }
-  ],
-  "policy-interdisciplinary-social/coastal-policy": [
-   {
-    "code": "40030",
-    "score": 1.0,
-    "how": "manual"
-   },
-   {
-    "code": "64060",
-    "score": 1.0,
-    "how": "manual"
-   }
-  ],
-  "mechanical-aerospace/navigation": [
-   {
-    "code": "24020",
-    "score": 1.0,
-    "how": "manual"
-   }
-  ],
-  "mechanical-aerospace/ship-control": [
-   {
-    "code": "24020",
-    "score": 1.0,
-    "how": "manual"
-   }
-  ],
-  "mechanical-aerospace/marine-power": [
-   {
-    "code": "24020",
-    "score": 1.0,
-    "how": "manual"
-   }
-  ],
-  "systems-management-eng/logistics": [
-   {
-    "code": "25010",
-    "score": 1.0,
-    "how": "manual"
-   }
-  ],
-  "environment/ocean": [
-   {
-    "code": "17020",
-    "score": 1.0,
-    "how": "manual"
-   }
-  ],
-  "environment/offshore": [
-   {
-    "code": "31020",
-    "score": 1.0,
-    "how": "manual"
-   },
-   {
-    "code": "24020",
-    "score": 1.0,
-    "how": "manual"
-   }
-  ],
-  "environment/forest": [
-   {
-    "code": "40010",
-    "score": 1.0,
-    "how": "manual"
-   },
-   {
-    "code": "64060",
-    "score": 1.0,
-    "how": "manual"
-   }
-  ],
-  "agriculture-food/forest": [
-   {
-    "code": "40010",
-    "score": 1.0,
-    "how": "manual"
-   },
-   {
-    "code": "64060",
-    "score": 1.0,
-    "how": "manual"
-   }
-  ],
-  "agriculture-food/veterinary": [
-   {
-    "code": "42020",
-    "score": 1.0,
-    "how": "manual"
-   }
-  ],
-  "biology-life/biomed": [
-   {
-    "code": "90110",
-    "score": 1.0,
-    "how": "manual"
-   },
-   {
-    "code": "90130",
-    "score": 1.0,
-    "how": "manual"
-   }
-  ],
-  "electrical-electronic/biomed": [
-   {
-    "code": "90110",
-    "score": 1.0,
-    "how": "manual"
-   },
-   {
-    "code": "90130",
-    "score": 1.0,
-    "how": "manual"
-   }
-  ],
-  "applied-chemistry-materials/project": [],
-  "information-computer/perception": [
-   {
-    "code": "61010",
-    "score": 1.0,
-    "how": "manual"
-   },
-   {
-    "code": "61020",
-    "score": 1.0,
-    "how": "manual"
-   }
-  ],
-  "data-science/design-thinking": [
-   {
-    "code": "90010",
-    "score": 1.0,
-    "how": "manual"
-   }
-  ],
-  "information-computer/security": [
-   {
-    "code": "60070",
-    "score": 1.0,
-    "how": "manual"
-   }
-  ],
-  "electrical-electronic/circuits-design": [
-   {
-    "code": "21060",
-    "score": 1.0,
-    "how": "manual"
-   }
-  ],
-  "electrical-electronic/laser": [
-   {
-    "code": "30020",
-    "score": 1.0,
-    "how": "manual"
-   }
-  ],
-  "cultural-studies/multilingual": [
-   {
-    "code": "80010",
-    "score": 1.0,
-    "how": "manual"
-   },
-   {
-    "code": "04030",
-    "score": 1.0,
-    "how": "manual"
-   }
-  ],
-  "cultural-studies/japanese-l2": [
-   {
-    "code": "02090",
-    "score": 1.0,
-    "how": "manual"
-   }
-  ],
-  "arts/studio-final": [],
-  "arts/pigment": [
-   {
-    "code": "01070",
-    "score": 1.0,
-    "how": "manual"
-   },
-   {
-    "code": "03060",
-    "score": 1.0,
-    "how": "manual"
-   }
-  ],
-  "arts/painting": [
-   {
-    "code": "01070",
-    "score": 1.0,
-    "how": "manual"
-   }
-  ],
-  "arts/print": [
-   {
-    "code": "01070",
-    "score": 1.0,
-    "how": "manual"
-   }
-  ],
-  "arts/sculpt": [
-   {
-    "code": "01070",
-    "score": 1.0,
-    "how": "manual"
-   }
-  ],
-  "arts/visual": [
-   {
-    "code": "90010",
-    "score": 1.0,
-    "how": "manual"
-   }
-  ],
-  "arts/signs": [
-   {
-    "code": "90010",
-    "score": 1.0,
-    "how": "manual"
-   },
-   {
-    "code": "61060",
-    "score": 1.0,
-    "how": "manual"
-   }
-  ],
-  "arts/craft": [
-   {
-    "code": "90010",
-    "score": 1.0,
-    "how": "manual"
-   }
-  ],
-  "arts/space": [
-   {
-    "code": "90010",
-    "score": 1.0,
-    "how": "manual"
-   },
-   {
-    "code": "01070",
-    "score": 1.0,
-    "how": "manual"
-   }
-  ],
-  "architecture-civil/studio-final": [],
-  "arts/curate": [
-   {
-    "code": "01050",
-    "score": 1.0,
-    "how": "manual"
-   },
-   {
-    "code": "01060",
-    "score": 1.0,
-    "how": "manual"
-   }
-  ],
-  "arts/art-history": [
-   {
-    "code": "01060",
-    "score": 1.0,
-    "how": "manual"
-   },
-   {
-    "code": "01050",
-    "score": 1.0,
-    "how": "manual"
-   }
-  ],
-  "arts/interactive": [
-   {
-    "code": "90010",
-    "score": 1.0,
-    "how": "manual"
-   },
-   {
-    "code": "61020",
-    "score": 1.0,
-    "how": "manual"
-   }
-  ],
-  "arts/innovation": [
-   {
-    "code": "90010",
-    "score": 1.0,
-    "how": "manual"
-   },
-   {
-    "code": "25010",
-    "score": 1.0,
-    "how": "manual"
-   }
-  ],
-  "arts/design-thinking": [
-   {
-    "code": "90010",
-    "score": 1.0,
-    "how": "manual"
-   }
-  ],
-  "arts/film": [
-   {
-    "code": "01070",
-    "score": 1.0,
-    "how": "manual"
-   },
-   {
-    "code": "90010",
-    "score": 1.0,
-    "how": "manual"
-   }
-  ],
-  "sociology-media/child-studies": [
-   {
-    "code": "09030",
-    "score": 1.0,
-    "how": "manual"
-   }
-  ],
-  "arts/perform": [
-   {
-    "code": "01070",
-    "score": 1.0,
-    "how": "manual"
-   }
-  ],
-  "home-economics/seminar-thesis": [],
-  "home-economics/living": [
-   {
-    "code": "08030",
-    "score": 1.0,
-    "how": "manual"
-   }
-  ],
-  "architecture-civil/design-thinking": [
-   {
-    "code": "90010",
-    "score": 1.0,
-    "how": "manual"
-   }
-  ],
-  "information-computer/culture-data": [
-   {
-    "code": "90020",
-    "score": 1.0,
-    "how": "manual"
-   }
-  ]
+  "welfare-community/faculty-intro": []
  }
 }

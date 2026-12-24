@@ -118,11 +118,25 @@
    "faculty": "人間社会学部",
    "department": "文化学科",
    "year": null,
-   "required": [],
-   "tags": [],
+   "required": [
+    "必ず履修: 二つの外国語、卒業研究",
+    "選択必修: 文化論Ⅰ（地域）・文化論Ⅲ（視覚）、基礎演習、文化学演習Ⅰ・Ⅱ",
+    "2年次に地域文化・視覚文化・比較文化の3コースから選び、3年次からゼミに所属"
+   ],
+   "tags": [
+    "second-language",
+    "seminar"
+   ],
    "reference": [],
-   "note": "公式サイトのカリキュラムのページは学科名だけを表示し、科目の一覧を取得できなかった。",
-   "source_url": "https://www.jwu.ac.jp/unv/academics/integrated_arts_and_social_sciences/curriculum/curriculum.html"
+   "note": "学科ページの説明と開講科目一覧から。資料に年度の記載なし。2023年4月から募集停止し、国際文化学部国際文化学科に移行。科目表の区分はPDFの文字抽出で読んだため、列の対応は一部要確認。",
+   "source_url": "https://www.jwu.ac.jp/unv/academics/integrated_arts_and_social_sciences/humanities_and_cultures/index.html",
+   "weak_tags": [],
+   "core_tags": [
+    "intro-seminar",
+    "representation-culture",
+    "area-studies-intro"
+   ],
+   "core_source": "https://www3.jwu.ac.jp/fc/public/unvfile/academics/model/model_unv_65.pdf"
   },
   {
    "university": "jwu",

@@ -42,7 +42,8 @@
         "environment/programming-required",
         "liberal-arts-interdisciplinary/programming-required",
         "economics/ict",
-        "systems-management-eng/info-systems"
+        "systems-management-eng/info-systems",
+        "sports-health/programming"
       ]
     },
     {
@@ -55,7 +56,8 @@
         "psychology/data-science",
         "environment/data-science-required",
         "liberal-arts-interdisciplinary/stats-ds",
-        "data-science/ds-intro"
+        "data-science/ds-intro",
+        "sports-health/sport-data"
       ]
     },
     {
@@ -68,7 +70,8 @@
         "electrical-electronic/math-basics",
         "information-computer/math-basics",
         "mechanical-aerospace/math-basics",
-        "systems-management-eng/math-basics"
+        "systems-management-eng/math-basics",
+        "sports-health/math-basics"
       ]
     },
     {
@@ -934,7 +937,8 @@
       "members": [
         "agriculture-food/landscape-ecology",
         "biology-life/ecology-evolution",
-        "environment/biodiversity"
+        "environment/biodiversity",
+        "systems-management-eng/ecology"
       ]
     },
     {
