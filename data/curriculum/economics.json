@@ -529,24 +529,37 @@
    "department": "経済学科",
    "year": 2027,
    "required": [
-    "全員が3年次からゼミに所属し、卒業論文を書く（教育課程編成方針）",
-    "専門科目は「経済」「経営・起業」「生活・公共」の3領域。選択必修は領域ごとに履修条件がある"
+    "経済領域の必修: 経済学入門Ⅰ・Ⅱ、ミクロ経済学、マクロ経済学",
+    "経営・起業領域の必修: 経営学入門、会計学入門",
+    "生活・公共領域の必修: 生活経済学Ⅰ、生活経営学Ⅰ",
+    "共通の必修: 外国書講読、演習Ⅰ〜Ⅳ、卒業論文",
+    "選択必修（領域ごとに履修条件あり）: 経済数学入門、経済統計学、公共経済学、経済政策Ⅰ、国際経済学Ⅰ、労働経済学Ⅰ、経済学の歴史、マーケティング論Ⅰ、経営戦略論Ⅰ、アントレプレナーシップ論、生活と社会保障Ⅰ、政治経済学など"
    ],
-   "tags": [],
+   "tags": [
+    "micro",
+    "macro",
+    "accounting-finance",
+    "household-economics",
+    "seminar-thesis"
+   ],
    "reference": [
     "2つの学び: 「経営・起業」領域、「生活・公共」領域"
    ],
-   "note": "2027年度開設。カリキュラム紹介PDF（2026年7月版）の◎必修・★選択必修の記号を科目に対応づけて読めなかったため、専門領域・授業例として登録。大学サイトの開講科目一覧は準備中。",
+   "note": "2027年度開設。カリキュラム紹介PDF（2026年7月版、出典ページからリンク）の科目マップの必修・選択必修欄から。",
    "source_url": "https://www.jwu-economics.jp/faculty/education/curriculum/",
-   "weak_tags": [
-    "seminar-thesis",
-    "micro",
-    "macro",
-    "household-economics",
-    "social-policy",
+   "weak_tags": [],
+   "core_tags": [
+    "math",
+    "stats",
+    "public-regional",
+    "policy-analysis",
+    "international",
     "labor",
-    "accounting-finance"
-   ]
+    "econ-thought",
+    "social-policy",
+    "political-economy"
+   ],
+   "core_source": "https://www.jwu-economics.jp/faculty/education/curriculum/"
   },
   {
    "university": "jwu",

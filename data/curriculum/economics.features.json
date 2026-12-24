@@ -74,12 +74,6 @@
    "core_source": "学部便覧の専門科目1・2（選択必修）",
    "features": [
     {
-     "concept": "accounting-finance",
-     "label": "会計・ファイナンス・経営",
-     "departments_with_it": 4,
-     "from": "required"
-    },
-    {
      "concept": "game-theory",
      "label": "ゲーム理論・制度設計",
      "departments_with_it": 4,
@@ -89,6 +83,11 @@
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": [
+    {
+     "concept": "accounting-finance",
+     "label": "会計・ファイナンス・経営",
+     "departments_with_it": 5
+    },
     {
      "concept": "econ-history",
      "label": "経済史を全員が学ぶ",
@@ -100,14 +99,14 @@
      "departments_with_it": 10
     },
     {
-     "concept": "econ-thought",
-     "label": "経済学史・社会思想史",
-     "departments_with_it": 7
-    },
-    {
      "concept": "money-banking",
      "label": "金融論・ファイナンス",
      "departments_with_it": 7
+    },
+    {
+     "concept": "econ-thought",
+     "label": "経済学史・社会思想史",
+     "departments_with_it": 8
     },
     {
      "concept": "econometrics",
@@ -148,12 +147,6 @@
      "from": "required"
     },
     {
-     "concept": "accounting-finance",
-     "label": "会計・ファイナンス・経営",
-     "departments_with_it": 4,
-     "from": "required"
-    },
-    {
      "concept": "game-theory",
      "label": "ゲーム理論・制度設計",
      "departments_with_it": 4,
@@ -163,6 +156,11 @@
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": [
+    {
+     "concept": "accounting-finance",
+     "label": "会計・ファイナンス・経営",
+     "departments_with_it": 5
+    },
     {
      "concept": "ict",
      "label": "情報処理・データ・プログラミング",
@@ -215,7 +213,7 @@
     {
      "concept": "seminar-thesis",
      "label": "ゼミと卒業論文が必修",
-     "departments_with_it": 2,
+     "departments_with_it": 3,
      "from": "required"
     }
    ],
@@ -342,12 +340,6 @@
      "from": "required"
     },
     {
-     "concept": "accounting-finance",
-     "label": "会計・ファイナンス・経営",
-     "departments_with_it": 4,
-     "from": "required"
-    },
-    {
      "concept": "game-theory",
      "label": "ゲーム理論・制度設計",
      "departments_with_it": 4,
@@ -360,9 +352,15 @@
      "from": "core"
     },
     {
-     "concept": "labor",
-     "label": "労働経済学",
-     "departments_with_it": 3,
+     "concept": "development",
+     "label": "開発経済学",
+     "departments_with_it": 4,
+     "from": "core"
+    },
+    {
+     "concept": "environment",
+     "label": "環境経済・環境科学",
+     "departments_with_it": 4,
      "from": "core"
     }
    ],
@@ -370,19 +368,29 @@
    "standard_type": false,
    "shared_with_some": [
     {
+     "concept": "accounting-finance",
+     "label": "会計・ファイナンス・経営",
+     "departments_with_it": 5
+    },
+    {
      "concept": "math",
      "label": "経済数学を全員が学ぶ",
      "departments_with_it": 6
     },
     {
-     "concept": "international",
-     "label": "国際経済・開発",
-     "departments_with_it": 6
+     "concept": "social-policy",
+     "label": "社会政策・社会保障",
+     "departments_with_it": 5
     },
     {
      "concept": "public-finance",
      "label": "財政学・租税論",
      "departments_with_it": 6
+    },
+    {
+     "concept": "international",
+     "label": "国際経済・開発",
+     "departments_with_it": 7
     },
     {
      "concept": "money-banking",
@@ -455,14 +463,14 @@
      "departments_with_it": 6
     },
     {
-     "concept": "econ-thought",
-     "label": "経済学史・社会思想史",
-     "departments_with_it": 7
-    },
-    {
      "concept": "money-banking",
      "label": "金融論・ファイナンス",
      "departments_with_it": 7
+    },
+    {
+     "concept": "econ-thought",
+     "label": "経済学史・社会思想史",
+     "departments_with_it": 8
     },
     {
      "concept": "econometrics",
@@ -520,15 +528,20 @@
      "from": "core"
     },
     {
-     "concept": "public-regional",
-     "label": "公共経済・地域経済",
-     "departments_with_it": 3,
+     "concept": "environment",
+     "label": "環境経済・環境科学",
+     "departments_with_it": 4,
      "from": "core"
     }
    ],
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": [
+    {
+     "concept": "social-policy",
+     "label": "社会政策・社会保障",
+     "departments_with_it": 5
+    },
     {
      "concept": "public-finance",
      "label": "財政学・租税論",
@@ -583,12 +596,6 @@
      "label": "産業組織論",
      "departments_with_it": 4,
      "from": "core"
-    },
-    {
-     "concept": "social-policy",
-     "label": "社会政策・社会保障",
-     "departments_with_it": 4,
-     "from": "core"
     }
    ],
    "weak_features": [],
@@ -605,9 +612,9 @@
      "departments_with_it": 10
     },
     {
-     "concept": "international",
-     "label": "国際経済・開発",
-     "departments_with_it": 6
+     "concept": "social-policy",
+     "label": "社会政策・社会保障",
+     "departments_with_it": 5
     },
     {
      "concept": "public-finance",
@@ -615,14 +622,19 @@
      "departments_with_it": 6
     },
     {
-     "concept": "econ-thought",
-     "label": "経済学史・社会思想史",
+     "concept": "international",
+     "label": "国際経済・開発",
      "departments_with_it": 7
     },
     {
      "concept": "money-banking",
      "label": "金融論・ファイナンス",
      "departments_with_it": 7
+    },
+    {
+     "concept": "econ-thought",
+     "label": "経済学史・社会思想史",
+     "departments_with_it": 8
     },
     {
      "concept": "econometrics",
@@ -657,12 +669,6 @@
    "core_source": "カリキュラムマップの学科基本科目（選択必修）",
    "features": [
     {
-     "concept": "accounting-finance",
-     "label": "会計・ファイナンス・経営",
-     "departments_with_it": 4,
-     "from": "required"
-    },
-    {
      "concept": "sme-industry",
      "label": "中小企業・協同組合・地域産業",
      "departments_with_it": 2,
@@ -675,14 +681,14 @@
      "from": "core"
     },
     {
-     "concept": "labor",
-     "label": "労働経済学",
-     "departments_with_it": 3,
+     "concept": "industrial-org",
+     "label": "産業組織論",
+     "departments_with_it": 4,
      "from": "core"
     },
     {
-     "concept": "industrial-org",
-     "label": "産業組織論",
+     "concept": "labor",
+     "label": "労働経済学",
      "departments_with_it": 4,
      "from": "core"
     }
@@ -691,6 +697,11 @@
    "standard_type": false,
    "shared_with_some": [
     {
+     "concept": "accounting-finance",
+     "label": "会計・ファイナンス・経営",
+     "departments_with_it": 5
+    },
+    {
      "concept": "ict",
      "label": "情報処理・データ・プログラミング",
      "departments_with_it": 5
@@ -698,7 +709,7 @@
     {
      "concept": "econ-thought",
      "label": "経済学史・社会思想史",
-     "departments_with_it": 7
+     "departments_with_it": 8
     }
    ]
   },
@@ -755,14 +766,14 @@
    "standard_type": false,
    "shared_with_some": [
     {
-     "concept": "econ-thought",
-     "label": "経済学史・社会思想史",
-     "departments_with_it": 7
-    },
-    {
      "concept": "money-banking",
      "label": "金融論・ファイナンス",
      "departments_with_it": 7
+    },
+    {
+     "concept": "econ-thought",
+     "label": "経済学史・社会思想史",
+     "departments_with_it": 8
     }
    ]
   },
@@ -827,6 +838,11 @@
    "standard_type": false,
    "shared_with_some": [
     {
+     "concept": "social-policy",
+     "label": "社会政策・社会保障",
+     "departments_with_it": 5
+    },
+    {
      "concept": "public-finance",
      "label": "財政学・租税論",
      "departments_with_it": 6
@@ -834,7 +850,7 @@
     {
      "concept": "econ-thought",
      "label": "経済学史・社会思想史",
-     "departments_with_it": 7
+     "departments_with_it": 8
     }
    ]
   },
@@ -952,9 +968,9 @@
      "from": "core"
     },
     {
-     "concept": "labor",
-     "label": "労働経済学",
-     "departments_with_it": 3,
+     "concept": "development",
+     "label": "開発経済学",
+     "departments_with_it": 4,
      "from": "core"
     }
    ],
@@ -1034,7 +1050,7 @@
     {
      "concept": "econ-thought",
      "label": "経済学史・社会思想史",
-     "departments_with_it": 7
+     "departments_with_it": 8
     },
     {
      "concept": "econometrics",
@@ -1300,49 +1316,108 @@
    "department": "経済学科",
    "year": 2027,
    "required": [
-    "全員が3年次からゼミに所属し、卒業論文を書く（教育課程編成方針）",
-    "専門科目は「経済」「経営・起業」「生活・公共」の3領域。選択必修は領域ごとに履修条件がある"
+    "経済領域の必修: 経済学入門Ⅰ・Ⅱ、ミクロ経済学、マクロ経済学",
+    "経営・起業領域の必修: 経営学入門、会計学入門",
+    "生活・公共領域の必修: 生活経済学Ⅰ、生活経営学Ⅰ",
+    "共通の必修: 外国書講読、演習Ⅰ〜Ⅳ、卒業論文",
+    "選択必修（領域ごとに履修条件あり）: 経済数学入門、経済統計学、公共経済学、経済政策Ⅰ、国際経済学Ⅰ、労働経済学Ⅰ、経済学の歴史、マーケティング論Ⅰ、経営戦略論Ⅰ、アントレプレナーシップ論、生活と社会保障Ⅰ、政治経済学など"
    ],
-   "tags": [],
+   "tags": [
+    "micro",
+    "macro",
+    "accounting-finance",
+    "household-economics",
+    "seminar-thesis"
+   ],
    "reference": [
     "2つの学び: 「経営・起業」領域、「生活・公共」領域"
    ],
-   "note": "2027年度開設。カリキュラム紹介PDF（2026年7月版）の◎必修・★選択必修の記号を科目に対応づけて読めなかったため、専門領域・授業例として登録。大学サイトの開講科目一覧は準備中。",
+   "note": "2027年度開設。カリキュラム紹介PDF（2026年7月版、出典ページからリンク）の科目マップの必修・選択必修欄から。",
    "source_url": "https://www.jwu-economics.jp/faculty/education/curriculum/",
-   "weak_tags": [
-    "seminar-thesis",
-    "micro",
-    "macro",
-    "household-economics",
-    "social-policy",
+   "weak_tags": [],
+   "core_tags": [
+    "math",
+    "stats",
+    "public-regional",
+    "policy-analysis",
+    "international",
     "labor",
-    "accounting-finance"
+    "econ-thought",
+    "social-policy",
+    "political-economy"
    ],
-   "features": [],
-   "weak_features": [
-    {
-     "concept": "labor",
-     "label": "労働経済学",
-     "departments_with_it": 1
-    },
-    {
-     "concept": "social-policy",
-     "label": "社会政策・社会保障",
-     "departments_with_it": 1
-    },
+   "core_source": "https://www.jwu-economics.jp/faculty/education/curriculum/",
+   "features": [
     {
      "concept": "household-economics",
      "label": "生活経済・家庭経営",
-     "departments_with_it": 2
+     "departments_with_it": 1,
+     "from": "required"
     },
     {
      "concept": "seminar-thesis",
      "label": "ゼミと卒業論文が必修",
-     "departments_with_it": 3
+     "departments_with_it": 3,
+     "from": "required"
+    },
+    {
+     "concept": "policy-analysis",
+     "label": "政策分析",
+     "departments_with_it": 3,
+     "from": "core"
+    },
+    {
+     "concept": "labor",
+     "label": "労働経済学",
+     "departments_with_it": 4,
+     "from": "core"
+    },
+    {
+     "concept": "public-regional",
+     "label": "公共経済・地域経済",
+     "departments_with_it": 4,
+     "from": "core"
     }
    ],
-   "standard_type": true,
-   "shared_with_some": []
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "accounting-finance",
+     "label": "会計・ファイナンス・経営",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "political-economy",
+     "label": "社会経済学・マルクス経済学の視点",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "social-policy",
+     "label": "社会政策・社会保障",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "international",
+     "label": "国際経済・開発",
+     "departments_with_it": 7
+    },
+    {
+     "concept": "math",
+     "label": "経済数学を全員が学ぶ",
+     "departments_with_it": 7
+    },
+    {
+     "concept": "econ-thought",
+     "label": "経済学史・社会思想史",
+     "departments_with_it": 8
+    },
+    {
+     "concept": "stats",
+     "label": "統計学",
+     "departments_with_it": 11
+    }
+   ]
   },
   {
    "university": "jwu",
@@ -1398,7 +1473,7 @@
     {
      "concept": "seminar-thesis",
      "label": "ゼミと卒業論文が必修",
-     "departments_with_it": 2,
+     "departments_with_it": 3,
      "from": "required"
     }
    ],
@@ -1419,7 +1494,7 @@
     {
      "concept": "international",
      "label": "国際経済・開発",
-     "departments_with_it": 6
+     "departments_with_it": 7
     },
     {
      "concept": "econometrics",
@@ -1430,42 +1505,43 @@
   }
  ],
  "_analysis": {
-  "departments_with_data": 20,
+  "departments_with_data": 21,
   "base_threshold": 0.6,
   "rare_threshold": 4,
   "base": [
    {
     "concept": "macro",
     "label": "マクロ経済学",
-    "departments_with_it": 18
+    "departments_with_it": 19
    },
    {
     "concept": "micro",
     "label": "ミクロ経済学",
-    "departments_with_it": 17
+    "departments_with_it": 18
    }
   ],
   "concept_counts": {
-   "macro": 18,
-   "micro": 17,
+   "macro": 19,
+   "micro": 18,
    "stats": 10,
    "econ-history": 7,
    "math": 6,
+   "accounting-finance": 5,
    "ict": 5,
    "track-choice": 5,
-   "accounting-finance": 4,
    "game-theory": 4,
    "political-economy": 4,
    "international": 3,
+   "seminar-thesis": 3,
    "comprehensive-lecture": 2,
    "english-entry": 2,
    "policy-analysis": 2,
    "politics": 2,
    "public-regional": 2,
-   "seminar-thesis": 2,
    "actuarial": 1,
    "econometrics": 1,
    "environment": 1,
+   "household-economics": 1,
    "two-entrances": 1,
    "writing": 1
   }

@@ -20526,7 +20526,7 @@
     },
     {
      "field": "解析学、応用数学",
-     "departments_with_field": 100,
+     "departments_with_field": 101,
      "concepts": [
       "math"
      ]
@@ -20705,7 +20705,7 @@
    "cross_features": [
     {
      "field": "解析学、応用数学",
-     "departments_with_field": 100,
+     "departments_with_field": 101,
      "concepts": [
       "math"
      ]
@@ -21223,7 +21223,7 @@
     },
     {
      "field": "解析学、応用数学",
-     "departments_with_field": 100,
+     "departments_with_field": 101,
      "concepts": [
       "math"
      ]
@@ -21441,7 +21441,7 @@
     },
     {
      "field": "解析学、応用数学",
-     "departments_with_field": 100,
+     "departments_with_field": 101,
      "concepts": [
       "math"
      ]
@@ -21668,7 +21668,7 @@
     },
     {
      "field": "解析学、応用数学",
-     "departments_with_field": 100,
+     "departments_with_field": 101,
      "concepts": [
       "math"
      ]
@@ -35240,7 +35240,6 @@
     "micro"
    ],
    "features": [
-    "accounting-finance",
     "game-theory"
    ],
    "features_from_core": [],
@@ -35248,10 +35247,11 @@
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": [
+    "accounting-finance",
     "econ-history",
     "stats",
-    "econ-thought",
     "money-banking",
+    "econ-thought",
     "econometrics"
    ],
    "required": [
@@ -35446,14 +35446,13 @@
    ],
    "features": [
     "actuarial",
-    "accounting-finance",
     "game-theory"
    ],
    "features_from_core": [],
    "cross_features": [
     {
      "field": "解析学、応用数学",
-     "departments_with_field": 100,
+     "departments_with_field": 101,
      "concepts": [
       "actuarial"
      ]
@@ -35469,6 +35468,7 @@
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": [
+    "accounting-finance",
     "ict",
     "stats",
     "money-banking",
@@ -35673,7 +35673,7 @@
    "cross_features": [
     {
      "field": "解析学、応用数学",
-     "departments_with_field": 100,
+     "departments_with_field": 101,
      "concepts": [
       "math"
      ]
@@ -35923,7 +35923,7 @@
    "cross_features": [
     {
      "field": "解析学、応用数学",
-     "departments_with_field": 100,
+     "departments_with_field": 101,
      "concepts": [
       "math"
      ]
@@ -36124,14 +36124,15 @@
    ],
    "features": [
     "english-entry",
-    "accounting-finance",
     "game-theory",
     "english-courses",
-    "labor"
+    "development",
+    "environment"
    ],
    "features_from_core": [
     "english-courses",
-    "labor"
+    "development",
+    "environment"
    ],
    "cross_features": [
     {
@@ -36159,9 +36160,11 @@
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": [
+    "accounting-finance",
     "math",
-    "international",
+    "social-policy",
     "public-finance",
+    "international",
     "money-banking",
     "econometrics"
    ],
@@ -36459,8 +36462,8 @@
    "standard_type": false,
    "shared_with_some": [
     "public-finance",
-    "econ-thought",
     "money-banking",
+    "econ-thought",
     "econometrics"
    ],
    "required": [
@@ -36639,12 +36642,12 @@
     "political-economy",
     "law-econ",
     "public-admin",
-    "public-regional"
+    "environment"
    ],
    "features_from_core": [
     "law-econ",
     "public-admin",
-    "public-regional"
+    "environment"
    ],
    "cross_features": [
     {
@@ -36672,6 +36675,7 @@
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": [
+    "social-policy",
     "public-finance"
    ],
    "required": [
@@ -36848,13 +36852,11 @@
    "features": [
     "political-economy",
     "japanese-economy",
-    "industrial-org",
-    "social-policy"
+    "industrial-org"
    ],
    "features_from_core": [
     "japanese-economy",
-    "industrial-org",
-    "social-policy"
+    "industrial-org"
    ],
    "cross_features": [
     {
@@ -36870,10 +36872,11 @@
    "shared_with_some": [
     "econ-history",
     "stats",
-    "international",
+    "social-policy",
     "public-finance",
-    "econ-thought",
+    "international",
     "money-banking",
+    "econ-thought",
     "econometrics"
    ],
    "required": [
@@ -37220,17 +37223,16 @@
     "micro"
    ],
    "features": [
-    "accounting-finance",
     "sme-industry",
     "geography",
-    "labor",
-    "industrial-org"
+    "industrial-org",
+    "labor"
    ],
    "features_from_core": [
     "sme-industry",
     "geography",
-    "labor",
-    "industrial-org"
+    "industrial-org",
+    "labor"
    ],
    "cross_features": [
     {
@@ -37251,6 +37253,7 @@
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": [
+    "accounting-finance",
     "ict",
     "econ-thought"
    ],
@@ -37621,8 +37624,8 @@
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": [
-    "econ-thought",
-    "money-banking"
+    "money-banking",
+    "econ-thought"
    ],
    "required": [
     "必修: 基礎マクロ経済学、基礎ミクロ経済学、国際経済学",
@@ -38002,6 +38005,7 @@
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": [
+    "social-policy",
     "public-finance",
     "econ-thought"
    ],
@@ -38371,7 +38375,7 @@
     },
     {
      "field": "解析学、応用数学",
-     "departments_with_field": 100,
+     "departments_with_field": 101,
      "concepts": [
       "math"
      ]
@@ -38579,13 +38583,13 @@
     "agri-food",
     "population",
     "sme-industry",
-    "labor"
+    "development"
    ],
    "features_from_core": [
     "agri-food",
     "population",
     "sme-industry",
-    "labor"
+    "development"
    ],
    "cross_features": [
     {
@@ -38880,7 +38884,7 @@
    "cross_features": [
     {
      "field": "解析学、応用数学",
-     "departments_with_field": 100,
+     "departments_with_field": 101,
      "concepts": [
       "math"
      ]
@@ -40386,13 +40390,23 @@
    "faculty": "経済学部",
    "department": "経済学科",
    "year": 2027,
-   "status": "weak_only",
+   "status": "required",
    "group_base": [
     "macro",
     "micro"
    ],
-   "features": [],
-   "features_from_core": [],
+   "features": [
+    "household-economics",
+    "seminar-thesis",
+    "policy-analysis",
+    "labor",
+    "public-regional"
+   ],
+   "features_from_core": [
+    "policy-analysis",
+    "labor",
+    "public-regional"
+   ],
    "cross_features": [
     {
      "field": "社会学",
@@ -40401,26 +40415,37 @@
       "household-economics",
       "social-policy"
      ]
+    },
+    {
+     "field": "解析学、応用数学",
+     "departments_with_field": 101,
+     "concepts": [
+      "math"
+     ]
     }
    ],
-   "weak_features": [
-    "labor",
-    "social-policy",
-    "household-economics",
-    "seminar-thesis"
-   ],
-   "standard_type": null,
+   "weak_features": [],
+   "standard_type": false,
    "shared_with_some": [
-    "accounting-finance"
+    "accounting-finance",
+    "political-economy",
+    "social-policy",
+    "international",
+    "math",
+    "econ-thought",
+    "stats"
    ],
    "required": [
-    "全員が3年次からゼミに所属し、卒業論文を書く（教育課程編成方針）",
-    "専門科目は「経済」「経営・起業」「生活・公共」の3領域。選択必修は領域ごとに履修条件がある"
+    "経済領域の必修: 経済学入門Ⅰ・Ⅱ、ミクロ経済学、マクロ経済学",
+    "経営・起業領域の必修: 経営学入門、会計学入門",
+    "生活・公共領域の必修: 生活経済学Ⅰ、生活経営学Ⅰ",
+    "共通の必修: 外国書講読、演習Ⅰ〜Ⅳ、卒業論文",
+    "選択必修（領域ごとに履修条件あり）: 経済数学入門、経済統計学、公共経済学、経済政策Ⅰ、国際経済学Ⅰ、労働経済学Ⅰ、経済学の歴史、マーケティング論Ⅰ、経営戦略論Ⅰ、アントレプレナーシップ論、生活と社会保障Ⅰ、政治経済学など"
    ],
-   "core_source": null,
+   "core_source": "https://www.jwu-economics.jp/faculty/education/curriculum/",
    "research_focus": [],
    "national_top10": [],
-   "note": "2027年度開設。カリキュラム紹介PDF（2026年7月版）の◎必修・★選択必修の記号を科目に対応づけて読めなかったため、専門領域・授業例として登録。大学サイトの開講科目一覧は準備中。",
+   "note": "2027年度開設。カリキュラム紹介PDF（2026年7月版、出典ページからリンク）の科目マップの必修・選択必修欄から。",
    "source_url": "https://www.jwu-economics.jp/faculty/education/curriculum/",
    "faculty_page": "https://www.jwu.ac.jp/unv/academics/economics/index.html",
    "researcher_search": [],
@@ -47854,7 +47879,7 @@
    "cross_features": [
     {
      "field": "解析学、応用数学",
-     "departments_with_field": 100,
+     "departments_with_field": 101,
      "concepts": [
       "data-science-required"
      ]
@@ -91316,7 +91341,7 @@
    "cross_features": [
     {
      "field": "解析学、応用数学",
-     "departments_with_field": 100,
+     "departments_with_field": 101,
      "concepts": [
       "logic"
      ]
@@ -100052,7 +100077,7 @@
     },
     {
      "field": "解析学、応用数学",
-     "departments_with_field": 100,
+     "departments_with_field": 101,
      "concepts": [
       "math"
      ]
@@ -109613,7 +109638,7 @@
    "cross_features": [
     {
      "field": "解析学、応用数学",
-     "departments_with_field": 100,
+     "departments_with_field": 101,
      "concepts": [
       "math-basics"
      ]
@@ -122512,7 +122537,7 @@
    "micro",
    "stats",
    "econometrics",
-   "money-banking"
+   "econ-thought"
   ],
   "education": [
    "edu-foundations",

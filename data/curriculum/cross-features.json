@@ -1302,7 +1302,7 @@
    {
     "field": "解析学、応用数学",
     "kaken_mid": "12",
-    "departments_with_field": 100,
+    "departments_with_field": 101,
     "concepts": [
      {
       "concept": "math",
@@ -1315,7 +1315,7 @@
    {
     "field": "解析学、応用数学",
     "kaken_mid": "12",
-    "departments_with_field": 100,
+    "departments_with_field": 101,
     "concepts": [
      {
       "concept": "math",
@@ -1350,7 +1350,7 @@
    {
     "field": "解析学、応用数学",
     "kaken_mid": "12",
-    "departments_with_field": 100,
+    "departments_with_field": 101,
     "concepts": [
      {
       "concept": "math",
@@ -1389,7 +1389,7 @@
    {
     "field": "解析学、応用数学",
     "kaken_mid": "12",
-    "departments_with_field": 100,
+    "departments_with_field": 101,
     "concepts": [
      {
       "concept": "math",
@@ -1439,7 +1439,7 @@
    {
     "field": "解析学、応用数学",
     "kaken_mid": "12",
-    "departments_with_field": 100,
+    "departments_with_field": 101,
     "concepts": [
      {
       "concept": "math",
@@ -1810,7 +1810,7 @@
    {
     "field": "解析学、応用数学",
     "kaken_mid": "12",
-    "departments_with_field": 100,
+    "departments_with_field": 101,
     "concepts": [
      {
       "concept": "actuarial",
@@ -1834,7 +1834,7 @@
    {
     "field": "解析学、応用数学",
     "kaken_mid": "12",
-    "departments_with_field": 100,
+    "departments_with_field": 101,
     "concepts": [
      {
       "concept": "math",
@@ -1847,7 +1847,7 @@
    {
     "field": "解析学、応用数学",
     "kaken_mid": "12",
-    "departments_with_field": 100,
+    "departments_with_field": 101,
     "concepts": [
      {
       "concept": "math",
@@ -2065,7 +2065,7 @@
    {
     "field": "解析学、応用数学",
     "kaken_mid": "12",
-    "departments_with_field": 100,
+    "departments_with_field": 101,
     "concepts": [
      {
       "concept": "math",
@@ -2113,7 +2113,7 @@
    {
     "field": "解析学、応用数学",
     "kaken_mid": "12",
-    "departments_with_field": 100,
+    "departments_with_field": 101,
     "concepts": [
      {
       "concept": "math",
@@ -2220,6 +2220,17 @@
      {
       "concept": "social-policy",
       "label": "社会政策・社会保障"
+     }
+    ]
+   },
+   {
+    "field": "解析学、応用数学",
+    "kaken_mid": "12",
+    "departments_with_field": 101,
+    "concepts": [
+     {
+      "concept": "math",
+      "label": "経済数学を全員が学ぶ"
      }
     ]
    }
@@ -2390,7 +2401,7 @@
    {
     "field": "解析学、応用数学",
     "kaken_mid": "12",
-    "departments_with_field": 100,
+    "departments_with_field": 101,
     "concepts": [
      {
       "concept": "data-science-required",
@@ -4064,7 +4075,7 @@
    {
     "field": "解析学、応用数学",
     "kaken_mid": "12",
-    "departments_with_field": 100,
+    "departments_with_field": 101,
     "concepts": [
      {
       "concept": "logic",
@@ -4363,7 +4374,7 @@
    {
     "field": "解析学、応用数学",
     "kaken_mid": "12",
-    "departments_with_field": 100,
+    "departments_with_field": 101,
     "concepts": [
      {
       "concept": "math",
@@ -4729,7 +4740,7 @@
    {
     "field": "解析学、応用数学",
     "kaken_mid": "12",
-    "departments_with_field": 100,
+    "departments_with_field": 101,
     "concepts": [
      {
       "concept": "math-basics",

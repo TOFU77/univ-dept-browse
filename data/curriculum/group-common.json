@@ -281,8 +281,8 @@
     {
      "concept": "stats",
      "label": "統計学",
-     "departments_with_it": 11,
-     "share": 0.5
+     "departments_with_it": 12,
+     "share": 0.55
     },
     {
      "concept": "econometrics",
@@ -291,10 +291,10 @@
      "share": 0.36
     },
     {
-     "concept": "money-banking",
-     "label": "金融論・ファイナンス",
-     "departments_with_it": 7,
-     "share": 0.32
+     "concept": "econ-thought",
+     "label": "経済学史・社会思想史",
+     "departments_with_it": 8,
+     "share": 0.36
     }
    ]
   },
