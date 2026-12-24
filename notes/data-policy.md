@@ -40,6 +40,7 @@
 
 - `data/taxonomy/kakenhi_full_tree.json`: 科研費 審査区分（大区分11・中区分65・小区分306）のDAG（ユーザー提供）。1つの小区分が複数の中区分に属しうる。
 - 概念と小区分の対応は `data/taxonomy/concept-kaken-overrides.csv` に手で書き、`concept-kaken.json` を生成する。画面での使い方は [tree-design.md](tree-design.md)。
+- `data/taxonomy/qualifications.json`: 小区分につながる国家資格。出典は所管省庁と試験実施団体の公式ページ。選び方と書き方は [tree-design.md](tree-design.md)。
 
 ## 大学ページへのリンク
 

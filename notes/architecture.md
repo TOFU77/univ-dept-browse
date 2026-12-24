@@ -18,6 +18,7 @@ data/                              元データ（人が編集する。出典つ
   curriculum/{group}.json          学科の必修・選択必修科目、概念タグ、根拠
   curriculum/concept-glossary.csv  概念の用語解説・社会での役立ち・強み
   taxonomy/concept-kaken-overrides.csv  概念 → 科研費の小区分（手動）
+  taxonomy/qualifications.json          国家資格 → 科研費の小区分（手動）
   admissions/ employment/ research/     入試・学生・進路、就職先業種、科研費と新設・改組
   known-gaps.json                  公式資料で確認できず空欄のままの項目と、その理由
   （生成）*.features.json, cross-features.json, group-common.json, by-department.json, by-faculty.json,

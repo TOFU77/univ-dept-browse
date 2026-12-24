@@ -10,7 +10,7 @@ def load(path):
     return json.loads(Path(path).read_text(encoding="utf-8"))
 
 
-for path in ("data/export/catalog.json", "data/universities.json", "data/taxonomy/concept-kaken.json"):
+for path in ("data/export/catalog.json", "data/universities.json", "data/taxonomy/concept-kaken.json", "data/taxonomy/qualifications.json"):
     assert Path(path).read_bytes() == Path("docs", path).read_bytes(), path
 
 catalog = load("docs/data/export/catalog.json")
@@ -24,6 +24,12 @@ registered = {(u["id"], f["name"], d) for u in universities for f in u["facultie
 mapped = {(ids[r["univ"]], r["faculty"], r["dept"].replace("学科区分なし／未確認", "学科区分なし")): r["group_id"] for r in groups}
 links = load("data/taxonomy/concept-kaken.json")["links"]
 codes = {v["code"] for v in load("data/taxonomy/kakenhi_full_tree.json")["nodes"].values() if v["level"] == 3}
+quals = load("docs/data/taxonomy/qualifications.json")
+assert len({q["name"] for q in quals["items"]}) == len(quals["items"]), "国家資格の名前が重複"
+for q in quals["items"]:
+    assert q["codes"] and set(q["codes"]) <= codes, q["name"]
+    assert q["route"] in quals["routes"] and q["work"] and q["how"] and q["retrieved"], q["name"]
+    assert q["source_url"].startswith("https://"), q["name"]
 keys = {(d["university"], d["faculty"], d["department"]) for d in rows}
 assert registered <= keys
 assert keys == set(mapped), keys ^ set(mapped)

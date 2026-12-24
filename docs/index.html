@@ -182,6 +182,7 @@ details li{margin:3px 0;line-height:1.45}
 #pop .kind{font-size:11px;color:var(--fg2)}
 #pop p{font-size:14px;line-height:1.6;margin:8px 0}
 #pop .todo{color:var(--mute)}
+#pop p a{color:var(--sky)}
 #pop p.more{font-size:13.5px;margin:6px 0}
 #pop .str{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:8px 0 10px}
 #pop .strh{flex-basis:100%;font-size:13.5px;line-height:1.6}
@@ -211,7 +212,7 @@ body.tree-view main, body.tree-view #filters{display:none}
 .sm.hit{opacity:1} .sm.hit .ki{outline:2px solid var(--coral)}
 .sm.on{opacity:1;background:var(--ink2)} .sm.on .ki{outline:3px solid var(--lime)}
 .sm .n{position:absolute;top:0;right:4px;background:var(--coral);color:#fff;border-radius:999px;font-size:9px;padding:0 4px;line-height:14px}
-#cousins{flex:1;overflow-y:auto;padding:6px 10px 16px;border-top:1px solid var(--plum);font-size:12px;background:var(--tree2);color:var(--paper)}
+#cousins{flex:1;overflow-y:auto;padding:0 10px 16px;border-top:1px solid var(--plum);font-size:12px;background:var(--tree2);color:var(--paper)}
 #cousins .gh{display:flex;align-items:center;gap:4px;font-size:11px;color:var(--sky);margin:8px 0 3px}
 #cousins .gh img{width:20px;height:20px;image-rendering:pixelated}
 .tn img{width:22px;height:22px;image-rendering:pixelated;vertical-align:middle;margin-right:3px;border-radius:3px}
@@ -229,7 +230,19 @@ body.tree-view main, body.tree-view #filters{display:none}
 .views button.treetab{background:var(--tree);color:var(--lime);border:1px solid var(--plum);border-top:0}
 .views button.treetab[aria-selected=true]{background:var(--tree);color:var(--lime);box-shadow:inset 0 -3px 0 var(--lime)}
 body.tree-view footer{background:var(--tree)}
-#cousins .cbar{display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:2px}
+/* 区分名・開閉ボタン・国家資格は、下の長い一覧を送っても残す */
+#cousins .chead{position:sticky;top:0;z-index:3;background:var(--tree2);margin:0 -10px;padding:6px 10px 5px;border-bottom:1px solid var(--plum)}
+#cousins .cbar{display:flex;justify-content:space-between;align-items:center;gap:6px}
+#cousins .cbar .h{margin:0;min-width:0;color:var(--paper)} #cousins .cbar .tools{flex:none;white-space:nowrap}
+#cousins .quals{display:flex;align-items:center;gap:5px;margin-top:5px;overflow-x:auto;scrollbar-width:none}
+#cousins .quals::-webkit-scrollbar{display:none}
+#cousins .quals b{flex:none;font-size:10px;font-weight:400;color:var(--mute)}
+#cousins .ql{flex:none;border:1px solid var(--cream);background:transparent;color:var(--cream);border-radius:999px;font-size:12px;padding:3px 9px;cursor:pointer}
+/* 資格トグル: 国家資格につながる区分だけを残して光らせる */
+#tree .otools button.qt{margin-right:auto;margin-left:0;color:var(--cream);border-color:var(--cream)}
+#tree .otools button.qt[aria-pressed=true]{background:var(--cream);color:var(--ink)}
+#tree.qual .sm{opacity:.25} #tree.qual .sm.q{opacity:1} #tree.qual .sm.q:not(.on) .ki{outline:2px solid var(--cream)}
+#tree.qual .tn:not(.q):not(.on){opacity:.35}
 #tree .tools button, #tree .otools button{border:1px solid var(--ink2);background:transparent;color:var(--sky);border-radius:4px;font-size:11px;padding:2px 6px;margin-left:4px;cursor:pointer}
 #cousins .gh{border:0;background:none;cursor:pointer;width:100%;text-align:left;padding:2px 0}
 #cousins .gh .n{color:var(--mute);font-size:10px;margin-left:4px}
@@ -266,6 +279,7 @@ footer{background:var(--ink);padding:0 8px;padding-bottom:max(6px,env(safe-area-
   .views button.treetab{display:none}
   #tree .row{flex-wrap:wrap;overflow-x:visible}
   #tree .lbl{flex-wrap:wrap}
+  #cousins .quals{flex-wrap:wrap;max-height:92px;overflow:hidden auto}
   main{grid-template-columns:var(--listW,300px) minmax(0,1fr)}
   #detail{padding:20px 28px 48px;max-width:860px}
   .dh{top:-20px;margin:0 -28px;padding:20px 28px 10px}
@@ -284,7 +298,7 @@ footer{background:var(--ink);padding:0 8px;padding-bottom:max(6px,env(safe-area-
     <li>左の<b>学科タイル</b>をタップすると、右にその学科の特色が出ます。</li>
     <li>下のタブで<b>分野で見る／大学で見る</b>を切り替えます（横スワイプでも可）。選んだ学科を軸に並びが変わり、別の分野や大学を押すと<b>似た学科</b>が選ばれた状態で移ります。</li>
     <li>「共通」「特色」の<b>ラベル</b>をタップすると用語の解説が出ます。</li>
-    <li><b>体系樹</b>は学問の分類（科研費の審査区分）。下に直前に選んでいた学科が出て、そのラベルを押すと分類のどこにあたるかが分かります。小区分を選ぶと、分野を跨いで同じテーマを学ぶ学科が見つかります。区分を自分でタップすると、学科の持ち越しが外れて自由にたどれます。</li>
+    <li><b>体系樹</b>は学問の分類（科研費の審査区分）。下に直前に選んでいた学科が出て、そのラベルを押すと分類のどこにあたるかが分かります。小区分を選ぶと、分野を跨いで同じテーマを学ぶ学科が見つかります。区分を自分でタップすると、学科の持ち越しが外れて自由にたどれます。<b>つながる国家資格</b>の名前を押すと、仕事の中身と取り方が出ます。</li>
     <li>☆で<b>栞</b>をはさむと、栞タブにまとまります（この端末に保存）。</li>
   </ul>
   <div class="tap">タップして閉じる（右上のマスコットからもう一度見られます）</div>
@@ -298,7 +312,7 @@ footer{background:var(--ink);padding:0 8px;padding-bottom:max(6px,env(safe-area-
 <div class="split" id="split1" title="ドラッグで幅を変える"></div>
 <section id="tree" aria-label="カリキュラム体系樹（科研費の審査区分）">
   <div class="lbl"><span id="treePath">大区分</span></div>
-  <div class="otools tools"><button data-oall="open">全て表示</button><button data-oall="close">全て折りたたみ</button></div>
+  <div class="otools tools"><button class="qt" id="qualBtn" aria-pressed="false">国家資格のある区分</button><button data-oall="open">全て表示</button><button data-oall="close">全て折りたたみ</button></div>
   <svg id="branch" aria-hidden="true"></svg>
   <div class="row" id="tL"></div>
   <div class="row" id="tM"></div>
@@ -661,11 +675,12 @@ function showPop(gid,c,kind){
 const T = {on:false, L:null, M:null, S:null, focus:null, czOpen:new Set(), gClosed:new Set(), rowClosed:new Set(matchMedia("(min-width:900px)").matches?["L","M"]:[])};
 let treeP = null; const ensureTree = ()=> treeP ??= loadTree();
 async function loadTree(){
-  const [tree, map, csv, k2g] = await Promise.all([
+  const [tree, map, csv, k2g, quals] = await Promise.all([
     fetch("data/taxonomy/kakenhi_full_tree.json").then(r=>r.json()),
     fetch("data/taxonomy/concept-kaken.json").then(r=>r.json()),
     fetch("assets/kaken-icons/kakenhi_icons_index.csv").then(r=>r.text()),
-    fetch("data/research/kaken-to-groups.json").then(r=>r.json())]);
+    fetch("data/research/kaken-to-groups.json").then(r=>r.json()),
+    fetch("data/taxonomy/qualifications.json").then(r=>r.json())]);
   // 中区分のアイコンは、対応する37グループの先頭のアイコンを使う（data/research/kaken-to-groups.json）
   T.midGroup = Object.fromEntries(Object.entries(k2g.map).map(([m,v])=>[m,(v.groups||[])[0]]).filter(([,g])=>g));
   const N = tree.nodes; T.N = N;
@@ -673,6 +688,10 @@ async function loadTree(){
   T.icon = {};
   for(const line of csv.trim().split(/\r?\n/).slice(1)){ const c=line.split(","); T.icon[c[2]]={sheet:c[4],x:+c[7],y:+c[8]}; }
   T.links = map.links;  // "group/concept" → [{code}|{mid}]
+  // 小区分→国家資格。資格のある小区分の親（中区分・大区分）も qUp に入れて、トグルで光らせる
+  T.quals = quals; T.qByS = {}; T.qUp = new Set();
+  for(const q of quals.items) for(const c of q.codes){ (T.qByS[c] ??= []).push(q);
+    for(const m of N["S_"+c].parent_ids){ T.qUp.add(m); N[m].parent_ids.forEach(l=>T.qUp.add(l)); } }
   T.byS = {}; T.byM = {};
   for(const [k,ls] of Object.entries(T.links)) for(const l of ls){
     if(l.code){ (T.byS[l.code] ??= []).push(k); for(const p of N["S_"+l.code].parent_ids) (T.byM[p.slice(2)] ??= new Set()).add(k); }
@@ -710,12 +729,12 @@ function renderTree(){
   if(!T.M || !Lnode.children_ids.includes("M_"+T.M)) T.M = (top(Object.fromEntries(Lnode.children_ids.map(midOf).filter(m=>c.M[m]).map(m=>[m,c.M[m]]))) || midOf(Lnode.children_ids[0]));
   const rt = r => `<button class="rt" data-r="${r}" title="${T.rowClosed.has(r)?"全部を表示":"選択中だけに絞る"}">${T.rowClosed.has(r)?"▸":"▾"}</button>`;
   for(const r of ["L","M","S"]) $("#t"+r).classList.toggle("closed", T.rowClosed.has(r));
-  $("#tL").innerHTML = rt("L") + T.large.map(n=>`<button class="tn L ${n.id===T.L?"on":""} ${c.L[n.id]?"hit":""}" data-n="${c.L[n.id]||""}" data-l="${n.id}" title="${n.code} ${n.name}"><div class="ki" style="${iconStyle(LARGE[n.code]?.[1],26)}"></div>${LARGE[n.code]?.[0]||n.code}</button>`).join("");
+  $("#tL").innerHTML = rt("L") + T.large.map(n=>`<button class="tn L ${n.id===T.L?"on":""} ${c.L[n.id]?"hit":""} ${T.qUp.has(n.id)?"q":""}" data-n="${c.L[n.id]||""}" data-l="${n.id}" title="${n.code} ${n.name}"><div class="ki" style="${iconStyle(LARGE[n.code]?.[1],26)}"></div>${LARGE[n.code]?.[0]||n.code}</button>`).join("");
   $("#tM").innerHTML = rt("M") + Lnode.children_ids.map(id=>{const n=T.N[id], m=midOf(id);
-    return `<button class="tn M ${m===T.M?"on":""} ${c.M[m]?"hit":""}" data-n="${c.M[m]||""}" data-m="${m}" title="${m} ${n.name}">${T.midGroup[m]?icon(T.midGroup[m],""):""}${n.name.replace(/およびその関連分野|およびその関連分野、/,"")}</button>`}).join("");
+    return `<button class="tn M ${m===T.M?"on":""} ${c.M[m]?"hit":""} ${T.qUp.has(id)?"q":""}" data-n="${c.M[m]||""}" data-m="${m}" title="${m} ${n.name}">${T.midGroup[m]?icon(T.midGroup[m],""):""}${n.name.replace(/およびその関連分野|およびその関連分野、/,"")}</button>`}).join("");
   const Mnode = T.N["M_"+T.M];
   $("#tS").innerHTML = rt("S") + Mnode.children_ids.map(id=>{const n=T.N[id], s=n.code, k=(T.byS[s]||[]).length;
-    return `<button class="sm ${c.S[s]?"hit":""} ${s===T.S?"on":""}" data-s="${s}" title="${n.code} ${n.name}"><div class="ki" style="${iconStyle(s)}"></div>${k?`<i class="n">${k}</i>`:""}<span>${n.name.replace(/関連$/,"")}</span></button>`}).join("");
+    return `<button class="sm ${c.S[s]?"hit":""} ${s===T.S?"on":""} ${T.qByS[s]?"q":""}" data-s="${s}" title="${n.code} ${n.name}"><div class="ki" style="${iconStyle(s)}"></div>${k?`<i class="n">${k}</i>`:""}<span>${n.name.replace(/関連$/,"")}</span></button>`}).join("");
   $("#treePath").textContent = `${Lnode.code} ${Lnode.name} › ${T.M} ${Mnode.name}`;
   for(const r of ["#tL .on","#tM .on","#tS .on, #tS .hit"]){ const el=$(r); if(el){ const row=el.parentElement; row.scrollLeft = el.offsetLeft - row.clientWidth/2 + el.offsetWidth/2; } }
   renderDeptStrip(); renderCousins(); requestAnimationFrame(drawBranches);
@@ -756,8 +775,11 @@ function renderCousins(){
   T.lastKs = ks;
   // 小区分・中区分が変わったら、下部は「全て表示」の状態から始める（折りたたみに気付かず通り過ぎないように）
   const ctx = T.S? "S"+T.S : "M"+T.M;
-  if(ctx!==T.lastCtx){ T.lastCtx=ctx; T.gClosed.clear(); T.czOpen=new Set(ks); }
-  let h = `<div class="cbar"><span class="h">${title}　${ks.length}概念</span><span class="tools"><button data-all="open">全て表示</button><button data-all="close">全て折りたたみ</button></span></div>`;
+  if(ctx!==T.lastCtx){ T.lastCtx=ctx; T.gClosed.clear(); T.czOpen=new Set(ks); box.scrollTop=0; }
+  const codes = T.S? [T.S] : T.N["M_"+T.M].children_ids.map(id=>T.N[id].code);
+  const qs = T.quals.items.filter(q=>q.codes.some(c=>codes.includes(c)));
+  let h = `<div class="chead"><div class="cbar"><span class="h">${title}　${ks.length}概念</span><span class="tools"><button data-all="open">全て表示</button><button data-all="close">全て折りたたみ</button></span></div>` +
+    (qs.length? `<div class="quals"><b>つながる国家資格</b>${qs.map(q=>`<button class="ql" data-q="${q.name}">${q.name}</button>`).join("")}</div>` : "") + `</div>`;
   if(T.focus){ const [g,c]=T.focus.split("/"); if(!(T.links[T.focus]||[]).length) h += `<div class="h">「${labelOf(g,c)}」は学び方の形式なので体系樹にはつなげていません</div>`; }
   const byG = {};
   for(const k of ks) (byG[k.split("/")[0]] ??= []).push(k);
@@ -784,11 +806,14 @@ for(const r of ["L","M","S"]) $("#t"+r).addEventListener("click", e=>{
   if(t || (closed && e.target.closest(".on"))){ e.stopImmediatePropagation(); closed? T.rowClosed.delete(r) : T.rowClosed.add(r); renderTree(); }
 }, true);
 document.querySelector("#tree .otools").addEventListener("click", e=>{ const b=e.target.closest("button"); if(!b) return;
+  if(b.id==="qualBtn"){ const on=$("#tree").classList.toggle("qual"); b.setAttribute("aria-pressed", on); if(on){ T.rowWas=[...T.rowClosed]; T.rowClosed.clear(); } else T.rowClosed=new Set(T.rowWas); renderTree(); return; }
   if(b.dataset.oall==="open") T.rowClosed.clear(); else ["L","M","S"].forEach(r=>T.rowClosed.add(r)); renderTree(); });
 $("#tL").addEventListener("click", e=>{ const b=e.target.closest(".tn"); if(!b) return; freeTree(); T.L=b.dataset.l; T.M=null; T.S=null; renderTree(); });
 $("#tM").addEventListener("click", e=>{ const b=e.target.closest(".tn"); if(!b) return; freeTree(); T.M=b.dataset.m; T.S=null; renderTree(); });
 $("#tS").addEventListener("click", e=>{ const b=e.target.closest(".sm"); if(!b) return; freeTree(); T.S = T.S===b.dataset.s? null : b.dataset.s; T.czOpen.clear(); renderTree(); });
 $("#cousins").addEventListener("click", e=>{
+  const ql=e.target.closest(".ql"); if(ql){ const q=T.quals.items.find(x=>x.name===ql.dataset.q);
+    return simplePop("国家資格", q.name, `${q.work}<br><br><b>取り方：${T.quals.routes[q.route]}</b><br>${q.how}<br><br><small>${q.route==="course"?"取れるかどうかは、大学や学科によって違います。":""}受験の条件は変わることがあります。最新の内容は<a href="${q.source_url}" target="_blank" rel="noopener">公式の案内</a>で確かめてください（${q.retrieved} 確認）。</small>`); }
   const z=e.target.closest(".cz");
   if(z){ const [g,c]=z.dataset.k.split("/"); const hs=state.holders[g+"|"+c]||[];
     if(hs.length===1) return jumpTo(keyOf(hs[0]), z.dataset.k);

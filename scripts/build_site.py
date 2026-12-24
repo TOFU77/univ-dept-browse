@@ -19,6 +19,7 @@ FILES = [
     "data/research/kaken-to-groups.json",
     "data/taxonomy/concept-kaken.json",
     "data/taxonomy/kakenhi_full_tree.json",
+    "data/taxonomy/qualifications.json",
     "assets/kaken-icons/kakenhi_icons_index.csv",
 ]
 DIRS = ["assets/mascot", "assets/icons", "assets/kaken-icons", "assets/strengths"]
