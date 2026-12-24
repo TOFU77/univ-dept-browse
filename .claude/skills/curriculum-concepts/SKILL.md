@@ -78,6 +78,7 @@ scripts/publish_data.sh                       # 全グループの集計から�
    - `strengths`: `data/curriculum/strengths.json` の28個の強みラベルIDから2〜3個を `;` 区切りで。学問の中身ではなく「その学びで発揮される行動・気質」で選ぶ。ラベルを新しく増やすのは、ユーザーに確認してから。
    - 3グループ以上に出てくる共通概念（seminar-thesis, stats など）は、既存の行と同じ文・同じ強みにそろえる。
 3. `data/taxonomy/concept-kaken-overrides.csv`（group_id, concept, codes を `;` 区切り、LF）に科研費の小区分コードを人手で付け、`python3 scripts/concept_kaken_map.py` を実行する。仕組み・制度の概念（ゼミ必修、留学必修など）も、codes を空にした行を書く。
+4. KAKENの研究者検索リンクは、概念名の「・」の前の語を検索語にする。先頭の語では探せない名前（「日本・アジア・欧米の歴史」など）は `scripts/build_links.py` の `KEYWORD` に検索語を書く。
 
 そのあと関心占いで束ねるかを判定する（`python3 scripts/explore_candidates.py`、基準は `notes/explore-folding.md`、記録は `node scripts/check_explore.cjs --update`）。最後に `scripts/publish_data.sh` で反映と検査を行う。画面ではポップアップに「解説 → 社会での役立ち（見出しなし）→ 活かせる強みのチップ」の順に出る。
 
