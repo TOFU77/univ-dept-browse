@@ -183,6 +183,8 @@ details li{margin:3px 0;line-height:1.45}
 #pop p{font-size:14px;line-height:1.6;margin:8px 0}
 #pop .todo{color:var(--mute)}
 #pop p a{color:var(--sky)}
+#pop .qm{font-size:12px;color:var(--fg2);margin-top:8px}
+#pop button.qs{width:auto;margin:3px 4px 0 0;padding:1px 6px;font-size:12.5px;border-radius:3px}
 #pop p.more{font-size:13.5px;margin:6px 0}
 #pop .str{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:8px 0 10px}
 #pop .strh{flex-basis:100%;font-size:13.5px;line-height:1.6}
@@ -234,10 +236,10 @@ body.tree-view footer{background:var(--tree)}
 #cousins .chead{position:sticky;top:0;z-index:3;background:var(--tree2);margin:0 -10px;padding:6px 10px 5px;border-bottom:1px solid var(--plum)}
 #cousins .cbar{display:flex;justify-content:space-between;align-items:center;gap:6px}
 #cousins .cbar .h{margin:0;min-width:0;color:var(--paper)} #cousins .cbar .tools{flex:none;white-space:nowrap}
-#cousins .quals{display:flex;align-items:center;gap:5px;margin-top:5px;overflow-x:auto;scrollbar-width:none}
+#cousins .quals{display:flex;align-items:center;gap:4px;margin-top:5px;overflow-x:auto;scrollbar-width:none}
 #cousins .quals::-webkit-scrollbar{display:none}
 #cousins .quals b{flex:none;font-size:10px;font-weight:400;color:var(--mute)}
-#cousins .ql{flex:none;border:1px solid var(--cream);background:transparent;color:var(--cream);border-radius:999px;font-size:12px;padding:3px 9px;cursor:pointer}
+#cousins .ql{flex:none;border:1px solid var(--cream);background:transparent;color:var(--cream);border-radius:3px;font-size:12px;line-height:1.35;padding:0 4px;cursor:pointer}
 /* 資格トグル: 国家資格につながる区分だけを残して光らせる */
 #tree .otools button.qt{margin-right:auto;margin-left:0;color:var(--cream);border-color:var(--cream)}
 #tree .otools button.qt[aria-pressed=true]{background:var(--cream);color:var(--ink)}
@@ -590,7 +592,7 @@ const SEL_EXPLAIN = {
 function simplePop(kind, title, html){
   $("#popKind").textContent = kind; $("#popTitle").textContent = title;
   $("#popText").innerHTML = html; $("#popMore").replaceChildren(); $("#popWho").textContent = "";
-  $("#pop").classList.add("show");
+  $("#pop").classList.add("show"); $("#pop .box").scrollTop = 0;
 }
 
 function renderDetail(d){
@@ -811,9 +813,17 @@ document.querySelector("#tree .otools").addEventListener("click", e=>{ const b=e
 $("#tL").addEventListener("click", e=>{ const b=e.target.closest(".tn"); if(!b) return; freeTree(); T.L=b.dataset.l; T.M=null; T.S=null; renderTree(); });
 $("#tM").addEventListener("click", e=>{ const b=e.target.closest(".tn"); if(!b) return; freeTree(); T.M=b.dataset.m; T.S=null; renderTree(); });
 $("#tS").addEventListener("click", e=>{ const b=e.target.closest(".sm"); if(!b) return; freeTree(); T.S = T.S===b.dataset.s? null : b.dataset.s; T.czOpen.clear(); renderTree(); });
+// 資格がつながる小区分を中区分ごとに並べる。押すとその小区分へ移る（資格は複数の中区分にまたがる）
+function qualPlaces(q){
+  const by = {}; for(const c of q.codes) for(const m of sNode(c).parent_ids) (by[m] ??= []).push(c);
+  return `<br><br><b>つながる小区分</b>` + Object.keys(by).sort().map(m=>`<span class="qm" style="display:block">${midOf(m)} ${T.N[m].name.replace(/およびその関連分野/,"")}</span>` +
+    by[m].map(c=>`<button class="qs" data-m="${midOf(m)}" data-s="${c}">${sNode(c).name.replace(/関連$/,"")}</button>`).join("")).join("");
+}
+$("#popText").addEventListener("click", e=>{ const b=e.target.closest(".qs"); if(!b) return;
+  freeTree(); T.M=b.dataset.m; T.L=T.N["M_"+T.M].parent_ids[0]; T.S=b.dataset.s; T.czOpen.clear(); $("#pop").classList.remove("show"); renderTree(); });
 $("#cousins").addEventListener("click", e=>{
   const ql=e.target.closest(".ql"); if(ql){ const q=T.quals.items.find(x=>x.name===ql.dataset.q);
-    return simplePop("国家資格", q.name, `${q.work}<br><br><b>取り方：${T.quals.routes[q.route]}</b><br>${q.how}<br><br><small>${q.route==="course"?"取れるかどうかは、大学や学科によって違います。":""}受験の条件は変わることがあります。最新の内容は<a href="${q.source_url}" target="_blank" rel="noopener">公式の案内</a>で確かめてください（${q.retrieved} 確認）。</small>`); }
+    return simplePop("国家資格", q.name, `${q.work}<br><br><b>取り方：${T.quals.routes[q.route]}</b><br>${q.how}<br><br><small>${q.route==="course"?"取れるかどうかは、大学や学科によって違います。":""}受験の条件は変わることがあります。最新の内容は<a href="${q.source_url}" target="_blank" rel="noopener">公式の案内</a>で確かめてください（${q.retrieved} 確認）。</small>` + qualPlaces(q)); }
   const z=e.target.closest(".cz");
   if(z){ const [g,c]=z.dataset.k.split("/"); const hs=state.holders[g+"|"+c]||[];
     if(hs.length===1) return jumpTo(keyOf(hs[0]), z.dataset.k);
