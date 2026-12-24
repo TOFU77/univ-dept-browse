@@ -26994,7 +26994,7 @@
       },
       {
        "category": "情報通信",
-       "share": 8.8
+       "share": 8.4
       },
       {
        "category": "商社・小売",
@@ -27006,7 +27006,7 @@
       },
       {
        "category": "メーカー",
-       "share": 3.4
+       "share": 3.8
       },
       {
        "category": "建設・不動産",
@@ -27186,12 +27186,12 @@
        "share": 26.8
       },
       {
-       "category": "情報通信",
-       "share": 12.4
+       "category": "メーカー",
+       "share": 14.8
       },
       {
-       "category": "メーカー",
-       "share": 10.4
+       "category": "情報通信",
+       "share": 8.0
       },
       {
        "category": "商社・小売",
@@ -30999,7 +30999,9 @@
    "note": "学科ページの説明と開講科目一覧から。資料に年度の記載なし。2023年4月から募集停止し、国際文化学部国際文化学科に移行。科目表の区分はPDFの文字抽出で読んだため、列の対応は一部要確認。",
    "source_url": "https://www.jwu.ac.jp/unv/academics/integrated_arts_and_social_sciences/humanities_and_cultures/index.html",
    "faculty_page": "https://www.jwu.ac.jp/unv/academics/integrated_arts_and_social_sciences/index.html",
-   "researcher_search": [],
+   "researcher_search": [
+    "表象文化 https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A5%E6%9C%AC%E5%A5%B3%E5%AD%90%E5%A4%A7%E5%AD%A6&kw=%E8%A1%A8%E8%B1%A1%E6%96%87%E5%8C%96"
+   ],
    "basic": {
     "type": "私立",
     "major": "人文科学",
@@ -35267,7 +35269,6 @@
    "source_url": "https://www.student.e.u-tokyo.ac.jp/gakubu/gakububinran2025.pdf",
    "faculty_page": "https://www.e.u-tokyo.ac.jp/",
    "researcher_search": [
-    "会計 https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E4%BC%9A%E8%A8%88",
     "ゲーム理論 https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E3%82%B2%E3%83%BC%E3%83%A0%E7%90%86%E8%AB%96"
    ],
    "basic": {
@@ -35389,7 +35390,7 @@
       },
       {
        "category": "情報通信",
-       "share": 8.8
+       "share": 8.4
       },
       {
        "category": "商社・小売",
@@ -35401,7 +35402,7 @@
       },
       {
        "category": "メーカー",
-       "share": 3.4
+       "share": 3.8
       },
       {
        "category": "建設・不動産",
@@ -35488,7 +35489,6 @@
    "faculty_page": "https://www.e.u-tokyo.ac.jp/",
    "researcher_search": [
     "保険数理 https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E4%BF%9D%E9%99%BA%E6%95%B0%E7%90%86",
-    "会計 https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E4%BC%9A%E8%A8%88",
     "ゲーム理論 https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&kw=%E3%82%B2%E3%83%BC%E3%83%A0%E7%90%86%E8%AB%96"
    ],
    "basic": {
@@ -35610,7 +35610,7 @@
       },
       {
        "category": "情報通信",
-       "share": 8.8
+       "share": 8.4
       },
       {
        "category": "商社・小売",
@@ -35622,7 +35622,7 @@
       },
       {
        "category": "メーカー",
-       "share": 3.4
+       "share": 3.8
       },
       {
        "category": "建設・不動産",
@@ -35855,15 +35855,15 @@
       },
       {
        "category": "情報通信",
-       "share": 9.6
+       "share": 8.6
+      },
+      {
+       "category": "メーカー",
+       "share": 6.7
       },
       {
        "category": "商社・小売",
        "share": 6.7
-      },
-      {
-       "category": "メーカー",
-       "share": 5.7
       },
       {
        "category": "建設・不動産",
@@ -36181,9 +36181,9 @@
    "source_url": "https://piloti.sophia.ac.jp/assets/uploads/2026/03/b64b684a4ff8b1697f889eb826cae6d2.pdf",
    "faculty_page": "https://www.sophia.ac.jp/jpn/academics/ug/ug_econ/",
    "researcher_search": [
-    "会計 https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%8A%E6%99%BA%E5%A4%A7%E5%AD%A6&kw=%E4%BC%9A%E8%A8%88",
     "ゲーム理論 https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%8A%E6%99%BA%E5%A4%A7%E5%AD%A6&kw=%E3%82%B2%E3%83%BC%E3%83%A0%E7%90%86%E8%AB%96",
-    "労働経済学 https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%8A%E6%99%BA%E5%A4%A7%E5%AD%A6&kw=%E5%8A%B4%E5%83%8D%E7%B5%8C%E6%B8%88%E5%AD%A6"
+    "開発経済学 https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%8A%E6%99%BA%E5%A4%A7%E5%AD%A6&kw=%E9%96%8B%E7%99%BA%E7%B5%8C%E6%B8%88%E5%AD%A6",
+    "環境経済 https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%8A%E6%99%BA%E5%A4%A7%E5%AD%A6&kw=%E7%92%B0%E5%A2%83%E7%B5%8C%E6%B8%88"
    ],
    "basic": {
     "type": "私立",
@@ -36694,7 +36694,7 @@
     "社会経済学 https://kaken.nii.ac.jp/ja/search/?qe=%E7%AB%8B%E6%95%99%E5%A4%A7%E5%AD%A6&kw=%E7%A4%BE%E4%BC%9A%E7%B5%8C%E6%B8%88%E5%AD%A6",
     "経済法 https://kaken.nii.ac.jp/ja/search/?qe=%E7%AB%8B%E6%95%99%E5%A4%A7%E5%AD%A6&kw=%E7%B5%8C%E6%B8%88%E6%B3%95",
     "行政学 https://kaken.nii.ac.jp/ja/search/?qe=%E7%AB%8B%E6%95%99%E5%A4%A7%E5%AD%A6&kw=%E8%A1%8C%E6%94%BF%E5%AD%A6",
-    "公共経済 https://kaken.nii.ac.jp/ja/search/?qe=%E7%AB%8B%E6%95%99%E5%A4%A7%E5%AD%A6&kw=%E5%85%AC%E5%85%B1%E7%B5%8C%E6%B8%88"
+    "環境経済 https://kaken.nii.ac.jp/ja/search/?qe=%E7%AB%8B%E6%95%99%E5%A4%A7%E5%AD%A6&kw=%E7%92%B0%E5%A2%83%E7%B5%8C%E6%B8%88"
    ],
    "basic": {
     "type": "私立",
@@ -36897,8 +36897,7 @@
    "researcher_search": [
     "社会経済学 https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%A6&kw=%E7%A4%BE%E4%BC%9A%E7%B5%8C%E6%B8%88%E5%AD%A6",
     "日本経済論 https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%A6&kw=%E6%97%A5%E6%9C%AC%E7%B5%8C%E6%B8%88%E8%AB%96",
-    "産業組織論 https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%A6&kw=%E7%94%A3%E6%A5%AD%E7%B5%84%E7%B9%94%E8%AB%96",
-    "社会政策 https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%A6&kw=%E7%A4%BE%E4%BC%9A%E6%94%BF%E7%AD%96"
+    "産業組織論 https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%A6&kw=%E7%94%A3%E6%A5%AD%E7%B5%84%E7%B9%94%E8%AB%96"
    ],
    "basic": {
     "type": "私立",
@@ -37272,11 +37271,10 @@
    "source_url": "https://www.chuo-u.ac.jp/uploads/2026/03/academics_faculties_economics_guide_curriculum_02.pdf",
    "faculty_page": "https://www.chuo-u.ac.jp/academics/faculties/economics/",
    "researcher_search": [
-    "会計 https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%A6&kw=%E4%BC%9A%E8%A8%88",
     "中小企業 https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%A6&kw=%E4%B8%AD%E5%B0%8F%E4%BC%81%E6%A5%AD",
     "経済地理学 https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%A6&kw=%E7%B5%8C%E6%B8%88%E5%9C%B0%E7%90%86%E5%AD%A6",
-    "労働経済学 https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%A6&kw=%E5%8A%B4%E5%83%8D%E7%B5%8C%E6%B8%88%E5%AD%A6",
-    "産業組織論 https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%A6&kw=%E7%94%A3%E6%A5%AD%E7%B5%84%E7%B9%94%E8%AB%96"
+    "産業組織論 https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%A6&kw=%E7%94%A3%E6%A5%AD%E7%B5%84%E7%B9%94%E8%AB%96",
+    "労働経済学 https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%A6&kw=%E5%8A%B4%E5%83%8D%E7%B5%8C%E6%B8%88%E5%AD%A6"
    ],
    "basic": {
     "type": "私立",
@@ -38638,7 +38636,7 @@
     "食料 https://kaken.nii.ac.jp/ja/search/?qe=%E6%98%8E%E6%B2%BB%E5%A4%A7%E5%AD%A6&kw=%E9%A3%9F%E6%96%99",
     "人口論 https://kaken.nii.ac.jp/ja/search/?qe=%E6%98%8E%E6%B2%BB%E5%A4%A7%E5%AD%A6&kw=%E4%BA%BA%E5%8F%A3%E8%AB%96",
     "中小企業 https://kaken.nii.ac.jp/ja/search/?qe=%E6%98%8E%E6%B2%BB%E5%A4%A7%E5%AD%A6&kw=%E4%B8%AD%E5%B0%8F%E4%BC%81%E6%A5%AD",
-    "労働経済学 https://kaken.nii.ac.jp/ja/search/?qe=%E6%98%8E%E6%B2%BB%E5%A4%A7%E5%AD%A6&kw=%E5%8A%B4%E5%83%8D%E7%B5%8C%E6%B8%88%E5%AD%A6"
+    "開発経済学 https://kaken.nii.ac.jp/ja/search/?qe=%E6%98%8E%E6%B2%BB%E5%A4%A7%E5%AD%A6&kw=%E9%96%8B%E7%99%BA%E7%B5%8C%E6%B8%88%E5%AD%A6"
    ],
    "basic": {
     "type": "私立",
@@ -40448,7 +40446,12 @@
    "note": "2027年度開設。カリキュラム紹介PDF（2026年7月版、出典ページからリンク）の科目マップの必修・選択必修欄から。",
    "source_url": "https://www.jwu-economics.jp/faculty/education/curriculum/",
    "faculty_page": "https://www.jwu.ac.jp/unv/academics/economics/index.html",
-   "researcher_search": [],
+   "researcher_search": [
+    "生活経済 https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A5%E6%9C%AC%E5%A5%B3%E5%AD%90%E5%A4%A7%E5%AD%A6&kw=%E7%94%9F%E6%B4%BB%E7%B5%8C%E6%B8%88",
+    "政策分析 https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A5%E6%9C%AC%E5%A5%B3%E5%AD%90%E5%A4%A7%E5%AD%A6&kw=%E6%94%BF%E7%AD%96%E5%88%86%E6%9E%90",
+    "労働経済学 https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A5%E6%9C%AC%E5%A5%B3%E5%AD%90%E5%A4%A7%E5%AD%A6&kw=%E5%8A%B4%E5%83%8D%E7%B5%8C%E6%B8%88%E5%AD%A6",
+    "公共経済 https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A5%E6%9C%AC%E5%A5%B3%E5%AD%90%E5%A4%A7%E5%AD%A6&kw=%E5%85%AC%E5%85%B1%E7%B5%8C%E6%B8%88"
+   ],
    "basic": {
     "type": "私立",
     "major": "社会科学",
@@ -43150,7 +43153,10 @@
    "note": "2028年4月開設構想中。必修の一覧は未公開。学部の特設サイトの紹介科目だけを授業例として登録。",
    "source_url": "https://www3.jwu.ac.jp/fc/public/unv/human_sciences/",
    "faculty_page": "https://www.jwu.ac.jp/unv/academics/human_sciences/index.html",
-   "researcher_search": [],
+   "researcher_search": [
+    "児童学 https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A5%E6%9C%AC%E5%A5%B3%E5%AD%90%E5%A4%A7%E5%AD%A6&kw=%E5%85%90%E7%AB%A5%E5%AD%A6",
+    "児童文化 https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A5%E6%9C%AC%E5%A5%B3%E5%AD%90%E5%A4%A7%E5%AD%A6&kw=%E5%85%90%E7%AB%A5%E6%96%87%E5%8C%96"
+   ],
    "basic": {
     "type": "私立",
     "major": "教育",
@@ -58308,7 +58314,13 @@
    "note": "2028年4月開設構想中。必修の一覧は未公開。学部の特設サイトの紹介科目を授業例として登録。",
    "source_url": "https://www3.jwu.ac.jp/fc/public/unv/fashion_design/",
    "faculty_page": "https://www.jwu.ac.jp/unv/academics/fashion_design/index.html",
-   "researcher_search": [],
+   "researcher_search": [
+    "ファッションビジネス https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A5%E6%9C%AC%E5%A5%B3%E5%AD%90%E5%A4%A7%E5%AD%A6&kw=%E3%83%95%E3%82%A1%E3%83%83%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%93%E3%82%B8%E3%83%8D%E3%82%B9",
+    "アパレル設計 https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A5%E6%9C%AC%E5%A5%B3%E5%AD%90%E5%A4%A7%E5%AD%A6&kw=%E3%82%A2%E3%83%91%E3%83%AC%E3%83%AB%E8%A8%AD%E8%A8%88",
+    "衣生活文化論 https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A5%E6%9C%AC%E5%A5%B3%E5%AD%90%E5%A4%A7%E5%AD%A6&kw=%E8%A1%A3%E7%94%9F%E6%B4%BB%E6%96%87%E5%8C%96%E8%AB%96",
+    "被服人間工学 https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A5%E6%9C%AC%E5%A5%B3%E5%AD%90%E5%A4%A7%E5%AD%A6&kw=%E8%A2%AB%E6%9C%8D%E4%BA%BA%E9%96%93%E5%B7%A5%E5%AD%A6",
+    "衣材料学 https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A5%E6%9C%AC%E5%A5%B3%E5%AD%90%E5%A4%A7%E5%AD%A6&kw=%E8%A1%A3%E6%9D%90%E6%96%99%E5%AD%A6"
+   ],
    "basic": {
     "type": "私立",
     "major": "家政",
@@ -60039,7 +60051,7 @@
       },
       {
        "category": "情報通信",
-       "share": 17.1
+       "share": 16.6
       },
       {
        "category": "公務",
@@ -60054,15 +60066,15 @@
        "share": 5.7
       },
       {
+       "category": "メーカー",
+       "share": 5.1
+      },
+      {
        "category": "専門サービス",
        "share": 5.1
       },
       {
        "category": "建設・不動産",
-       "share": 4.6
-      },
-      {
-       "category": "メーカー",
        "share": 4.6
       },
       {
@@ -61402,7 +61414,8 @@
    "faculty_page": "http://www.fse.sci.waseda.ac.jp/",
    "researcher_search": [
     "人とコンピュータ https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A9%E7%A8%B2%E7%94%B0%E5%A4%A7%E5%AD%A6&kw=%E4%BA%BA%E3%81%A8%E3%82%B3%E3%83%B3%E3%83%94%E3%83%A5%E3%83%BC%E3%82%BF",
-    "メディア https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A9%E7%A8%B2%E7%94%B0%E5%A4%A7%E5%AD%A6&kw=%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2"
+    "メディア https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A9%E7%A8%B2%E7%94%B0%E5%A4%A7%E5%AD%A6&kw=%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2",
+    "ロボット https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A9%E7%A8%B2%E7%94%B0%E5%A4%A7%E5%AD%A6&kw=%E3%83%AD%E3%83%9C%E3%83%83%E3%83%88"
    ],
    "basic": {
     "type": "私立",
@@ -62221,9 +62234,7 @@
    "note": "創域情報学部（2025年度開設）。科目系統図（画像、太字が必修）から。",
    "source_url": "https://www.tus.ac.jp/academics/subject_system/files/info_sci_tech_fac_system_2026.pdf",
    "faculty_page": "https://www.tus.ac.jp/academics/faculty/informationsciencetechnology/",
-   "researcher_search": [
-    "確率統計 https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%90%86%E7%A7%91%E5%A4%A7%E5%AD%A6&kw=%E7%A2%BA%E7%8E%87%E7%B5%B1%E8%A8%88"
-   ],
+   "researcher_search": [],
    "basic": {
     "type": "私立",
     "major": "工学",
@@ -62379,8 +62390,7 @@
    "researcher_search": [
     "OS https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%90%86%E7%A7%91%E5%A4%A7%E5%AD%A6&kw=OS",
     "ネットワーク https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%90%86%E7%A7%91%E5%A4%A7%E5%AD%A6&kw=%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF",
-    "ソフトウェア設計 https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%90%86%E7%A7%91%E5%A4%A7%E5%AD%A6&kw=%E3%82%BD%E3%83%95%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A2%E8%A8%AD%E8%A8%88",
-    "確率統計 https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%90%86%E7%A7%91%E5%A4%A7%E5%AD%A6&kw=%E7%A2%BA%E7%8E%87%E7%B5%B1%E8%A8%88"
+    "ソフトウェア設計 https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%90%86%E7%A7%91%E5%A4%A7%E5%AD%A6&kw=%E3%82%BD%E3%83%95%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A2%E8%A8%AD%E8%A8%88"
    ],
    "basic": {
     "type": "私立",
@@ -64943,7 +64953,6 @@
    "faculty_page": "https://cis.hosei.ac.jp/",
    "researcher_search": [
     "知能情報 https://kaken.nii.ac.jp/ja/search/?qe=%E6%B3%95%E6%94%BF%E5%A4%A7%E5%AD%A6&kw=%E7%9F%A5%E8%83%BD%E6%83%85%E5%A0%B1",
-    "確率統計 https://kaken.nii.ac.jp/ja/search/?qe=%E6%B3%95%E6%94%BF%E5%A4%A7%E5%AD%A6&kw=%E7%A2%BA%E7%8E%87%E7%B5%B1%E8%A8%88",
     "人とコンピュータ https://kaken.nii.ac.jp/ja/search/?qe=%E6%B3%95%E6%94%BF%E5%A4%A7%E5%AD%A6&kw=%E4%BA%BA%E3%81%A8%E3%82%B3%E3%83%B3%E3%83%94%E3%83%A5%E3%83%BC%E3%82%BF",
     "OS https://kaken.nii.ac.jp/ja/search/?qe=%E6%B3%95%E6%94%BF%E5%A4%A7%E5%AD%A6&kw=OS"
    ],
@@ -65189,7 +65198,6 @@
    "faculty_page": "https://cis.hosei.ac.jp/",
    "researcher_search": [
     "知能情報 https://kaken.nii.ac.jp/ja/search/?qe=%E6%B3%95%E6%94%BF%E5%A4%A7%E5%AD%A6&kw=%E7%9F%A5%E8%83%BD%E6%83%85%E5%A0%B1",
-    "確率統計 https://kaken.nii.ac.jp/ja/search/?qe=%E6%B3%95%E6%94%BF%E5%A4%A7%E5%AD%A6&kw=%E7%A2%BA%E7%8E%87%E7%B5%B1%E8%A8%88",
     "信号処理 https://kaken.nii.ac.jp/ja/search/?qe=%E6%B3%95%E6%94%BF%E5%A4%A7%E5%AD%A6&kw=%E4%BF%A1%E5%8F%B7%E5%87%A6%E7%90%86",
     "メディア https://kaken.nii.ac.jp/ja/search/?qe=%E6%B3%95%E6%94%BF%E5%A4%A7%E5%AD%A6&kw=%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2"
    ],
@@ -65410,8 +65418,7 @@
    "source_url": "https://www.hosei.ac.jp/documents/gaiyo/johokokai/gakusoku/daigaku/19_rikou.pdf",
    "faculty_page": "https://www.hosei.ac.jp/riko",
    "researcher_search": [
-    "ネットワーク https://kaken.nii.ac.jp/ja/search/?qe=%E6%B3%95%E6%94%BF%E5%A4%A7%E5%AD%A6&kw=%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF",
-    "確率統計 https://kaken.nii.ac.jp/ja/search/?qe=%E6%B3%95%E6%94%BF%E5%A4%A7%E5%AD%A6&kw=%E7%A2%BA%E7%8E%87%E7%B5%B1%E8%A8%88"
+    "ネットワーク https://kaken.nii.ac.jp/ja/search/?qe=%E6%B3%95%E6%94%BF%E5%A4%A7%E5%AD%A6&kw=%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF"
    ],
    "basic": {
     "type": "私立",
@@ -75785,16 +75792,16 @@
        "share": 20.2
       },
       {
-       "category": "情報通信",
-       "share": 13.2
+       "category": "メーカー",
+       "share": 12.3
       },
       {
        "category": "公務",
        "share": 12.3
       },
       {
-       "category": "メーカー",
-       "share": 10.5
+       "category": "情報通信",
+       "share": 11.4
       },
       {
        "category": "建設・不動産",
@@ -88432,7 +88439,7 @@
     "employment": {
      "categories": [
       {
-       "category": "情報通信",
+       "category": "メーカー",
        "share": 22.2
       },
       {
@@ -88444,7 +88451,7 @@
        "share": 22.2
       },
       {
-       "category": "メーカー",
+       "category": "情報通信",
        "share": 11.1
       },
       {
@@ -89283,7 +89290,7 @@
     "employment": {
      "categories": [
       {
-       "category": "情報通信",
+       "category": "メーカー",
        "share": 22.2
       },
       {
@@ -89295,7 +89302,7 @@
        "share": 22.2
       },
       {
-       "category": "メーカー",
+       "category": "情報通信",
        "share": 11.1
       },
       {
@@ -104572,9 +104579,7 @@
    "note": "科目ナンバリングの授業科目一覧から読んだ（必修の区別は載っていない）。一覧の先頭に並ぶ学科の基礎科目と、科目コードの分野の多さから分野を弱いタグにした。",
    "source_url": null,
    "faculty_page": "https://www.jwu.ac.jp/unv/academics/integrated_arts_and_social_sciences/index.html",
-   "researcher_search": [
-    "臨床心理学 https://kaken.nii.ac.jp/ja/search/?qe=%E6%97%A5%E6%9C%AC%E5%A5%B3%E5%AD%90%E5%A4%A7%E5%AD%A6&kw=%E8%87%A8%E5%BA%8A%E5%BF%83%E7%90%86%E5%AD%A6"
-   ],
+   "researcher_search": [],
    "basic": {
     "type": "私立",
     "major": "人文科学",
@@ -108031,16 +108036,16 @@
        "share": 21.8
       },
       {
-       "category": "情報通信",
-       "share": 20.9
-      },
-      {
        "category": "金融・保険",
        "share": 19.0
       },
       {
        "category": "メーカー",
-       "share": 13.3
+       "share": 17.5
+      },
+      {
+       "category": "情報通信",
+       "share": 16.6
       },
       {
        "category": "建設・不動産",
@@ -109669,7 +109674,10 @@
    "note": "スポーツ情報学科。2027年4月開設。カリキュラム表の◎（両コース必修）から。3・4年次の専門演習は必修だが、卒業論文は選択（卒業論文か研究レポートにまとめる）ので「卒業論文が必修」のタグは付けない。",
    "source_url": "https://www.chuo-u.ac.jp/uploads/2026/09/academics_faculties_sdb_guide_curriculum_01.pdf",
    "faculty_page": "https://www.chuo-u.ac.jp/academics/faculties/sdb/",
-   "researcher_search": [],
+   "researcher_search": [
+    "スポーツデータサイエンス https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%A6&kw=%E3%82%B9%E3%83%9D%E3%83%BC%E3%83%84%E3%83%87%E3%83%BC%E3%82%BF%E3%82%B5%E3%82%A4%E3%82%A8%E3%83%B3%E3%82%B9",
+    "スポーツビジネス https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%A6&kw=%E3%82%B9%E3%83%9D%E3%83%BC%E3%83%84%E3%83%93%E3%82%B8%E3%83%8D%E3%82%B9"
+   ],
    "basic": {
     "type": "私立",
     "major": "その他",
@@ -110415,7 +110423,8 @@
    "faculty_page": "https://www.keio.ac.jp/ja/st/",
    "researcher_search": [
     "人間工学 https://kaken.nii.ac.jp/ja/search/?qe=%E6%85%B6%E6%87%89%E7%BE%A9%E5%A1%BE%E5%A4%A7%E5%AD%A6&kw=%E4%BA%BA%E9%96%93%E5%B7%A5%E5%AD%A6",
-    "生産管理 https://kaken.nii.ac.jp/ja/search/?qe=%E6%85%B6%E6%87%89%E7%BE%A9%E5%A1%BE%E5%A4%A7%E5%AD%A6&kw=%E7%94%9F%E7%94%A3%E7%AE%A1%E7%90%86"
+    "生産管理 https://kaken.nii.ac.jp/ja/search/?qe=%E6%85%B6%E6%87%89%E7%BE%A9%E5%A1%BE%E5%A4%A7%E5%AD%A6&kw=%E7%94%9F%E7%94%A3%E7%AE%A1%E7%90%86",
+    "経営管理 https://kaken.nii.ac.jp/ja/search/?qe=%E6%85%B6%E6%87%89%E7%BE%A9%E5%A1%BE%E5%A4%A7%E5%AD%A6&kw=%E7%B5%8C%E5%96%B6%E7%AE%A1%E7%90%86"
    ],
    "basic": {
     "type": "私立",
@@ -111158,7 +111167,8 @@
    "source_url": "https://www.aoyama.ac.jp/wp-content/uploads/2026/03/2026授業要覧-理工学部.pdf",
    "faculty_page": "https://www.aoyama.ac.jp/faculty/science/",
    "researcher_search": [
-    "モデル化 https://kaken.nii.ac.jp/ja/search/?qe=%E9%9D%92%E5%B1%B1%E5%AD%A6%E9%99%A2%E5%A4%A7%E5%AD%A6&kw=%E3%83%A2%E3%83%87%E3%83%AB%E5%8C%96"
+    "モデル化 https://kaken.nii.ac.jp/ja/search/?qe=%E9%9D%92%E5%B1%B1%E5%AD%A6%E9%99%A2%E5%A4%A7%E5%AD%A6&kw=%E3%83%A2%E3%83%87%E3%83%AB%E5%8C%96",
+    "オペレーションズ https://kaken.nii.ac.jp/ja/search/?qe=%E9%9D%92%E5%B1%B1%E5%AD%A6%E9%99%A2%E5%A4%A7%E5%AD%A6&kw=%E3%82%AA%E3%83%9A%E3%83%AC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%BA"
    ],
    "basic": {
     "type": "私立",
@@ -111443,7 +111453,13 @@
    "note": "社会理工学部（2026年度に理工学部から再編）のカリキュラム表から。",
    "source_url": "https://www.chuo-u.ac.jp/uploads/2026/03/academics_faculties_society_guide_curriculum_2026hyou_03.pdf",
    "faculty_page": "https://www.chuo-u.ac.jp/academics/faculties/society/",
-   "researcher_search": [],
+   "researcher_search": [
+    "認知科学 https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%A6&kw=%E8%AA%8D%E7%9F%A5%E7%A7%91%E5%AD%A6",
+    "生態学と自然の保全 https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%A6&kw=%E7%94%9F%E6%85%8B%E5%AD%A6%E3%81%A8%E8%87%AA%E7%84%B6%E3%81%AE%E4%BF%9D%E5%85%A8",
+    "環境とエネルギーの工学 https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%A6&kw=%E7%92%B0%E5%A2%83%E3%81%A8%E3%82%A8%E3%83%8D%E3%83%AB%E3%82%AE%E3%83%BC%E3%81%AE%E5%B7%A5%E5%AD%A6",
+    "健康科学と人体のしくみ https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%A6&kw=%E5%81%A5%E5%BA%B7%E7%A7%91%E5%AD%A6%E3%81%A8%E4%BA%BA%E4%BD%93%E3%81%AE%E3%81%97%E3%81%8F%E3%81%BF",
+    "都市環境のデザイン https://kaken.nii.ac.jp/ja/search/?qe=%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%A6&kw=%E9%83%BD%E5%B8%82%E7%92%B0%E5%A2%83%E3%81%AE%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3"
+   ],
    "basic": {
     "type": "私立",
     "major": "工学",
@@ -111940,7 +111956,9 @@
    "note": "法政大学学則の別表（理工学部設置科目、公開版）の「必修」欄から読んだ。卒業研究・ゼミは2020年度「理工学部生のための履修の手引き」の専門科目一覧（◎必修）でも確認。",
    "source_url": "https://www.hosei.ac.jp/documents/gaiyo/johokokai/gakusoku/daigaku/19_rikou.pdf",
    "faculty_page": "https://www.hosei.ac.jp/riko",
-   "researcher_search": [],
+   "researcher_search": [
+    "オペレーションズ https://kaken.nii.ac.jp/ja/search/?qe=%E6%B3%95%E6%94%BF%E5%A4%A7%E5%AD%A6&kw=%E3%82%AA%E3%83%9A%E3%83%AC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%BA"
+   ],
    "basic": {
     "type": "私立",
     "major": "工学",
@@ -112751,7 +112769,8 @@
    "faculty_page": "https://www.titech.ac.jp/about/organization/schools/organization02",
    "researcher_search": [
     "ミクロ https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%A7%91%E5%AD%A6%E5%A4%A7%E5%AD%A6&kw=%E3%83%9F%E3%82%AF%E3%83%AD",
-    "品質管理 https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%A7%91%E5%AD%A6%E5%A4%A7%E5%AD%A6&kw=%E5%93%81%E8%B3%AA%E7%AE%A1%E7%90%86"
+    "品質管理 https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%A7%91%E5%AD%A6%E5%A4%A7%E5%AD%A6&kw=%E5%93%81%E8%B3%AA%E7%AE%A1%E7%90%86",
+    "人間工学 https://kaken.nii.ac.jp/ja/search/?qe=%E6%9D%B1%E4%BA%AC%E7%A7%91%E5%AD%A6%E5%A4%A7%E5%AD%A6&kw=%E4%BA%BA%E9%96%93%E5%B7%A5%E5%AD%A6"
    ],
    "basic": {
     "type": "国立",

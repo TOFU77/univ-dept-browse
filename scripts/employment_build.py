@@ -24,15 +24,9 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CACHE = sys.argv[1] if len(sys.argv) > 1 else "/tmp/employment"
 os.makedirs(CACHE, exist_ok=True)
 
-PORTRAITS = {
-    "ocha": {"文教育学部": "0204-1X05", "理学部": "0204-1E01", "生活科学部": "0204-1Q02"},
-    "uec": {"情報理工学域": "0216-1Y20"},
-    "utokyo": {"文学部": "0172-1A01", "法学部": "0172-1C05", "経済学部": "0172-1C09", "教育学部": "0172-1S01",
-               "教養学部": "0172-1X01", "理学部": "0172-1E01", "工学部": "0172-1G01", "農学部": "0172-1K01",
-               "薬学部": "0172-1M10", "医学部": "0172-1M04"},
-    "hitotsubashi": {"商学部": "0220-1C28", "経済学部": "0220-1C09", "法学部": "0220-1C05", "社会学部": "0220-1C01",
-                     "ソーシャル・データサイエンス学部": "0220-1Z71"},
-}
+# 大学ポートレートの学部コードと資料の説明
+SOURCES = json.load(open(os.path.join(ROOT, "data/employment/sources.json"), encoding="utf-8"))["universities"]
+PORTRAITS = {u: s["portraits"] for u, s in SOURCES.items() if s.get("portraits")}
 MEIJI = "https://www.meiji.ac.jp/shushoku/6t5h7p00000c2zmv-att/qfki0t00000iz6yt.pdf"
 MEIJI_COLS = ["法学部", "商学部", "政治経済学部", "文学部", "理工学部", "農学部", "経営学部",
               "情報コミュニケーション学部", "国際日本学部", "総合数理学部"]
@@ -132,17 +126,7 @@ def main():
         e = res.setdefault(r["university"], {}).setdefault(r["faculty"], {
             "url": r["source_url"], "year": int(r["year"]) if r["year"] else None, "items": {},
             "unit": "count" if r["count"] else "share",
-            "note": {"musabi": "全学の業種別就職状況。複数分野をまたぐ業種はその他に含む。卒業年度の明記なし。",
-                     "tuat": "学部別進路状況。製造業の内訳を合算。",
-                     "kaiyodai": "学部別就職者数の男女計。",
-                     "tufs": "大学概要データの進路状況、学部別男女計。",
-                     "sophia": "上智大学 卒業・修了者進路状況報告書（業種別進路状況）。",
-                     "chuo": "中央大学 業種別就職状況（円グラフの割合を転記）。",
-                     "waseda": "早稲田大学 学部別進路状況（各学部の上位5業種のみ）。",
-                     "aoyama": "青山学院大学 就職決定者数【業種別】（学部）。日本標準産業分類の大分類に集計。",
-                     "keio": "慶應義塾大学 業種別就職および進学等状況（塾生サイト、Googleドライブ配布）。",
-                     "icu": "国際基督教大学 業種別就職状況（円グラフの割合を転記）。",
-                     "jwu": "日本女子大学 業種別就職状況（学科別の帯グラフ。色の幅から割合を読み取った）。"}.get(r["university"]),
+            "note": SOURCES.get(r["university"], {}).get("note"),
             # 学科単位の値は faculty 列を「学部|学科」にし、label に元の資料の学科名を書く
             "label": r.get("label") or None})
         e["items"][r["industry"]] = float(r["count"] or r["share_pct"])
@@ -157,7 +141,7 @@ def main():
             for raw, n in known.items():
                 agg[cat(raw)] = agg.get(cat(raw), 0) + n
             e["total"] = tot if e["unit"] == "count" else None
-            e["top5_only"] = uid == "waseda"
+            e["top5_only"] = SOURCES.get(uid, {}).get("top5_only", False)
             e["categories"] = [{"category": c, "share": round(100 * agg[c] / tot, 1)}
                                for c in sorted(agg, key=lambda c: -agg[c]) if tot]
     meta = {"retrieved": date.today().isoformat(), "categories": CATS,

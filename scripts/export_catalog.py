@@ -31,7 +31,7 @@ if os.path.exists(_lp):
 # 学科の基礎データ（最初に集めた学部・学科一覧 data/universities.json と、新設・改組の履歴）
 gmajor = {g["id"]: g.get("major") for g in groups}
 reorg = J("data/research/reorganizations.json")["events"]
-TYPE = {"private": "私立", "national": "国立"}
+TYPE = {"private": "私立", "national": "国立", "public": "公立"}
 def basic(uid, faculty, department, gid):
     u = unis.get(uid, {})
     fac = next((f for f in u.get("faculties", []) if f["name"] == faculty), None)
@@ -110,12 +110,12 @@ group_common = {g: [c["concept"] for c in v["common"]] for g, v in J("data/curri
 json.dump({"_meta": meta, "departments": rows, "glossary": glossary, "strengths": strengths, "group_common": group_common}, open(os.path.join(ROOT, "data/export/catalog.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
 # CSV は資料集の形: 属性ごとの列に、概念の表示名（ラベル）を並べる
-CONCEPT_COLS = {"group_base": "グループ共通の土台", "features": "特色", "weak_features": "特色（選択必修・弱）", "shared_with_some": "一部と共通"}
+CONCEPT_COLS = {"group_base": "グループ共通の土台", "features": "特色", "weak_features": "特色（専門領域・授業例）", "shared_with_some": "一部と共通"}
 HEAD = {"group_id": "グループID", "group_name": "グループ", "university": "大学ID", "university_name": "大学", "faculty": "学部",
         "department": "学科", "year": "資料年度", "status": "データ状況", "standard_type": "標準型", "required": "根拠（必修科目）",
         "research_focus": "大学内の重点研究分野", "national_top10": "全国上位10", "note": "注記", "source_url": "出典",
         "faculty_page": "学部ページ", "researcher_search": "研究者検索（KAKEN）", "admissions": "入試・学生・進路（Kei-Net）", "basic": "基礎データ", "features_from_core": "特色のうち科目群から", "cross_features": "学部を跨いだ特色", **CONCEPT_COLS}
-STATUS = {"required": "必修から抽出", "weak_only": "弱い特色のみ", "no_data": "未取得"}
+STATUS = {"required": "必修から抽出", "weak_only": "専門領域・授業例のみ", "no_data": "未取得"}
 with open(os.path.join(ROOT, "data/export/catalog.csv"), "w", encoding="utf-8-sig", newline="") as fp:
     cols = list(rows[0].keys())
     w = csv.writer(fp); w.writerow([HEAD.get(c, c) for c in cols])

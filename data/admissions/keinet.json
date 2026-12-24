@@ -7299,6 +7299,7 @@
   },
   "kaiyodai": {
    "code": "1152",
+   "retrieved": "2026-12-24",
    "border": {
     "海洋生命科学部": {
      "faculty": null,
@@ -7624,8 +7625,7 @@
      "program": "河合塾グループサイトのご案内"
     }
    ],
-   "rec_url": "https://search.keinet.ne.jp/1152/recommend/exam_rec",
-   "retrieved": "2026-12-23"
+   "rec_url": "https://search.keinet.ne.jp/1152/recommend/exam_rec"
   },
   "tuat": {
    "code": "1160",

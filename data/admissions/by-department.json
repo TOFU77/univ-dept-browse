@@ -18995,7 +18995,7 @@
      },
      {
       "category": "情報通信",
-      "share": 8.8
+      "share": 8.4
      },
      {
       "category": "商社・小売",
@@ -19007,7 +19007,7 @@
      },
      {
       "category": "メーカー",
-      "share": 3.4
+      "share": 3.8
      },
      {
       "category": "建設・不動産",
@@ -19139,12 +19139,12 @@
       "share": 26.8
      },
      {
-      "category": "情報通信",
-      "share": 12.4
+      "category": "メーカー",
+      "share": 14.8
      },
      {
-      "category": "メーカー",
-      "share": 10.4
+      "category": "情報通信",
+      "share": 8.0
      },
      {
       "category": "商社・小売",
@@ -25224,7 +25224,7 @@
      },
      {
       "category": "情報通信",
-      "share": 8.8
+      "share": 8.4
      },
      {
       "category": "商社・小売",
@@ -25236,7 +25236,7 @@
      },
      {
       "category": "メーカー",
-      "share": 3.4
+      "share": 3.8
      },
      {
       "category": "建設・不動産",
@@ -25370,7 +25370,7 @@
      },
      {
       "category": "情報通信",
-      "share": 8.8
+      "share": 8.4
      },
      {
       "category": "商社・小売",
@@ -25382,7 +25382,7 @@
      },
      {
       "category": "メーカー",
-      "share": 3.4
+      "share": 3.8
      },
      {
       "category": "建設・不動産",
@@ -25557,15 +25557,15 @@
      },
      {
       "category": "情報通信",
-      "share": 9.6
+      "share": 8.6
+     },
+     {
+      "category": "メーカー",
+      "share": 6.7
      },
      {
       "category": "商社・小売",
       "share": 6.7
-     },
-     {
-      "category": "メーカー",
-      "share": 5.7
      },
      {
       "category": "建設・不動産",
@@ -43291,7 +43291,7 @@
      },
      {
       "category": "情報通信",
-      "share": 17.1
+      "share": 16.6
      },
      {
       "category": "公務",
@@ -43306,15 +43306,15 @@
       "share": 5.7
      },
      {
+      "category": "メーカー",
+      "share": 5.1
+     },
+     {
       "category": "専門サービス",
       "share": 5.1
      },
      {
       "category": "建設・不動産",
-      "share": 4.6
-     },
-     {
-      "category": "メーカー",
       "share": 4.6
      },
      {
@@ -54555,16 +54555,16 @@
       "share": 20.2
      },
      {
-      "category": "情報通信",
-      "share": 13.2
+      "category": "メーカー",
+      "share": 12.3
      },
      {
       "category": "公務",
       "share": 12.3
      },
      {
-      "category": "メーカー",
-      "share": 10.5
+      "category": "情報通信",
+      "share": 11.4
      },
      {
       "category": "建設・不動産",
@@ -63682,7 +63682,7 @@
    "employment": {
     "categories": [
      {
-      "category": "情報通信",
+      "category": "メーカー",
       "share": 22.2
      },
      {
@@ -63694,7 +63694,7 @@
       "share": 22.2
      },
      {
-      "category": "メーカー",
+      "category": "情報通信",
       "share": 11.1
      },
      {
@@ -64274,7 +64274,7 @@
    "employment": {
     "categories": [
      {
-      "category": "情報通信",
+      "category": "メーカー",
       "share": 22.2
      },
      {
@@ -64286,7 +64286,7 @@
       "share": 22.2
      },
      {
-      "category": "メーカー",
+      "category": "情報通信",
       "share": 11.1
      },
      {
@@ -77629,16 +77629,16 @@
       "share": 21.8
      },
      {
-      "category": "情報通信",
-      "share": 20.9
-     },
-     {
       "category": "金融・保険",
       "share": 19.0
      },
      {
       "category": "メーカー",
-      "share": 13.3
+      "share": 17.5
+     },
+     {
+      "category": "情報通信",
+      "share": 16.6
      },
      {
       "category": "建設・不動産",

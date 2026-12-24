@@ -1,9 +1,9 @@
 """公開データから学科・概念・出典の参照整合性を検査する。リポジトリ直下で実行。"""
 import json
-from collections import Counter
 from pathlib import Path
 
 from university_order import ordered
+from university_status import ITEMS, find_gaps, known, new_gaps
 
 
 def load(path):
@@ -28,8 +28,6 @@ keys = {(d["university"], d["faculty"], d["department"]) for d in rows}
 assert registered <= keys
 assert keys == set(mapped), keys ^ set(mapped)
 assert len(keys) == len(rows) == len(groups)
-added = {"kaiyodai": 8, "tuat": 11, "uec": 16, "tufs": 3, "musabi": 13, "ocha": 14}
-assert Counter(d["university"] for d in rows if d["university"] in added) == added
 for d in rows:
     u, f, name = key = d["university"], d["faculty"], d["department"]
     g = d["group_id"]
@@ -38,29 +36,28 @@ for d in rows:
     for t in concepts:
         item = catalog["glossary"][g][t]
         assert set(item["strengths"]) <= catalog["strengths"].keys(), (key, t)
-        if u in added:
-            assert all(item[k] for k in ("label", "explanation", "social", "strengths")), (key, t)
-            assert all(x["code"] in codes for x in links[g + "/" + t]), (key, t)
-    if u not in added:
-        continue
-    assert concepts - {"seminar-thesis", "studio-final"}, key
-    assert d["source_url"] and d["faculty_page"] and name in d["basic"]["faculty_departments"], key
+        assert all(x["code"] in codes for x in links[g + "/" + t] if x.get("code")), (key, t)
+    # 資料の年度や受け皿の違う課程を取り違えていないか（大学ごとの約束）
     a = d["admissions"]
-    assert a["students"]["total"] > 0 and a["border"]["value"] > 0, key
-    if f != "共創工学部":
-        assert a["progress"] and a["employment"]["categories"], key
     if u == "uec":
         assert ("夜間主" in name) == ("夜間主" in a["students"]["label"])
-    if "夜間主" not in name:
-        assert a["subjects"]["methods"] or a["subjects"]["groups"], key
     if u == "tuat" and f == "農学部":
         assert ("以外" in a["students"]["label"]) == (name != "共同獣医学科")
+
+# 値の欠けは、理由つきで data/known-gaps.json に記録したものだけを認める
+missing = new_gaps(find_gaps(), known())
+if missing:
+    for u, items in missing.items():
+        for k, v in items.items():
+            print(f"NG {u} {ITEMS[k]}: {len(v)}件 {v[:5]}")
+    raise SystemExit("埋めるか、確認できない理由を data/known-gaps.json に記録する（scripts/university_status.py --accept）")
+assert all(v["reason"] for g in known().values() for v in g.values()), "data/known-gaps.json に理由のない欠けがある"
 print(len(ids), "universities,", len(keys), "units,", len(links), "concepts")
 
-# 医学科は3校。専門科目の中身（教育の方式ではない）が体系樹の小区分から
+# 医学科。専門科目の中身（教育の方式ではない）が体系樹の小区分から
 # 実際に学科へ逆引きできることを検査する。画面の state.holders と同じ4列。
 medicine = [d for d in rows if d["group_id"] == "medicine"]
-assert {d["university"] for d in medicine} == {"keio", "utokyo", "isct"}
+assert {"keio", "utokyo", "isct"} <= {d["university"] for d in medicine}
 medicine_fields = {
     "anatomy": "48010", "physiology": "48020", "pathology": "49020",
     "immunology": "49070", "oncology": "50020", "neuroscience": "51010",

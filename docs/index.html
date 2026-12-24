@@ -342,6 +342,7 @@ const KIND = {group_base:["グループ共通の土台","base"], features:["特�
 async function load(){
   const [cat, grp, uni] = await Promise.all([fetch("data/export/catalog.json").then(r=>r.json()), fetch("data/groups.json").then(r=>r.json()), fetch("data/universities.json").then(r=>r.json())]);
   // 大学の並び順は scripts/university_order.py で集計した偏差値の中央値順。
+  state.national = new Set(uni.universities.filter(u=>u.type!=="private").map(u=>u.id));
   state.uorder = Object.fromEntries(uni.universities.map(u=>[u.id, u.display_order ?? 99]));
   // グループ（学科）の並びは科研費の中区分コード順（groups.json の kaken_order）。学科のないグループは出さない
   const used = new Set(cat.departments.map(d=>d.group_id));
@@ -507,7 +508,6 @@ function admRows(d){
 // ---- 入試（難易度・選抜型・一般選抜の方式と科目。Kei-Net）----
 const SUBJ_ORDER = ["外","数","国","理","地公","情","小論","総合","面接","実技","英検"];
 const SUBJ_NAME = {"外":"外国語","数":"数学","国":"国語","理":"理科","地公":"地歴・公民","情":"情報","小論":"小論文","総合":"総合問題","面接":"面接","実技":"実技","英検":"英語資格"};
-const NATIONAL = new Set(["utokyo","hitotsubashi","isct","kaiyodai","tuat","uec","tufs","ocha"]);
 function subjStrip(sm, w={}, tot=null, ct=false){
   // 配点の傾斜: 同じ試験の他教科の平均より25%以上重い教科は外周を太く（入試科目の行と同じ基準）
   const ks = Object.keys(w||{});
@@ -538,7 +538,7 @@ function examBlock(d){
   return h + `</div>`;
 }
 function methodExplain(m, univ){
-  const hasK = m.tabs.some(t=>t.kind.includes("共通")), hasN = m.tabs.some(t=>!t.kind.includes("共通")), nat = NATIONAL.has(univ), n = m.name;
+  const hasK = m.tabs.some(t=>t.kind.includes("共通")), hasN = m.tabs.some(t=>!t.kind.includes("共通")), nat = state.national.has(univ), n = m.name;
   const p = [];
   if(nat && hasK && hasN) p.push("国公立大学の一般選抜の基本の形です。1月の大学入学共通テストで幅広い教科を受け、2月の個別学力検査（二次試験）で専門に近い教科を深く問われます。両方の合計で合否が決まります。");
   else if(hasK && hasN) p.push("共通テストの成績と、大学独自の試験の両方を合わせて合否を決める方式です。");

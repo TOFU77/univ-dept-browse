@@ -4,6 +4,10 @@
       "id": "waseda",
       "name": "早稲田大学",
       "type": "private",
+      "keinet_code": "2293",
+      "kaken_names": [
+        "早稲田大学"
+      ],
       "homepage": "https://www.waseda.jp/",
       "faculty_list_source": "https://www.waseda.jp/top/academics",
       "retrieved": "2026-12-20",
@@ -119,6 +123,10 @@
       "id": "keio",
       "name": "慶應義塾大学",
       "type": "private",
+      "keinet_code": "2210",
+      "kaken_names": [
+        "慶應義塾大学"
+      ],
       "homepage": "https://www.keio.ac.jp/",
       "faculty_list_source": "https://www.keio.ac.jp/ja/education/fields-of-study/undergraduate/",
       "retrieved": "2026-12-20",
@@ -223,6 +231,10 @@
       "id": "sophia",
       "name": "上智大学",
       "type": "private",
+      "keinet_code": "2221",
+      "kaken_names": [
+        "上智大学"
+      ],
       "homepage": "https://www.sophia.ac.jp/",
       "faculty_list_source": "https://www.sophia.ac.jp/jpn/admissions-and-aid/degree/",
       "retrieved": "2026-12-20",
@@ -318,6 +330,10 @@
       "id": "tus",
       "name": "東京理科大学",
       "type": "private",
+      "keinet_code": "2262",
+      "kaken_names": [
+        "東京理科大学"
+      ],
       "homepage": "https://www.tus.ac.jp/",
       "faculty_list_source": "https://www.tus.ac.jp/about/digest/",
       "retrieved": "2026-12-20",
@@ -414,6 +430,10 @@
       "id": "icu",
       "name": "国際基督教大学",
       "type": "private",
+      "keinet_code": "2214",
+      "kaken_names": [
+        "国際基督教大学"
+      ],
       "homepage": "https://www.icu.ac.jp/",
       "faculty_list_source": "https://www.icu.ac.jp/academics/undergraduate/major/",
       "retrieved": "2026-12-20",
@@ -465,6 +485,10 @@
       "id": "meiji",
       "name": "明治大学",
       "type": "private",
+      "keinet_code": "2286",
+      "kaken_names": [
+        "明治大学"
+      ],
       "homepage": "https://www.meiji.ac.jp/",
       "faculty_list_source": "https://www.meiji.ac.jp/koho/faculty/index.html",
       "retrieved": "2026-12-20",
@@ -575,6 +599,10 @@
       "id": "aoyama",
       "name": "青山学院大学",
       "type": "private",
+      "keinet_code": "2200",
+      "kaken_names": [
+        "青山学院大学"
+      ],
       "homepage": "https://www.aoyama.ac.jp/",
       "faculty_list_source": "https://www.aoyama.ac.jp/wp-content/uploads/2026/06/aa_outlineinformation_kakuninshinsei2026.pdf",
       "retrieved": "2026-12-20",
@@ -680,6 +708,10 @@
       "id": "rikkyo",
       "name": "立教大学",
       "type": "private",
+      "keinet_code": "2290",
+      "kaken_names": [
+        "立教大学"
+      ],
       "homepage": "https://www.rikkyo.ac.jp/",
       "faculty_list_source": "https://www.rikkyo.ac.jp/undergraduate/",
       "retrieved": "2026-12-20",
@@ -797,6 +829,10 @@
       "id": "chuo",
       "name": "中央大学",
       "type": "private",
+      "keinet_code": "2242",
+      "kaken_names": [
+        "中央大学"
+      ],
       "homepage": "https://www.chuo-u.ac.jp/",
       "faculty_list_source": "https://www.chuo-u.ac.jp/academics/faculties/",
       "retrieved": "2026-12-20",
@@ -910,6 +946,10 @@
       "id": "hosei",
       "name": "法政大学",
       "type": "private",
+      "keinet_code": "2279",
+      "kaken_names": [
+        "法政大学"
+      ],
       "homepage": "https://www.hosei.ac.jp/",
       "faculty_list_source": "https://www.hosei.ac.jp/",
       "retrieved": "2026-12-20",
@@ -1065,6 +1105,10 @@
       "id": "gakushuin",
       "name": "学習院大学",
       "type": "private",
+      "keinet_code": "2204",
+      "kaken_names": [
+        "学習院大学"
+      ],
       "homepage": "https://www.univ.gakushuin.ac.jp/",
       "faculty_list_source": "https://www.univ.gakushuin.ac.jp/",
       "retrieved": "2026-12-20",
@@ -1139,6 +1183,10 @@
       "id": "jwu",
       "name": "日本女子大学",
       "type": "private",
+      "keinet_code": "2272",
+      "kaken_names": [
+        "日本女子大学"
+      ],
       "homepage": "https://www.jwu.ac.jp/",
       "faculty_list_source": "https://www.jwu.ac.jp/unv/academics/index.html",
       "retrieved": "2026-12-20",
@@ -1234,6 +1282,10 @@
       "id": "utokyo",
       "name": "東京大学",
       "type": "national",
+      "keinet_code": "1120",
+      "kaken_names": [
+        "東京大学"
+      ],
       "homepage": "https://www.u-tokyo.ac.jp/",
       "faculty_list_source": "https://www.u-tokyo.ac.jp/ja/schools-orgs/faculties/faculty.html",
       "retrieved": "2026-12-20",
@@ -1350,6 +1402,10 @@
       "id": "hitotsubashi",
       "name": "一橋大学",
       "type": "national",
+      "keinet_code": "1165",
+      "kaken_names": [
+        "一橋大学"
+      ],
       "homepage": "https://www.hit-u.ac.jp/",
       "faculty_list_source": "https://www.hit-u.ac.jp/",
       "retrieved": "2026-12-20",
@@ -1387,6 +1443,12 @@
       "id": "isct",
       "name": "東京科学大学",
       "type": "national",
+      "keinet_code": "1150",
+      "kaken_names": [
+        "東京科学大学",
+        "東京工業大学",
+        "東京医科歯科大学"
+      ],
       "homepage": "https://www.isct.ac.jp/",
       "faculty_list_source": "https://www.isct.ac.jp/ja/011/education/relationship",
       "retrieved": "2026-12-20",
@@ -1468,6 +1530,10 @@
       "id": "kaiyodai",
       "name": "東京海洋大学",
       "type": "national",
+      "keinet_code": "1152",
+      "kaken_names": [
+        "東京海洋大学"
+      ],
       "homepage": "https://www.kaiyodai.ac.jp/",
       "faculty_list_source": "https://www.kaiyodai.ac.jp/faculty/",
       "retrieved": "2026-12-23",
@@ -1509,6 +1575,10 @@
       "id": "tuat",
       "name": "東京農工大学",
       "type": "national",
+      "keinet_code": "1160",
+      "kaken_names": [
+        "東京農工大学"
+      ],
       "homepage": "https://www.tuat.ac.jp/",
       "faculty_list_source": "https://www.tuat.ac.jp/department/",
       "retrieved": "2026-12-23",
@@ -1546,6 +1616,10 @@
       "id": "uec",
       "name": "電気通信大学",
       "type": "national",
+      "keinet_code": "1115",
+      "kaken_names": [
+        "電気通信大学"
+      ],
       "homepage": "https://www.uec.ac.jp/",
       "faculty_list_source": "https://www.uec.ac.jp/education/undergraduate/",
       "retrieved": "2026-12-23",
@@ -1582,6 +1656,10 @@
       "id": "tufs",
       "name": "東京外国語大学",
       "type": "national",
+      "keinet_code": "1130",
+      "kaken_names": [
+        "東京外国語大学"
+      ],
       "homepage": "https://www.tufs.ac.jp/",
       "faculty_list_source": "https://www.tufs.ac.jp/education/",
       "retrieved": "2026-12-23",
@@ -1618,6 +1696,10 @@
       "id": "musabi",
       "name": "武蔵野美術大学",
       "type": "private",
+      "keinet_code": "2284",
+      "kaken_names": [
+        "武蔵野美術大学"
+      ],
       "homepage": "https://www.musabi.ac.jp/",
       "faculty_list_source": "https://www.musabi.ac.jp/course/undergraduate/",
       "retrieved": "2026-12-23",
@@ -1657,6 +1739,10 @@
       "id": "ocha",
       "name": "お茶の水女子大学",
       "type": "national",
+      "keinet_code": "1110",
+      "kaken_names": [
+        "お茶の水女子大学"
+      ],
       "homepage": "https://www.ocha.ac.jp/",
       "faculty_list_source": "https://www.ocha.ac.jp/education/",
       "retrieved": "2026-12-23",
@@ -1709,7 +1795,7 @@
     }
   ],
   "_meta": {
-    "description": "対象15校と学部・学科一覧。departments が null の学部は、公式サイトで学科区分を確認できていない（学科なしの学部を含む可能性）。",
+    "description": "対象校と学部・学科一覧。大学ごとの設定（keinet_code=Kei-Netの大学コード、kaken_names=KAKENで検索する機関名、統合前の旧名を含む）もここに置く。departments が null の学部は、公式サイトで学科区分を確認できていない（学科なしの学部を含む可能性）。",
     "retrieved": "2026-12-20",
     "display_order": "Kei-Netの学部学科ランク等の中央値が高い順。同値は従来順。集計は scripts/university_order.py を参照。"
   }

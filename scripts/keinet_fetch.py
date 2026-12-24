@@ -7,7 +7,11 @@
 - selection: 総合型選抜（exam_ao）・学校推薦型選抜の公募制（exam_rec）の実施学部・学科と方式名
              ※ Kei-Net に載るのは公募制のみ。指定校推薦は含まない。
 
-使い方: python3 scripts/keinet_fetch.py [キャッシュdir]
+使い方:
+  python3 scripts/keinet_fetch.py                  全大学を取り直す
+  python3 scripts/keinet_fetch.py kaiyodai tuat    指定した大学だけ取り直し、ほかの大学の値は残す
+  python3 scripts/keinet_fetch.py --find 海洋 14   大学名の一部と都道府県番号（省略時は13=東京）から大学コードを調べる
+取得したHTMLは KEINET_CACHE（既定 /tmp/keinet）に残る。最新を取り直すときは空にする。
 出力: data/admissions/keinet.json
 """
 import html
@@ -20,16 +24,11 @@ import urllib.request
 from datetime import date
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-CACHE = sys.argv[1] if len(sys.argv) > 1 else "/tmp/keinet"
+CACHE = os.environ.get("KEINET_CACHE", "/tmp/keinet")
 BASE = "https://search.keinet.ne.jp"
-# Kei-Net の大学コード（都道府県検索 pref=13 の一覧で確認）
-CODES = {
-    "kaiyodai": "1152", "tuat": "1160", "uec": "1115", "tufs": "1130", "musabi": "2284", "ocha": "1110",
-    "utokyo": "1120", "isct": "1150", "hitotsubashi": "1165", "aoyama": "2200",
-    "gakushuin": "2204", "keio": "2210", "icu": "2214", "sophia": "2221",
-    "chuo": "2242", "tus": "2262", "jwu": "2272", "hosei": "2279",
-    "meiji": "2286", "rikkyo": "2290", "waseda": "2293",
-}
+# Kei-Net の大学コードは data/universities.json の keinet_code
+UNIS = json.load(open(os.path.join(ROOT, "data/universities.json"), encoding="utf-8"))["universities"]
+CODES = {u["id"]: u["keinet_code"] for u in UNIS if u.get("keinet_code")}
 PAGES = {
     "border": "general/border_rate",
     "students": "outline/department",
@@ -167,8 +166,35 @@ def parse_selection(s):
     return out
 
 
+def targets(args):
+    """引数の大学ID（なければ全大学）。未登録のIDは止める。"""
+    bad = [a for a in args if a not in CODES]
+    if bad:
+        sys.exit(f"data/universities.json に keinet_code がない: {', '.join(bad)}")
+    return args or list(CODES)
+
+
+def keep_others(path, ids):
+    """一部の大学だけ取り直すとき、ほかの大学の既存の値と全体の取得日を引き継ぐ。"""
+    if set(ids) == set(CODES) or not os.path.exists(path):
+        return {"_meta": {"retrieved": date.today().isoformat()}, "universities": {}}
+    return json.load(open(path, encoding="utf-8"))
+
+
+def find(name, pref="13"):
+    s = urllib.request.urlopen(f"{BASE}/search/pref_search?pref={pref}", timeout=60).read().decode("utf-8", "ignore")
+    for code, label in re.findall(r'<a href="/search/pref_search/department/(\d+)[^"]*">([^<]+)</a>', s):
+        if name in label:
+            print(code, label.strip())
+
+
 def main():
+    if sys.argv[1:2] == ["--find"]:
+        return find(*sys.argv[2:4])
     today = date.today().isoformat()
+    path = os.path.join(ROOT, "data/admissions/keinet.json")
+    ids = targets(sys.argv[1:])
+    old = keep_others(path, ids)
     res = {"_meta": {
         "source": "河合塾 Kei-Net 大学検索システム（https://search.keinet.ne.jp/）",
         "notes": [
@@ -176,10 +202,11 @@ def main():
             "students・progress は Kei-Net が大学ポートレート（私立）／大学基本情報（国立）から作成した表。",
             "selection は総合型選抜と公募制の学校推薦型選抜のみ。指定校推薦は含まない。",
         ],
-        "retrieved": today,
-    }, "universities": {}}
-    for uid, code in CODES.items():
-        u = {"code": code}
+        "retrieved": old["_meta"]["retrieved"],  # 個別に取り直した大学は universities 側の retrieved が優先
+    }, "universities": old["universities"]}
+    for uid in ids:
+        code = CODES[uid]
+        u = {"code": code, "retrieved": today}
         s = get(code, PAGES["border"])
         u["border"] = parse_border(s)
         u["border_by_method"] = parse_border_by_method(s)
@@ -197,7 +224,7 @@ def main():
         res["universities"][uid] = u
         print(uid, len(u["border"]), len(u["students"]), len(u["progress"]), len(u["ao"]), len(u["rec"]))
     os.makedirs(os.path.join(ROOT, "data/admissions"), exist_ok=True)
-    json.dump(res, open(os.path.join(ROOT, "data/admissions/keinet.json"), "w", encoding="utf-8"),
+    json.dump(res, open(path, "w", encoding="utf-8"),
               ensure_ascii=False, indent=1)
 
 

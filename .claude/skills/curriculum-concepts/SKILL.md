@@ -5,11 +5,11 @@ description: 37グループの1つについて、各学科の公式カリキュ�
 
 # 学科ならではの概念をカリキュラムから抽出する
 
-経済学グループ（2026-12-20）で確立した手順。方法の考え方は `notes/curriculum-concepts.md`、結果の例は `notes/curriculum-economics.md`。
+方法の考え方と数え方は `notes/curriculum-concepts.md`、結果の例は `notes/curriculum-economics.md`。大学を丸ごと追加するときは、先にスキル `add-university` を使う（このスキルはその3〜4）。
 
 ## ねらい
 
-就職先や数値ではなく、「その学科で学生全員が通り、共通の土台になる考え方」のうち、同じグループの他学科にあまりないものを3〜5個取り出す。職業準備校のような扱いはしない。
+就職先や数値ではなく、「その学科で学生全員が通り、共通の土台になる考え方」のうち、同じグループの他学科にあまりないものを取り出す（最大5個）。職業準備校のような扱いはしない。
 
 ## 手順
 
@@ -35,7 +35,8 @@ WebFetch で読むときの依頼文の例:
 記録すること（`departments[]` の各学科）:
 - `required`: 全員が通る科目。必修、選択必修の中心、入口の仕組み、必修のゼミ・卒論。区分名ごとに1行で、科目名は原文どおり。
 - `reference`: 希望者だけが参加するプログラム（英語学位、特別コース等）。特色の判定には使わない。
-- `weak_tags`: 学科別の必修がなく学部共通の必修しかない学部（例: 明治・法政の経営学部）で、学科専門科目群（その中から一定単位を選ぶ）の分野を表すタグ。`weak_features` として「特色（選択必修・弱）」に別表示する（2026-12-20 ユーザー決定）。必修のある学科には付けない。
+- `core_tags` と `core_source`: 必修のほかに、選択必修・学科基幹の科目群から拾った概念と、その科目群の名前。
+- `weak_tags`: 学科専門科目群の分野や授業例。必修を確認できない学科では「特色（専門領域・授業例）」と別に表示され、必修のある学科では `core_tags` と同じ扱いになる。
 - PDFの読み方: `curl` → `pdftotext -layout`。必修を太字や記号で示す表は文字が落ちるので、pdfplumber でフォント（W5/W6/Bold）を見るか、「必修（○単位）」の文章欄を探す。
 - `year`: 資料の年度。古い資料（3年以上前）しかないときは `note` に「最新版で要確認」と書く。
 - `source_url`: 読んだ資料のURL。
@@ -57,7 +58,8 @@ WebFetch で読むときの依頼文の例:
 ### 4. チェック・集計・まとめ（script）
 
 ```
-scripts/curriculum_pipeline.sh <group_id>
+scripts/curriculum_pipeline.sh <group_id>     # 1グループだけ
+scripts/publish_data.sh                       # 全グループの集計から公開データと検査まで
 ```
 
 1. `curriculum_validate.py`: 未定義タグ、出典なし、未記入（理由なし）を検出。NGがあれば止まる。
@@ -74,14 +76,13 @@ scripts/curriculum_pipeline.sh <group_id>
    - `social`: 社会でどう役立つか1文。具体的な職場・製品・制度の例を挙げ、「〜に役立ちます／〜を支えます」で終える。学問の説明の繰り返しにしない。
    - `strengths`: `data/curriculum/strengths.json` の28個の強みラベルIDから2〜3個を `;` 区切りで。学問の中身ではなく「その学びで発揮される行動・気質」で選ぶ。ラベルを新しく増やすのは、ユーザーに確認してから。
    - 3グループ以上に出てくる共通概念（seminar-thesis, stats など）は、既存の行と同じ文・同じ強みにそろえる。
-3. `data/taxonomy/concept-kaken-overrides.csv`（group_id, concept, codes を `;` 区切り、LF）に科研費の小区分コードを人手で付け、`python3 scripts/concept_kaken_map.py` を実行する。仕組み・制度の概念（ゼミ必修、留学必修など）はコードなしでよい。
+3. `data/taxonomy/concept-kaken-overrides.csv`（group_id, concept, codes を `;` 区切り、LF）に科研費の小区分コードを人手で付け、`python3 scripts/concept_kaken_map.py` を実行する。仕組み・制度の概念（ゼミ必修、留学必修など）も、codes を空にした行を書く。
 
-そのあと公開手順（`export_catalog.py` → `link_admissions.py` → `export_catalog.py` → `build_site.py`）を回す。画面ではポップアップに「解説 → 社会での役立ち（見出しなし）→ 活かせる強みのチップ」の順に出る。
+そのあと関心占いで束ねるかを判定する（`python3 scripts/explore_candidates.py`、基準は `notes/explore-folding.md`、記録は `node scripts/check_explore.cjs --update`）。最後に `scripts/publish_data.sh` で反映と検査を行う。画面ではポップアップに「解説 → 社会での役立ち（見出しなし）→ 活かせる強みのチップ」の順に出る。
 
 ### 5. 記録と報告
 
 - `notes/progress.md` に、対象学科数、取得できなかった学科と理由、古い資料しかなかった学科を追記する。
-- 生成した md を `/mnt/project-files/univ-dept-browse/` にコピーしてユーザーに渡す。
 - 報告では「共通の土台」「特色の例」「特色が出なかった学科」「残っている課題」を短く伝える。
 
 ## よくある落とし穴

@@ -4,7 +4,7 @@
   ●必須 / ○教科内選択 / ◇他教科との選択 / △（一部選択など）
 の記号と配点を取り出す。Kei-Net の記号の意味は各表の凡例どおり。
 
-使い方: python3 scripts/keinet_subjects.py [キャッシュdir]
+使い方: python3 scripts/keinet_subjects.py [大学id ...]（省略時は全大学。指定した大学以外の値は残す）
 出力: data/admissions/keinet-subjects.json
 """
 import html
@@ -17,10 +17,9 @@ import urllib.request
 from datetime import date
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from keinet_fetch import CODES, BASE  # noqa: E402
+from keinet_fetch import BASE, CACHE, CODES, keep_others, targets  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-CACHE = sys.argv[1] if len(sys.argv) > 1 else "/tmp/keinet"
 MARKS = set("●○◇△")
 # 画面にまとめて出す教科（Kei-Net の教科名 → 表示区分）
 AREA = {"外国語": "外", "英語": "外", "英語資格・検定試験": "英検", "数学": "数", "国語": "国", "理科": "理",
@@ -144,17 +143,22 @@ def parse(s):
 
 
 if __name__ == "__main__":
+    path = os.path.join(ROOT, "data/admissions/keinet-subjects.json")
+    ids = targets(sys.argv[1:])
+    old = keep_others(path, ids)
     out = {"_meta": {"source": "河合塾 Kei-Net 大学検索システム 入試科目（https://search.keinet.ne.jp/{code}/general/exam_subject）",
-                     "retrieved": date.today().isoformat(),
+                     "retrieved": old["_meta"]["retrieved"],  # 個別に取り直した大学は universities 側の retrieved が優先
                      "note": "一般選抜（共通テスト利用・個別）。記号: ●必須 ○教科内選択 ◇他教科との選択。summary は教科ごとの要約（○は教科として必須なので●に含める）。"},
-           "universities": {}}
-    for uid, code in CODES.items():
+           "universities": old["universities"]}
+    for uid in ids:
+        code = CODES[uid]
         rows = parse(get(code))
         for r in rows:
             for m in r["methods"]:
                 for t in m["tabs"]:
                     t["summary"] = summarize(t["subjects"])
                     t["weight"] = weights(t["subjects"])
-        out["universities"][uid] = {"code": code, "url": f"{BASE}/{code}/general/exam_subject", "departments": rows}
+        out["universities"][uid] = {"code": code, "url": f"{BASE}/{code}/general/exam_subject", "departments": rows,
+                                    "retrieved": date.today().isoformat()}
         print(uid, len(rows), sum(len(r["methods"]) for r in rows), file=sys.stderr)
-    json.dump(out, open(os.path.join(ROOT, "data/admissions/keinet-subjects.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    json.dump(out, open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
