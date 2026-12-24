@@ -56,8 +56,7 @@
         "psychology/data-science",
         "environment/data-science-required",
         "liberal-arts-interdisciplinary/stats-ds",
-        "data-science/ds-intro",
-        "sports-health/sport-data"
+        "data-science/ds-intro"
       ]
     },
     {
@@ -1201,6 +1200,34 @@
       "members": [
         "electrical-electronic/wave-eng",
         "physics-astronomy-earth/waves"
+      ]
+    },
+    {
+      "label": "建築とまちの計画",
+      "members": [
+        "architecture-civil/arch-planning",
+        "systems-management-eng/urban-env"
+      ]
+    },
+    {
+      "label": "環境と水・エネルギーの工学",
+      "members": [
+        "architecture-civil/water-env",
+        "systems-management-eng/env-energy"
+      ]
+    },
+    {
+      "label": "健康づくりの科学",
+      "members": [
+        "sports-health/health-design",
+        "systems-management-eng/health-body"
+      ]
+    },
+    {
+      "label": "経営学の入門",
+      "members": [
+        "business/mgmt-intro",
+        "sports-health/mgmt-econ"
       ]
     }
   ]
