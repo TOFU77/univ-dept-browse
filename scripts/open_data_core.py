@@ -1,7 +1,7 @@
 """配布用データ（JSON・CSV・manifest）、データ案内ページの中身、サイトマップを作る共通部品。
 
-semi-innov-triangle（scripts/）、EPRVALCHNview（tools/）、semi-tech-dashboard-draft（pipeline/）に
-同じ内容を置く。直すときは三つとも直す。標準ライブラリだけで動く。
+EPRVALCHNview の tools/open_data_core.py をもとにした。テーマが違うので、ほかの配布元へ案内する欄は外してある。
+標準ライブラリだけで動く。
 
 表は {"name", "title", "about", "fields": [(列名, 説明)], "rows": [dict]} で渡す。
 書き出すのは fields に挙げた列だけ。台帳に列が増えても、ここに挙げるまで公開されない。
@@ -17,11 +17,6 @@ FORMAT_VERSION = "1.0"
 AUTHOR = "福田徹"
 LICENSE_NAME = "CC BY-NC 4.0"
 LICENSE_URL = "https://creativecommons.org/licenses/by-nc/4.0/deed.ja"
-SITES = {   # 三つの配布元。データ案内ページから互いに行き来できるようにする
-    "https://tofu77.github.io/semi-innov-triangle/": "技術創出事例分析",
-    "https://tofu77.github.io/EPRVALCHNview/": "バリューチェーン・ブロックビューワー",
-    "https://tofu77.github.io/semi-tech-dashboard-draft/": "技術開発マップ",
-}
 esc = html.escape
 
 
@@ -98,7 +93,6 @@ def page_body(out, info, tables, extra=""):
     fields = "".join(f'<h3 id="{t["name"]}">{esc(t["title"])}　<code>{t["name"]}</code></h3><p>{esc(t["about"])}</p><div class="table"><table><thead><tr><th scope="col">項目</th><th scope="col">内容</th></tr></thead><tbody>'
                      + "".join(f'<tr><th scope="row"><code>{k}</code></th><td>{esc(d)}</td></tr>' for k, d in t["fields"]) + "</tbody></table></div>" for t in tables)
     rows = lambda pairs: "".join(f"<li><strong>{esc(a)}</strong>　{esc(b)}</li>" for a, b in pairs)
-    others = "".join(f'<li><a href="{u}data/">{esc(n)}のデータ</a></li>' for u, n in SITES.items() if u != info["base"])
     return f'''<h1>研究・分析用データ</h1>
 <p>{esc(info["description"])}</p>
 <p>データの基準日：{info["data_date"]}（{esc(info["data_date_note"])}）　形式の版：{FORMAT_VERSION}</p>
@@ -113,7 +107,6 @@ def page_body(out, info, tables, extra=""):
 {fields}
 <h2>データに含めていないもの</h2><ul>{"".join(f"<li>{esc(x)}</li>" for x in info["excluded"])}</ul>
 {extra}
-<h2>関連するデータ</h2><p>{esc(info["cross"])}</p><ul>{others}</ul>
 {notice(info)}'''
 
 

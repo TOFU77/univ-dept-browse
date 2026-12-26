@@ -15,7 +15,7 @@ https://tofu77.github.io/univ-dept-browse/data/ で、学科・カリキュラ�
 
 - 公開する列は `scripts/open_data.py` の `tables()` に挙げた分だけです。Kei-Net などの第三者のデータと作業メモは出しません。
 - つながりは `basis` で、公式資料の必修から取り出したもの、選択必修や専門領域から取り出したもの、作者の判断で対応させたものを区別します。
-- `scripts/open_data_core.py` は EPRVALCHNview・semi-innov-triangle・semi-tech-dashboard-draft の `open_data_core.py` と同じ内容です。直すときはすべて直します。
+- `scripts/open_data_core.py` は EPRVALCHNview の同名のファイルをもとにした共通部品です。テーマが違うので、ほかのサイトのデータへの案内は付けません。
 
 ---
 

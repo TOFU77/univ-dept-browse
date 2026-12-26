@@ -50,7 +50,7 @@
 
 ## 研究・分析用の配布データ
 
-`docs/data/`（https://tofu77.github.io/univ-dept-browse/data/）。作りと許諾は EPRVALCHNview に合わせる（12/26 ユーザー指示）。
+`docs/data/`（https://tofu77.github.io/univ-dept-browse/data/）。作りと許諾は EPRVALCHNview に合わせる（12/26 ユーザー指示）。半導体の3サイトのデータへはテーマが違うのでリンクしない（同日 ユーザー指示）。
 
 - 出すもの: 作者の分類、概念と解説、テーマの束ね方、対応づけ。つながりは `relations` の1表にまとめ、`basis` で根拠を分ける。
 - 出さないもの: Kei-Net・大学ポートレート・KAKEN・JSPS の値、就職先の業種（上智のように二次利用を禁じる大学がある）、書き出した科目名、作業メモ、画像。
