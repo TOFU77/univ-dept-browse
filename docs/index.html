@@ -4,6 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>学部カタログ</title>
+<link rel="canonical" href="https://tofu77.github.io/univ-dept-browse/">
+<meta name="description" content="関東の大学の学部・学科を、分野と大学を横断して見比べる、高校生向けのカタログ">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/mascot/mascot-32.png">
 <link rel="icon" type="image/png" sizes="64x64" href="assets/mascot/mascot-64.png">
 <link rel="apple-touch-icon" href="assets/mascot/mascot-180.png">
@@ -48,6 +50,7 @@ header .cr img{width:22px;height:22px;border-radius:5px}
 #help ul{padding-left:1.2em;margin:6px 0} #help li{margin:6px 0}
 #help b{color:var(--lime)} #help .tap{margin-top:12px;color:var(--mute);font-size:12px;text-align:center}
 #help .copy{margin-top:14px;color:#565b78;text-align:center;line-height:1.6}
+#help .copy a{color:var(--sky)}
 .views{display:flex;gap:4px}
 .views button{flex:1;border:0;border-radius:0 0 8px 8px;padding:12px 0;background:var(--ink2);color:var(--paper);font-size:14px;cursor:pointer}
 .views button[aria-selected=true]{background:var(--bg);color:var(--fg);font-weight:700}
@@ -304,7 +307,7 @@ footer{background:var(--ink);padding:0 8px;padding-bottom:max(6px,env(safe-area-
     <li>☆で<b>栞</b>をはさむと、栞タブにまとまります（この端末に保存）。</li>
   </ul>
   <div class="tap">タップして閉じる（右上のマスコットからもう一度見られます）</div>
-  <div class="copy">© 2026 福田徹<br>画像（アイコン・マスコット）の生成に ChatGPT を利用しています。</div>
+  <div class="copy">© 2026 福田徹<br>画像（アイコン・マスコット）の生成に ChatGPT を利用しています。<br><a href="data/">研究・分析用データ</a>（<a href="https://creativecommons.org/licenses/by-nc/4.0/deed.ja" rel="license noopener">CC BY-NC 4.0</a>）</div>
 </div></div>
 <main>
   <div class="split" id="split2" title="ドラッグで幅を変える"></div>
@@ -356,7 +359,7 @@ const keyOf = d => `${d.university}|${d.faculty}|${d.department}`;
 const KIND = {group_base:["グループ共通の土台","base"], features:["特色","feature"], weak_features:["特色（専門領域・授業例）","weak"], shared_with_some:["一部と共通","shared"]};
 
 async function load(){
-  const [cat, grp, uni] = await Promise.all([fetch("data/export/catalog.json").then(r=>r.json()), fetch("data/groups.json").then(r=>r.json()), fetch("data/universities.json").then(r=>r.json())]);
+  const [cat, grp, uni] = await Promise.all([fetch("app-data/export/catalog.json").then(r=>r.json()), fetch("app-data/groups.json").then(r=>r.json()), fetch("app-data/universities.json").then(r=>r.json())]);
   // 大学の並び順は scripts/university_order.py で集計した偏差値の中央値順。
   state.national = new Set(uni.universities.filter(u=>u.type!=="private").map(u=>u.id));
   state.uorder = Object.fromEntries(uni.universities.map(u=>[u.id, u.display_order ?? 99]));
@@ -678,11 +681,11 @@ const T = {on:false, L:null, M:null, S:null, focus:null, czOpen:new Set(), gClos
 let treeP = null; const ensureTree = ()=> treeP ??= loadTree();
 async function loadTree(){
   const [tree, map, csv, k2g, quals] = await Promise.all([
-    fetch("data/taxonomy/kakenhi_full_tree.json").then(r=>r.json()),
-    fetch("data/taxonomy/concept-kaken.json").then(r=>r.json()),
+    fetch("app-data/taxonomy/kakenhi_full_tree.json").then(r=>r.json()),
+    fetch("app-data/taxonomy/concept-kaken.json").then(r=>r.json()),
     fetch("assets/kaken-icons/kakenhi_icons_index.csv").then(r=>r.text()),
-    fetch("data/research/kaken-to-groups.json").then(r=>r.json()),
-    fetch("data/taxonomy/qualifications.json").then(r=>r.json())]);
+    fetch("app-data/research/kaken-to-groups.json").then(r=>r.json()),
+    fetch("app-data/taxonomy/qualifications.json").then(r=>r.json())]);
   // 中区分のアイコンは、対応する37グループの先頭のアイコンを使う（data/research/kaken-to-groups.json）
   T.midGroup = Object.fromEntries(Object.entries(k2g.map).map(([m,v])=>[m,(v.groups||[])[0]]).filter(([,g])=>g));
   const N = tree.nodes; T.N = N;

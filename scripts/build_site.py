@@ -1,6 +1,7 @@
 """公開用フォルダ docs/ を組み立てる（GitHub Pages の公開元は main の /docs）。
 
-docs/index.html が画面の本体（直接編集する）。画面が読むデータとアセットを data/・assets/ から docs/ にコピーする。
+docs/index.html が画面の本体（直接編集する）。画面が読むデータを data/ から docs/app-data/ に、アセットを assets/ から docs/assets/ にコピーする。
+研究・分析用の配布データ docs/data/ は open_data.py が作る。
 データを更新したら export_catalog.py のあとにこれを実行する。
 
 使い方: python3 scripts/build_site.py
@@ -26,10 +27,10 @@ DIRS = ["assets/mascot", "assets/icons", "assets/kaken-icons", "assets/strengths
 
 
 def main():
-    for d in ("data", "assets"):
+    for d in ("app-data", "assets"):
         shutil.rmtree(os.path.join(SITE, d), ignore_errors=True)
     for f in FILES:
-        dst = os.path.join(SITE, f)
+        dst = os.path.join(SITE, f.replace("data/", "app-data/", 1) if f.startswith("data/") else f)
         os.makedirs(os.path.dirname(dst), exist_ok=True)
         shutil.copy2(os.path.join(ROOT, f), dst)
     for d in DIRS:

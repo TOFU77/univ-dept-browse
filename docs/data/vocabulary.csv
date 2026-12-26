@@ -1,0 +1,44 @@
+﻿code_type,id,name,description
+strength,strength:dig,じっくり掘り下げる,
+strength,strength:logic,筋道を立てて考える,
+strength,strength:num,数字で確かめる,
+strength,strength:doubt,当たり前を疑う,
+strength,strength:org,集めて整理する,
+strength,strength:make,手を動かして作る,
+strength,strength:try,試して確かめる,
+strength,strength:precise,細部まで正確に,
+strength,strength:steady,コツコツ積み上げる,
+strength,strength:empathy,気持ちに寄り添う,
+strength,strength:listen,人の話を聞き出す,
+strength,strength:connect,人とすぐ打ち解ける,
+strength,strength:explain,わかりやすく伝える,
+strength,strength:team,仲間と協力する,
+strength,strength:lead,人をまとめて動かす,
+strength,strength:field,現場に飛び込む,
+strength,strength:abroad,異文化を楽しむ,
+strength,strength:wide,好奇心が広い,
+strength,strength:cross,分野をまたいで考える,
+strength,strength:whole,全体を見渡す,
+strength,strength:future,先を見通す,
+strength,strength:fair,公平さを大切にする,
+strength,strength:improve,仕組みを良くする,
+strength,strength:grow,人の成長を支える,
+strength,strength:roots,起源や歴史をたどる,
+strength,strength:beauty,美しさにこだわる,
+strength,strength:idea,発想を広げる,
+strength,strength:curious,なぜを追いかける,
+relation,department_in_group,学科 → 分野,学科をどの分野に置いたか
+relation,department_teaches_concept,学科 → 概念,学科のカリキュラムに出てくる概念
+relation,concept_in_kaken,概念 → 科研費の小区分,概念の中身が近い小区分
+relation,concept_builds_strength,概念 → 強み,その概念を学ぶときに生きる強み
+relation,group_in_kaken,分野 → 科研費の中区分,分野が近い中区分
+relation,qualification_in_kaken,国家資格 → 科研費の小区分,試験科目や養成課程の中心科目を扱う小区分
+relation,topic_contains_concept,学びのテーマ → 概念,分野が違っても同じ内容の概念を束ねたもの
+basis,required,required,公式資料で必修と確かめた科目から取り出した
+basis,elective_core,elective_core,公式資料の選択必修や学科基幹の科目群から取り出した
+basis,area,area,公式資料の専門科目群・専門領域・授業例から取り出した
+basis,author,author,公式資料の記載ではなく、作者の判断で対応させた
+route,course,大学や養成校で学んで取る,
+route,open,だれでも受けられる,
+route,cond,経験や単位などの条件がある,
+route,exam,試験に合格して取る,

@@ -1,0 +1,217 @@
+{
+ "format_version": "1.0",
+ "dataset": "univ-dept-browse",
+ "title": "大学の学科・カリキュラムの概念・学問分類の関連性データ",
+ "description": "関東の21大学481学科について、公式のカリキュラム資料から取り出した概念943件と、科研費の審査区分、国家資格69件とのつながりをまとめたデータです。",
+ "data_date": "2026-12-24",
+ "data_date_note": "学科・概念・対応づけの元データを最後に改めた日",
+ "creator": "福田徹",
+ "homepage": "https://tofu77.github.io/univ-dept-browse/",
+ "documentation": "https://tofu77.github.io/univ-dept-browse/data/",
+ "repository": "https://github.com/TOFU77/univ-dept-browse",
+ "license": {
+  "name": "CC BY-NC 4.0",
+  "url": "https://creativecommons.org/licenses/by-nc/4.0/deed.ja",
+  "applies_to": "作者による分野の分け方、概念の整理と解説、テーマの束ね方、項目どうしの対応づけ",
+  "does_not_apply_to": "大学・学部・学科の名称と大学の公式資料、科研費の審査区分の番号と名称、国家資格の名称と公式の案内、画像、プログラム"
+ },
+ "stability": "公開時点の内容。更新、形式の維持、過去の版の保存は約束しない。",
+ "counts": {
+  "departments": 481,
+  "groups": 37,
+  "concepts": 943,
+  "topics": 127,
+  "qualifications": 69,
+  "kaken_categories": 382,
+  "relations": 8472,
+  "vocabulary": 43
+ },
+ "excluded": [
+  "偏差値、入試の方式と科目、学生数、進学率（Kei-Net などの第三者のデータのため）",
+  "就職先の業種（各大学の公表資料のデータのため）",
+  "科研費の採択件数や大学の順位（KAKEN と日本学術振興会のデータのため）",
+  "資料から書き出した科目名（source_url の公式資料で確かめられます）",
+  "カリキュラムを読み取ったときの作業メモ",
+  "画面が計算する「特色」「共通の土台」の区分（relations から数え直せます）",
+  "関心占いの質問と推薦の計算",
+  "アイコンなどの画像"
+ ],
+ "files": [
+  {
+   "table": "departments",
+   "path": "data/departments.json",
+   "url": "https://tofu77.github.io/univ-dept-browse/data/departments.json",
+   "media_type": "application/json",
+   "encoding": "UTF-8",
+   "records": 481,
+   "bytes": 311809,
+   "sha256": "9f0a102227b99a721ff4d406e366eb291afd8e8ca83ab4c23b0dcecd750e0e78",
+   "description": "学科"
+  },
+  {
+   "table": "departments",
+   "path": "data/departments.csv",
+   "url": "https://tofu77.github.io/univ-dept-browse/data/departments.csv",
+   "media_type": "text/csv",
+   "encoding": "UTF-8 (BOM)",
+   "records": 481,
+   "bytes": 215578,
+   "sha256": "aed97baa2de68795423b024777503b9bce4e7036bfb60200816ce4b9cb3f799c",
+   "description": "学科"
+  },
+  {
+   "table": "groups",
+   "path": "data/groups.json",
+   "url": "https://tofu77.github.io/univ-dept-browse/data/groups.json",
+   "media_type": "application/json",
+   "encoding": "UTF-8",
+   "records": 37,
+   "bytes": 3866,
+   "sha256": "911048fcc737fa80562769894c01089795afaa550b102aff0b411a0b89e30bfb",
+   "description": "分野"
+  },
+  {
+   "table": "groups",
+   "path": "data/groups.csv",
+   "url": "https://tofu77.github.io/univ-dept-browse/data/groups.csv",
+   "media_type": "text/csv",
+   "encoding": "UTF-8 (BOM)",
+   "records": 37,
+   "bytes": 1982,
+   "sha256": "fb027d303d084a09f2bb1671e28f573c42b28cc316c48101fbbed016ea62d9c0",
+   "description": "分野"
+  },
+  {
+   "table": "concepts",
+   "path": "data/concepts.json",
+   "url": "https://tofu77.github.io/univ-dept-browse/data/concepts.json",
+   "media_type": "application/json",
+   "encoding": "UTF-8",
+   "records": 943,
+   "bytes": 373627,
+   "sha256": "0834a9a7697acff51d960c6797a540fb0628db5326e034e0430806bee65cc893",
+   "description": "カリキュラムの概念"
+  },
+  {
+   "table": "concepts",
+   "path": "data/concepts.csv",
+   "url": "https://tofu77.github.io/univ-dept-browse/data/concepts.csv",
+   "media_type": "text/csv",
+   "encoding": "UTF-8 (BOM)",
+   "records": 943,
+   "bytes": 300635,
+   "sha256": "e55151fc3d0d957bbdd4ebbd8cf8e88dec6c3c6711e47fb791233366282d298b",
+   "description": "カリキュラムの概念"
+  },
+  {
+   "table": "topics",
+   "path": "data/topics.json",
+   "url": "https://tofu77.github.io/univ-dept-browse/data/topics.json",
+   "media_type": "application/json",
+   "encoding": "UTF-8",
+   "records": 127,
+   "bytes": 25111,
+   "sha256": "df2293cdcaefa80f4b10d669b8131b127f25ff28375abbd9796c4f0bcf84a584",
+   "description": "学びのテーマ"
+  },
+  {
+   "table": "topics",
+   "path": "data/topics.csv",
+   "url": "https://tofu77.github.io/univ-dept-browse/data/topics.csv",
+   "media_type": "text/csv",
+   "encoding": "UTF-8 (BOM)",
+   "records": 127,
+   "bytes": 18745,
+   "sha256": "53a932813a8d08830e0d0adb400793cc7862e1892e9466555b1f00ac467c10b1",
+   "description": "学びのテーマ"
+  },
+  {
+   "table": "qualifications",
+   "path": "data/qualifications.json",
+   "url": "https://tofu77.github.io/univ-dept-browse/data/qualifications.json",
+   "media_type": "application/json",
+   "encoding": "UTF-8",
+   "records": 69,
+   "bytes": 31202,
+   "sha256": "3ee4813343ff0c10999dfdc26a8c722818119fa96d5e0f17a09b32f62f99fd03",
+   "description": "国家資格"
+  },
+  {
+   "table": "qualifications",
+   "path": "data/qualifications.csv",
+   "url": "https://tofu77.github.io/univ-dept-browse/data/qualifications.csv",
+   "media_type": "text/csv",
+   "encoding": "UTF-8 (BOM)",
+   "records": 69,
+   "bytes": 23790,
+   "sha256": "27990bd66beb6341485cf09cbb354876d48747bcc85ce91b664028ebb5c80449",
+   "description": "国家資格"
+  },
+  {
+   "table": "kaken_categories",
+   "path": "data/kaken_categories.json",
+   "url": "https://tofu77.github.io/univ-dept-browse/data/kaken_categories.json",
+   "media_type": "application/json",
+   "encoding": "UTF-8",
+   "records": 382,
+   "bytes": 52594,
+   "sha256": "a634de67b487e078fa9581e79ad70b987ab0cca92eb65a27879a1b100a0ec158",
+   "description": "科研費の審査区分"
+  },
+  {
+   "table": "kaken_categories",
+   "path": "data/kaken_categories.csv",
+   "url": "https://tofu77.github.io/univ-dept-browse/data/kaken_categories.csv",
+   "media_type": "text/csv",
+   "encoding": "UTF-8 (BOM)",
+   "records": 382,
+   "bytes": 25439,
+   "sha256": "2acf1d891969a84e3dfb605e51bb6559420108fe0e5330832d927d05c03198e1",
+   "description": "科研費の審査区分"
+  },
+  {
+   "table": "relations",
+   "path": "data/relations.json",
+   "url": "https://tofu77.github.io/univ-dept-browse/data/relations.json",
+   "media_type": "application/json",
+   "encoding": "UTF-8",
+   "records": 8472,
+   "bytes": 1750434,
+   "sha256": "ae6661edf2ebe31484f39786e1e5c7aec547b1eb08b64e4276ee8a3f8737f923",
+   "description": "関連性"
+  },
+  {
+   "table": "relations",
+   "path": "data/relations.csv",
+   "url": "https://tofu77.github.io/univ-dept-browse/data/relations.csv",
+   "media_type": "text/csv",
+   "encoding": "UTF-8 (BOM)",
+   "records": 8472,
+   "bytes": 1129677,
+   "sha256": "b60aefc367eac8b144e5e18335d79c19a946183b3ab41abe4712a4146911efb2",
+   "description": "関連性"
+  },
+  {
+   "table": "vocabulary",
+   "path": "data/vocabulary.json",
+   "url": "https://tofu77.github.io/univ-dept-browse/data/vocabulary.json",
+   "media_type": "application/json",
+   "encoding": "UTF-8",
+   "records": 43,
+   "bytes": 5564,
+   "sha256": "5d61af18e7eea956eedaf901df967714f1c96ada323d7984aebcf5360aa8e622",
+   "description": "符号の一覧"
+  },
+  {
+   "table": "vocabulary",
+   "path": "data/vocabulary.csv",
+   "url": "https://tofu77.github.io/univ-dept-browse/data/vocabulary.csv",
+   "media_type": "text/csv",
+   "encoding": "UTF-8 (BOM)",
+   "records": 43,
+   "bytes": 2694,
+   "sha256": "fec8d741c6437c96ccccc41d98216f76e457d55deaf834e8bc382d3da39b11a5",
+   "description": "符号の一覧"
+  }
+ ]
+}

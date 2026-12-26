@@ -26,13 +26,14 @@
 - **データを直したあと**: `scripts/publish_data.sh`（集計 → 書き出し → docs/ へコピー → 検査。約30秒）。就職先業種を直したときは先に `scripts/employment_build.py`
 - **足りないデータを見る**: `python3 scripts/university_status.py [大学id]`、中身の概念が少ない学科は `--thin`
 
-画面は docs/index.html と docs/explore/index.html を直接編集する。docs/data と docs/assets は自動でコピーされるので編集しない。
+画面は docs/index.html と docs/explore/index.html を直接編集する。docs/app-data（画面用）と docs/assets は自動でコピーされ、docs/data（研究・分析用の配布データ）と docs/sitemap.xml は scripts/open_data.py が作るので編集しない。
 制作メモ（判断理由・収集の課題）は画面に出さず notes/ とプロジェクトの memory に残す。main に直接 push する。
 
 ## データのルール（要約。詳細は notes/data-policy.md）
 
 - 情報源は各大学の公式サイトが基本。それ以外は、全大学を同じ基準で扱う公的・中立な情報源に限る（Kei-Net、大学ポートレート、KAKEN・JSPS）。
 - 値には出典URLと取得日を付ける。確認できない値は推測で埋めず、理由を `data/known-gaps.json` に書く。
+- 研究用の配布データ（docs/data/）には Kei-Net など第三者のデータを入れない。公開する列は scripts/open_data.py の `tables()` に挙げた分だけ。許諾は LICENSE（CC BY-NC 4.0、プログラムと画像は対象外）。
 - 特徴のある学びを、似たものにまとめて消さない（関心占いの束ね方は notes/explore-folding.md）。
 
 ## UIの方針
@@ -46,7 +47,7 @@
 ## ディレクトリ
 
 ```
-docs/                     公開フォルダ（GitHub Pages）。index.html=カタログ、explore/=関心占い、data・assets=自動コピー
+docs/                     公開フォルダ（GitHub Pages）。index.html=カタログ、explore/=関心占い、app-data・assets=自動コピー、data/=研究用の配布データ（自動生成）
 data/                     元データと生成物（何がどちらかは notes/architecture.md）
 scripts/                  取得・集計・検査。入口は publish_data.sh、university_*.{py,sh}、explore_candidates.py
 assets/                   グループ・強み・科研費小区分のアイコン、マスコット、配色（rampy16）

@@ -860,7 +860,7 @@ function artwork(t,compact=false){
  return start+icons.map(g=>'<img width="'+size+'" height="'+size+'" style="image-rendering:pixelated" loading="lazy" src="../'+esc(groups[g].icon)+'" alt="">').join('')+(compact?'</span>':'</div>')
 }
 async function init(){
- const [cat,grp]=await Promise.all(['export/catalog','groups'].map(async p=>{const res=await fetch('../data/'+p+'.json');if(!res.ok)throw Error(p);return res.json()}))
+ const [cat,grp]=await Promise.all(['export/catalog','groups'].map(async p=>{const res=await fetch('../app-data/'+p+'.json');if(!res.ok)throw Error(p);return res.json()}))
  db=cat;ds=db.departments
  for(const g of grp.groups)groups[g.id]=g
  for(const d of ds){

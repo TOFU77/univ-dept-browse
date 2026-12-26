@@ -23,9 +23,11 @@ data/                              元データ（人が編集する。出典つ
   known-gaps.json                  公式資料で確認できず空欄のままの項目と、その理由
   （生成）*.features.json, cross-features.json, group-common.json, by-department.json, by-faculty.json,
           department-research.json, links/, export/catalog.json
-scripts/publish_data.sh            上の元データから生成物と docs/data をすべて作り直し、検査する
+scripts/publish_data.sh            上の元データから生成物と docs/app-data・docs/data をすべて作り直し、検査する
 docs/                              GitHub Pages で公開するアプリ
-  index.html                       カタログ本体（直接編集）。data/export/catalog.json を1回読む
+  app-data/                        画面が読むデータ（data/ の写し。第三者のデータを含む）
+  data/                            研究・分析用の配布データ（scripts/open_data.py が生成。JSON・CSV・manifest・案内ページ）
+  index.html                       カタログ本体（直接編集）。app-data/export/catalog.json を1回読む
   explore/index.html               関心占い（直接編集）。同じ catalog.json を読む
   explore/curriculum-topics.json   関心占いの束ね方
 ```

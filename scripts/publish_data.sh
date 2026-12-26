@@ -27,11 +27,13 @@ run export_catalog
 run university_order
 run department_groups_report
 run build_site
+run open_data
 echo "docs/ を更新しました"
 [ "${1:-}" = "--no-check" ] && exit 0
 # 4. 検査
 python3 scripts/check_catalog.py & a=$!
+python3 scripts/check_open_data.py & c=$!
 node scripts/check_explore.cjs > /tmp/publish_explore.log 2>&1 & b=$!
-ok=0; wait $a || ok=1; wait $b || ok=1
+ok=0; wait $a || ok=1; wait $b || ok=1; wait $c || ok=1
 grep -v '^    at ' /tmp/publish_explore.log | tail -20
 [ $ok = 0 ] && echo "検査はすべて合格" || { echo "検査で止まりました（docs/ は更新済み。直してから push する）"; exit 1; }
