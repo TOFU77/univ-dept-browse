@@ -44,7 +44,14 @@
   "semiconductor": "半導体・電子デバイス・電気物性",
   "bio-network": "生体ネットワーク・バイオインフォマティクス",
   "energy-sensor-network": "エネルギーとセンサのネットワーク",
-  "optimization": "最適化と意思決定の数理"
+  "optimization": "最適化と意思決定の数理",
+  "nlp-speech": "自然言語処理・音声処理",
+  "quantum-computing": "量子情報・量子コンピューティング",
+  "web-content": "Webプログラミングとコンテンツ制作",
+  "library-info": "図書館情報学",
+  "info-retrieval": "情報検索・知識の整理と分類",
+  "archives": "アーカイブズ学",
+  "ict-edu": "情報教育と学校のICT活用"
  },
  "departments": [
   {
@@ -77,14 +84,14 @@
    "source_url": "https://www.waseda.jp/fsci/assets/uploads/2022/02/26_Student-Handbook-2022.pdf",
    "features": [
     {
-     "concept": "os-systems",
-     "label": "OS・システムソフトウェア",
-     "departments_with_it": 4,
+     "concept": "electrical-basics",
+     "label": "電気回路・電磁気・電子回路も必修",
+     "departments_with_it": 5,
      "from": "required"
     },
     {
-     "concept": "electrical-basics",
-     "label": "電気回路・電磁気・電子回路も必修",
+     "concept": "os-systems",
+     "label": "OS・システムソフトウェア",
      "departments_with_it": 5,
      "from": "required"
     },
@@ -97,7 +104,7 @@
     {
      "concept": "software-eng",
      "label": "ソフトウェア設計・データベース・言語処理系",
-     "departments_with_it": 6,
+     "departments_with_it": 7,
      "from": "required"
     }
    ],
@@ -105,34 +112,34 @@
    "standard_type": false,
    "shared_with_some": [
     {
-     "concept": "algorithms",
-     "label": "アルゴリズムとデータ構造",
-     "departments_with_it": 10
-    },
-    {
-     "concept": "computer-arch",
-     "label": "コンピュータの仕組み（論理回路・アーキテクチャ）",
-     "departments_with_it": 11
-    },
-    {
      "concept": "physics-chem-basics",
      "label": "物理・化学の基礎と実験",
      "departments_with_it": 12
     },
     {
-     "concept": "discrete-math",
-     "label": "離散数学・情報数学・計算理論",
+     "concept": "algorithms",
+     "label": "アルゴリズムとデータ構造",
      "departments_with_it": 13
     },
     {
-     "concept": "info-lab",
-     "label": "情報系の実験・実習を積み上げる",
+     "concept": "computer-arch",
+     "label": "コンピュータの仕組み（論理回路・アーキテクチャ）",
+     "departments_with_it": 14
+    },
+    {
+     "concept": "discrete-math",
+     "label": "離散数学・情報数学・計算理論",
      "departments_with_it": 14
     },
     {
      "concept": "math-basics",
      "label": "工学のための数学（微積・線形）",
      "departments_with_it": 15
+    },
+    {
+     "concept": "info-lab",
+     "label": "情報系の実験・実習を積み上げる",
+     "departments_with_it": 19
     }
    ]
   },
@@ -179,14 +186,14 @@
      "from": "required"
     },
     {
-     "concept": "os-systems",
-     "label": "OS・システムソフトウェア",
-     "departments_with_it": 4,
+     "concept": "electrical-basics",
+     "label": "電気回路・電磁気・電子回路も必修",
+     "departments_with_it": 5,
      "from": "required"
     },
     {
-     "concept": "electrical-basics",
-     "label": "電気回路・電磁気・電子回路も必修",
+     "concept": "os-systems",
+     "label": "OS・システムソフトウェア",
      "departments_with_it": 5,
      "from": "required"
     },
@@ -201,34 +208,34 @@
    "standard_type": false,
    "shared_with_some": [
     {
-     "concept": "algorithms",
-     "label": "アルゴリズムとデータ構造",
-     "departments_with_it": 10
-    },
-    {
-     "concept": "computer-arch",
-     "label": "コンピュータの仕組み（論理回路・アーキテクチャ）",
-     "departments_with_it": 11
-    },
-    {
      "concept": "physics-chem-basics",
      "label": "物理・化学の基礎と実験",
      "departments_with_it": 12
     },
     {
-     "concept": "discrete-math",
-     "label": "離散数学・情報数学・計算理論",
+     "concept": "algorithms",
+     "label": "アルゴリズムとデータ構造",
      "departments_with_it": 13
     },
     {
-     "concept": "info-lab",
-     "label": "情報系の実験・実習を積み上げる",
+     "concept": "computer-arch",
+     "label": "コンピュータの仕組み（論理回路・アーキテクチャ）",
+     "departments_with_it": 14
+    },
+    {
+     "concept": "discrete-math",
+     "label": "離散数学・情報数学・計算理論",
      "departments_with_it": 14
     },
     {
      "concept": "math-basics",
      "label": "工学のための数学（微積・線形）",
      "departments_with_it": 15
+    },
+    {
+     "concept": "info-lab",
+     "label": "情報系の実験・実習を積み上げる",
+     "departments_with_it": 19
     }
    ]
   },
@@ -292,7 +299,7 @@
     {
      "concept": "pbl",
      "label": "プロジェクト型学習（PBL・探究）",
-     "departments_with_it": 5,
+     "departments_with_it": 6,
      "from": "required"
     }
    ],
@@ -332,14 +339,14 @@
    "standard_type": true,
    "shared_with_some": [
     {
-     "concept": "algorithms",
-     "label": "アルゴリズムとデータ構造",
-     "departments_with_it": 10
-    },
-    {
      "concept": "physics-chem-basics",
      "label": "物理・化学の基礎と実験",
      "departments_with_it": 12
+    },
+    {
+     "concept": "algorithms",
+     "label": "アルゴリズムとデータ構造",
+     "departments_with_it": 13
     }
    ]
   },
@@ -377,7 +384,7 @@
     {
      "concept": "software-eng",
      "label": "ソフトウェア設計・データベース・言語処理系",
-     "departments_with_it": 6,
+     "departments_with_it": 7,
      "from": "required"
     }
    ],
@@ -385,29 +392,29 @@
    "standard_type": false,
    "shared_with_some": [
     {
-     "concept": "computer-arch",
-     "label": "コンピュータの仕組み（論理回路・アーキテクチャ）",
-     "departments_with_it": 11
-    },
-    {
      "concept": "physics-chem-basics",
      "label": "物理・化学の基礎と実験",
      "departments_with_it": 12
     },
     {
-     "concept": "discrete-math",
-     "label": "離散数学・情報数学・計算理論",
-     "departments_with_it": 13
+     "concept": "computer-arch",
+     "label": "コンピュータの仕組み（論理回路・アーキテクチャ）",
+     "departments_with_it": 14
     },
     {
-     "concept": "info-lab",
-     "label": "情報系の実験・実習を積み上げる",
+     "concept": "discrete-math",
+     "label": "離散数学・情報数学・計算理論",
      "departments_with_it": 14
     },
     {
      "concept": "math-basics",
      "label": "工学のための数学（微積・線形）",
      "departments_with_it": 15
+    },
+    {
+     "concept": "info-lab",
+     "label": "情報系の実験・実習を積み上げる",
+     "departments_with_it": 19
     }
    ]
   },
@@ -443,36 +450,38 @@
     {
      "concept": "pbl",
      "label": "プロジェクト型学習（PBL・探究）",
-     "departments_with_it": 5,
+     "departments_with_it": 6,
      "from": "required"
+    },
+    {
+     "concept": "stats",
+     "label": "確率統計・データサイエンス",
+     "departments_with_it": 7,
+     "from": "required"
+    },
+    {
+     "concept": "colloquium",
+     "label": "輪講・ゼミ",
+     "departments_with_it": 7,
+     "from": "core"
     }
    ],
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": [
     {
-     "concept": "stats",
-     "label": "確率統計・データサイエンス",
-     "departments_with_it": 7
-    },
-    {
      "concept": "intro-overview",
      "label": "学科の概論（入口の科目）",
-     "departments_with_it": 10
+     "departments_with_it": 11
     },
     {
      "concept": "computer-arch",
      "label": "コンピュータの仕組み（論理回路・アーキテクチャ）",
-     "departments_with_it": 11
+     "departments_with_it": 14
     },
     {
      "concept": "discrete-math",
      "label": "離散数学・情報数学・計算理論",
-     "departments_with_it": 13
-    },
-    {
-     "concept": "info-lab",
-     "label": "情報系の実験・実習を積み上げる",
      "departments_with_it": 14
     },
     {
@@ -481,9 +490,9 @@
      "departments_with_it": 15
     },
     {
-     "concept": "colloquium",
-     "label": "輪講・ゼミ",
-     "departments_with_it": 7
+     "concept": "info-lab",
+     "label": "情報系の実験・実習を積み上げる",
+     "departments_with_it": 19
     }
    ]
   },
@@ -527,7 +536,7 @@
     {
      "concept": "os-systems",
      "label": "OS・システムソフトウェア",
-     "departments_with_it": 4,
+     "departments_with_it": 5,
      "from": "required"
     },
     {
@@ -539,7 +548,13 @@
     {
      "concept": "software-eng",
      "label": "ソフトウェア設計・データベース・言語処理系",
-     "departments_with_it": 6,
+     "departments_with_it": 7,
+     "from": "required"
+    },
+    {
+     "concept": "stats",
+     "label": "確率統計・データサイエンス",
+     "departments_with_it": 7,
      "from": "required"
     }
    ],
@@ -547,23 +562,8 @@
    "standard_type": false,
    "shared_with_some": [
     {
-     "concept": "stats",
-     "label": "確率統計・データサイエンス",
-     "departments_with_it": 7
-    },
-    {
-     "concept": "algorithms",
-     "label": "アルゴリズムとデータ構造",
-     "departments_with_it": 10
-    },
-    {
      "concept": "intro-overview",
      "label": "学科の概論（入口の科目）",
-     "departments_with_it": 10
-    },
-    {
-     "concept": "computer-arch",
-     "label": "コンピュータの仕組み（論理回路・アーキテクチャ）",
      "departments_with_it": 11
     },
     {
@@ -572,19 +572,29 @@
      "departments_with_it": 12
     },
     {
-     "concept": "discrete-math",
-     "label": "離散数学・情報数学・計算理論",
+     "concept": "algorithms",
+     "label": "アルゴリズムとデータ構造",
      "departments_with_it": 13
     },
     {
-     "concept": "info-lab",
-     "label": "情報系の実験・実習を積み上げる",
+     "concept": "computer-arch",
+     "label": "コンピュータの仕組み（論理回路・アーキテクチャ）",
+     "departments_with_it": 14
+    },
+    {
+     "concept": "discrete-math",
+     "label": "離散数学・情報数学・計算理論",
      "departments_with_it": 14
     },
     {
      "concept": "math-basics",
      "label": "工学のための数学（微積・線形）",
      "departments_with_it": 15
+    },
+    {
+     "concept": "info-lab",
+     "label": "情報系の実験・実習を積み上げる",
+     "departments_with_it": 19
     }
    ]
   },
@@ -615,15 +625,21 @@
    "source_url": "https://www.tus.ac.jp/academics/subject_system/files/riko_info_fac_system_2025.pdf",
    "features": [
     {
-     "concept": "pbl",
-     "label": "プロジェクト型学習（PBL・探究）",
-     "departments_with_it": 5,
-     "from": "required"
-    },
-    {
      "concept": "colloquium",
      "label": "輪講・ゼミ",
      "departments_with_it": 6,
+     "from": "required"
+    },
+    {
+     "concept": "pbl",
+     "label": "プロジェクト型学習（PBL・探究）",
+     "departments_with_it": 6,
+     "from": "required"
+    },
+    {
+     "concept": "stats",
+     "label": "確率統計・データサイエンス",
+     "departments_with_it": 7,
      "from": "required"
     }
    ],
@@ -631,14 +647,9 @@
    "standard_type": false,
    "shared_with_some": [
     {
-     "concept": "stats",
-     "label": "確率統計・データサイエンス",
-     "departments_with_it": 7
-    },
-    {
      "concept": "intro-overview",
      "label": "学科の概論（入口の科目）",
-     "departments_with_it": 10
+     "departments_with_it": 11
     },
     {
      "concept": "physics-chem-basics",
@@ -648,17 +659,17 @@
     {
      "concept": "discrete-math",
      "label": "離散数学・情報数学・計算理論",
-     "departments_with_it": 13
-    },
-    {
-     "concept": "info-lab",
-     "label": "情報系の実験・実習を積み上げる",
      "departments_with_it": 14
     },
     {
      "concept": "math-basics",
      "label": "工学のための数学（微積・線形）",
      "departments_with_it": 15
+    },
+    {
+     "concept": "info-lab",
+     "label": "情報系の実験・実習を積み上げる",
+     "departments_with_it": 19
     }
    ]
   },
@@ -705,7 +716,7 @@
     {
      "concept": "pbl",
      "label": "プロジェクト型学習（PBL・探究）",
-     "departments_with_it": 5,
+     "departments_with_it": 6,
      "from": "required"
     },
     {
@@ -745,7 +756,7 @@
     {
      "concept": "intro-overview",
      "label": "学科の概論（入口の科目）",
-     "departments_with_it": 10
+     "departments_with_it": 11
     },
     {
      "concept": "physics-chem-basics",
@@ -753,19 +764,19 @@
      "departments_with_it": 12
     },
     {
-     "concept": "info-lab",
-     "label": "情報系の実験・実習を積み上げる",
-     "departments_with_it": 14
-    },
-    {
      "concept": "math-basics",
      "label": "工学のための数学（微積・線形）",
      "departments_with_it": 15
     },
     {
+     "concept": "info-lab",
+     "label": "情報系の実験・実習を積み上げる",
+     "departments_with_it": 19
+    },
+    {
      "concept": "network",
      "label": "ネットワーク・通信",
-     "departments_with_it": 11
+     "departments_with_it": 15
     }
    ]
   },
@@ -825,12 +836,12 @@
     {
      "concept": "info-lab",
      "label": "情報系の実験・実習を積み上げる",
-     "departments_with_it": 14
+     "departments_with_it": 19
     },
     {
      "concept": "ai-ml",
      "label": "知能情報・機械学習",
-     "departments_with_it": 7
+     "departments_with_it": 11
     }
    ]
   },
@@ -874,7 +885,7 @@
     {
      "concept": "software-eng",
      "label": "ソフトウェア設計・データベース・言語処理系",
-     "departments_with_it": 6,
+     "departments_with_it": 7,
      "from": "required"
     }
    ],
@@ -884,22 +895,22 @@
     {
      "concept": "algorithms",
      "label": "アルゴリズムとデータ構造",
-     "departments_with_it": 10
+     "departments_with_it": 13
     },
     {
      "concept": "computer-arch",
      "label": "コンピュータの仕組み（論理回路・アーキテクチャ）",
-     "departments_with_it": 11
+     "departments_with_it": 14
     },
     {
      "concept": "discrete-math",
      "label": "離散数学・情報数学・計算理論",
-     "departments_with_it": 13
+     "departments_with_it": 14
     },
     {
      "concept": "info-lab",
      "label": "情報系の実験・実習を積み上げる",
-     "departments_with_it": 14
+     "departments_with_it": 19
     }
    ]
   },
@@ -1055,7 +1066,13 @@
     {
      "concept": "software-eng",
      "label": "ソフトウェア設計・データベース・言語処理系",
-     "departments_with_it": 6,
+     "departments_with_it": 7,
+     "from": "required"
+    },
+    {
+     "concept": "stats",
+     "label": "確率統計・データサイエンス",
+     "departments_with_it": 7,
      "from": "required"
     }
    ],
@@ -1063,23 +1080,8 @@
    "standard_type": false,
    "shared_with_some": [
     {
-     "concept": "stats",
-     "label": "確率統計・データサイエンス",
-     "departments_with_it": 7
-    },
-    {
-     "concept": "algorithms",
-     "label": "アルゴリズムとデータ構造",
-     "departments_with_it": 10
-    },
-    {
      "concept": "intro-overview",
      "label": "学科の概論（入口の科目）",
-     "departments_with_it": 10
-    },
-    {
-     "concept": "computer-arch",
-     "label": "コンピュータの仕組み（論理回路・アーキテクチャ）",
      "departments_with_it": 11
     },
     {
@@ -1088,19 +1090,29 @@
      "departments_with_it": 12
     },
     {
-     "concept": "discrete-math",
-     "label": "離散数学・情報数学・計算理論",
+     "concept": "algorithms",
+     "label": "アルゴリズムとデータ構造",
      "departments_with_it": 13
     },
     {
-     "concept": "info-lab",
-     "label": "情報系の実験・実習を積み上げる",
+     "concept": "computer-arch",
+     "label": "コンピュータの仕組み（論理回路・アーキテクチャ）",
+     "departments_with_it": 14
+    },
+    {
+     "concept": "discrete-math",
+     "label": "離散数学・情報数学・計算理論",
      "departments_with_it": 14
     },
     {
      "concept": "math-basics",
      "label": "工学のための数学（微積・線形）",
      "departments_with_it": 15
+    },
+    {
+     "concept": "info-lab",
+     "label": "情報系の実験・実習を積み上げる",
+     "departments_with_it": 19
     }
    ]
   },
@@ -1156,7 +1168,7 @@
     {
      "concept": "intro-overview",
      "label": "学科の概論（入口の科目）",
-     "departments_with_it": 10
+     "departments_with_it": 11
     },
     {
      "concept": "physics-chem-basics",
@@ -1166,17 +1178,17 @@
     {
      "concept": "discrete-math",
      "label": "離散数学・情報数学・計算理論",
-     "departments_with_it": 13
-    },
-    {
-     "concept": "info-lab",
-     "label": "情報系の実験・実習を積み上げる",
      "departments_with_it": 14
     },
     {
      "concept": "math-basics",
      "label": "工学のための数学（微積・線形）",
      "departments_with_it": 15
+    },
+    {
+     "concept": "info-lab",
+     "label": "情報系の実験・実習を積み上げる",
+     "departments_with_it": 19
     }
    ]
   },
@@ -1232,7 +1244,7 @@
     {
      "concept": "os-systems",
      "label": "OS・システムソフトウェア",
-     "departments_with_it": 4,
+     "departments_with_it": 5,
      "from": "required"
     },
     {
@@ -1244,7 +1256,7 @@
     {
      "concept": "software-eng",
      "label": "ソフトウェア設計・データベース・言語処理系",
-     "departments_with_it": 6,
+     "departments_with_it": 7,
      "from": "required"
     }
    ],
@@ -1252,18 +1264,8 @@
    "standard_type": false,
    "shared_with_some": [
     {
-     "concept": "algorithms",
-     "label": "アルゴリズムとデータ構造",
-     "departments_with_it": 10
-    },
-    {
      "concept": "intro-overview",
      "label": "学科の概論（入口の科目）",
-     "departments_with_it": 10
-    },
-    {
-     "concept": "computer-arch",
-     "label": "コンピュータの仕組み（論理回路・アーキテクチャ）",
      "departments_with_it": 11
     },
     {
@@ -1272,9 +1274,19 @@
      "departments_with_it": 12
     },
     {
+     "concept": "algorithms",
+     "label": "アルゴリズムとデータ構造",
+     "departments_with_it": 13
+    },
+    {
+     "concept": "computer-arch",
+     "label": "コンピュータの仕組み（論理回路・アーキテクチャ）",
+     "departments_with_it": 14
+    },
+    {
      "concept": "discrete-math",
      "label": "離散数学・情報数学・計算理論",
-     "departments_with_it": 13
+     "departments_with_it": 14
     },
     {
      "concept": "math-basics",
@@ -1321,16 +1333,10 @@
      "from": "required"
     },
     {
-     "concept": "hci",
-     "label": "人とコンピュータ（HCI・認知科学）",
-     "departments_with_it": 4,
-     "from": "core"
-    },
-    {
-     "concept": "os-systems",
-     "label": "OS・システムソフトウェア",
-     "departments_with_it": 6,
-     "from": "core"
+     "concept": "stats",
+     "label": "確率統計・データサイエンス",
+     "departments_with_it": 7,
+     "from": "required"
     }
    ],
    "weak_features": [
@@ -1343,29 +1349,24 @@
    "standard_type": false,
    "shared_with_some": [
     {
-     "concept": "stats",
-     "label": "確率統計・データサイエンス",
-     "departments_with_it": 7
+     "concept": "intro-overview",
+     "label": "学科の概論（入口の科目）",
+     "departments_with_it": 11
     },
     {
      "concept": "algorithms",
      "label": "アルゴリズムとデータ構造",
-     "departments_with_it": 10
-    },
-    {
-     "concept": "intro-overview",
-     "label": "学科の概論（入口の科目）",
-     "departments_with_it": 10
+     "departments_with_it": 13
     },
     {
      "concept": "computer-arch",
      "label": "コンピュータの仕組み（論理回路・アーキテクチャ）",
-     "departments_with_it": 11
+     "departments_with_it": 14
     },
     {
      "concept": "discrete-math",
      "label": "離散数学・情報数学・計算理論",
-     "departments_with_it": 13
+     "departments_with_it": 14
     },
     {
      "concept": "math-basics",
@@ -1373,14 +1374,24 @@
      "departments_with_it": 15
     },
     {
+     "concept": "hci",
+     "label": "人とコンピュータ（HCI・認知科学）",
+     "departments_with_it": 8
+    },
+    {
+     "concept": "os-systems",
+     "label": "OS・システムソフトウェア",
+     "departments_with_it": 9
+    },
+    {
      "concept": "software-eng",
      "label": "ソフトウェア設計・データベース・言語処理系",
-     "departments_with_it": 9
+     "departments_with_it": 13
     },
     {
      "concept": "network",
      "label": "ネットワーク・通信",
-     "departments_with_it": 11
+     "departments_with_it": 15
     }
    ]
   },
@@ -1421,15 +1432,15 @@
      "from": "required"
     },
     {
+     "concept": "stats",
+     "label": "確率統計・データサイエンス",
+     "departments_with_it": 7,
+     "from": "required"
+    },
+    {
      "concept": "signal",
      "label": "信号処理・通信理論",
      "departments_with_it": 4,
-     "from": "core"
-    },
-    {
-     "concept": "media",
-     "label": "メディア（CG・映像・音響・マルチメディア）",
-     "departments_with_it": 6,
      "from": "core"
     }
    ],
@@ -1448,23 +1459,8 @@
    "standard_type": false,
    "shared_with_some": [
     {
-     "concept": "stats",
-     "label": "確率統計・データサイエンス",
-     "departments_with_it": 7
-    },
-    {
-     "concept": "algorithms",
-     "label": "アルゴリズムとデータ構造",
-     "departments_with_it": 10
-    },
-    {
      "concept": "intro-overview",
      "label": "学科の概論（入口の科目）",
-     "departments_with_it": 10
-    },
-    {
-     "concept": "computer-arch",
-     "label": "コンピュータの仕組み（論理回路・アーキテクチャ）",
      "departments_with_it": 11
     },
     {
@@ -1473,14 +1469,29 @@
      "departments_with_it": 12
     },
     {
+     "concept": "algorithms",
+     "label": "アルゴリズムとデータ構造",
+     "departments_with_it": 13
+    },
+    {
+     "concept": "computer-arch",
+     "label": "コンピュータの仕組み（論理回路・アーキテクチャ）",
+     "departments_with_it": 14
+    },
+    {
      "concept": "discrete-math",
      "label": "離散数学・情報数学・計算理論",
-     "departments_with_it": 13
+     "departments_with_it": 14
     },
     {
      "concept": "math-basics",
      "label": "工学のための数学（微積・線形）",
      "departments_with_it": 15
+    },
+    {
+     "concept": "media",
+     "label": "メディア（CG・映像・音響・マルチメディア）",
+     "departments_with_it": 9
     }
    ]
   },
@@ -1512,12 +1523,6 @@
    "source_url": "https://www.hosei.ac.jp/documents/gaiyo/johokokai/gakusoku/daigaku/19_rikou.pdf",
    "features": [
     {
-     "concept": "pbl",
-     "label": "プロジェクト型学習（PBL・探究）",
-     "departments_with_it": 5,
-     "from": "required"
-    },
-    {
      "concept": "colloquium",
      "label": "輪講・ゼミ",
      "departments_with_it": 6,
@@ -1528,40 +1533,47 @@
      "label": "ネットワーク・通信",
      "departments_with_it": 6,
      "from": "required"
+    },
+    {
+     "concept": "pbl",
+     "label": "プロジェクト型学習（PBL・探究）",
+     "departments_with_it": 6,
+     "from": "required"
+    },
+    {
+     "concept": "stats",
+     "label": "確率統計・データサイエンス",
+     "departments_with_it": 7,
+     "from": "required"
     }
    ],
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": [
     {
-     "concept": "stats",
-     "label": "確率統計・データサイエンス",
-     "departments_with_it": 7
+     "concept": "intro-overview",
+     "label": "学科の概論（入口の科目）",
+     "departments_with_it": 11
     },
     {
      "concept": "algorithms",
      "label": "アルゴリズムとデータ構造",
-     "departments_with_it": 10
-    },
-    {
-     "concept": "intro-overview",
-     "label": "学科の概論（入口の科目）",
-     "departments_with_it": 10
+     "departments_with_it": 13
     },
     {
      "concept": "computer-arch",
      "label": "コンピュータの仕組み（論理回路・アーキテクチャ）",
-     "departments_with_it": 11
+     "departments_with_it": 14
     },
     {
      "concept": "discrete-math",
      "label": "離散数学・情報数学・計算理論",
-     "departments_with_it": 13
+     "departments_with_it": 14
     },
     {
      "concept": "info-lab",
      "label": "情報系の実験・実習を積み上げる",
-     "departments_with_it": 14
+     "departments_with_it": 19
     }
    ]
   },
@@ -1653,14 +1665,14 @@
    "standard_type": false,
    "shared_with_some": [
     {
-     "concept": "info-lab",
-     "label": "情報系の実験・実習を積み上げる",
-     "departments_with_it": 14
-    },
-    {
      "concept": "math-basics",
      "label": "工学のための数学（微積・線形）",
      "departments_with_it": 15
+    },
+    {
+     "concept": "info-lab",
+     "label": "情報系の実験・実習を積み上げる",
+     "departments_with_it": 19
     }
    ]
   },
@@ -1769,22 +1781,22 @@
     {
      "concept": "info-lab",
      "label": "情報系の実験・実習を積み上げる",
-     "departments_with_it": 14
+     "departments_with_it": 19
     },
     {
      "concept": "stats",
      "label": "確率統計・データサイエンス",
-     "departments_with_it": 9
+     "departments_with_it": 10
     },
     {
      "concept": "computer-arch",
      "label": "コンピュータの仕組み（論理回路・アーキテクチャ）",
-     "departments_with_it": 15
+     "departments_with_it": 18
     },
     {
      "concept": "discrete-math",
      "label": "離散数学・情報数学・計算理論",
-     "departments_with_it": 17
+     "departments_with_it": 18
     }
    ]
   },
@@ -1839,17 +1851,17 @@
     {
      "concept": "stats",
      "label": "確率統計・データサイエンス",
-     "departments_with_it": 9
+     "departments_with_it": 10
     },
     {
      "concept": "algorithms",
      "label": "アルゴリズムとデータ構造",
-     "departments_with_it": 14
+     "departments_with_it": 18
     },
     {
      "concept": "discrete-math",
      "label": "離散数学・情報数学・計算理論",
-     "departments_with_it": 17
+     "departments_with_it": 18
     }
    ]
   },
@@ -1894,46 +1906,45 @@
      "label": "研究プロジェクト（学士課程の研究体験）",
      "departments_with_it": 3,
      "from": "required"
-    },
-    {
-     "concept": "os-systems",
-     "label": "OS・システムソフトウェア",
-     "departments_with_it": 6,
-     "from": "core"
     }
    ],
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": [
     {
+     "concept": "os-systems",
+     "label": "OS・システムソフトウェア",
+     "departments_with_it": 9
+    },
+    {
      "concept": "ai-ml",
      "label": "知能情報・機械学習",
-     "departments_with_it": 7
+     "departments_with_it": 11
     },
     {
      "concept": "software-eng",
      "label": "ソフトウェア設計・データベース・言語処理系",
-     "departments_with_it": 9
+     "departments_with_it": 13
     },
     {
      "concept": "network",
      "label": "ネットワーク・通信",
-     "departments_with_it": 11
+     "departments_with_it": 15
     },
     {
      "concept": "algorithms",
      "label": "アルゴリズムとデータ構造",
-     "departments_with_it": 14
+     "departments_with_it": 18
     },
     {
      "concept": "computer-arch",
      "label": "コンピュータの仕組み（論理回路・アーキテクチャ）",
-     "departments_with_it": 15
+     "departments_with_it": 18
     },
     {
      "concept": "discrete-math",
      "label": "離散数学・情報数学・計算理論",
-     "departments_with_it": 17
+     "departments_with_it": 18
     }
    ]
   },
@@ -1964,17 +1975,17 @@
     {
      "concept": "ai-ml",
      "label": "知能情報・機械学習",
-     "departments_with_it": 7
+     "departments_with_it": 11
     },
     {
      "concept": "algorithms",
      "label": "アルゴリズムとデータ構造",
-     "departments_with_it": 14
+     "departments_with_it": 18
     },
     {
      "concept": "discrete-math",
      "label": "離散数学・情報数学・計算理論",
-     "departments_with_it": 17
+     "departments_with_it": 18
     }
    ]
   },
@@ -2028,13 +2039,7 @@
     {
      "concept": "perception",
      "label": "五感と情報メディア",
-     "departments_with_it": 1,
-     "from": "core"
-    },
-    {
-     "concept": "media",
-     "label": "メディア（CG・映像・音響・マルチメディア）",
-     "departments_with_it": 6,
+     "departments_with_it": 2,
      "from": "core"
     }
    ],
@@ -2042,9 +2047,14 @@
    "standard_type": false,
    "shared_with_some": [
     {
+     "concept": "media",
+     "label": "メディア（CG・映像・音響・マルチメディア）",
+     "departments_with_it": 9
+    },
+    {
      "concept": "ai-ml",
      "label": "知能情報・機械学習",
-     "departments_with_it": 7
+     "departments_with_it": 11
     }
    ]
   },
@@ -2078,17 +2088,17 @@
     {
      "concept": "software-eng",
      "label": "ソフトウェア設計・データベース・言語処理系",
-     "departments_with_it": 9
+     "departments_with_it": 13
     },
     {
      "concept": "network",
      "label": "ネットワーク・通信",
-     "departments_with_it": 11
+     "departments_with_it": 15
     },
     {
      "concept": "computer-arch",
      "label": "コンピュータの仕組み（論理回路・アーキテクチャ）",
-     "departments_with_it": 15
+     "departments_with_it": 18
     }
    ]
   },
@@ -2118,7 +2128,7 @@
     {
      "concept": "security",
      "label": "情報セキュリティ",
-     "departments_with_it": 1,
+     "departments_with_it": 3,
      "from": "core"
     }
    ],
@@ -2128,7 +2138,7 @@
     {
      "concept": "network",
      "label": "ネットワーク・通信",
-     "departments_with_it": 11
+     "departments_with_it": 15
     }
    ]
   },
@@ -2163,12 +2173,6 @@
      "from": "core"
     },
     {
-     "concept": "hci",
-     "label": "人とコンピュータ（HCI・認知科学）",
-     "departments_with_it": 4,
-     "from": "core"
-    },
-    {
      "concept": "robotics",
      "label": "ロボット・機械（ハードとソフトの融合）",
      "departments_with_it": 6,
@@ -2177,7 +2181,13 @@
    ],
    "weak_features": [],
    "standard_type": false,
-   "shared_with_some": []
+   "shared_with_some": [
+    {
+     "concept": "hci",
+     "label": "人とコンピュータ（HCI・認知科学）",
+     "departments_with_it": 8
+    }
+   ]
   },
   {
    "university": "uec",
@@ -2236,19 +2246,19 @@
    "standard_type": true,
    "shared_with_some": [
     {
+     "concept": "math-basics",
+     "label": "工学のための数学（微積・線形）",
+     "departments_with_it": 16
+    },
+    {
      "concept": "algorithms",
      "label": "アルゴリズムとデータ構造",
-     "departments_with_it": 14
+     "departments_with_it": 18
     },
     {
      "concept": "computer-arch",
      "label": "コンピュータの仕組み（論理回路・アーキテクチャ）",
-     "departments_with_it": 15
-    },
-    {
-     "concept": "math-basics",
-     "label": "工学のための数学（微積・線形）",
-     "departments_with_it": 16
+     "departments_with_it": 18
     }
    ]
   },
@@ -2278,55 +2288,547 @@
     {
      "concept": "culture-data",
      "label": "文化資料とデータ分析",
-     "departments_with_it": 1,
+     "departments_with_it": 2,
      "from": "core"
     },
     {
      "concept": "social-info",
      "label": "社会情報学",
-     "departments_with_it": 2,
+     "departments_with_it": 4,
      "from": "core"
     }
    ],
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": []
+  },
+  {
+   "university": "tsukuba",
+   "faculty": "情報学群",
+   "department": "情報科学類",
+   "year": 2026,
+   "required": [
+    "専門基礎（必修）: プログラミング入門A・B、コンピュータとプログラミング、データ構造とアルゴリズム、同実験、論理回路演習",
+    "専門（必修）: 主専攻実験A・B、専門語学、卒業研究A・B"
+   ],
+   "tags": [
+    "programming",
+    "algorithms",
+    "computer-arch",
+    "info-lab",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.tsukuba.ac.jp/education/ug-courses-directory/2026/pdf/5-2.pdf",
+   "core_tags": [
+    "os-systems",
+    "network",
+    "security",
+    "ai-ml",
+    "software-eng",
+    "nlp-speech",
+    "quantum-computing",
+    "media"
+   ],
+   "core_source": "開設授業科目一覧2026の専門科目・専門基礎科目",
+   "features": [
+    {
+     "concept": "quantum-computing",
+     "label": "量子情報・量子コンピューティング",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "nlp-speech",
+     "label": "自然言語処理・音声処理",
+     "departments_with_it": 3,
+     "from": "core"
+    },
+    {
+     "concept": "security",
+     "label": "情報セキュリティ",
+     "departments_with_it": 3,
+     "from": "core"
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "algorithms",
+     "label": "アルゴリズムとデータ構造",
+     "departments_with_it": 13
+    },
+    {
+     "concept": "computer-arch",
+     "label": "コンピュータの仕組み（論理回路・アーキテクチャ）",
+     "departments_with_it": 14
+    },
+    {
+     "concept": "info-lab",
+     "label": "情報系の実験・実習を積み上げる",
+     "departments_with_it": 19
+    },
+    {
+     "concept": "media",
+     "label": "メディア（CG・映像・音響・マルチメディア）",
+     "departments_with_it": 9
+    },
+    {
+     "concept": "os-systems",
+     "label": "OS・システムソフトウェア",
+     "departments_with_it": 9
+    },
+    {
+     "concept": "ai-ml",
+     "label": "知能情報・機械学習",
+     "departments_with_it": 11
+    },
+    {
+     "concept": "software-eng",
+     "label": "ソフトウェア設計・データベース・言語処理系",
+     "departments_with_it": 13
+    },
+    {
+     "concept": "network",
+     "label": "ネットワーク・通信",
+     "departments_with_it": 15
+    }
+   ]
+  },
+  {
+   "university": "tsukuba",
+   "faculty": "情報学群",
+   "department": "情報メディア創成学類",
+   "year": 2026,
+   "required": [
+    "専門基礎（必修）: プログラミング入門A・B、コンピュータシステムとOS、データ構造とアルゴリズム、同実習、データ工学概論",
+    "専門（必修）: 情報メディア実験A・B、卒業研究"
+   ],
+   "tags": [
+    "programming",
+    "algorithms",
+    "os-systems",
+    "software-eng",
+    "info-lab",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.tsukuba.ac.jp/education/ug-courses-directory/2026/pdf/5-2.pdf",
+   "core_tags": [
+    "media",
+    "web-content",
+    "hci",
+    "perception",
+    "nlp-speech",
+    "network",
+    "social-info"
+   ],
+   "core_source": "開設授業科目一覧2026の専門科目・専門基礎科目",
+   "features": [
+    {
+     "concept": "os-systems",
+     "label": "OS・システムソフトウェア",
+     "departments_with_it": 5,
+     "from": "required"
+    },
+    {
+     "concept": "software-eng",
+     "label": "ソフトウェア設計・データベース・言語処理系",
+     "departments_with_it": 7,
+     "from": "required"
+    },
+    {
+     "concept": "web-content",
+     "label": "Webプログラミングとコンテンツ制作",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "perception",
+     "label": "五感と情報メディア",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "nlp-speech",
+     "label": "自然言語処理・音声処理",
+     "departments_with_it": 3,
+     "from": "core"
+    },
+    {
+     "concept": "social-info",
+     "label": "社会情報学",
+     "departments_with_it": 4,
+     "from": "core"
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "algorithms",
+     "label": "アルゴリズムとデータ構造",
+     "departments_with_it": 13
+    },
+    {
+     "concept": "info-lab",
+     "label": "情報系の実験・実習を積み上げる",
+     "departments_with_it": 19
+    },
+    {
+     "concept": "hci",
+     "label": "人とコンピュータ（HCI・認知科学）",
+     "departments_with_it": 8
+    },
+    {
+     "concept": "media",
+     "label": "メディア（CG・映像・音響・マルチメディア）",
+     "departments_with_it": 9
+    },
+    {
+     "concept": "network",
+     "label": "ネットワーク・通信",
+     "departments_with_it": 15
+    }
+   ]
+  },
+  {
+   "university": "tsukuba",
+   "faculty": "情報学群",
+   "department": "知識情報・図書館学類",
+   "year": 2026,
+   "required": [
+    "専門基礎（必修）: 知識情報概論、アカデミックスキルズ、プログラミング入門A・B、専門英語A、知識情報演習Ⅰ〜Ⅲ",
+    "専門（必修）: 主専攻実習A・B"
+   ],
+   "tags": [
+    "library-info",
+    "programming",
+    "info-lab"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.tsukuba.ac.jp/education/ug-courses-directory/2026/pdf/5-2.pdf",
+   "core_tags": [
+    "info-retrieval",
+    "archives",
+    "social-info",
+    "software-eng",
+    "stats",
+    "ai-ml",
+    "hci",
+    "culture-data"
+   ],
+   "core_source": "開設授業科目一覧2026の専門科目・専門基礎科目",
+   "features": [
+    {
+     "concept": "library-info",
+     "label": "図書館情報学",
+     "departments_with_it": 1,
+     "from": "required"
+    },
+    {
+     "concept": "archives",
+     "label": "アーカイブズ学",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "info-retrieval",
+     "label": "情報検索・知識の整理と分類",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "culture-data",
+     "label": "文化資料とデータ分析",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "social-info",
+     "label": "社会情報学",
+     "departments_with_it": 4,
+     "from": "core"
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "info-lab",
+     "label": "情報系の実験・実習を積み上げる",
+     "departments_with_it": 19
+    },
+    {
+     "concept": "hci",
+     "label": "人とコンピュータ（HCI・認知科学）",
+     "departments_with_it": 8
+    },
+    {
+     "concept": "stats",
+     "label": "確率統計・データサイエンス",
+     "departments_with_it": 10
+    },
+    {
+     "concept": "ai-ml",
+     "label": "知能情報・機械学習",
+     "departments_with_it": 11
+    },
+    {
+     "concept": "software-eng",
+     "label": "ソフトウェア設計・データベース・言語処理系",
+     "departments_with_it": 13
+    }
+   ]
+  },
+  {
+   "university": "tmu",
+   "faculty": "システムデザイン学部",
+   "department": "情報科学科",
+   "year": 2025,
+   "required": [
+    "必修: 情報科学概論、システムプログラミング実験、応用プログラミング実験、特別研究"
+   ],
+   "tags": [
+    "intro-overview",
+    "info-lab",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.tmu.ac.jp/university/kyouikujouhoutop/jugyoutop/coursetable_sd.html",
+   "core_tags": [
+    "programming",
+    "algorithms",
+    "ai-ml",
+    "security",
+    "network",
+    "media",
+    "hci",
+    "nlp-speech",
+    "quantum-computing"
+   ],
+   "core_source": "履修モデルの選択必修・選択科目",
+   "features": [
+    {
+     "concept": "quantum-computing",
+     "label": "量子情報・量子コンピューティング",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "nlp-speech",
+     "label": "自然言語処理・音声処理",
+     "departments_with_it": 3,
+     "from": "core"
+    },
+    {
+     "concept": "security",
+     "label": "情報セキュリティ",
+     "departments_with_it": 3,
+     "from": "core"
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "intro-overview",
+     "label": "学科の概論（入口の科目）",
+     "departments_with_it": 11
+    },
+    {
+     "concept": "info-lab",
+     "label": "情報系の実験・実習を積み上げる",
+     "departments_with_it": 19
+    },
+    {
+     "concept": "hci",
+     "label": "人とコンピュータ（HCI・認知科学）",
+     "departments_with_it": 8
+    },
+    {
+     "concept": "media",
+     "label": "メディア（CG・映像・音響・マルチメディア）",
+     "departments_with_it": 9
+    },
+    {
+     "concept": "ai-ml",
+     "label": "知能情報・機械学習",
+     "departments_with_it": 11
+    },
+    {
+     "concept": "network",
+     "label": "ネットワーク・通信",
+     "departments_with_it": 15
+    },
+    {
+     "concept": "algorithms",
+     "label": "アルゴリズムとデータ構造",
+     "departments_with_it": 18
+    }
+   ]
+  },
+  {
+   "university": "gakugei",
+   "faculty": "教育学部",
+   "department": "教育支援専攻（情報教育コース）",
+   "year": 2026,
+   "required": [
+    "必修: コンピュータシステム概論、プログラミングⅠ・Ⅱと演習、情報数学、教育情報化論A〜C、教育情報化支援とキャリア形成、卒業研究"
+   ],
+   "tags": [
+    "programming",
+    "ict-edu",
+    "discrete-math",
+    "computer-arch",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www2.u-gakugei.ac.jp/~syllabus/wp-content/uploads/2026/10/2026StudyGuide_sup202610.pdf",
+   "core_tags": [
+    "software-eng",
+    "os-systems",
+    "hci",
+    "ai-ml",
+    "network"
+   ],
+   "core_source": "スタディガイド2026の選択科目",
+   "features": [
+    {
+     "concept": "ict-edu",
+     "label": "情報教育と学校のICT活用",
+     "departments_with_it": 1,
+     "from": "required"
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "computer-arch",
+     "label": "コンピュータの仕組み（論理回路・アーキテクチャ）",
+     "departments_with_it": 14
+    },
+    {
+     "concept": "discrete-math",
+     "label": "離散数学・情報数学・計算理論",
+     "departments_with_it": 14
+    },
+    {
+     "concept": "hci",
+     "label": "人とコンピュータ（HCI・認知科学）",
+     "departments_with_it": 8
+    },
+    {
+     "concept": "os-systems",
+     "label": "OS・システムソフトウェア",
+     "departments_with_it": 9
+    },
+    {
+     "concept": "ai-ml",
+     "label": "知能情報・機械学習",
+     "departments_with_it": 11
+    },
+    {
+     "concept": "software-eng",
+     "label": "ソフトウェア設計・データベース・言語処理系",
+     "departments_with_it": 13
+    },
+    {
+     "concept": "network",
+     "label": "ネットワーク・通信",
+     "departments_with_it": 15
+    }
+   ]
+  },
+  {
+   "university": "ynu",
+   "faculty": "理工学部",
+   "department": "数物・電子情報系学科（情報工学EP）",
+   "year": 2026,
+   "required": [
+    "必修: 計算機アーキテクチャ、アルゴリズムとデータ構造、プログラミング演習、情報工学実習、プロジェクトラーニング、特別演習、卒業研究"
+   ],
+   "tags": [
+    "computer-arch",
+    "algorithms",
+    "programming",
+    "info-lab",
+    "pbl",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.es.ynu.ac.jp/education/learning_program/2026/imgs/LP2026_03f.pdf",
+   "features": [
+    {
+     "concept": "pbl",
+     "label": "プロジェクト型学習（PBL・探究）",
+     "departments_with_it": 6,
+     "from": "required"
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "algorithms",
+     "label": "アルゴリズムとデータ構造",
+     "departments_with_it": 13
+    },
+    {
+     "concept": "computer-arch",
+     "label": "コンピュータの仕組み（論理回路・アーキテクチャ）",
+     "departments_with_it": 14
+    },
+    {
+     "concept": "info-lab",
+     "label": "情報系の実験・実習を積み上げる",
+     "departments_with_it": 19
+    }
+   ]
   }
  ],
  "_analysis": {
-  "departments_with_data": 30,
+  "departments_with_data": 36,
   "base_threshold": 0.6,
-  "rare_threshold": 6,
+  "rare_threshold": 7,
   "base": [
    {
     "concept": "seminar-thesis",
     "label": "卒業研究が必修",
-    "departments_with_it": 28
+    "departments_with_it": 33
    },
    {
     "concept": "programming",
     "label": "プログラミング（演習・実習つき）",
-    "departments_with_it": 20
+    "departments_with_it": 25
    }
   ],
   "concept_counts": {
-   "seminar-thesis": 28,
-   "programming": 20,
+   "seminar-thesis": 33,
+   "programming": 25,
+   "info-lab": 19,
    "math-basics": 15,
-   "info-lab": 14,
-   "discrete-math": 13,
+   "computer-arch": 14,
+   "discrete-math": 14,
+   "algorithms": 13,
    "physics-chem-basics": 12,
-   "computer-arch": 11,
-   "algorithms": 10,
-   "intro-overview": 10,
+   "intro-overview": 11,
+   "software-eng": 7,
    "stats": 7,
    "colloquium": 6,
    "network": 6,
-   "software-eng": 6,
+   "pbl": 6,
    "electrical-basics": 5,
-   "pbl": 5,
+   "os-systems": 5,
    "media": 4,
-   "os-systems": 4,
    "robotics": 4,
    "ai-ml": 3,
    "research-project": 3,
@@ -2335,6 +2837,8 @@
    "hci": 2,
    "art-expression": 1,
    "ethics": 1,
+   "ict-edu": 1,
+   "library-info": 1,
    "modeling": 1,
    "signal": 1,
    "social-info": 1,

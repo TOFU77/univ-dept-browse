@@ -43,7 +43,9 @@
   "banking-insurance": "銀行・保険・証券のしくみ（金融機関論・保険論）",
   "csr-sustainability": "企業の社会的責任・サステナビリティ・ガバナンス",
   "consumer": "消費者心理・消費者行動",
-  "industrial-org": "産業組織論"
+  "industrial-org": "産業組織論",
+  "or": "オペレーションズ・リサーチ",
+  "eco-accounting": "生態会計（環境会計）"
  },
  "departments": [
   {
@@ -715,6 +717,35 @@
    "reference": [],
    "note": "ICUの学科はアーツ・サイエンス学科の1つで、これは学科ではなくメジャー（専修分野）。2年次末までに選ぶ。必修は全学共通のものをタグにし、メジャーの分野（メジャー紹介ページ）を弱いタグにした。",
    "source_url": "https://www.icu.ac.jp/academics/undergraduate/major/major06/index.html"
+  },
+  {
+   "university": "ynu",
+   "faculty": "経営学部",
+   "department": "経営学科",
+   "year": 2026,
+   "required": [
+    "必修: 経営学概論、会計学概論、経営科学概論、経営学リテラシー"
+   ],
+   "tags": [
+    "mgmt-intro",
+    "accounting",
+    "or"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.ynu.ac.jp/cba/education/curriculum/general/",
+   "core_tags": [
+    "strategy",
+    "org-hr",
+    "marketing",
+    "finance",
+    "info-tech",
+    "international-business",
+    "business-law",
+    "data-science",
+    "eco-accounting"
+   ],
+   "core_source": "経営学部のカリキュラム（基幹科目・応用科目）"
   }
  ]
 }

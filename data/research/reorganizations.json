@@ -266,6 +266,118 @@
    "target": "文化学科（国際文化学部 国際文化学科に移行）",
    "source_url": "https://www.jwu.ac.jp/unv/academics/integrated_arts_and_social_sciences/humanities_and_cultures/index.html",
    "note": null
+  },
+  {
+   "university": "chiba",
+   "year": 2016,
+   "kind": "新設",
+   "target": "国際教養学部",
+   "source_url": "https://www.chiba-u.ac.jp/about/files/pdf/annals75th_01_10_00.pdf",
+   "note": null
+  },
+  {
+   "university": "chiba",
+   "year": 2017,
+   "kind": "改組",
+   "target": "工学部を総合工学科の1学科に再編",
+   "source_url": "https://www.chiba-u.ac.jp/about/files/pdf/annals75th_ex_02_06.pdf",
+   "note": null
+  },
+  {
+   "university": "chiba",
+   "year": 2024,
+   "kind": "新設",
+   "target": "情報・データサイエンス学部",
+   "source_url": "https://www.chiba-u.ac.jp/about/files/pdf/annals75th_01_10_00.pdf",
+   "note": null
+  },
+  {
+   "university": "ynu",
+   "year": 2017,
+   "kind": "新設",
+   "target": "都市科学部（都市社会共生・建築・都市基盤・環境リスク共生の4学科）",
+   "source_url": "https://www.ynu.ac.jp/about/ynu/history/faculty.html",
+   "note": null
+  },
+  {
+   "university": "ynu",
+   "year": 2017,
+   "kind": "改組",
+   "target": "経済学部（経済学科の1学科に）",
+   "source_url": "https://www.ynu.ac.jp/about/ynu/history/faculty.html",
+   "note": null
+  },
+  {
+   "university": "ynu",
+   "year": 2017,
+   "kind": "改組",
+   "target": "経営学部（経営学科の1学科に）",
+   "source_url": "https://www.ynu.ac.jp/about/ynu/history/faculty.html",
+   "note": null
+  },
+  {
+   "university": "ynu",
+   "year": 2017,
+   "kind": "改組",
+   "target": "教育学部（教育人間科学部から改称、人間文化課程の募集停止）",
+   "source_url": "https://www.ynu.ac.jp/about/ynu/history/faculty.html",
+   "note": null
+  },
+  {
+   "university": "ynu",
+   "year": 2021,
+   "kind": "改組",
+   "target": "学校教員養成課程（学校教育課程から）",
+   "source_url": "https://www.ynu.ac.jp/about/ynu/history/faculty.html",
+   "note": null
+  },
+  {
+   "university": "gakugei",
+   "year": 2023,
+   "kind": "改組",
+   "target": "学校教育教員養成課程（4課程を1つに。現代教育実践コース・中等教育専攻情報コースを新設）",
+   "source_url": "https://www.u-gakugei.ac.jp/pickup-news/upload/news_20220720_1_a2.pdf",
+   "note": null
+  },
+  {
+   "university": "tsukuba",
+   "year": 2024,
+   "kind": "新設",
+   "target": "学際サイエンス・デザイン専門学群（マレーシア校）",
+   "source_url": "https://www.tsukuba.ac.jp/education/educational-expansion-overseas/",
+   "note": null
+  },
+  {
+   "university": "tsukuba",
+   "year": 2021,
+   "kind": "新設",
+   "target": "総合学域群（入学後に学類を選ぶ総合選抜の受け入れ）",
+   "source_url": "https://www.tsukuba.ac.jp/news/20201126143350.html",
+   "note": null
+  },
+  {
+   "university": "tmu",
+   "year": 2018,
+   "kind": "改組",
+   "target": "都市教養学部を人文社会学部・法学部・経済経営学部・理学部に再編、都市政策科学科など工学・都市分野も再編",
+   "source_url": "https://www.tmu.ac.jp/university/info/history.html",
+   "note": null
+  },
+  {
+   "university": "tmu",
+   "year": 2020,
+   "kind": "改称",
+   "target": "首都大学東京から東京都立大学に改称",
+   "source_url": "https://www.tmu.ac.jp/university/info/history.html",
+   "note": null
+  },
+  {
+   "university": "tmu",
+   "year": 2025,
+   "kind": "学科新設",
+   "target": "システムデザイン学部 電気電子工学科（学部の再編）",
+   "source_url": "https://www.tmu.ac.jp/university/info/history.html",
+   "note": null
   }
  ]
 }

@@ -35,7 +35,11 @@
   "food-business": "食ビジネスとフードシステム",
   "rural-society": "農村社会と地域づくり",
   "intl-agri": "国際農業と食料貿易",
-  "sericulture-insects": "蚕糸学・昆虫利用学"
+  "sericulture-insects": "蚕糸学・昆虫利用学",
+  "bioprocess": "生物化学工学・細胞培養",
+  "plant-factory": "植物環境工学・農業気象（温室と植物工場）",
+  "postharvest": "ポストハーベスト（収穫後の品質管理）",
+  "stats": "統計"
  },
  "departments": [
   {
@@ -433,6 +437,95 @@
    "department_url": "https://www.hles.ocha.ac.jp/ug/food/index.html",
    "retrieved": "2026-12-23",
    "core_source": "専門領域：食品・人体と栄養、管理栄養士養成"
+  },
+  {
+   "university": "tsukuba",
+   "faculty": "生命環境学群",
+   "department": "生物資源学類",
+   "year": 2026,
+   "required": [
+    "専門基礎（必修）: 生物資源科学演習",
+    "専門（必修）: 専門語学Ⅱ、卒業研究Ⅰ・Ⅱ"
+   ],
+   "tags": [
+    "agri-lab",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.tsukuba.ac.jp/education/ug-courses-directory/2026/pdf/5-2.pdf",
+   "core_tags": [
+    "crop-horticulture",
+    "animal-science",
+    "plant-protection",
+    "forest",
+    "agri-engineering",
+    "soil-nutrition",
+    "microbiology",
+    "bioprocess",
+    "food-science",
+    "env-resource-econ",
+    "rural-society"
+   ],
+   "core_source": "開設授業科目一覧2026の専門科目・専門基礎科目"
+  },
+  {
+   "university": "chiba",
+   "faculty": "園芸学部",
+   "department": "園芸学科",
+   "year": 2026,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "公開資料に必修・選択の区別がないため、カリキュラム・ツリー2026の専門科目から主な分野を挙げた",
+   "source_url": "https://www.chiba-u.ac.jp/academics/files/pdf/2026_u_12.pdf",
+   "weak_tags": [
+    "crop-horticulture",
+    "plant-protection",
+    "soil-nutrition",
+    "plant-factory",
+    "postharvest",
+    "farm-stay"
+   ]
+  },
+  {
+   "university": "chiba",
+   "faculty": "園芸学部",
+   "department": "応用生命化学科",
+   "year": 2026,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "公開資料に必修・選択の区別がないため、カリキュラム・ツリー2026の専門科目から主な分野を挙げた",
+   "source_url": "https://www.chiba-u.ac.jp/academics/files/pdf/2026_u_13.pdf",
+   "weak_tags": [
+    "agri-chem",
+    "life-molecular",
+    "food-science",
+    "microbiology",
+    "soil-nutrition",
+    "agri-lab"
+   ]
+  },
+  {
+   "university": "chiba",
+   "faculty": "園芸学部",
+   "department": "食料資源経済学科",
+   "year": 2026,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "公開資料に必修・選択の区別がないため、カリキュラム・ツリー2026の専門科目から主な分野を挙げた",
+   "source_url": "https://www.chiba-u.ac.jp/academics/files/pdf/2026_u_15.pdf",
+   "weak_tags": [
+    "food-policy",
+    "food-business",
+    "rural-society",
+    "intl-agri",
+    "env-resource-econ",
+    "stats",
+    "farm-stay"
+   ]
   }
  ]
 }

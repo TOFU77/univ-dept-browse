@@ -35,7 +35,11 @@
   "food-business": "食ビジネスとフードシステム",
   "rural-society": "農村社会と地域づくり",
   "intl-agri": "国際農業と食料貿易",
-  "sericulture-insects": "蚕糸学・昆虫利用学"
+  "sericulture-insects": "蚕糸学・昆虫利用学",
+  "bioprocess": "生物化学工学・細胞培養",
+  "plant-factory": "植物環境工学・農業気象（温室と植物工場）",
+  "postharvest": "ポストハーベスト（収穫後の品質管理）",
+  "stats": "統計"
  },
  "departments": [
   {
@@ -65,23 +69,23 @@
    "features": [],
    "weak_features": [
     {
-     "concept": "crop-horticulture",
-     "label": "作物・園芸・育種",
-     "departments_with_it": 1
-    },
-    {
-     "concept": "plant-protection",
-     "label": "植物病理・害虫・雑草（植物保護）",
-     "departments_with_it": 1
-    },
-    {
      "concept": "agri-engineering",
      "label": "農地工学・水理・農村計画",
      "departments_with_it": 2
     },
     {
+     "concept": "crop-horticulture",
+     "label": "作物・園芸・育種",
+     "departments_with_it": 2
+    },
+    {
      "concept": "landscape-ecology",
      "label": "ランドスケープ・保全生態",
+     "departments_with_it": 2
+    },
+    {
+     "concept": "plant-protection",
+     "label": "植物病理・害虫・雑草（植物保護）",
      "departments_with_it": 2
     }
    ],
@@ -117,24 +121,13 @@
      "from": "required"
     }
    ],
-   "weak_features": [
-    {
-     "concept": "soil-nutrition",
-     "label": "土壌・植物栄養",
-     "departments_with_it": 1
-    }
-   ],
+   "weak_features": [],
    "standard_type": false,
    "shared_with_some": [
     {
      "concept": "food-science",
      "label": "食品化学・食品科学",
-     "departments_with_it": 3
-    },
-    {
-     "concept": "soil-nutrition",
-     "label": "土壌・植物栄養",
-     "departments_with_it": 3
+     "departments_with_it": 4
     },
     {
      "concept": "life-molecular",
@@ -142,9 +135,14 @@
      "departments_with_it": 4
     },
     {
+     "concept": "soil-nutrition",
+     "label": "土壌・植物栄養",
+     "departments_with_it": 4
+    },
+    {
      "concept": "microbiology",
      "label": "微生物学",
-     "departments_with_it": 4
+     "departments_with_it": 5
     }
    ]
   },
@@ -205,26 +203,26 @@
      "from": "required"
     },
     {
-     "concept": "env-resource-econ",
-     "label": "環境・資源の経済学",
-     "departments_with_it": 1,
-     "from": "core"
-    },
-    {
      "concept": "food-business",
      "label": "食ビジネスとフードシステム",
      "departments_with_it": 1,
      "from": "core"
     },
     {
-     "concept": "rural-society",
-     "label": "農村社会と地域づくり",
-     "departments_with_it": 1,
+     "concept": "env-resource-econ",
+     "label": "環境・資源の経済学",
+     "departments_with_it": 2,
      "from": "core"
     },
     {
      "concept": "intl-agri",
      "label": "国際農業と食料貿易",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "rural-society",
+     "label": "農村社会と地域づくり",
      "departments_with_it": 2,
      "from": "core"
     }
@@ -235,11 +233,6 @@
     {
      "concept": "fieldwork",
      "label": "フィールドワーク実習",
-     "departments_with_it": 5
-    },
-    {
-     "concept": "seminar-thesis",
-     "label": "ゼミ・卒業論文（研究）が必修",
      "departments_with_it": 5
     },
     {
@@ -407,7 +400,7 @@
     {
      "concept": "agri-lab",
      "label": "農学の実験を積み上げる",
-     "departments_with_it": 4
+     "departments_with_it": 5
     },
     {
      "concept": "fieldwork",
@@ -415,39 +408,34 @@
      "departments_with_it": 5
     },
     {
-     "concept": "seminar-thesis",
-     "label": "ゼミ・卒業論文（研究）が必修",
-     "departments_with_it": 5
-    },
-    {
      "concept": "animal-science",
      "label": "動物・畜産",
-     "departments_with_it": 3
+     "departments_with_it": 4
     },
     {
      "concept": "crop-horticulture",
      "label": "作物・園芸・育種",
-     "departments_with_it": 3
+     "departments_with_it": 4
     },
     {
      "concept": "food-science",
      "label": "食品化学・食品科学",
-     "departments_with_it": 3
+     "departments_with_it": 4
     },
     {
      "concept": "forest",
      "label": "森林と地域の資源管理",
-     "departments_with_it": 3
+     "departments_with_it": 4
     },
     {
      "concept": "soil-nutrition",
      "label": "土壌・植物栄養",
-     "departments_with_it": 3
+     "departments_with_it": 4
     },
     {
      "concept": "microbiology",
      "label": "微生物学",
-     "departments_with_it": 4
+     "departments_with_it": 5
     }
    ]
   },
@@ -514,7 +502,7 @@
     {
      "concept": "agri-lab",
      "label": "農学の実験を積み上げる",
-     "departments_with_it": 4
+     "departments_with_it": 5
     },
     {
      "concept": "fieldwork",
@@ -522,19 +510,14 @@
      "departments_with_it": 5
     },
     {
-     "concept": "seminar-thesis",
-     "label": "ゼミ・卒業論文（研究）が必修",
-     "departments_with_it": 5
-    },
-    {
      "concept": "crop-horticulture",
      "label": "作物・園芸・育種",
-     "departments_with_it": 3
+     "departments_with_it": 4
     },
     {
      "concept": "forest",
      "label": "森林と地域の資源管理",
-     "departments_with_it": 3
+     "departments_with_it": 4
     }
    ]
   },
@@ -580,13 +563,7 @@
    ],
    "weak_features": [],
    "standard_type": false,
-   "shared_with_some": [
-    {
-     "concept": "seminar-thesis",
-     "label": "ゼミ・卒業論文（研究）が必修",
-     "departments_with_it": 5
-    }
-   ]
+   "shared_with_some": []
   },
   {
    "university": "kaiyodai",
@@ -682,20 +659,14 @@
    "core_source": "公式の専門科目・プログラム紹介／学科共通・学科専門の科目",
    "features": [
     {
-     "concept": "plant-protection",
-     "label": "植物病理・害虫・雑草（植物保護）",
-     "departments_with_it": 1,
-     "from": "core"
-    },
-    {
      "concept": "sericulture-insects",
      "label": "蚕糸学・昆虫利用学",
      "departments_with_it": 1,
      "from": "core"
     },
     {
-     "concept": "agri-engineering",
-     "label": "農地工学・水理・農村計画",
+     "concept": "plant-protection",
+     "label": "植物病理・害虫・雑草（植物保護）",
      "departments_with_it": 2,
      "from": "core"
     }
@@ -706,7 +677,7 @@
     {
      "concept": "agri-lab",
      "label": "農学の実験を積み上げる",
-     "departments_with_it": 4
+     "departments_with_it": 5
     },
     {
      "concept": "fieldwork",
@@ -714,13 +685,8 @@
      "departments_with_it": 5
     },
     {
-     "concept": "animal-science",
-     "label": "動物・畜産",
-     "departments_with_it": 3
-    },
-    {
-     "concept": "crop-horticulture",
-     "label": "作物・園芸・育種",
+     "concept": "agri-engineering",
+     "label": "農地工学・水理・農村計画",
      "departments_with_it": 3
     },
     {
@@ -729,13 +695,23 @@
      "departments_with_it": 3
     },
     {
-     "concept": "soil-nutrition",
-     "label": "土壌・植物栄養",
-     "departments_with_it": 3
+     "concept": "animal-science",
+     "label": "動物・畜産",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "crop-horticulture",
+     "label": "作物・園芸・育種",
+     "departments_with_it": 4
     },
     {
      "concept": "life-molecular",
      "label": "分子生物学・生化学",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "soil-nutrition",
+     "label": "土壌・植物栄養",
      "departments_with_it": 4
     }
    ]
@@ -769,7 +745,7 @@
     {
      "concept": "agri-lab",
      "label": "農学の実験を積み上げる",
-     "departments_with_it": 4
+     "departments_with_it": 5
     },
     {
      "concept": "life-molecular",
@@ -779,7 +755,7 @@
     {
      "concept": "microbiology",
      "label": "微生物学",
-     "departments_with_it": 4
+     "departments_with_it": 5
     }
    ]
   },
@@ -824,7 +800,7 @@
     {
      "concept": "forest",
      "label": "森林と地域の資源管理",
-     "departments_with_it": 3
+     "departments_with_it": 4
     }
    ]
   },
@@ -897,27 +873,257 @@
    "standard_type": false,
    "shared_with_some": [
     {
-     "concept": "seminar-thesis",
-     "label": "ゼミ・卒業論文（研究）が必修",
+     "concept": "food-science",
+     "label": "食品化学・食品科学",
+     "departments_with_it": 4
+    }
+   ]
+  },
+  {
+   "university": "tsukuba",
+   "faculty": "生命環境学群",
+   "department": "生物資源学類",
+   "year": 2026,
+   "required": [
+    "専門基礎（必修）: 生物資源科学演習",
+    "専門（必修）: 専門語学Ⅱ、卒業研究Ⅰ・Ⅱ"
+   ],
+   "tags": [
+    "agri-lab",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.tsukuba.ac.jp/education/ug-courses-directory/2026/pdf/5-2.pdf",
+   "core_tags": [
+    "crop-horticulture",
+    "animal-science",
+    "plant-protection",
+    "forest",
+    "agri-engineering",
+    "soil-nutrition",
+    "microbiology",
+    "bioprocess",
+    "food-science",
+    "env-resource-econ",
+    "rural-society"
+   ],
+   "core_source": "開設授業科目一覧2026の専門科目・専門基礎科目",
+   "features": [
+    {
+     "concept": "bioprocess",
+     "label": "生物化学工学・細胞培養",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "env-resource-econ",
+     "label": "環境・資源の経済学",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "plant-protection",
+     "label": "植物病理・害虫・雑草（植物保護）",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "rural-society",
+     "label": "農村社会と地域づくり",
+     "departments_with_it": 2,
+     "from": "core"
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "agri-lab",
+     "label": "農学の実験を積み上げる",
      "departments_with_it": 5
+    },
+    {
+     "concept": "agri-engineering",
+     "label": "農地工学・水理・農村計画",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "animal-science",
+     "label": "動物・畜産",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "crop-horticulture",
+     "label": "作物・園芸・育種",
+     "departments_with_it": 4
     },
     {
      "concept": "food-science",
      "label": "食品化学・食品科学",
-     "departments_with_it": 3
+     "departments_with_it": 4
+    },
+    {
+     "concept": "forest",
+     "label": "森林と地域の資源管理",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "soil-nutrition",
+     "label": "土壌・植物栄養",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "microbiology",
+     "label": "微生物学",
+     "departments_with_it": 5
     }
    ]
+  },
+  {
+   "university": "chiba",
+   "faculty": "園芸学部",
+   "department": "園芸学科",
+   "year": 2026,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "公開資料に必修・選択の区別がないため、カリキュラム・ツリー2026の専門科目から主な分野を挙げた",
+   "source_url": "https://www.chiba-u.ac.jp/academics/files/pdf/2026_u_12.pdf",
+   "weak_tags": [
+    "crop-horticulture",
+    "plant-protection",
+    "soil-nutrition",
+    "plant-factory",
+    "postharvest",
+    "farm-stay"
+   ],
+   "features": [],
+   "weak_features": [
+    {
+     "concept": "plant-factory",
+     "label": "植物環境工学・農業気象（温室と植物工場）",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "postharvest",
+     "label": "ポストハーベスト（収穫後の品質管理）",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "crop-horticulture",
+     "label": "作物・園芸・育種",
+     "departments_with_it": 2
+    },
+    {
+     "concept": "plant-protection",
+     "label": "植物病理・害虫・雑草（植物保護）",
+     "departments_with_it": 2
+    }
+   ],
+   "standard_type": true,
+   "shared_with_some": []
+  },
+  {
+   "university": "chiba",
+   "faculty": "園芸学部",
+   "department": "応用生命化学科",
+   "year": 2026,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "公開資料に必修・選択の区別がないため、カリキュラム・ツリー2026の専門科目から主な分野を挙げた",
+   "source_url": "https://www.chiba-u.ac.jp/academics/files/pdf/2026_u_13.pdf",
+   "weak_tags": [
+    "agri-chem",
+    "life-molecular",
+    "food-science",
+    "microbiology",
+    "soil-nutrition",
+    "agri-lab"
+   ],
+   "features": [],
+   "weak_features": [
+    {
+     "concept": "agri-chem",
+     "label": "農芸化学（化学・生物の両方が必修）",
+     "departments_with_it": 2
+    }
+   ],
+   "standard_type": true,
+   "shared_with_some": []
+  },
+  {
+   "university": "chiba",
+   "faculty": "園芸学部",
+   "department": "食料資源経済学科",
+   "year": 2026,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "公開資料に必修・選択の区別がないため、カリキュラム・ツリー2026の専門科目から主な分野を挙げた",
+   "source_url": "https://www.chiba-u.ac.jp/academics/files/pdf/2026_u_15.pdf",
+   "weak_tags": [
+    "food-policy",
+    "food-business",
+    "rural-society",
+    "intl-agri",
+    "env-resource-econ",
+    "stats",
+    "farm-stay"
+   ],
+   "features": [],
+   "weak_features": [
+    {
+     "concept": "env-resource-econ",
+     "label": "環境・資源の経済学",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "food-business",
+     "label": "食ビジネスとフードシステム",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "intl-agri",
+     "label": "国際農業と食料貿易",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "rural-society",
+     "label": "農村社会と地域づくり",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "stats",
+     "label": "統計",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "food-policy",
+     "label": "食料・環境の経済と政策",
+     "departments_with_it": 2
+    }
+   ],
+   "standard_type": true,
+   "shared_with_some": []
   }
  ],
  "_analysis": {
-  "departments_with_data": 9,
+  "departments_with_data": 10,
   "base_threshold": 0.6,
   "rare_threshold": 2,
-  "base": [],
+  "base": [
+   {
+    "concept": "seminar-thesis",
+    "label": "ゼミ・卒業論文（研究）が必修",
+    "departments_with_it": 6
+   }
+  ],
   "concept_counts": {
+   "seminar-thesis": 6,
+   "agri-lab": 5,
    "fieldwork": 5,
-   "seminar-thesis": 5,
-   "agri-lab": 4,
    "agri-chem": 1,
    "agri-engineering": 1,
    "animal-science": 1,

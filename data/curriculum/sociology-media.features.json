@@ -42,7 +42,12 @@
   "education": "教育学",
   "sport-society": "スポーツ社会学",
   "welfare-policy": "社会保障と福祉政策",
-  "gender": "ジェンダー・セクシュアリティ"
+  "gender": "ジェンダー・セクシュアリティ",
+  "language-science": "言語科学（文法理論・言語と脳）",
+  "japanese-l2": "日本語を第二言語として教える",
+  "social-work": "ソーシャルワーク",
+  "urban-arts": "現代アート・音響・映像から見る都市文化",
+  "ir": "国際政治・国際関係論"
  },
  "departments": [
   {
@@ -76,7 +81,7 @@
     {
      "concept": "social-research",
      "label": "社会調査法",
-     "departments_with_it": 5
+     "departments_with_it": 7
     }
    ]
   },
@@ -123,12 +128,6 @@
      "from": "core"
     },
     {
-     "concept": "migration",
-     "label": "移民・エスニシティとグローバル化",
-     "departments_with_it": 2,
-     "from": "core"
-    },
-    {
      "concept": "soc-inequality",
      "label": "格差・不平等の社会学",
      "departments_with_it": 2,
@@ -141,20 +140,26 @@
      "from": "core"
     },
     {
-     "concept": "urban-community",
-     "label": "都市とコミュニティの社会学",
-     "departments_with_it": 2,
-     "from": "core"
-    },
-    {
      "concept": "env-info-society",
      "label": "環境社会学・情報社会論",
      "departments_with_it": 3,
      "from": "core"
     },
     {
+     "concept": "migration",
+     "label": "移民・エスニシティとグローバル化",
+     "departments_with_it": 3,
+     "from": "core"
+    },
+    {
      "concept": "psychology",
      "label": "心理学",
+     "departments_with_it": 3,
+     "from": "core"
+    },
+    {
+     "concept": "urban-community",
+     "label": "都市とコミュニティの社会学",
      "departments_with_it": 3,
      "from": "core"
     }
@@ -170,12 +175,12 @@
     {
      "concept": "intro-seminar",
      "label": "1年次の少人数演習",
-     "departments_with_it": 5
+     "departments_with_it": 6
     },
     {
      "concept": "social-research",
      "label": "社会調査法",
-     "departments_with_it": 5
+     "departments_with_it": 7
     }
    ]
   },
@@ -223,18 +228,18 @@
     {
      "concept": "clinical-psych",
      "label": "臨床心理学（アセスメント・支援法）",
-     "departments_with_it": 1,
-     "from": "core"
-    },
-    {
-     "concept": "philosophy",
-     "label": "哲学",
      "departments_with_it": 2,
      "from": "core"
     },
     {
      "concept": "env-info-society",
      "label": "環境社会学・情報社会論",
+     "departments_with_it": 3,
+     "from": "core"
+    },
+    {
+     "concept": "philosophy",
+     "label": "哲学",
      "departments_with_it": 3,
      "from": "core"
     },
@@ -262,12 +267,12 @@
     {
      "concept": "intro-seminar",
      "label": "1年次の少人数演習",
-     "departments_with_it": 5
+     "departments_with_it": 6
     },
     {
      "concept": "social-research",
      "label": "社会調査法",
-     "departments_with_it": 9
+     "departments_with_it": 11
     }
    ]
   },
@@ -308,12 +313,6 @@
      "from": "required"
     },
     {
-     "concept": "culture-representation",
-     "label": "文化と表象",
-     "departments_with_it": 1,
-     "from": "core"
-    },
-    {
      "concept": "human-environment",
      "label": "人間と環境",
      "departments_with_it": 1,
@@ -323,6 +322,12 @@
      "concept": "social-systems",
      "label": "社会システム（法・政治・経済と情報）",
      "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "culture-representation",
+     "label": "文化と表象",
+     "departments_with_it": 2,
      "from": "core"
     }
    ],
@@ -416,18 +421,6 @@
      "from": "core"
     },
     {
-     "concept": "migration",
-     "label": "移民・エスニシティとグローバル化",
-     "departments_with_it": 2,
-     "from": "core"
-    },
-    {
-     "concept": "urban-community",
-     "label": "都市とコミュニティの社会学",
-     "departments_with_it": 2,
-     "from": "core"
-    },
-    {
      "concept": "communication",
      "label": "コミュニケーション論",
      "departments_with_it": 3,
@@ -436,6 +429,18 @@
     {
      "concept": "env-info-society",
      "label": "環境社会学・情報社会論",
+     "departments_with_it": 3,
+     "from": "core"
+    },
+    {
+     "concept": "migration",
+     "label": "移民・エスニシティとグローバル化",
+     "departments_with_it": 3,
+     "from": "core"
+    },
+    {
+     "concept": "urban-community",
+     "label": "都市とコミュニティの社会学",
      "departments_with_it": 3,
      "from": "core"
     }
@@ -451,17 +456,17 @@
     {
      "concept": "intro-seminar",
      "label": "1年次の少人数演習",
-     "departments_with_it": 5
+     "departments_with_it": 6
     },
     {
      "concept": "social-research",
      "label": "社会調査法",
-     "departments_with_it": 5
+     "departments_with_it": 7
     },
     {
      "concept": "media",
      "label": "メディア社会論",
-     "departments_with_it": 5
+     "departments_with_it": 6
     }
    ]
   },
@@ -499,17 +504,17 @@
     {
      "concept": "intro-seminar",
      "label": "1年次の少人数演習",
-     "departments_with_it": 5
+     "departments_with_it": 6
     },
     {
      "concept": "social-research",
      "label": "社会調査法",
-     "departments_with_it": 5
+     "departments_with_it": 7
     },
     {
      "concept": "media",
      "label": "メディア社会論",
-     "departments_with_it": 5
+     "departments_with_it": 6
     }
    ]
   },
@@ -551,7 +556,7 @@
     {
      "concept": "social-research",
      "label": "社会調査法",
-     "departments_with_it": 5
+     "departments_with_it": 7
     }
    ]
   },
@@ -632,12 +637,12 @@
     {
      "concept": "soc-theory",
      "label": "社会学理論・社会学原論",
-     "departments_with_it": 9
+     "departments_with_it": 10
     },
     {
      "concept": "social-research",
      "label": "社会調査法",
-     "departments_with_it": 9
+     "departments_with_it": 11
     }
    ]
   },
@@ -714,18 +719,6 @@
      "from": "required"
     },
     {
-     "concept": "cultural-anthropology",
-     "label": "文化人類学",
-     "departments_with_it": 1,
-     "from": "core"
-    },
-    {
-     "concept": "education",
-     "label": "教育学",
-     "departments_with_it": 1,
-     "from": "core"
-    },
-    {
      "concept": "history-thought",
      "label": "歴史と社会思想",
      "departments_with_it": 1,
@@ -744,9 +737,21 @@
      "from": "core"
     },
     {
+     "concept": "education",
+     "label": "教育学",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "cultural-anthropology",
+     "label": "文化人類学",
+     "departments_with_it": 3,
+     "from": "core"
+    },
+    {
      "concept": "philosophy",
      "label": "哲学",
-     "departments_with_it": 2,
+     "departments_with_it": 3,
      "from": "core"
     },
     {
@@ -762,17 +767,17 @@
     {
      "concept": "intro-seminar",
      "label": "1年次の少人数演習",
-     "departments_with_it": 5
+     "departments_with_it": 6
     },
     {
      "concept": "soc-theory",
      "label": "社会学理論・社会学原論",
-     "departments_with_it": 9
+     "departments_with_it": 10
     },
     {
      "concept": "social-research",
      "label": "社会調査法",
-     "departments_with_it": 9
+     "departments_with_it": 11
     }
    ]
   },
@@ -801,12 +806,12 @@
     {
      "concept": "soc-theory",
      "label": "社会学理論・社会学原論",
-     "departments_with_it": 9
+     "departments_with_it": 10
     },
     {
      "concept": "social-research",
      "label": "社会調査法",
-     "departments_with_it": 9
+     "departments_with_it": 11
     }
    ]
   },
@@ -848,7 +853,7 @@
     {
      "concept": "media",
      "label": "メディア社会論",
-     "departments_with_it": 5
+     "departments_with_it": 6
     }
    ]
   },
@@ -877,7 +882,7 @@
     {
      "concept": "gender",
      "label": "ジェンダー・セクシュアリティ",
-     "departments_with_it": 1,
+     "departments_with_it": 2,
      "from": "core"
     },
     {
@@ -915,12 +920,12 @@
     {
      "concept": "media",
      "label": "メディア社会論",
-     "departments_with_it": 5
+     "departments_with_it": 6
     },
     {
      "concept": "soc-theory",
      "label": "社会学理論・社会学原論",
-     "departments_with_it": 9
+     "departments_with_it": 10
     }
    ]
   },
@@ -960,31 +965,208 @@
     {
      "concept": "soc-theory",
      "label": "社会学理論・社会学原論",
-     "departments_with_it": 9
+     "departments_with_it": 10
+    }
+   ]
+  },
+  {
+   "university": "tmu",
+   "faculty": "人文社会学部",
+   "department": "人間社会学科",
+   "year": 2025,
+   "required": [
+    "必修: 人間社会学科の研究方法、卒業論文",
+    "7教室: 社会学、社会人類学、社会福祉学、心理学、教育学、言語科学、日本語教育学"
+   ],
+   "tags": [
+    "seminar-thesis",
+    "social-research"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.tmu.ac.jp/university/kyouikujouhoutop/jugyoutop/coursetable_hum.html",
+   "core_tags": [
+    "soc-theory",
+    "cultural-anthropology",
+    "clinical-psych",
+    "education",
+    "language-science",
+    "japanese-l2",
+    "social-work"
+   ],
+   "core_source": "履修モデルの選択必修・選択科目",
+   "features": [
+    {
+     "concept": "japanese-l2",
+     "label": "日本語を第二言語として教える",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "language-science",
+     "label": "言語科学（文法理論・言語と脳）",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "social-work",
+     "label": "ソーシャルワーク",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "clinical-psych",
+     "label": "臨床心理学（アセスメント・支援法）",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "education",
+     "label": "教育学",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "cultural-anthropology",
+     "label": "文化人類学",
+     "departments_with_it": 3,
+     "from": "core"
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "social-research",
+     "label": "社会調査法",
+     "departments_with_it": 7
+    },
+    {
+     "concept": "soc-theory",
+     "label": "社会学理論・社会学原論",
+     "departments_with_it": 10
+    }
+   ]
+  },
+  {
+   "university": "ynu",
+   "faculty": "都市科学部",
+   "department": "都市社会共生学科",
+   "year": 2026,
+   "required": [
+    "必修: 人文社会科学基礎演習、海外研究基礎論、社会文化批評基礎論、社会分析基礎論、文化創成基礎論"
+   ],
+   "tags": [
+    "social-research",
+    "culture-representation",
+    "intro-seminar"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.cus.ynu.ac.jp/education/orientation/1nen/risyuannai.pdf",
+   "core_tags": [
+    "urban-community",
+    "cultural-anthropology",
+    "urban-arts",
+    "gender",
+    "migration",
+    "ir",
+    "media",
+    "philosophy"
+   ],
+   "core_source": "履修案内の専門コア科目（選択必修・選択）",
+   "features": [
+    {
+     "concept": "culture-representation",
+     "label": "文化と表象",
+     "departments_with_it": 1,
+     "from": "required"
+    },
+    {
+     "concept": "ir",
+     "label": "国際政治・国際関係論",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "urban-arts",
+     "label": "現代アート・音響・映像から見る都市文化",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "gender",
+     "label": "ジェンダー・セクシュアリティ",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "cultural-anthropology",
+     "label": "文化人類学",
+     "departments_with_it": 3,
+     "from": "core"
+    },
+    {
+     "concept": "migration",
+     "label": "移民・エスニシティとグローバル化",
+     "departments_with_it": 3,
+     "from": "core"
+    },
+    {
+     "concept": "philosophy",
+     "label": "哲学",
+     "departments_with_it": 3,
+     "from": "core"
+    },
+    {
+     "concept": "urban-community",
+     "label": "都市とコミュニティの社会学",
+     "departments_with_it": 3,
+     "from": "core"
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "intro-seminar",
+     "label": "1年次の少人数演習",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "social-research",
+     "label": "社会調査法",
+     "departments_with_it": 7
+    },
+    {
+     "concept": "media",
+     "label": "メディア社会論",
+     "departments_with_it": 6
     }
    ]
   }
  ],
  "_analysis": {
-  "departments_with_data": 14,
+  "departments_with_data": 16,
   "base_threshold": 0.6,
   "rare_threshold": 3,
   "base": [
    {
     "concept": "seminar-thesis",
     "label": "ゼミ・卒業論文（研究）が必修",
-    "departments_with_it": 9
+    "departments_with_it": 10
    }
   ],
   "concept_counts": {
-   "seminar-thesis": 9,
-   "intro-seminar": 5,
-   "social-research": 5,
+   "seminar-thesis": 10,
+   "social-research": 7,
+   "intro-seminar": 6,
    "soc-theory": 4,
    "course-choice": 3,
    "interdisciplinary-intro": 2,
    "social-science-intro": 2,
    "communication": 1,
+   "culture-representation": 1,
    "faculty-intro": 1,
    "field-spread": 1,
    "human-science": 1,

@@ -45,7 +45,9 @@
   "health-econ": "健康経済学",
   "agri-food": "食料・農業経済学",
   "population": "人口論・人口分析",
-  "english-courses": "英語で学ぶ専門科目群"
+  "english-courses": "英語で学ぶ専門科目群",
+  "strategy": "経営戦略・イノベーション",
+  "marketing": "マーケティング入門"
  },
  "departments": [
   {
@@ -616,6 +618,60 @@
    "reference": [],
    "note": "ICUの学科はアーツ・サイエンス学科の1つで、これは学科ではなくメジャー（専修分野）。2年次末までに選ぶ。必修は全学共通のものをタグにし、メジャーの分野（メジャー紹介ページ）を弱いタグにした。",
    "source_url": "https://www.icu.ac.jp/academics/undergraduate/major/major05/index.html"
+  },
+  {
+   "university": "tmu",
+   "faculty": "経済経営学部",
+   "department": "経済経営学科",
+   "year": 2026,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "公開資料に必修・選択の区別がないため、履修モデルの選択必修・選択科目から主な分野を挙げた",
+   "source_url": "https://www.tmu.ac.jp/university/kyouikujouhoutop/jugyoutop/coursetable_management.html",
+   "weak_tags": [
+    "micro",
+    "macro",
+    "econometrics",
+    "game-theory",
+    "econ-history",
+    "money-banking",
+    "accounting-finance",
+    "strategy",
+    "marketing",
+    "track-choice"
+   ]
+  },
+  {
+   "university": "ynu",
+   "faculty": "経済学部",
+   "department": "経済学科",
+   "year": 2026,
+   "required": [
+    "必修: 基礎演習、数理・データサイエンス・AI入門",
+    "専門基幹科目、専門応用科目（グローバル経済、現代日本経済、金融貿易分析、経済数量分析、法と経済社会の5分野から主分野と副分野を選択）"
+   ],
+   "tags": [
+    "ict"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.econ.ynu.ac.jp/education/plan/pdf/guide2026.pdf",
+   "core_tags": [
+    "micro",
+    "macro",
+    "political-economy",
+    "econ-history",
+    "econometrics",
+    "money-banking",
+    "public-finance",
+    "labor",
+    "environment",
+    "international",
+    "law-econ",
+    "area-economy"
+   ],
+   "core_source": "履修案内2026の専門基幹科目・専門応用科目"
   }
  ]
 }

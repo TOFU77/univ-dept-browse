@@ -43,7 +43,9 @@
   "banking-insurance": "銀行・保険・証券のしくみ（金融機関論・保険論）",
   "csr-sustainability": "企業の社会的責任・サステナビリティ・ガバナンス",
   "consumer": "消費者心理・消費者行動",
-  "industrial-org": "産業組織論"
+  "industrial-org": "産業組織論",
+  "or": "オペレーションズ・リサーチ",
+  "eco-accounting": "生態会計（環境会計）"
  },
  "departments": [
   {
@@ -112,7 +114,12 @@
     {
      "concept": "accounting",
      "label": "簿記・会計学の入門",
-     "departments_with_it": 16
+     "departments_with_it": 17
+    },
+    {
+     "concept": "micro",
+     "label": "ミクロ経済学（経済学入門を含む）",
+     "departments_with_it": 17
     }
    ]
   },
@@ -169,12 +176,17 @@
     {
      "concept": "mgmt-intro",
      "label": "経営学の入門・概論",
-     "departments_with_it": 15
+     "departments_with_it": 16
     },
     {
      "concept": "accounting",
      "label": "簿記・会計学の入門",
-     "departments_with_it": 16
+     "departments_with_it": 17
+    },
+    {
+     "concept": "micro",
+     "label": "ミクロ経済学（経済学入門を含む）",
+     "departments_with_it": 17
     }
    ]
   },
@@ -233,25 +245,25 @@
     {
      "concept": "org-hr",
      "label": "組織・人材のマネジメント",
-     "departments_with_it": 4,
+     "departments_with_it": 5,
      "from": "core"
     },
     {
      "concept": "business-law",
      "label": "ビジネス法・法学入門",
-     "departments_with_it": 5,
+     "departments_with_it": 6,
      "from": "core"
     },
     {
      "concept": "international-business",
      "label": "国際経営論",
-     "departments_with_it": 5,
+     "departments_with_it": 6,
      "from": "core"
     },
     {
      "concept": "strategy",
      "label": "経営戦略・イノベーション",
-     "departments_with_it": 5,
+     "departments_with_it": 6,
      "from": "core"
     }
    ],
@@ -266,7 +278,7 @@
     {
      "concept": "mgmt-intro",
      "label": "経営学の入門・概論",
-     "departments_with_it": 15
+     "departments_with_it": 16
     },
     {
      "concept": "stats",
@@ -276,17 +288,17 @@
     {
      "concept": "finance",
      "label": "ファイナンス・金融入門",
-     "departments_with_it": 9
+     "departments_with_it": 10
     },
     {
      "concept": "marketing",
      "label": "マーケティング入門",
-     "departments_with_it": 10
+     "departments_with_it": 11
     },
     {
      "concept": "accounting",
      "label": "簿記・会計学の入門",
-     "departments_with_it": 20
+     "departments_with_it": 21
     }
    ]
   },
@@ -355,12 +367,6 @@
      "label": "統計学",
      "departments_with_it": 6,
      "from": "required"
-    },
-    {
-     "concept": "data-science",
-     "label": "データサイエンス・プログラミング・データ分析",
-     "departments_with_it": 6,
-     "from": "core"
     }
    ],
    "weak_features": [],
@@ -369,12 +375,17 @@
     {
      "concept": "mgmt-intro",
      "label": "経営学の入門・概論",
-     "departments_with_it": 15
+     "departments_with_it": 16
     },
     {
      "concept": "accounting",
      "label": "簿記・会計学の入門",
-     "departments_with_it": 16
+     "departments_with_it": 17
+    },
+    {
+     "concept": "data-science",
+     "label": "データサイエンス・プログラミング・データ分析",
+     "departments_with_it": 7
     }
    ]
   },
@@ -436,17 +447,22 @@
     {
      "concept": "accounting",
      "label": "簿記・会計学の入門",
-     "departments_with_it": 16
+     "departments_with_it": 17
+    },
+    {
+     "concept": "micro",
+     "label": "ミクロ経済学（経済学入門を含む）",
+     "departments_with_it": 17
     },
     {
      "concept": "marketing",
      "label": "マーケティング入門",
-     "departments_with_it": 10
+     "departments_with_it": 11
     },
     {
      "concept": "mgmt-intro",
      "label": "経営学の入門・概論",
-     "departments_with_it": 17
+     "departments_with_it": 18
     }
    ]
   },
@@ -502,7 +518,7 @@
     {
      "concept": "mgmt-intro",
      "label": "経営学の入門・概論",
-     "departments_with_it": 15
+     "departments_with_it": 16
     }
    ]
   },
@@ -554,7 +570,7 @@
     {
      "concept": "international-business",
      "label": "国際経営論",
-     "departments_with_it": 5,
+     "departments_with_it": 6,
      "from": "core"
     }
    ],
@@ -569,17 +585,17 @@
     {
      "concept": "finance",
      "label": "ファイナンス・金融入門",
-     "departments_with_it": 9
+     "departments_with_it": 10
     },
     {
      "concept": "marketing",
      "label": "マーケティング入門",
-     "departments_with_it": 10
+     "departments_with_it": 11
     },
     {
      "concept": "accounting",
      "label": "簿記・会計学の入門",
-     "departments_with_it": 20
+     "departments_with_it": 21
     }
    ]
   },
@@ -617,13 +633,13 @@
     {
      "concept": "org-hr",
      "label": "組織・人材のマネジメント",
-     "departments_with_it": 4,
+     "departments_with_it": 5,
      "from": "core"
     },
     {
      "concept": "strategy",
      "label": "経営戦略・イノベーション",
-     "departments_with_it": 5,
+     "departments_with_it": 6,
      "from": "core"
     }
    ],
@@ -649,17 +665,22 @@
     {
      "concept": "mgmt-intro",
      "label": "経営学の入門・概論",
-     "departments_with_it": 15
+     "departments_with_it": 16
     },
     {
      "concept": "accounting",
      "label": "簿記・会計学の入門",
-     "departments_with_it": 16
+     "departments_with_it": 17
+    },
+    {
+     "concept": "micro",
+     "label": "ミクロ経済学（経済学入門を含む）",
+     "departments_with_it": 17
     },
     {
      "concept": "marketing",
      "label": "マーケティング入門",
-     "departments_with_it": 10
+     "departments_with_it": 11
     }
    ]
   },
@@ -711,12 +732,17 @@
     {
      "concept": "mgmt-intro",
      "label": "経営学の入門・概論",
-     "departments_with_it": 15
+     "departments_with_it": 16
     },
     {
      "concept": "accounting",
      "label": "簿記・会計学の入門",
-     "departments_with_it": 16
+     "departments_with_it": 17
+    },
+    {
+     "concept": "micro",
+     "label": "ミクロ経済学（経済学入門を含む）",
+     "departments_with_it": 17
     }
    ]
   },
@@ -768,12 +794,17 @@
     {
      "concept": "mgmt-intro",
      "label": "経営学の入門・概論",
-     "departments_with_it": 15
+     "departments_with_it": 16
     },
     {
      "concept": "accounting",
      "label": "簿記・会計学の入門",
-     "departments_with_it": 16
+     "departments_with_it": 17
+    },
+    {
+     "concept": "micro",
+     "label": "ミクロ経済学（経済学入門を含む）",
+     "departments_with_it": 17
     }
    ]
   },
@@ -808,12 +839,12 @@
     {
      "concept": "mgmt-intro",
      "label": "経営学の入門・概論",
-     "departments_with_it": 15
+     "departments_with_it": 16
     },
     {
      "concept": "accounting",
      "label": "簿記・会計学の入門",
-     "departments_with_it": 16
+     "departments_with_it": 17
     }
    ]
   },
@@ -856,7 +887,12 @@
     {
      "concept": "accounting",
      "label": "簿記・会計学の入門",
-     "departments_with_it": 16
+     "departments_with_it": 17
+    },
+    {
+     "concept": "micro",
+     "label": "ミクロ経済学（経済学入門を含む）",
+     "departments_with_it": 17
     }
    ]
   },
@@ -897,7 +933,12 @@
     {
      "concept": "accounting",
      "label": "簿記・会計学の入門",
-     "departments_with_it": 16
+     "departments_with_it": 17
+    },
+    {
+     "concept": "micro",
+     "label": "ミクロ経済学（経済学入門を含む）",
+     "departments_with_it": 17
     }
    ]
   },
@@ -933,15 +974,15 @@
      "from": "core"
     },
     {
-     "concept": "business-law",
-     "label": "ビジネス法・法学入門",
+     "concept": "econ-history",
+     "label": "経済史・経営史",
      "departments_with_it": 5,
      "from": "core"
     },
     {
-     "concept": "econ-history",
-     "label": "経済史・経営史",
-     "departments_with_it": 5,
+     "concept": "business-law",
+     "label": "ビジネス法・法学入門",
+     "departments_with_it": 6,
      "from": "core"
     }
    ],
@@ -951,12 +992,17 @@
     {
      "concept": "mgmt-intro",
      "label": "経営学の入門・概論",
-     "departments_with_it": 15
+     "departments_with_it": 16
     },
     {
      "concept": "accounting",
      "label": "簿記・会計学の入門",
-     "departments_with_it": 16
+     "departments_with_it": 17
+    },
+    {
+     "concept": "micro",
+     "label": "ミクロ経済学（経済学入門を含む）",
+     "departments_with_it": 17
     }
    ]
   },
@@ -992,15 +1038,15 @@
      "from": "core"
     },
     {
-     "concept": "business-law",
-     "label": "ビジネス法・法学入門",
+     "concept": "econ-history",
+     "label": "経済史・経営史",
      "departments_with_it": 5,
      "from": "core"
     },
     {
-     "concept": "econ-history",
-     "label": "経済史・経営史",
-     "departments_with_it": 5,
+     "concept": "business-law",
+     "label": "ビジネス法・法学入門",
+     "departments_with_it": 6,
      "from": "core"
     }
    ],
@@ -1010,12 +1056,17 @@
     {
      "concept": "mgmt-intro",
      "label": "経営学の入門・概論",
-     "departments_with_it": 15
+     "departments_with_it": 16
     },
     {
      "concept": "accounting",
      "label": "簿記・会計学の入門",
-     "departments_with_it": 16
+     "departments_with_it": 17
+    },
+    {
+     "concept": "micro",
+     "label": "ミクロ経済学（経済学入門を含む）",
+     "departments_with_it": 17
     }
    ]
   },
@@ -1061,7 +1112,12 @@
     {
      "concept": "mgmt-intro",
      "label": "経営学の入門・概論",
-     "departments_with_it": 15
+     "departments_with_it": 16
+    },
+    {
+     "concept": "micro",
+     "label": "ミクロ経済学（経済学入門を含む）",
+     "departments_with_it": 17
     }
    ]
   },
@@ -1101,7 +1157,12 @@
     {
      "concept": "accounting",
      "label": "簿記・会計学の入門",
-     "departments_with_it": 16
+     "departments_with_it": 17
+    },
+    {
+     "concept": "micro",
+     "label": "ミクロ経済学（経済学入門を含む）",
+     "departments_with_it": 17
     }
    ]
   },
@@ -1159,6 +1220,11 @@
      "concept": "intro-seminar",
      "label": "1年次の少人数演習（基礎演習・導入ゼミ）",
      "departments_with_it": 8
+    },
+    {
+     "concept": "micro",
+     "label": "ミクロ経済学（経済学入門を含む）",
+     "departments_with_it": 17
     }
    ]
   },
@@ -1201,6 +1267,11 @@
      "concept": "intro-seminar",
      "label": "1年次の少人数演習（基礎演習・導入ゼミ）",
      "departments_with_it": 8
+    },
+    {
+     "concept": "micro",
+     "label": "ミクロ経済学（経済学入門を含む）",
+     "departments_with_it": 17
     }
    ]
   },
@@ -1274,7 +1345,12 @@
     {
      "concept": "mgmt-intro",
      "label": "経営学の入門・概論",
-     "departments_with_it": 15
+     "departments_with_it": 16
+    },
+    {
+     "concept": "micro",
+     "label": "ミクロ経済学（経済学入門を含む）",
+     "departments_with_it": 17
     }
    ]
   },
@@ -1309,7 +1385,7 @@
     {
      "concept": "org-hr",
      "label": "組織・人材のマネジメント",
-     "departments_with_it": 4,
+     "departments_with_it": 5,
      "from": "core"
     }
    ],
@@ -1366,13 +1442,13 @@
     {
      "concept": "international-business",
      "label": "国際経営論",
-     "departments_with_it": 5,
+     "departments_with_it": 6,
      "from": "core"
     },
     {
      "concept": "strategy",
      "label": "経営戦略・イノベーション",
-     "departments_with_it": 5,
+     "departments_with_it": 6,
      "from": "core"
     }
    ],
@@ -1428,7 +1504,7 @@
     {
      "concept": "info-tech",
      "label": "情報・技術のマネジメント",
-     "departments_with_it": 1,
+     "departments_with_it": 2,
      "from": "core"
     }
    ],
@@ -1459,12 +1535,12 @@
     {
      "concept": "finance",
      "label": "ファイナンス・金融入門",
-     "departments_with_it": 9
+     "departments_with_it": 10
     },
     {
      "concept": "marketing",
      "label": "マーケティング入門",
-     "departments_with_it": 10
+     "departments_with_it": 11
     }
    ]
   },
@@ -1531,20 +1607,14 @@
      "from": "core"
     },
     {
-     "concept": "business-law",
-     "label": "ビジネス法・法学入門",
-     "departments_with_it": 5,
-     "from": "core"
-    },
-    {
      "concept": "econ-history",
      "label": "経済史・経営史",
      "departments_with_it": 5,
      "from": "core"
     },
     {
-     "concept": "data-science",
-     "label": "データサイエンス・プログラミング・データ分析",
+     "concept": "business-law",
+     "label": "ビジネス法・法学入門",
      "departments_with_it": 6,
      "from": "core"
     }
@@ -1558,6 +1628,11 @@
      "departments_with_it": 8
     },
     {
+     "concept": "data-science",
+     "label": "データサイエンス・プログラミング・データ分析",
+     "departments_with_it": 7
+    },
+    {
      "concept": "stats",
      "label": "統計学",
      "departments_with_it": 8
@@ -1565,17 +1640,17 @@
     {
      "concept": "finance",
      "label": "ファイナンス・金融入門",
-     "departments_with_it": 9
+     "departments_with_it": 10
     },
     {
      "concept": "mgmt-intro",
      "label": "経営学の入門・概論",
-     "departments_with_it": 17
+     "departments_with_it": 18
     },
     {
      "concept": "accounting",
      "label": "簿記・会計学の入門",
-     "departments_with_it": 20
+     "departments_with_it": 21
     }
    ]
   },
@@ -1605,27 +1680,27 @@
    "core_source": "選択必修科目A群（経営組織論・経営戦略・経営史・マーケティング・人的資源論）とB群（簿記論・多国籍企業論など）",
    "features": [
     {
-     "concept": "org-hr",
-     "label": "組織・人材のマネジメント",
-     "departments_with_it": 4,
-     "from": "core"
-    },
-    {
      "concept": "econ-history",
      "label": "経済史・経営史",
      "departments_with_it": 5,
      "from": "core"
     },
     {
+     "concept": "org-hr",
+     "label": "組織・人材のマネジメント",
+     "departments_with_it": 5,
+     "from": "core"
+    },
+    {
      "concept": "international-business",
      "label": "国際経営論",
-     "departments_with_it": 5,
+     "departments_with_it": 6,
      "from": "core"
     },
     {
      "concept": "strategy",
      "label": "経営戦略・イノベーション",
-     "departments_with_it": 5,
+     "departments_with_it": 6,
      "from": "core"
     }
    ],
@@ -1640,12 +1715,12 @@
     {
      "concept": "marketing",
      "label": "マーケティング入門",
-     "departments_with_it": 10
+     "departments_with_it": 11
     },
     {
      "concept": "accounting",
      "label": "簿記・会計学の入門",
-     "departments_with_it": 20
+     "departments_with_it": 21
     }
    ]
   },
@@ -1708,12 +1783,17 @@
     {
      "concept": "mgmt-intro",
      "label": "経営学の入門・概論",
-     "departments_with_it": 15
+     "departments_with_it": 16
     },
     {
      "concept": "accounting",
      "label": "簿記・会計学の入門",
-     "departments_with_it": 16
+     "departments_with_it": 17
+    },
+    {
+     "concept": "micro",
+     "label": "ミクロ経済学（経済学入門を含む）",
+     "departments_with_it": 17
     }
    ]
   },
@@ -1771,12 +1851,17 @@
     {
      "concept": "mgmt-intro",
      "label": "経営学の入門・概論",
-     "departments_with_it": 15
+     "departments_with_it": 16
     },
     {
      "concept": "accounting",
      "label": "簿記・会計学の入門",
-     "departments_with_it": 16
+     "departments_with_it": 17
+    },
+    {
+     "concept": "micro",
+     "label": "ミクロ経済学（経済学入門を含む）",
+     "departments_with_it": 17
     }
    ]
   },
@@ -1811,7 +1896,7 @@
     {
      "concept": "strategy",
      "label": "経営戦略・イノベーション",
-     "departments_with_it": 5,
+     "departments_with_it": 6,
      "from": "core"
     }
    ],
@@ -1832,36 +1917,132 @@
     {
      "concept": "mgmt-intro",
      "label": "経営学の入門・概論",
-     "departments_with_it": 15
+     "departments_with_it": 16
     },
     {
      "concept": "accounting",
      "label": "簿記・会計学の入門",
-     "departments_with_it": 16
+     "departments_with_it": 17
     },
     {
      "concept": "finance",
      "label": "ファイナンス・金融入門",
-     "departments_with_it": 9
+     "departments_with_it": 10
+    }
+   ]
+  },
+  {
+   "university": "ynu",
+   "faculty": "経営学部",
+   "department": "経営学科",
+   "year": 2026,
+   "required": [
+    "必修: 経営学概論、会計学概論、経営科学概論、経営学リテラシー"
+   ],
+   "tags": [
+    "mgmt-intro",
+    "accounting",
+    "or"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.ynu.ac.jp/cba/education/curriculum/general/",
+   "core_tags": [
+    "strategy",
+    "org-hr",
+    "marketing",
+    "finance",
+    "info-tech",
+    "international-business",
+    "business-law",
+    "data-science",
+    "eco-accounting"
+   ],
+   "core_source": "経営学部のカリキュラム（基幹科目・応用科目）",
+   "features": [
+    {
+     "concept": "or",
+     "label": "オペレーションズ・リサーチ",
+     "departments_with_it": 1,
+     "from": "required"
+    },
+    {
+     "concept": "eco-accounting",
+     "label": "生態会計（環境会計）",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "info-tech",
+     "label": "情報・技術のマネジメント",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "org-hr",
+     "label": "組織・人材のマネジメント",
+     "departments_with_it": 5,
+     "from": "core"
+    },
+    {
+     "concept": "business-law",
+     "label": "ビジネス法・法学入門",
+     "departments_with_it": 6,
+     "from": "core"
+    },
+    {
+     "concept": "international-business",
+     "label": "国際経営論",
+     "departments_with_it": 6,
+     "from": "core"
+    },
+    {
+     "concept": "strategy",
+     "label": "経営戦略・イノベーション",
+     "departments_with_it": 6,
+     "from": "core"
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "mgmt-intro",
+     "label": "経営学の入門・概論",
+     "departments_with_it": 16
+    },
+    {
+     "concept": "accounting",
+     "label": "簿記・会計学の入門",
+     "departments_with_it": 17
+    },
+    {
+     "concept": "data-science",
+     "label": "データサイエンス・プログラミング・データ分析",
+     "departments_with_it": 7
+    },
+    {
+     "concept": "finance",
+     "label": "ファイナンス・金融入門",
+     "departments_with_it": 10
+    },
+    {
+     "concept": "marketing",
+     "label": "マーケティング入門",
+     "departments_with_it": 11
     }
    ]
   }
  ],
  "_analysis": {
-  "departments_with_data": 28,
+  "departments_with_data": 29,
   "base_threshold": 0.6,
   "rare_threshold": 6,
-  "base": [
-   {
-    "concept": "micro",
-    "label": "ミクロ経済学（経済学入門を含む）",
-    "departments_with_it": 17
-   }
-  ],
+  "base": [],
   "concept_counts": {
+   "accounting": 17,
    "micro": 17,
-   "accounting": 16,
-   "mgmt-intro": 15,
+   "mgmt-intro": 16,
    "intro-seminar": 8,
    "field-spread": 7,
    "macro": 7,
@@ -1882,6 +2063,7 @@
    "econ-history": 1,
    "game-theory": 1,
    "international-business": 1,
+   "or": 1,
    "political-economy": 1,
    "tech": 1
   }

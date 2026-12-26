@@ -1,27 +1,16 @@
 {
  "_meta": {
   "generated_by": "scripts/curriculum_cross.py",
-  "departments": 481,
-  "with_cross": 255,
+  "departments": 608,
+  "with_cross": 371,
   "note": "本拠地の中区分を除き、全学科で珍しい中区分の順に最大3件"
  },
  "departments": {
   "meiji|農学部|農学科": [
    {
-    "field": "農業経済学、農業工学、環境農学",
-    "kaken_mid": "41",
-    "departments_with_field": 5,
-    "concepts": [
-     {
-      "concept": "agri-engineering",
-      "label": "農地工学・水理・農村計画"
-     }
-    ]
-   },
-   {
     "field": "獣医学、畜産学",
     "kaken_mid": "42",
-    "departments_with_field": 5,
+    "departments_with_field": 6,
     "concepts": [
      {
       "concept": "animal-science",
@@ -30,9 +19,20 @@
     ]
    },
    {
+    "field": "農業経済学、農業工学、環境農学",
+    "kaken_mid": "41",
+    "departments_with_field": 9,
+    "concepts": [
+     {
+      "concept": "agri-engineering",
+      "label": "農地工学・水理・農村計画"
+     }
+    ]
+   },
+   {
     "field": "農学、園芸学、昆虫科学",
     "kaken_mid": "39",
-    "departments_with_field": 9,
+    "departments_with_field": 14,
     "concepts": [
      {
       "concept": "crop-horticulture",
@@ -53,7 +53,7 @@
    {
     "field": "分子生物学、ゲノム科学",
     "kaken_mid": "43",
-    "departments_with_field": 37,
+    "departments_with_field": 46,
     "concepts": [
      {
       "concept": "life-molecular",
@@ -66,7 +66,7 @@
    {
     "field": "分子生物学、ゲノム科学",
     "kaken_mid": "43",
-    "departments_with_field": 37,
+    "departments_with_field": 46,
     "concepts": [
      {
       "concept": "life-molecular",
@@ -79,7 +79,7 @@
    {
     "field": "農業経済学、農業工学、環境農学",
     "kaken_mid": "41",
-    "departments_with_field": 5,
+    "departments_with_field": 9,
     "concepts": [
      {
       "concept": "food-policy",
@@ -106,7 +106,7 @@
    {
     "field": "地理学、文化人類学、民俗学",
     "kaken_mid": "04",
-    "departments_with_field": 76,
+    "departments_with_field": 102,
     "concepts": [
      {
       "concept": "intl-agri",
@@ -117,7 +117,7 @@
    {
     "field": "経済学、経営学",
     "kaken_mid": "07",
-    "departments_with_field": 101,
+    "departments_with_field": 118,
     "concepts": [
      {
       "concept": "env-resource-econ",
@@ -134,7 +134,7 @@
    {
     "field": "リハビリテーション科学、スポーツ科学、健康科学",
     "kaken_mid": "59",
-    "departments_with_field": 14,
+    "departments_with_field": 27,
     "concepts": [
      {
       "concept": "dietitian",
@@ -151,7 +151,7 @@
    {
     "field": "リハビリテーション科学、スポーツ科学、健康科学",
     "kaken_mid": "59",
-    "departments_with_field": 14,
+    "departments_with_field": 27,
     "concepts": [
      {
       "concept": "dietitian",
@@ -166,7 +166,7 @@
    {
     "field": "分子生物学、ゲノム科学",
     "kaken_mid": "43",
-    "departments_with_field": 37,
+    "departments_with_field": 46,
     "concepts": [
      {
       "concept": "life-molecular",
@@ -179,7 +179,7 @@
    {
     "field": "獣医学、畜産学",
     "kaken_mid": "42",
-    "departments_with_field": 5,
+    "departments_with_field": 6,
     "concepts": [
      {
       "concept": "animal-science",
@@ -190,7 +190,7 @@
    {
     "field": "森林科学、水産学",
     "kaken_mid": "40",
-    "departments_with_field": 7,
+    "departments_with_field": 13,
     "concepts": [
      {
       "concept": "forest",
@@ -201,7 +201,7 @@
    {
     "field": "農学、園芸学、昆虫科学",
     "kaken_mid": "39",
-    "departments_with_field": 9,
+    "departments_with_field": 14,
     "concepts": [
      {
       "concept": "crop-horticulture",
@@ -214,7 +214,7 @@
    {
     "field": "農業経済学、農業工学、環境農学",
     "kaken_mid": "41",
-    "departments_with_field": 5,
+    "departments_with_field": 9,
     "concepts": [
      {
       "concept": "agri-engineering",
@@ -233,7 +233,7 @@
    {
     "field": "森林科学、水産学",
     "kaken_mid": "40",
-    "departments_with_field": 7,
+    "departments_with_field": 13,
     "concepts": [
      {
       "concept": "forest",
@@ -244,7 +244,7 @@
    {
     "field": "農学、園芸学、昆虫科学",
     "kaken_mid": "39",
-    "departments_with_field": 9,
+    "departments_with_field": 14,
     "concepts": [
      {
       "concept": "landscape-ecology",
@@ -261,7 +261,7 @@
    {
     "field": "獣医学、畜産学",
     "kaken_mid": "42",
-    "departments_with_field": 5,
+    "departments_with_field": 6,
     "concepts": [
      {
       "concept": "vet-clinical",
@@ -278,7 +278,7 @@
    {
     "field": "森林科学、水産学",
     "kaken_mid": "40",
-    "departments_with_field": 7,
+    "departments_with_field": 13,
     "concepts": [
      {
       "concept": "aquaculture",
@@ -295,7 +295,7 @@
    {
     "field": "森林科学、水産学",
     "kaken_mid": "40",
-    "departments_with_field": 7,
+    "departments_with_field": 13,
     "concepts": [
      {
       "concept": "fish-processing",
@@ -306,9 +306,20 @@
   ],
   "tuat|農学部|生物生産学科": [
    {
+    "field": "獣医学、畜産学",
+    "kaken_mid": "42",
+    "departments_with_field": 6,
+    "concepts": [
+     {
+      "concept": "animal-science",
+      "label": "動物・畜産"
+     }
+    ]
+   },
+   {
     "field": "農業経済学、農業工学、環境農学",
     "kaken_mid": "41",
-    "departments_with_field": 5,
+    "departments_with_field": 9,
     "concepts": [
      {
       "concept": "agri-engineering",
@@ -321,20 +332,9 @@
     ]
    },
    {
-    "field": "獣医学、畜産学",
-    "kaken_mid": "42",
-    "departments_with_field": 5,
-    "concepts": [
-     {
-      "concept": "animal-science",
-      "label": "動物・畜産"
-     }
-    ]
-   },
-   {
     "field": "農学、園芸学、昆虫科学",
     "kaken_mid": "39",
-    "departments_with_field": 9,
+    "departments_with_field": 14,
     "concepts": [
      {
       "concept": "crop-horticulture",
@@ -355,7 +355,7 @@
    {
     "field": "分子生物学、ゲノム科学",
     "kaken_mid": "43",
-    "departments_with_field": 37,
+    "departments_with_field": 46,
     "concepts": [
      {
       "concept": "life-molecular",
@@ -368,7 +368,7 @@
    {
     "field": "森林科学、水産学",
     "kaken_mid": "40",
-    "departments_with_field": 7,
+    "departments_with_field": 13,
     "concepts": [
      {
       "concept": "forest",
@@ -379,7 +379,7 @@
    {
     "field": "農学、園芸学、昆虫科学",
     "kaken_mid": "39",
-    "departments_with_field": 9,
+    "departments_with_field": 14,
     "concepts": [
      {
       "concept": "landscape-ecology",
@@ -390,7 +390,7 @@
    {
     "field": "環境保全対策",
     "kaken_mid": "64",
-    "departments_with_field": 31,
+    "departments_with_field": 44,
     "concepts": [
      {
       "concept": "forest",
@@ -403,7 +403,7 @@
    {
     "field": "獣医学、畜産学",
     "kaken_mid": "42",
-    "departments_with_field": 5,
+    "departments_with_field": 6,
     "concepts": [
      {
       "concept": "veterinary",
@@ -420,7 +420,7 @@
    {
     "field": "リハビリテーション科学、スポーツ科学、健康科学",
     "kaken_mid": "59",
-    "departments_with_field": 14,
+    "departments_with_field": 27,
     "concepts": [
      {
       "concept": "dietitian",
@@ -433,11 +433,158 @@
     ]
    }
   ],
+  "tsukuba|生命環境学群|生物資源学類": [
+   {
+    "field": "獣医学、畜産学",
+    "kaken_mid": "42",
+    "departments_with_field": 6,
+    "concepts": [
+     {
+      "concept": "animal-science",
+      "label": "動物・畜産"
+     }
+    ]
+   },
+   {
+    "field": "農業経済学、農業工学、環境農学",
+    "kaken_mid": "41",
+    "departments_with_field": 9,
+    "concepts": [
+     {
+      "concept": "agri-engineering",
+      "label": "農地工学・水理・農村計画"
+     },
+     {
+      "concept": "env-resource-econ",
+      "label": "環境・資源の経済学"
+     },
+     {
+      "concept": "rural-society",
+      "label": "農村社会と地域づくり"
+     }
+    ]
+   },
+   {
+    "field": "森林科学、水産学",
+    "kaken_mid": "40",
+    "departments_with_field": 13,
+    "concepts": [
+     {
+      "concept": "forest",
+      "label": "森林と地域の資源管理"
+     }
+    ]
+   }
+  ],
+  "chiba|園芸学部|園芸学科": [
+   {
+    "field": "農業経済学、農業工学、環境農学",
+    "kaken_mid": "41",
+    "departments_with_field": 9,
+    "concepts": [
+     {
+      "concept": "plant-factory",
+      "label": "植物環境工学・農業気象（温室と植物工場）"
+     }
+    ]
+   },
+   {
+    "field": "農学、園芸学、昆虫科学",
+    "kaken_mid": "39",
+    "departments_with_field": 14,
+    "concepts": [
+     {
+      "concept": "crop-horticulture",
+      "label": "作物・園芸・育種"
+     },
+     {
+      "concept": "plant-protection",
+      "label": "植物病理・害虫・雑草（植物保護）"
+     },
+     {
+      "concept": "plant-factory",
+      "label": "植物環境工学・農業気象（温室と植物工場）"
+     },
+     {
+      "concept": "postharvest",
+      "label": "ポストハーベスト（収穫後の品質管理）"
+     }
+    ]
+   }
+  ],
+  "chiba|園芸学部|応用生命化学科": [
+   {
+    "field": "分子生物学、ゲノム科学",
+    "kaken_mid": "43",
+    "departments_with_field": 46,
+    "concepts": [
+     {
+      "concept": "life-molecular",
+      "label": "分子生物学・生化学"
+     }
+    ]
+   }
+  ],
+  "chiba|園芸学部|食料資源経済学科": [
+   {
+    "field": "農業経済学、農業工学、環境農学",
+    "kaken_mid": "41",
+    "departments_with_field": 9,
+    "concepts": [
+     {
+      "concept": "food-policy",
+      "label": "食料・環境の経済と政策"
+     },
+     {
+      "concept": "food-business",
+      "label": "食ビジネスとフードシステム"
+     },
+     {
+      "concept": "rural-society",
+      "label": "農村社会と地域づくり"
+     },
+     {
+      "concept": "intl-agri",
+      "label": "国際農業と食料貿易"
+     },
+     {
+      "concept": "env-resource-econ",
+      "label": "環境・資源の経済学"
+     }
+    ]
+   },
+   {
+    "field": "地理学、文化人類学、民俗学",
+    "kaken_mid": "04",
+    "departments_with_field": 102,
+    "concepts": [
+     {
+      "concept": "intl-agri",
+      "label": "国際農業と食料貿易"
+     }
+    ]
+   },
+   {
+    "field": "経済学、経営学",
+    "kaken_mid": "07",
+    "departments_with_field": 118,
+    "concepts": [
+     {
+      "concept": "food-business",
+      "label": "食ビジネスとフードシステム"
+     },
+     {
+      "concept": "env-resource-econ",
+      "label": "環境・資源の経済学"
+     }
+    ]
+   }
+  ],
   "waseda|先進理工学部|応用化学科": [
    {
     "field": "生体分子化学",
     "kaken_mid": "37",
-    "departments_with_field": 25,
+    "departments_with_field": 32,
     "concepts": [
      {
       "concept": "biochem",
@@ -450,7 +597,7 @@
    {
     "field": "生体分子化学",
     "kaken_mid": "37",
-    "departments_with_field": 25,
+    "departments_with_field": 32,
     "concepts": [
      {
       "concept": "biochem",
@@ -463,7 +610,7 @@
    {
     "field": "神経科学",
     "kaken_mid": "46",
-    "departments_with_field": 5,
+    "departments_with_field": 9,
     "concepts": [
      {
       "concept": "neuro-dev",
@@ -474,7 +621,7 @@
    {
     "field": "細胞生物学、発生生物学、植物生理学",
     "kaken_mid": "44",
-    "departments_with_field": 15,
+    "departments_with_field": 18,
     "concepts": [
      {
       "concept": "neuro-dev",
@@ -485,7 +632,7 @@
    {
     "field": "環境保全対策",
     "kaken_mid": "64",
-    "departments_with_field": 31,
+    "departments_with_field": 44,
     "concepts": [
      {
       "concept": "green-env",
@@ -498,7 +645,7 @@
    {
     "field": "生体分子化学",
     "kaken_mid": "37",
-    "departments_with_field": 25,
+    "departments_with_field": 32,
     "concepts": [
      {
       "concept": "biochem",
@@ -511,7 +658,7 @@
    {
     "field": "思想、芸術",
     "kaken_mid": "01",
-    "departments_with_field": 88,
+    "departments_with_field": 110,
     "concepts": [
      {
       "concept": "design-thinking",
@@ -524,7 +671,7 @@
    {
     "field": "生体医工学、生体材料学、医用システム、医療技術評価・福祉工学",
     "kaken_mid": "90",
-    "departments_with_field": 11,
+    "departments_with_field": 23,
     "concepts": [
      {
       "concept": "medical-eng",
@@ -535,7 +682,7 @@
    {
     "field": "生体分子化学",
     "kaken_mid": "37",
-    "departments_with_field": 25,
+    "departments_with_field": 32,
     "concepts": [
      {
       "concept": "biochem",
@@ -546,7 +693,7 @@
    {
     "field": "分子生物学、ゲノム科学",
     "kaken_mid": "43",
-    "departments_with_field": 37,
+    "departments_with_field": 46,
     "concepts": [
      {
       "concept": "bio-basics",
@@ -555,11 +702,37 @@
     ]
    }
   ],
+  "meiji|理工学部|応用化学科": [
+   {
+    "field": "情報科学、情報工学",
+    "kaken_mid": "60",
+    "departments_with_field": 186,
+    "concepts": [
+     {
+      "concept": "chem-info",
+      "label": "化学情報処理・計算化学"
+     }
+    ]
+   }
+  ],
+  "chuo|基幹理工学部|応用化学科": [
+   {
+    "field": "情報科学、情報工学",
+    "kaken_mid": "60",
+    "departments_with_field": 186,
+    "concepts": [
+     {
+      "concept": "chem-info",
+      "label": "化学情報処理・計算化学"
+     }
+    ]
+   }
+  ],
   "hosei|生命科学部|環境応用化学科": [
    {
     "field": "環境保全対策",
     "kaken_mid": "64",
-    "departments_with_field": 31,
+    "departments_with_field": 44,
     "concepts": [
      {
       "concept": "green-env",
@@ -572,7 +745,7 @@
    {
     "field": "環境保全対策",
     "kaken_mid": "64",
-    "departments_with_field": 31,
+    "departments_with_field": 44,
     "concepts": [
      {
       "concept": "green-env",
@@ -583,11 +756,35 @@
    {
     "field": "電気電子工学",
     "kaken_mid": "21",
-    "departments_with_field": 46,
+    "departments_with_field": 59,
     "concepts": [
      {
       "concept": "semiconductor-materials",
       "label": "半導体・デバイス材料"
+     }
+    ]
+   },
+   {
+    "field": "情報科学、情報工学",
+    "kaken_mid": "60",
+    "departments_with_field": 186,
+    "concepts": [
+     {
+      "concept": "materials-informatics",
+      "label": "マテリアルズ・インフォマティクス"
+     }
+    ]
+   }
+  ],
+  "utokyo|工学部|応用化学科": [
+   {
+    "field": "情報科学、情報工学",
+    "kaken_mid": "60",
+    "departments_with_field": 186,
+    "concepts": [
+     {
+      "concept": "chem-info",
+      "label": "化学情報処理・計算化学"
      }
     ]
    }
@@ -596,7 +793,7 @@
    {
     "field": "生体分子化学",
     "kaken_mid": "37",
-    "departments_with_field": 25,
+    "departments_with_field": 32,
     "concepts": [
      {
       "concept": "biochem",
@@ -607,11 +804,22 @@
    {
     "field": "環境保全対策",
     "kaken_mid": "64",
-    "departments_with_field": 31,
+    "departments_with_field": 44,
     "concepts": [
      {
       "concept": "green-env",
       "label": "環境化学・グリーンケミストリ"
+     }
+    ]
+   },
+   {
+    "field": "情報科学、情報工学",
+    "kaken_mid": "60",
+    "departments_with_field": 186,
+    "concepts": [
+     {
+      "concept": "chem-info",
+      "label": "化学情報処理・計算化学"
      }
     ]
    }
@@ -620,11 +828,48 @@
    {
     "field": "生体分子化学",
     "kaken_mid": "37",
-    "departments_with_field": 25,
+    "departments_with_field": 32,
     "concepts": [
      {
       "concept": "biochem",
       "label": "生化学・生体物質"
+     }
+    ]
+   },
+   {
+    "field": "情報科学、情報工学",
+    "kaken_mid": "60",
+    "departments_with_field": 186,
+    "concepts": [
+     {
+      "concept": "chem-info",
+      "label": "化学情報処理・計算化学"
+     }
+    ]
+   }
+  ],
+  "isct|物質理工学院|材料系": [
+   {
+    "field": "情報科学、情報工学",
+    "kaken_mid": "60",
+    "departments_with_field": 186,
+    "concepts": [
+     {
+      "concept": "chem-info",
+      "label": "化学情報処理・計算化学"
+     }
+    ]
+   }
+  ],
+  "isct|物質理工学院|応用化学系": [
+   {
+    "field": "情報科学、情報工学",
+    "kaken_mid": "60",
+    "departments_with_field": 186,
+    "concepts": [
+     {
+      "concept": "chem-info",
+      "label": "化学情報処理・計算化学"
      }
     ]
    }
@@ -633,7 +878,7 @@
    {
     "field": "生体分子化学",
     "kaken_mid": "37",
-    "departments_with_field": 25,
+    "departments_with_field": 32,
     "concepts": [
      {
       "concept": "biochem",
@@ -642,11 +887,192 @@
     ]
    }
   ],
+  "tsukuba|理工学群|応用理工学類": [
+   {
+    "field": "応用物性、薄膜、応用物理",
+    "kaken_mid": "29",
+    "departments_with_field": 2,
+    "concepts": [
+     {
+      "concept": "applied-physics",
+      "label": "応用物理（量子・固体・光）"
+     }
+    ]
+   },
+   {
+    "field": "結晶工学、光工学",
+    "kaken_mid": "30",
+    "departments_with_field": 8,
+    "concepts": [
+     {
+      "concept": "applied-physics",
+      "label": "応用物理（量子・固体・光）"
+     }
+    ]
+   },
+   {
+    "field": "電気電子工学",
+    "kaken_mid": "21",
+    "departments_with_field": 59,
+    "concepts": [
+     {
+      "concept": "semiconductor-materials",
+      "label": "半導体・デバイス材料"
+     }
+    ]
+   }
+  ],
+  "chiba|工学部|総合工学科（物質科学コース）": [
+   {
+    "field": "ナノマイクロ科学",
+    "kaken_mid": "28",
+    "departments_with_field": 1,
+    "concepts": [
+     {
+      "concept": "molecular-electronics",
+      "label": "分子エレクトロニクス・有機デバイス"
+     }
+    ]
+   },
+   {
+    "field": "電気電子工学",
+    "kaken_mid": "21",
+    "departments_with_field": 59,
+    "concepts": [
+     {
+      "concept": "semiconductor-materials",
+      "label": "半導体・デバイス材料"
+     }
+    ]
+   }
+  ],
+  "chiba|工学部|総合工学科（共生応用化学コース）": [
+   {
+    "field": "生体分子化学",
+    "kaken_mid": "37",
+    "departments_with_field": 32,
+    "concepts": [
+     {
+      "concept": "biochem",
+      "label": "生化学・生体物質"
+     }
+    ]
+   },
+   {
+    "field": "社会システム工学、安全工学、防災工学",
+    "kaken_mid": "25",
+    "departments_with_field": 44,
+    "concepts": [
+     {
+      "concept": "chem-safety",
+      "label": "化学の安全・リスク工学"
+     }
+    ]
+   },
+   {
+    "field": "環境保全対策",
+    "kaken_mid": "64",
+    "departments_with_field": 44,
+    "concepts": [
+     {
+      "concept": "green-env",
+      "label": "環境化学・グリーンケミストリ"
+     },
+     {
+      "concept": "chem-safety",
+      "label": "化学の安全・リスク工学"
+     }
+    ]
+   }
+  ],
+  "tmu|都市環境学部|環境応用化学科": [
+   {
+    "field": "生体医工学、生体材料学、医用システム、医療技術評価・福祉工学",
+    "kaken_mid": "90",
+    "departments_with_field": 23,
+    "concepts": [
+     {
+      "concept": "medical-eng",
+      "label": "医療・生体の工学（生理学・バイオマテリアル）"
+     }
+    ]
+   },
+   {
+    "field": "生体分子化学",
+    "kaken_mid": "37",
+    "departments_with_field": 32,
+    "concepts": [
+     {
+      "concept": "biochem",
+      "label": "生化学・生体物質"
+     }
+    ]
+   },
+   {
+    "field": "社会システム工学、安全工学、防災工学",
+    "kaken_mid": "25",
+    "departments_with_field": 44,
+    "concepts": [
+     {
+      "concept": "chem-safety",
+      "label": "化学の安全・リスク工学"
+     }
+    ]
+   }
+  ],
+  "ynu|理工学部|機械・材料・海洋系学科（材料工学EP）": [
+   {
+    "field": "電気電子工学",
+    "kaken_mid": "21",
+    "departments_with_field": 59,
+    "concepts": [
+     {
+      "concept": "semiconductor-materials",
+      "label": "半導体・デバイス材料"
+     }
+    ]
+   }
+  ],
+  "ynu|理工学部|化学・生命系学科": [
+   {
+    "field": "生体医工学、生体材料学、医用システム、医療技術評価・福祉工学",
+    "kaken_mid": "90",
+    "departments_with_field": 23,
+    "concepts": [
+     {
+      "concept": "medical-eng",
+      "label": "医療・生体の工学（生理学・バイオマテリアル）"
+     }
+    ]
+   },
+   {
+    "field": "生体分子化学",
+    "kaken_mid": "37",
+    "departments_with_field": 32,
+    "concepts": [
+     {
+      "concept": "biochem",
+      "label": "生化学・生体物質"
+     }
+    ]
+   },
+   {
+    "field": "社会システム工学、安全工学、防災工学",
+    "kaken_mid": "25",
+    "departments_with_field": 44,
+    "concepts": [
+     {
+      "concept": "chem-safety",
+      "label": "化学の安全・リスク工学"
+     }
+    ]
+   }
+  ],
   "waseda|創造理工学部|建築学科": [
    {
     "field": "社会システム工学、安全工学、防災工学",
     "kaken_mid": "25",
-    "departments_with_field": 28,
+    "departments_with_field": 44,
     "concepts": [
      {
       "concept": "disaster",
@@ -659,7 +1085,7 @@
    {
     "field": "環境保全対策",
     "kaken_mid": "64",
-    "departments_with_field": 31,
+    "departments_with_field": 44,
     "concepts": [
      {
       "concept": "water-env",
@@ -687,7 +1113,7 @@
    {
     "field": "材料加工、組織制御",
     "kaken_mid": "26",
-    "departments_with_field": 6,
+    "departments_with_field": 9,
     "concepts": [
      {
       "concept": "resource-recycling",
@@ -698,7 +1124,7 @@
    {
     "field": "地球惑星科学",
     "kaken_mid": "17",
-    "departments_with_field": 11,
+    "departments_with_field": 18,
     "concepts": [
      {
       "concept": "earth-resources",
@@ -715,7 +1141,7 @@
    {
     "field": "情報科学、情報工学",
     "kaken_mid": "60",
-    "departments_with_field": 148,
+    "departments_with_field": 186,
     "concepts": [
      {
       "concept": "programming",
@@ -728,7 +1154,7 @@
    {
     "field": "社会システム工学、安全工学、防災工学",
     "kaken_mid": "25",
-    "departments_with_field": 28,
+    "departments_with_field": 44,
     "concepts": [
      {
       "concept": "disaster",
@@ -741,7 +1167,7 @@
    {
     "field": "環境保全対策",
     "kaken_mid": "64",
-    "departments_with_field": 31,
+    "departments_with_field": 44,
     "concepts": [
      {
       "concept": "water-env",
@@ -752,7 +1178,7 @@
    {
     "field": "情報科学、情報工学",
     "kaken_mid": "60",
-    "departments_with_field": 148,
+    "departments_with_field": 186,
     "concepts": [
      {
       "concept": "programming",
@@ -765,7 +1191,7 @@
    {
     "field": "社会システム工学、安全工学、防災工学",
     "kaken_mid": "25",
-    "departments_with_field": 28,
+    "departments_with_field": 44,
     "concepts": [
      {
       "concept": "career-ethics",
@@ -776,7 +1202,7 @@
    {
     "field": "情報科学、情報工学",
     "kaken_mid": "60",
-    "departments_with_field": 148,
+    "departments_with_field": 186,
     "concepts": [
      {
       "concept": "programming",
@@ -789,7 +1215,7 @@
    {
     "field": "環境保全対策",
     "kaken_mid": "64",
-    "departments_with_field": 31,
+    "departments_with_field": 44,
     "concepts": [
      {
       "concept": "water-env",
@@ -802,7 +1228,7 @@
    {
     "field": "社会学",
     "kaken_mid": "08",
-    "departments_with_field": 68,
+    "departments_with_field": 86,
     "concepts": [
      {
       "concept": "housing-life",
@@ -815,7 +1241,7 @@
    {
     "field": "社会学",
     "kaken_mid": "08",
-    "departments_with_field": 68,
+    "departments_with_field": 86,
     "concepts": [
      {
       "concept": "housing-life",
@@ -828,7 +1254,7 @@
    {
     "field": "社会システム工学、安全工学、防災工学",
     "kaken_mid": "25",
-    "departments_with_field": 28,
+    "departments_with_field": 44,
     "concepts": [
      {
       "concept": "disaster",
@@ -839,7 +1265,7 @@
    {
     "field": "環境保全対策",
     "kaken_mid": "64",
-    "departments_with_field": 31,
+    "departments_with_field": 44,
     "concepts": [
      {
       "concept": "water-env",
@@ -850,7 +1276,7 @@
    {
     "field": "地理学、文化人類学、民俗学",
     "kaken_mid": "04",
-    "departments_with_field": 76,
+    "departments_with_field": 102,
     "concepts": [
      {
       "concept": "spatial-info",
@@ -863,7 +1289,7 @@
    {
     "field": "環境保全対策",
     "kaken_mid": "64",
-    "departments_with_field": 31,
+    "departments_with_field": 44,
     "concepts": [
      {
       "concept": "water-env",
@@ -876,7 +1302,7 @@
    {
     "field": "社会システム工学、安全工学、防災工学",
     "kaken_mid": "25",
-    "departments_with_field": 28,
+    "departments_with_field": 44,
     "concepts": [
      {
       "concept": "career-ethics",
@@ -889,7 +1315,7 @@
    {
     "field": "社会学",
     "kaken_mid": "08",
-    "departments_with_field": 68,
+    "departments_with_field": 86,
     "concepts": [
      {
       "concept": "housing-life",
@@ -900,7 +1326,7 @@
    {
     "field": "思想、芸術",
     "kaken_mid": "01",
-    "departments_with_field": 88,
+    "departments_with_field": 110,
     "concepts": [
      {
       "concept": "design-thinking",
@@ -909,11 +1335,108 @@
     ]
    }
   ],
+  "chiba|工学部|総合工学科（都市工学コース）": [
+   {
+    "field": "社会システム工学、安全工学、防災工学",
+    "kaken_mid": "25",
+    "departments_with_field": 44,
+    "concepts": [
+     {
+      "concept": "disaster",
+      "label": "防災"
+     },
+     {
+      "concept": "river-coast",
+      "label": "河川・海岸工学"
+     }
+    ]
+   },
+   {
+    "field": "地理学、文化人類学、民俗学",
+    "kaken_mid": "04",
+    "departments_with_field": 102,
+    "concepts": [
+     {
+      "concept": "spatial-info",
+      "label": "空間情報学（地図データとGIS）"
+     }
+    ]
+   }
+  ],
+  "tmu|都市環境学部|都市基盤環境学科": [
+   {
+    "field": "社会システム工学、安全工学、防災工学",
+    "kaken_mid": "25",
+    "departments_with_field": 44,
+    "concepts": [
+     {
+      "concept": "river-coast",
+      "label": "河川・海岸工学"
+     },
+     {
+      "concept": "disaster",
+      "label": "防災"
+     }
+    ]
+   },
+   {
+    "field": "環境保全対策",
+    "kaken_mid": "64",
+    "departments_with_field": 44,
+    "concepts": [
+     {
+      "concept": "water-env",
+      "label": "水環境・環境工学"
+     }
+    ]
+   }
+  ],
+  "tmu|都市環境学部|建築学科": [
+   {
+    "field": "森林科学、水産学",
+    "kaken_mid": "40",
+    "departments_with_field": 13,
+    "concepts": [
+     {
+      "concept": "timber-structure",
+      "label": "木質構造"
+     }
+    ]
+   }
+  ],
+  "ynu|都市科学部|都市基盤学科": [
+   {
+    "field": "社会システム工学、安全工学、防災工学",
+    "kaken_mid": "25",
+    "departments_with_field": 44,
+    "concepts": [
+     {
+      "concept": "disaster",
+      "label": "防災"
+     },
+     {
+      "concept": "river-coast",
+      "label": "河川・海岸工学"
+     }
+    ]
+   },
+   {
+    "field": "環境保全対策",
+    "kaken_mid": "64",
+    "departments_with_field": 44,
+    "concepts": [
+     {
+      "concept": "water-env",
+      "label": "水環境・環境工学"
+     }
+    ]
+   }
+  ],
   "aoyama|文学部|比較芸術学科": [
    {
     "field": "法学",
     "kaken_mid": "05",
-    "departments_with_field": 42,
+    "departments_with_field": 50,
     "concepts": [
      {
       "concept": "art-and-law",
@@ -926,7 +1449,7 @@
    {
     "field": "心理学",
     "kaken_mid": "10",
-    "departments_with_field": 52,
+    "departments_with_field": 79,
     "concepts": [
      {
       "concept": "psych-intro",
@@ -939,7 +1462,7 @@
    {
     "field": "歴史学、考古学、博物館学",
     "kaken_mid": "03",
-    "departments_with_field": 29,
+    "departments_with_field": 41,
     "concepts": [
      {
       "concept": "archaeology",
@@ -952,7 +1475,7 @@
    {
     "field": "歴史学、考古学、博物館学",
     "kaken_mid": "03",
-    "departments_with_field": 29,
+    "departments_with_field": 41,
     "concepts": [
      {
       "concept": "pigment",
@@ -965,7 +1488,7 @@
    {
     "field": "人間情報学",
     "kaken_mid": "61",
-    "departments_with_field": 32,
+    "departments_with_field": 45,
     "concepts": [
      {
       "concept": "signs",
@@ -978,7 +1501,7 @@
    {
     "field": "人間情報学",
     "kaken_mid": "61",
-    "departments_with_field": 32,
+    "departments_with_field": 45,
     "concepts": [
      {
       "concept": "signs",
@@ -991,7 +1514,7 @@
    {
     "field": "人間情報学",
     "kaken_mid": "61",
-    "departments_with_field": 32,
+    "departments_with_field": 45,
     "concepts": [
      {
       "concept": "interactive",
@@ -1004,7 +1527,7 @@
    {
     "field": "社会システム工学、安全工学、防災工学",
     "kaken_mid": "25",
-    "departments_with_field": 28,
+    "departments_with_field": 44,
     "concepts": [
      {
       "concept": "innovation",
@@ -1017,7 +1540,7 @@
    {
     "field": "人間情報学",
     "kaken_mid": "61",
-    "departments_with_field": 32,
+    "departments_with_field": 45,
     "concepts": [
      {
       "concept": "media-art",
@@ -1028,7 +1551,7 @@
    {
     "field": "応用情報学",
     "kaken_mid": "62",
-    "departments_with_field": 46,
+    "departments_with_field": 59,
     "concepts": [
      {
       "concept": "animation-cg",
@@ -1041,7 +1564,7 @@
    {
     "field": "リハビリテーション科学、スポーツ科学、健康科学",
     "kaken_mid": "59",
-    "departments_with_field": 14,
+    "departments_with_field": 27,
     "concepts": [
      {
       "concept": "dance-studies",
@@ -1050,11 +1573,171 @@
     ]
    }
   ],
+  "tsukuba|芸術専門学群|芸術専門学群": [
+   {
+    "field": "建築学",
+    "kaken_mid": "23",
+    "departments_with_field": 27,
+    "concepts": [
+     {
+      "concept": "env-design",
+      "label": "環境デザイン・建築デザイン"
+     }
+    ]
+   },
+   {
+    "field": "歴史学、考古学、博物館学",
+    "kaken_mid": "03",
+    "departments_with_field": 41,
+    "concepts": [
+     {
+      "concept": "pigment",
+      "label": "日本画の素材と技法"
+     }
+    ]
+   }
+  ],
+  "chiba|工学部|総合工学科（デザインコース）": [
+   {
+    "field": "建築学",
+    "kaken_mid": "23",
+    "departments_with_field": 27,
+    "concepts": [
+     {
+      "concept": "env-design",
+      "label": "環境デザイン・建築デザイン"
+     }
+    ]
+   },
+   {
+    "field": "材料力学、生産工学、設計工学",
+    "kaken_mid": "18",
+    "departments_with_field": 37,
+    "concepts": [
+     {
+      "concept": "product-design",
+      "label": "プロダクトデザイン（製品・乗り物・家具）"
+     }
+    ]
+   },
+   {
+    "field": "人間情報学",
+    "kaken_mid": "61",
+    "departments_with_field": 45,
+    "concepts": [
+     {
+      "concept": "design-science",
+      "label": "デザイン科学・人間工学"
+     },
+     {
+      "concept": "signs",
+      "label": "色・形と記号の意味"
+     },
+     {
+      "concept": "interactive",
+      "label": "情報と体験のデザイン"
+     }
+    ]
+   }
+  ],
+  "tmu|システムデザイン学部|インダストリアルアート学科": [
+   {
+    "field": "材料力学、生産工学、設計工学",
+    "kaken_mid": "18",
+    "departments_with_field": 37,
+    "concepts": [
+     {
+      "concept": "product-design",
+      "label": "プロダクトデザイン（製品・乗り物・家具）"
+     }
+    ]
+   },
+   {
+    "field": "人間情報学",
+    "kaken_mid": "61",
+    "departments_with_field": 45,
+    "concepts": [
+     {
+      "concept": "design-science",
+      "label": "デザイン科学・人間工学"
+     },
+     {
+      "concept": "media-art",
+      "label": "メディアアート・インスタレーション"
+     },
+     {
+      "concept": "game-design",
+      "label": "ゲーム・ネットワークコンテンツ制作"
+     },
+     {
+      "concept": "interactive",
+      "label": "情報と体験のデザイン"
+     }
+    ]
+   },
+   {
+    "field": "応用情報学",
+    "kaken_mid": "62",
+    "departments_with_field": 59,
+    "concepts": [
+     {
+      "concept": "game-design",
+      "label": "ゲーム・ネットワークコンテンツ制作"
+     }
+    ]
+   }
+  ],
+  "gakugei|教育学部|教育支援専攻（表現教育コース）": [
+   {
+    "field": "歴史学、考古学、博物館学",
+    "kaken_mid": "03",
+    "departments_with_field": 41,
+    "concepts": [
+     {
+      "concept": "arts-management",
+      "label": "地域文化とアートマネジメント"
+     }
+    ]
+   },
+   {
+    "field": "教育学",
+    "kaken_mid": "09",
+    "departments_with_field": 59,
+    "concepts": [
+     {
+      "concept": "theatre-edu",
+      "label": "演劇と教育・インプロ（即興劇）"
+     }
+    ]
+   },
+   {
+    "field": "心理学",
+    "kaken_mid": "10",
+    "departments_with_field": 79,
+    "concepts": [
+     {
+      "concept": "art-therapy",
+      "label": "アートセラピー"
+     }
+    ]
+   }
+  ],
   "waseda|先進理工学部|生命医科学科": [
    {
     "field": "病理病態学、感染・免疫学",
     "kaken_mid": "49",
-    "departments_with_field": 10,
+    "departments_with_field": 17,
+    "concepts": [
+     {
+      "concept": "microbiology",
+      "label": "微生物学"
+     }
+    ]
+   },
+   {
+    "field": "農芸化学、食品科学",
+    "kaken_mid": "38",
+    "departments_with_field": 23,
     "concepts": [
      {
       "concept": "microbiology",
@@ -1065,22 +1748,11 @@
    {
     "field": "基礎医学",
     "kaken_mid": "48",
-    "departments_with_field": 14,
+    "departments_with_field": 23,
     "concepts": [
      {
       "concept": "med-science",
       "label": "医学系（解剖・薬理・臨床医学）"
-     }
-    ]
-   },
-   {
-    "field": "農芸化学、食品科学",
-    "kaken_mid": "38",
-    "departments_with_field": 17,
-    "concepts": [
-     {
-      "concept": "microbiology",
-      "label": "微生物学"
      }
     ]
    }
@@ -1089,7 +1761,7 @@
    {
     "field": "生体医工学、生体材料学、医用システム、医療技術評価・福祉工学",
     "kaken_mid": "90",
-    "departments_with_field": 11,
+    "departments_with_field": 23,
     "concepts": [
      {
       "concept": "biomed",
@@ -1102,7 +1774,7 @@
    {
     "field": "神経科学",
     "kaken_mid": "46",
-    "departments_with_field": 5,
+    "departments_with_field": 9,
     "concepts": [
      {
       "concept": "neuro-dev",
@@ -1113,7 +1785,7 @@
    {
     "field": "病理病態学、感染・免疫学",
     "kaken_mid": "49",
-    "departments_with_field": 10,
+    "departments_with_field": 17,
     "concepts": [
      {
       "concept": "microbiology",
@@ -1124,7 +1796,7 @@
    {
     "field": "農芸化学、食品科学",
     "kaken_mid": "38",
-    "departments_with_field": 17,
+    "departments_with_field": 23,
     "concepts": [
      {
       "concept": "microbiology",
@@ -1137,7 +1809,7 @@
    {
     "field": "病理病態学、感染・免疫学",
     "kaken_mid": "49",
-    "departments_with_field": 10,
+    "departments_with_field": 17,
     "concepts": [
      {
       "concept": "microbiology",
@@ -1146,20 +1818,9 @@
     ]
    },
    {
-    "field": "基礎医学",
-    "kaken_mid": "48",
-    "departments_with_field": 14,
-    "concepts": [
-     {
-      "concept": "med-science",
-      "label": "医学系（解剖・薬理・臨床医学）"
-     }
-    ]
-   },
-   {
     "field": "農芸化学、食品科学",
     "kaken_mid": "38",
-    "departments_with_field": 17,
+    "departments_with_field": 23,
     "concepts": [
      {
       "concept": "microbiology",
@@ -1170,13 +1831,24 @@
       "label": "食品工学"
      }
     ]
+   },
+   {
+    "field": "基礎医学",
+    "kaken_mid": "48",
+    "departments_with_field": 23,
+    "concepts": [
+     {
+      "concept": "med-science",
+      "label": "医学系（解剖・薬理・臨床医学）"
+     }
+    ]
    }
   ],
   "hosei|生命科学部|応用植物科学科": [
    {
     "field": "農学、園芸学、昆虫科学",
     "kaken_mid": "39",
-    "departments_with_field": 9,
+    "departments_with_field": 14,
     "concepts": [
      {
       "concept": "plant-medicine",
@@ -1187,7 +1859,7 @@
    {
     "field": "病理病態学、感染・免疫学",
     "kaken_mid": "49",
-    "departments_with_field": 10,
+    "departments_with_field": 17,
     "concepts": [
      {
       "concept": "microbiology",
@@ -1198,7 +1870,7 @@
    {
     "field": "農芸化学、食品科学",
     "kaken_mid": "38",
-    "departments_with_field": 17,
+    "departments_with_field": 23,
     "concepts": [
      {
       "concept": "microbiology",
@@ -1211,7 +1883,7 @@
    {
     "field": "神経科学",
     "kaken_mid": "46",
-    "departments_with_field": 5,
+    "departments_with_field": 9,
     "concepts": [
      {
       "concept": "neuro-dev",
@@ -1222,7 +1894,7 @@
    {
     "field": "薬学",
     "kaken_mid": "47",
-    "departments_with_field": 7,
+    "departments_with_field": 11,
     "concepts": [
      {
       "concept": "medicinal-chem",
@@ -1233,7 +1905,7 @@
    {
     "field": "病理病態学、感染・免疫学",
     "kaken_mid": "49",
-    "departments_with_field": 10,
+    "departments_with_field": 17,
     "concepts": [
      {
       "concept": "microbiology",
@@ -1246,7 +1918,7 @@
    {
     "field": "生体医工学、生体材料学、医用システム、医療技術評価・福祉工学",
     "kaken_mid": "90",
-    "departments_with_field": 11,
+    "departments_with_field": 23,
     "concepts": [
      {
       "concept": "biomed",
@@ -1255,11 +1927,116 @@
     ]
    }
   ],
+  "tsukuba|生命環境学群|生物学類": [
+   {
+    "field": "神経科学",
+    "kaken_mid": "46",
+    "departments_with_field": 9,
+    "concepts": [
+     {
+      "concept": "neuro-dev",
+      "label": "神経科学・発生生物学"
+     }
+    ]
+   },
+   {
+    "field": "森林科学、水産学",
+    "kaken_mid": "40",
+    "departments_with_field": 13,
+    "concepts": [
+     {
+      "concept": "marine-bio",
+      "label": "海洋生物学と臨海実習"
+     }
+    ]
+   },
+   {
+    "field": "病理病態学、感染・免疫学",
+    "kaken_mid": "49",
+    "departments_with_field": 17,
+    "concepts": [
+     {
+      "concept": "microbiology",
+      "label": "微生物学"
+     }
+    ]
+   }
+  ],
+  "chiba|理学部|生物学科": [
+   {
+    "field": "神経科学",
+    "kaken_mid": "46",
+    "departments_with_field": 9,
+    "concepts": [
+     {
+      "concept": "neuro-dev",
+      "label": "神経科学・発生生物学"
+     }
+    ]
+   },
+   {
+    "field": "森林科学、水産学",
+    "kaken_mid": "40",
+    "departments_with_field": 13,
+    "concepts": [
+     {
+      "concept": "marine-bio",
+      "label": "海洋生物学と臨海実習"
+     }
+    ]
+   },
+   {
+    "field": "情報科学、情報工学",
+    "kaken_mid": "60",
+    "departments_with_field": 186,
+    "concepts": [
+     {
+      "concept": "theoretical-bio",
+      "label": "数理生物学・理論生態学"
+     }
+    ]
+   }
+  ],
+  "tmu|理学部|生命科学科": [
+   {
+    "field": "森林科学、水産学",
+    "kaken_mid": "40",
+    "departments_with_field": 13,
+    "concepts": [
+     {
+      "concept": "marine-bio",
+      "label": "海洋生物学と臨海実習"
+     }
+    ]
+   },
+   {
+    "field": "病理病態学、感染・免疫学",
+    "kaken_mid": "49",
+    "departments_with_field": 17,
+    "concepts": [
+     {
+      "concept": "microbiology",
+      "label": "微生物学"
+     }
+    ]
+   },
+   {
+    "field": "農芸化学、食品科学",
+    "kaken_mid": "38",
+    "departments_with_field": 23,
+    "concepts": [
+     {
+      "concept": "microbiology",
+      "label": "微生物学"
+     }
+    ]
+   }
+  ],
   "waseda|商学部|商学部（学科区分なし）": [
    {
     "field": "法学",
     "kaken_mid": "05",
-    "departments_with_field": 42,
+    "departments_with_field": 50,
     "concepts": [
      {
       "concept": "business-law",
@@ -1270,7 +2047,7 @@
    {
     "field": "応用情報学",
     "kaken_mid": "62",
-    "departments_with_field": 46,
+    "departments_with_field": 59,
     "concepts": [
      {
       "concept": "data-science",
@@ -1281,7 +2058,7 @@
    {
     "field": "解析学、応用数学",
     "kaken_mid": "12",
-    "departments_with_field": 108,
+    "departments_with_field": 123,
     "concepts": [
      {
       "concept": "math",
@@ -1294,7 +2071,7 @@
    {
     "field": "解析学、応用数学",
     "kaken_mid": "12",
-    "departments_with_field": 108,
+    "departments_with_field": 123,
     "concepts": [
      {
       "concept": "math",
@@ -1305,7 +2082,7 @@
    {
     "field": "情報科学、情報工学",
     "kaken_mid": "60",
-    "departments_with_field": 148,
+    "departments_with_field": 186,
     "concepts": [
      {
       "concept": "stats",
@@ -1318,7 +2095,7 @@
    {
     "field": "法学",
     "kaken_mid": "05",
-    "departments_with_field": 42,
+    "departments_with_field": 50,
     "concepts": [
      {
       "concept": "business-law",
@@ -1329,7 +2106,7 @@
    {
     "field": "情報科学、情報工学",
     "kaken_mid": "60",
-    "departments_with_field": 148,
+    "departments_with_field": 186,
     "concepts": [
      {
       "concept": "stats",
@@ -1342,7 +2119,7 @@
    {
     "field": "応用情報学",
     "kaken_mid": "62",
-    "departments_with_field": 46,
+    "departments_with_field": 59,
     "concepts": [
      {
       "concept": "data-science",
@@ -1353,7 +2130,7 @@
    {
     "field": "解析学、応用数学",
     "kaken_mid": "12",
-    "departments_with_field": 108,
+    "departments_with_field": 123,
     "concepts": [
      {
       "concept": "math",
@@ -1364,7 +2141,7 @@
    {
     "field": "情報科学、情報工学",
     "kaken_mid": "60",
-    "departments_with_field": 148,
+    "departments_with_field": 186,
     "concepts": [
      {
       "concept": "stats",
@@ -1381,7 +2158,7 @@
    {
     "field": "応用情報学",
     "kaken_mid": "62",
-    "departments_with_field": 46,
+    "departments_with_field": 59,
     "concepts": [
      {
       "concept": "data-science",
@@ -1392,7 +2169,7 @@
    {
     "field": "解析学、応用数学",
     "kaken_mid": "12",
-    "departments_with_field": 108,
+    "departments_with_field": 123,
     "concepts": [
      {
       "concept": "math",
@@ -1403,7 +2180,7 @@
    {
     "field": "情報科学、情報工学",
     "kaken_mid": "60",
-    "departments_with_field": 148,
+    "departments_with_field": 186,
     "concepts": [
      {
       "concept": "stats",
@@ -1420,7 +2197,7 @@
    {
     "field": "応用情報学",
     "kaken_mid": "62",
-    "departments_with_field": 46,
+    "departments_with_field": 59,
     "concepts": [
      {
       "concept": "data-science",
@@ -1431,7 +2208,7 @@
    {
     "field": "思想、芸術",
     "kaken_mid": "01",
-    "departments_with_field": 88,
+    "departments_with_field": 110,
     "concepts": [
      {
       "concept": "design",
@@ -1442,7 +2219,7 @@
    {
     "field": "解析学、応用数学",
     "kaken_mid": "12",
-    "departments_with_field": 108,
+    "departments_with_field": 123,
     "concepts": [
      {
       "concept": "math",
@@ -1455,7 +2232,7 @@
    {
     "field": "政治学",
     "kaken_mid": "06",
-    "departments_with_field": 59,
+    "departments_with_field": 72,
     "concepts": [
      {
       "concept": "public-management",
@@ -1468,7 +2245,7 @@
    {
     "field": "政治学",
     "kaken_mid": "06",
-    "departments_with_field": 59,
+    "departments_with_field": 72,
     "concepts": [
      {
       "concept": "public-management",
@@ -1481,7 +2258,7 @@
    {
     "field": "政治学",
     "kaken_mid": "06",
-    "departments_with_field": 59,
+    "departments_with_field": 72,
     "concepts": [
      {
       "concept": "public-management",
@@ -1492,7 +2269,7 @@
    {
     "field": "社会学",
     "kaken_mid": "08",
-    "departments_with_field": 68,
+    "departments_with_field": 86,
     "concepts": [
      {
       "concept": "public-nonprofit",
@@ -1505,7 +2282,7 @@
    {
     "field": "法学",
     "kaken_mid": "05",
-    "departments_with_field": 42,
+    "departments_with_field": 50,
     "concepts": [
      {
       "concept": "business-law",
@@ -1518,7 +2295,7 @@
    {
     "field": "法学",
     "kaken_mid": "05",
-    "departments_with_field": 42,
+    "departments_with_field": 50,
     "concepts": [
      {
       "concept": "business-law",
@@ -1531,7 +2308,7 @@
    {
     "field": "地理学、文化人類学、民俗学",
     "kaken_mid": "04",
-    "departments_with_field": 76,
+    "departments_with_field": 102,
     "concepts": [
      {
       "concept": "area-studies",
@@ -1544,7 +2321,7 @@
    {
     "field": "応用情報学",
     "kaken_mid": "62",
-    "departments_with_field": 46,
+    "departments_with_field": 59,
     "concepts": [
      {
       "concept": "data-science",
@@ -1555,7 +2332,7 @@
    {
     "field": "地理学、文化人類学、民俗学",
     "kaken_mid": "04",
-    "departments_with_field": 76,
+    "departments_with_field": 102,
     "concepts": [
      {
       "concept": "area-studies",
@@ -1566,7 +2343,7 @@
    {
     "field": "情報科学、情報工学",
     "kaken_mid": "60",
-    "departments_with_field": 148,
+    "departments_with_field": 186,
     "concepts": [
      {
       "concept": "stats",
@@ -1583,7 +2360,7 @@
    {
     "field": "応用情報学",
     "kaken_mid": "62",
-    "departments_with_field": 46,
+    "departments_with_field": 59,
     "concepts": [
      {
       "concept": "info-tech",
@@ -1596,7 +2373,7 @@
    {
     "field": "法学",
     "kaken_mid": "05",
-    "departments_with_field": 42,
+    "departments_with_field": 50,
     "concepts": [
      {
       "concept": "business-law",
@@ -1607,7 +2384,7 @@
    {
     "field": "応用情報学",
     "kaken_mid": "62",
-    "departments_with_field": 46,
+    "departments_with_field": 59,
     "concepts": [
      {
       "concept": "data-science",
@@ -1618,7 +2395,7 @@
    {
     "field": "情報科学、情報工学",
     "kaken_mid": "60",
-    "departments_with_field": 148,
+    "departments_with_field": 186,
     "concepts": [
      {
       "concept": "stats",
@@ -1635,7 +2412,7 @@
    {
     "field": "情報科学、情報工学",
     "kaken_mid": "60",
-    "departments_with_field": 148,
+    "departments_with_field": 186,
     "concepts": [
      {
       "concept": "stats",
@@ -1644,11 +2421,46 @@
     ]
    }
   ],
+  "ynu|経営学部|経営学科": [
+   {
+    "field": "社会システム工学、安全工学、防災工学",
+    "kaken_mid": "25",
+    "departments_with_field": 44,
+    "concepts": [
+     {
+      "concept": "or",
+      "label": "オペレーションズ・リサーチ"
+     }
+    ]
+   },
+   {
+    "field": "環境保全対策",
+    "kaken_mid": "64",
+    "departments_with_field": 44,
+    "concepts": [
+     {
+      "concept": "eco-accounting",
+      "label": "生態会計（環境会計）"
+     }
+    ]
+   },
+   {
+    "field": "法学",
+    "kaken_mid": "05",
+    "departments_with_field": 50,
+    "concepts": [
+     {
+      "concept": "business-law",
+      "label": "ビジネス法・法学入門"
+     }
+    ]
+   }
+  ],
   "tus|理学部第二部|化学科": [
    {
     "field": "高分子、有機材料",
     "kaken_mid": "35",
-    "departments_with_field": 10,
+    "departments_with_field": 15,
     "concepts": [
      {
       "concept": "polymer",
@@ -1659,7 +2471,7 @@
    {
     "field": "分子生物学、ゲノム科学",
     "kaken_mid": "43",
-    "departments_with_field": 37,
+    "departments_with_field": 46,
     "concepts": [
      {
       "concept": "bio-basics",
@@ -1672,7 +2484,7 @@
    {
     "field": "農芸化学、食品科学",
     "kaken_mid": "38",
-    "departments_with_field": 17,
+    "departments_with_field": 23,
     "concepts": [
      {
       "concept": "biotech",
@@ -1683,7 +2495,7 @@
    {
     "field": "分子生物学、ゲノム科学",
     "kaken_mid": "43",
-    "departments_with_field": 37,
+    "departments_with_field": 46,
     "concepts": [
      {
       "concept": "bio-basics",
@@ -1694,7 +2506,7 @@
    {
     "field": "情報科学、情報工学",
     "kaken_mid": "60",
-    "departments_with_field": 148,
+    "departments_with_field": 186,
     "concepts": [
      {
       "concept": "programming",
@@ -1707,7 +2519,7 @@
    {
     "field": "分子生物学、ゲノム科学",
     "kaken_mid": "43",
-    "departments_with_field": 37,
+    "departments_with_field": 46,
     "concepts": [
      {
       "concept": "bio-basics",
@@ -1720,7 +2532,7 @@
    {
     "field": "情報科学、情報工学",
     "kaken_mid": "60",
-    "departments_with_field": 148,
+    "departments_with_field": 186,
     "concepts": [
      {
       "concept": "info-chem",
@@ -1733,7 +2545,7 @@
    {
     "field": "思想、芸術",
     "kaken_mid": "01",
-    "departments_with_field": 88,
+    "departments_with_field": 110,
     "concepts": [
      {
       "concept": "chem-society",
@@ -1742,11 +2554,72 @@
     ]
    }
   ],
+  "tsukuba|理工学群|化学類": [
+   {
+    "field": "環境解析評価、放射線・化学物質影響",
+    "kaken_mid": "63",
+    "departments_with_field": 13,
+    "concepts": [
+     {
+      "concept": "radio-geochem",
+      "label": "放射化学・地球環境化学"
+     }
+    ]
+   }
+  ],
+  "chiba|理学部|化学科": [
+   {
+    "field": "農芸化学、食品科学",
+    "kaken_mid": "38",
+    "departments_with_field": 23,
+    "concepts": [
+     {
+      "concept": "biotech",
+      "label": "バイオテクノロジー・ケミカルバイオロジー"
+     }
+    ]
+   }
+  ],
+  "tmu|理学部|化学科": [
+   {
+    "field": "環境解析評価、放射線・化学物質影響",
+    "kaken_mid": "63",
+    "departments_with_field": 13,
+    "concepts": [
+     {
+      "concept": "radio-geochem",
+      "label": "放射化学・地球環境化学"
+     }
+    ]
+   },
+   {
+    "field": "社会システム工学、安全工学、防災工学",
+    "kaken_mid": "25",
+    "departments_with_field": 44,
+    "concepts": [
+     {
+      "concept": "chem-safety",
+      "label": "化学の安全・リスク工学"
+     }
+    ]
+   },
+   {
+    "field": "環境保全対策",
+    "kaken_mid": "64",
+    "departments_with_field": 44,
+    "concepts": [
+     {
+      "concept": "chem-safety",
+      "label": "化学の安全・リスク工学"
+     }
+    ]
+   }
+  ],
   "waseda|教育学部|複合文化学科": [
    {
     "field": "応用情報学",
     "kaken_mid": "62",
-    "departments_with_field": 46,
+    "departments_with_field": 59,
     "concepts": [
      {
       "concept": "info-culture",
@@ -1757,7 +2630,7 @@
    {
     "field": "社会学",
     "kaken_mid": "08",
-    "departments_with_field": 68,
+    "departments_with_field": 86,
     "concepts": [
      {
       "concept": "pop-culture",
@@ -1770,7 +2643,7 @@
    {
     "field": "社会学",
     "kaken_mid": "08",
-    "departments_with_field": 68,
+    "departments_with_field": 86,
     "concepts": [
      {
       "concept": "sociology-theory",
@@ -1805,7 +2678,7 @@
    {
     "field": "情報科学、情報工学",
     "kaken_mid": "60",
-    "departments_with_field": 148,
+    "departments_with_field": 186,
     "concepts": [
      {
       "concept": "ds-society",
@@ -1818,7 +2691,7 @@
    {
     "field": "情報科学、情報工学",
     "kaken_mid": "60",
-    "departments_with_field": 148,
+    "departments_with_field": 186,
     "concepts": [
      {
       "concept": "data-science",
@@ -1831,7 +2704,7 @@
    {
     "field": "応用情報学",
     "kaken_mid": "62",
-    "departments_with_field": 46,
+    "departments_with_field": 59,
     "concepts": [
      {
       "concept": "info-culture",
@@ -1840,11 +2713,52 @@
     ]
    }
   ],
+  "tsukuba|人文・文化学群|比較文化学類": [
+   {
+    "field": "応用情報学",
+    "kaken_mid": "62",
+    "departments_with_field": 59,
+    "concepts": [
+     {
+      "concept": "info-culture",
+      "label": "情報文化"
+     }
+    ]
+   }
+  ],
+  "gakugei|教育学部|教育支援専攻（多文化共生教育コース）": [
+   {
+    "field": "歴史学、考古学、博物館学",
+    "kaken_mid": "03",
+    "departments_with_field": 41,
+    "concepts": [
+     {
+      "concept": "global-history",
+      "label": "グローバル・ヒストリー"
+     }
+    ]
+   },
+   {
+    "field": "社会学",
+    "kaken_mid": "08",
+    "departments_with_field": 86,
+    "concepts": [
+     {
+      "concept": "migration",
+      "label": "移民・エスニシティとグローバル化"
+     },
+     {
+      "concept": "social-research",
+      "label": "社会調査法"
+     }
+    ]
+   }
+  ],
   "meiji|総合数理学部|現象数理統計学科": [
    {
     "field": "分子生物学、ゲノム科学",
     "kaken_mid": "43",
-    "departments_with_field": 37,
+    "departments_with_field": 46,
     "concepts": [
      {
       "concept": "math-bio",
@@ -1857,7 +2771,7 @@
    {
     "field": "法学",
     "kaken_mid": "05",
-    "departments_with_field": 42,
+    "departments_with_field": 50,
     "concepts": [
      {
       "concept": "law-ethics",
@@ -1868,7 +2782,7 @@
    {
     "field": "社会学",
     "kaken_mid": "08",
-    "departments_with_field": 68,
+    "departments_with_field": 86,
     "concepts": [
      {
       "concept": "social-science",
@@ -1881,7 +2795,7 @@
    {
     "field": "思想、芸術",
     "kaken_mid": "01",
-    "departments_with_field": 88,
+    "departments_with_field": 110,
     "concepts": [
      {
       "concept": "design-thinking",
@@ -1890,11 +2804,46 @@
     ]
    }
   ],
+  "chiba|情報・データサイエンス学部|情報・データサイエンス学科": [
+   {
+    "field": "農業経済学、農業工学、環境農学",
+    "kaken_mid": "41",
+    "departments_with_field": 9,
+    "concepts": [
+     {
+      "concept": "env-sensing",
+      "label": "リモートセンシング・環境センシング"
+     }
+    ]
+   },
+   {
+    "field": "環境解析評価、放射線・化学物質影響",
+    "kaken_mid": "63",
+    "departments_with_field": 13,
+    "concepts": [
+     {
+      "concept": "env-sensing",
+      "label": "リモートセンシング・環境センシング"
+     }
+    ]
+   },
+   {
+    "field": "社会医学、看護学",
+    "kaken_mid": "58",
+    "departments_with_field": 30,
+    "concepts": [
+     {
+      "concept": "medical-ds",
+      "label": "医療データサイエンス・疫学"
+     }
+    ]
+   }
+  ],
   "utokyo|経済学部|金融学科": [
    {
     "field": "解析学、応用数学",
     "kaken_mid": "12",
-    "departments_with_field": 108,
+    "departments_with_field": 123,
     "concepts": [
      {
       "concept": "actuarial",
@@ -1905,7 +2854,7 @@
    {
     "field": "情報科学、情報工学",
     "kaken_mid": "60",
-    "departments_with_field": 148,
+    "departments_with_field": 186,
     "concepts": [
      {
       "concept": "ict",
@@ -1918,7 +2867,7 @@
    {
     "field": "解析学、応用数学",
     "kaken_mid": "12",
-    "departments_with_field": 108,
+    "departments_with_field": 123,
     "concepts": [
      {
       "concept": "math",
@@ -1931,7 +2880,7 @@
    {
     "field": "解析学、応用数学",
     "kaken_mid": "12",
-    "departments_with_field": 108,
+    "departments_with_field": 123,
     "concepts": [
      {
       "concept": "math",
@@ -1944,7 +2893,7 @@
    {
     "field": "環境保全対策",
     "kaken_mid": "64",
-    "departments_with_field": 31,
+    "departments_with_field": 44,
     "concepts": [
      {
       "concept": "environment",
@@ -1955,7 +2904,7 @@
    {
     "field": "社会学",
     "kaken_mid": "08",
-    "departments_with_field": 68,
+    "departments_with_field": 86,
     "concepts": [
      {
       "concept": "social-policy",
@@ -1966,7 +2915,7 @@
    {
     "field": "地理学、文化人類学、民俗学",
     "kaken_mid": "04",
-    "departments_with_field": 76,
+    "departments_with_field": 102,
     "concepts": [
      {
       "concept": "development",
@@ -1979,7 +2928,7 @@
    {
     "field": "法学",
     "kaken_mid": "05",
-    "departments_with_field": 42,
+    "departments_with_field": 50,
     "concepts": [
      {
       "concept": "law-econ",
@@ -1990,7 +2939,7 @@
    {
     "field": "地理学、文化人類学、民俗学",
     "kaken_mid": "04",
-    "departments_with_field": 76,
+    "departments_with_field": 102,
     "concepts": [
      {
       "concept": "geography",
@@ -2003,7 +2952,7 @@
    {
     "field": "環境保全対策",
     "kaken_mid": "64",
-    "departments_with_field": 31,
+    "departments_with_field": 44,
     "concepts": [
      {
       "concept": "environment",
@@ -2014,7 +2963,7 @@
    {
     "field": "法学",
     "kaken_mid": "05",
-    "departments_with_field": 42,
+    "departments_with_field": 50,
     "concepts": [
      {
       "concept": "law-econ",
@@ -2025,7 +2974,7 @@
    {
     "field": "政治学",
     "kaken_mid": "06",
-    "departments_with_field": 59,
+    "departments_with_field": 72,
     "concepts": [
      {
       "concept": "public-admin",
@@ -2038,7 +2987,7 @@
    {
     "field": "社会学",
     "kaken_mid": "08",
-    "departments_with_field": 68,
+    "departments_with_field": 86,
     "concepts": [
      {
       "concept": "social-policy",
@@ -2051,7 +3000,7 @@
    {
     "field": "地理学、文化人類学、民俗学",
     "kaken_mid": "04",
-    "departments_with_field": 76,
+    "departments_with_field": 102,
     "concepts": [
      {
       "concept": "geography",
@@ -2062,7 +3011,7 @@
    {
     "field": "情報科学、情報工学",
     "kaken_mid": "60",
-    "departments_with_field": 148,
+    "departments_with_field": 186,
     "concepts": [
      {
       "concept": "ict",
@@ -2075,7 +3024,7 @@
    {
     "field": "地理学、文化人類学、民俗学",
     "kaken_mid": "04",
-    "departments_with_field": 76,
+    "departments_with_field": 102,
     "concepts": [
      {
       "concept": "development",
@@ -2092,7 +3041,7 @@
    {
     "field": "社会医学、看護学",
     "kaken_mid": "58",
-    "departments_with_field": 16,
+    "departments_with_field": 30,
     "concepts": [
      {
       "concept": "health-econ",
@@ -2103,7 +3052,7 @@
    {
     "field": "環境保全対策",
     "kaken_mid": "64",
-    "departments_with_field": 31,
+    "departments_with_field": 44,
     "concepts": [
      {
       "concept": "environment",
@@ -2114,7 +3063,7 @@
    {
     "field": "政治学",
     "kaken_mid": "06",
-    "departments_with_field": 59,
+    "departments_with_field": 72,
     "concepts": [
      {
       "concept": "public-admin",
@@ -2127,7 +3076,7 @@
    {
     "field": "政治学",
     "kaken_mid": "06",
-    "departments_with_field": 59,
+    "departments_with_field": 72,
     "concepts": [
      {
       "concept": "politics",
@@ -2138,7 +3087,7 @@
    {
     "field": "思想、芸術",
     "kaken_mid": "01",
-    "departments_with_field": 88,
+    "departments_with_field": 110,
     "concepts": [
      {
       "concept": "politics",
@@ -2149,7 +3098,7 @@
    {
     "field": "解析学、応用数学",
     "kaken_mid": "12",
-    "departments_with_field": 108,
+    "departments_with_field": 123,
     "concepts": [
      {
       "concept": "math",
@@ -2162,7 +3111,7 @@
    {
     "field": "農業経済学、農業工学、環境農学",
     "kaken_mid": "41",
-    "departments_with_field": 5,
+    "departments_with_field": 9,
     "concepts": [
      {
       "concept": "agri-food",
@@ -2173,7 +3122,7 @@
    {
     "field": "環境保全対策",
     "kaken_mid": "64",
-    "departments_with_field": 31,
+    "departments_with_field": 44,
     "concepts": [
      {
       "concept": "environment",
@@ -2184,7 +3133,7 @@
    {
     "field": "社会学",
     "kaken_mid": "08",
-    "departments_with_field": 68,
+    "departments_with_field": 86,
     "concepts": [
      {
       "concept": "population",
@@ -2197,7 +3146,7 @@
    {
     "field": "解析学、応用数学",
     "kaken_mid": "12",
-    "departments_with_field": 108,
+    "departments_with_field": 123,
     "concepts": [
      {
       "concept": "math",
@@ -2210,7 +3159,7 @@
    {
     "field": "地理学、文化人類学、民俗学",
     "kaken_mid": "04",
-    "departments_with_field": 76,
+    "departments_with_field": 102,
     "concepts": [
      {
       "concept": "geography",
@@ -2221,7 +3170,7 @@
    {
     "field": "情報科学、情報工学",
     "kaken_mid": "60",
-    "departments_with_field": 148,
+    "departments_with_field": 186,
     "concepts": [
      {
       "concept": "ict",
@@ -2234,7 +3183,7 @@
    {
     "field": "政治学",
     "kaken_mid": "06",
-    "departments_with_field": 59,
+    "departments_with_field": 72,
     "concepts": [
      {
       "concept": "politics",
@@ -2245,7 +3194,7 @@
    {
     "field": "地理学、文化人類学、民俗学",
     "kaken_mid": "04",
-    "departments_with_field": 76,
+    "departments_with_field": 102,
     "concepts": [
      {
       "concept": "development",
@@ -2256,7 +3205,7 @@
    {
     "field": "思想、芸術",
     "kaken_mid": "01",
-    "departments_with_field": 88,
+    "departments_with_field": 110,
     "concepts": [
      {
       "concept": "politics",
@@ -2269,7 +3218,7 @@
    {
     "field": "情報科学、情報工学",
     "kaken_mid": "60",
-    "departments_with_field": 148,
+    "departments_with_field": 186,
     "concepts": [
      {
       "concept": "ict",
@@ -2282,7 +3231,7 @@
    {
     "field": "地理学、文化人類学、民俗学",
     "kaken_mid": "04",
-    "departments_with_field": 76,
+    "departments_with_field": 102,
     "concepts": [
      {
       "concept": "area-economy",
@@ -2297,7 +3246,7 @@
    {
     "field": "情報科学、情報工学",
     "kaken_mid": "60",
-    "departments_with_field": 148,
+    "departments_with_field": 186,
     "concepts": [
      {
       "concept": "ict",
@@ -2310,7 +3259,7 @@
    {
     "field": "情報科学、情報工学",
     "kaken_mid": "60",
-    "departments_with_field": 148,
+    "departments_with_field": 186,
     "concepts": [
      {
       "concept": "ict",
@@ -2323,7 +3272,7 @@
    {
     "field": "社会学",
     "kaken_mid": "08",
-    "departments_with_field": 68,
+    "departments_with_field": 86,
     "concepts": [
      {
       "concept": "household-economics",
@@ -2338,7 +3287,7 @@
    {
     "field": "解析学、応用数学",
     "kaken_mid": "12",
-    "departments_with_field": 108,
+    "departments_with_field": 123,
     "concepts": [
      {
       "concept": "math",
@@ -2351,7 +3300,7 @@
    {
     "field": "社会学",
     "kaken_mid": "08",
-    "departments_with_field": 68,
+    "departments_with_field": 86,
     "concepts": [
      {
       "concept": "household-economics",
@@ -2360,11 +3309,46 @@
     ]
    }
   ],
+  "ynu|経済学部|経済学科": [
+   {
+    "field": "環境保全対策",
+    "kaken_mid": "64",
+    "departments_with_field": 44,
+    "concepts": [
+     {
+      "concept": "environment",
+      "label": "環境経済・環境科学"
+     }
+    ]
+   },
+   {
+    "field": "法学",
+    "kaken_mid": "05",
+    "departments_with_field": 50,
+    "concepts": [
+     {
+      "concept": "law-econ",
+      "label": "経済法・租税法"
+     }
+    ]
+   },
+   {
+    "field": "地理学、文化人類学、民俗学",
+    "kaken_mid": "04",
+    "departments_with_field": 102,
+    "concepts": [
+     {
+      "concept": "area-economy",
+      "label": "地域研究としての各国経済（アジア・米国・EU）"
+     }
+    ]
+   }
+  ],
   "aoyama|教育人間科学部|教育学科": [
    {
     "field": "文学、言語学",
     "kaken_mid": "02",
-    "departments_with_field": 87,
+    "departments_with_field": 109,
     "concepts": [
      {
       "concept": "media-edu",
@@ -2377,7 +3361,7 @@
    {
     "field": "歴史学、考古学、博物館学",
     "kaken_mid": "03",
-    "departments_with_field": 29,
+    "departments_with_field": 41,
     "concepts": [
      {
       "concept": "arts-management",
@@ -2388,7 +3372,7 @@
    {
     "field": "社会学",
     "kaken_mid": "08",
-    "departments_with_field": 68,
+    "departments_with_field": 86,
     "concepts": [
      {
       "concept": "arts-management",
@@ -2403,7 +3387,7 @@
    {
     "field": "経済学、経営学",
     "kaken_mid": "07",
-    "departments_with_field": 101,
+    "departments_with_field": 118,
     "concepts": [
      {
       "concept": "org-hr",
@@ -2420,7 +3404,7 @@
    {
     "field": "地理学、文化人類学、民俗学",
     "kaken_mid": "04",
-    "departments_with_field": 76,
+    "departments_with_field": 102,
     "concepts": [
      {
       "concept": "women-edu",
@@ -2433,7 +3417,7 @@
    {
     "field": "文学、言語学",
     "kaken_mid": "02",
-    "departments_with_field": 87,
+    "departments_with_field": 109,
     "concepts": [
      {
       "concept": "children-culture",
@@ -2446,7 +3430,7 @@
    {
     "field": "文学、言語学",
     "kaken_mid": "02",
-    "departments_with_field": 87,
+    "departments_with_field": 109,
     "concepts": [
      {
       "concept": "children-culture",
@@ -2459,7 +3443,7 @@
    {
     "field": "リハビリテーション科学、スポーツ科学、健康科学",
     "kaken_mid": "59",
-    "departments_with_field": 14,
+    "departments_with_field": 27,
     "concepts": [
      {
       "concept": "body-edu",
@@ -2468,11 +3452,897 @@
     ]
    }
   ],
+  "tsukuba|人間学群|障害科学類": [
+   {
+    "field": "社会学",
+    "kaken_mid": "08",
+    "departments_with_field": 86,
+    "concepts": [
+     {
+      "concept": "disability-welfare",
+      "label": "障害者福祉とソーシャルワーク"
+     }
+    ]
+   },
+   {
+    "field": "情報科学、情報工学",
+    "kaken_mid": "60",
+    "departments_with_field": 186,
+    "concepts": [
+     {
+      "concept": "psych-stats",
+      "label": "心理学統計法"
+     }
+    ]
+   }
+  ],
+  "chiba|教育学部|学校教員養成課程（中学校コース）": [
+   {
+    "field": "遺伝学、進化生物学、生態学、人類学",
+    "kaken_mid": "45",
+    "departments_with_field": 24,
+    "concepts": [
+     {
+      "concept": "science-subject",
+      "label": "理科の専門（物理・化学・生物・地学の実験）"
+     }
+    ]
+   },
+   {
+    "field": "代数学、幾何学",
+    "kaken_mid": "11",
+    "departments_with_field": 26,
+    "concepts": [
+     {
+      "concept": "math-subject",
+      "label": "数学の専門（代数・幾何・解析・確率）"
+     }
+    ]
+   },
+   {
+    "field": "材料力学、生産工学、設計工学",
+    "kaken_mid": "18",
+    "departments_with_field": 37,
+    "concepts": [
+     {
+      "concept": "tech-making",
+      "label": "ものづくり技術（木材・金属加工、電気、栽培）"
+     }
+    ]
+   }
+  ],
+  "chiba|教育学部|学校教員養成課程（小中専門教科コース）": [
+   {
+    "field": "リハビリテーション科学、スポーツ科学、健康科学",
+    "kaken_mid": "59",
+    "departments_with_field": 27,
+    "concepts": [
+     {
+      "concept": "pe-subject",
+      "label": "体育の実技（陸上・水泳・器械運動・球技・武道）"
+     },
+     {
+      "concept": "home-economics",
+      "label": "家庭科の専門（食物・被服・住居・家族）"
+     }
+    ]
+   },
+   {
+    "field": "社会学",
+    "kaken_mid": "08",
+    "departments_with_field": 86,
+    "concepts": [
+     {
+      "concept": "home-economics",
+      "label": "家庭科の専門（食物・被服・住居・家族）"
+     }
+    ]
+   },
+   {
+    "field": "思想、芸術",
+    "kaken_mid": "01",
+    "departments_with_field": 110,
+    "concepts": [
+     {
+      "concept": "music-subject",
+      "label": "音楽の専門（声楽・器楽・作曲・指揮）"
+     },
+     {
+      "concept": "art-subject",
+      "label": "美術の専門（絵画・彫刻・デザイン・工芸）"
+     }
+    ]
+   }
+  ],
+  "chiba|教育学部|学校教員養成課程（英語教育コース）": [
+   {
+    "field": "文学、言語学",
+    "kaken_mid": "02",
+    "departments_with_field": 109,
+    "concepts": [
+     {
+      "concept": "english-subject",
+      "label": "英語の専門（英語学・英米文学・英語音声）"
+     }
+    ]
+   }
+  ],
+  "chiba|教育学部|学校教員養成課程（養護教諭コース）": [
+   {
+    "field": "リハビリテーション科学、スポーツ科学、健康科学",
+    "kaken_mid": "59",
+    "departments_with_field": 27,
+    "concepts": [
+     {
+      "concept": "school-health",
+      "label": "学校保健・健康教育"
+     }
+    ]
+   },
+   {
+    "field": "社会医学、看護学",
+    "kaken_mid": "58",
+    "departments_with_field": 30,
+    "concepts": [
+     {
+      "concept": "school-nursing",
+      "label": "養護学・学校看護と救急処置"
+     },
+     {
+      "concept": "school-health",
+      "label": "学校保健・健康教育"
+     },
+     {
+      "concept": "health-counseling",
+      "label": "健康相談活動"
+     }
+    ]
+   }
+  ],
+  "gakugei|教育学部|初等教育専攻（教科コース）": [
+   {
+    "field": "遺伝学、進化生物学、生態学、人類学",
+    "kaken_mid": "45",
+    "departments_with_field": 24,
+    "concepts": [
+     {
+      "concept": "science-subject",
+      "label": "理科の専門（物理・化学・生物・地学の実験）"
+     }
+    ]
+   },
+   {
+    "field": "代数学、幾何学",
+    "kaken_mid": "11",
+    "departments_with_field": 26,
+    "concepts": [
+     {
+      "concept": "math-subject",
+      "label": "数学の専門（代数・幾何・解析・確率）"
+     }
+    ]
+   },
+   {
+    "field": "リハビリテーション科学、スポーツ科学、健康科学",
+    "kaken_mid": "59",
+    "departments_with_field": 27,
+    "concepts": [
+     {
+      "concept": "pe-subject",
+      "label": "体育の実技（陸上・水泳・器械運動・球技・武道）"
+     },
+     {
+      "concept": "home-economics",
+      "label": "家庭科の専門（食物・被服・住居・家族）"
+     }
+    ]
+   }
+  ],
+  "gakugei|教育学部|初等教育専攻（学校心理プログラム）": [
+   {
+    "field": "情報科学、情報工学",
+    "kaken_mid": "60",
+    "departments_with_field": 186,
+    "concepts": [
+     {
+      "concept": "psych-stats",
+      "label": "心理学統計法"
+     }
+    ]
+   }
+  ],
+  "gakugei|教育学部|初等教育専攻（国際教育プログラム）": [
+   {
+    "field": "文学、言語学",
+    "kaken_mid": "02",
+    "departments_with_field": 109,
+    "concepts": [
+     {
+      "concept": "japanese-l2",
+      "label": "日本語を第二言語として教える"
+     },
+     {
+      "concept": "intercultural",
+      "label": "異文化コミュニケーション"
+     }
+    ]
+   }
+  ],
+  "gakugei|教育学部|初等教育専攻（環境教育プログラム）": [
+   {
+    "field": "地球惑星科学",
+    "kaken_mid": "17",
+    "departments_with_field": 18,
+    "concepts": [
+     {
+      "concept": "field-work",
+      "label": "野外調査・実習"
+     }
+    ]
+   },
+   {
+    "field": "遺伝学、進化生物学、生態学、人類学",
+    "kaken_mid": "45",
+    "departments_with_field": 24,
+    "concepts": [
+     {
+      "concept": "ecology-evolution",
+      "label": "生態学・進化・多様性"
+     }
+    ]
+   }
+  ],
+  "gakugei|教育学部|初等教育専攻（幼児教育コース）": [
+   {
+    "field": "文学、言語学",
+    "kaken_mid": "02",
+    "departments_with_field": 109,
+    "concepts": [
+     {
+      "concept": "children-culture",
+      "label": "児童文化・児童文学・絵本"
+     }
+    ]
+   },
+   {
+    "field": "思想、芸術",
+    "kaken_mid": "01",
+    "departments_with_field": 110,
+    "concepts": [
+     {
+      "concept": "music-subject",
+      "label": "音楽の専門（声楽・器楽・作曲・指揮）"
+     }
+    ]
+   }
+  ],
+  "gakugei|教育学部|中等教育専攻（国語コース）": [
+   {
+    "field": "文学、言語学",
+    "kaken_mid": "02",
+    "departments_with_field": 109,
+    "concepts": [
+     {
+      "concept": "japanese-subject",
+      "label": "国語の専門（日本語学・日本文学・漢文）"
+     },
+     {
+      "concept": "japanese-linguistics",
+      "label": "日本語学（国語学）"
+     },
+     {
+      "concept": "classical-lit",
+      "label": "古典文学の基礎"
+     },
+     {
+      "concept": "modern-lit",
+      "label": "近代文学の基礎"
+     },
+     {
+      "concept": "classical-chinese",
+      "label": "漢文学"
+     }
+    ]
+   }
+  ],
+  "gakugei|教育学部|中等教育専攻（社会コース）": [
+   {
+    "field": "歴史学、考古学、博物館学",
+    "kaken_mid": "03",
+    "departments_with_field": 41,
+    "concepts": [
+     {
+      "concept": "social-subject",
+      "label": "社会科の専門（歴史・地理・公民）"
+     },
+     {
+      "concept": "regional-history",
+      "label": "日本・アジア・欧米の歴史"
+     }
+    ]
+   },
+   {
+    "field": "政治学",
+    "kaken_mid": "06",
+    "departments_with_field": 72,
+    "concepts": [
+     {
+      "concept": "social-subject",
+      "label": "社会科の専門（歴史・地理・公民）"
+     },
+     {
+      "concept": "political-science",
+      "label": "政治学の入門・原論"
+     }
+    ]
+   },
+   {
+    "field": "社会学",
+    "kaken_mid": "08",
+    "departments_with_field": 86,
+    "concepts": [
+     {
+      "concept": "sociology",
+      "label": "社会学"
+     }
+    ]
+   }
+  ],
+  "gakugei|教育学部|中等教育専攻（数学コース）": [
+   {
+    "field": "代数学、幾何学",
+    "kaken_mid": "11",
+    "departments_with_field": 26,
+    "concepts": [
+     {
+      "concept": "math-subject",
+      "label": "数学の専門（代数・幾何・解析・確率）"
+     },
+     {
+      "concept": "algebra",
+      "label": "代数学（群・環・体）"
+     },
+     {
+      "concept": "geometry",
+      "label": "幾何学"
+     }
+    ]
+   },
+   {
+    "field": "解析学、応用数学",
+    "kaken_mid": "12",
+    "departments_with_field": 123,
+    "concepts": [
+     {
+      "concept": "math-subject",
+      "label": "数学の専門（代数・幾何・解析・確率）"
+     },
+     {
+      "concept": "analysis",
+      "label": "解析学（複素関数・微分方程式）"
+     }
+    ]
+   }
+  ],
+  "gakugei|教育学部|中等教育専攻（理科コース）": [
+   {
+    "field": "地球惑星科学",
+    "kaken_mid": "17",
+    "departments_with_field": 18,
+    "concepts": [
+     {
+      "concept": "earth-planet",
+      "label": "地球惑星科学"
+     },
+     {
+      "concept": "field-work",
+      "label": "野外調査・実習"
+     }
+    ]
+   },
+   {
+    "field": "遺伝学、進化生物学、生態学、人類学",
+    "kaken_mid": "45",
+    "departments_with_field": 24,
+    "concepts": [
+     {
+      "concept": "science-subject",
+      "label": "理科の専門（物理・化学・生物・地学の実験）"
+     },
+     {
+      "concept": "ecology-evolution",
+      "label": "生態学・進化・多様性"
+     }
+    ]
+   },
+   {
+    "field": "有機化学",
+    "kaken_mid": "33",
+    "departments_with_field": 34,
+    "concepts": [
+     {
+      "concept": "organic-chem",
+      "label": "有機化学"
+     }
+    ]
+   }
+  ],
+  "gakugei|教育学部|中等教育専攻（音楽コース）": [
+   {
+    "field": "地理学、文化人類学、民俗学",
+    "kaken_mid": "04",
+    "departments_with_field": 102,
+    "concepts": [
+     {
+      "concept": "world-music",
+      "label": "和楽器・民族音楽"
+     }
+    ]
+   },
+   {
+    "field": "思想、芸術",
+    "kaken_mid": "01",
+    "departments_with_field": 110,
+    "concepts": [
+     {
+      "concept": "music-subject",
+      "label": "音楽の専門（声楽・器楽・作曲・指揮）"
+     },
+     {
+      "concept": "music-history",
+      "label": "音楽史・音楽理論"
+     },
+     {
+      "concept": "world-music",
+      "label": "和楽器・民族音楽"
+     },
+     {
+      "concept": "music-performance",
+      "label": "声楽・ピアノの演奏"
+     }
+    ]
+   }
+  ],
+  "gakugei|教育学部|中等教育専攻（美術コース）": [
+   {
+    "field": "思想、芸術",
+    "kaken_mid": "01",
+    "departments_with_field": 110,
+    "concepts": [
+     {
+      "concept": "art-subject",
+      "label": "美術の専門（絵画・彫刻・デザイン・工芸）"
+     },
+     {
+      "concept": "art-history",
+      "label": "美学美術史"
+     },
+     {
+      "concept": "painting",
+      "label": "絵画の構成と色彩"
+     },
+     {
+      "concept": "sculpt",
+      "label": "彫刻と立体造形"
+     },
+     {
+      "concept": "craft",
+      "label": "素材と道具のデザイン"
+     }
+    ]
+   }
+  ],
+  "gakugei|教育学部|中等教育専攻（保健体育コース）": [
+   {
+    "field": "リハビリテーション科学、スポーツ科学、健康科学",
+    "kaken_mid": "59",
+    "departments_with_field": 27,
+    "concepts": [
+     {
+      "concept": "pe-subject",
+      "label": "体育の実技（陸上・水泳・器械運動・球技・武道）"
+     },
+     {
+      "concept": "school-health",
+      "label": "学校保健・健康教育"
+     },
+     {
+      "concept": "exercise-science",
+      "label": "運動生理学・バイオメカニクス"
+     },
+     {
+      "concept": "body-edu",
+      "label": "身体教育学"
+     },
+     {
+      "concept": "coaching",
+      "label": "コーチングとトレーニング科学"
+     }
+    ]
+   },
+   {
+    "field": "社会医学、看護学",
+    "kaken_mid": "58",
+    "departments_with_field": 30,
+    "concepts": [
+     {
+      "concept": "school-health",
+      "label": "学校保健・健康教育"
+     }
+    ]
+   }
+  ],
+  "gakugei|教育学部|中等教育専攻（家庭コース）": [
+   {
+    "field": "建築学",
+    "kaken_mid": "23",
+    "departments_with_field": 27,
+    "concepts": [
+     {
+      "concept": "housing-life",
+      "label": "住居学・住生活学"
+     }
+    ]
+   },
+   {
+    "field": "リハビリテーション科学、スポーツ科学、健康科学",
+    "kaken_mid": "59",
+    "departments_with_field": 27,
+    "concepts": [
+     {
+      "concept": "home-economics",
+      "label": "家庭科の専門（食物・被服・住居・家族）"
+     }
+    ]
+   },
+   {
+    "field": "社会学",
+    "kaken_mid": "08",
+    "departments_with_field": 86,
+    "concepts": [
+     {
+      "concept": "home-economics",
+      "label": "家庭科の専門（食物・被服・住居・家族）"
+     },
+     {
+      "concept": "housing-life",
+      "label": "住居学・住生活学"
+     },
+     {
+      "concept": "household-economics",
+      "label": "生活経済・家庭経営"
+     }
+    ]
+   }
+  ],
+  "gakugei|教育学部|中等教育専攻（技術コース）": [
+   {
+    "field": "材料力学、生産工学、設計工学",
+    "kaken_mid": "18",
+    "departments_with_field": 37,
+    "concepts": [
+     {
+      "concept": "tech-making",
+      "label": "ものづくり技術（木材・金属加工、電気、栽培）"
+     },
+     {
+      "concept": "design-drawing",
+      "label": "機械設計・製図"
+     }
+    ]
+   },
+   {
+    "field": "電気電子工学",
+    "kaken_mid": "21",
+    "departments_with_field": 59,
+    "concepts": [
+     {
+      "concept": "circuits",
+      "label": "電気回路"
+     },
+     {
+      "concept": "control",
+      "label": "制御工学"
+     }
+    ]
+   },
+   {
+    "field": "情報科学、情報工学",
+    "kaken_mid": "60",
+    "departments_with_field": 186,
+    "concepts": [
+     {
+      "concept": "programming",
+      "label": "プログラミング（演習・実習つき）"
+     }
+    ]
+   }
+  ],
+  "gakugei|教育学部|中等教育専攻（英語コース）": [
+   {
+    "field": "地理学、文化人類学、民俗学",
+    "kaken_mid": "04",
+    "departments_with_field": 102,
+    "concepts": [
+     {
+      "concept": "culture-society",
+      "label": "語圏の文化と社会"
+     }
+    ]
+   },
+   {
+    "field": "文学、言語学",
+    "kaken_mid": "02",
+    "departments_with_field": 109,
+    "concepts": [
+     {
+      "concept": "english-subject",
+      "label": "英語の専門（英語学・英米文学・英語音声）"
+     },
+     {
+      "concept": "linguistics-tesol",
+      "label": "言語学と英語教育（TESOL）"
+     },
+     {
+      "concept": "english-academic",
+      "label": "英語のアカデミック・スキル（読む・書く・発表）"
+     }
+    ]
+   }
+  ],
+  "gakugei|教育学部|中等教育専攻（書道コース）": [
+   {
+    "field": "文学、言語学",
+    "kaken_mid": "02",
+    "departments_with_field": 109,
+    "concepts": [
+     {
+      "concept": "japanese-subject",
+      "label": "国語の専門（日本語学・日本文学・漢文）"
+     }
+    ]
+   },
+   {
+    "field": "思想、芸術",
+    "kaken_mid": "01",
+    "departments_with_field": 110,
+    "concepts": [
+     {
+      "concept": "calligraphy",
+      "label": "書の実技（漢字・仮名）"
+     },
+     {
+      "concept": "calligraphy-history",
+      "label": "書道史・書論と鑑賞"
+     },
+     {
+      "concept": "seal-engraving",
+      "label": "篆刻・刻字"
+     }
+    ]
+   }
+  ],
+  "gakugei|教育学部|中等教育専攻（情報コース）": [
+   {
+    "field": "代数学、幾何学",
+    "kaken_mid": "11",
+    "departments_with_field": 26,
+    "concepts": [
+     {
+      "concept": "math-subject",
+      "label": "数学の専門（代数・幾何・解析・確率）"
+     }
+    ]
+   },
+   {
+    "field": "人間情報学",
+    "kaken_mid": "61",
+    "departments_with_field": 45,
+    "concepts": [
+     {
+      "concept": "ai-ml",
+      "label": "知能情報・機械学習"
+     }
+    ]
+   },
+   {
+    "field": "応用情報学",
+    "kaken_mid": "62",
+    "departments_with_field": 59,
+    "concepts": [
+     {
+      "concept": "ict-edu",
+      "label": "情報教育と学校のICT活用"
+     }
+    ]
+   }
+  ],
+  "gakugei|教育学部|養護教育専攻": [
+   {
+    "field": "基礎医学",
+    "kaken_mid": "48",
+    "departments_with_field": 23,
+    "concepts": [
+     {
+      "concept": "body-pharma-genetics",
+      "label": "解剖・生理・薬理と人類遺伝"
+     }
+    ]
+   },
+   {
+    "field": "リハビリテーション科学、スポーツ科学、健康科学",
+    "kaken_mid": "59",
+    "departments_with_field": 27,
+    "concepts": [
+     {
+      "concept": "school-health",
+      "label": "学校保健・健康教育"
+     }
+    ]
+   },
+   {
+    "field": "社会医学、看護学",
+    "kaken_mid": "58",
+    "departments_with_field": 30,
+    "concepts": [
+     {
+      "concept": "school-nursing",
+      "label": "養護学・学校看護と救急処置"
+     },
+     {
+      "concept": "school-health",
+      "label": "学校保健・健康教育"
+     },
+     {
+      "concept": "health-counseling",
+      "label": "健康相談活動"
+     },
+     {
+      "concept": "mental-health",
+      "label": "健康心理と精神保健"
+     }
+    ]
+   }
+  ],
+  "gakugei|教育学部|教育支援専攻（生涯学習・文化遺産教育コース）": [
+   {
+    "field": "歴史学、考古学、博物館学",
+    "kaken_mid": "03",
+    "departments_with_field": 41,
+    "concepts": [
+     {
+      "concept": "archaeology",
+      "label": "考古学"
+     },
+     {
+      "concept": "heritage-science",
+      "label": "文化財科学・保存科学"
+     },
+     {
+      "concept": "museum-studies",
+      "label": "博物館学（学芸員の学び）"
+     }
+    ]
+   },
+   {
+    "field": "文学、言語学",
+    "kaken_mid": "02",
+    "departments_with_field": 109,
+    "concepts": [
+     {
+      "concept": "library-info",
+      "label": "図書館情報学"
+     },
+     {
+      "concept": "media-edu",
+      "label": "教育とメディア・学校図書館"
+     }
+    ]
+   }
+  ],
+  "ynu|教育学部|学校教員養成課程（言語・文化・社会系教育コース）": [
+   {
+    "field": "歴史学、考古学、博物館学",
+    "kaken_mid": "03",
+    "departments_with_field": 41,
+    "concepts": [
+     {
+      "concept": "social-subject",
+      "label": "社会科の専門（歴史・地理・公民）"
+     }
+    ]
+   },
+   {
+    "field": "政治学",
+    "kaken_mid": "06",
+    "departments_with_field": 72,
+    "concepts": [
+     {
+      "concept": "social-subject",
+      "label": "社会科の専門（歴史・地理・公民）"
+     }
+    ]
+   },
+   {
+    "field": "地理学、文化人類学、民俗学",
+    "kaken_mid": "04",
+    "departments_with_field": 102,
+    "concepts": [
+     {
+      "concept": "social-subject",
+      "label": "社会科の専門（歴史・地理・公民）"
+     }
+    ]
+   }
+  ],
+  "ynu|教育学部|学校教員養成課程（自然・生活系教育コース）": [
+   {
+    "field": "遺伝学、進化生物学、生態学、人類学",
+    "kaken_mid": "45",
+    "departments_with_field": 24,
+    "concepts": [
+     {
+      "concept": "science-subject",
+      "label": "理科の専門（物理・化学・生物・地学の実験）"
+     }
+    ]
+   },
+   {
+    "field": "代数学、幾何学",
+    "kaken_mid": "11",
+    "departments_with_field": 26,
+    "concepts": [
+     {
+      "concept": "math-subject",
+      "label": "数学の専門（代数・幾何・解析・確率）"
+     }
+    ]
+   },
+   {
+    "field": "リハビリテーション科学、スポーツ科学、健康科学",
+    "kaken_mid": "59",
+    "departments_with_field": 27,
+    "concepts": [
+     {
+      "concept": "home-economics",
+      "label": "家庭科の専門（食物・被服・住居・家族）"
+     }
+    ]
+   }
+  ],
+  "ynu|教育学部|学校教員養成課程（芸術・身体・発達支援系教育コース）": [
+   {
+    "field": "リハビリテーション科学、スポーツ科学、健康科学",
+    "kaken_mid": "59",
+    "departments_with_field": 27,
+    "concepts": [
+     {
+      "concept": "pe-subject",
+      "label": "体育の実技（陸上・水泳・器械運動・球技・武道）"
+     }
+    ]
+   },
+   {
+    "field": "思想、芸術",
+    "kaken_mid": "01",
+    "departments_with_field": 110,
+    "concepts": [
+     {
+      "concept": "music-subject",
+      "label": "音楽の専門（声楽・器楽・作曲・指揮）"
+     },
+     {
+      "concept": "art-subject",
+      "label": "美術の専門（絵画・彫刻・デザイン・工芸）"
+     }
+    ]
+   }
+  ],
   "waseda|基幹理工学部|電子物理システム学科": [
    {
     "field": "結晶工学、光工学",
     "kaken_mid": "30",
-    "departments_with_field": 5,
+    "departments_with_field": 8,
     "concepts": [
      {
       "concept": "optics",
@@ -2485,7 +4355,7 @@
    {
     "field": "生体医工学、生体材料学、医用システム、医療技術評価・福祉工学",
     "kaken_mid": "90",
-    "departments_with_field": 11,
+    "departments_with_field": 23,
     "concepts": [
      {
       "concept": "bio-life",
@@ -2496,7 +4366,7 @@
    {
     "field": "社会システム工学、安全工学、防災工学",
     "kaken_mid": "25",
-    "departments_with_field": 28,
+    "departments_with_field": 44,
     "concepts": [
      {
       "concept": "ethics",
@@ -2509,7 +4379,7 @@
    {
     "field": "思想、芸術",
     "kaken_mid": "01",
-    "departments_with_field": 88,
+    "departments_with_field": 110,
     "concepts": [
      {
       "concept": "design-thinking",
@@ -2522,7 +4392,7 @@
    {
     "field": "結晶工学、光工学",
     "kaken_mid": "30",
-    "departments_with_field": 5,
+    "departments_with_field": 8,
     "concepts": [
      {
       "concept": "optics",
@@ -2533,7 +4403,7 @@
    {
     "field": "生体医工学、生体材料学、医用システム、医療技術評価・福祉工学",
     "kaken_mid": "90",
-    "departments_with_field": 11,
+    "departments_with_field": 23,
     "concepts": [
      {
       "concept": "biomed",
@@ -2550,7 +4420,7 @@
    {
     "field": "社会システム工学、安全工学、防災工学",
     "kaken_mid": "25",
-    "departments_with_field": 28,
+    "departments_with_field": 44,
     "concepts": [
      {
       "concept": "ethics",
@@ -2563,7 +4433,7 @@
    {
     "field": "生体医工学、生体材料学、医用システム、医療技術評価・福祉工学",
     "kaken_mid": "90",
-    "departments_with_field": 11,
+    "departments_with_field": 23,
     "concepts": [
      {
       "concept": "bio-life",
@@ -2580,7 +4450,7 @@
    {
     "field": "結晶工学、光工学",
     "kaken_mid": "30",
-    "departments_with_field": 5,
+    "departments_with_field": 8,
     "concepts": [
      {
       "concept": "optics",
@@ -2593,7 +4463,7 @@
    {
     "field": "結晶工学、光工学",
     "kaken_mid": "30",
-    "departments_with_field": 5,
+    "departments_with_field": 8,
     "concepts": [
      {
       "concept": "optics",
@@ -2606,11 +4476,73 @@
     ]
    }
   ],
+  "chiba|工学部|総合工学科（医工学コース）": [
+   {
+    "field": "生体医工学、生体材料学、医用システム、医療技術評価・福祉工学",
+    "kaken_mid": "90",
+    "departments_with_field": 23,
+    "concepts": [
+     {
+      "concept": "biomed",
+      "label": "生体計測と医療機器"
+     },
+     {
+      "concept": "med-imaging",
+      "label": "医用画像・医療支援機器"
+     },
+     {
+      "concept": "biomech",
+      "label": "生体機械工学"
+     },
+     {
+      "concept": "medical-eng",
+      "label": "医療・生体の工学（生理学・バイオマテリアル）"
+     }
+    ]
+   },
+   {
+    "field": "材料力学、生産工学、設計工学",
+    "kaken_mid": "18",
+    "departments_with_field": 37,
+    "concepts": [
+     {
+      "concept": "biomech",
+      "label": "生体機械工学"
+     }
+    ]
+   }
+  ],
+  "chiba|工学部|総合工学科（電気電子工学コース）": [
+   {
+    "field": "結晶工学、光工学",
+    "kaken_mid": "30",
+    "departments_with_field": 8,
+    "concepts": [
+     {
+      "concept": "optics",
+      "label": "光エレクトロニクス"
+     }
+    ]
+   }
+  ],
+  "tmu|システムデザイン学部|電気電子工学科": [
+   {
+    "field": "結晶工学、光工学",
+    "kaken_mid": "30",
+    "departments_with_field": 8,
+    "concepts": [
+     {
+      "concept": "optics",
+      "label": "光エレクトロニクス"
+     }
+    ]
+   }
+  ],
   "keio|環境情報学部|環境情報学科": [
    {
     "field": "解析学、応用数学",
     "kaken_mid": "12",
-    "departments_with_field": 108,
+    "departments_with_field": 123,
     "concepts": [
      {
       "concept": "data-science-required",
@@ -2621,7 +4553,7 @@
    {
     "field": "情報科学、情報工学",
     "kaken_mid": "60",
-    "departments_with_field": 148,
+    "departments_with_field": 186,
     "concepts": [
      {
       "concept": "programming-required",
@@ -2638,7 +4570,7 @@
    {
     "field": "法学",
     "kaken_mid": "05",
-    "departments_with_field": 42,
+    "departments_with_field": 50,
     "concepts": [
      {
       "concept": "env-law",
@@ -2649,7 +4581,7 @@
    {
     "field": "政治学",
     "kaken_mid": "06",
-    "departments_with_field": 59,
+    "departments_with_field": 72,
     "concepts": [
      {
       "concept": "development",
@@ -2660,7 +4592,7 @@
    {
     "field": "社会学",
     "kaken_mid": "08",
-    "departments_with_field": 68,
+    "departments_with_field": 86,
     "concepts": [
      {
       "concept": "local-revitalization",
@@ -2673,7 +4605,7 @@
    {
     "field": "地球惑星科学",
     "kaken_mid": "17",
-    "departments_with_field": 11,
+    "departments_with_field": 18,
     "concepts": [
      {
       "concept": "ocean",
@@ -2686,7 +4618,7 @@
    {
     "field": "航空宇宙工学、船舶海洋工学",
     "kaken_mid": "24",
-    "departments_with_field": 6,
+    "departments_with_field": 9,
     "concepts": [
      {
       "concept": "offshore",
@@ -2697,7 +4629,7 @@
    {
     "field": "地球惑星科学",
     "kaken_mid": "17",
-    "departments_with_field": 11,
+    "departments_with_field": 18,
     "concepts": [
      {
       "concept": "ocean",
@@ -2710,7 +4642,7 @@
    {
     "field": "森林科学、水産学",
     "kaken_mid": "40",
-    "departments_with_field": 7,
+    "departments_with_field": 13,
     "concepts": [
      {
       "concept": "forest",
@@ -2719,11 +4651,89 @@
     ]
    }
   ],
+  "chiba|園芸学部|緑地環境学科": [
+   {
+    "field": "森林科学、水産学",
+    "kaken_mid": "40",
+    "departments_with_field": 13,
+    "concepts": [
+     {
+      "concept": "forest",
+      "label": "森林と地域の資源管理"
+     }
+    ]
+   },
+   {
+    "field": "建築学",
+    "kaken_mid": "23",
+    "departments_with_field": 27,
+    "concepts": [
+     {
+      "concept": "garden-design",
+      "label": "庭園・ランドスケープデザイン"
+     },
+     {
+      "concept": "urban-planning-lab",
+      "label": "都市計画の演習（調査・提案）"
+     }
+    ]
+   },
+   {
+    "field": "リハビリテーション科学、スポーツ科学、健康科学",
+    "kaken_mid": "59",
+    "departments_with_field": 27,
+    "concepts": [
+     {
+      "concept": "horticultural-therapy",
+      "label": "園芸療法・緑地福祉"
+     }
+    ]
+   }
+  ],
+  "ynu|都市科学部|環境リスク共生学科": [
+   {
+    "field": "地球惑星科学",
+    "kaken_mid": "17",
+    "departments_with_field": 18,
+    "concepts": [
+     {
+      "concept": "ocean",
+      "label": "海洋観測"
+     },
+     {
+      "concept": "geochemistry",
+      "label": "地球化学・地球史（惑星科学序論・地球史概論）"
+     }
+    ]
+   },
+   {
+    "field": "建築学",
+    "kaken_mid": "23",
+    "departments_with_field": 27,
+    "concepts": [
+     {
+      "concept": "urban-env",
+      "label": "都市環境のデザイン"
+     }
+    ]
+   },
+   {
+    "field": "土木工学",
+    "kaken_mid": "22",
+    "departments_with_field": 32,
+    "concepts": [
+     {
+      "concept": "urban-env",
+      "label": "都市環境のデザイン"
+     }
+    ]
+   }
+  ],
   "sophia|文学部|ドイツ文学科": [
    {
     "field": "歴史学、考古学、博物館学",
     "kaken_mid": "03",
-    "departments_with_field": 29,
+    "departments_with_field": 41,
     "concepts": [
      {
       "concept": "cultural-history",
@@ -2734,7 +4744,7 @@
    {
     "field": "思想、芸術",
     "kaken_mid": "01",
-    "departments_with_field": 88,
+    "departments_with_field": 110,
     "concepts": [
      {
       "concept": "cultural-history",
@@ -2747,7 +4757,7 @@
    {
     "field": "思想、芸術",
     "kaken_mid": "01",
-    "departments_with_field": 88,
+    "departments_with_field": 110,
     "concepts": [
      {
       "concept": "film-stage",
@@ -2760,7 +4770,7 @@
    {
     "field": "歴史学、考古学、博物館学",
     "kaken_mid": "03",
-    "departments_with_field": 29,
+    "departments_with_field": 41,
     "concepts": [
      {
       "concept": "area-history",
@@ -2773,7 +4783,7 @@
    {
     "field": "歴史学、考古学、博物館学",
     "kaken_mid": "03",
-    "departments_with_field": 29,
+    "departments_with_field": 41,
     "concepts": [
      {
       "concept": "area-history",
@@ -2786,7 +4796,7 @@
    {
     "field": "心理学",
     "kaken_mid": "10",
-    "departments_with_field": 52,
+    "departments_with_field": 79,
     "concepts": [
      {
       "concept": "comm-theory",
@@ -2799,7 +4809,7 @@
    {
     "field": "心理学",
     "kaken_mid": "10",
-    "departments_with_field": 52,
+    "departments_with_field": 79,
     "concepts": [
      {
       "concept": "comm-theory",
@@ -2810,9 +4820,20 @@
   ],
   "rikkyo|異文化コミュニケーション学部|異文化コミュニケーション学科": [
    {
+    "field": "政治学",
+    "kaken_mid": "06",
+    "departments_with_field": 72,
+    "concepts": [
+     {
+      "concept": "global-studies",
+      "label": "グローバル研究"
+     }
+    ]
+   },
+   {
     "field": "心理学",
     "kaken_mid": "10",
-    "departments_with_field": 52,
+    "departments_with_field": 79,
     "concepts": [
      {
       "concept": "intercultural",
@@ -2823,24 +4844,13 @@
       "label": "コミュニケーション学の概論"
      }
     ]
-   },
-   {
-    "field": "政治学",
-    "kaken_mid": "06",
-    "departments_with_field": 59,
-    "concepts": [
-     {
-      "concept": "global-studies",
-      "label": "グローバル研究"
-     }
-    ]
    }
   ],
   "gakushuin|文学部|フランス語圏文化学科": [
    {
     "field": "歴史学、考古学、博物館学",
     "kaken_mid": "03",
-    "departments_with_field": 29,
+    "departments_with_field": 41,
     "concepts": [
      {
       "concept": "cultural-history",
@@ -2851,7 +4861,7 @@
    {
     "field": "思想、芸術",
     "kaken_mid": "01",
-    "departments_with_field": 88,
+    "departments_with_field": 110,
     "concepts": [
      {
       "concept": "film-stage",
@@ -2868,7 +4878,18 @@
    {
     "field": "法学",
     "kaken_mid": "05",
-    "departments_with_field": 42,
+    "departments_with_field": 50,
+    "concepts": [
+     {
+      "concept": "ir-org",
+      "label": "国際政治と国際機構"
+     }
+    ]
+   },
+   {
+    "field": "政治学",
+    "kaken_mid": "06",
+    "departments_with_field": 72,
     "concepts": [
      {
       "concept": "ir-org",
@@ -2879,22 +4900,11 @@
    {
     "field": "心理学",
     "kaken_mid": "10",
-    "departments_with_field": 52,
+    "departments_with_field": 79,
     "concepts": [
      {
       "concept": "media-comm",
       "label": "メディアコミュニケーション論"
-     }
-    ]
-   },
-   {
-    "field": "政治学",
-    "kaken_mid": "06",
-    "departments_with_field": 59,
-    "concepts": [
-     {
-      "concept": "ir-org",
-      "label": "国際政治と国際機構"
      }
     ]
    }
@@ -2903,7 +4913,7 @@
    {
     "field": "心理学",
     "kaken_mid": "10",
-    "departments_with_field": 52,
+    "departments_with_field": 79,
     "concepts": [
      {
       "concept": "media-comm",
@@ -2914,7 +4924,7 @@
    {
     "field": "社会学",
     "kaken_mid": "08",
-    "departments_with_field": 68,
+    "departments_with_field": 86,
     "concepts": [
      {
       "concept": "media-comm",
@@ -2923,11 +4933,24 @@
     ]
    }
   ],
+  "chiba|文学部|人文学科（国際言語文化学コース）": [
+   {
+    "field": "心理学",
+    "kaken_mid": "10",
+    "departments_with_field": 79,
+    "concepts": [
+     {
+      "concept": "intercultural",
+      "label": "異文化コミュニケーション"
+     }
+    ]
+   }
+  ],
   "waseda|教育学部|社会科": [
    {
     "field": "法学",
     "kaken_mid": "05",
-    "departments_with_field": 42,
+    "departments_with_field": 50,
     "concepts": [
      {
       "concept": "civics-intro",
@@ -2938,7 +4961,7 @@
    {
     "field": "政治学",
     "kaken_mid": "06",
-    "departments_with_field": 59,
+    "departments_with_field": 72,
     "concepts": [
      {
       "concept": "civics-intro",
@@ -2949,7 +4972,7 @@
    {
     "field": "社会学",
     "kaken_mid": "08",
-    "departments_with_field": 68,
+    "departments_with_field": 86,
     "concepts": [
      {
       "concept": "civics-intro",
@@ -2962,7 +4985,7 @@
    {
     "field": "政治学",
     "kaken_mid": "06",
-    "departments_with_field": 59,
+    "departments_with_field": 72,
     "concepts": [
      {
       "concept": "war-peace",
@@ -2973,7 +4996,7 @@
    {
     "field": "思想、芸術",
     "kaken_mid": "01",
-    "departments_with_field": 88,
+    "departments_with_field": 110,
     "concepts": [
      {
       "concept": "folklore-religion",
@@ -2986,7 +5009,7 @@
    {
     "field": "文学、言語学",
     "kaken_mid": "02",
-    "departments_with_field": 87,
+    "departments_with_field": 109,
     "concepts": [
      {
       "concept": "archives",
@@ -2999,7 +5022,7 @@
    {
     "field": "思想、芸術",
     "kaken_mid": "01",
-    "departments_with_field": 88,
+    "departments_with_field": 110,
     "concepts": [
      {
       "concept": "folklore-religion",
@@ -3008,11 +5031,67 @@
     ]
    }
   ],
+  "chiba|文学部|人文学科（歴史学コース）": [
+   {
+    "field": "思想、芸術",
+    "kaken_mid": "01",
+    "departments_with_field": 110,
+    "concepts": [
+     {
+      "concept": "art-history",
+      "label": "美学美術史"
+     }
+    ]
+   }
+  ],
+  "tmu|都市環境学部|地理環境学科": [
+   {
+    "field": "環境解析評価、放射線・化学物質影響",
+    "kaken_mid": "63",
+    "departments_with_field": 13,
+    "concepts": [
+     {
+      "concept": "env-assessment",
+      "label": "環境アセスメント"
+     }
+    ]
+   },
+   {
+    "field": "地球惑星科学",
+    "kaken_mid": "17",
+    "departments_with_field": 18,
+    "concepts": [
+     {
+      "concept": "landform-climate",
+      "label": "地形学・気候学"
+     }
+    ]
+   },
+   {
+    "field": "土木工学",
+    "kaken_mid": "22",
+    "departments_with_field": 32,
+    "concepts": [
+     {
+      "concept": "spatial-info",
+      "label": "空間情報学（地図データとGIS）"
+     },
+     {
+      "concept": "survey",
+      "label": "測量"
+     },
+     {
+      "concept": "disaster",
+      "label": "防災"
+     }
+    ]
+   }
+  ],
   "ocha|生活科学部|人間生活学科": [
    {
     "field": "地理学、文化人類学、民俗学",
     "kaken_mid": "04",
-    "departments_with_field": 76,
+    "departments_with_field": 102,
     "concepts": [
      {
       "concept": "living-culture",
@@ -3029,7 +5108,7 @@
    {
     "field": "地理学、文化人類学、民俗学",
     "kaken_mid": "04",
-    "departments_with_field": 76,
+    "departments_with_field": 102,
     "concepts": [
      {
       "concept": "multi-culture",
@@ -3046,7 +5125,7 @@
    {
     "field": "教育学",
     "kaken_mid": "09",
-    "departments_with_field": 20,
+    "departments_with_field": 59,
     "concepts": [
      {
       "concept": "education",
@@ -3055,9 +5134,20 @@
     ]
    },
    {
+    "field": "心理学",
+    "kaken_mid": "10",
+    "departments_with_field": 79,
+    "concepts": [
+     {
+      "concept": "psychology",
+      "label": "心理学"
+     }
+    ]
+   },
+   {
     "field": "地理学、文化人類学、民俗学",
     "kaken_mid": "04",
-    "departments_with_field": 76,
+    "departments_with_field": 102,
     "concepts": [
      {
       "concept": "middle-east",
@@ -3070,7 +5160,7 @@
    {
     "field": "教育学",
     "kaken_mid": "09",
-    "departments_with_field": 20,
+    "departments_with_field": 59,
     "concepts": [
      {
       "concept": "education",
@@ -3079,9 +5169,20 @@
     ]
    },
    {
+    "field": "心理学",
+    "kaken_mid": "10",
+    "departments_with_field": 79,
+    "concepts": [
+     {
+      "concept": "psychology",
+      "label": "心理学"
+     }
+    ]
+   },
+   {
     "field": "情報科学、情報工学",
     "kaken_mid": "60",
-    "departments_with_field": 148,
+    "departments_with_field": 186,
     "concepts": [
      {
       "concept": "info-processing",
@@ -3094,11 +5195,48 @@
    {
     "field": "教育学",
     "kaken_mid": "09",
-    "departments_with_field": 20,
+    "departments_with_field": 59,
     "concepts": [
      {
       "concept": "education",
       "label": "教育学"
+     }
+    ]
+   },
+   {
+    "field": "心理学",
+    "kaken_mid": "10",
+    "departments_with_field": 79,
+    "concepts": [
+     {
+      "concept": "psychology",
+      "label": "心理学"
+     }
+    ]
+   }
+  ],
+  "utokyo|文学部|人文学科": [
+   {
+    "field": "心理学",
+    "kaken_mid": "10",
+    "departments_with_field": 79,
+    "concepts": [
+     {
+      "concept": "psychology",
+      "label": "心理学"
+     }
+    ]
+   }
+  ],
+  "tsukuba|人文・文化学群|人文学類": [
+   {
+    "field": "地理学、文化人類学、民俗学",
+    "kaken_mid": "04",
+    "departments_with_field": 102,
+    "concepts": [
+     {
+      "concept": "folklore-religion",
+      "label": "民俗学・宗教学・文化人類学の方法"
      }
     ]
    }
@@ -3107,7 +5245,7 @@
    {
     "field": "電気電子工学",
     "kaken_mid": "21",
-    "departments_with_field": 46,
+    "departments_with_field": 59,
     "concepts": [
      {
       "concept": "electrical-basics",
@@ -3120,7 +5258,7 @@
    {
     "field": "電気電子工学",
     "kaken_mid": "21",
-    "departments_with_field": 46,
+    "departments_with_field": 59,
     "concepts": [
      {
       "concept": "electrical-basics",
@@ -3135,7 +5273,7 @@
    {
     "field": "応用情報学",
     "kaken_mid": "62",
-    "departments_with_field": 46,
+    "departments_with_field": 59,
     "concepts": [
      {
       "concept": "media",
@@ -3148,7 +5286,7 @@
    {
     "field": "機械力学、ロボティクス",
     "kaken_mid": "20",
-    "departments_with_field": 19,
+    "departments_with_field": 25,
     "concepts": [
      {
       "concept": "robotics",
@@ -3159,7 +5297,7 @@
    {
     "field": "応用情報学",
     "kaken_mid": "62",
-    "departments_with_field": 46,
+    "departments_with_field": 59,
     "concepts": [
      {
       "concept": "media",
@@ -3170,7 +5308,7 @@
    {
     "field": "心理学",
     "kaken_mid": "10",
-    "departments_with_field": 52,
+    "departments_with_field": 79,
     "concepts": [
      {
       "concept": "hci",
@@ -3183,7 +5321,7 @@
    {
     "field": "機械力学、ロボティクス",
     "kaken_mid": "20",
-    "departments_with_field": 19,
+    "departments_with_field": 25,
     "concepts": [
      {
       "concept": "robotics",
@@ -3192,20 +5330,9 @@
     ]
    },
    {
-    "field": "物性物理学",
-    "kaken_mid": "13",
-    "departments_with_field": 46,
-    "concepts": [
-     {
-      "concept": "semiconductor",
-      "label": "半導体・電子デバイス・電気物性"
-     }
-    ]
-   },
-   {
     "field": "電気電子工学",
     "kaken_mid": "21",
-    "departments_with_field": 46,
+    "departments_with_field": 59,
     "concepts": [
      {
       "concept": "electrical-basics",
@@ -3228,13 +5355,24 @@
       "label": "半導体・電子デバイス・電気物性"
      }
     ]
+   },
+   {
+    "field": "物性物理学",
+    "kaken_mid": "13",
+    "departments_with_field": 63,
+    "concepts": [
+     {
+      "concept": "semiconductor",
+      "label": "半導体・電子デバイス・電気物性"
+     }
+    ]
    }
   ],
   "meiji|理工学部|機械情報工学科": [
    {
     "field": "機械力学、ロボティクス",
     "kaken_mid": "20",
-    "departments_with_field": 19,
+    "departments_with_field": 25,
     "concepts": [
      {
       "concept": "robotics",
@@ -3245,7 +5383,7 @@
    {
     "field": "社会システム工学、安全工学、防災工学",
     "kaken_mid": "25",
-    "departments_with_field": 28,
+    "departments_with_field": 44,
     "concepts": [
      {
       "concept": "ethics",
@@ -3256,7 +5394,7 @@
    {
     "field": "電気電子工学",
     "kaken_mid": "21",
-    "departments_with_field": 46,
+    "departments_with_field": 59,
     "concepts": [
      {
       "concept": "control",
@@ -3269,7 +5407,7 @@
    {
     "field": "応用情報学",
     "kaken_mid": "62",
-    "departments_with_field": 46,
+    "departments_with_field": 59,
     "concepts": [
      {
       "concept": "media",
@@ -3280,7 +5418,7 @@
    {
     "field": "心理学",
     "kaken_mid": "10",
-    "departments_with_field": 52,
+    "departments_with_field": 79,
     "concepts": [
      {
       "concept": "hci",
@@ -3293,7 +5431,7 @@
    {
     "field": "社会システム工学、安全工学、防災工学",
     "kaken_mid": "25",
-    "departments_with_field": 28,
+    "departments_with_field": 44,
     "concepts": [
      {
       "concept": "optimization",
@@ -3304,7 +5442,7 @@
    {
     "field": "分子生物学、ゲノム科学",
     "kaken_mid": "43",
-    "departments_with_field": 37,
+    "departments_with_field": 46,
     "concepts": [
      {
       "concept": "bio-network",
@@ -3315,7 +5453,7 @@
    {
     "field": "電気電子工学",
     "kaken_mid": "21",
-    "departments_with_field": 46,
+    "departments_with_field": 59,
     "concepts": [
      {
       "concept": "electrical-basics",
@@ -3332,7 +5470,7 @@
    {
     "field": "機械力学、ロボティクス",
     "kaken_mid": "20",
-    "departments_with_field": 19,
+    "departments_with_field": 25,
     "concepts": [
      {
       "concept": "robotics",
@@ -3343,7 +5481,7 @@
    {
     "field": "応用情報学",
     "kaken_mid": "62",
-    "departments_with_field": 46,
+    "departments_with_field": 59,
     "concepts": [
      {
       "concept": "media",
@@ -3354,7 +5492,7 @@
    {
     "field": "心理学",
     "kaken_mid": "10",
-    "departments_with_field": 52,
+    "departments_with_field": 79,
     "concepts": [
      {
       "concept": "hci",
@@ -3367,7 +5505,7 @@
    {
     "field": "電気電子工学",
     "kaken_mid": "21",
-    "departments_with_field": 46,
+    "departments_with_field": 59,
     "concepts": [
      {
       "concept": "electrical-basics",
@@ -3384,7 +5522,7 @@
    {
     "field": "応用情報学",
     "kaken_mid": "62",
-    "departments_with_field": 46,
+    "departments_with_field": 59,
     "concepts": [
      {
       "concept": "media",
@@ -3399,7 +5537,7 @@
    {
     "field": "文学、言語学",
     "kaken_mid": "02",
-    "departments_with_field": 87,
+    "departments_with_field": 109,
     "concepts": [
      {
       "concept": "social-info",
@@ -3412,7 +5550,7 @@
    {
     "field": "心理学",
     "kaken_mid": "10",
-    "departments_with_field": 52,
+    "departments_with_field": 79,
     "concepts": [
      {
       "concept": "hci",
@@ -3425,7 +5563,7 @@
    {
     "field": "電気電子工学",
     "kaken_mid": "21",
-    "departments_with_field": 46,
+    "departments_with_field": 59,
     "concepts": [
      {
       "concept": "signal",
@@ -3436,7 +5574,7 @@
    {
     "field": "応用情報学",
     "kaken_mid": "62",
-    "departments_with_field": 46,
+    "departments_with_field": 59,
     "concepts": [
      {
       "concept": "media",
@@ -3449,7 +5587,7 @@
    {
     "field": "機械力学、ロボティクス",
     "kaken_mid": "20",
-    "departments_with_field": 19,
+    "departments_with_field": 25,
     "concepts": [
      {
       "concept": "robotics",
@@ -3462,7 +5600,7 @@
    {
     "field": "電気電子工学",
     "kaken_mid": "21",
-    "departments_with_field": 46,
+    "departments_with_field": 59,
     "concepts": [
      {
       "concept": "electrical-basics",
@@ -3475,7 +5613,7 @@
    {
     "field": "電気電子工学",
     "kaken_mid": "21",
-    "departments_with_field": 46,
+    "departments_with_field": 59,
     "concepts": [
      {
       "concept": "signal",
@@ -3492,7 +5630,7 @@
    {
     "field": "代数学、幾何学",
     "kaken_mid": "11",
-    "departments_with_field": 17,
+    "departments_with_field": 26,
     "concepts": [
      {
       "concept": "pure-math",
@@ -3505,7 +5643,7 @@
    {
     "field": "応用情報学",
     "kaken_mid": "62",
-    "departments_with_field": 46,
+    "departments_with_field": 59,
     "concepts": [
      {
       "concept": "media",
@@ -3518,7 +5656,7 @@
    {
     "field": "機械力学、ロボティクス",
     "kaken_mid": "20",
-    "departments_with_field": 19,
+    "departments_with_field": 25,
     "concepts": [
      {
       "concept": "robotics",
@@ -3529,7 +5667,7 @@
    {
     "field": "電気電子工学",
     "kaken_mid": "21",
-    "departments_with_field": 46,
+    "departments_with_field": 59,
     "concepts": [
      {
       "concept": "control",
@@ -3540,7 +5678,7 @@
    {
     "field": "心理学",
     "kaken_mid": "10",
-    "departments_with_field": 52,
+    "departments_with_field": 79,
     "concepts": [
      {
       "concept": "hci",
@@ -3553,7 +5691,7 @@
    {
     "field": "電気電子工学",
     "kaken_mid": "21",
-    "departments_with_field": 46,
+    "departments_with_field": 59,
     "concepts": [
      {
       "concept": "signal",
@@ -3566,7 +5704,7 @@
    {
     "field": "応用情報学",
     "kaken_mid": "62",
-    "departments_with_field": 46,
+    "departments_with_field": 59,
     "concepts": [
      {
       "concept": "social-info",
@@ -3577,7 +5715,7 @@
    {
     "field": "文学、言語学",
     "kaken_mid": "02",
-    "departments_with_field": 87,
+    "departments_with_field": 109,
     "concepts": [
      {
       "concept": "culture-data",
@@ -3590,11 +5728,187 @@
     ]
    }
   ],
+  "tsukuba|情報学群|情報科学類": [
+   {
+    "field": "応用情報学",
+    "kaken_mid": "62",
+    "departments_with_field": 59,
+    "concepts": [
+     {
+      "concept": "media",
+      "label": "メディア（CG・映像・音響・マルチメディア）"
+     }
+    ]
+   },
+   {
+    "field": "物性物理学",
+    "kaken_mid": "13",
+    "departments_with_field": 63,
+    "concepts": [
+     {
+      "concept": "quantum-computing",
+      "label": "量子情報・量子コンピューティング"
+     }
+    ]
+   }
+  ],
+  "tsukuba|情報学群|情報メディア創成学類": [
+   {
+    "field": "応用情報学",
+    "kaken_mid": "62",
+    "departments_with_field": 59,
+    "concepts": [
+     {
+      "concept": "media",
+      "label": "メディア（CG・映像・音響・マルチメディア）"
+     },
+     {
+      "concept": "web-content",
+      "label": "Webプログラミングとコンテンツ制作"
+     },
+     {
+      "concept": "social-info",
+      "label": "社会情報学"
+     }
+    ]
+   },
+   {
+    "field": "心理学",
+    "kaken_mid": "10",
+    "departments_with_field": 79,
+    "concepts": [
+     {
+      "concept": "hci",
+      "label": "人とコンピュータ（HCI・認知科学）"
+     }
+    ]
+   },
+   {
+    "field": "文学、言語学",
+    "kaken_mid": "02",
+    "departments_with_field": 109,
+    "concepts": [
+     {
+      "concept": "social-info",
+      "label": "社会情報学"
+     }
+    ]
+   }
+  ],
+  "tsukuba|情報学群|知識情報・図書館学類": [
+   {
+    "field": "歴史学、考古学、博物館学",
+    "kaken_mid": "03",
+    "departments_with_field": 41,
+    "concepts": [
+     {
+      "concept": "archives",
+      "label": "アーカイブズ学"
+     }
+    ]
+   },
+   {
+    "field": "応用情報学",
+    "kaken_mid": "62",
+    "departments_with_field": 59,
+    "concepts": [
+     {
+      "concept": "info-retrieval",
+      "label": "情報検索・知識の整理と分類"
+     },
+     {
+      "concept": "social-info",
+      "label": "社会情報学"
+     }
+    ]
+   },
+   {
+    "field": "心理学",
+    "kaken_mid": "10",
+    "departments_with_field": 79,
+    "concepts": [
+     {
+      "concept": "hci",
+      "label": "人とコンピュータ（HCI・認知科学）"
+     }
+    ]
+   }
+  ],
+  "tmu|システムデザイン学部|情報科学科": [
+   {
+    "field": "応用情報学",
+    "kaken_mid": "62",
+    "departments_with_field": 59,
+    "concepts": [
+     {
+      "concept": "media",
+      "label": "メディア（CG・映像・音響・マルチメディア）"
+     }
+    ]
+   },
+   {
+    "field": "物性物理学",
+    "kaken_mid": "13",
+    "departments_with_field": 63,
+    "concepts": [
+     {
+      "concept": "quantum-computing",
+      "label": "量子情報・量子コンピューティング"
+     }
+    ]
+   },
+   {
+    "field": "心理学",
+    "kaken_mid": "10",
+    "departments_with_field": 79,
+    "concepts": [
+     {
+      "concept": "hci",
+      "label": "人とコンピュータ（HCI・認知科学）"
+     }
+    ]
+   }
+  ],
+  "gakugei|教育学部|教育支援専攻（情報教育コース）": [
+   {
+    "field": "教育学",
+    "kaken_mid": "09",
+    "departments_with_field": 59,
+    "concepts": [
+     {
+      "concept": "ict-edu",
+      "label": "情報教育と学校のICT活用"
+     }
+    ]
+   },
+   {
+    "field": "応用情報学",
+    "kaken_mid": "62",
+    "departments_with_field": 59,
+    "concepts": [
+     {
+      "concept": "ict-edu",
+      "label": "情報教育と学校のICT活用"
+     }
+    ]
+   },
+   {
+    "field": "心理学",
+    "kaken_mid": "10",
+    "departments_with_field": 79,
+    "concepts": [
+     {
+      "concept": "hci",
+      "label": "人とコンピュータ（HCI・認知科学）"
+     }
+    ]
+   }
+  ],
   "meiji|国際日本学部|国際日本学科": [
    {
     "field": "政治学",
     "kaken_mid": "06",
-    "departments_with_field": 59,
+    "departments_with_field": 72,
     "concepts": [
      {
       "concept": "intl-coexist",
@@ -3605,7 +5919,7 @@
    {
     "field": "社会学",
     "kaken_mid": "08",
-    "departments_with_field": 68,
+    "departments_with_field": 86,
     "concepts": [
      {
       "concept": "pop-culture",
@@ -3622,17 +5936,17 @@
     ]
    },
    {
-    "field": "地理学、文化人類学、民俗学",
-    "kaken_mid": "04",
-    "departments_with_field": 76,
+    "field": "思想、芸術",
+    "kaken_mid": "01",
+    "departments_with_field": 110,
     "concepts": [
+     {
+      "concept": "pop-culture",
+      "label": "ポップカルチャー研究"
+     },
      {
       "concept": "japanese-thought",
       "label": "日本の思想と伝統文化"
-     },
-     {
-      "concept": "comparative-culture",
-      "label": "比較文化"
      }
     ]
    }
@@ -3641,7 +5955,7 @@
    {
     "field": "歴史学、考古学、博物館学",
     "kaken_mid": "03",
-    "departments_with_field": 29,
+    "departments_with_field": 41,
     "concepts": [
      {
       "concept": "japanese-history",
@@ -3652,7 +5966,7 @@
    {
     "field": "社会学",
     "kaken_mid": "08",
-    "departments_with_field": 68,
+    "departments_with_field": 86,
     "concepts": [
      {
       "concept": "contemporary-culture",
@@ -3661,42 +5975,49 @@
     ]
    },
    {
-    "field": "地理学、文化人類学、民俗学",
-    "kaken_mid": "04",
-    "departments_with_field": 76,
+    "field": "思想、芸術",
+    "kaken_mid": "01",
+    "departments_with_field": 110,
     "concepts": [
-     {
-      "concept": "japanese-culture",
-      "label": "日本文化の基礎科目"
-     },
-     {
-      "concept": "comparative-culture",
-      "label": "比較文化"
-     },
      {
       "concept": "japanese-thought",
       "label": "日本の思想と伝統文化"
      },
      {
-      "concept": "folklore-life",
-      "label": "民俗学と生活文化史"
+      "concept": "traditional-arts",
+      "label": "花・茶・書・芸能などの伝統文化"
+     },
+     {
+      "concept": "art-history",
+      "label": "美学美術史"
+     },
+     {
+      "concept": "contemporary-culture",
+      "label": "現代文化論（都市・ファッション・メディア）"
      }
     ]
    }
   ],
-  "icu|教養学部|日本研究メジャー": [
+  "tsukuba|人文・文化学群|日本語・日本文化学類": [
    {
-    "field": "地理学、文化人類学、民俗学",
-    "kaken_mid": "04",
-    "departments_with_field": 76,
+    "field": "政治学",
+    "kaken_mid": "06",
+    "departments_with_field": 72,
     "concepts": [
      {
-      "concept": "japanese-culture",
-      "label": "日本文化の基礎科目"
-     },
+      "concept": "intl-coexist",
+      "label": "多文化共生とグローバル社会"
+     }
+    ]
+   },
+   {
+    "field": "社会学",
+    "kaken_mid": "08",
+    "departments_with_field": 86,
+    "concepts": [
      {
-      "concept": "comparative-culture",
-      "label": "比較文化"
+      "concept": "intl-coexist",
+      "label": "多文化共生とグローバル社会"
      }
     ]
    }
@@ -3705,7 +6026,7 @@
    {
     "field": "文学、言語学",
     "kaken_mid": "02",
-    "departments_with_field": 87,
+    "departments_with_field": 109,
     "concepts": [
      {
       "concept": "english-intensive",
@@ -3718,7 +6039,7 @@
    {
     "field": "環境保全対策",
     "kaken_mid": "64",
-    "departments_with_field": 31,
+    "departments_with_field": 44,
     "concepts": [
      {
       "concept": "environmental-law",
@@ -3731,7 +6052,7 @@
    {
     "field": "政治学",
     "kaken_mid": "06",
-    "departments_with_field": 59,
+    "departments_with_field": 72,
     "concepts": [
      {
       "concept": "social-science-intro",
@@ -3742,7 +6063,7 @@
    {
     "field": "社会学",
     "kaken_mid": "08",
-    "departments_with_field": 68,
+    "departments_with_field": 86,
     "concepts": [
      {
       "concept": "social-research",
@@ -3753,7 +6074,7 @@
    {
     "field": "経済学、経営学",
     "kaken_mid": "07",
-    "departments_with_field": 101,
+    "departments_with_field": 118,
     "concepts": [
      {
       "concept": "social-science-intro",
@@ -3766,7 +6087,7 @@
    {
     "field": "文学、言語学",
     "kaken_mid": "02",
-    "departments_with_field": 87,
+    "departments_with_field": 109,
     "concepts": [
      {
       "concept": "english-intensive",
@@ -3777,7 +6098,7 @@
    {
     "field": "経済学、経営学",
     "kaken_mid": "07",
-    "departments_with_field": 101,
+    "departments_with_field": 118,
     "concepts": [
      {
       "concept": "economics",
@@ -3790,7 +6111,7 @@
    {
     "field": "政治学",
     "kaken_mid": "06",
-    "departments_with_field": 59,
+    "departments_with_field": 72,
     "concepts": [
      {
       "concept": "political-science",
@@ -3801,7 +6122,7 @@
    {
     "field": "経済学、経営学",
     "kaken_mid": "07",
-    "departments_with_field": 101,
+    "departments_with_field": 118,
     "concepts": [
      {
       "concept": "economics",
@@ -3814,7 +6135,7 @@
    {
     "field": "政治学",
     "kaken_mid": "06",
-    "departments_with_field": 59,
+    "departments_with_field": 72,
     "concepts": [
      {
       "concept": "political-science",
@@ -3827,7 +6148,7 @@
    {
     "field": "環境保全対策",
     "kaken_mid": "64",
-    "departments_with_field": 31,
+    "departments_with_field": 44,
     "concepts": [
      {
       "concept": "environmental-law",
@@ -3838,7 +6159,7 @@
    {
     "field": "政治学",
     "kaken_mid": "06",
-    "departments_with_field": 59,
+    "departments_with_field": 72,
     "concepts": [
      {
       "concept": "political-science",
@@ -3855,7 +6176,7 @@
    {
     "field": "文学、言語学",
     "kaken_mid": "02",
-    "departments_with_field": 87,
+    "departments_with_field": 109,
     "concepts": [
      {
       "concept": "english-intensive",
@@ -3864,22 +6185,28 @@
     ]
    }
   ],
-  "waseda|人間科学部|人間科学部（学科区分なし）": [
+  "tmu|法学部|法学科": [
    {
-    "field": "リハビリテーション科学、スポーツ科学、健康科学",
-    "kaken_mid": "59",
-    "departments_with_field": 14,
+    "field": "政治学",
+    "kaken_mid": "06",
+    "departments_with_field": 72,
     "concepts": [
      {
-      "concept": "health-welfare",
-      "label": "健康・医療・福祉の科学"
+      "concept": "political-science",
+      "label": "政治学"
+     },
+     {
+      "concept": "diplomacy",
+      "label": "国際関係論・外交史"
      }
     ]
-   },
+   }
+  ],
+  "waseda|人間科学部|人間科学部（学科区分なし）": [
    {
     "field": "建築学",
     "kaken_mid": "23",
-    "departments_with_field": 16,
+    "departments_with_field": 27,
     "concepts": [
      {
       "concept": "env-human",
@@ -3888,9 +6215,20 @@
     ]
    },
    {
+    "field": "リハビリテーション科学、スポーツ科学、健康科学",
+    "kaken_mid": "59",
+    "departments_with_field": 27,
+    "concepts": [
+     {
+      "concept": "health-welfare",
+      "label": "健康・医療・福祉の科学"
+     }
+    ]
+   },
+   {
     "field": "環境保全対策",
     "kaken_mid": "64",
-    "departments_with_field": 31,
+    "departments_with_field": 44,
     "concepts": [
      {
       "concept": "env-human",
@@ -3903,7 +6241,7 @@
    {
     "field": "歴史学、考古学、博物館学",
     "kaken_mid": "03",
-    "departments_with_field": 29,
+    "departments_with_field": 41,
     "concepts": [
      {
       "concept": "philosophy-history",
@@ -3914,7 +6252,7 @@
    {
     "field": "人間情報学",
     "kaken_mid": "61",
-    "departments_with_field": 32,
+    "departments_with_field": 45,
     "concepts": [
      {
       "concept": "stats-ds",
@@ -3925,7 +6263,7 @@
    {
     "field": "情報科学、情報工学",
     "kaken_mid": "60",
-    "departments_with_field": 148,
+    "departments_with_field": 186,
     "concepts": [
      {
       "concept": "stats-ds",
@@ -3938,7 +6276,7 @@
    {
     "field": "歴史学、考古学、博物館学",
     "kaken_mid": "03",
-    "departments_with_field": 29,
+    "departments_with_field": 41,
     "concepts": [
      {
       "concept": "asia-studies",
@@ -3955,7 +6293,7 @@
    {
     "field": "人間情報学",
     "kaken_mid": "61",
-    "departments_with_field": 32,
+    "departments_with_field": 45,
     "concepts": [
      {
       "concept": "stats-ds",
@@ -3966,7 +6304,7 @@
    {
     "field": "情報科学、情報工学",
     "kaken_mid": "60",
-    "departments_with_field": 148,
+    "departments_with_field": 186,
     "concepts": [
      {
       "concept": "stats-ds",
@@ -3979,7 +6317,7 @@
    {
     "field": "土木工学",
     "kaken_mid": "22",
-    "departments_with_field": 18,
+    "departments_with_field": 32,
     "concepts": [
      {
       "concept": "spatial-info",
@@ -3990,7 +6328,7 @@
    {
     "field": "歴史学、考古学、博物館学",
     "kaken_mid": "03",
-    "departments_with_field": 29,
+    "departments_with_field": 41,
     "concepts": [
      {
       "concept": "asia-studies",
@@ -4003,7 +6341,7 @@
    {
     "field": "教育学",
     "kaken_mid": "09",
-    "departments_with_field": 20,
+    "departments_with_field": 59,
     "concepts": [
      {
       "concept": "citizenship",
@@ -4016,7 +6354,7 @@
    {
     "field": "法学",
     "kaken_mid": "05",
-    "departments_with_field": 42,
+    "departments_with_field": 50,
     "concepts": [
      {
       "concept": "info-law",
@@ -4027,7 +6365,7 @@
    {
     "field": "情報科学、情報工学",
     "kaken_mid": "60",
-    "departments_with_field": 148,
+    "departments_with_field": 186,
     "concepts": [
      {
       "concept": "programming-required",
@@ -4044,7 +6382,7 @@
    {
     "field": "心理学",
     "kaken_mid": "10",
-    "departments_with_field": 52,
+    "departments_with_field": 79,
     "concepts": [
      {
       "concept": "psychology-lib",
@@ -4068,7 +6406,7 @@
    {
     "field": "地球惑星科学",
     "kaken_mid": "17",
-    "departments_with_field": 11,
+    "departments_with_field": 18,
     "concepts": [
      {
       "concept": "earth-life-system",
@@ -4079,7 +6417,7 @@
    {
     "field": "遺伝学、進化生物学、生態学、人類学",
     "kaken_mid": "45",
-    "departments_with_field": 14,
+    "departments_with_field": 24,
     "concepts": [
      {
       "concept": "earth-life-system",
@@ -4092,7 +6430,7 @@
    {
     "field": "ブレインサイエンス",
     "kaken_mid": "51",
-    "departments_with_field": 7,
+    "departments_with_field": 11,
     "concepts": [
      {
       "concept": "cognitive-behavior",
@@ -4101,24 +6439,48 @@
     ]
    },
    {
+    "field": "細胞生物学、発生生物学、植物生理学",
+    "kaken_mid": "44",
+    "departments_with_field": 18,
+    "concepts": [
+     {
+      "concept": "life-science",
+      "label": "分子・細胞の生命科学"
+     }
+    ]
+   },
+   {
     "field": "リハビリテーション科学、スポーツ科学、健康科学",
     "kaken_mid": "59",
-    "departments_with_field": 14,
+    "departments_with_field": 27,
     "concepts": [
      {
       "concept": "sports-science",
       "label": "スポーツと身体の科学"
      }
     ]
-   },
+   }
+  ],
+  "chiba|国際教養学部|国際教養学科": [
    {
-    "field": "細胞生物学、発生生物学、植物生理学",
-    "kaken_mid": "44",
-    "departments_with_field": 15,
+    "field": "土木工学",
+    "kaken_mid": "22",
+    "departments_with_field": 32,
     "concepts": [
      {
-      "concept": "life-science",
-      "label": "分子・細胞の生命科学"
+      "concept": "disaster",
+      "label": "防災"
+     }
+    ]
+   },
+   {
+    "field": "社会システム工学、安全工学、防災工学",
+    "kaken_mid": "25",
+    "departments_with_field": 44,
+    "concepts": [
+     {
+      "concept": "disaster",
+      "label": "防災"
      }
     ]
    }
@@ -4127,7 +6489,7 @@
    {
     "field": "教育学",
     "kaken_mid": "09",
-    "departments_with_field": 20,
+    "departments_with_field": 59,
     "concepts": [
      {
       "concept": "math-ed",
@@ -4140,7 +6502,7 @@
    {
     "field": "文学、言語学",
     "kaken_mid": "02",
-    "departments_with_field": 87,
+    "departments_with_field": 109,
     "concepts": [
      {
       "concept": "second-language",
@@ -4153,7 +6515,7 @@
    {
     "field": "思想、芸術",
     "kaken_mid": "01",
-    "departments_with_field": 88,
+    "departments_with_field": 110,
     "concepts": [
      {
       "concept": "design-thinking",
@@ -4166,7 +6528,7 @@
    {
     "field": "応用物性、薄膜、応用物理",
     "kaken_mid": "29",
-    "departments_with_field": 1,
+    "departments_with_field": 2,
     "concepts": [
      {
       "concept": "quantum-devices",
@@ -4177,7 +6539,7 @@
    {
     "field": "結晶工学、光工学",
     "kaken_mid": "30",
-    "departments_with_field": 5,
+    "departments_with_field": 8,
     "concepts": [
      {
       "concept": "quantum-devices",
@@ -4190,7 +6552,7 @@
    {
     "field": "航空宇宙工学、船舶海洋工学",
     "kaken_mid": "24",
-    "departments_with_field": 6,
+    "departments_with_field": 9,
     "concepts": [
      {
       "concept": "aero",
@@ -4203,7 +6565,7 @@
    {
     "field": "社会システム工学、安全工学、防災工学",
     "kaken_mid": "25",
-    "departments_with_field": 28,
+    "departments_with_field": 44,
     "concepts": [
      {
       "concept": "ethics",
@@ -4216,7 +6578,7 @@
    {
     "field": "航空宇宙工学、船舶海洋工学",
     "kaken_mid": "24",
-    "departments_with_field": 6,
+    "departments_with_field": 9,
     "concepts": [
      {
       "concept": "aero",
@@ -4229,7 +6591,7 @@
    {
     "field": "生体医工学、生体材料学、医用システム、医療技術評価・福祉工学",
     "kaken_mid": "90",
-    "departments_with_field": 11,
+    "departments_with_field": 23,
     "concepts": [
      {
       "concept": "biomech",
@@ -4242,7 +6604,7 @@
    {
     "field": "航空宇宙工学、船舶海洋工学",
     "kaken_mid": "24",
-    "departments_with_field": 6,
+    "departments_with_field": 9,
     "concepts": [
      {
       "concept": "aero",
@@ -4253,7 +6615,7 @@
    {
     "field": "社会システム工学、安全工学、防災工学",
     "kaken_mid": "25",
-    "departments_with_field": 28,
+    "departments_with_field": 44,
     "concepts": [
      {
       "concept": "ethics",
@@ -4266,7 +6628,7 @@
    {
     "field": "思想、芸術",
     "kaken_mid": "01",
-    "departments_with_field": 88,
+    "departments_with_field": 110,
     "concepts": [
      {
       "concept": "design-thinking",
@@ -4279,7 +6641,7 @@
    {
     "field": "航空宇宙工学、船舶海洋工学",
     "kaken_mid": "24",
-    "departments_with_field": 6,
+    "departments_with_field": 9,
     "concepts": [
      {
       "concept": "navigation",
@@ -4296,7 +6658,7 @@
    {
     "field": "航空宇宙工学、船舶海洋工学",
     "kaken_mid": "24",
-    "departments_with_field": 6,
+    "departments_with_field": 9,
     "concepts": [
      {
       "concept": "marine-power",
@@ -4305,11 +6667,172 @@
     ]
    }
   ],
+  "tsukuba|理工学群|工学システム学類": [
+   {
+    "field": "航空宇宙工学、船舶海洋工学",
+    "kaken_mid": "24",
+    "departments_with_field": 9,
+    "concepts": [
+     {
+      "concept": "space-systems",
+      "label": "宇宙機・ロケットの工学"
+     }
+    ]
+   },
+   {
+    "field": "土木工学",
+    "kaken_mid": "22",
+    "departments_with_field": 32,
+    "concepts": [
+     {
+      "concept": "structural-mech",
+      "label": "構造力学（土木）"
+     },
+     {
+      "concept": "disaster",
+      "label": "防災"
+     }
+    ]
+   },
+   {
+    "field": "社会システム工学、安全工学、防災工学",
+    "kaken_mid": "25",
+    "departments_with_field": 44,
+    "concepts": [
+     {
+      "concept": "ethics",
+      "label": "技術者倫理・安全"
+     },
+     {
+      "concept": "disaster",
+      "label": "防災"
+     }
+    ]
+   }
+  ],
+  "chiba|工学部|総合工学科（機械工学コース）": [
+   {
+    "field": "生体医工学、生体材料学、医用システム、医療技術評価・福祉工学",
+    "kaken_mid": "90",
+    "departments_with_field": 23,
+    "concepts": [
+     {
+      "concept": "biomech",
+      "label": "生体機械工学"
+     }
+    ]
+   },
+   {
+    "field": "人間情報学",
+    "kaken_mid": "61",
+    "departments_with_field": 45,
+    "concepts": [
+     {
+      "concept": "robotics",
+      "label": "ロボット工学・知能機械"
+     }
+    ]
+   }
+  ],
+  "tmu|システムデザイン学部|機械システム工学科": [
+   {
+    "field": "生体医工学、生体材料学、医用システム、医療技術評価・福祉工学",
+    "kaken_mid": "90",
+    "departments_with_field": 23,
+    "concepts": [
+     {
+      "concept": "biomech",
+      "label": "生体機械工学"
+     },
+     {
+      "concept": "assistive-tech",
+      "label": "福祉機器・リハビリ工学"
+     }
+    ]
+   },
+   {
+    "field": "人間情報学",
+    "kaken_mid": "61",
+    "departments_with_field": 45,
+    "concepts": [
+     {
+      "concept": "robotics",
+      "label": "ロボット工学・知能機械"
+     }
+    ]
+   }
+  ],
+  "tmu|システムデザイン学部|航空宇宙システム工学科": [
+   {
+    "field": "航空宇宙工学、船舶海洋工学",
+    "kaken_mid": "24",
+    "departments_with_field": 9,
+    "concepts": [
+     {
+      "concept": "aero",
+      "label": "航空宇宙（機械航空宇宙力学）"
+     },
+     {
+      "concept": "space-systems",
+      "label": "宇宙機・ロケットの工学"
+     }
+    ]
+   }
+  ],
+  "ynu|理工学部|機械・材料・海洋系学科（機械工学EP）": [
+   {
+    "field": "人間情報学",
+    "kaken_mid": "61",
+    "departments_with_field": 45,
+    "concepts": [
+     {
+      "concept": "robotics",
+      "label": "ロボット工学・知能機械"
+     }
+    ]
+   }
+  ],
+  "ynu|理工学部|機械・材料・海洋系学科（海洋空間のシステムデザインEP）": [
+   {
+    "field": "航空宇宙工学、船舶海洋工学",
+    "kaken_mid": "24",
+    "departments_with_field": 9,
+    "concepts": [
+     {
+      "concept": "naval-arch",
+      "label": "船舶設計・海洋構造物"
+     },
+     {
+      "concept": "ship-control",
+      "label": "船の運動と制御"
+     },
+     {
+      "concept": "aero",
+      "label": "航空宇宙（機械航空宇宙力学）"
+     },
+     {
+      "concept": "space-systems",
+      "label": "宇宙機・ロケットの工学"
+     }
+    ]
+   },
+   {
+    "field": "土木工学",
+    "kaken_mid": "22",
+    "departments_with_field": 32,
+    "concepts": [
+     {
+      "concept": "structural-mech",
+      "label": "構造力学（土木）"
+     }
+    ]
+   }
+  ],
   "isct|医学部|医学科": [
    {
     "field": "応用情報学",
     "kaken_mid": "62",
-    "departments_with_field": 46,
+    "departments_with_field": 59,
     "concepts": [
      {
       "concept": "ai-bigdata",
@@ -4318,11 +6841,24 @@
     ]
    }
   ],
+  "chiba|医学部|医学科": [
+   {
+    "field": "薬学",
+    "kaken_mid": "47",
+    "departments_with_field": 11,
+    "concepts": [
+     {
+      "concept": "kampo",
+      "label": "和漢診療学（漢方医学）"
+     }
+    ]
+   }
+  ],
   "sophia|総合人間科学部|看護学科": [
    {
     "field": "地理学、文化人類学、民俗学",
     "kaken_mid": "04",
-    "departments_with_field": 76,
+    "departments_with_field": 102,
     "concepts": [
      {
       "concept": "cross-cultural-health",
@@ -4335,7 +6871,7 @@
    {
     "field": "環境解析評価、放射線・化学物質影響",
     "kaken_mid": "63",
-    "departments_with_field": 5,
+    "departments_with_field": 13,
     "concepts": [
      {
       "concept": "env-public-health",
@@ -4344,24 +6880,24 @@
     ]
    },
    {
-    "field": "基礎医学",
-    "kaken_mid": "48",
-    "departments_with_field": 14,
-    "concepts": [
-     {
-      "concept": "body-pharma-genetics",
-      "label": "解剖・生理・薬理と人類遺伝"
-     }
-    ]
-   },
-   {
     "field": "心理学",
     "kaken_mid": "10",
-    "departments_with_field": 52,
+    "departments_with_field": 79,
     "concepts": [
      {
       "concept": "mental-health",
       "label": "健康心理と精神保健"
+     }
+    ]
+   },
+   {
+    "field": "情報科学、情報工学",
+    "kaken_mid": "60",
+    "departments_with_field": 186,
+    "concepts": [
+     {
+      "concept": "epidemiology",
+      "label": "疫学・生物統計学"
      }
     ]
    }
@@ -4370,18 +6906,7 @@
    {
     "field": "病理病態学、感染・免疫学",
     "kaken_mid": "49",
-    "departments_with_field": 10,
-    "concepts": [
-     {
-      "concept": "lab-medicine",
-      "label": "臨床検査学（検査技術学専攻）"
-     }
-    ]
-   },
-   {
-    "field": "生体医工学、生体材料学、医用システム、医療技術評価・福祉工学",
-    "kaken_mid": "90",
-    "departments_with_field": 11,
+    "departments_with_field": 17,
     "concepts": [
      {
       "concept": "lab-medicine",
@@ -4392,7 +6917,7 @@
    {
     "field": "応用情報学",
     "kaken_mid": "62",
-    "departments_with_field": 46,
+    "departments_with_field": 59,
     "concepts": [
      {
       "concept": "ai-bigdata",
@@ -4401,11 +6926,248 @@
     ]
    }
   ],
+  "tsukuba|医学群|看護学類": [
+   {
+    "field": "心理学",
+    "kaken_mid": "10",
+    "departments_with_field": 79,
+    "concepts": [
+     {
+      "concept": "mental-health",
+      "label": "健康心理と精神保健"
+     }
+    ]
+   }
+  ],
+  "tsukuba|医学群|医療科学類": [
+   {
+    "field": "薬学",
+    "kaken_mid": "47",
+    "departments_with_field": 11,
+    "concepts": [
+     {
+      "concept": "immuno-infection",
+      "label": "免疫と感染症"
+     }
+    ]
+   },
+   {
+    "field": "病理病態学、感染・免疫学",
+    "kaken_mid": "49",
+    "departments_with_field": 17,
+    "concepts": [
+     {
+      "concept": "lab-medicine",
+      "label": "臨床検査学（検査技術学専攻）"
+     },
+     {
+      "concept": "genome-testing",
+      "label": "遺伝子検査・ゲノム医科学"
+     },
+     {
+      "concept": "immuno-infection",
+      "label": "免疫と感染症"
+     }
+    ]
+   },
+   {
+    "field": "分子生物学、ゲノム科学",
+    "kaken_mid": "43",
+    "departments_with_field": 46,
+    "concepts": [
+     {
+      "concept": "genome-testing",
+      "label": "遺伝子検査・ゲノム医科学"
+     }
+    ]
+   }
+  ],
+  "chiba|看護学部|看護学科": [
+   {
+    "field": "情報科学、情報工学",
+    "kaken_mid": "60",
+    "departments_with_field": 186,
+    "concepts": [
+     {
+      "concept": "epidemiology",
+      "label": "疫学・生物統計学"
+     }
+    ]
+   }
+  ],
+  "tmu|健康福祉学部|看護学科": [
+   {
+    "field": "社会システム工学、安全工学、防災工学",
+    "kaken_mid": "25",
+    "departments_with_field": 44,
+    "concepts": [
+     {
+      "concept": "disaster-nursing",
+      "label": "災害看護"
+     }
+    ]
+   },
+   {
+    "field": "心理学",
+    "kaken_mid": "10",
+    "departments_with_field": 79,
+    "concepts": [
+     {
+      "concept": "mental-health",
+      "label": "健康心理と精神保健"
+     }
+    ]
+   },
+   {
+    "field": "情報科学、情報工学",
+    "kaken_mid": "60",
+    "departments_with_field": 186,
+    "concepts": [
+     {
+      "concept": "epidemiology",
+      "label": "疫学・生物統計学"
+     }
+    ]
+   }
+  ],
+  "tmu|健康福祉学部|理学療法学科": [
+   {
+    "field": "リハビリテーション科学、スポーツ科学、健康科学",
+    "kaken_mid": "59",
+    "departments_with_field": 27,
+    "concepts": [
+     {
+      "concept": "physical-therapy",
+      "label": "理学療法（運動で動きを取り戻す）"
+     },
+     {
+      "concept": "kinesiology",
+      "label": "運動学・動作の分析"
+     },
+     {
+      "concept": "prosthetics",
+      "label": "義肢・装具と生活支援機器"
+     }
+    ]
+   }
+  ],
+  "tmu|健康福祉学部|作業療法学科": [
+   {
+    "field": "リハビリテーション科学、スポーツ科学、健康科学",
+    "kaken_mid": "59",
+    "departments_with_field": 27,
+    "concepts": [
+     {
+      "concept": "occupational-therapy",
+      "label": "作業療法（暮らしの動作を支える）"
+     },
+     {
+      "concept": "prosthetics",
+      "label": "義肢・装具と生活支援機器"
+     }
+    ]
+   },
+   {
+    "field": "心理学",
+    "kaken_mid": "10",
+    "departments_with_field": 79,
+    "concepts": [
+     {
+      "concept": "mental-health",
+      "label": "健康心理と精神保健"
+     }
+    ]
+   }
+  ],
+  "tmu|健康福祉学部|放射線学科": [
+   {
+    "field": "腫瘍学",
+    "kaken_mid": "50",
+    "departments_with_field": 4,
+    "concepts": [
+     {
+      "concept": "radiation-therapy",
+      "label": "放射線治療・核医学"
+     }
+    ]
+   },
+   {
+    "field": "臨床内科学（神経・精神・放射線・小児等）",
+    "kaken_mid": "52",
+    "departments_with_field": 6,
+    "concepts": [
+     {
+      "concept": "radiography",
+      "label": "X線・CT・MRIの撮影技術"
+     },
+     {
+      "concept": "radiation-therapy",
+      "label": "放射線治療・核医学"
+     },
+     {
+      "concept": "radiation-physics",
+      "label": "放射線の物理・計測と安全管理"
+     }
+    ]
+   },
+   {
+    "field": "環境解析評価、放射線・化学物質影響",
+    "kaken_mid": "63",
+    "departments_with_field": 13,
+    "concepts": [
+     {
+      "concept": "radiation-physics",
+      "label": "放射線の物理・計測と安全管理"
+     },
+     {
+      "concept": "env-public-health",
+      "label": "環境生命科学・公共健康科学"
+     }
+    ]
+   }
+  ],
+  "chiba|薬学部|薬学科": [
+   {
+    "field": "病理病態学、感染・免疫学",
+    "kaken_mid": "49",
+    "departments_with_field": 17,
+    "concepts": [
+     {
+      "concept": "immuno-infection",
+      "label": "免疫と感染症"
+     }
+    ]
+   }
+  ],
+  "chiba|薬学部|薬科学科": [
+   {
+    "field": "病理病態学、感染・免疫学",
+    "kaken_mid": "49",
+    "departments_with_field": 17,
+    "concepts": [
+     {
+      "concept": "immuno-infection",
+      "label": "免疫と感染症"
+     }
+    ]
+   },
+   {
+    "field": "情報科学、情報工学",
+    "kaken_mid": "60",
+    "departments_with_field": 186,
+    "concepts": [
+     {
+      "concept": "pharma-ds",
+      "label": "薬学データサイエンス"
+     }
+    ]
+   }
+  ],
   "sophia|神学部|神学科": [
    {
     "field": "歴史学、考古学、博物館学",
     "kaken_mid": "03",
-    "departments_with_field": 29,
+    "departments_with_field": 41,
     "concepts": [
      {
       "concept": "church-history",
@@ -4418,7 +7180,7 @@
    {
     "field": "文学、言語学",
     "kaken_mid": "02",
-    "departments_with_field": 87,
+    "departments_with_field": 109,
     "concepts": [
      {
       "concept": "classical-language",
@@ -4431,7 +7193,7 @@
    {
     "field": "歴史学、考古学、博物館学",
     "kaken_mid": "03",
-    "departments_with_field": 29,
+    "departments_with_field": 41,
     "concepts": [
      {
       "concept": "church-history",
@@ -4442,7 +7204,7 @@
    {
     "field": "文学、言語学",
     "kaken_mid": "02",
-    "departments_with_field": 87,
+    "departments_with_field": 109,
     "concepts": [
      {
       "concept": "classical-language",
@@ -4455,7 +7217,7 @@
    {
     "field": "解析学、応用数学",
     "kaken_mid": "12",
-    "departments_with_field": 108,
+    "departments_with_field": 123,
     "concepts": [
      {
       "concept": "logic",
@@ -4468,7 +7230,7 @@
    {
     "field": "解析学、応用数学",
     "kaken_mid": "12",
-    "departments_with_field": 108,
+    "departments_with_field": 123,
     "concepts": [
      {
       "concept": "logic",
@@ -4481,7 +7243,7 @@
    {
     "field": "地球惑星科学",
     "kaken_mid": "17",
-    "departments_with_field": 11,
+    "departments_with_field": 18,
     "concepts": [
      {
       "concept": "field-work",
@@ -4494,9 +7256,9 @@
     ]
    },
    {
-    "field": "遺伝学、進化生物学、生態学、人類学",
-    "kaken_mid": "45",
-    "departments_with_field": 14,
+    "field": "細胞生物学、発生生物学、植物生理学",
+    "kaken_mid": "44",
+    "departments_with_field": 18,
     "concepts": [
      {
       "concept": "biology-track",
@@ -4505,9 +7267,9 @@
     ]
    },
    {
-    "field": "細胞生物学、発生生物学、植物生理学",
-    "kaken_mid": "44",
-    "departments_with_field": 15,
+    "field": "遺伝学、進化生物学、生態学、人類学",
+    "kaken_mid": "45",
+    "departments_with_field": 24,
     "concepts": [
      {
       "concept": "biology-track",
@@ -4520,7 +7282,7 @@
    {
     "field": "電気電子工学",
     "kaken_mid": "21",
-    "departments_with_field": 46,
+    "departments_with_field": 59,
     "concepts": [
      {
       "concept": "electric-circuits",
@@ -4533,7 +7295,7 @@
    {
     "field": "電気電子工学",
     "kaken_mid": "21",
-    "departments_with_field": 46,
+    "departments_with_field": 59,
     "concepts": [
      {
       "concept": "electric-circuits",
@@ -4546,7 +7308,7 @@
    {
     "field": "素粒子、原子核、宇宙線および宇宙物理に関連する分野",
     "kaken_mid": "15",
-    "departments_with_field": 5,
+    "departments_with_field": 9,
     "concepts": [
      {
       "concept": "relativity",
@@ -4559,7 +7321,7 @@
    {
     "field": "素粒子、原子核、宇宙線および宇宙物理に関連する分野",
     "kaken_mid": "15",
-    "departments_with_field": 5,
+    "departments_with_field": 9,
     "concepts": [
      {
       "concept": "relativity",
@@ -4572,7 +7334,7 @@
    {
     "field": "素粒子、原子核、宇宙線および宇宙物理に関連する分野",
     "kaken_mid": "15",
-    "departments_with_field": 5,
+    "departments_with_field": 9,
     "concepts": [
      {
       "concept": "relativity",
@@ -4587,7 +7349,7 @@
    {
     "field": "地球惑星科学",
     "kaken_mid": "17",
-    "departments_with_field": 11,
+    "departments_with_field": 18,
     "concepts": [
      {
       "concept": "earth-planet",
@@ -4598,7 +7360,7 @@
    {
     "field": "分子生物学、ゲノム科学",
     "kaken_mid": "43",
-    "departments_with_field": 37,
+    "departments_with_field": 46,
     "concepts": [
      {
       "concept": "biophysics",
@@ -4611,7 +7373,7 @@
    {
     "field": "素粒子、原子核、宇宙線および宇宙物理に関連する分野",
     "kaken_mid": "15",
-    "departments_with_field": 5,
+    "departments_with_field": 9,
     "concepts": [
      {
       "concept": "relativity",
@@ -4626,7 +7388,7 @@
    {
     "field": "流体工学、熱工学",
     "kaken_mid": "19",
-    "departments_with_field": 15,
+    "departments_with_field": 24,
     "concepts": [
      {
       "concept": "fluid-physics",
@@ -4637,7 +7399,7 @@
    {
     "field": "分子生物学、ゲノム科学",
     "kaken_mid": "43",
-    "departments_with_field": 37,
+    "departments_with_field": 46,
     "concepts": [
      {
       "concept": "biophysics",
@@ -4650,7 +7412,7 @@
    {
     "field": "天文学",
     "kaken_mid": "16",
-    "departments_with_field": 1,
+    "departments_with_field": 4,
     "concepts": [
      {
       "concept": "astronomy",
@@ -4673,7 +7435,7 @@
    {
     "field": "地球惑星科学",
     "kaken_mid": "17",
-    "departments_with_field": 11,
+    "departments_with_field": 18,
     "concepts": [
      {
       "concept": "celestial-mechanics",
@@ -4690,7 +7452,7 @@
    {
     "field": "地球惑星科学",
     "kaken_mid": "17",
-    "departments_with_field": 11,
+    "departments_with_field": 18,
     "concepts": [
      {
       "concept": "earth-planet",
@@ -4707,7 +7469,7 @@
    {
     "field": "地球惑星科学",
     "kaken_mid": "17",
-    "departments_with_field": 11,
+    "departments_with_field": 18,
     "concepts": [
      {
       "concept": "earth-planet",
@@ -4724,7 +7486,7 @@
    {
     "field": "地球惑星科学",
     "kaken_mid": "17",
-    "departments_with_field": 11,
+    "departments_with_field": 18,
     "concepts": [
      {
       "concept": "earth-planet",
@@ -4745,7 +7507,7 @@
    {
     "field": "素粒子、原子核、宇宙線および宇宙物理に関連する分野",
     "kaken_mid": "15",
-    "departments_with_field": 5,
+    "departments_with_field": 9,
     "concepts": [
      {
       "concept": "relativity",
@@ -4760,7 +7522,7 @@
    {
     "field": "流体工学、熱工学",
     "kaken_mid": "19",
-    "departments_with_field": 15,
+    "departments_with_field": 24,
     "concepts": [
      {
       "concept": "fluid-physics",
@@ -4769,11 +7531,267 @@
     ]
    }
   ],
+  "tsukuba|生命環境学群|地球学類": [
+   {
+    "field": "環境解析評価、放射線・化学物質影響",
+    "kaken_mid": "63",
+    "departments_with_field": 13,
+    "concepts": [
+     {
+      "concept": "atmos-hydro",
+      "label": "大気科学・水文学"
+     }
+    ]
+   },
+   {
+    "field": "地球惑星科学",
+    "kaken_mid": "17",
+    "departments_with_field": 18,
+    "concepts": [
+     {
+      "concept": "earth-planet",
+      "label": "地球惑星科学"
+     },
+     {
+      "concept": "atmos-hydro",
+      "label": "大気科学・水文学"
+     },
+     {
+      "concept": "landform-climate",
+      "label": "地形学・気候学"
+     },
+     {
+      "concept": "paleo-strata",
+      "label": "地層学・古生物学"
+     },
+     {
+      "concept": "rock-mineral",
+      "label": "岩石学・鉱物学"
+     },
+     {
+      "concept": "field-work",
+      "label": "野外調査・実習"
+     },
+     {
+      "concept": "data-analysis",
+      "label": "観測データ解析・シミュレーション"
+     }
+    ]
+   },
+   {
+    "field": "地理学、文化人類学、民俗学",
+    "kaken_mid": "04",
+    "departments_with_field": 102,
+    "concepts": [
+     {
+      "concept": "landform-climate",
+      "label": "地形学・気候学"
+     },
+     {
+      "concept": "human-geography",
+      "label": "人文地理学・地誌学"
+     }
+    ]
+   }
+  ],
+  "tsukuba|理工学群|物理学類": [
+   {
+    "field": "天文学",
+    "kaken_mid": "16",
+    "departments_with_field": 4,
+    "concepts": [
+     {
+      "concept": "stars-galaxies",
+      "label": "恒星・銀河・宇宙論"
+     }
+    ]
+   },
+   {
+    "field": "素粒子、原子核、宇宙線および宇宙物理に関連する分野",
+    "kaken_mid": "15",
+    "departments_with_field": 9,
+    "concepts": [
+     {
+      "concept": "relativity",
+      "label": "相対論"
+     },
+     {
+      "concept": "particle-nuclear",
+      "label": "素粒子・原子核物理"
+     }
+    ]
+   },
+   {
+    "field": "流体工学、熱工学",
+    "kaken_mid": "19",
+    "departments_with_field": 24,
+    "concepts": [
+     {
+      "concept": "fluid-physics",
+      "label": "流体力学・連続体の物理"
+     }
+    ]
+   }
+  ],
+  "chiba|理学部|物理学科": [
+   {
+    "field": "天文学",
+    "kaken_mid": "16",
+    "departments_with_field": 4,
+    "concepts": [
+     {
+      "concept": "stars-galaxies",
+      "label": "恒星・銀河・宇宙論"
+     }
+    ]
+   },
+   {
+    "field": "素粒子、原子核、宇宙線および宇宙物理に関連する分野",
+    "kaken_mid": "15",
+    "departments_with_field": 9,
+    "concepts": [
+     {
+      "concept": "particle-nuclear",
+      "label": "素粒子・原子核物理"
+     }
+    ]
+   },
+   {
+    "field": "地球惑星科学",
+    "kaken_mid": "17",
+    "departments_with_field": 18,
+    "concepts": [
+     {
+      "concept": "data-analysis",
+      "label": "観測データ解析・シミュレーション"
+     }
+    ]
+   }
+  ],
+  "chiba|理学部|地球科学科": [
+   {
+    "field": "環境解析評価、放射線・化学物質影響",
+    "kaken_mid": "63",
+    "departments_with_field": 13,
+    "concepts": [
+     {
+      "concept": "remote-sensing",
+      "label": "宇宙と地球の計測・リモートセンシング"
+     }
+    ]
+   },
+   {
+    "field": "地球惑星科学",
+    "kaken_mid": "17",
+    "departments_with_field": 18,
+    "concepts": [
+     {
+      "concept": "field-work",
+      "label": "野外調査・実習"
+     },
+     {
+      "concept": "rock-mineral",
+      "label": "岩石学・鉱物学"
+     },
+     {
+      "concept": "paleo-strata",
+      "label": "地層学・古生物学"
+     },
+     {
+      "concept": "earth-planet",
+      "label": "地球惑星科学"
+     },
+     {
+      "concept": "remote-sensing",
+      "label": "宇宙と地球の計測・リモートセンシング"
+     },
+     {
+      "concept": "geochemistry",
+      "label": "地球化学・地球史（惑星科学序論・地球史概論）"
+     },
+     {
+      "concept": "landform-climate",
+      "label": "地形学・気候学"
+     },
+     {
+      "concept": "data-analysis",
+      "label": "観測データ解析・シミュレーション"
+     }
+    ]
+   },
+   {
+    "field": "地理学、文化人類学、民俗学",
+    "kaken_mid": "04",
+    "departments_with_field": 102,
+    "concepts": [
+     {
+      "concept": "landform-climate",
+      "label": "地形学・気候学"
+     }
+    ]
+   }
+  ],
+  "tmu|理学部|物理学科": [
+   {
+    "field": "天文学",
+    "kaken_mid": "16",
+    "departments_with_field": 4,
+    "concepts": [
+     {
+      "concept": "stars-galaxies",
+      "label": "恒星・銀河・宇宙論"
+     }
+    ]
+   },
+   {
+    "field": "素粒子、原子核、宇宙線および宇宙物理に関連する分野",
+    "kaken_mid": "15",
+    "departments_with_field": 9,
+    "concepts": [
+     {
+      "concept": "relativity",
+      "label": "相対論"
+     },
+     {
+      "concept": "particle-nuclear",
+      "label": "素粒子・原子核物理"
+     }
+    ]
+   },
+   {
+    "field": "流体工学、熱工学",
+    "kaken_mid": "19",
+    "departments_with_field": 24,
+    "concepts": [
+     {
+      "concept": "fluid-physics",
+      "label": "流体力学・連続体の物理"
+     }
+    ]
+   }
+  ],
+  "ynu|理工学部|数物・電子情報系学科（物理工学EP）": [
+   {
+    "field": "素粒子、原子核、宇宙線および宇宙物理に関連する分野",
+    "kaken_mid": "15",
+    "departments_with_field": 9,
+    "concepts": [
+     {
+      "concept": "relativity",
+      "label": "相対論"
+     },
+     {
+      "concept": "particle-nuclear",
+      "label": "素粒子・原子核物理"
+     }
+    ]
+   }
+  ],
   "waseda|社会科学部|社会科学部（学科区分なし）": [
    {
     "field": "環境保全対策",
     "kaken_mid": "64",
-    "departments_with_field": 31,
+    "departments_with_field": 44,
     "concepts": [
      {
       "concept": "sustainability",
@@ -4784,11 +7802,39 @@
    {
     "field": "地理学、文化人類学、民俗学",
     "kaken_mid": "04",
-    "departments_with_field": 76,
+    "departments_with_field": 102,
     "concepts": [
      {
       "concept": "peace-coop",
       "label": "平和・国際協力"
+     }
+    ]
+   },
+   {
+    "field": "情報科学、情報工学",
+    "kaken_mid": "60",
+    "departments_with_field": 186,
+    "concepts": [
+     {
+      "concept": "stats",
+      "label": "統計"
+     }
+    ]
+   }
+  ],
+  "keio|総合政策学部|総合政策学科": [
+   {
+    "field": "情報科学、情報工学",
+    "kaken_mid": "60",
+    "departments_with_field": 186,
+    "concepts": [
+     {
+      "concept": "stats",
+      "label": "統計"
+     },
+     {
+      "concept": "info-science",
+      "label": "情報・データの基礎"
      }
     ]
    }
@@ -4797,7 +7843,7 @@
    {
     "field": "地理学、文化人類学、民俗学",
     "kaken_mid": "04",
-    "departments_with_field": 76,
+    "departments_with_field": 102,
     "concepts": [
      {
       "concept": "regional-industry",
@@ -4810,7 +7856,7 @@
    {
     "field": "思想、芸術",
     "kaken_mid": "01",
-    "departments_with_field": 88,
+    "departments_with_field": 110,
     "concepts": [
      {
       "concept": "culture-policy",
@@ -4819,11 +7865,41 @@
     ]
    }
   ],
+  "chuo|総合政策学部|政策科学科": [
+   {
+    "field": "情報科学、情報工学",
+    "kaken_mid": "60",
+    "departments_with_field": 186,
+    "concepts": [
+     {
+      "concept": "info-science",
+      "label": "情報・データの基礎"
+     },
+     {
+      "concept": "stats",
+      "label": "統計"
+     }
+    ]
+   }
+  ],
+  "icu|教養学部|公共政策メジャー": [
+   {
+    "field": "情報科学、情報工学",
+    "kaken_mid": "60",
+    "departments_with_field": 186,
+    "concepts": [
+     {
+      "concept": "stats",
+      "label": "統計"
+     }
+    ]
+   }
+  ],
   "kaiyodai|海洋生命科学部|海洋政策文化学科": [
    {
     "field": "森林科学、水産学",
     "kaken_mid": "40",
-    "departments_with_field": 7,
+    "departments_with_field": 13,
     "concepts": [
      {
       "concept": "coastal-policy",
@@ -4834,7 +7910,7 @@
    {
     "field": "環境保全対策",
     "kaken_mid": "64",
-    "departments_with_field": 31,
+    "departments_with_field": 44,
     "concepts": [
      {
       "concept": "coastal-policy",
@@ -4843,11 +7919,92 @@
     ]
    }
   ],
+  "tsukuba|社会・国際学群|社会学類": [
+   {
+    "field": "法学",
+    "kaken_mid": "05",
+    "departments_with_field": 50,
+    "concepts": [
+     {
+      "concept": "legal-intro",
+      "label": "法学入門"
+     },
+     {
+      "concept": "civil-law",
+      "label": "民法"
+     }
+    ]
+   }
+  ],
+  "chiba|法政経学部|法政経学科": [
+   {
+    "field": "法学",
+    "kaken_mid": "05",
+    "departments_with_field": 50,
+    "concepts": [
+     {
+      "concept": "constitution",
+      "label": "憲法"
+     },
+     {
+      "concept": "civil-law",
+      "label": "民法"
+     },
+     {
+      "concept": "criminal-law",
+      "label": "刑法"
+     },
+     {
+      "concept": "public-admin",
+      "label": "行政学・公共政策"
+     }
+    ]
+   }
+  ],
+  "tmu|都市環境学部|都市政策科学科": [
+   {
+    "field": "土木工学",
+    "kaken_mid": "22",
+    "departments_with_field": 32,
+    "concepts": [
+     {
+      "concept": "spatial-info",
+      "label": "空間情報学（地図データとGIS）"
+     },
+     {
+      "concept": "disaster",
+      "label": "防災"
+     }
+    ]
+   },
+   {
+    "field": "社会システム工学、安全工学、防災工学",
+    "kaken_mid": "25",
+    "departments_with_field": 44,
+    "concepts": [
+     {
+      "concept": "disaster",
+      "label": "防災"
+     }
+    ]
+   },
+   {
+    "field": "地理学、文化人類学、民俗学",
+    "kaken_mid": "04",
+    "departments_with_field": 102,
+    "concepts": [
+     {
+      "concept": "spatial-info",
+      "label": "空間情報学（地図データとGIS）"
+     }
+    ]
+   }
+  ],
   "waseda|政治経済学部|政治学科": [
    {
     "field": "経済学、経営学",
     "kaken_mid": "07",
-    "departments_with_field": 101,
+    "departments_with_field": 118,
     "concepts": [
      {
       "concept": "economics",
@@ -4862,7 +8019,7 @@
    {
     "field": "情報科学、情報工学",
     "kaken_mid": "60",
-    "departments_with_field": 148,
+    "departments_with_field": 186,
     "concepts": [
      {
       "concept": "stats",
@@ -4875,7 +8032,7 @@
    {
     "field": "経済学、経営学",
     "kaken_mid": "07",
-    "departments_with_field": 101,
+    "departments_with_field": 118,
     "concepts": [
      {
       "concept": "economics",
@@ -4894,7 +8051,7 @@
    {
     "field": "解析学、応用数学",
     "kaken_mid": "12",
-    "departments_with_field": 108,
+    "departments_with_field": 123,
     "concepts": [
      {
       "concept": "math",
@@ -4905,7 +8062,7 @@
    {
     "field": "情報科学、情報工学",
     "kaken_mid": "60",
-    "departments_with_field": 148,
+    "departments_with_field": 186,
     "concepts": [
      {
       "concept": "stats",
@@ -4918,7 +8075,7 @@
    {
     "field": "心理学",
     "kaken_mid": "10",
-    "departments_with_field": 52,
+    "departments_with_field": 79,
     "concepts": [
      {
       "concept": "sociology",
@@ -4929,7 +8086,7 @@
    {
     "field": "社会学",
     "kaken_mid": "08",
-    "departments_with_field": 68,
+    "departments_with_field": 86,
     "concepts": [
      {
       "concept": "sociology",
@@ -4940,7 +8097,7 @@
    {
     "field": "経済学、経営学",
     "kaken_mid": "07",
-    "departments_with_field": 101,
+    "departments_with_field": 118,
     "concepts": [
      {
       "concept": "economics",
@@ -4953,7 +8110,7 @@
    {
     "field": "心理学",
     "kaken_mid": "10",
-    "departments_with_field": 52,
+    "departments_with_field": 79,
     "concepts": [
      {
       "concept": "sociology",
@@ -4964,7 +8121,7 @@
    {
     "field": "社会学",
     "kaken_mid": "08",
-    "departments_with_field": 68,
+    "departments_with_field": 86,
     "concepts": [
      {
       "concept": "sociology",
@@ -4977,7 +8134,7 @@
    {
     "field": "社会学",
     "kaken_mid": "08",
-    "departments_with_field": 68,
+    "departments_with_field": 86,
     "concepts": [
      {
       "concept": "env-welfare-policy",
@@ -4988,7 +8145,7 @@
    {
     "field": "経済学、経営学",
     "kaken_mid": "07",
-    "departments_with_field": 101,
+    "departments_with_field": 118,
     "concepts": [
      {
       "concept": "economics",
@@ -5001,7 +8158,7 @@
    {
     "field": "心理学",
     "kaken_mid": "10",
-    "departments_with_field": 52,
+    "departments_with_field": 79,
     "concepts": [
      {
       "concept": "sociology",
@@ -5012,7 +8169,7 @@
    {
     "field": "社会学",
     "kaken_mid": "08",
-    "departments_with_field": 68,
+    "departments_with_field": 86,
     "concepts": [
      {
       "concept": "sociology",
@@ -5021,11 +8178,50 @@
     ]
    }
   ],
+  "tsukuba|社会・国際学群|国際総合学類": [
+   {
+    "field": "社会学",
+    "kaken_mid": "08",
+    "departments_with_field": 86,
+    "concepts": [
+     {
+      "concept": "env-welfare-policy",
+      "label": "環境政策・福祉政策"
+     }
+    ]
+   },
+   {
+    "field": "経済学、経営学",
+    "kaken_mid": "07",
+    "departments_with_field": 118,
+    "concepts": [
+     {
+      "concept": "economics",
+      "label": "経済学（ミクロ・マクロ）"
+     },
+     {
+      "concept": "development",
+      "label": "国際開発・地域開発"
+     }
+    ]
+   },
+   {
+    "field": "情報科学、情報工学",
+    "kaken_mid": "60",
+    "departments_with_field": 186,
+    "concepts": [
+     {
+      "concept": "info-science",
+      "label": "情報・データの基礎"
+     }
+    ]
+   }
+  ],
   "hosei|文学部|心理学科": [
    {
     "field": "神経科学",
     "kaken_mid": "46",
-    "departments_with_field": 5,
+    "departments_with_field": 9,
     "concepts": [
      {
       "concept": "brain-science",
@@ -5036,7 +8232,7 @@
    {
     "field": "ブレインサイエンス",
     "kaken_mid": "51",
-    "departments_with_field": 7,
+    "departments_with_field": 11,
     "concepts": [
      {
       "concept": "brain-science",
@@ -5049,7 +8245,7 @@
    {
     "field": "社会学",
     "kaken_mid": "08",
-    "departments_with_field": 68,
+    "departments_with_field": 86,
     "concepts": [
      {
       "concept": "community-psych",
@@ -5066,7 +8262,7 @@
    {
     "field": "神経科学",
     "kaken_mid": "46",
-    "departments_with_field": 5,
+    "departments_with_field": 9,
     "concepts": [
      {
       "concept": "brain-science",
@@ -5077,7 +8273,7 @@
    {
     "field": "ブレインサイエンス",
     "kaken_mid": "51",
-    "departments_with_field": 7,
+    "departments_with_field": 11,
     "concepts": [
      {
       "concept": "brain-science",
@@ -5086,11 +8282,120 @@
     ]
    }
   ],
+  "tsukuba|人間学群|心理学類": [
+   {
+    "field": "神経科学",
+    "kaken_mid": "46",
+    "departments_with_field": 9,
+    "concepts": [
+     {
+      "concept": "brain-science",
+      "label": "脳科学（ブレインサイエンス）"
+     }
+    ]
+   },
+   {
+    "field": "ブレインサイエンス",
+    "kaken_mid": "51",
+    "departments_with_field": 11,
+    "concepts": [
+     {
+      "concept": "brain-science",
+      "label": "脳科学（ブレインサイエンス）"
+     }
+    ]
+   },
+   {
+    "field": "教育学",
+    "kaken_mid": "09",
+    "departments_with_field": 59,
+    "concepts": [
+     {
+      "concept": "education",
+      "label": "教育学"
+     }
+    ]
+   }
+  ],
+  "chiba|文学部|人文学科（行動科学コース）": [
+   {
+    "field": "社会学",
+    "kaken_mid": "08",
+    "departments_with_field": 86,
+    "concepts": [
+     {
+      "concept": "soc-theory",
+      "label": "社会学理論・社会学原論"
+     },
+     {
+      "concept": "social-research",
+      "label": "社会調査法"
+     }
+    ]
+   },
+   {
+    "field": "地理学、文化人類学、民俗学",
+    "kaken_mid": "04",
+    "departments_with_field": 102,
+    "concepts": [
+     {
+      "concept": "cultural-anthropology",
+      "label": "文化人類学"
+     }
+    ]
+   },
+   {
+    "field": "思想、芸術",
+    "kaken_mid": "01",
+    "departments_with_field": 110,
+    "concepts": [
+     {
+      "concept": "philosophy",
+      "label": "哲学"
+     }
+    ]
+   }
+  ],
+  "gakugei|教育学部|教育支援専攻（カウンセリングコース）": [
+   {
+    "field": "神経科学",
+    "kaken_mid": "46",
+    "departments_with_field": 9,
+    "concepts": [
+     {
+      "concept": "brain-science",
+      "label": "脳科学（ブレインサイエンス）"
+     }
+    ]
+   },
+   {
+    "field": "ブレインサイエンス",
+    "kaken_mid": "51",
+    "departments_with_field": 11,
+    "concepts": [
+     {
+      "concept": "brain-science",
+      "label": "脳科学（ブレインサイエンス）"
+     }
+    ]
+   },
+   {
+    "field": "社会学",
+    "kaken_mid": "08",
+    "departments_with_field": 86,
+    "concepts": [
+     {
+      "concept": "community-psych",
+      "label": "コミュニティ心理学・地域問題"
+     }
+    ]
+   }
+  ],
   "sophia|総合人間科学部|社会学科": [
    {
     "field": "地理学、文化人類学、民俗学",
     "kaken_mid": "04",
-    "departments_with_field": 76,
+    "departments_with_field": 102,
     "concepts": [
      {
       "concept": "urban-community",
@@ -5105,7 +8410,7 @@
    {
     "field": "情報科学、情報工学",
     "kaken_mid": "60",
-    "departments_with_field": 148,
+    "departments_with_field": 186,
     "concepts": [
      {
       "concept": "stats",
@@ -5118,7 +8423,7 @@
    {
     "field": "思想、芸術",
     "kaken_mid": "01",
-    "departments_with_field": 88,
+    "departments_with_field": 110,
     "concepts": [
      {
       "concept": "philosophy",
@@ -5131,7 +8436,7 @@
    {
     "field": "環境保全対策",
     "kaken_mid": "64",
-    "departments_with_field": 31,
+    "departments_with_field": 44,
     "concepts": [
      {
       "concept": "human-environment",
@@ -5142,7 +8447,7 @@
    {
     "field": "法学",
     "kaken_mid": "05",
-    "departments_with_field": 42,
+    "departments_with_field": 50,
     "concepts": [
      {
       "concept": "social-systems",
@@ -5153,7 +8458,7 @@
    {
     "field": "思想、芸術",
     "kaken_mid": "01",
-    "departments_with_field": 88,
+    "departments_with_field": 110,
     "concepts": [
      {
       "concept": "culture-representation",
@@ -5166,7 +8471,7 @@
    {
     "field": "政治学",
     "kaken_mid": "06",
-    "departments_with_field": 59,
+    "departments_with_field": 72,
     "concepts": [
      {
       "concept": "social-science-intro",
@@ -5177,7 +8482,7 @@
    {
     "field": "経済学、経営学",
     "kaken_mid": "07",
-    "departments_with_field": 101,
+    "departments_with_field": 118,
     "concepts": [
      {
       "concept": "social-science-intro",
@@ -5188,7 +8493,7 @@
    {
     "field": "情報科学、情報工学",
     "kaken_mid": "60",
-    "departments_with_field": 148,
+    "departments_with_field": 186,
     "concepts": [
      {
       "concept": "info-science",
@@ -5205,7 +8510,7 @@
    {
     "field": "地理学、文化人類学、民俗学",
     "kaken_mid": "04",
-    "departments_with_field": 76,
+    "departments_with_field": 102,
     "concepts": [
      {
       "concept": "urban-community",
@@ -5216,37 +8521,13 @@
       "label": "移民・エスニシティとグローバル化"
      }
     ]
-   },
-   {
-    "field": "文学、言語学",
-    "kaken_mid": "02",
-    "departments_with_field": 87,
-    "concepts": [
-     {
-      "concept": "media",
-      "label": "メディア社会論"
-     }
-    ]
-   }
-  ],
-  "rikkyo|社会学部|メディア社会学科": [
-   {
-    "field": "文学、言語学",
-    "kaken_mid": "02",
-    "departments_with_field": 87,
-    "concepts": [
-     {
-      "concept": "media",
-      "label": "メディア社会論"
-     }
-    ]
    }
   ],
   "hosei|社会学部|メディア社会学科": [
    {
     "field": "応用情報学",
     "kaken_mid": "62",
-    "departments_with_field": 46,
+    "departments_with_field": 59,
     "concepts": [
      {
       "concept": "media-production",
@@ -5259,24 +8540,24 @@
     ]
    },
    {
-    "field": "文学、言語学",
-    "kaken_mid": "02",
-    "departments_with_field": 87,
-    "concepts": [
-     {
-      "concept": "media",
-      "label": "メディア社会論"
-     }
-    ]
-   },
-   {
     "field": "経済学、経営学",
     "kaken_mid": "07",
-    "departments_with_field": 101,
+    "departments_with_field": 118,
     "concepts": [
      {
       "concept": "advertising",
       "label": "広告・消費文化論"
+     }
+    ]
+   },
+   {
+    "field": "情報科学、情報工学",
+    "kaken_mid": "60",
+    "departments_with_field": 186,
+    "concepts": [
+     {
+      "concept": "info-science",
+      "label": "情報科学・コンピューティング"
      }
     ]
    }
@@ -5285,7 +8566,7 @@
    {
     "field": "政治学",
     "kaken_mid": "06",
-    "departments_with_field": 59,
+    "departments_with_field": 72,
     "concepts": [
      {
       "concept": "social-science-intro",
@@ -5296,7 +8577,7 @@
    {
     "field": "経済学、経営学",
     "kaken_mid": "07",
-    "departments_with_field": 101,
+    "departments_with_field": 118,
     "concepts": [
      {
       "concept": "social-science-intro",
@@ -5307,7 +8588,7 @@
    {
     "field": "情報科学、情報工学",
     "kaken_mid": "60",
-    "departments_with_field": 148,
+    "departments_with_field": 186,
     "concepts": [
      {
       "concept": "stats",
@@ -5320,7 +8601,7 @@
    {
     "field": "リハビリテーション科学、スポーツ科学、健康科学",
     "kaken_mid": "59",
-    "departments_with_field": 14,
+    "departments_with_field": 27,
     "concepts": [
      {
       "concept": "sport-society",
@@ -5329,37 +8610,24 @@
     ]
    },
    {
-    "field": "教育学",
-    "kaken_mid": "09",
-    "departments_with_field": 20,
-    "concepts": [
-     {
-      "concept": "education",
-      "label": "教育学"
-     }
-    ]
-   },
-   {
     "field": "歴史学、考古学、博物館学",
     "kaken_mid": "03",
-    "departments_with_field": 29,
+    "departments_with_field": 41,
     "concepts": [
      {
       "concept": "history-thought",
       "label": "歴史と社会思想"
      }
     ]
-   }
-  ],
-  "icu|教養学部|メディア・コミュニケーション・文化メジャー": [
+   },
    {
-    "field": "文学、言語学",
-    "kaken_mid": "02",
-    "departments_with_field": 87,
+    "field": "教育学",
+    "kaken_mid": "09",
+    "departments_with_field": 59,
     "concepts": [
      {
-      "concept": "media",
-      "label": "メディア社会論"
+      "concept": "education",
+      "label": "教育学"
      }
     ]
    }
@@ -5368,22 +8636,11 @@
    {
     "field": "地理学、文化人類学、民俗学",
     "kaken_mid": "04",
-    "departments_with_field": 76,
+    "departments_with_field": 102,
     "concepts": [
      {
       "concept": "gender",
       "label": "ジェンダー・セクシュアリティ"
-     }
-    ]
-   },
-   {
-    "field": "文学、言語学",
-    "kaken_mid": "02",
-    "departments_with_field": 87,
-    "concepts": [
-     {
-      "concept": "media",
-      "label": "メディア社会論"
      }
     ]
    }
@@ -5392,7 +8649,7 @@
    {
     "field": "教育学",
     "kaken_mid": "09",
-    "departments_with_field": 20,
+    "departments_with_field": 59,
     "concepts": [
      {
       "concept": "child-studies",
@@ -5401,11 +8658,90 @@
     ]
    }
   ],
+  "tmu|人文社会学部|人間社会学科": [
+   {
+    "field": "教育学",
+    "kaken_mid": "09",
+    "departments_with_field": 59,
+    "concepts": [
+     {
+      "concept": "education",
+      "label": "教育学"
+     }
+    ]
+   },
+   {
+    "field": "地理学、文化人類学、民俗学",
+    "kaken_mid": "04",
+    "departments_with_field": 102,
+    "concepts": [
+     {
+      "concept": "cultural-anthropology",
+      "label": "文化人類学"
+     }
+    ]
+   }
+  ],
+  "ynu|都市科学部|都市社会共生学科": [
+   {
+    "field": "政治学",
+    "kaken_mid": "06",
+    "departments_with_field": 72,
+    "concepts": [
+     {
+      "concept": "ir",
+      "label": "国際政治・国際関係論"
+     }
+    ]
+   },
+   {
+    "field": "地理学、文化人類学、民俗学",
+    "kaken_mid": "04",
+    "departments_with_field": 102,
+    "concepts": [
+     {
+      "concept": "urban-community",
+      "label": "都市とコミュニティの社会学"
+     },
+     {
+      "concept": "cultural-anthropology",
+      "label": "文化人類学"
+     },
+     {
+      "concept": "gender",
+      "label": "ジェンダー・セクシュアリティ"
+     },
+     {
+      "concept": "migration",
+      "label": "移民・エスニシティとグローバル化"
+     }
+    ]
+   },
+   {
+    "field": "思想、芸術",
+    "kaken_mid": "01",
+    "departments_with_field": 110,
+    "concepts": [
+     {
+      "concept": "culture-representation",
+      "label": "文化と表象"
+     },
+     {
+      "concept": "urban-arts",
+      "label": "現代アート・音響・映像から見る都市文化"
+     },
+     {
+      "concept": "philosophy",
+      "label": "哲学"
+     }
+    ]
+   }
+  ],
   "chuo|スポーツ情報学部|スポーツ情報学部（学科区分なし）": [
    {
     "field": "解析学、応用数学",
     "kaken_mid": "12",
-    "departments_with_field": 108,
+    "departments_with_field": 123,
     "concepts": [
      {
       "concept": "math-basics",
@@ -5416,7 +8752,7 @@
    {
     "field": "情報科学、情報工学",
     "kaken_mid": "60",
-    "departments_with_field": 148,
+    "departments_with_field": 186,
     "concepts": [
      {
       "concept": "sport-data",
@@ -5429,11 +8765,37 @@
     ]
    }
   ],
+  "tsukuba|体育専門学群|体育専門学群": [
+   {
+    "field": "思想、芸術",
+    "kaken_mid": "01",
+    "departments_with_field": 110,
+    "concepts": [
+     {
+      "concept": "dance-studies",
+      "label": "舞踊学・動作学"
+     }
+    ]
+   }
+  ],
+  "gakugei|教育学部|教育支援専攻（生涯スポーツコース）": [
+   {
+    "field": "思想、芸術",
+    "kaken_mid": "01",
+    "departments_with_field": 110,
+    "concepts": [
+     {
+      "concept": "sport-philosophy",
+      "label": "スポーツ哲学・体育原理"
+     }
+    ]
+   }
+  ],
   "waseda|創造理工学部|経営システム工学科": [
    {
     "field": "人間情報学",
     "kaken_mid": "61",
-    "departments_with_field": 32,
+    "departments_with_field": 45,
     "concepts": [
      {
       "concept": "human-factors",
@@ -5446,7 +8808,7 @@
    {
     "field": "人間情報学",
     "kaken_mid": "61",
-    "departments_with_field": 32,
+    "departments_with_field": 45,
     "concepts": [
      {
       "concept": "human-factors",
@@ -5459,7 +8821,7 @@
    {
     "field": "思想、芸術",
     "kaken_mid": "01",
-    "departments_with_field": 88,
+    "departments_with_field": 110,
     "concepts": [
      {
       "concept": "design",
@@ -5472,7 +8834,7 @@
    {
     "field": "ブレインサイエンス",
     "kaken_mid": "51",
-    "departments_with_field": 7,
+    "departments_with_field": 11,
     "concepts": [
      {
       "concept": "cognitive-brain",
@@ -5483,7 +8845,7 @@
    {
     "field": "遺伝学、進化生物学、生態学、人類学",
     "kaken_mid": "45",
-    "departments_with_field": 14,
+    "departments_with_field": 24,
     "concepts": [
      {
       "concept": "ecology",
@@ -5492,13 +8854,13 @@
     ]
    },
    {
-    "field": "リハビリテーション科学、スポーツ科学、健康科学",
-    "kaken_mid": "59",
-    "departments_with_field": 14,
+    "field": "建築学",
+    "kaken_mid": "23",
+    "departments_with_field": 27,
     "concepts": [
      {
-      "concept": "health-body",
-      "label": "健康科学と人体のしくみ"
+      "concept": "urban-env",
+      "label": "都市環境のデザイン"
      }
     ]
    }
@@ -5507,7 +8869,7 @@
    {
     "field": "思想、芸術",
     "kaken_mid": "01",
-    "departments_with_field": 88,
+    "departments_with_field": 110,
     "concepts": [
      {
       "concept": "design",
@@ -5518,20 +8880,9 @@
   ],
   "hosei|理工学部|創生科学科": [
    {
-    "field": "環境解析評価、放射線・化学物質影響",
-    "kaken_mid": "63",
-    "departments_with_field": 5,
-    "concepts": [
-     {
-      "concept": "remote-sensing",
-      "label": "宇宙と地球の計測・リモートセンシング"
-     }
-    ]
-   },
-   {
     "field": "ブレインサイエンス",
     "kaken_mid": "51",
-    "departments_with_field": 7,
+    "departments_with_field": 11,
     "concepts": [
      {
       "concept": "cognitive-brain",
@@ -5540,9 +8891,20 @@
     ]
    },
    {
+    "field": "環境解析評価、放射線・化学物質影響",
+    "kaken_mid": "63",
+    "departments_with_field": 13,
+    "concepts": [
+     {
+      "concept": "remote-sensing",
+      "label": "宇宙と地球の計測・リモートセンシング"
+     }
+    ]
+   },
+   {
     "field": "地球惑星科学",
     "kaken_mid": "17",
-    "departments_with_field": 11,
+    "departments_with_field": 18,
     "concepts": [
      {
       "concept": "remote-sensing",
@@ -5555,7 +8917,7 @@
    {
     "field": "流体工学、熱工学",
     "kaken_mid": "19",
-    "departments_with_field": 15,
+    "departments_with_field": 24,
     "concepts": [
      {
       "concept": "mechanics-basics",
@@ -5566,7 +8928,7 @@
    {
     "field": "環境保全対策",
     "kaken_mid": "64",
-    "departments_with_field": 31,
+    "departments_with_field": 44,
     "concepts": [
      {
       "concept": "env-energy",
@@ -5579,7 +8941,7 @@
    {
     "field": "人間情報学",
     "kaken_mid": "61",
-    "departments_with_field": 32,
+    "departments_with_field": 45,
     "concepts": [
      {
       "concept": "human-factors",
@@ -5592,7 +8954,7 @@
    {
     "field": "思想、芸術",
     "kaken_mid": "01",
-    "departments_with_field": 88,
+    "departments_with_field": 110,
     "concepts": [
      {
       "concept": "design",
@@ -5605,24 +8967,176 @@
     ]
    }
   ],
+  "tsukuba|理工学群|社会工学類": [
+   {
+    "field": "建築学",
+    "kaken_mid": "23",
+    "departments_with_field": 27,
+    "concepts": [
+     {
+      "concept": "urban-env",
+      "label": "都市環境のデザイン"
+     },
+     {
+      "concept": "urban-planning-lab",
+      "label": "都市計画の演習（調査・提案）"
+     }
+    ]
+   },
+   {
+    "field": "土木工学",
+    "kaken_mid": "22",
+    "departments_with_field": 32,
+    "concepts": [
+     {
+      "concept": "urban-env",
+      "label": "都市環境のデザイン"
+     },
+     {
+      "concept": "urban-planning-lab",
+      "label": "都市計画の演習（調査・提案）"
+     },
+     {
+      "concept": "disaster",
+      "label": "防災"
+     }
+    ]
+   }
+  ],
+  "tmu|都市環境学部|観光科学科": [
+   {
+    "field": "農学、園芸学、昆虫科学",
+    "kaken_mid": "39",
+    "departments_with_field": 14,
+    "concepts": [
+     {
+      "concept": "nature-tourism",
+      "label": "自然環境の保全と観光"
+     }
+    ]
+   },
+   {
+    "field": "建築学",
+    "kaken_mid": "23",
+    "departments_with_field": 27,
+    "concepts": [
+     {
+      "concept": "tourism-planning",
+      "label": "観光まちづくり・地域計画"
+     }
+    ]
+   },
+   {
+    "field": "環境保全対策",
+    "kaken_mid": "64",
+    "departments_with_field": 44,
+    "concepts": [
+     {
+      "concept": "nature-tourism",
+      "label": "自然環境の保全と観光"
+     }
+    ]
+   }
+  ],
   "aoyama|コミュニティ人間科学部|コミュニティ人間科学科": [
+   {
+    "field": "法学",
+    "kaken_mid": "05",
+    "departments_with_field": 50,
+    "concepts": [
+     {
+      "concept": "administration",
+      "label": "地域行政"
+     }
+    ]
+   },
    {
     "field": "教育学",
     "kaken_mid": "09",
-    "departments_with_field": 20,
+    "departments_with_field": 59,
     "concepts": [
      {
       "concept": "lifelong-learning",
       "label": "地域学習・社会教育"
      }
     ]
+   },
+   {
+    "field": "政治学",
+    "kaken_mid": "06",
+    "departments_with_field": 72,
+    "concepts": [
+     {
+      "concept": "administration",
+      "label": "地域行政"
+     }
+    ]
+   }
+  ],
+  "rikkyo|コミュニティ福祉学部|福祉学科": [
+   {
+    "field": "地理学、文化人類学、民俗学",
+    "kaken_mid": "04",
+    "departments_with_field": 102,
+    "concepts": [
+     {
+      "concept": "intersectionality",
+      "label": "社会問題のインターセクショナリティ"
+     }
+    ]
    }
   ],
   "hosei|現代福祉学部|福祉コミュニティ学科": [
    {
+    "field": "法学",
+    "kaken_mid": "05",
+    "departments_with_field": 50,
+    "concepts": [
+     {
+      "concept": "administration",
+      "label": "地域行政"
+     }
+    ]
+   },
+   {
+    "field": "政治学",
+    "kaken_mid": "06",
+    "departments_with_field": 72,
+    "concepts": [
+     {
+      "concept": "administration",
+      "label": "地域行政"
+     }
+    ]
+   },
+   {
     "field": "心理学",
     "kaken_mid": "10",
-    "departments_with_field": 52,
+    "departments_with_field": 79,
+    "concepts": [
+     {
+      "concept": "welfare-psych",
+      "label": "福祉と心理の支援"
+     }
+    ]
+   }
+  ],
+  "gakugei|教育学部|教育支援専攻（ソーシャルワークコース）": [
+   {
+    "field": "教育学",
+    "kaken_mid": "09",
+    "departments_with_field": 59,
+    "concepts": [
+     {
+      "concept": "school-social-work",
+      "label": "スクールソーシャルワーク"
+     }
+    ]
+   },
+   {
+    "field": "心理学",
+    "kaken_mid": "10",
+    "departments_with_field": 79,
     "concepts": [
      {
       "concept": "welfare-psych",

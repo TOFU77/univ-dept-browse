@@ -464,6 +464,30 @@
    "reference": [],
    "note": "ICUの学科はアーツ・サイエンス学科の1つで、これは学科ではなくメジャー（専修分野）。2年次末までに選ぶ。必修は全学共通のものをタグにし、メジャーの分野（メジャー紹介ページ）を弱いタグにした。",
    "source_url": "https://www.icu.ac.jp/academics/undergraduate/major/major08/index.html"
+  },
+  {
+   "university": "tmu",
+   "faculty": "法学部",
+   "department": "法学科",
+   "year": 2024,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "公開資料に必修・選択の区別がないため、履修モデルの選択必修・選択科目から主な分野を挙げた",
+   "source_url": "https://www.tmu.ac.jp/university/kyouikujouhoutop/jugyoutop/coursetable_law_politics.html",
+   "weak_tags": [
+    "constitution",
+    "civil-law",
+    "criminal-law",
+    "administrative-law",
+    "intl-law",
+    "commercial-law",
+    "basic-legal-studies",
+    "info-ip-law",
+    "political-science",
+    "diplomacy",
+    "course-choice"
+   ]
   }
  ]
 }

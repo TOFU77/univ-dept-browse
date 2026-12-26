@@ -66,7 +66,8 @@
   "matter-science": "物質の基礎科学",
   "life-science": "分子・細胞の生命科学",
   "cognitive-behavior": "認知・脳・行動の科学",
-  "sports-science": "スポーツと身体の科学"
+  "sports-science": "スポーツと身体の科学",
+  "disaster": "防災"
  },
  "departments": [
   {
@@ -1094,7 +1095,7 @@
     {
      "concept": "global-studies-intro",
      "label": "グローバル・スタディーズ入門（国際関係・地域研究）",
-     "departments_with_it": 2
+     "departments_with_it": 3
     }
    ],
    "standard_type": false,
@@ -1120,6 +1121,67 @@
      "departments_with_it": 8
     }
    ]
+  },
+  {
+   "university": "chiba",
+   "faculty": "国際教養学部",
+   "department": "国際教養学科",
+   "year": 2026,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "公開資料に必修・選択の区別がないため、カリキュラム・ツリー2026の専門科目から主な分野を挙げた",
+   "source_url": "https://www.chiba-u.ac.jp/academics/files/pdf/2026_u_01.pdf",
+   "weak_tags": [
+    "global-studies-intro",
+    "japan-studies",
+    "sts-philosophy",
+    "science-communication",
+    "study-abroad-required",
+    "english-academic",
+    "major-choice-later",
+    "disaster"
+   ],
+   "features": [],
+   "weak_features": [
+    {
+     "concept": "disaster",
+     "label": "防災",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "japan-studies",
+     "label": "日本文化を世界から見る",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "sts-philosophy",
+     "label": "科学哲学・科学技術史",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "science-communication",
+     "label": "科学コミュニケーション・サイエンスライティング",
+     "departments_with_it": 2
+    },
+    {
+     "concept": "global-studies-intro",
+     "label": "グローバル・スタディーズ入門（国際関係・地域研究）",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "major-choice-later",
+     "label": "入学後にメジャー（専攻）を選ぶ",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "study-abroad-required",
+     "label": "海外留学が必修",
+     "departments_with_it": 3
+    }
+   ],
+   "standard_type": true,
+   "shared_with_some": []
   }
  ],
  "_analysis": {

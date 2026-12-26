@@ -23,7 +23,9 @@
   "science-lab": "物理・化学など理工共通の実験も必修",
   "second-language": "第二外国語（独・仏）が必修",
   "gatekeeping": "関門制度（基礎科目に合格しないと進級できない）",
-  "math-ed": "数学教育"
+  "math-ed": "数学教育",
+  "theory-computation": "計算理論・符号・情報理論",
+  "crypto-graph": "暗号理論・グラフ理論"
  },
  "departments": [
   {
@@ -94,22 +96,27 @@
     {
      "concept": "geometry",
      "label": "幾何学",
-     "departments_with_it": 4
-    },
-    {
-     "concept": "sets-topology",
-     "label": "集合・位相",
-     "departments_with_it": 7
-    },
-    {
-     "concept": "kokyu",
-     "label": "講究・輪講（少人数で数学書を読む）",
-     "departments_with_it": 8
+     "departments_with_it": 6
     },
     {
      "concept": "programming",
      "label": "計算機・プログラミング",
-     "departments_with_it": 8
+     "departments_with_it": 9
+    },
+    {
+     "concept": "sets-topology",
+     "label": "集合・位相",
+     "departments_with_it": 9
+    },
+    {
+     "concept": "analysis",
+     "label": "解析学（複素関数・微分方程式）",
+     "departments_with_it": 10
+    },
+    {
+     "concept": "kokyu",
+     "label": "講究・輪講（少人数で数学書を読む）",
+     "departments_with_it": 10
     }
    ]
   },
@@ -142,35 +149,41 @@
      "label": "物理・化学など理工共通の実験も必修",
      "departments_with_it": 3,
      "from": "required"
+    },
+    {
+     "concept": "applied-math",
+     "label": "応用数学・応用数理",
+     "departments_with_it": 4,
+     "from": "required"
     }
    ],
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": [
     {
-     "concept": "applied-math",
-     "label": "応用数学・応用数理",
-     "departments_with_it": 4
-    },
-    {
      "concept": "stats",
      "label": "確率・統計",
      "departments_with_it": 5
     },
     {
+     "concept": "programming",
+     "label": "計算機・プログラミング",
+     "departments_with_it": 9
+    },
+    {
      "concept": "sets-topology",
      "label": "集合・位相",
-     "departments_with_it": 7
+     "departments_with_it": 9
+    },
+    {
+     "concept": "analysis",
+     "label": "解析学（複素関数・微分方程式）",
+     "departments_with_it": 10
     },
     {
      "concept": "kokyu",
      "label": "講究・輪講（少人数で数学書を読む）",
-     "departments_with_it": 8
-    },
-    {
-     "concept": "programming",
-     "label": "計算機・プログラミング",
-     "departments_with_it": 8
+     "departments_with_it": 10
     }
    ]
   },
@@ -203,7 +216,7 @@
     {
      "concept": "programming",
      "label": "計算機・プログラミング",
-     "departments_with_it": 8
+     "departments_with_it": 9
     }
    ]
   },
@@ -237,29 +250,34 @@
    "standard_type": true,
    "shared_with_some": [
     {
-     "concept": "geometry",
-     "label": "幾何学",
-     "departments_with_it": 4
-    },
-    {
      "concept": "stats",
      "label": "確率・統計",
      "departments_with_it": 5
     },
     {
-     "concept": "sets-topology",
-     "label": "集合・位相",
-     "departments_with_it": 7
-    },
-    {
-     "concept": "kokyu",
-     "label": "講究・輪講（少人数で数学書を読む）",
-     "departments_with_it": 8
+     "concept": "geometry",
+     "label": "幾何学",
+     "departments_with_it": 6
     },
     {
      "concept": "programming",
      "label": "計算機・プログラミング",
-     "departments_with_it": 8
+     "departments_with_it": 9
+    },
+    {
+     "concept": "sets-topology",
+     "label": "集合・位相",
+     "departments_with_it": 9
+    },
+    {
+     "concept": "analysis",
+     "label": "解析学（複素関数・微分方程式）",
+     "departments_with_it": 10
+    },
+    {
+     "concept": "kokyu",
+     "label": "講究・輪講（少人数で数学書を読む）",
+     "departments_with_it": 10
     }
    ]
   },
@@ -290,16 +308,17 @@
      "label": "数値解析",
      "departments_with_it": 1,
      "from": "required"
+    },
+    {
+     "concept": "applied-math",
+     "label": "応用数学・応用数理",
+     "departments_with_it": 4,
+     "from": "required"
     }
    ],
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": [
-    {
-     "concept": "applied-math",
-     "label": "応用数学・応用数理",
-     "departments_with_it": 4
-    },
     {
      "concept": "stats",
      "label": "確率・統計",
@@ -308,7 +327,7 @@
     {
      "concept": "kokyu",
      "label": "講究・輪講（少人数で数学書を読む）",
-     "departments_with_it": 8
+     "departments_with_it": 10
     }
    ]
   },
@@ -338,12 +357,12 @@
     {
      "concept": "sets-topology",
      "label": "集合・位相",
-     "departments_with_it": 7
+     "departments_with_it": 9
     },
     {
      "concept": "kokyu",
      "label": "講究・輪講（少人数で数学書を読む）",
-     "departments_with_it": 8
+     "departments_with_it": 10
     }
    ]
   },
@@ -380,19 +399,24 @@
    "standard_type": false,
    "shared_with_some": [
     {
-     "concept": "geometry",
-     "label": "幾何学",
-     "departments_with_it": 4
-    },
-    {
      "concept": "stats",
      "label": "確率・統計",
      "departments_with_it": 5
     },
     {
+     "concept": "geometry",
+     "label": "幾何学",
+     "departments_with_it": 6
+    },
+    {
      "concept": "programming",
      "label": "計算機・プログラミング",
-     "departments_with_it": 8
+     "departments_with_it": 9
+    },
+    {
+     "concept": "analysis",
+     "label": "解析学（複素関数・微分方程式）",
+     "departments_with_it": 10
     }
    ]
   },
@@ -455,14 +479,19 @@
    "standard_type": false,
    "shared_with_some": [
     {
-     "concept": "kokyu",
-     "label": "講究・輪講（少人数で数学書を読む）",
-     "departments_with_it": 8
-    },
-    {
      "concept": "programming",
      "label": "計算機・プログラミング",
-     "departments_with_it": 8
+     "departments_with_it": 9
+    },
+    {
+     "concept": "analysis",
+     "label": "解析学（複素関数・微分方程式）",
+     "departments_with_it": 10
+    },
+    {
+     "concept": "kokyu",
+     "label": "講究・輪講（少人数で数学書を読む）",
+     "departments_with_it": 10
     }
    ]
   },
@@ -488,29 +517,31 @@
    "reference": [],
    "note": null,
    "source_url": "https://www.rikkyo.ac.jp/about/disclosure/educational_policy/qo9edr000000egc2-att/science_department_01.pdf",
-   "features": [],
-   "weak_features": [],
-   "standard_type": true,
-   "shared_with_some": [
+   "features": [
     {
      "concept": "applied-math",
      "label": "応用数学・応用数理",
-     "departments_with_it": 4
+     "departments_with_it": 4,
+     "from": "required"
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "programming",
+     "label": "計算機・プログラミング",
+     "departments_with_it": 9
     },
     {
      "concept": "sets-topology",
      "label": "集合・位相",
-     "departments_with_it": 7
+     "departments_with_it": 9
     },
     {
      "concept": "kokyu",
      "label": "講究・輪講（少人数で数学書を読む）",
-     "departments_with_it": 8
-    },
-    {
-     "concept": "programming",
-     "label": "計算機・プログラミング",
-     "departments_with_it": 8
+     "departments_with_it": 10
     }
    ]
   },
@@ -542,7 +573,12 @@
     {
      "concept": "programming",
      "label": "計算機・プログラミング",
-     "departments_with_it": 8
+     "departments_with_it": 9
+    },
+    {
+     "concept": "analysis",
+     "label": "解析学（複素関数・微分方程式）",
+     "departments_with_it": 10
     }
    ]
   },
@@ -582,7 +618,12 @@
     {
      "concept": "sets-topology",
      "label": "集合・位相",
-     "departments_with_it": 7
+     "departments_with_it": 9
+    },
+    {
+     "concept": "analysis",
+     "label": "解析学（複素関数・微分方程式）",
+     "departments_with_it": 10
     }
    ]
   },
@@ -605,24 +646,31 @@
    "reference": [],
    "note": "東大理学部の必修科目名（理学部規則の別表）は公開PDFに載っていないため、理学部公式の学科紹介にある「必修」の記述から記入。",
    "source_url": "https://www.s.u-tokyo.ac.jp/ja/overview/faculty02.html",
-   "features": [],
-   "weak_features": [],
-   "standard_type": true,
-   "shared_with_some": [
+   "features": [
     {
      "concept": "applied-math",
      "label": "応用数学・応用数理",
-     "departments_with_it": 4
-    },
+     "departments_with_it": 4,
+     "from": "required"
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
     {
      "concept": "geometry",
      "label": "幾何学",
-     "departments_with_it": 4
+     "departments_with_it": 6
+    },
+    {
+     "concept": "analysis",
+     "label": "解析学（複素関数・微分方程式）",
+     "departments_with_it": 10
     },
     {
      "concept": "kokyu",
      "label": "講究・輪講（少人数で数学書を読む）",
-     "departments_with_it": 8
+     "departments_with_it": 10
     }
    ]
   },
@@ -666,22 +714,27 @@
     {
      "concept": "sets-topology",
      "label": "集合・位相",
-     "departments_with_it": 7
+     "departments_with_it": 9
+    },
+    {
+     "concept": "analysis",
+     "label": "解析学（複素関数・微分方程式）",
+     "departments_with_it": 10
     },
     {
      "concept": "applied-math",
      "label": "応用数学・応用数理",
-     "departments_with_it": 5
+     "departments_with_it": 7
     },
     {
      "concept": "stats",
      "label": "確率・統計",
-     "departments_with_it": 6
+     "departments_with_it": 7
     },
     {
      "concept": "geometry",
      "label": "幾何学",
-     "departments_with_it": 7
+     "departments_with_it": 10
     }
    ]
   },
@@ -714,12 +767,17 @@
     {
      "concept": "geometry",
      "label": "幾何学",
-     "departments_with_it": 7
+     "departments_with_it": 10
     },
     {
      "concept": "sets-topology",
      "label": "集合・位相",
-     "departments_with_it": 8
+     "departments_with_it": 11
+    },
+    {
+     "concept": "analysis",
+     "label": "解析学（複素関数・微分方程式）",
+     "departments_with_it": 14
     }
    ]
   },
@@ -756,59 +814,293 @@
     {
      "concept": "geometry",
      "label": "幾何学",
-     "departments_with_it": 7
+     "departments_with_it": 10
     },
     {
      "concept": "kokyu",
      "label": "講究・輪講（少人数で数学書を読む）",
+     "departments_with_it": 11
+    },
+    {
+     "concept": "analysis",
+     "label": "解析学（複素関数・微分方程式）",
+     "departments_with_it": 14
+    }
+   ]
+  },
+  {
+   "university": "tsukuba",
+   "faculty": "理工学群",
+   "department": "数学類",
+   "year": 2026,
+   "required": [
+    "専門基礎（必修）: 微積分、線形代数、数学リテラシー1・2",
+    "専門（必修）: 数学外書輪講Ⅱ、卒業予備研究、卒業研究"
+   ],
+   "tags": [
+    "calculus",
+    "linear-algebra",
+    "kokyu",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.tsukuba.ac.jp/education/ug-courses-directory/2026/pdf/5-2.pdf",
+   "core_tags": [
+    "algebra",
+    "geometry",
+    "analysis",
+    "sets-topology",
+    "stats",
+    "programming"
+   ],
+   "core_source": "開設授業科目一覧2026の専門科目・専門基礎科目",
+   "features": [],
+   "weak_features": [],
+   "standard_type": true,
+   "shared_with_some": [
+    {
+     "concept": "kokyu",
+     "label": "講究・輪講（少人数で数学書を読む）",
+     "departments_with_it": 10
+    },
+    {
+     "concept": "stats",
+     "label": "確率・統計",
+     "departments_with_it": 7
+    },
+    {
+     "concept": "geometry",
+     "label": "幾何学",
+     "departments_with_it": 10
+    },
+    {
+     "concept": "programming",
+     "label": "計算機・プログラミング",
+     "departments_with_it": 11
+    },
+    {
+     "concept": "sets-topology",
+     "label": "集合・位相",
+     "departments_with_it": 11
+    },
+    {
+     "concept": "analysis",
+     "label": "解析学（複素関数・微分方程式）",
+     "departments_with_it": 14
+    }
+   ]
+  },
+  {
+   "university": "chiba",
+   "faculty": "理学部",
+   "department": "数学・情報数理学科",
+   "year": 2026,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "公開資料に必修・選択の区別がないため、カリキュラム・ツリー2026の専門科目から主な分野を挙げた",
+   "source_url": "https://www.chiba-u.ac.jp/academics/files/pdf/2026_u_05.pdf",
+   "weak_tags": [
+    "linear-algebra",
+    "calculus",
+    "sets-topology",
+    "algebra",
+    "geometry",
+    "analysis",
+    "stats",
+    "theory-computation",
+    "programming"
+   ],
+   "features": [],
+   "weak_features": [
+    {
+     "concept": "theory-computation",
+     "label": "計算理論・符号・情報理論",
+     "departments_with_it": 1
+    }
+   ],
+   "standard_type": true,
+   "shared_with_some": []
+  },
+  {
+   "university": "tmu",
+   "faculty": "理学部",
+   "department": "数理科学科",
+   "year": 2025,
+   "required": [
+    "必修: 微分積分、線形代数、集合と論理、解析入門、位相空間論、代数学序論、幾何学序論、特別研究"
+   ],
+   "tags": [
+    "calculus",
+    "linear-algebra",
+    "sets-topology",
+    "algebra",
+    "geometry",
+    "analysis",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.tmu.ac.jp/university/kyouikujouhoutop/jugyoutop/coursetable_science.html",
+   "core_tags": [
+    "applied-math",
+    "programming",
+    "theory-computation"
+   ],
+   "core_source": "履修モデルの選択必修・選択科目",
+   "features": [
+    {
+     "concept": "theory-computation",
+     "label": "計算理論・符号・情報理論",
+     "departments_with_it": 1,
+     "from": "core"
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "geometry",
+     "label": "幾何学",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "sets-topology",
+     "label": "集合・位相",
      "departments_with_it": 9
+    },
+    {
+     "concept": "analysis",
+     "label": "解析学（複素関数・微分方程式）",
+     "departments_with_it": 10
+    },
+    {
+     "concept": "applied-math",
+     "label": "応用数学・応用数理",
+     "departments_with_it": 7
+    },
+    {
+     "concept": "programming",
+     "label": "計算機・プログラミング",
+     "departments_with_it": 11
+    }
+   ]
+  },
+  {
+   "university": "ynu",
+   "faculty": "理工学部",
+   "department": "数物・電子情報系学科（数理科学EP）",
+   "year": 2026,
+   "required": [
+    "必修: 数学演習、プログラミング入門、代数Ⅰ、幾何Ⅰ、数理物理、集合と位相、卒業研究"
+   ],
+   "tags": [
+    "sets-topology",
+    "algebra",
+    "geometry",
+    "programming",
+    "kokyu",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.es.ynu.ac.jp/education/learning_program/2026/imgs/LP2026_03f.pdf",
+   "core_tags": [
+    "crypto-graph",
+    "analysis",
+    "numerical",
+    "applied-math"
+   ],
+   "core_source": "履修プログラム2026の選択必修・選択科目",
+   "features": [
+    {
+     "concept": "crypto-graph",
+     "label": "暗号理論・グラフ理論",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "numerical",
+     "label": "数値解析",
+     "departments_with_it": 2,
+     "from": "core"
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "geometry",
+     "label": "幾何学",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "programming",
+     "label": "計算機・プログラミング",
+     "departments_with_it": 9
+    },
+    {
+     "concept": "sets-topology",
+     "label": "集合・位相",
+     "departments_with_it": 9
+    },
+    {
+     "concept": "kokyu",
+     "label": "講究・輪講（少人数で数学書を読む）",
+     "departments_with_it": 10
+    },
+    {
+     "concept": "applied-math",
+     "label": "応用数学・応用数理",
+     "departments_with_it": 7
+    },
+    {
+     "concept": "analysis",
+     "label": "解析学（複素関数・微分方程式）",
+     "departments_with_it": 14
     }
    ]
   }
  ],
  "_analysis": {
-  "departments_with_data": 15,
+  "departments_with_data": 18,
   "base_threshold": 0.6,
-  "rare_threshold": 3,
+  "rare_threshold": 4,
   "base": [
    {
     "concept": "seminar-thesis",
     "label": "卒業研究が必修",
-    "departments_with_it": 10
+    "departments_with_it": 13
    },
    {
     "concept": "algebra",
     "label": "代数学（群・環・体）",
-    "departments_with_it": 9
-   },
-   {
-    "concept": "analysis",
-    "label": "解析学（複素関数・微分方程式）",
-    "departments_with_it": 9
+    "departments_with_it": 11
    },
    {
     "concept": "calculus",
     "label": "微分積分・基礎解析",
-    "departments_with_it": 9
+    "departments_with_it": 11
    },
    {
     "concept": "linear-algebra",
     "label": "線形代数",
-    "departments_with_it": 9
+    "departments_with_it": 11
    }
   ],
   "concept_counts": {
-   "seminar-thesis": 10,
-   "algebra": 9,
-   "analysis": 9,
-   "calculus": 9,
-   "linear-algebra": 9,
-   "kokyu": 8,
-   "programming": 8,
-   "sets-topology": 7,
+   "seminar-thesis": 13,
+   "algebra": 11,
+   "calculus": 11,
+   "linear-algebra": 11,
+   "analysis": 10,
+   "kokyu": 10,
+   "programming": 9,
+   "sets-topology": 9,
+   "geometry": 6,
    "stats": 5,
    "applied-math": 4,
-   "geometry": 4,
    "science-lab": 3,
    "gatekeeping": 1,
    "numerical": 1,

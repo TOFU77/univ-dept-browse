@@ -40,7 +40,9 @@
   "mechanics-basics": "材料力学・流体力学",
   "social-simulation": "金融・災害・社会のシミュレーション",
   "broad-engineering": "材料・電気・流体・生物を横断する工学基礎",
-  "global-design": "異分野チームのデザインプロジェクト"
+  "global-design": "異分野チームのデザインプロジェクト",
+  "urban-planning-lab": "都市計画の演習（調査・提案）",
+  "disaster": "防災"
  },
  "departments": [
   {
@@ -130,7 +132,7 @@
     {
      "concept": "info-systems",
      "label": "情報システム・プログラミング",
-     "departments_with_it": 6
+     "departments_with_it": 7
     },
     {
      "concept": "stats",
@@ -210,27 +212,27 @@
     {
      "concept": "production",
      "label": "生産管理・生産工学",
-     "departments_with_it": 4
+     "departments_with_it": 5
     },
     {
      "concept": "management",
      "label": "経営管理・経済性工学",
-     "departments_with_it": 6
+     "departments_with_it": 7
     },
     {
      "concept": "or",
      "label": "オペレーションズ・リサーチ・最適化",
-     "departments_with_it": 7
+     "departments_with_it": 8
     },
     {
      "concept": "stats",
      "label": "統計解析・確率",
-     "departments_with_it": 10
+     "departments_with_it": 11
     },
     {
      "concept": "info-systems",
      "label": "情報システム・プログラミング",
-     "departments_with_it": 11
+     "departments_with_it": 12
     }
    ]
   },
@@ -285,7 +287,7 @@
     {
      "concept": "info-systems",
      "label": "情報システム・プログラミング",
-     "departments_with_it": 6
+     "departments_with_it": 7
     },
     {
      "concept": "math-basics",
@@ -347,7 +349,7 @@
     {
      "concept": "info-systems",
      "label": "情報システム・プログラミング",
-     "departments_with_it": 6
+     "departments_with_it": 7
     },
     {
      "concept": "math-basics",
@@ -367,22 +369,22 @@
     {
      "concept": "production",
      "label": "生産管理・生産工学",
-     "departments_with_it": 4
+     "departments_with_it": 5
     },
     {
      "concept": "management",
      "label": "経営管理・経済性工学",
-     "departments_with_it": 6
-    },
-    {
-     "concept": "or",
-     "label": "オペレーションズ・リサーチ・最適化",
      "departments_with_it": 7
     },
     {
      "concept": "systems",
      "label": "システム工学・システム基礎",
      "departments_with_it": 7
+    },
+    {
+     "concept": "or",
+     "label": "オペレーションズ・リサーチ・最適化",
+     "departments_with_it": 8
     }
    ]
   },
@@ -442,7 +444,7 @@
     {
      "concept": "info-systems",
      "label": "情報システム・プログラミング",
-     "departments_with_it": 6
+     "departments_with_it": 7
     },
     {
      "concept": "math-basics",
@@ -528,7 +530,7 @@
     {
      "concept": "info-systems",
      "label": "情報システム・プログラミング",
-     "departments_with_it": 6
+     "departments_with_it": 7
     },
     {
      "concept": "math-basics",
@@ -578,12 +580,6 @@
      "from": "required"
     },
     {
-     "concept": "project-ladder",
-     "label": "プロジェクト科目を学年ごとに積み上げる",
-     "departments_with_it": 2,
-     "from": "required"
-    },
-    {
      "concept": "colloquium",
      "label": "輪講・ゼミ",
      "departments_with_it": 3,
@@ -592,6 +588,12 @@
     {
      "concept": "design",
      "label": "デザイン・ものづくり（機械・電気をまたぐ）",
+     "departments_with_it": 3,
+     "from": "required"
+    },
+    {
+     "concept": "project-ladder",
+     "label": "プロジェクト科目を学年ごとに積み上げる",
      "departments_with_it": 3,
      "from": "required"
     }
@@ -652,7 +654,7 @@
     {
      "concept": "info-systems",
      "label": "情報システム・プログラミング",
-     "departments_with_it": 6
+     "departments_with_it": 7
     },
     {
      "concept": "math-basics",
@@ -760,7 +762,7 @@
     {
      "concept": "info-systems",
      "label": "情報システム・プログラミング",
-     "departments_with_it": 11
+     "departments_with_it": 12
     }
    ]
   },
@@ -796,7 +798,7 @@
     {
      "concept": "project-ladder",
      "label": "プロジェクト科目を学年ごとに積み上げる",
-     "departments_with_it": 2,
+     "departments_with_it": 3,
      "from": "required"
     },
     {
@@ -806,21 +808,21 @@
      "from": "core"
     },
     {
+     "concept": "env-energy",
+     "label": "環境とエネルギーの工学",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
      "concept": "social-simulation",
      "label": "金融・災害・社会のシミュレーション",
-     "departments_with_it": 1,
+     "departments_with_it": 2,
      "from": "core"
     },
     {
      "concept": "econ-theory",
      "label": "ミクロ・マクロ経済学とゲーム理論",
-     "departments_with_it": 2,
-     "from": "core"
-    },
-    {
-     "concept": "env-energy",
-     "label": "環境とエネルギーの工学",
-     "departments_with_it": 2,
+     "departments_with_it": 3,
      "from": "core"
     },
     {
@@ -834,19 +836,19 @@
    "standard_type": false,
    "shared_with_some": [
     {
-     "concept": "or",
-     "label": "オペレーションズ・リサーチ・最適化",
-     "departments_with_it": 7
-    },
-    {
      "concept": "systems",
      "label": "システム工学・システム基礎",
      "departments_with_it": 7
     },
     {
+     "concept": "or",
+     "label": "オペレーションズ・リサーチ・最適化",
+     "departments_with_it": 8
+    },
+    {
      "concept": "info-systems",
      "label": "情報システム・プログラミング",
-     "departments_with_it": 11
+     "departments_with_it": 12
     }
    ]
   },
@@ -902,7 +904,7 @@
     {
      "concept": "stats",
      "label": "統計解析・確率",
-     "departments_with_it": 10
+     "departments_with_it": 11
     }
    ]
   },
@@ -934,15 +936,15 @@
    "core_source": "系専門科目の選択必修（経営・経済数学・確率統計・OR・プログラミング・ミクロ／マクロ経済学・ゲーム理論・経営管理・品質管理・生産管理・人間工学など）",
    "features": [
     {
-     "concept": "econ-theory",
-     "label": "ミクロ・マクロ経済学とゲーム理論",
+     "concept": "quality",
+     "label": "品質管理",
      "departments_with_it": 2,
      "from": "core"
     },
     {
-     "concept": "quality",
-     "label": "品質管理",
-     "departments_with_it": 2,
+     "concept": "econ-theory",
+     "label": "ミクロ・マクロ経済学とゲーム理論",
+     "departments_with_it": 3,
      "from": "core"
     },
     {
@@ -963,27 +965,27 @@
     {
      "concept": "production",
      "label": "生産管理・生産工学",
-     "departments_with_it": 4
+     "departments_with_it": 5
     },
     {
      "concept": "management",
      "label": "経営管理・経済性工学",
-     "departments_with_it": 6
+     "departments_with_it": 7
     },
     {
      "concept": "or",
      "label": "オペレーションズ・リサーチ・最適化",
-     "departments_with_it": 7
+     "departments_with_it": 8
     },
     {
      "concept": "stats",
      "label": "統計解析・確率",
-     "departments_with_it": 10
+     "departments_with_it": 11
     },
     {
      "concept": "info-systems",
      "label": "情報システム・プログラミング",
-     "departments_with_it": 11
+     "departments_with_it": 12
     }
    ]
   },
@@ -1117,43 +1119,141 @@
     {
      "concept": "management",
      "label": "経営管理・経済性工学",
-     "departments_with_it": 6
+     "departments_with_it": 7
     },
     {
      "concept": "info-systems",
      "label": "情報システム・プログラミング",
+     "departments_with_it": 12
+    }
+   ]
+  },
+  {
+   "university": "tsukuba",
+   "faculty": "理工学群",
+   "department": "社会工学類",
+   "year": 2026,
+   "required": [
+    "専門基礎（必修）: 社会工学演習、社会工学英語、プログラミング入門A・B",
+    "専門（必修）: 問題発見と解決又は都市計画演習など主専攻の演習、卒業研究A・B",
+    "専門基礎（選択）: 統計学、経済学の数理・実証、社会と最適化、都市計画入門"
+   ],
+   "tags": [
+    "info-systems",
+    "seminar-thesis",
+    "project-ladder"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.tsukuba.ac.jp/education/ug-courses-directory/2026/pdf/5-2.pdf",
+   "core_tags": [
+    "econ-theory",
+    "or",
+    "stats",
+    "management",
+    "urban-env",
+    "urban-planning-lab",
+    "disaster",
+    "social-simulation",
+    "production"
+   ],
+   "core_source": "開設授業科目一覧2026の専門科目・専門基礎科目",
+   "features": [
+    {
+     "concept": "project-ladder",
+     "label": "プロジェクト科目を学年ごとに積み上げる",
+     "departments_with_it": 3,
+     "from": "required"
+    },
+    {
+     "concept": "disaster",
+     "label": "防災",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "urban-planning-lab",
+     "label": "都市計画の演習（調査・提案）",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "social-simulation",
+     "label": "金融・災害・社会のシミュレーション",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "urban-env",
+     "label": "都市環境のデザイン",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "econ-theory",
+     "label": "ミクロ・マクロ経済学とゲーム理論",
+     "departments_with_it": 3,
+     "from": "core"
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "info-systems",
+     "label": "情報システム・プログラミング",
+     "departments_with_it": 7
+    },
+    {
+     "concept": "production",
+     "label": "生産管理・生産工学",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "management",
+     "label": "経営管理・経済性工学",
+     "departments_with_it": 7
+    },
+    {
+     "concept": "or",
+     "label": "オペレーションズ・リサーチ・最適化",
+     "departments_with_it": 8
+    },
+    {
+     "concept": "stats",
+     "label": "統計解析・確率",
      "departments_with_it": 11
     }
    ]
   }
  ],
  "_analysis": {
-  "departments_with_data": 14,
+  "departments_with_data": 15,
   "base_threshold": 0.6,
   "rare_threshold": 3,
   "base": [
    {
     "concept": "seminar-thesis",
     "label": "卒業研究が必修",
-    "departments_with_it": 12
+    "departments_with_it": 13
    }
   ],
   "concept_counts": {
-   "seminar-thesis": 12,
+   "seminar-thesis": 13,
+   "info-systems": 7,
    "math-basics": 7,
    "physics-basics": 7,
    "stats": 7,
    "ie-lab": 6,
-   "info-systems": 6,
    "intro-overview": 5,
    "research-project": 4,
    "systems": 4,
    "colloquium": 3,
    "design": 3,
    "or": 3,
+   "project-ladder": 3,
    "management": 2,
    "modeling": 2,
-   "project-ladder": 2,
    "broad-engineering": 1,
    "cognitive-brain": 1,
    "cps": 1,

@@ -35,7 +35,12 @@
   "modern-human": "現代人間論",
   "social-construct": "社会構築論",
   "middle-east": "中東・イスラーム研究",
-  "eastern-philosophy": "東洋哲学"
+  "eastern-philosophy": "東洋哲学",
+  "religion-studies": "宗教学・比較宗教",
+  "folklore-religion": "民俗学・宗教学・文化人類学の方法",
+  "linguistics-intro": "言語学・英語学の概論",
+  "ancient-languages": "古代・アジアの言語で史料を読む（アッカド語・満洲語など）",
+  "western-classics": "西洋古典学（古代ギリシャ・ローマ）"
  },
  "departments": [
   {
@@ -99,12 +104,6 @@
      "from": "core"
     },
     {
-     "concept": "representation-media",
-     "label": "表象・メディア論",
-     "departments_with_it": 1,
-     "from": "core"
-    },
-    {
      "concept": "social-construct",
      "label": "社会構築論",
      "departments_with_it": 1,
@@ -113,6 +112,12 @@
     {
      "concept": "media-culture",
      "label": "文芸・メディア",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "representation-media",
+     "label": "表象・メディア論",
      "departments_with_it": 2,
      "from": "core"
     }
@@ -126,13 +131,13 @@
      "departments_with_it": 3
     },
     {
-     "concept": "major-choice",
-     "label": "入学後に専攻・コース・論系を選ぶ",
-     "departments_with_it": 4
-    },
-    {
      "concept": "intro-seminar",
      "label": "1年次の少人数演習（導入演習・基礎演習）",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "major-choice",
+     "label": "入学後に専攻・コース・論系を選ぶ",
      "departments_with_it": 5
     }
    ]
@@ -213,19 +218,14 @@
      "departments_with_it": 3
     },
     {
-     "concept": "major-choice",
-     "label": "入学後に専攻・コース・論系を選ぶ",
-     "departments_with_it": 4
-    },
-    {
      "concept": "intro-seminar",
      "label": "1年次の少人数演習（導入演習・基礎演習）",
      "departments_with_it": 5
     },
     {
-     "concept": "archaeology",
-     "label": "考古学",
-     "departments_with_it": 3
+     "concept": "major-choice",
+     "label": "入学後に専攻・コース・論系を選ぶ",
+     "departments_with_it": 5
     },
     {
      "concept": "education",
@@ -248,24 +248,29 @@
      "departments_with_it": 4
     },
     {
+     "concept": "archaeology",
+     "label": "考古学",
+     "departments_with_it": 5
+    },
+    {
      "concept": "history",
      "label": "史学",
-     "departments_with_it": 5
+     "departments_with_it": 7
     },
     {
      "concept": "philosophy",
      "label": "哲学",
-     "departments_with_it": 5
+     "departments_with_it": 7
     },
     {
      "concept": "foreign-lit",
      "label": "外国文学",
-     "departments_with_it": 8
+     "departments_with_it": 9
     },
     {
      "concept": "japanese-lit",
      "label": "日本文学",
-     "departments_with_it": 8
+     "departments_with_it": 9
     }
    ]
   },
@@ -327,12 +332,7 @@
     {
      "concept": "major-choice",
      "label": "入学後に専攻・コース・論系を選ぶ",
-     "departments_with_it": 4
-    },
-    {
-     "concept": "archaeology",
-     "label": "考古学",
-     "departments_with_it": 3
+     "departments_with_it": 5
     },
     {
      "concept": "education",
@@ -355,24 +355,29 @@
      "departments_with_it": 4
     },
     {
+     "concept": "archaeology",
+     "label": "考古学",
+     "departments_with_it": 5
+    },
+    {
      "concept": "history",
      "label": "史学",
-     "departments_with_it": 5
+     "departments_with_it": 7
     },
     {
      "concept": "philosophy",
      "label": "哲学",
-     "departments_with_it": 5
+     "departments_with_it": 7
     },
     {
      "concept": "foreign-lit",
      "label": "外国文学",
-     "departments_with_it": 8
+     "departments_with_it": 9
     },
     {
      "concept": "japanese-lit",
      "label": "日本文学",
-     "departments_with_it": 8
+     "departments_with_it": 9
     }
    ]
   },
@@ -435,12 +440,12 @@
     {
      "concept": "foreign-lit",
      "label": "外国文学",
-     "departments_with_it": 8
+     "departments_with_it": 9
     },
     {
      "concept": "japanese-lit",
      "label": "日本文学",
-     "departments_with_it": 8
+     "departments_with_it": 9
     }
    ]
   },
@@ -500,12 +505,12 @@
     {
      "concept": "foreign-lit",
      "label": "外国文学",
-     "departments_with_it": 8
+     "departments_with_it": 9
     },
     {
      "concept": "japanese-lit",
      "label": "日本文学",
-     "departments_with_it": 8
+     "departments_with_it": 9
     }
    ]
   },
@@ -607,22 +612,22 @@
     {
      "concept": "history",
      "label": "史学",
-     "departments_with_it": 5
+     "departments_with_it": 7
     },
     {
      "concept": "philosophy",
      "label": "哲学",
-     "departments_with_it": 5
+     "departments_with_it": 7
     },
     {
      "concept": "foreign-lit",
      "label": "外国文学",
-     "departments_with_it": 8
+     "departments_with_it": 9
     },
     {
      "concept": "japanese-lit",
      "label": "日本文学",
-     "departments_with_it": 8
+     "departments_with_it": 9
     }
    ]
   },
@@ -691,12 +696,7 @@
     {
      "concept": "major-choice",
      "label": "入学後に専攻・コース・論系を選ぶ",
-     "departments_with_it": 4
-    },
-    {
-     "concept": "archaeology",
-     "label": "考古学",
-     "departments_with_it": 3
+     "departments_with_it": 5
     },
     {
      "concept": "art-history",
@@ -714,24 +714,29 @@
      "departments_with_it": 4
     },
     {
+     "concept": "archaeology",
+     "label": "考古学",
+     "departments_with_it": 5
+    },
+    {
      "concept": "history",
      "label": "史学",
-     "departments_with_it": 5
+     "departments_with_it": 7
     },
     {
      "concept": "philosophy",
      "label": "哲学",
-     "departments_with_it": 5
+     "departments_with_it": 7
     },
     {
      "concept": "foreign-lit",
      "label": "外国文学",
-     "departments_with_it": 8
+     "departments_with_it": 9
     },
     {
      "concept": "japanese-lit",
      "label": "日本文学",
-     "departments_with_it": 8
+     "departments_with_it": 9
     }
    ]
   },
@@ -774,12 +779,12 @@
     {
      "concept": "foreign-lit",
      "label": "外国文学",
-     "departments_with_it": 8
+     "departments_with_it": 9
     },
     {
      "concept": "japanese-lit",
      "label": "日本文学",
-     "departments_with_it": 8
+     "departments_with_it": 9
     }
    ]
   },
@@ -818,12 +823,12 @@
     {
      "concept": "history",
      "label": "史学",
-     "departments_with_it": 5
+     "departments_with_it": 7
     },
     {
      "concept": "philosophy",
      "label": "哲学",
-     "departments_with_it": 5
+     "departments_with_it": 7
     }
    ]
   },
@@ -864,31 +869,183 @@
     {
      "concept": "foreign-lit",
      "label": "外国文学",
-     "departments_with_it": 8
+     "departments_with_it": 9
     },
     {
      "concept": "japanese-lit",
      "label": "日本文学",
-     "departments_with_it": 8
+     "departments_with_it": 9
+    }
+   ]
+  },
+  {
+   "university": "tsukuba",
+   "faculty": "人文・文化学群",
+   "department": "人文学類",
+   "year": 2026,
+   "required": [
+    "専門（必修）: 主専攻ごとの研究科目と卒業論文",
+    "主専攻: 哲学、史学、考古学・民俗学、言語学"
+   ],
+   "tags": [
+    "seminar-thesis",
+    "major-choice"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.tsukuba.ac.jp/education/ug-courses-directory/2026/pdf/5-2.pdf",
+   "core_tags": [
+    "philosophy",
+    "religion-studies",
+    "history",
+    "archaeology",
+    "folklore-religion",
+    "linguistics-intro",
+    "ancient-languages"
+   ],
+   "core_source": "開設授業科目一覧2026の専門科目・専門基礎科目",
+   "features": [
+    {
+     "concept": "ancient-languages",
+     "label": "古代・アジアの言語で史料を読む（アッカド語・満洲語など）",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "folklore-religion",
+     "label": "民俗学・宗教学・文化人類学の方法",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "religion-studies",
+     "label": "宗教学・比較宗教",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "linguistics-intro",
+     "label": "言語学・英語学の概論",
+     "departments_with_it": 2,
+     "from": "core"
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "major-choice",
+     "label": "入学後に専攻・コース・論系を選ぶ",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "archaeology",
+     "label": "考古学",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "history",
+     "label": "史学",
+     "departments_with_it": 7
+    },
+    {
+     "concept": "philosophy",
+     "label": "哲学",
+     "departments_with_it": 7
+    }
+   ]
+  },
+  {
+   "university": "tmu",
+   "faculty": "人文社会学部",
+   "department": "人文学科",
+   "year": 2025,
+   "required": [
+    "必修: 卒業論文"
+   ],
+   "tags": [
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.tmu.ac.jp/university/kyouikujouhoutop/jugyoutop/coursetable_hum.html",
+   "core_tags": [
+    "philosophy",
+    "western-classics",
+    "history",
+    "archaeology",
+    "representation-media",
+    "japanese-lit",
+    "foreign-lit",
+    "linguistics-intro"
+   ],
+   "core_source": "履修モデルの選択必修・選択科目",
+   "features": [
+    {
+     "concept": "western-classics",
+     "label": "西洋古典学（古代ギリシャ・ローマ）",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "linguistics-intro",
+     "label": "言語学・英語学の概論",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "representation-media",
+     "label": "表象・メディア論",
+     "departments_with_it": 2,
+     "from": "core"
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "archaeology",
+     "label": "考古学",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "history",
+     "label": "史学",
+     "departments_with_it": 7
+    },
+    {
+     "concept": "philosophy",
+     "label": "哲学",
+     "departments_with_it": 7
+    },
+    {
+     "concept": "foreign-lit",
+     "label": "外国文学",
+     "departments_with_it": 9
+    },
+    {
+     "concept": "japanese-lit",
+     "label": "日本文学",
+     "departments_with_it": 9
     }
    ]
   }
  ],
  "_analysis": {
-  "departments_with_data": 10,
+  "departments_with_data": 12,
   "base_threshold": 0.6,
   "rare_threshold": 2,
   "base": [
    {
     "concept": "seminar-thesis",
     "label": "ゼミ・卒業論文（研究）が必修",
-    "departments_with_it": 7
+    "departments_with_it": 9
    }
   ],
   "concept_counts": {
-   "seminar-thesis": 7,
+   "seminar-thesis": 9,
    "intro-seminar": 5,
-   "major-choice": 4,
+   "major-choice": 5,
    "two-languages": 3,
    "academic-writing": 2,
    "intro-lectures": 2,

@@ -528,6 +528,25 @@
    "department_url": "https://www.tufs.ac.jp/education/lc/index.html",
    "retrieved": "2026-12-23",
    "core_source": "公式の専門科目・プログラム紹介"
+  },
+  {
+   "university": "chiba",
+   "faculty": "文学部",
+   "department": "人文学科（国際言語文化学コース）",
+   "year": 2026,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "公開資料に必修・選択の区別がないため、カリキュラム・ツリー2026の専門科目から主な分野を挙げた",
+   "source_url": "https://www.chiba-u.ac.jp/academics/files/pdf/2026_u_02.pdf",
+   "weak_tags": [
+    "linguistics-intro",
+    "lit-history",
+    "culture-society",
+    "comp-lit",
+    "intercultural",
+    "lang-intensive"
+   ]
   }
  ]
 }

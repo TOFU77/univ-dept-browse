@@ -40,7 +40,9 @@
   "mechanics-basics": "材料力学・流体力学",
   "social-simulation": "金融・災害・社会のシミュレーション",
   "broad-engineering": "材料・電気・流体・生物を横断する工学基礎",
-  "global-design": "異分野チームのデザインプロジェクト"
+  "global-design": "異分野チームのデザインプロジェクト",
+  "urban-planning-lab": "都市計画の演習（調査・提案）",
+  "disaster": "防災"
  },
  "departments": [
   {
@@ -432,6 +434,37 @@
    "department_url": "https://www.uec.ac.jp/education/undergraduate/cluster1/program2.html",
    "retrieved": "2026-12-23",
    "core_source": "公式の専門科目・プログラム紹介"
+  },
+  {
+   "university": "tsukuba",
+   "faculty": "理工学群",
+   "department": "社会工学類",
+   "year": 2026,
+   "required": [
+    "専門基礎（必修）: 社会工学演習、社会工学英語、プログラミング入門A・B",
+    "専門（必修）: 問題発見と解決又は都市計画演習など主専攻の演習、卒業研究A・B",
+    "専門基礎（選択）: 統計学、経済学の数理・実証、社会と最適化、都市計画入門"
+   ],
+   "tags": [
+    "info-systems",
+    "seminar-thesis",
+    "project-ladder"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.tsukuba.ac.jp/education/ug-courses-directory/2026/pdf/5-2.pdf",
+   "core_tags": [
+    "econ-theory",
+    "or",
+    "stats",
+    "management",
+    "urban-env",
+    "urban-planning-lab",
+    "disaster",
+    "social-simulation",
+    "production"
+   ],
+   "core_source": "開設授業科目一覧2026の専門科目・専門基礎科目"
   }
  ]
 }

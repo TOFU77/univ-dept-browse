@@ -31,7 +31,18 @@
   "migration": "移民・エスニシティとグローバル化",
   "env-info-society": "環境社会学・情報社会論",
   "ds-society": "社会のデータサイエンス",
-  "gender": "ジェンダー・セクシュアリティ"
+  "gender": "ジェンダー・セクシュアリティ",
+  "comp-lit": "比較文学・世界文学",
+  "cultural-geography": "文化地理学",
+  "religion-studies": "宗教学・比較宗教",
+  "classical-languages": "古典語（ギリシャ語・ラテン語・サンスクリット）",
+  "japanese-linguistics": "日本語学（国語学）",
+  "classical-lit": "古典文学の基礎",
+  "modern-lit": "近代文学の基礎",
+  "folklore-life": "民俗学と生活文化史",
+  "japanese-thought": "日本の思想と伝統文化",
+  "ainu-eurasia": "アイヌ語・ユーラシアの言語と文化",
+  "global-history": "グローバル・ヒストリー"
  },
  "departments": [
   {
@@ -281,6 +292,83 @@
    "source_url": "https://www.tufs.ac.jp/education/js/index.html",
    "department_url": "https://www.tufs.ac.jp/education/js/index.html",
    "retrieved": "2026-12-23"
+  },
+  {
+   "university": "tsukuba",
+   "faculty": "人文・文化学群",
+   "department": "比較文化学類",
+   "year": 2026,
+   "required": [
+    "専門基礎（必修）: 第一専門外国語Ⅰ",
+    "専門（必修）: 卒業論文演習、卒業論文",
+    "専門基礎（選択必修）: 比較文化研究、専門導入基礎演習、第一・第二専門外国語"
+   ],
+   "tags": [
+    "second-language",
+    "seminar"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.tsukuba.ac.jp/education/ug-courses-directory/2026/pdf/5-2.pdf",
+   "core_tags": [
+    "comp-lit",
+    "cultural-anthropology",
+    "cultural-geography",
+    "religion-studies",
+    "classical-languages",
+    "area-studies-intro",
+    "representation-culture",
+    "info-culture",
+    "gender"
+   ],
+   "core_source": "開設授業科目一覧2026の専門科目・専門基礎科目"
+  },
+  {
+   "university": "chiba",
+   "faculty": "文学部",
+   "department": "人文学科（日本・ユーラシア文化コース）",
+   "year": 2026,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "公開資料に必修・選択の区別がないため、カリキュラム・ツリー2026の専門科目から主な分野を挙げた",
+   "source_url": "https://www.chiba-u.ac.jp/academics/files/pdf/2026_u_02.pdf",
+   "weak_tags": [
+    "japanese-linguistics",
+    "classical-lit",
+    "modern-lit",
+    "folklore-life",
+    "japanese-thought",
+    "ainu-eurasia",
+    "multilingual"
+   ]
+  },
+  {
+   "university": "gakugei",
+   "faculty": "教育学部",
+   "department": "教育支援専攻（多文化共生教育コース）",
+   "year": 2026,
+   "required": [
+    "必修: 多文化共生教育とキャリア形成、多文化共生とダイバーシティ、グローバル化する世界と社会、地域社会とサステナビリティ、英語応用Ⅰ〜Ⅳ、卒業研究"
+   ],
+   "tags": [
+    "multilingual",
+    "intl-society",
+    "english-required",
+    "seminar"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www2.u-gakugei.ac.jp/~syllabus/wp-content/uploads/2026/10/2026StudyGuide_sup202610.pdf",
+   "core_tags": [
+    "migration",
+    "cultural-anthropology",
+    "social-research",
+    "japanese-l2",
+    "second-language",
+    "global-history"
+   ],
+   "core_source": "スタディガイド2026の選択科目"
   }
  ]
 }

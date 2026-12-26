@@ -22,7 +22,8 @@
   "npo-business": "NPO・社会的企業とコミュニティビジネス",
   "care-support": "高齢者・障害者・子ども家庭の福祉",
   "regional-culture": "地域文化・ツーリズムとまちづくり",
-  "welfare-psych": "福祉と心理の支援"
+  "welfare-psych": "福祉と心理の支援",
+  "school-social-work": "スクールソーシャルワーク"
  },
  "departments": [
   {
@@ -60,20 +61,14 @@
      "from": "required"
     },
     {
-     "concept": "social-work",
-     "label": "ソーシャルワーク論",
-     "departments_with_it": 1,
-     "from": "required"
-    },
-    {
      "concept": "community",
      "label": "コミュニティ・地域福祉",
      "departments_with_it": 2,
      "from": "required"
     },
     {
-     "concept": "welfare-principles",
-     "label": "社会福祉原論・政策",
+     "concept": "social-work",
+     "label": "ソーシャルワーク論",
      "departments_with_it": 2,
      "from": "required"
     }
@@ -163,12 +158,6 @@
      "label": "社会問題のインターセクショナリティ",
      "departments_with_it": 1,
      "from": "required"
-    },
-    {
-     "concept": "welfare-principles",
-     "label": "社会福祉原論・政策",
-     "departments_with_it": 2,
-     "from": "required"
     }
    ],
    "weak_features": [],
@@ -209,12 +198,6 @@
    "core_source_url": "https://www.hosei.ac.jp/application/files/9115/6989/9465/fuku18curriculum_tree.pdf",
    "features": [
     {
-     "concept": "care-support",
-     "label": "高齢者・障害者・子ども家庭の福祉",
-     "departments_with_it": 1,
-     "from": "core"
-    },
-    {
      "concept": "npo-business",
      "label": "NPO・社会的企業とコミュニティビジネス",
      "departments_with_it": 1,
@@ -227,14 +210,14 @@
      "from": "core"
     },
     {
-     "concept": "welfare-psych",
-     "label": "福祉と心理の支援",
-     "departments_with_it": 1,
+     "concept": "administration",
+     "label": "地域行政",
+     "departments_with_it": 2,
      "from": "core"
     },
     {
-     "concept": "administration",
-     "label": "地域行政",
+     "concept": "care-support",
+     "label": "高齢者・障害者・子ども家庭の福祉",
      "departments_with_it": 2,
      "from": "core"
     },
@@ -245,14 +228,8 @@
      "from": "core"
     },
     {
-     "concept": "social-security",
-     "label": "社会保障論",
-     "departments_with_it": 2,
-     "from": "core"
-    },
-    {
-     "concept": "social-work",
-     "label": "ソーシャルワーク論",
+     "concept": "welfare-psych",
+     "label": "福祉と心理の支援",
      "departments_with_it": 2,
      "from": "core"
     }
@@ -261,14 +238,19 @@
    "standard_type": false,
    "shared_with_some": [
     {
-     "concept": "community",
-     "label": "コミュニティ・地域福祉",
+     "concept": "social-security",
+     "label": "社会保障論",
      "departments_with_it": 3
     },
     {
-     "concept": "welfare-principles",
-     "label": "社会福祉原論・政策",
+     "concept": "social-work",
+     "label": "ソーシャルワーク論",
      "departments_with_it": 3
+    },
+    {
+     "concept": "community",
+     "label": "コミュニティ・地域福祉",
+     "departments_with_it": 4
     }
    ]
   },
@@ -299,19 +281,79 @@
      "concept": "social-security",
      "label": "社会保障論",
      "departments_with_it": 2
-    },
-    {
-     "concept": "social-work",
-     "label": "ソーシャルワーク論",
-     "departments_with_it": 2
     }
    ],
    "standard_type": true,
    "shared_with_some": []
+  },
+  {
+   "university": "gakugei",
+   "faculty": "教育学部",
+   "department": "教育支援専攻（ソーシャルワークコース）",
+   "year": 2026,
+   "required": [
+    "必修: 社会福祉演習Ⅰ・Ⅱ、社会福祉原論Ⅰ・Ⅱ、ソーシャルワークとキャリア形成、卒業研究"
+   ],
+   "tags": [
+    "welfare-principles",
+    "social-work",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www2.u-gakugei.ac.jp/~syllabus/wp-content/uploads/2026/10/2026StudyGuide_sup202610.pdf",
+   "core_tags": [
+    "school-social-work",
+    "social-security",
+    "care-support",
+    "community",
+    "welfare-psych"
+   ],
+   "core_source": "スタディガイド2026の選択科目",
+   "features": [
+    {
+     "concept": "social-work",
+     "label": "ソーシャルワーク論",
+     "departments_with_it": 2,
+     "from": "required"
+    },
+    {
+     "concept": "school-social-work",
+     "label": "スクールソーシャルワーク",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "care-support",
+     "label": "高齢者・障害者・子ども家庭の福祉",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "welfare-psych",
+     "label": "福祉と心理の支援",
+     "departments_with_it": 2,
+     "from": "core"
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "social-security",
+     "label": "社会保障論",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "community",
+     "label": "コミュニティ・地域福祉",
+     "departments_with_it": 4
+    }
+   ]
   }
  ],
  "_analysis": {
-  "departments_with_data": 4,
+  "departments_with_data": 5,
   "base_threshold": 0.6,
   "rare_threshold": 2,
   "base": [
@@ -323,22 +365,27 @@
    {
     "concept": "seminar-thesis",
     "label": "ゼミ・卒業研究が必修",
+    "departments_with_it": 4
+   },
+   {
+    "concept": "welfare-principles",
+    "label": "社会福祉原論・政策",
     "departments_with_it": 3
    }
   ],
   "concept_counts": {
    "intro-seminar": 4,
-   "seminar-thesis": 3,
+   "seminar-thesis": 4,
+   "welfare-principles": 3,
    "community": 2,
-   "welfare-principles": 2,
+   "social-work": 2,
    "administration": 1,
    "faculty-intro": 1,
    "field-practice": 1,
    "intersectionality": 1,
    "lifelong-learning": 1,
    "social-research": 1,
-   "social-security": 1,
-   "social-work": 1
+   "social-security": 1
   }
  }
 }

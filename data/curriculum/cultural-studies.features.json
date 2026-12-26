@@ -31,7 +31,18 @@
   "migration": "移民・エスニシティとグローバル化",
   "env-info-society": "環境社会学・情報社会論",
   "ds-society": "社会のデータサイエンス",
-  "gender": "ジェンダー・セクシュアリティ"
+  "gender": "ジェンダー・セクシュアリティ",
+  "comp-lit": "比較文学・世界文学",
+  "cultural-geography": "文化地理学",
+  "religion-studies": "宗教学・比較宗教",
+  "classical-languages": "古典語（ギリシャ語・ラテン語・サンスクリット）",
+  "japanese-linguistics": "日本語学（国語学）",
+  "classical-lit": "古典文学の基礎",
+  "modern-lit": "近代文学の基礎",
+  "folklore-life": "民俗学と生活文化史",
+  "japanese-thought": "日本の思想と伝統文化",
+  "ainu-eurasia": "アイヌ語・ユーラシアの言語と文化",
+  "global-history": "グローバル・ヒストリー"
  },
  "departments": [
   {
@@ -67,21 +78,9 @@
      "from": "required"
     },
     {
-     "concept": "second-language",
-     "label": "英語以外の外国語が必修",
-     "departments_with_it": 2,
-     "from": "required"
-    },
-    {
      "concept": "cultural-complexity",
      "label": "文化の複合性と越境",
      "departments_with_it": 1,
-     "from": "core"
-    },
-    {
-     "concept": "info-culture",
-     "label": "情報文化",
-     "departments_with_it": 2,
      "from": "core"
     },
     {
@@ -101,9 +100,19 @@
    "standard_type": false,
    "shared_with_some": [
     {
+     "concept": "second-language",
+     "label": "英語以外の外国語が必修",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "info-culture",
+     "label": "情報文化",
+     "departments_with_it": 3
+    },
+    {
      "concept": "representation-culture",
      "label": "表象文化",
-     "departments_with_it": 3
+     "departments_with_it": 4
     }
    ]
   },
@@ -166,21 +175,21 @@
      "from": "core"
     },
     {
+     "concept": "urban-community",
+     "label": "都市とコミュニティの社会学",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
      "concept": "gender",
      "label": "ジェンダー・セクシュアリティ",
-     "departments_with_it": 1,
+     "departments_with_it": 2,
      "from": "core"
     },
     {
      "concept": "migration",
      "label": "移民・エスニシティとグローバル化",
-     "departments_with_it": 1,
-     "from": "core"
-    },
-    {
-     "concept": "urban-community",
-     "label": "都市とコミュニティの社会学",
-     "departments_with_it": 1,
+     "departments_with_it": 2,
      "from": "core"
     },
     {
@@ -236,12 +245,6 @@
      "label": "1年次の少人数演習（導入演習・基礎演習）",
      "departments_with_it": 2,
      "from": "required"
-    },
-    {
-     "concept": "cultural-anthropology",
-     "label": "文化人類学",
-     "departments_with_it": 2,
-     "from": "core"
     }
    ],
    "weak_features": [
@@ -256,12 +259,17 @@
     {
      "concept": "english-required",
      "label": "英語の必修単位",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "cultural-anthropology",
+     "label": "文化人類学",
      "departments_with_it": 4
     },
     {
      "concept": "area-studies-intro",
      "label": "地域文化・民族と文化の入門",
-     "departments_with_it": 5
+     "departments_with_it": 6
     }
    ]
   },
@@ -302,12 +310,6 @@
      "from": "required"
     },
     {
-     "concept": "info-culture",
-     "label": "情報文化",
-     "departments_with_it": 2,
-     "from": "core"
-    },
-    {
      "concept": "language-culture",
      "label": "言語文化",
      "departments_with_it": 2,
@@ -329,14 +331,19 @@
    "standard_type": false,
    "shared_with_some": [
     {
+     "concept": "info-culture",
+     "label": "情報文化",
+     "departments_with_it": 3
+    },
+    {
      "concept": "intl-society",
      "label": "国際社会",
-     "departments_with_it": 3
+     "departments_with_it": 4
     },
     {
      "concept": "representation-culture",
      "label": "表象文化",
-     "departments_with_it": 3
+     "departments_with_it": 4
     }
    ]
   },
@@ -364,17 +371,15 @@
     "area-studies-intro"
    ],
    "core_source": "https://www3.jwu.ac.jp/fc/public/unvfile/academics/model/model_unv_65.pdf",
-   "features": [
+   "features": [],
+   "weak_features": [],
+   "standard_type": true,
+   "shared_with_some": [
     {
      "concept": "second-language",
      "label": "英語以外の外国語が必修",
-     "departments_with_it": 2,
-     "from": "required"
-    }
-   ],
-   "weak_features": [],
-   "standard_type": false,
-   "shared_with_some": [
+     "departments_with_it": 3
+    },
     {
      "concept": "intro-seminar",
      "label": "1年次の少人数演習（導入演習・基礎演習）",
@@ -383,12 +388,12 @@
     {
      "concept": "representation-culture",
      "label": "表象文化",
-     "departments_with_it": 3
+     "departments_with_it": 4
     },
     {
      "concept": "area-studies-intro",
      "label": "地域文化・民族と文化の入門",
-     "departments_with_it": 5
+     "departments_with_it": 6
     }
    ]
   },
@@ -448,14 +453,7 @@
    "reference": [],
    "note": "ICUの学科はアーツ・サイエンス学科の1つで、これは学科ではなくメジャー（専修分野）。2年次末までに選ぶ。必修は全学共通のものをタグにし、メジャーの分野（メジャー紹介ページ）を弱いタグにした。",
    "source_url": "https://www.icu.ac.jp/academics/undergraduate/major/major13/index.html",
-   "features": [
-    {
-     "concept": "cultural-anthropology",
-     "label": "文化人類学",
-     "departments_with_it": 2,
-     "from": "core"
-    }
-   ],
+   "features": [],
    "weak_features": [
     {
      "concept": "cultural-anthropology",
@@ -463,17 +461,22 @@
      "departments_with_it": 2
     }
    ],
-   "standard_type": false,
+   "standard_type": true,
    "shared_with_some": [
     {
      "concept": "english-required",
      "label": "英語の必修単位",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "cultural-anthropology",
+     "label": "文化人類学",
      "departments_with_it": 4
     },
     {
      "concept": "area-studies-intro",
      "label": "地域文化・民族と文化の入門",
-     "departments_with_it": 5
+     "departments_with_it": 6
     }
    ]
   },
@@ -504,17 +507,17 @@
     {
      "concept": "english-required",
      "label": "英語の必修単位",
-     "departments_with_it": 4
+     "departments_with_it": 5
     },
     {
      "concept": "intl-society",
      "label": "国際社会",
-     "departments_with_it": 3
+     "departments_with_it": 4
     },
     {
      "concept": "area-studies-intro",
      "label": "地域文化・民族と文化の入門",
-     "departments_with_it": 5
+     "departments_with_it": 6
     }
    ]
   },
@@ -544,17 +547,17 @@
     {
      "concept": "english-required",
      "label": "英語の必修単位",
-     "departments_with_it": 4
+     "departments_with_it": 5
     },
     {
      "concept": "intl-society",
      "label": "国際社会",
-     "departments_with_it": 3
+     "departments_with_it": 4
     },
     {
      "concept": "area-studies-intro",
      "label": "地域文化・民族と文化の入門",
-     "departments_with_it": 5
+     "departments_with_it": 6
     }
    ]
   },
@@ -604,36 +607,263 @@
      "concept": "japanese-l2",
      "label": "日本語を第二言語として教える",
      "departments_with_it": 1
+    }
+   ],
+   "standard_type": true,
+   "shared_with_some": []
+  },
+  {
+   "university": "tsukuba",
+   "faculty": "人文・文化学群",
+   "department": "比較文化学類",
+   "year": 2026,
+   "required": [
+    "専門基礎（必修）: 第一専門外国語Ⅰ",
+    "専門（必修）: 卒業論文演習、卒業論文",
+    "専門基礎（選択必修）: 比較文化研究、専門導入基礎演習、第一・第二専門外国語"
+   ],
+   "tags": [
+    "second-language",
+    "seminar"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.tsukuba.ac.jp/education/ug-courses-directory/2026/pdf/5-2.pdf",
+   "core_tags": [
+    "comp-lit",
+    "cultural-anthropology",
+    "cultural-geography",
+    "religion-studies",
+    "classical-languages",
+    "area-studies-intro",
+    "representation-culture",
+    "info-culture",
+    "gender"
+   ],
+   "core_source": "開設授業科目一覧2026の専門科目・専門基礎科目",
+   "features": [
+    {
+     "concept": "classical-languages",
+     "label": "古典語（ギリシャ語・ラテン語・サンスクリット）",
+     "departments_with_it": 1,
+     "from": "core"
     },
     {
-     "concept": "multilingual",
-     "label": "多文化協働と地域調査",
+     "concept": "comp-lit",
+     "label": "比較文学・世界文学",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "cultural-geography",
+     "label": "文化地理学",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "religion-studies",
+     "label": "宗教学・比較宗教",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "gender",
+     "label": "ジェンダー・セクシュアリティ",
+     "departments_with_it": 2,
+     "from": "core"
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "second-language",
+     "label": "英語以外の外国語が必修",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "info-culture",
+     "label": "情報文化",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "cultural-anthropology",
+     "label": "文化人類学",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "representation-culture",
+     "label": "表象文化",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "area-studies-intro",
+     "label": "地域文化・民族と文化の入門",
+     "departments_with_it": 6
+    }
+   ]
+  },
+  {
+   "university": "chiba",
+   "faculty": "文学部",
+   "department": "人文学科（日本・ユーラシア文化コース）",
+   "year": 2026,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "公開資料に必修・選択の区別がないため、カリキュラム・ツリー2026の専門科目から主な分野を挙げた",
+   "source_url": "https://www.chiba-u.ac.jp/academics/files/pdf/2026_u_02.pdf",
+   "weak_tags": [
+    "japanese-linguistics",
+    "classical-lit",
+    "modern-lit",
+    "folklore-life",
+    "japanese-thought",
+    "ainu-eurasia",
+    "multilingual"
+   ],
+   "features": [],
+   "weak_features": [
+    {
+     "concept": "ainu-eurasia",
+     "label": "アイヌ語・ユーラシアの言語と文化",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "classical-lit",
+     "label": "古典文学の基礎",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "folklore-life",
+     "label": "民俗学と生活文化史",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "japanese-linguistics",
+     "label": "日本語学（国語学）",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "japanese-thought",
+     "label": "日本の思想と伝統文化",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "modern-lit",
+     "label": "近代文学の基礎",
      "departments_with_it": 1
     }
    ],
    "standard_type": true,
    "shared_with_some": []
+  },
+  {
+   "university": "gakugei",
+   "faculty": "教育学部",
+   "department": "教育支援専攻（多文化共生教育コース）",
+   "year": 2026,
+   "required": [
+    "必修: 多文化共生教育とキャリア形成、多文化共生とダイバーシティ、グローバル化する世界と社会、地域社会とサステナビリティ、英語応用Ⅰ〜Ⅳ、卒業研究"
+   ],
+   "tags": [
+    "multilingual",
+    "intl-society",
+    "english-required",
+    "seminar"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www2.u-gakugei.ac.jp/~syllabus/wp-content/uploads/2026/10/2026StudyGuide_sup202610.pdf",
+   "core_tags": [
+    "migration",
+    "cultural-anthropology",
+    "social-research",
+    "japanese-l2",
+    "second-language",
+    "global-history"
+   ],
+   "core_source": "スタディガイド2026の選択科目",
+   "features": [
+    {
+     "concept": "intl-society",
+     "label": "国際社会",
+     "departments_with_it": 1,
+     "from": "required"
+    },
+    {
+     "concept": "multilingual",
+     "label": "多文化協働と地域調査",
+     "departments_with_it": 1,
+     "from": "required"
+    },
+    {
+     "concept": "global-history",
+     "label": "グローバル・ヒストリー",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "japanese-l2",
+     "label": "日本語を第二言語として教える",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "migration",
+     "label": "移民・エスニシティとグローバル化",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "social-research",
+     "label": "社会調査法",
+     "departments_with_it": 2,
+     "from": "core"
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "english-required",
+     "label": "英語の必修単位",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "cultural-anthropology",
+     "label": "文化人類学",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "second-language",
+     "label": "英語以外の外国語が必修",
+     "departments_with_it": 4
+    }
+   ]
   }
  ],
  "_analysis": {
-  "departments_with_data": 8,
+  "departments_with_data": 10,
   "base_threshold": 0.6,
   "rare_threshold": 2,
   "base": [
    {
     "concept": "seminar",
     "label": "専門演習（ゼミ）が必修",
-    "departments_with_it": 5
+    "departments_with_it": 7
    }
   ],
   "concept_counts": {
-   "seminar": 5,
-   "english-required": 4,
+   "seminar": 7,
+   "english-required": 5,
+   "second-language": 3,
    "faculty-intro": 2,
    "intro-seminar": 2,
-   "second-language": 2,
    "cross-discipline": 1,
    "data-science": 1,
+   "intl-society": 1,
+   "multilingual": 1,
    "social-research": 1,
    "sociology-theory": 1,
    "study-abroad": 1

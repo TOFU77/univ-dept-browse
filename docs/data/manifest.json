@@ -2,8 +2,8 @@
  "format_version": "1.0",
  "dataset": "univ-dept-browse",
  "title": "大学の学科・カリキュラムの概念・学問分類の関連性データ",
- "description": "関東の21大学481学科について、公式のカリキュラム資料から取り出した概念943件と、科研費の審査区分、国家資格69件とのつながりをまとめたデータです。",
- "data_date": "2026-12-24",
+ "description": "関東の26大学608学科について、公式のカリキュラム資料から取り出した概念1182件と、科研費の審査区分、国家資格69件とのつながりをまとめたデータです。",
+ "data_date": "2026-12-26",
  "data_date_note": "学科・概念・対応づけの元データを最後に改めた日",
  "creator": "福田徹",
  "homepage": "https://tofu77.github.io/univ-dept-browse/",
@@ -17,13 +17,13 @@
  },
  "stability": "公開時点の内容。更新、形式の維持、過去の版の保存は約束しない。",
  "counts": {
-  "departments": 481,
+  "departments": 608,
   "groups": 37,
-  "concepts": 943,
-  "topics": 127,
+  "concepts": 1182,
+  "topics": 183,
   "qualifications": 69,
   "kaken_categories": 382,
-  "relations": 8472,
+  "relations": 11021,
   "vocabulary": 43
  },
  "excluded": [
@@ -43,9 +43,9 @@
    "url": "https://tofu77.github.io/univ-dept-browse/data/departments.json",
    "media_type": "application/json",
    "encoding": "UTF-8",
-   "records": 481,
-   "bytes": 311809,
-   "sha256": "9f0a102227b99a721ff4d406e366eb291afd8e8ca83ab4c23b0dcecd750e0e78",
+   "records": 608,
+   "bytes": 409190,
+   "sha256": "de6cb8d593c5188c8e39d5dd23fc21d6136e6aeed2e1891d4222979f075371a3",
    "description": "学科"
   },
   {
@@ -54,9 +54,9 @@
    "url": "https://tofu77.github.io/univ-dept-browse/data/departments.csv",
    "media_type": "text/csv",
    "encoding": "UTF-8 (BOM)",
-   "records": 481,
-   "bytes": 215578,
-   "sha256": "aed97baa2de68795423b024777503b9bce4e7036bfb60200816ce4b9cb3f799c",
+   "records": 608,
+   "bytes": 287800,
+   "sha256": "a2a0097f9334e2d647304802b3ea552ea0f0c1e7573e646b87f4c073d98c3788",
    "description": "学科"
   },
   {
@@ -67,7 +67,7 @@
    "encoding": "UTF-8",
    "records": 37,
    "bytes": 3866,
-   "sha256": "911048fcc737fa80562769894c01089795afaa550b102aff0b411a0b89e30bfb",
+   "sha256": "9aa5ba7b4de2e1a8f128593b0383a6a18a9f79726274512026219d0cad7abf04",
    "description": "分野"
   },
   {
@@ -87,9 +87,9 @@
    "url": "https://tofu77.github.io/univ-dept-browse/data/concepts.json",
    "media_type": "application/json",
    "encoding": "UTF-8",
-   "records": 943,
-   "bytes": 373627,
-   "sha256": "0834a9a7697acff51d960c6797a540fb0628db5326e034e0430806bee65cc893",
+   "records": 1182,
+   "bytes": 463523,
+   "sha256": "67bbccf016fe31cbfb7e84dab7ac909c0c643d3363124e0cccd0e3e849c169bb",
    "description": "カリキュラムの概念"
   },
   {
@@ -98,9 +98,9 @@
    "url": "https://tofu77.github.io/univ-dept-browse/data/concepts.csv",
    "media_type": "text/csv",
    "encoding": "UTF-8 (BOM)",
-   "records": 943,
-   "bytes": 300635,
-   "sha256": "e55151fc3d0d957bbdd4ebbd8cf8e88dec6c3c6711e47fb791233366282d298b",
+   "records": 1182,
+   "bytes": 372128,
+   "sha256": "e40f8665437b4830156cb062da9c27bc03898fdaf19ea51c6c7da8536b795933",
    "description": "カリキュラムの概念"
   },
   {
@@ -109,9 +109,9 @@
    "url": "https://tofu77.github.io/univ-dept-browse/data/topics.json",
    "media_type": "application/json",
    "encoding": "UTF-8",
-   "records": 127,
-   "bytes": 25111,
-   "sha256": "df2293cdcaefa80f4b10d669b8131b127f25ff28375abbd9796c4f0bcf84a584",
+   "records": 183,
+   "bytes": 36304,
+   "sha256": "5bd597fe723d895b0b3fab293081f3453d1613a84c527dbfe82d381f042990a2",
    "description": "学びのテーマ"
   },
   {
@@ -120,9 +120,9 @@
    "url": "https://tofu77.github.io/univ-dept-browse/data/topics.csv",
    "media_type": "text/csv",
    "encoding": "UTF-8 (BOM)",
-   "records": 127,
-   "bytes": 18745,
-   "sha256": "53a932813a8d08830e0d0adb400793cc7862e1892e9466555b1f00ac467c10b1",
+   "records": 183,
+   "bytes": 27306,
+   "sha256": "89a71e4b2f92bd67459bd8afdc465c9de9c54bfbc94ea93e43d00ac086378fa6",
    "description": "学びのテーマ"
   },
   {
@@ -133,7 +133,7 @@
    "encoding": "UTF-8",
    "records": 69,
    "bytes": 31202,
-   "sha256": "3ee4813343ff0c10999dfdc26a8c722818119fa96d5e0f17a09b32f62f99fd03",
+   "sha256": "16337324696b6550074370057a5cbe70e08f27d50d9d897e764cb9714dc8fd38",
    "description": "国家資格"
   },
   {
@@ -155,7 +155,7 @@
    "encoding": "UTF-8",
    "records": 382,
    "bytes": 52594,
-   "sha256": "a634de67b487e078fa9581e79ad70b987ab0cca92eb65a27879a1b100a0ec158",
+   "sha256": "0b3d40643b7e28478ba3ae40114efa3b005a2e9e32b435bc3f1c37178bf6f7ba",
    "description": "科研費の審査区分"
   },
   {
@@ -175,9 +175,9 @@
    "url": "https://tofu77.github.io/univ-dept-browse/data/relations.json",
    "media_type": "application/json",
    "encoding": "UTF-8",
-   "records": 8472,
-   "bytes": 1750434,
-   "sha256": "ae6661edf2ebe31484f39786e1e5c7aec547b1eb08b64e4276ee8a3f8737f923",
+   "records": 11021,
+   "bytes": 2293992,
+   "sha256": "22053ff6ca3fd32f5e15510fb54f02fd3ca4653e83de5d514a3ccaae03ff437c",
    "description": "関連性"
   },
   {
@@ -186,9 +186,9 @@
    "url": "https://tofu77.github.io/univ-dept-browse/data/relations.csv",
    "media_type": "text/csv",
    "encoding": "UTF-8 (BOM)",
-   "records": 8472,
-   "bytes": 1129677,
-   "sha256": "b60aefc367eac8b144e5e18335d79c19a946183b3ab41abe4712a4146911efb2",
+   "records": 11021,
+   "bytes": 1486873,
+   "sha256": "f0c57fd76b302a608d36ed63d8239b2f815dfe164ed5c7745b518389803f069f",
    "description": "関連性"
   },
   {
@@ -199,7 +199,7 @@
    "encoding": "UTF-8",
    "records": 43,
    "bytes": 5564,
-   "sha256": "5d61af18e7eea956eedaf901df967714f1c96ada323d7984aebcf5360aa8e622",
+   "sha256": "b71168ccdf44d5222bedbdd3b244a8ded841b336d26c7425543702a040844bec",
    "description": "符号の一覧"
   },
   {

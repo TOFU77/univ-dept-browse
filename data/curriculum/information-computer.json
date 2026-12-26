@@ -44,7 +44,14 @@
   "semiconductor": "半導体・電子デバイス・電気物性",
   "bio-network": "生体ネットワーク・バイオインフォマティクス",
   "energy-sensor-network": "エネルギーとセンサのネットワーク",
-  "optimization": "最適化と意思決定の数理"
+  "optimization": "最適化と意思決定の数理",
+  "nlp-speech": "自然言語処理・音声処理",
+  "quantum-computing": "量子情報・量子コンピューティング",
+  "web-content": "Webプログラミングとコンテンツ制作",
+  "library-info": "図書館情報学",
+  "info-retrieval": "情報検索・知識の整理と分類",
+  "archives": "アーカイブズ学",
+  "ict-edu": "情報教育と学校のICT活用"
  },
  "departments": [
   {
@@ -960,6 +967,173 @@
    "department_url": "https://www.te.ocha.ac.jp/ug/cul_eng/index.html",
    "retrieved": "2026-12-23",
    "core_source": "専門領域：文化資料を情報工学の手法で分析"
+  },
+  {
+   "university": "tsukuba",
+   "faculty": "情報学群",
+   "department": "情報科学類",
+   "year": 2026,
+   "required": [
+    "専門基礎（必修）: プログラミング入門A・B、コンピュータとプログラミング、データ構造とアルゴリズム、同実験、論理回路演習",
+    "専門（必修）: 主専攻実験A・B、専門語学、卒業研究A・B"
+   ],
+   "tags": [
+    "programming",
+    "algorithms",
+    "computer-arch",
+    "info-lab",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.tsukuba.ac.jp/education/ug-courses-directory/2026/pdf/5-2.pdf",
+   "core_tags": [
+    "os-systems",
+    "network",
+    "security",
+    "ai-ml",
+    "software-eng",
+    "nlp-speech",
+    "quantum-computing",
+    "media"
+   ],
+   "core_source": "開設授業科目一覧2026の専門科目・専門基礎科目"
+  },
+  {
+   "university": "tsukuba",
+   "faculty": "情報学群",
+   "department": "情報メディア創成学類",
+   "year": 2026,
+   "required": [
+    "専門基礎（必修）: プログラミング入門A・B、コンピュータシステムとOS、データ構造とアルゴリズム、同実習、データ工学概論",
+    "専門（必修）: 情報メディア実験A・B、卒業研究"
+   ],
+   "tags": [
+    "programming",
+    "algorithms",
+    "os-systems",
+    "software-eng",
+    "info-lab",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.tsukuba.ac.jp/education/ug-courses-directory/2026/pdf/5-2.pdf",
+   "core_tags": [
+    "media",
+    "web-content",
+    "hci",
+    "perception",
+    "nlp-speech",
+    "network",
+    "social-info"
+   ],
+   "core_source": "開設授業科目一覧2026の専門科目・専門基礎科目"
+  },
+  {
+   "university": "tsukuba",
+   "faculty": "情報学群",
+   "department": "知識情報・図書館学類",
+   "year": 2026,
+   "required": [
+    "専門基礎（必修）: 知識情報概論、アカデミックスキルズ、プログラミング入門A・B、専門英語A、知識情報演習Ⅰ〜Ⅲ",
+    "専門（必修）: 主専攻実習A・B"
+   ],
+   "tags": [
+    "library-info",
+    "programming",
+    "info-lab"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.tsukuba.ac.jp/education/ug-courses-directory/2026/pdf/5-2.pdf",
+   "core_tags": [
+    "info-retrieval",
+    "archives",
+    "social-info",
+    "software-eng",
+    "stats",
+    "ai-ml",
+    "hci",
+    "culture-data"
+   ],
+   "core_source": "開設授業科目一覧2026の専門科目・専門基礎科目"
+  },
+  {
+   "university": "tmu",
+   "faculty": "システムデザイン学部",
+   "department": "情報科学科",
+   "year": 2025,
+   "required": [
+    "必修: 情報科学概論、システムプログラミング実験、応用プログラミング実験、特別研究"
+   ],
+   "tags": [
+    "intro-overview",
+    "info-lab",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.tmu.ac.jp/university/kyouikujouhoutop/jugyoutop/coursetable_sd.html",
+   "core_tags": [
+    "programming",
+    "algorithms",
+    "ai-ml",
+    "security",
+    "network",
+    "media",
+    "hci",
+    "nlp-speech",
+    "quantum-computing"
+   ],
+   "core_source": "履修モデルの選択必修・選択科目"
+  },
+  {
+   "university": "gakugei",
+   "faculty": "教育学部",
+   "department": "教育支援専攻（情報教育コース）",
+   "year": 2026,
+   "required": [
+    "必修: コンピュータシステム概論、プログラミングⅠ・Ⅱと演習、情報数学、教育情報化論A〜C、教育情報化支援とキャリア形成、卒業研究"
+   ],
+   "tags": [
+    "programming",
+    "ict-edu",
+    "discrete-math",
+    "computer-arch",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www2.u-gakugei.ac.jp/~syllabus/wp-content/uploads/2026/10/2026StudyGuide_sup202610.pdf",
+   "core_tags": [
+    "software-eng",
+    "os-systems",
+    "hci",
+    "ai-ml",
+    "network"
+   ],
+   "core_source": "スタディガイド2026の選択科目"
+  },
+  {
+   "university": "ynu",
+   "faculty": "理工学部",
+   "department": "数物・電子情報系学科（情報工学EP）",
+   "year": 2026,
+   "required": [
+    "必修: 計算機アーキテクチャ、アルゴリズムとデータ構造、プログラミング演習、情報工学実習、プロジェクトラーニング、特別演習、卒業研究"
+   ],
+   "tags": [
+    "computer-arch",
+    "algorithms",
+    "programming",
+    "info-lab",
+    "pbl",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.es.ynu.ac.jp/education/learning_program/2026/imgs/LP2026_03f.pdf"
   }
  ]
 }

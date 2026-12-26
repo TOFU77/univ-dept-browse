@@ -28,7 +28,12 @@
   "field-spread": "複数分野にまたがって基礎科目を選ぶ",
   "local-govt": "地方自治・まちづくり・NPO",
   "env-welfare-policy": "環境政策・福祉政策",
-  "gender-politics": "フェミニズム思想とジェンダーの政治"
+  "gender-politics": "フェミニズム思想とジェンダーの政治",
+  "intl-law": "国際法",
+  "human-security": "人間の安全保障・国際安全保障",
+  "development": "国際開発・地域開発",
+  "cultural-anthropology": "文化人類学",
+  "info-science": "情報・データの基礎"
  },
  "departments": [
   {
@@ -357,6 +362,28 @@
    "reference": [],
    "note": "ICUの学科はアーツ・サイエンス学科の1つで、これは学科ではなくメジャー（専修分野）。2年次末までに選ぶ。必修は全学共通のものをタグにし、メジャーの分野（メジャー紹介ページ）を弱いタグにした。",
    "source_url": "https://www.icu.ac.jp/academics/undergraduate/major/major30/index.html"
+  },
+  {
+   "university": "tsukuba",
+   "faculty": "社会・国際学群",
+   "department": "国際総合学類",
+   "year": 2026,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "コースにより必修が異なるため、開設授業科目一覧2026の専門科目・専門基礎科目から主な分野を挙げた",
+   "source_url": "https://www.tsukuba.ac.jp/education/ug-courses-directory/2026/pdf/5-2.pdf",
+   "weak_tags": [
+    "ir",
+    "comparative-politics",
+    "intl-law",
+    "economics",
+    "human-security",
+    "development",
+    "cultural-anthropology",
+    "info-science",
+    "env-welfare-policy"
+   ]
   }
  ]
 }

@@ -33,7 +33,14 @@
   "project": "プロジェクト研究",
   "neuro-dev": "神経科学・発生生物学",
   "materials-informatics": "マテリアルズ・インフォマティクス",
-  "semiconductor-materials": "半導体・デバイス材料"
+  "semiconductor-materials": "半導体・デバイス材料",
+  "applied-physics": "応用物理（量子・固体・光）",
+  "catalysis": "触媒化学",
+  "energy-chem": "電気化学・エネルギー材料",
+  "molecular-electronics": "分子エレクトロニクス・有機デバイス",
+  "chem-safety": "化学の安全・リスク工学",
+  "chem-economics": "化学技術と経済",
+  "metallurgy": "金属組織学・鉄鋼・塑性加工"
  },
  "departments": [
   {
@@ -63,54 +70,56 @@
    "reference": [],
    "note": "公開されている学部要項は2022年度版（最新版はMyWasedaのログインが必要）。",
    "source_url": "https://www.waseda.jp/fsci/assets/uploads/2022/02/28_Student-Handbook-2022.pdf",
-   "features": [],
-   "weak_features": [],
-   "standard_type": true,
-   "shared_with_some": [
+   "features": [
     {
      "concept": "chem-eng",
      "label": "化学工学（プロセス・反応工学）",
-     "departments_with_it": 4
-    },
-    {
-     "concept": "analytical-chem",
-     "label": "分析化学",
-     "departments_with_it": 5
-    },
-    {
-     "concept": "biochem",
-     "label": "生化学・生体物質",
-     "departments_with_it": 5
-    },
+     "departments_with_it": 4,
+     "from": "required"
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
     {
      "concept": "colloquium",
      "label": "輪講・ゼミ",
      "departments_with_it": 5
     },
     {
+     "concept": "analytical-chem",
+     "label": "分析化学",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "biochem",
+     "label": "生化学・生体物質",
+     "departments_with_it": 6
+    },
+    {
      "concept": "inorganic-chem",
      "label": "無機化学",
-     "departments_with_it": 5
+     "departments_with_it": 6
     },
     {
      "concept": "physical-chem",
      "label": "物理化学",
-     "departments_with_it": 6
+     "departments_with_it": 7
     },
     {
      "concept": "intro-overview",
      "label": "学科の概論・フロンティア（入口の科目）",
-     "departments_with_it": 7
+     "departments_with_it": 8
     },
     {
      "concept": "organic-chem",
      "label": "有機化学",
-     "departments_with_it": 7
+     "departments_with_it": 8
     },
     {
      "concept": "math-physics-basics",
      "label": "数学・物理の基礎も必修",
-     "departments_with_it": 8
+     "departments_with_it": 9
     }
    ]
   },
@@ -149,27 +158,27 @@
     {
      "concept": "analytical-chem",
      "label": "分析化学",
-     "departments_with_it": 5
+     "departments_with_it": 6
     },
     {
      "concept": "biochem",
      "label": "生化学・生体物質",
-     "departments_with_it": 5
+     "departments_with_it": 6
     },
     {
      "concept": "inorganic-chem",
      "label": "無機化学",
-     "departments_with_it": 5
+     "departments_with_it": 6
     },
     {
      "concept": "physical-chem",
      "label": "物理化学",
-     "departments_with_it": 6
+     "departments_with_it": 7
     },
     {
      "concept": "organic-chem",
      "label": "有機化学",
-     "departments_with_it": 7
+     "departments_with_it": 8
     }
    ]
   },
@@ -216,12 +225,6 @@
      "label": "神経科学・発生生物学",
      "departments_with_it": 1,
      "from": "core"
-    },
-    {
-     "concept": "green-env",
-     "label": "環境化学・グリーンケミストリ",
-     "departments_with_it": 3,
-     "from": "core"
     }
    ],
    "weak_features": [],
@@ -235,37 +238,42 @@
     {
      "concept": "intro-overview",
      "label": "学科の概論・フロンティア（入口の科目）",
-     "departments_with_it": 7
+     "departments_with_it": 8
     },
     {
      "concept": "math-physics-basics",
      "label": "数学・物理の基礎も必修",
-     "departments_with_it": 8
+     "departments_with_it": 9
+    },
+    {
+     "concept": "green-env",
+     "label": "環境化学・グリーンケミストリ",
+     "departments_with_it": 5
     },
     {
      "concept": "polymer",
      "label": "高分子化学",
-     "departments_with_it": 7
+     "departments_with_it": 10
     },
     {
      "concept": "quantum-materials",
      "label": "量子力学・量子化学",
-     "departments_with_it": 8
+     "departments_with_it": 11
     },
     {
      "concept": "analytical-chem",
      "label": "分析化学",
-     "departments_with_it": 11
+     "departments_with_it": 12
     },
     {
      "concept": "inorganic-chem",
      "label": "無機化学",
-     "departments_with_it": 11
+     "departments_with_it": 12
     },
     {
      "concept": "organic-chem",
      "label": "有機化学",
-     "departments_with_it": 13
+     "departments_with_it": 15
     }
    ]
   },
@@ -303,37 +311,37 @@
     {
      "concept": "analytical-chem",
      "label": "分析化学",
-     "departments_with_it": 5
+     "departments_with_it": 6
     },
     {
      "concept": "biochem",
      "label": "生化学・生体物質",
-     "departments_with_it": 5
+     "departments_with_it": 6
     },
     {
      "concept": "inorganic-chem",
      "label": "無機化学",
-     "departments_with_it": 5
+     "departments_with_it": 6
     },
     {
      "concept": "physical-chem",
      "label": "物理化学",
-     "departments_with_it": 6
+     "departments_with_it": 7
     },
     {
      "concept": "intro-overview",
      "label": "学科の概論・フロンティア（入口の科目）",
-     "departments_with_it": 7
+     "departments_with_it": 8
     },
     {
      "concept": "organic-chem",
      "label": "有機化学",
-     "departments_with_it": 7
+     "departments_with_it": 8
     },
     {
      "concept": "math-physics-basics",
      "label": "数学・物理の基礎も必修",
-     "departments_with_it": 8
+     "departments_with_it": 9
     }
    ]
   },
@@ -362,44 +370,46 @@
    "reference": [],
    "note": "工学部。科目系統図の色分けを読み取り。",
    "source_url": "https://www.tus.ac.jp/academics/subject_system/files/ko_ind_fac_system_2026.pdf",
-   "features": [],
-   "weak_features": [],
-   "standard_type": true,
-   "shared_with_some": [
+   "features": [
     {
      "concept": "chem-eng",
      "label": "化学工学（プロセス・反応工学）",
-     "departments_with_it": 4
-    },
+     "departments_with_it": 4,
+     "from": "required"
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
     {
      "concept": "analytical-chem",
      "label": "分析化学",
-     "departments_with_it": 5
+     "departments_with_it": 6
     },
     {
      "concept": "inorganic-chem",
      "label": "無機化学",
-     "departments_with_it": 5
+     "departments_with_it": 6
     },
     {
      "concept": "physical-chem",
      "label": "物理化学",
-     "departments_with_it": 6
+     "departments_with_it": 7
     },
     {
      "concept": "intro-overview",
      "label": "学科の概論・フロンティア（入口の科目）",
-     "departments_with_it": 7
+     "departments_with_it": 8
     },
     {
      "concept": "organic-chem",
      "label": "有機化学",
-     "departments_with_it": 7
+     "departments_with_it": 8
     },
     {
      "concept": "math-physics-basics",
      "label": "数学・物理の基礎も必修",
-     "departments_with_it": 8
+     "departments_with_it": 9
     }
    ]
   },
@@ -441,7 +451,7 @@
     {
      "concept": "quantum-materials",
      "label": "量子力学・量子化学",
-     "departments_with_it": 3
+     "departments_with_it": 4
     }
    ],
    "standard_type": true,
@@ -449,32 +459,32 @@
     {
      "concept": "math-physics-basics",
      "label": "数学・物理の基礎も必修",
-     "departments_with_it": 8
+     "departments_with_it": 9
     },
     {
      "concept": "quantum-materials",
      "label": "量子力学・量子化学",
-     "departments_with_it": 8
+     "departments_with_it": 11
     },
     {
      "concept": "analytical-chem",
      "label": "分析化学",
-     "departments_with_it": 11
+     "departments_with_it": 12
     },
     {
      "concept": "inorganic-chem",
      "label": "無機化学",
-     "departments_with_it": 11
+     "departments_with_it": 12
     },
     {
      "concept": "physical-chem",
      "label": "物理化学",
-     "departments_with_it": 11
+     "departments_with_it": 12
     },
     {
      "concept": "organic-chem",
      "label": "有機化学",
-     "departments_with_it": 13
+     "departments_with_it": 15
     }
    ]
   },
@@ -525,29 +535,6 @@
    ],
    "weak_features": [
     {
-     "concept": "quantum-materials",
-     "label": "量子力学・量子化学",
-     "departments_with_it": 3
-    }
-   ],
-   "standard_type": false,
-   "shared_with_some": [
-    {
-     "concept": "materials-lab",
-     "label": "材料工学実験",
-     "departments_with_it": 4
-    },
-    {
-     "concept": "colloquium",
-     "label": "輪講・ゼミ",
-     "departments_with_it": 5
-    },
-    {
-     "concept": "math-physics-basics",
-     "label": "数学・物理の基礎も必修",
-     "departments_with_it": 8
-    },
-    {
      "concept": "materials-sci",
      "label": "材料科学（材料の力学・物理・熱力学）",
      "departments_with_it": 4
@@ -555,7 +542,35 @@
     {
      "concept": "quantum-materials",
      "label": "量子力学・量子化学",
-     "departments_with_it": 8
+     "departments_with_it": 4
+    }
+   ],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "colloquium",
+     "label": "輪講・ゼミ",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "materials-lab",
+     "label": "材料工学実験",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "math-physics-basics",
+     "label": "数学・物理の基礎も必修",
+     "departments_with_it": 9
+    },
+    {
+     "concept": "materials-sci",
+     "label": "材料科学（材料の力学・物理・熱力学）",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "quantum-materials",
+     "label": "量子力学・量子化学",
+     "departments_with_it": 11
     }
    ]
   },
@@ -608,7 +623,7 @@
     {
      "concept": "medical-eng",
      "label": "医療・生体の工学（生理学・バイオマテリアル）",
-     "departments_with_it": 1,
+     "departments_with_it": 3,
      "from": "core"
     }
    ],
@@ -622,24 +637,24 @@
    "standard_type": false,
    "shared_with_some": [
     {
-     "concept": "materials-lab",
-     "label": "材料工学実験",
-     "departments_with_it": 4
-    },
-    {
      "concept": "biochem",
      "label": "生化学・生体物質",
-     "departments_with_it": 5
+     "departments_with_it": 6
+    },
+    {
+     "concept": "materials-lab",
+     "label": "材料工学実験",
+     "departments_with_it": 6
     },
     {
      "concept": "intro-overview",
      "label": "学科の概論・フロンティア（入口の科目）",
-     "departments_with_it": 7
+     "departments_with_it": 8
     },
     {
      "concept": "math-physics-basics",
      "label": "数学・物理の基礎も必修",
-     "departments_with_it": 8
+     "departments_with_it": 9
     }
    ]
   },
@@ -670,13 +685,7 @@
     "organic-chem"
    ],
    "features": [],
-   "weak_features": [
-    {
-     "concept": "polymer",
-     "label": "高分子化学",
-     "departments_with_it": 3
-    }
-   ],
+   "weak_features": [],
    "standard_type": true,
    "shared_with_some": [
     {
@@ -692,32 +701,32 @@
     {
      "concept": "intro-overview",
      "label": "学科の概論・フロンティア（入口の科目）",
-     "departments_with_it": 7
+     "departments_with_it": 8
     },
     {
      "concept": "chem-eng",
      "label": "化学工学（プロセス・反応工学）",
-     "departments_with_it": 7
+     "departments_with_it": 9
     },
     {
      "concept": "polymer",
      "label": "高分子化学",
-     "departments_with_it": 7
+     "departments_with_it": 10
     },
     {
      "concept": "analytical-chem",
      "label": "分析化学",
-     "departments_with_it": 11
+     "departments_with_it": 12
     },
     {
      "concept": "physical-chem",
      "label": "物理化学",
-     "departments_with_it": 11
+     "departments_with_it": 12
     },
     {
      "concept": "organic-chem",
      "label": "有機化学",
-     "departments_with_it": 13
+     "departments_with_it": 15
     }
    ]
   },
@@ -744,39 +753,41 @@
    "reference": [],
    "note": "基幹理工学部。カリキュラム表（画像PDF）から読み取り。",
    "source_url": "https://www.chuo-u.ac.jp/uploads/2026/03/academics_faculties_fundamental_guide_curriculum_2026hyou_03.pdf",
-   "features": [],
-   "weak_features": [],
-   "standard_type": true,
-   "shared_with_some": [
+   "features": [
     {
      "concept": "chem-eng",
      "label": "化学工学（プロセス・反応工学）",
-     "departments_with_it": 4
-    },
-    {
-     "concept": "inorganic-chem",
-     "label": "無機化学",
-     "departments_with_it": 5
-    },
+     "departments_with_it": 4,
+     "from": "required"
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
     {
      "concept": "chem-info",
      "label": "化学情報処理・計算化学",
      "departments_with_it": 6
     },
     {
+     "concept": "inorganic-chem",
+     "label": "無機化学",
+     "departments_with_it": 6
+    },
+    {
      "concept": "physical-chem",
      "label": "物理化学",
-     "departments_with_it": 6
+     "departments_with_it": 7
     },
     {
      "concept": "organic-chem",
      "label": "有機化学",
-     "departments_with_it": 7
+     "departments_with_it": 8
     },
     {
      "concept": "math-physics-basics",
      "label": "数学・物理の基礎も必修",
-     "departments_with_it": 8
+     "departments_with_it": 9
     }
    ]
   },
@@ -802,11 +813,6 @@
     {
      "concept": "green-env",
      "label": "環境化学・グリーンケミストリ",
-     "departments_with_it": 1
-    },
-    {
-     "concept": "polymer",
-     "label": "高分子化学",
      "departments_with_it": 3
     }
    ],
@@ -858,12 +864,6 @@
     {
      "concept": "semiconductor-materials",
      "label": "半導体・デバイス材料",
-     "departments_with_it": 1,
-     "from": "core"
-    },
-    {
-     "concept": "green-env",
-     "label": "環境化学・グリーンケミストリ",
      "departments_with_it": 3,
      "from": "core"
     }
@@ -872,34 +872,39 @@
    "standard_type": false,
    "shared_with_some": [
     {
-     "concept": "materials-lab",
-     "label": "材料工学実験",
-     "departments_with_it": 4
-    },
-    {
      "concept": "colloquium",
      "label": "輪講・ゼミ",
      "departments_with_it": 5
     },
     {
+     "concept": "materials-lab",
+     "label": "材料工学実験",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "green-env",
+     "label": "環境化学・グリーンケミストリ",
+     "departments_with_it": 5
+    },
+    {
      "concept": "polymer",
      "label": "高分子化学",
-     "departments_with_it": 7
+     "departments_with_it": 10
     },
     {
      "concept": "quantum-materials",
      "label": "量子力学・量子化学",
-     "departments_with_it": 8
+     "departments_with_it": 11
     },
     {
      "concept": "inorganic-chem",
      "label": "無機化学",
-     "departments_with_it": 11
+     "departments_with_it": 12
     },
     {
      "concept": "organic-chem",
      "label": "有機化学",
-     "departments_with_it": 13
+     "departments_with_it": 15
     }
    ]
   },
@@ -931,7 +936,7 @@
     {
      "concept": "analytical-chem",
      "label": "分析化学",
-     "departments_with_it": 5
+     "departments_with_it": 6
     },
     {
      "concept": "chem-info",
@@ -941,12 +946,12 @@
     {
      "concept": "physical-chem",
      "label": "物理化学",
-     "departments_with_it": 6
+     "departments_with_it": 7
     },
     {
      "concept": "organic-chem",
      "label": "有機化学",
-     "departments_with_it": 7
+     "departments_with_it": 8
     }
    ]
   },
@@ -982,59 +987,59 @@
    "core_source": "学部便覧の限定選択科目",
    "features": [
     {
-     "concept": "green-env",
-     "label": "環境化学・グリーンケミストリ",
-     "departments_with_it": 3,
-     "from": "core"
+     "concept": "chem-eng",
+     "label": "化学工学（プロセス・反応工学）",
+     "departments_with_it": 4,
+     "from": "required"
     }
    ],
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": [
     {
-     "concept": "chem-eng",
-     "label": "化学工学（プロセス・反応工学）",
-     "departments_with_it": 4
-    },
-    {
      "concept": "chem-info",
      "label": "化学情報処理・計算化学",
      "departments_with_it": 6
     },
     {
+     "concept": "green-env",
+     "label": "環境化学・グリーンケミストリ",
+     "departments_with_it": 5
+    },
+    {
      "concept": "biochem",
      "label": "生化学・生体物質",
-     "departments_with_it": 7
+     "departments_with_it": 9
     },
     {
      "concept": "polymer",
      "label": "高分子化学",
-     "departments_with_it": 7
+     "departments_with_it": 10
     },
     {
      "concept": "quantum-materials",
      "label": "量子力学・量子化学",
-     "departments_with_it": 8
+     "departments_with_it": 11
     },
     {
      "concept": "analytical-chem",
      "label": "分析化学",
-     "departments_with_it": 11
+     "departments_with_it": 12
     },
     {
      "concept": "inorganic-chem",
      "label": "無機化学",
-     "departments_with_it": 11
+     "departments_with_it": 12
     },
     {
      "concept": "physical-chem",
      "label": "物理化学",
-     "departments_with_it": 11
+     "departments_with_it": 12
     },
     {
      "concept": "organic-chem",
      "label": "有機化学",
-     "departments_with_it": 13
+     "departments_with_it": 15
     }
    ]
   },
@@ -1076,7 +1081,7 @@
     {
      "concept": "biochem",
      "label": "生化学・生体物質",
-     "departments_with_it": 5
+     "departments_with_it": 6
     },
     {
      "concept": "chem-info",
@@ -1086,42 +1091,42 @@
     {
      "concept": "intro-overview",
      "label": "学科の概論・フロンティア（入口の科目）",
-     "departments_with_it": 7
+     "departments_with_it": 8
     },
     {
      "concept": "organic-chem",
      "label": "有機化学",
-     "departments_with_it": 7
+     "departments_with_it": 8
     },
     {
      "concept": "chem-eng",
      "label": "化学工学（プロセス・反応工学）",
-     "departments_with_it": 7
+     "departments_with_it": 9
     },
     {
      "concept": "polymer",
      "label": "高分子化学",
-     "departments_with_it": 7
+     "departments_with_it": 10
     },
     {
      "concept": "quantum-materials",
      "label": "量子力学・量子化学",
-     "departments_with_it": 8
+     "departments_with_it": 11
     },
     {
      "concept": "analytical-chem",
      "label": "分析化学",
-     "departments_with_it": 11
+     "departments_with_it": 12
     },
     {
      "concept": "inorganic-chem",
      "label": "無機化学",
-     "departments_with_it": 11
+     "departments_with_it": 12
     },
     {
      "concept": "physical-chem",
      "label": "物理化学",
-     "departments_with_it": 11
+     "departments_with_it": 12
     }
    ]
   },
@@ -1180,13 +1185,13 @@
    "standard_type": false,
    "shared_with_some": [
     {
-     "concept": "materials-lab",
-     "label": "材料工学実験",
-     "departments_with_it": 4
-    },
-    {
      "concept": "chem-info",
      "label": "化学情報処理・計算化学",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "materials-lab",
+     "label": "材料工学実験",
      "departments_with_it": 6
     }
    ]
@@ -1231,44 +1236,44 @@
    "standard_type": false,
    "shared_with_some": [
     {
-     "concept": "chem-eng",
-     "label": "化学工学（プロセス・反応工学）",
-     "departments_with_it": 7
-    },
-    {
      "concept": "chem-info",
      "label": "化学情報処理・計算化学",
      "departments_with_it": 7
     },
     {
+     "concept": "chem-eng",
+     "label": "化学工学（プロセス・反応工学）",
+     "departments_with_it": 9
+    },
+    {
      "concept": "polymer",
      "label": "高分子化学",
-     "departments_with_it": 7
+     "departments_with_it": 10
     },
     {
      "concept": "quantum-materials",
      "label": "量子力学・量子化学",
-     "departments_with_it": 8
+     "departments_with_it": 11
     },
     {
      "concept": "analytical-chem",
      "label": "分析化学",
-     "departments_with_it": 11
+     "departments_with_it": 12
     },
     {
      "concept": "inorganic-chem",
      "label": "無機化学",
-     "departments_with_it": 11
+     "departments_with_it": 12
     },
     {
      "concept": "physical-chem",
      "label": "物理化学",
-     "departments_with_it": 11
+     "departments_with_it": 12
     },
     {
      "concept": "organic-chem",
      "label": "有機化学",
-     "departments_with_it": 13
+     "departments_with_it": 15
     }
    ]
   },
@@ -1291,7 +1296,13 @@
    "department_url": "https://www.tuat.ac.jp/department/engineering/applchem/",
    "retrieved": "2026-12-23",
    "features": [],
-   "weak_features": [],
+   "weak_features": [
+    {
+     "concept": "materials-sci",
+     "label": "材料科学（材料の力学・物理・熱力学）",
+     "departments_with_it": 4
+    }
+   ],
    "standard_type": true,
    "shared_with_some": []
   },
@@ -1358,51 +1369,485 @@
     {
      "concept": "materials-sci",
      "label": "材料科学（材料の力学・物理・熱力学）",
-     "departments_with_it": 4
+     "departments_with_it": 6
     },
     {
      "concept": "biochem",
      "label": "生化学・生体物質",
+     "departments_with_it": 9
+    }
+   ]
+  },
+  {
+   "university": "tsukuba",
+   "faculty": "理工学群",
+   "department": "応用理工学類",
+   "year": 2026,
+   "required": [
+    "必修: 応用理工学概論、熱力学、応用理工物理学実験、応用理工化学実験、専門英語、主専攻ごとの専攻実験A・B、卒業研究",
+    "主専攻: 応用物理、電子・量子工学、物性工学、物質・分子工学"
+   ],
+   "tags": [
+    "intro-overview",
+    "math-physics-basics",
+    "chem-lab",
+    "materials-lab",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.tsukuba.ac.jp/education/ug-courses-directory/2026/pdf/5-2.pdf",
+   "core_tags": [
+    "applied-physics",
+    "semiconductor-materials",
+    "quantum-materials",
+    "materials-sci",
+    "polymer",
+    "catalysis",
+    "energy-chem"
+   ],
+   "core_source": "開設授業科目一覧2026の専門科目・専門基礎科目",
+   "features": [
+    {
+     "concept": "applied-physics",
+     "label": "応用物理（量子・固体・光）",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "catalysis",
+     "label": "触媒化学",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "semiconductor-materials",
+     "label": "半導体・デバイス材料",
+     "departments_with_it": 3,
+     "from": "core"
+    },
+    {
+     "concept": "energy-chem",
+     "label": "電気化学・エネルギー材料",
+     "departments_with_it": 4,
+     "from": "core"
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "materials-lab",
+     "label": "材料工学実験",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "intro-overview",
+     "label": "学科の概論・フロンティア（入口の科目）",
+     "departments_with_it": 8
+    },
+    {
+     "concept": "math-physics-basics",
+     "label": "数学・物理の基礎も必修",
+     "departments_with_it": 9
+    },
+    {
+     "concept": "materials-sci",
+     "label": "材料科学（材料の力学・物理・熱力学）",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "polymer",
+     "label": "高分子化学",
+     "departments_with_it": 10
+    },
+    {
+     "concept": "quantum-materials",
+     "label": "量子力学・量子化学",
+     "departments_with_it": 11
+    }
+   ]
+  },
+  {
+   "university": "chiba",
+   "faculty": "工学部",
+   "department": "総合工学科（物質科学コース）",
+   "year": 2026,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "公開資料に必修・選択の区別がないため、カリキュラム・ツリー2026の専門科目から主な分野を挙げた",
+   "source_url": "https://www.chiba-u.ac.jp/academics/files/pdf/2026_u_10.pdf",
+   "weak_tags": [
+    "quantum-materials",
+    "semiconductor-materials",
+    "polymer",
+    "organic-chem",
+    "molecular-electronics",
+    "energy-chem",
+    "materials-lab"
+   ],
+   "features": [],
+   "weak_features": [
+    {
+     "concept": "molecular-electronics",
+     "label": "分子エレクトロニクス・有機デバイス",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "semiconductor-materials",
+     "label": "半導体・デバイス材料",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "energy-chem",
+     "label": "電気化学・エネルギー材料",
+     "departments_with_it": 2
+    },
+    {
+     "concept": "quantum-materials",
+     "label": "量子力学・量子化学",
+     "departments_with_it": 4
+    }
+   ],
+   "standard_type": true,
+   "shared_with_some": []
+  },
+  {
+   "university": "chiba",
+   "faculty": "工学部",
+   "department": "総合工学科（共生応用化学コース）",
+   "year": 2026,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "公開資料に必修・選択の区別がないため、カリキュラム・ツリー2026の専門科目から主な分野を挙げた",
+   "source_url": "https://www.chiba-u.ac.jp/academics/files/pdf/2026_u_10.pdf",
+   "weak_tags": [
+    "analytical-chem",
+    "inorganic-chem",
+    "organic-chem",
+    "polymer",
+    "biochem",
+    "green-env",
+    "chem-eng",
+    "catalysis",
+    "chem-safety"
+   ],
+   "features": [],
+   "weak_features": [
+    {
+     "concept": "catalysis",
+     "label": "触媒化学",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "chem-safety",
+     "label": "化学の安全・リスク工学",
+     "departments_with_it": 2
+    },
+    {
+     "concept": "green-env",
+     "label": "環境化学・グリーンケミストリ",
+     "departments_with_it": 3
+    }
+   ],
+   "standard_type": true,
+   "shared_with_some": []
+  },
+  {
+   "university": "tmu",
+   "faculty": "都市環境学部",
+   "department": "環境応用化学科",
+   "year": 2026,
+   "required": [
+    "必修: 物質量子化学、材料熱力学、物理化学、有機物質化学、無機物質化学、生命化学、エネルギー環境化学、環境分析化学、実験"
+   ],
+   "tags": [
+    "physical-chem",
+    "organic-chem",
+    "inorganic-chem",
+    "biochem",
+    "analytical-chem",
+    "energy-chem",
+    "green-env",
+    "chem-lab"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.tmu.ac.jp/university/kyouikujouhoutop/jugyoutop/coursetable_ues.html",
+   "core_tags": [
+    "chem-eng",
+    "polymer",
+    "medical-eng",
+    "chem-safety",
+    "chem-economics"
+   ],
+   "core_source": "履修モデルの選択必修・選択科目",
+   "features": [
+    {
+     "concept": "energy-chem",
+     "label": "電気化学・エネルギー材料",
+     "departments_with_it": 1,
+     "from": "required"
+    },
+    {
+     "concept": "green-env",
+     "label": "環境化学・グリーンケミストリ",
+     "departments_with_it": 1,
+     "from": "required"
+    },
+    {
+     "concept": "chem-economics",
+     "label": "化学技術と経済",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "chem-safety",
+     "label": "化学の安全・リスク工学",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "medical-eng",
+     "label": "医療・生体の工学（生理学・バイオマテリアル）",
+     "departments_with_it": 3,
+     "from": "core"
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "analytical-chem",
+     "label": "分析化学",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "biochem",
+     "label": "生化学・生体物質",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "inorganic-chem",
+     "label": "無機化学",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "physical-chem",
+     "label": "物理化学",
      "departments_with_it": 7
+    },
+    {
+     "concept": "organic-chem",
+     "label": "有機化学",
+     "departments_with_it": 8
+    },
+    {
+     "concept": "chem-eng",
+     "label": "化学工学（プロセス・反応工学）",
+     "departments_with_it": 9
+    },
+    {
+     "concept": "polymer",
+     "label": "高分子化学",
+     "departments_with_it": 10
+    }
+   ]
+  },
+  {
+   "university": "ynu",
+   "faculty": "理工学部",
+   "department": "機械・材料・海洋系学科（材料工学EP）",
+   "year": 2026,
+   "required": [
+    "必修: 材料設計ゼミナール、材料工学実験、機械要素設計製図、基礎演習、卒業研究"
+   ],
+   "tags": [
+    "materials-lab",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.es.ynu.ac.jp/education/learning_program/2026/imgs/LP2026_03a.pdf",
+   "core_tags": [
+    "materials-sci",
+    "metallurgy",
+    "semiconductor-materials",
+    "quantum-materials",
+    "energy-chem"
+   ],
+   "core_source": "履修プログラム2026の選択必修・選択科目",
+   "features": [
+    {
+     "concept": "metallurgy",
+     "label": "金属組織学・鉄鋼・塑性加工",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "semiconductor-materials",
+     "label": "半導体・デバイス材料",
+     "departments_with_it": 3,
+     "from": "core"
+    },
+    {
+     "concept": "energy-chem",
+     "label": "電気化学・エネルギー材料",
+     "departments_with_it": 4,
+     "from": "core"
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "materials-lab",
+     "label": "材料工学実験",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "materials-sci",
+     "label": "材料科学（材料の力学・物理・熱力学）",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "quantum-materials",
+     "label": "量子力学・量子化学",
+     "departments_with_it": 11
+    }
+   ]
+  },
+  {
+   "university": "ynu",
+   "faculty": "理工学部",
+   "department": "化学・生命系学科",
+   "year": 2026,
+   "required": [
+    "必修: 化学基礎実験・特別実験、技術者の安全・倫理、卒業研究",
+    "教育プログラム: 化学、化学応用、バイオ"
+   ],
+   "tags": [
+    "chem-lab",
+    "chem-safety",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.es.ynu.ac.jp/education/learning_program/2026/imgs/LP2026_03c.pdf",
+   "core_tags": [
+    "quantum-materials",
+    "organic-chem",
+    "polymer",
+    "catalysis",
+    "energy-chem",
+    "chem-eng",
+    "medical-eng",
+    "biochem",
+    "green-env"
+   ],
+   "core_source": "履修プログラム2026の選択必修・選択科目",
+   "features": [
+    {
+     "concept": "chem-safety",
+     "label": "化学の安全・リスク工学",
+     "departments_with_it": 1,
+     "from": "required"
+    },
+    {
+     "concept": "catalysis",
+     "label": "触媒化学",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "medical-eng",
+     "label": "医療・生体の工学（生理学・バイオマテリアル）",
+     "departments_with_it": 3,
+     "from": "core"
+    },
+    {
+     "concept": "energy-chem",
+     "label": "電気化学・エネルギー材料",
+     "departments_with_it": 4,
+     "from": "core"
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "green-env",
+     "label": "環境化学・グリーンケミストリ",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "biochem",
+     "label": "生化学・生体物質",
+     "departments_with_it": 9
+    },
+    {
+     "concept": "chem-eng",
+     "label": "化学工学（プロセス・反応工学）",
+     "departments_with_it": 9
+    },
+    {
+     "concept": "polymer",
+     "label": "高分子化学",
+     "departments_with_it": 10
+    },
+    {
+     "concept": "quantum-materials",
+     "label": "量子力学・量子化学",
+     "departments_with_it": 11
+    },
+    {
+     "concept": "organic-chem",
+     "label": "有機化学",
+     "departments_with_it": 15
     }
    ]
   }
  ],
  "_analysis": {
-  "departments_with_data": 17,
+  "departments_with_data": 21,
   "base_threshold": 0.6,
-  "rare_threshold": 3,
+  "rare_threshold": 4,
   "base": [
    {
     "concept": "seminar-thesis",
     "label": "卒業研究が必修",
-    "departments_with_it": 15
+    "departments_with_it": 18
    },
    {
     "concept": "chem-lab",
     "label": "化学実験を学期ごとに積み上げる",
-    "departments_with_it": 12
+    "departments_with_it": 15
    }
   ],
   "concept_counts": {
-   "seminar-thesis": 15,
-   "chem-lab": 12,
-   "math-physics-basics": 8,
-   "intro-overview": 7,
-   "organic-chem": 7,
+   "seminar-thesis": 18,
+   "chem-lab": 15,
+   "math-physics-basics": 9,
+   "intro-overview": 8,
+   "organic-chem": 8,
+   "physical-chem": 7,
+   "analytical-chem": 6,
+   "biochem": 6,
    "chem-info": 6,
-   "physical-chem": 6,
-   "analytical-chem": 5,
-   "biochem": 5,
+   "inorganic-chem": 6,
+   "materials-lab": 6,
    "colloquium": 5,
-   "inorganic-chem": 5,
    "chem-eng": 4,
-   "materials-lab": 4,
    "bio-basics": 2,
    "design-thinking": 2,
    "materials-sci": 2,
    "mechanics-basics": 2,
    "research-project": 2,
+   "chem-safety": 1,
+   "energy-chem": 1,
+   "green-env": 1,
    "polymer": 1,
    "quantum-materials": 1
   }

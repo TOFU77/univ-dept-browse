@@ -25,7 +25,15 @@
   "global-history": "グローバル・ヒストリー",
   "transcultural-env": "超域文化学（人類学・地理学・環境）",
   "war-peace": "戦争と平和の近現代史",
-  "social-history": "社会史（都市・村・女性・少数者）"
+  "social-history": "社会史（都市・村・女性・少数者）",
+  "art-history": "美学美術史",
+  "museum-studies": "博物館学（学芸員の学び）",
+  "landform-climate": "地形学・気候学",
+  "urban-geography": "都市地理学・地誌",
+  "spatial-info": "空間情報学（地図データとGIS）",
+  "survey": "測量",
+  "env-assessment": "環境アセスメント",
+  "disaster": "防災"
  },
  "departments": [
   {
@@ -74,7 +82,7 @@
     {
      "concept": "geography-intro",
      "label": "地理学概論",
-     "departments_with_it": 3
+     "departments_with_it": 4
     },
     {
      "concept": "history-intro",
@@ -170,14 +178,7 @@
     "geography-intro",
     "field-practice"
    ],
-   "features": [
-    {
-     "concept": "field-practice",
-     "label": "地理実習・現地研究",
-     "departments_with_it": 2,
-     "from": "core"
-    }
-   ],
+   "features": [],
    "weak_features": [
     {
      "concept": "field-practice",
@@ -185,7 +186,7 @@
      "departments_with_it": 2
     }
    ],
-   "standard_type": false,
+   "standard_type": true,
    "shared_with_some": [
     {
      "concept": "course-choice",
@@ -198,13 +199,18 @@
      "departments_with_it": 5
     },
     {
-     "concept": "geography-intro",
-     "label": "地理学概論",
+     "concept": "field-practice",
+     "label": "地理実習・現地研究",
      "departments_with_it": 3
     },
     {
      "concept": "archaeology",
      "label": "考古学",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "geography-intro",
+     "label": "地理学概論",
      "departments_with_it": 4
     },
     {
@@ -433,7 +439,7 @@
     {
      "concept": "geography-intro",
      "label": "地理学概論",
-     "departments_with_it": 1,
+     "departments_with_it": 2,
      "from": "required"
     }
    ],
@@ -568,10 +574,127 @@
      "departments_with_it": 7
     }
    ]
+  },
+  {
+   "university": "chiba",
+   "faculty": "文学部",
+   "department": "人文学科（歴史学コース）",
+   "year": 2026,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "公開資料に必修・選択の区別がないため、カリキュラム・ツリー2026の専門科目から主な分野を挙げた",
+   "source_url": "https://www.chiba-u.ac.jp/academics/files/pdf/2026_u_02.pdf",
+   "weak_tags": [
+    "history-intro",
+    "archaeology",
+    "source-reading",
+    "regional-history",
+    "art-history",
+    "museum-studies"
+   ],
+   "features": [],
+   "weak_features": [
+    {
+     "concept": "art-history",
+     "label": "美学美術史",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "museum-studies",
+     "label": "博物館学（学芸員の学び）",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "regional-history",
+     "label": "日本・アジア・欧米の歴史",
+     "departments_with_it": 1
+    }
+   ],
+   "standard_type": true,
+   "shared_with_some": []
+  },
+  {
+   "university": "tmu",
+   "faculty": "都市環境学部",
+   "department": "地理環境学科",
+   "year": 2026,
+   "required": [
+    "必修: 地球環境科学、地理学、地形学、気候学、地理情報科学、都市地理学、測量実習、環境アセスメント論、災害論、研究法"
+   ],
+   "tags": [
+    "geography-intro",
+    "landform-climate",
+    "urban-geography",
+    "spatial-info",
+    "survey",
+    "env-assessment",
+    "disaster"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.tmu.ac.jp/university/kyouikujouhoutop/jugyoutop/coursetable_ues.html",
+   "core_tags": [
+    "field-practice"
+   ],
+   "core_source": "履修モデルの選択必修・選択科目",
+   "features": [
+    {
+     "concept": "disaster",
+     "label": "防災",
+     "departments_with_it": 1,
+     "from": "required"
+    },
+    {
+     "concept": "env-assessment",
+     "label": "環境アセスメント",
+     "departments_with_it": 1,
+     "from": "required"
+    },
+    {
+     "concept": "landform-climate",
+     "label": "地形学・気候学",
+     "departments_with_it": 1,
+     "from": "required"
+    },
+    {
+     "concept": "spatial-info",
+     "label": "空間情報学（地図データとGIS）",
+     "departments_with_it": 1,
+     "from": "required"
+    },
+    {
+     "concept": "survey",
+     "label": "測量",
+     "departments_with_it": 1,
+     "from": "required"
+    },
+    {
+     "concept": "urban-geography",
+     "label": "都市地理学・地誌",
+     "departments_with_it": 1,
+     "from": "required"
+    },
+    {
+     "concept": "geography-intro",
+     "label": "地理学概論",
+     "departments_with_it": 2,
+     "from": "required"
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "field-practice",
+     "label": "地理実習・現地研究",
+     "departments_with_it": 3
+    }
+   ]
   }
  ],
  "_analysis": {
-  "departments_with_data": 9,
+  "departments_with_data": 10,
   "base_threshold": 0.6,
   "rare_threshold": 2,
   "base": [
@@ -586,14 +709,20 @@
    "intro-seminar": 5,
    "course-choice": 3,
    "history-intro": 3,
+   "geography-intro": 2,
    "source-reading": 2,
    "survey-all-regions": 2,
    "archaeology": 1,
    "archives": 1,
    "contemporary-history": 1,
+   "disaster": 1,
+   "env-assessment": 1,
    "field-practice": 1,
    "field-trip": 1,
-   "geography-intro": 1
+   "landform-climate": 1,
+   "spatial-info": 1,
+   "survey": 1,
+   "urban-geography": 1
   }
  }
 }

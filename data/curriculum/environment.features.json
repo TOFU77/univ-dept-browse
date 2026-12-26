@@ -25,7 +25,18 @@
   "env-economics": "環境経済・環境経営",
   "env-humanities": "環境人類学・環境倫理・環境史",
   "local-revitalization": "地域づくりと地方創生",
-  "development": "国際協力・開発"
+  "development": "国際協力・開発",
+  "garden-design": "庭園・ランドスケープデザイン",
+  "horticultural-therapy": "園芸療法・緑地福祉",
+  "landscape-ecology": "ランドスケープ・保全生態",
+  "env-edu": "環境教育・国際理解・ボランティア学習",
+  "spatial-info": "空間情報学（地図データとGIS）",
+  "urban-planning-lab": "都市計画の演習（調査・提案）",
+  "eco-risk": "環境リスク・生態リスクの評価",
+  "intro-overview": "学科の概論・通論（入口の科目）",
+  "consensus-risk": "合意形成とリスクマネジメント",
+  "geochemistry": "地球化学・地球史（惑星科学序論・地球史概論）",
+  "urban-env": "都市環境のデザイン"
  },
  "departments": [
   {
@@ -110,21 +121,21 @@
      "from": "required"
     },
     {
-     "concept": "biodiversity",
-     "label": "生物多様性とネイチャーポジティブ",
-     "departments_with_it": 1,
-     "from": "core"
-    },
-    {
      "concept": "climate-carbon",
      "label": "気候変動とカーボンニュートラル",
-     "departments_with_it": 1,
+     "departments_with_it": 2,
      "from": "core"
     }
    ],
    "weak_features": [],
    "standard_type": false,
-   "shared_with_some": []
+   "shared_with_some": [
+    {
+     "concept": "biodiversity",
+     "label": "生物多様性とネイチャーポジティブ",
+     "departments_with_it": 3
+    }
+   ]
   },
   {
    "university": "hosei",
@@ -189,11 +200,6 @@
      "departments_with_it": 1
     },
     {
-     "concept": "biodiversity",
-     "label": "生物多様性とネイチャーポジティブ",
-     "departments_with_it": 2
-    },
-    {
      "concept": "sustainability-policy",
      "label": "持続可能な社会のための政策",
      "departments_with_it": 2
@@ -255,11 +261,6 @@
    "retrieved": "2026-12-23",
    "features": [],
    "weak_features": [
-    {
-     "concept": "biodiversity",
-     "label": "生物多様性とネイチャーポジティブ",
-     "departments_with_it": 2
-    },
     {
      "concept": "env-fieldstudy",
      "label": "環境フィールドスタディ（現場で学ぶ）",
@@ -340,19 +341,195 @@
    ],
    "standard_type": true,
    "shared_with_some": []
+  },
+  {
+   "university": "chiba",
+   "faculty": "園芸学部",
+   "department": "緑地環境学科",
+   "year": 2026,
+   "required": [
+    "必修: 都市緑地学、自然環境保全学、緑地環境管理学、緑地福祉学、環境植栽学、緑地植物学、庭園デザイン学、植物形態分類、環境職業倫理"
+   ],
+   "tags": [
+    "garden-design",
+    "horticultural-therapy",
+    "biodiversity",
+    "landscape-ecology"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.chiba-u.ac.jp/academics/files/pdf/2026_u_14.pdf",
+   "core_tags": [
+    "forest",
+    "env-edu",
+    "spatial-info",
+    "urban-planning-lab"
+   ],
+   "core_source": "カリキュラム・ツリー2026の専門科目",
+   "features": [
+    {
+     "concept": "biodiversity",
+     "label": "生物多様性とネイチャーポジティブ",
+     "departments_with_it": 1,
+     "from": "required"
+    },
+    {
+     "concept": "garden-design",
+     "label": "庭園・ランドスケープデザイン",
+     "departments_with_it": 1,
+     "from": "required"
+    },
+    {
+     "concept": "horticultural-therapy",
+     "label": "園芸療法・緑地福祉",
+     "departments_with_it": 1,
+     "from": "required"
+    },
+    {
+     "concept": "landscape-ecology",
+     "label": "ランドスケープ・保全生態",
+     "departments_with_it": 1,
+     "from": "required"
+    },
+    {
+     "concept": "env-edu",
+     "label": "環境教育・国際理解・ボランティア学習",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "forest",
+     "label": "森林と地域の資源管理",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "spatial-info",
+     "label": "空間情報学（地図データとGIS）",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "urban-planning-lab",
+     "label": "都市計画の演習（調査・提案）",
+     "departments_with_it": 1,
+     "from": "core"
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": []
+  },
+  {
+   "university": "ynu",
+   "faculty": "都市科学部",
+   "department": "環境リスク共生学科",
+   "year": 2026,
+   "required": [
+    "必修: 自然環境リスク共生概論、社会環境リスク共生概論、リスク共生社会基礎論、環境リスク共生ワークショップなど学部共通科目"
+   ],
+   "tags": [
+    "eco-risk",
+    "intro-overview"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.cus.ynu.ac.jp/education/orientation/1nen/risyuannai.pdf",
+   "core_tags": [
+    "consensus-risk",
+    "biodiversity",
+    "climate-carbon",
+    "ocean",
+    "env-law",
+    "geochemistry",
+    "urban-env",
+    "env-economics"
+   ],
+   "core_source": "履修案内の専門コア科目（選択必修・選択）",
+   "features": [
+    {
+     "concept": "eco-risk",
+     "label": "環境リスク・生態リスクの評価",
+     "departments_with_it": 1,
+     "from": "required"
+    },
+    {
+     "concept": "intro-overview",
+     "label": "学科の概論・通論（入口の科目）",
+     "departments_with_it": 1,
+     "from": "required"
+    },
+    {
+     "concept": "consensus-risk",
+     "label": "合意形成とリスクマネジメント",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "env-economics",
+     "label": "環境経済・環境経営",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "env-law",
+     "label": "環境法・環境政策",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "geochemistry",
+     "label": "地球化学・地球史（惑星科学序論・地球史概論）",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "ocean",
+     "label": "海洋観測",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "urban-env",
+     "label": "都市環境のデザイン",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "climate-carbon",
+     "label": "気候変動とカーボンニュートラル",
+     "departments_with_it": 2,
+     "from": "core"
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "biodiversity",
+     "label": "生物多様性とネイチャーポジティブ",
+     "departments_with_it": 3
+    }
+   ]
   }
  ],
  "_analysis": {
-  "departments_with_data": 2,
+  "departments_with_data": 4,
   "base_threshold": 0.6,
   "rare_threshold": 2,
   "base": [],
   "concept_counts": {
+   "biodiversity": 1,
    "data-science-required": 1,
+   "eco-risk": 1,
    "env-fieldstudy": 1,
    "env-principles": 1,
    "env-science-intro": 1,
+   "garden-design": 1,
    "graduation-project": 1,
+   "horticultural-therapy": 1,
+   "intro-overview": 1,
+   "landscape-ecology": 1,
    "programming-required": 1
   }
  }

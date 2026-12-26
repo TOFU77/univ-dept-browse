@@ -45,7 +45,9 @@
   "health-econ": "健康経済学",
   "agri-food": "食料・農業経済学",
   "population": "人口論・人口分析",
-  "english-courses": "英語で学ぶ専門科目群"
+  "english-courses": "英語で学ぶ専門科目群",
+  "strategy": "経営戦略・イノベーション",
+  "marketing": "マーケティング入門"
  },
  "departments": [
   {
@@ -106,12 +108,12 @@
     {
      "concept": "money-banking",
      "label": "金融論・ファイナンス",
-     "departments_with_it": 8
+     "departments_with_it": 9
     },
     {
      "concept": "econometrics",
      "label": "計量経済学を基礎段階で学ぶ",
-     "departments_with_it": 9
+     "departments_with_it": 10
     }
    ]
   },
@@ -164,7 +166,7 @@
     {
      "concept": "ict",
      "label": "情報処理・データ・プログラミング",
-     "departments_with_it": 5
+     "departments_with_it": 6
     },
     {
      "concept": "stats",
@@ -174,12 +176,12 @@
     {
      "concept": "money-banking",
      "label": "金融論・ファイナンス",
-     "departments_with_it": 8
+     "departments_with_it": 9
     },
     {
      "concept": "econometrics",
      "label": "計量経済学を基礎段階で学ぶ",
-     "departments_with_it": 9
+     "departments_with_it": 10
     }
    ]
   },
@@ -352,20 +354,8 @@
      "from": "core"
     },
     {
-     "concept": "environment",
-     "label": "環境経済・環境科学",
-     "departments_with_it": 4,
-     "from": "core"
-    },
-    {
      "concept": "industrial-org",
      "label": "産業組織論",
-     "departments_with_it": 4,
-     "from": "core"
-    },
-    {
-     "concept": "labor",
-     "label": "労働経済学",
      "departments_with_it": 4,
      "from": "core"
     }
@@ -389,6 +379,16 @@
      "departments_with_it": 5
     },
     {
+     "concept": "environment",
+     "label": "環境経済・環境科学",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "labor",
+     "label": "労働経済学",
+     "departments_with_it": 5
+    },
+    {
      "concept": "social-policy",
      "label": "社会政策・社会保障",
      "departments_with_it": 5
@@ -396,22 +396,22 @@
     {
      "concept": "international",
      "label": "国際経済・開発",
-     "departments_with_it": 7
+     "departments_with_it": 8
     },
     {
      "concept": "public-finance",
      "label": "財政学・租税論",
-     "departments_with_it": 7
+     "departments_with_it": 8
     },
     {
      "concept": "money-banking",
      "label": "金融論・ファイナンス",
-     "departments_with_it": 8
+     "departments_with_it": 9
     },
     {
      "concept": "econometrics",
      "label": "計量経済学を基礎段階で学ぶ",
-     "departments_with_it": 9
+     "departments_with_it": 10
     }
    ]
   },
@@ -447,12 +447,6 @@
      "from": "required"
     },
     {
-     "concept": "law-econ",
-     "label": "経済法・租税法",
-     "departments_with_it": 2,
-     "from": "core"
-    },
-    {
      "concept": "geography",
      "label": "経済地理学・GIS（空間経済）",
      "departments_with_it": 3,
@@ -463,30 +457,36 @@
      "label": "日本経済論",
      "departments_with_it": 3,
      "from": "core"
+    },
+    {
+     "concept": "law-econ",
+     "label": "経済法・租税法",
+     "departments_with_it": 3,
+     "from": "core"
     }
    ],
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": [
     {
-     "concept": "public-finance",
-     "label": "財政学・租税論",
-     "departments_with_it": 7
-    },
-    {
      "concept": "econ-thought",
      "label": "経済学史・社会思想史",
      "departments_with_it": 8
     },
     {
+     "concept": "public-finance",
+     "label": "財政学・租税論",
+     "departments_with_it": 8
+    },
+    {
      "concept": "money-banking",
      "label": "金融論・ファイナンス",
-     "departments_with_it": 8
+     "departments_with_it": 9
     },
     {
      "concept": "econometrics",
      "label": "計量経済学を基礎段階で学ぶ",
-     "departments_with_it": 9
+     "departments_with_it": 10
     }
    ]
   },
@@ -527,21 +527,15 @@
      "from": "required"
     },
     {
-     "concept": "law-econ",
-     "label": "経済法・租税法",
-     "departments_with_it": 2,
-     "from": "core"
-    },
-    {
      "concept": "public-admin",
      "label": "行政学・地方自治",
      "departments_with_it": 2,
      "from": "core"
     },
     {
-     "concept": "environment",
-     "label": "環境経済・環境科学",
-     "departments_with_it": 4,
+     "concept": "law-econ",
+     "label": "経済法・租税法",
+     "departments_with_it": 3,
      "from": "core"
     },
     {
@@ -555,6 +549,11 @@
    "standard_type": false,
    "shared_with_some": [
     {
+     "concept": "environment",
+     "label": "環境経済・環境科学",
+     "departments_with_it": 5
+    },
+    {
      "concept": "social-policy",
      "label": "社会政策・社会保障",
      "departments_with_it": 5
@@ -562,7 +561,7 @@
     {
      "concept": "public-finance",
      "label": "財政学・租税論",
-     "departments_with_it": 7
+     "departments_with_it": 8
     }
    ]
   },
@@ -634,29 +633,29 @@
      "departments_with_it": 5
     },
     {
-     "concept": "international",
-     "label": "国際経済・開発",
-     "departments_with_it": 7
-    },
-    {
-     "concept": "public-finance",
-     "label": "財政学・租税論",
-     "departments_with_it": 7
-    },
-    {
      "concept": "econ-thought",
      "label": "経済学史・社会思想史",
      "departments_with_it": 8
     },
     {
+     "concept": "international",
+     "label": "国際経済・開発",
+     "departments_with_it": 8
+    },
+    {
+     "concept": "public-finance",
+     "label": "財政学・租税論",
+     "departments_with_it": 8
+    },
+    {
      "concept": "money-banking",
      "label": "金融論・ファイナンス",
-     "departments_with_it": 8
+     "departments_with_it": 9
     },
     {
      "concept": "econometrics",
      "label": "計量経済学を基礎段階で学ぶ",
-     "departments_with_it": 9
+     "departments_with_it": 10
     }
    ]
   },
@@ -702,12 +701,6 @@
      "label": "産業組織論",
      "departments_with_it": 4,
      "from": "core"
-    },
-    {
-     "concept": "labor",
-     "label": "労働経済学",
-     "departments_with_it": 4,
-     "from": "core"
     }
    ],
    "weak_features": [],
@@ -721,6 +714,11 @@
     {
      "concept": "ict",
      "label": "情報処理・データ・プログラミング",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "labor",
+     "label": "労働経済学",
      "departments_with_it": 5
     },
     {
@@ -763,7 +761,7 @@
     {
      "concept": "area-economy",
      "label": "地域研究としての各国経済（アジア・米国・EU）",
-     "departments_with_it": 2,
+     "departments_with_it": 3,
      "from": "core"
     },
     {
@@ -789,7 +787,7 @@
     {
      "concept": "money-banking",
      "label": "金融論・ファイナンス",
-     "departments_with_it": 8
+     "departments_with_it": 9
     }
    ]
   },
@@ -859,13 +857,13 @@
      "departments_with_it": 5
     },
     {
-     "concept": "public-finance",
-     "label": "財政学・租税論",
-     "departments_with_it": 7
-    },
-    {
      "concept": "econ-thought",
      "label": "経済学史・社会思想史",
+     "departments_with_it": 8
+    },
+    {
+     "concept": "public-finance",
+     "label": "財政学・租税論",
      "departments_with_it": 8
     }
    ]
@@ -984,20 +982,8 @@
      "from": "core"
     },
     {
-     "concept": "environment",
-     "label": "環境経済・環境科学",
-     "departments_with_it": 4,
-     "from": "core"
-    },
-    {
      "concept": "industrial-org",
      "label": "産業組織論",
-     "departments_with_it": 4,
-     "from": "core"
-    },
-    {
-     "concept": "labor",
-     "label": "労働経済学",
      "departments_with_it": 4,
      "from": "core"
     }
@@ -1021,14 +1007,24 @@
      "departments_with_it": 5
     },
     {
+     "concept": "environment",
+     "label": "環境経済・環境科学",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "labor",
+     "label": "労働経済学",
+     "departments_with_it": 5
+    },
+    {
      "concept": "public-finance",
      "label": "財政学・租税論",
-     "departments_with_it": 7
+     "departments_with_it": 8
     },
     {
      "concept": "money-banking",
      "label": "金融論・ファイナンス",
-     "departments_with_it": 8
+     "departments_with_it": 9
     }
    ]
   },
@@ -1088,7 +1084,7 @@
     {
      "concept": "econometrics",
      "label": "計量経済学を基礎段階で学ぶ",
-     "departments_with_it": 9
+     "departments_with_it": 10
     }
    ]
   },
@@ -1138,14 +1134,14 @@
    "standard_type": false,
    "shared_with_some": [
     {
-     "concept": "ict",
-     "label": "情報処理・データ・プログラミング",
-     "departments_with_it": 5
-    },
-    {
      "concept": "track-choice",
      "label": "コース・主専攻分野を選ぶ仕組み",
      "departments_with_it": 5
+    },
+    {
+     "concept": "ict",
+     "label": "情報処理・データ・プログラミング",
+     "departments_with_it": 6
     }
    ]
   },
@@ -1245,14 +1241,14 @@
    "standard_type": false,
    "shared_with_some": [
     {
-     "concept": "ict",
-     "label": "情報処理・データ・プログラミング",
-     "departments_with_it": 5
-    },
-    {
      "concept": "track-choice",
      "label": "コース・主専攻分野を選ぶ仕組み",
      "departments_with_it": 5
+    },
+    {
+     "concept": "ict",
+     "label": "情報処理・データ・プログラミング",
+     "departments_with_it": 6
     },
     {
      "concept": "econ-history",
@@ -1311,7 +1307,7 @@
     {
      "concept": "area-economy",
      "label": "地域研究としての各国経済（アジア・米国・EU）",
-     "departments_with_it": 2,
+     "departments_with_it": 3,
      "from": "core"
     },
     {
@@ -1332,32 +1328,32 @@
     {
      "concept": "ict",
      "label": "情報処理・データ・プログラミング",
-     "departments_with_it": 6
+     "departments_with_it": 7
     },
     {
      "concept": "political-economy",
      "label": "社会経済学・マルクス経済学の視点",
-     "departments_with_it": 6
+     "departments_with_it": 7
     },
     {
      "concept": "public-finance",
      "label": "財政学・租税論",
-     "departments_with_it": 7
+     "departments_with_it": 8
     },
     {
      "concept": "econ-history",
      "label": "経済史を全員が学ぶ",
-     "departments_with_it": 8
+     "departments_with_it": 9
     },
     {
      "concept": "money-banking",
      "label": "金融論・ファイナンス",
-     "departments_with_it": 8
+     "departments_with_it": 9
     },
     {
      "concept": "econometrics",
      "label": "計量経済学を基礎段階で学ぶ",
-     "departments_with_it": 9
+     "departments_with_it": 10
     },
     {
      "concept": "stats",
@@ -1401,7 +1397,7 @@
     {
      "concept": "ict",
      "label": "情報処理・データ・プログラミング",
-     "departments_with_it": 5
+     "departments_with_it": 6
     },
     {
      "concept": "stats",
@@ -1467,12 +1463,6 @@
      "from": "core"
     },
     {
-     "concept": "labor",
-     "label": "労働経済学",
-     "departments_with_it": 4,
-     "from": "core"
-    },
-    {
      "concept": "public-regional",
      "label": "公共経済・地域経済",
      "departments_with_it": 4,
@@ -1488,19 +1478,14 @@
      "departments_with_it": 5
     },
     {
-     "concept": "social-policy",
-     "label": "社会政策・社会保障",
+     "concept": "labor",
+     "label": "労働経済学",
      "departments_with_it": 5
     },
     {
-     "concept": "political-economy",
-     "label": "社会経済学・マルクス経済学の視点",
-     "departments_with_it": 6
-    },
-    {
-     "concept": "international",
-     "label": "国際経済・開発",
-     "departments_with_it": 7
+     "concept": "social-policy",
+     "label": "社会政策・社会保障",
+     "departments_with_it": 5
     },
     {
      "concept": "math",
@@ -1508,8 +1493,18 @@
      "departments_with_it": 7
     },
     {
+     "concept": "political-economy",
+     "label": "社会経済学・マルクス経済学の視点",
+     "departments_with_it": 7
+    },
+    {
      "concept": "econ-thought",
      "label": "経済学史・社会思想史",
+     "departments_with_it": 8
+    },
+    {
+     "concept": "international",
+     "label": "国際経済・開発",
      "departments_with_it": 8
     },
     {
@@ -1581,7 +1576,7 @@
     {
      "concept": "econometrics",
      "label": "計量経済学を基礎段階で学ぶ",
-     "departments_with_it": 2
+     "departments_with_it": 3
     },
     {
      "concept": "international",
@@ -1594,18 +1589,160 @@
     {
      "concept": "international",
      "label": "国際経済・開発",
-     "departments_with_it": 7
+     "departments_with_it": 8
     },
     {
      "concept": "econometrics",
      "label": "計量経済学を基礎段階で学ぶ",
+     "departments_with_it": 10
+    }
+   ]
+  },
+  {
+   "university": "tmu",
+   "faculty": "経済経営学部",
+   "department": "経済経営学科",
+   "year": 2026,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "公開資料に必修・選択の区別がないため、履修モデルの選択必修・選択科目から主な分野を挙げた",
+   "source_url": "https://www.tmu.ac.jp/university/kyouikujouhoutop/jugyoutop/coursetable_management.html",
+   "weak_tags": [
+    "micro",
+    "macro",
+    "econometrics",
+    "game-theory",
+    "econ-history",
+    "money-banking",
+    "accounting-finance",
+    "strategy",
+    "marketing",
+    "track-choice"
+   ],
+   "features": [],
+   "weak_features": [
+    {
+     "concept": "marketing",
+     "label": "マーケティング入門",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "money-banking",
+     "label": "金融論・ファイナンス",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "strategy",
+     "label": "経営戦略・イノベーション",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "econometrics",
+     "label": "計量経済学を基礎段階で学ぶ",
+     "departments_with_it": 3
+    }
+   ],
+   "standard_type": true,
+   "shared_with_some": []
+  },
+  {
+   "university": "ynu",
+   "faculty": "経済学部",
+   "department": "経済学科",
+   "year": 2026,
+   "required": [
+    "必修: 基礎演習、数理・データサイエンス・AI入門",
+    "専門基幹科目、専門応用科目（グローバル経済、現代日本経済、金融貿易分析、経済数量分析、法と経済社会の5分野から主分野と副分野を選択）"
+   ],
+   "tags": [
+    "ict"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.econ.ynu.ac.jp/education/plan/pdf/guide2026.pdf",
+   "core_tags": [
+    "micro",
+    "macro",
+    "political-economy",
+    "econ-history",
+    "econometrics",
+    "money-banking",
+    "public-finance",
+    "labor",
+    "environment",
+    "international",
+    "law-econ",
+    "area-economy"
+   ],
+   "core_source": "履修案内2026の専門基幹科目・専門応用科目",
+   "features": [
+    {
+     "concept": "area-economy",
+     "label": "地域研究としての各国経済（アジア・米国・EU）",
+     "departments_with_it": 3,
+     "from": "core"
+    },
+    {
+     "concept": "law-econ",
+     "label": "経済法・租税法",
+     "departments_with_it": 3,
+     "from": "core"
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "ict",
+     "label": "情報処理・データ・プログラミング",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "environment",
+     "label": "環境経済・環境科学",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "labor",
+     "label": "労働経済学",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "political-economy",
+     "label": "社会経済学・マルクス経済学の視点",
+     "departments_with_it": 7
+    },
+    {
+     "concept": "international",
+     "label": "国際経済・開発",
+     "departments_with_it": 8
+    },
+    {
+     "concept": "public-finance",
+     "label": "財政学・租税論",
+     "departments_with_it": 8
+    },
+    {
+     "concept": "econ-history",
+     "label": "経済史を全員が学ぶ",
      "departments_with_it": 9
+    },
+    {
+     "concept": "money-banking",
+     "label": "金融論・ファイナンス",
+     "departments_with_it": 9
+    },
+    {
+     "concept": "econometrics",
+     "label": "計量経済学を基礎段階で学ぶ",
+     "departments_with_it": 10
     }
    ]
   }
  ],
  "_analysis": {
-  "departments_with_data": 21,
+  "departments_with_data": 22,
   "base_threshold": 0.6,
   "rare_threshold": 4,
   "base": [
@@ -1625,9 +1762,9 @@
    "micro": 18,
    "stats": 10,
    "econ-history": 7,
+   "ict": 6,
    "math": 6,
    "accounting-finance": 5,
-   "ict": 5,
    "track-choice": 5,
    "game-theory": 4,
    "political-economy": 4,

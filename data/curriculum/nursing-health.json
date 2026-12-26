@@ -21,7 +21,22 @@
   "epidemiology": "疫学・生物統計学",
   "body-pharma-genetics": "解剖・生理・薬理と人類遺伝",
   "nursing-core": "看護学（成人・老年・母性・地域など）",
-  "mental-health": "健康心理と精神保健"
+  "mental-health": "健康心理と精神保健",
+  "community-nursing": "在宅看護・地域看護・公衆衛生看護",
+  "end-of-life": "エンドオブライフケアと看護倫理",
+  "medical-safety": "医療安全管理",
+  "genome-testing": "遺伝子検査・ゲノム医科学",
+  "physiological-testing": "生理機能検査（心電図・超音波など）",
+  "immuno-infection": "免疫と感染症",
+  "nursing-tech": "看護テクノロジー・看護の革新",
+  "disaster-nursing": "災害看護",
+  "physical-therapy": "理学療法（運動で動きを取り戻す）",
+  "kinesiology": "運動学・動作の分析",
+  "prosthetics": "義肢・装具と生活支援機器",
+  "occupational-therapy": "作業療法（暮らしの動作を支える）",
+  "radiography": "X線・CT・MRIの撮影技術",
+  "radiation-therapy": "放射線治療・核医学",
+  "radiation-physics": "放射線の物理・計測と安全管理"
  },
  "departments": [
   {
@@ -104,6 +119,163 @@
    "reference": [],
    "note": "国府台（1年次）の履修の手引き2026。全学科共通の必修と1年次の専門科目（必修・選択の区別なし）から。2年次以降は未確認。 看護学・検査技術学の2専攻をまとめた。",
    "source_url": "https://www.tmd.ac.jp/files/user/%E5%9B%BD%E5%BA%9C%E5%8F%B0%E5%B1%A5%E4%BF%AE%E3%81%AE%E6%89%8B%E5%BC%95%E3%81%8D2026.pdf"
+  },
+  {
+   "university": "tsukuba",
+   "faculty": "医学群",
+   "department": "看護学類",
+   "year": 2026,
+   "required": [
+    "専門（必修）: 基礎看護学概論、フィジカルアセスメント、看護生命倫理、臨床看護学実習、子どもの発達支援実習、ウィメンズヘルス看護学実習、高齢者看護学実習、地域・在宅看護論実習、精神看護学実習、医療チーム連携演習、応用看護学演習（OSCE）"
+   ],
+   "tags": [
+    "nursing-core",
+    "community-nursing",
+    "mental-health",
+    "end-of-life",
+    "ipe",
+    "skills-lab"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.tsukuba.ac.jp/education/ug-courses-directory/2026/pdf/5-2.pdf",
+   "core_tags": [
+    "global-health",
+    "medical-safety"
+   ],
+   "core_source": "開設授業科目一覧2026の専門科目・専門基礎科目"
+  },
+  {
+   "university": "tsukuba",
+   "faculty": "医学群",
+   "department": "医療科学類",
+   "year": 2026,
+   "required": [
+    "専門（必修、医療科学主専攻）: 病理組織学実習、血液検査学実習、生化学成分検査学、遺伝子検査学、RI検査技術学、病原微生物学、免疫検査学実習、ゲノム医科学、生理機能検査学、医療安全管理学"
+   ],
+   "tags": [
+    "lab-medicine",
+    "genome-testing",
+    "physiological-testing",
+    "medical-safety"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.tsukuba.ac.jp/education/ug-courses-directory/2026/pdf/5-2.pdf",
+   "core_tags": [
+    "body-pharma-genetics",
+    "immuno-infection",
+    "epidemiology"
+   ],
+   "core_source": "開設授業科目一覧2026の専門科目・専門基礎科目"
+  },
+  {
+   "university": "chiba",
+   "faculty": "看護学部",
+   "department": "看護学科",
+   "year": 2026,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "公開資料に必修・選択の区別がないため、カリキュラム・ツリー2026の専門科目から主な分野を挙げた",
+   "source_url": "https://www.chiba-u.ac.jp/academics/files/pdf/2026_u_19.pdf",
+   "weak_tags": [
+    "nursing-core",
+    "body-pharma-genetics",
+    "epidemiology",
+    "ipe",
+    "nursing-tech",
+    "community-nursing",
+    "end-of-life",
+    "global-health",
+    "skills-lab"
+   ]
+  },
+  {
+   "university": "tmu",
+   "faculty": "健康福祉学部",
+   "department": "看護学科",
+   "year": 2026,
+   "required": [
+    "必修: 解剖生理学、薬理学、病態学、ヘルスアセスメント、成人・母性・小児・高齢者・精神・在宅・地域看護、放射線看護、災害看護、遺伝ゲノム看護、エンドオブライフケア、看護管理、看護倫理、医療英語、地域創生看護フィールドワーク"
+   ],
+   "tags": [
+    "body-pharma-genetics",
+    "nursing-core",
+    "community-nursing",
+    "disaster-nursing",
+    "end-of-life",
+    "mental-health",
+    "epidemiology"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.tmu.ac.jp/university/kyouikujouhoutop/jugyoutop/coursetable_hs.html",
+   "core_tags": [
+    "global-health",
+    "ipe"
+   ],
+   "core_source": "履修モデルの選択必修・選択科目"
+  },
+  {
+   "university": "tmu",
+   "faculty": "健康福祉学部",
+   "department": "理学療法学科",
+   "year": 2025,
+   "required": [
+    "必修: 運動学、解剖生理学、筋骨格系・中枢神経系・内部障害・小児・高齢者の理学療法、物理療法、義肢装具学、日常生活活動、地域理学療法学、生活環境学、臨床実習"
+   ],
+   "tags": [
+    "physical-therapy",
+    "kinesiology",
+    "prosthetics",
+    "body-pharma-genetics"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.tmu.ac.jp/university/kyouikujouhoutop/jugyoutop/coursetable_hs.html"
+  },
+  {
+   "university": "tmu",
+   "faculty": "健康福祉学部",
+   "department": "作業療法学科",
+   "year": 2026,
+   "required": [
+    "必修: 基礎作業学、作業遂行学、身体・精神・発達・高齢期・認知機能の作業療法、義肢装具学、生活支援機器、就労支援、住環境整備、地域作業療法学、臨地実習"
+   ],
+   "tags": [
+    "occupational-therapy",
+    "prosthetics",
+    "mental-health",
+    "body-pharma-genetics"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.tmu.ac.jp/university/kyouikujouhoutop/jugyoutop/coursetable_hs.html"
+  },
+  {
+   "university": "tmu",
+   "faculty": "健康福祉学部",
+   "department": "放射線学科",
+   "year": 2026,
+   "required": [
+    "必修: 医用物理学、放射線計測学、放射線生物学、放射線安全管理学、X線撮影技術学、画像解剖学、医用画像情報学、核医学、磁気共鳴、放射線治療学、ペイシェントケア、医療安全、臨床実習"
+   ],
+   "tags": [
+    "radiography",
+    "radiation-therapy",
+    "radiation-physics",
+    "medical-safety",
+    "body-pharma-genetics"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.tmu.ac.jp/university/kyouikujouhoutop/jugyoutop/coursetable_hs.html",
+   "core_tags": [
+    "physiological-testing",
+    "env-public-health"
+   ],
+   "core_source": "履修モデルの選択必修・選択科目"
   }
  ]
 }

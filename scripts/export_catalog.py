@@ -41,7 +41,8 @@ def basic(uid, faculty, department, gid):
         "major": gmajor.get(gid),
         "faculty_departments": (fac or {}).get("departments"),
         "faculty_url": (fac or {}).get("url"),
-        # ICUのように「学科」ではなく専修分野（メジャー）を並べている場合の一言
+        # 学科ではなくメジャー・コース・プログラムを並べている学部の、単位の種類（画面の UNIT）と一言
+        "unit": (fac or {}).get("unit"),
         "unit_note": (fac or {}).get("unit_note"),
         "faculty_list_source": u.get("faculty_list_source"),
         "retrieved": u.get("retrieved"),

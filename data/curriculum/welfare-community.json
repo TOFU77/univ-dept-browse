@@ -22,7 +22,8 @@
   "npo-business": "NPO・社会的企業とコミュニティビジネス",
   "care-support": "高齢者・障害者・子ども家庭の福祉",
   "regional-culture": "地域文化・ツーリズムとまちづくり",
-  "welfare-psych": "福祉と心理の支援"
+  "welfare-psych": "福祉と心理の支援",
+  "school-social-work": "スクールソーシャルワーク"
  },
  "departments": [
   {
@@ -142,6 +143,31 @@
     "social-work"
    ],
    "source_note": "日本女子大学 科目ナンバリング（学科別の授業科目一覧、2026年度、ユーザー提供）"
+  },
+  {
+   "university": "gakugei",
+   "faculty": "教育学部",
+   "department": "教育支援専攻（ソーシャルワークコース）",
+   "year": 2026,
+   "required": [
+    "必修: 社会福祉演習Ⅰ・Ⅱ、社会福祉原論Ⅰ・Ⅱ、ソーシャルワークとキャリア形成、卒業研究"
+   ],
+   "tags": [
+    "welfare-principles",
+    "social-work",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www2.u-gakugei.ac.jp/~syllabus/wp-content/uploads/2026/10/2026StudyGuide_sup202610.pdf",
+   "core_tags": [
+    "school-social-work",
+    "social-security",
+    "care-support",
+    "community",
+    "welfare-psych"
+   ],
+   "core_source": "スタディガイド2026の選択科目"
   }
  ]
 }

@@ -35,7 +35,13 @@
   "fluid-physics": "流体力学・連続体の物理",
   "stars-galaxies": "恒星・銀河・宇宙論",
   "celestial-mechanics": "位置天文学・天体力学",
-  "exoplanets": "系外惑星と星間物質"
+  "exoplanets": "系外惑星と星間物質",
+  "atmos-hydro": "大気科学・水文学",
+  "landform-climate": "地形学・気候学",
+  "human-geography": "人文地理学・地誌学",
+  "paleo-strata": "地層学・古生物学",
+  "rock-mineral": "岩石学・鉱物学",
+  "remote-sensing": "宇宙と地球の計測・リモートセンシング"
  },
  "departments": [
   {
@@ -667,6 +673,168 @@
    "department_url": "https://www.sci.ocha.ac.jp/ug/phc/index.html",
    "retrieved": "2026-12-23",
    "core_source": "専門領域：力学・電磁気学と物理学実験／カリキュラム・ツリーの専門科目"
+  },
+  {
+   "university": "tsukuba",
+   "faculty": "生命環境学群",
+   "department": "地球学類",
+   "year": 2026,
+   "required": [
+    "専門基礎（必修）: 地球環境学1・2、地球進化学1・2、地球学実験、地球学専門英語",
+    "専門（必修）: 卒業研究"
+   ],
+   "tags": [
+    "earth-planet",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.tsukuba.ac.jp/education/ug-courses-directory/2026/pdf/5-2.pdf",
+   "core_tags": [
+    "atmos-hydro",
+    "landform-climate",
+    "human-geography",
+    "paleo-strata",
+    "rock-mineral",
+    "field-work",
+    "data-analysis"
+   ],
+   "core_source": "開設授業科目一覧2026の専門科目・専門基礎科目"
+  },
+  {
+   "university": "tsukuba",
+   "faculty": "理工学群",
+   "department": "物理学類",
+   "year": 2026,
+   "required": [
+    "専門（必修）: 物理学実験Ⅰ・Ⅱ、物理学入門、解析力学、卒業研究"
+   ],
+   "tags": [
+    "phys-lab",
+    "analytical-mech",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.tsukuba.ac.jp/education/ug-courses-directory/2026/pdf/5-2.pdf",
+   "core_tags": [
+    "mechanics",
+    "em",
+    "quantum",
+    "stat-mech",
+    "relativity",
+    "particle-nuclear",
+    "optics-solid",
+    "stars-galaxies",
+    "fluid-physics"
+   ],
+   "core_source": "開設授業科目一覧2026の専門科目・専門基礎科目"
+  },
+  {
+   "university": "chiba",
+   "faculty": "理学部",
+   "department": "物理学科",
+   "year": 2026,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "公開資料に必修・選択の区別がないため、カリキュラム・ツリー2026の専門科目から主な分野を挙げた",
+   "source_url": "https://www.chiba-u.ac.jp/academics/files/pdf/2026_u_06.pdf",
+   "weak_tags": [
+    "mechanics",
+    "em",
+    "quantum",
+    "stat-mech",
+    "analytical-mech",
+    "particle-nuclear",
+    "optics-solid",
+    "stars-galaxies",
+    "fluid-physics",
+    "data-analysis"
+   ]
+  },
+  {
+   "university": "chiba",
+   "faculty": "理学部",
+   "department": "地球科学科",
+   "year": 2026,
+   "required": [
+    "必修: 岩石鉱物学、地球ダイナミクス、層序学、環境リモートセンシング、地表動態学、地質調査法・野外実験、地球科学・技術者倫理、地球科学英語"
+   ],
+   "tags": [
+    "field-work",
+    "rock-mineral",
+    "paleo-strata",
+    "earth-planet",
+    "remote-sensing"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.chiba-u.ac.jp/academics/files/pdf/2026_u_09.pdf",
+   "core_tags": [
+    "geochemistry",
+    "landform-climate",
+    "data-analysis"
+   ],
+   "core_source": "カリキュラム・ツリー2026の専門科目"
+  },
+  {
+   "university": "tmu",
+   "faculty": "理学部",
+   "department": "物理学科",
+   "year": 2025,
+   "required": [
+    "必修: 力学、物理数学、電磁気学、解析力学、量子力学Ⅰ・Ⅱ、熱力学、統計力学Ⅰ、実験、特別研究"
+   ],
+   "tags": [
+    "mechanics",
+    "math-physics",
+    "em",
+    "analytical-mech",
+    "quantum",
+    "stat-mech",
+    "phys-lab",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.tmu.ac.jp/university/kyouikujouhoutop/jugyoutop/coursetable_science.html",
+   "core_tags": [
+    "relativity",
+    "particle-nuclear",
+    "optics-solid",
+    "stars-galaxies",
+    "fluid-physics"
+   ],
+   "core_source": "履修モデルの選択必修・選択科目"
+  },
+  {
+   "university": "ynu",
+   "faculty": "理工学部",
+   "department": "数物・電子情報系学科（物理工学EP）",
+   "year": 2026,
+   "required": [
+    "必修: 物理工学実験情報演習、統計力学、インベスティゲーション演習、プレゼンテーション演習、先端物理ゼミナール、卒業研究"
+   ],
+   "tags": [
+    "phys-lab",
+    "stat-mech",
+    "programming",
+    "colloquium",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.es.ynu.ac.jp/education/learning_program/2026/imgs/LP2026_03f.pdf",
+   "core_tags": [
+    "em",
+    "quantum",
+    "optics-solid",
+    "analytical-mech",
+    "relativity",
+    "particle-nuclear"
+   ],
+   "core_source": "履修プログラム2026の選択必修・選択科目"
   }
  ]
 }

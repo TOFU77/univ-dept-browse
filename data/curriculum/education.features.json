@@ -36,7 +36,81 @@
   "lesson-study": "授業研究・教育方法",
   "women-edu": "女性教育の歴史と現在",
   "edu-psych": "教育心理学・発達",
-  "body-edu": "身体教育学"
+  "body-edu": "身体教育学",
+  "school-management": "教育制度・学校経営",
+  "teaching-practice": "教育実習・学校インターンシップ",
+  "disability-welfare": "障害者福祉とソーシャルワーク",
+  "psych-stats": "心理学統計法",
+  "vision-disability": "視覚障害の教育と点字",
+  "hearing-language": "聴覚障害・言語障害の理解と指導",
+  "intellectual-physical": "知的障害・肢体不自由・病弱の子の教育",
+  "developmental-disability": "発達障害・学習障害の理解と支援",
+  "subject-pedagogy": "各教科の指導法（教科教育法）",
+  "japanese-subject": "国語の専門（日本語学・日本文学・漢文）",
+  "social-subject": "社会科の専門（歴史・地理・公民）",
+  "math-subject": "数学の専門（代数・幾何・解析・確率）",
+  "science-subject": "理科の専門（物理・化学・生物・地学の実験）",
+  "tech-making": "ものづくり技術（木材・金属加工、電気、栽培）",
+  "music-subject": "音楽の専門（声楽・器楽・作曲・指揮）",
+  "art-subject": "美術の専門（絵画・彫刻・デザイン・工芸）",
+  "pe-subject": "体育の実技（陸上・水泳・器械運動・球技・武道）",
+  "home-economics": "家庭科の専門（食物・被服・住居・家族）",
+  "english-subject": "英語の専門（英語学・英米文学・英語音声）",
+  "school-nursing": "養護学・学校看護と救急処置",
+  "school-health": "学校保健・健康教育",
+  "health-counseling": "健康相談活動",
+  "japanese-l2": "日本語を第二言語として教える",
+  "intercultural": "異文化コミュニケーション",
+  "ecology-evolution": "生態学・進化・多様性",
+  "field-work": "野外調査・実習",
+  "japanese-linguistics": "日本語学（国語学）",
+  "classical-lit": "古典文学の基礎",
+  "modern-lit": "近代文学の基礎",
+  "classical-chinese": "漢文学",
+  "regional-history": "日本・アジア・欧米の歴史",
+  "geography-intro": "地理学概論",
+  "philosophy": "哲学",
+  "political-science": "政治学の入門・原論",
+  "sociology": "社会学",
+  "algebra": "代数学（群・環・体）",
+  "geometry": "幾何学",
+  "analysis": "解析学（複素関数・微分方程式）",
+  "math-ed": "数学教育",
+  "quantum": "量子力学",
+  "organic-chem": "有機化学",
+  "earth-planet": "地球惑星科学",
+  "music-history": "音楽史・音楽理論",
+  "world-music": "和楽器・民族音楽",
+  "music-performance": "声楽・ピアノの演奏",
+  "art-history": "美学美術史",
+  "painting": "絵画の構成と色彩",
+  "sculpt": "彫刻と立体造形",
+  "craft": "素材と道具のデザイン",
+  "exercise-science": "運動生理学・バイオメカニクス",
+  "coaching": "コーチングとトレーニング科学",
+  "housing-life": "住居学・住生活学",
+  "household-economics": "生活経済・家庭経営",
+  "circuits": "電気回路",
+  "programming": "プログラミング（演習・実習つき）",
+  "design-drawing": "機械設計・製図",
+  "control": "制御工学",
+  "linguistics-tesol": "言語学と英語教育（TESOL）",
+  "english-academic": "英語のアカデミック・スキル（読む・書く・発表）",
+  "culture-society": "語圏の文化と社会",
+  "calligraphy": "書の実技（漢字・仮名）",
+  "calligraphy-history": "書道史・書論と鑑賞",
+  "seal-engraving": "篆刻・刻字",
+  "informatics-subject": "情報科の専門（プログラミング・ネットワーク・データ）",
+  "ict-edu": "情報教育と学校のICT活用",
+  "network": "ネットワーク・通信",
+  "ai-ml": "知能情報・機械学習",
+  "body-pharma-genetics": "解剖・生理・薬理と人類遺伝",
+  "mental-health": "健康心理と精神保健",
+  "library-info": "図書館情報学",
+  "archaeology": "考古学",
+  "heritage-science": "文化財科学・保存科学",
+  "museum-studies": "博物館学（学芸員の学び）",
+  "japanese-teaching": "日本語教育"
  },
  "departments": [
   {
@@ -70,7 +144,12 @@
     {
      "concept": "lifelong-learning",
      "label": "生涯学習・社会教育",
-     "departments_with_it": 2
+     "departments_with_it": 3
+    },
+    {
+     "concept": "courses-tracks",
+     "label": "専修・コースに分かれて学ぶ",
+     "departments_with_it": 4
     }
    ],
    "standard_type": true,
@@ -96,27 +175,27 @@
    "source_url": "https://piloti.sophia.ac.jp/assets/uploads/2026/03/af9c1f5d61a41745111a658005a35144.pdf",
    "features": [
     {
-     "concept": "intl-education",
-     "label": "国際教育学・国際教育開発学",
+     "concept": "school-clinical",
+     "label": "学校臨床社会学（学校現場の問題を社会学で見る）",
      "departments_with_it": 1,
      "from": "required"
     },
     {
-     "concept": "school-clinical",
-     "label": "学校臨床社会学（学校現場の問題を社会学で見る）",
-     "departments_with_it": 1,
+     "concept": "intl-education",
+     "label": "国際教育学・国際教育開発学",
+     "departments_with_it": 2,
+     "from": "required"
+    },
+    {
+     "concept": "edu-foundations",
+     "label": "教育学の基礎領域（教育学・教育心理・教育社会・教育史・教育哲学）を全員が学ぶ",
+     "departments_with_it": 3,
      "from": "required"
     }
    ],
    "weak_features": [],
    "standard_type": false,
-   "shared_with_some": [
-    {
-     "concept": "edu-foundations",
-     "label": "教育学の基礎領域（教育学・教育心理・教育社会・教育史・教育哲学）を全員が学ぶ",
-     "departments_with_it": 3
-    }
-   ]
+   "shared_with_some": []
   },
   {
    "university": "aoyama",
@@ -157,27 +236,51 @@
      "from": "required"
     },
     {
-     "concept": "research-methods-edu",
-     "label": "教育学研究法・調査実習",
-     "departments_with_it": 2,
-     "from": "required"
-    },
-    {
      "concept": "seminar-4years",
      "label": "1年から4年まで演習（ゼミ）が続く",
      "departments_with_it": 2,
      "from": "required"
     },
     {
+     "concept": "edu-foundations",
+     "label": "教育学の基礎領域（教育学・教育心理・教育社会・教育史・教育哲学）を全員が学ぶ",
+     "departments_with_it": 3,
+     "from": "required"
+    },
+    {
+     "concept": "research-methods-edu",
+     "label": "教育学研究法・調査実習",
+     "departments_with_it": 4,
+     "from": "required"
+    },
+    {
      "concept": "clinical-edu",
      "label": "臨床教育と相談の心理学",
-     "departments_with_it": 1,
+     "departments_with_it": 2,
      "from": "core"
     },
     {
      "concept": "media-edu",
      "label": "教育とメディア・学校図書館",
-     "departments_with_it": 1,
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "edu-thought",
+     "label": "教育哲学・教育史",
+     "departments_with_it": 5,
+     "from": "core"
+    },
+    {
+     "concept": "lifelong-learning",
+     "label": "生涯学習・社会教育",
+     "departments_with_it": 5,
+     "from": "core"
+    },
+    {
+     "concept": "edu-society",
+     "label": "教育社会学・教育政策",
+     "departments_with_it": 6,
      "from": "core"
     }
    ],
@@ -185,39 +288,19 @@
    "standard_type": false,
    "shared_with_some": [
     {
-     "concept": "edu-foundations",
-     "label": "教育学の基礎領域（教育学・教育心理・教育社会・教育史・教育哲学）を全員が学ぶ",
-     "departments_with_it": 3
-    },
-    {
-     "concept": "edu-thought",
-     "label": "教育哲学・教育史",
-     "departments_with_it": 3
-    },
-    {
-     "concept": "lifelong-learning",
-     "label": "生涯学習・社会教育",
-     "departments_with_it": 3
+     "concept": "intl-education",
+     "label": "国際教育学・国際教育開発学",
+     "departments_with_it": 8
     },
     {
      "concept": "special-needs",
      "label": "特別支援教育",
-     "departments_with_it": 3
-    },
-    {
-     "concept": "edu-society",
-     "label": "教育社会学・教育政策",
-     "departments_with_it": 4
+     "departments_with_it": 8
     },
     {
      "concept": "elementary-teacher",
      "label": "小学校教員養成（初等教育）が学科の柱",
-     "departments_with_it": 4
-    },
-    {
-     "concept": "intl-education",
-     "label": "国際教育学・国際教育開発学",
-     "departments_with_it": 6
+     "departments_with_it": 10
     }
    ]
   },
@@ -239,9 +322,9 @@
    "source_url": "https://www.rikkyo.ac.jp/about/disclosure/educational_policy/qo9edr000000e4pn-att/arts_department_08.pdf",
    "features": [
     {
-     "concept": "elementary-teacher",
-     "label": "小学校教員養成（初等教育）が学科の柱",
-     "departments_with_it": 2,
+     "concept": "edu-foundations",
+     "label": "教育学の基礎領域（教育学・教育心理・教育社会・教育史・教育哲学）を全員が学ぶ",
+     "departments_with_it": 3,
      "from": "required"
     }
    ],
@@ -249,9 +332,9 @@
    "standard_type": false,
    "shared_with_some": [
     {
-     "concept": "edu-foundations",
-     "label": "教育学の基礎領域（教育学・教育心理・教育社会・教育史・教育哲学）を全員が学ぶ",
-     "departments_with_it": 3
+     "concept": "elementary-teacher",
+     "label": "小学校教員養成（初等教育）が学科の柱",
+     "departments_with_it": 7
     }
    ]
   },
@@ -292,11 +375,6 @@
      "departments_with_it": 1
     },
     {
-     "concept": "career-studies",
-     "label": "キャリア（生き方）を学問として学ぶ",
-     "departments_with_it": 1
-    },
-    {
      "concept": "edu-society",
      "label": "教育社会学・教育政策",
      "departments_with_it": 1
@@ -312,6 +390,11 @@
      "departments_with_it": 1
     },
     {
+     "concept": "career-studies",
+     "label": "キャリア（生き方）を学問として学ぶ",
+     "departments_with_it": 2
+    },
+    {
      "concept": "experiential-learning",
      "label": "就業・海外などの体験学習",
      "departments_with_it": 2
@@ -319,7 +402,12 @@
     {
      "concept": "lifelong-learning",
      "label": "生涯学習・社会教育",
-     "departments_with_it": 2
+     "departments_with_it": 3
+    },
+    {
+     "concept": "courses-tracks",
+     "label": "専修・コースに分かれて学ぶ",
+     "departments_with_it": 4
     }
    ],
    "standard_type": true,
@@ -358,15 +446,27 @@
      "from": "required"
     },
     {
-     "concept": "elementary-teacher",
-     "label": "小学校教員養成（初等教育）が学科の柱",
-     "departments_with_it": 2,
-     "from": "required"
-    },
-    {
      "concept": "env-edu",
      "label": "環境教育・国際理解・ボランティア学習",
-     "departments_with_it": 1,
+     "departments_with_it": 3,
+     "from": "core"
+    },
+    {
+     "concept": "lesson-study",
+     "label": "授業研究・教育方法",
+     "departments_with_it": 5,
+     "from": "core"
+    },
+    {
+     "concept": "lifelong-learning",
+     "label": "生涯学習・社会教育",
+     "departments_with_it": 5,
+     "from": "core"
+    },
+    {
+     "concept": "edu-society",
+     "label": "教育社会学・教育政策",
+     "departments_with_it": 6,
      "from": "core"
     }
    ],
@@ -374,29 +474,19 @@
    "standard_type": false,
    "shared_with_some": [
     {
-     "concept": "lesson-study",
-     "label": "授業研究・教育方法",
-     "departments_with_it": 3
-    },
-    {
-     "concept": "lifelong-learning",
-     "label": "生涯学習・社会教育",
-     "departments_with_it": 3
-    },
-    {
-     "concept": "special-needs",
-     "label": "特別支援教育",
-     "departments_with_it": 3
-    },
-    {
-     "concept": "edu-society",
-     "label": "教育社会学・教育政策",
-     "departments_with_it": 4
+     "concept": "elementary-teacher",
+     "label": "小学校教員養成（初等教育）が学科の柱",
+     "departments_with_it": 7
     },
     {
      "concept": "intl-education",
      "label": "国際教育学・国際教育開発学",
-     "departments_with_it": 6
+     "departments_with_it": 8
+    },
+    {
+     "concept": "special-needs",
+     "label": "特別支援教育",
+     "departments_with_it": 8
     }
    ]
   },
@@ -436,15 +526,15 @@
    "core_source": "開講科目一覧の専門科目",
    "features": [
     {
-     "concept": "research-methods-edu",
-     "label": "教育学研究法・調査実習",
+     "concept": "seminar-4years",
+     "label": "1年から4年まで演習（ゼミ）が続く",
      "departments_with_it": 2,
      "from": "required"
     },
     {
-     "concept": "seminar-4years",
-     "label": "1年から4年まで演習（ゼミ）が続く",
-     "departments_with_it": 2,
+     "concept": "research-methods-edu",
+     "label": "教育学研究法・調査実習",
+     "departments_with_it": 4,
      "from": "required"
     },
     {
@@ -458,6 +548,30 @@
      "label": "女性教育の歴史と現在",
      "departments_with_it": 1,
      "from": "core"
+    },
+    {
+     "concept": "edu-thought",
+     "label": "教育哲学・教育史",
+     "departments_with_it": 5,
+     "from": "core"
+    },
+    {
+     "concept": "lesson-study",
+     "label": "授業研究・教育方法",
+     "departments_with_it": 5,
+     "from": "core"
+    },
+    {
+     "concept": "lifelong-learning",
+     "label": "生涯学習・社会教育",
+     "departments_with_it": 5,
+     "from": "core"
+    },
+    {
+     "concept": "edu-society",
+     "label": "教育社会学・教育政策",
+     "departments_with_it": 6,
+     "from": "core"
     }
    ],
    "weak_features": [
@@ -470,44 +584,24 @@
    "standard_type": false,
    "shared_with_some": [
     {
-     "concept": "edu-thought",
-     "label": "教育哲学・教育史",
-     "departments_with_it": 3
-    },
-    {
-     "concept": "lesson-study",
-     "label": "授業研究・教育方法",
-     "departments_with_it": 3
-    },
-    {
-     "concept": "lifelong-learning",
-     "label": "生涯学習・社会教育",
-     "departments_with_it": 3
-    },
-    {
-     "concept": "special-needs",
-     "label": "特別支援教育",
-     "departments_with_it": 3
-    },
-    {
-     "concept": "edu-society",
-     "label": "教育社会学・教育政策",
-     "departments_with_it": 4
-    },
-    {
-     "concept": "elementary-teacher",
-     "label": "小学校教員養成（初等教育）が学科の柱",
-     "departments_with_it": 4
-    },
-    {
      "concept": "edu-foundations",
      "label": "教育学の基礎領域（教育学・教育心理・教育社会・教育史・教育哲学）を全員が学ぶ",
-     "departments_with_it": 6
+     "departments_with_it": 7
     },
     {
      "concept": "intl-education",
      "label": "国際教育学・国際教育開発学",
-     "departments_with_it": 6
+     "departments_with_it": 8
+    },
+    {
+     "concept": "special-needs",
+     "label": "特別支援教育",
+     "departments_with_it": 8
+    },
+    {
+     "concept": "elementary-teacher",
+     "label": "小学校教員養成（初等教育）が学科の柱",
+     "departments_with_it": 10
     }
    ]
   },
@@ -535,19 +629,19 @@
    "features": [],
    "weak_features": [
     {
+     "concept": "children-culture",
+     "label": "児童文化・児童文学・絵本",
+     "departments_with_it": 2
+    },
+    {
      "concept": "childcare-training",
      "label": "保育士・幼稚園教諭の養成（保育実習）",
-     "departments_with_it": 1
+     "departments_with_it": 3
     },
     {
      "concept": "child-studies",
      "label": "児童学（発達・社会臨床・創造文化）",
-     "departments_with_it": 2
-    },
-    {
-     "concept": "children-culture",
-     "label": "児童文化・児童文学・絵本",
-     "departments_with_it": 2
+     "departments_with_it": 5
     }
    ],
    "standard_type": true,
@@ -573,14 +667,14 @@
    "features": [],
    "weak_features": [
     {
-     "concept": "child-studies",
-     "label": "児童学（発達・社会臨床・創造文化）",
-     "departments_with_it": 2
-    },
-    {
      "concept": "children-culture",
      "label": "児童文化・児童文学・絵本",
      "departments_with_it": 2
+    },
+    {
+     "concept": "child-studies",
+     "label": "児童学（発達・社会臨床・創造文化）",
+     "departments_with_it": 5
     }
    ],
    "standard_type": true,
@@ -622,40 +716,43 @@
     {
      "concept": "body-edu",
      "label": "身体教育学",
-     "departments_with_it": 1,
+     "departments_with_it": 2,
      "from": "core"
     },
     {
      "concept": "edu-psych",
      "label": "教育心理学・発達",
-     "departments_with_it": 1,
+     "departments_with_it": 3,
+     "from": "core"
+    },
+    {
+     "concept": "edu-thought",
+     "label": "教育哲学・教育史",
+     "departments_with_it": 5,
+     "from": "core"
+    },
+    {
+     "concept": "lesson-study",
+     "label": "授業研究・教育方法",
+     "departments_with_it": 5,
+     "from": "core"
+    },
+    {
+     "concept": "edu-society",
+     "label": "教育社会学・教育政策",
+     "departments_with_it": 6,
+     "from": "core"
+    },
+    {
+     "concept": "research-methods-edu",
+     "label": "教育学研究法・調査実習",
+     "departments_with_it": 6,
      "from": "core"
     }
    ],
    "weak_features": [],
    "standard_type": false,
-   "shared_with_some": [
-    {
-     "concept": "edu-thought",
-     "label": "教育哲学・教育史",
-     "departments_with_it": 3
-    },
-    {
-     "concept": "lesson-study",
-     "label": "授業研究・教育方法",
-     "departments_with_it": 3
-    },
-    {
-     "concept": "research-methods-edu",
-     "label": "教育学研究法・調査実習",
-     "departments_with_it": 3
-    },
-    {
-     "concept": "edu-society",
-     "label": "教育社会学・教育政策",
-     "departments_with_it": 4
-    }
-   ]
+   "shared_with_some": []
   },
   {
    "university": "icu",
@@ -676,18 +773,24 @@
    "note": "ICUの学科はアーツ・サイエンス学科の1つで、これは学科ではなくメジャー（専修分野）。2年次末までに選ぶ。必修は全学共通のものをタグにし、メジャーの分野（メジャー紹介ページ）を弱いタグにした。",
    "source_url": "https://www.icu.ac.jp/academics/undergraduate/major/major19/index.html",
    "features": [],
-   "weak_features": [],
+   "weak_features": [
+    {
+     "concept": "intl-education",
+     "label": "国際教育学・国際教育開発学",
+     "departments_with_it": 5
+    }
+   ],
    "standard_type": true,
    "shared_with_some": [
     {
      "concept": "edu-foundations",
      "label": "教育学の基礎領域（教育学・教育心理・教育社会・教育史・教育哲学）を全員が学ぶ",
-     "departments_with_it": 6
+     "departments_with_it": 7
     },
     {
      "concept": "intl-education",
      "label": "国際教育学・国際教育開発学",
-     "departments_with_it": 6
+     "departments_with_it": 8
     }
    ]
   },
@@ -710,43 +813,2089 @@
    "note": "ICUの学科はアーツ・サイエンス学科の1つで、これは学科ではなくメジャー（専修分野）。2年次末までに選ぶ。必修は全学共通のものをタグにし、メジャーの分野（メジャー紹介ページ）を弱いタグにした。",
    "source_url": "https://www.icu.ac.jp/academics/undergraduate/major/major21/index.html",
    "features": [],
-   "weak_features": [],
+   "weak_features": [
+    {
+     "concept": "intl-education",
+     "label": "国際教育学・国際教育開発学",
+     "departments_with_it": 5
+    }
+   ],
    "standard_type": true,
    "shared_with_some": [
     {
      "concept": "edu-foundations",
      "label": "教育学の基礎領域（教育学・教育心理・教育社会・教育史・教育哲学）を全員が学ぶ",
-     "departments_with_it": 6
+     "departments_with_it": 7
     },
     {
      "concept": "intl-education",
      "label": "国際教育学・国際教育開発学",
-     "departments_with_it": 6
+     "departments_with_it": 8
     }
    ]
+  },
+  {
+   "university": "tsukuba",
+   "faculty": "人間学群",
+   "department": "教育学類",
+   "year": 2026,
+   "required": [
+    "専門基礎（必修）: 学校の経営・制度・社会、障害科学Ⅰ又はⅡ、キャリアデザイン入門、教育学研究法A・B、教育インターンシップ基礎論・実践演習、教育学実践演習"
+   ],
+   "tags": [
+    "research-methods-edu",
+    "school-management",
+    "special-needs",
+    "career-studies",
+    "teaching-practice"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.tsukuba.ac.jp/education/ug-courses-directory/2026/pdf/5-2.pdf",
+   "core_tags": [
+    "edu-thought",
+    "lesson-study",
+    "lifelong-learning",
+    "intl-education",
+    "edu-society",
+    "elementary-teacher"
+   ],
+   "core_source": "開設授業科目一覧2026の専門科目・専門基礎科目",
+   "features": [
+    {
+     "concept": "career-studies",
+     "label": "キャリア（生き方）を学問として学ぶ",
+     "departments_with_it": 1,
+     "from": "required"
+    },
+    {
+     "concept": "school-management",
+     "label": "教育制度・学校経営",
+     "departments_with_it": 1,
+     "from": "required"
+    },
+    {
+     "concept": "special-needs",
+     "label": "特別支援教育",
+     "departments_with_it": 3,
+     "from": "required"
+    },
+    {
+     "concept": "research-methods-edu",
+     "label": "教育学研究法・調査実習",
+     "departments_with_it": 4,
+     "from": "required"
+    },
+    {
+     "concept": "edu-thought",
+     "label": "教育哲学・教育史",
+     "departments_with_it": 5,
+     "from": "core"
+    },
+    {
+     "concept": "lesson-study",
+     "label": "授業研究・教育方法",
+     "departments_with_it": 5,
+     "from": "core"
+    },
+    {
+     "concept": "lifelong-learning",
+     "label": "生涯学習・社会教育",
+     "departments_with_it": 5,
+     "from": "core"
+    },
+    {
+     "concept": "edu-society",
+     "label": "教育社会学・教育政策",
+     "departments_with_it": 6,
+     "from": "core"
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "intl-education",
+     "label": "国際教育学・国際教育開発学",
+     "departments_with_it": 8
+    },
+    {
+     "concept": "elementary-teacher",
+     "label": "小学校教員養成（初等教育）が学科の柱",
+     "departments_with_it": 10
+    }
+   ]
+  },
+  {
+   "university": "tsukuba",
+   "faculty": "人間学群",
+   "department": "障害科学類",
+   "year": 2026,
+   "required": [
+    "専門基礎（必修）: 障害原理論Ⅰ、障害者福祉論Ⅰ・Ⅱ、障害者教育基礎理論Ⅰ・Ⅱ、障害科学実践入門、障害科学セミナー、心理学統計法Ⅰ、障害科学研究法入門・実習"
+   ],
+   "tags": [
+    "special-needs",
+    "disability-welfare",
+    "research-methods-edu",
+    "psych-stats"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.tsukuba.ac.jp/education/ug-courses-directory/2026/pdf/5-2.pdf",
+   "core_tags": [
+    "vision-disability",
+    "hearing-language",
+    "intellectual-physical",
+    "developmental-disability"
+   ],
+   "core_source": "開設授業科目一覧2026の専門科目・専門基礎科目",
+   "features": [
+    {
+     "concept": "disability-welfare",
+     "label": "障害者福祉とソーシャルワーク",
+     "departments_with_it": 1,
+     "from": "required"
+    },
+    {
+     "concept": "psych-stats",
+     "label": "心理学統計法",
+     "departments_with_it": 1,
+     "from": "required"
+    },
+    {
+     "concept": "special-needs",
+     "label": "特別支援教育",
+     "departments_with_it": 3,
+     "from": "required"
+    },
+    {
+     "concept": "research-methods-edu",
+     "label": "教育学研究法・調査実習",
+     "departments_with_it": 4,
+     "from": "required"
+    },
+    {
+     "concept": "developmental-disability",
+     "label": "発達障害・学習障害の理解と支援",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "hearing-language",
+     "label": "聴覚障害・言語障害の理解と指導",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "vision-disability",
+     "label": "視覚障害の教育と点字",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "intellectual-physical",
+     "label": "知的障害・肢体不自由・病弱の子の教育",
+     "departments_with_it": 3,
+     "from": "core"
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": []
+  },
+  {
+   "university": "chiba",
+   "faculty": "教育学部",
+   "department": "学校教員養成課程（小学校コース）",
+   "year": 2026,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "公開資料に必修・選択の区別がないため、カリキュラム・ツリー2026の専門科目から主な分野を挙げた",
+   "source_url": "https://www.chiba-u.ac.jp/academics/files/pdf/2026_u_04.pdf",
+   "weak_tags": [
+    "subject-pedagogy",
+    "teaching-practice",
+    "elementary-teacher",
+    "special-needs",
+    "lesson-study",
+    "edu-foundations"
+   ],
+   "features": [],
+   "weak_features": [
+    {
+     "concept": "lesson-study",
+     "label": "授業研究・教育方法",
+     "departments_with_it": 1
+    }
+   ],
+   "standard_type": true,
+   "shared_with_some": []
+  },
+  {
+   "university": "chiba",
+   "faculty": "教育学部",
+   "department": "学校教員養成課程（中学校コース）",
+   "year": 2026,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "公開資料に必修・選択の区別がないため、カリキュラム・ツリー2026の専門科目から主な分野を挙げた",
+   "source_url": "https://www.chiba-u.ac.jp/academics/files/pdf/2026_u_04.pdf",
+   "weak_tags": [
+    "japanese-subject",
+    "social-subject",
+    "math-subject",
+    "science-subject",
+    "tech-making",
+    "subject-pedagogy",
+    "teaching-practice"
+   ],
+   "features": [],
+   "weak_features": [
+    {
+     "concept": "science-subject",
+     "label": "理科の専門（物理・化学・生物・地学の実験）",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "social-subject",
+     "label": "社会科の専門（歴史・地理・公民）",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "tech-making",
+     "label": "ものづくり技術（木材・金属加工、電気、栽培）",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "japanese-subject",
+     "label": "国語の専門（日本語学・日本文学・漢文）",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "math-subject",
+     "label": "数学の専門（代数・幾何・解析・確率）",
+     "departments_with_it": 4
+    }
+   ],
+   "standard_type": true,
+   "shared_with_some": []
+  },
+  {
+   "university": "chiba",
+   "faculty": "教育学部",
+   "department": "学校教員養成課程（小中専門教科コース）",
+   "year": 2026,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "公開資料に必修・選択の区別がないため、カリキュラム・ツリー2026の専門科目から主な分野を挙げた",
+   "source_url": "https://www.chiba-u.ac.jp/academics/files/pdf/2026_u_04.pdf",
+   "weak_tags": [
+    "music-subject",
+    "art-subject",
+    "pe-subject",
+    "home-economics",
+    "subject-pedagogy",
+    "teaching-practice",
+    "elementary-teacher"
+   ],
+   "features": [],
+   "weak_features": [
+    {
+     "concept": "art-subject",
+     "label": "美術の専門（絵画・彫刻・デザイン・工芸）",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "home-economics",
+     "label": "家庭科の専門（食物・被服・住居・家族）",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "music-subject",
+     "label": "音楽の専門（声楽・器楽・作曲・指揮）",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "pe-subject",
+     "label": "体育の実技（陸上・水泳・器械運動・球技・武道）",
+     "departments_with_it": 3
+    }
+   ],
+   "standard_type": true,
+   "shared_with_some": []
+  },
+  {
+   "university": "chiba",
+   "faculty": "教育学部",
+   "department": "学校教員養成課程（英語教育コース）",
+   "year": 2026,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "公開資料に必修・選択の区別がないため、カリキュラム・ツリー2026の専門科目から主な分野を挙げた",
+   "source_url": "https://www.chiba-u.ac.jp/academics/files/pdf/2026_u_04.pdf",
+   "weak_tags": [
+    "english-subject",
+    "intl-education",
+    "subject-pedagogy",
+    "teaching-practice",
+    "special-needs"
+   ],
+   "features": [],
+   "weak_features": [
+    {
+     "concept": "english-subject",
+     "label": "英語の専門（英語学・英米文学・英語音声）",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "intl-education",
+     "label": "国際教育学・国際教育開発学",
+     "departments_with_it": 5
+    }
+   ],
+   "standard_type": true,
+   "shared_with_some": []
+  },
+  {
+   "university": "chiba",
+   "faculty": "教育学部",
+   "department": "学校教員養成課程（特別支援教育コース）",
+   "year": 2026,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "公開資料に必修・選択の区別がないため、カリキュラム・ツリー2026の専門科目から主な分野を挙げた",
+   "source_url": "https://www.chiba-u.ac.jp/academics/files/pdf/2026_u_04.pdf",
+   "weak_tags": [
+    "special-needs",
+    "developmental-disability",
+    "intellectual-physical",
+    "subject-pedagogy",
+    "teaching-practice"
+   ],
+   "features": [],
+   "weak_features": [
+    {
+     "concept": "developmental-disability",
+     "label": "発達障害・学習障害の理解と支援",
+     "departments_with_it": 2
+    },
+    {
+     "concept": "intellectual-physical",
+     "label": "知的障害・肢体不自由・病弱の子の教育",
+     "departments_with_it": 2
+    }
+   ],
+   "standard_type": true,
+   "shared_with_some": []
+  },
+  {
+   "university": "chiba",
+   "faculty": "教育学部",
+   "department": "学校教員養成課程（乳幼児教育コース）",
+   "year": 2026,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "公開資料に必修・選択の区別がないため、カリキュラム・ツリー2026の専門科目から主な分野を挙げた",
+   "source_url": "https://www.chiba-u.ac.jp/academics/files/pdf/2026_u_04.pdf",
+   "weak_tags": [
+    "childcare-training",
+    "child-studies",
+    "edu-psych",
+    "teaching-practice",
+    "special-needs"
+   ],
+   "features": [],
+   "weak_features": [
+    {
+     "concept": "childcare-training",
+     "label": "保育士・幼稚園教諭の養成（保育実習）",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "edu-psych",
+     "label": "教育心理学・発達",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "child-studies",
+     "label": "児童学（発達・社会臨床・創造文化）",
+     "departments_with_it": 5
+    }
+   ],
+   "standard_type": true,
+   "shared_with_some": []
+  },
+  {
+   "university": "chiba",
+   "faculty": "教育学部",
+   "department": "学校教員養成課程（養護教諭コース）",
+   "year": 2026,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "公開資料に必修・選択の区別がないため、カリキュラム・ツリー2026の専門科目から主な分野を挙げた",
+   "source_url": "https://www.chiba-u.ac.jp/academics/files/pdf/2026_u_04.pdf",
+   "weak_tags": [
+    "school-nursing",
+    "school-health",
+    "health-counseling",
+    "teaching-practice",
+    "special-needs"
+   ],
+   "features": [],
+   "weak_features": [
+    {
+     "concept": "health-counseling",
+     "label": "健康相談活動",
+     "departments_with_it": 2
+    },
+    {
+     "concept": "school-nursing",
+     "label": "養護学・学校看護と救急処置",
+     "departments_with_it": 2
+    },
+    {
+     "concept": "school-health",
+     "label": "学校保健・健康教育",
+     "departments_with_it": 3
+    }
+   ],
+   "standard_type": true,
+   "shared_with_some": []
+  },
+  {
+   "university": "gakugei",
+   "faculty": "教育学部",
+   "department": "初等教育専攻（教科コース）",
+   "year": 2026,
+   "required": [
+    "教育内容科目・必修科目（各コース）: 教科のカリキュラム論・教材論、教科の概論・基礎",
+    "初等○○科教育法（10教科20単位）、教育実習",
+    "国語・社会・数学・理科・音楽・美術・保健体育・家庭・英語・ものづくり技術の10コース"
+   ],
+   "tags": [
+    "elementary-teacher",
+    "subject-pedagogy",
+    "teaching-practice",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www2.u-gakugei.ac.jp/~syllabus/wp-content/uploads/2026/10/2026StudyGuide_edu202610.pdf",
+   "core_tags": [
+    "japanese-subject",
+    "social-subject",
+    "math-subject",
+    "science-subject",
+    "music-subject",
+    "art-subject",
+    "pe-subject",
+    "home-economics",
+    "english-subject"
+   ],
+   "core_source": "スタディガイド2026の選択科目",
+   "features": [
+    {
+     "concept": "art-subject",
+     "label": "美術の専門（絵画・彫刻・デザイン・工芸）",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "english-subject",
+     "label": "英語の専門（英語学・英米文学・英語音声）",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "home-economics",
+     "label": "家庭科の専門（食物・被服・住居・家族）",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "pe-subject",
+     "label": "体育の実技（陸上・水泳・器械運動・球技・武道）",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "science-subject",
+     "label": "理科の専門（物理・化学・生物・地学の実験）",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "social-subject",
+     "label": "社会科の専門（歴史・地理・公民）",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "japanese-subject",
+     "label": "国語の専門（日本語学・日本文学・漢文）",
+     "departments_with_it": 3,
+     "from": "core"
+    },
+    {
+     "concept": "math-subject",
+     "label": "数学の専門（代数・幾何・解析・確率）",
+     "departments_with_it": 3,
+     "from": "core"
+    },
+    {
+     "concept": "music-subject",
+     "label": "音楽の専門（声楽・器楽・作曲・指揮）",
+     "departments_with_it": 3,
+     "from": "core"
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "elementary-teacher",
+     "label": "小学校教員養成（初等教育）が学科の柱",
+     "departments_with_it": 7
+    },
+    {
+     "concept": "subject-pedagogy",
+     "label": "各教科の指導法（教科教育法）",
+     "departments_with_it": 17
+    }
+   ]
+  },
+  {
+   "university": "gakugei",
+   "faculty": "教育学部",
+   "department": "初等教育専攻（学校教育プログラム）",
+   "year": 2026,
+   "required": [
+    "教育実践概論A〜D、初等○○科教育法（10教科20単位）、教育実習、卒業研究"
+   ],
+   "tags": [
+    "elementary-teacher",
+    "subject-pedagogy",
+    "teaching-practice",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www2.u-gakugei.ac.jp/~syllabus/wp-content/uploads/2026/10/2026StudyGuide_edu202610.pdf",
+   "core_tags": [
+    "edu-foundations",
+    "lesson-study",
+    "edu-thought",
+    "edu-society",
+    "research-methods-edu",
+    "school-management"
+   ],
+   "core_source": "スタディガイド2026の選択科目",
+   "features": [
+    {
+     "concept": "school-management",
+     "label": "教育制度・学校経営",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "edu-thought",
+     "label": "教育哲学・教育史",
+     "departments_with_it": 5,
+     "from": "core"
+    },
+    {
+     "concept": "lesson-study",
+     "label": "授業研究・教育方法",
+     "departments_with_it": 5,
+     "from": "core"
+    },
+    {
+     "concept": "edu-society",
+     "label": "教育社会学・教育政策",
+     "departments_with_it": 6,
+     "from": "core"
+    },
+    {
+     "concept": "research-methods-edu",
+     "label": "教育学研究法・調査実習",
+     "departments_with_it": 6,
+     "from": "core"
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "elementary-teacher",
+     "label": "小学校教員養成（初等教育）が学科の柱",
+     "departments_with_it": 7
+    },
+    {
+     "concept": "subject-pedagogy",
+     "label": "各教科の指導法（教科教育法）",
+     "departments_with_it": 17
+    },
+    {
+     "concept": "edu-foundations",
+     "label": "教育学の基礎領域（教育学・教育心理・教育社会・教育史・教育哲学）を全員が学ぶ",
+     "departments_with_it": 7
+    }
+   ]
+  },
+  {
+   "university": "gakugei",
+   "faculty": "教育学部",
+   "department": "初等教育専攻（学校心理プログラム）",
+   "year": 2026,
+   "required": [
+    "教育実践概論A〜D、初等○○科教育法（10教科20単位）、教育実習、卒業研究"
+   ],
+   "tags": [
+    "elementary-teacher",
+    "subject-pedagogy",
+    "teaching-practice",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www2.u-gakugei.ac.jp/~syllabus/wp-content/uploads/2026/10/2026StudyGuide_edu202610.pdf",
+   "core_tags": [
+    "edu-psych",
+    "edu-psych-lab",
+    "clinical-edu",
+    "psych-stats"
+   ],
+   "core_source": "スタディガイド2026の選択科目",
+   "features": [
+    {
+     "concept": "edu-psych-lab",
+     "label": "心理学実験演習",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "clinical-edu",
+     "label": "臨床教育と相談の心理学",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "psych-stats",
+     "label": "心理学統計法",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "edu-psych",
+     "label": "教育心理学・発達",
+     "departments_with_it": 3,
+     "from": "core"
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "elementary-teacher",
+     "label": "小学校教員養成（初等教育）が学科の柱",
+     "departments_with_it": 7
+    },
+    {
+     "concept": "subject-pedagogy",
+     "label": "各教科の指導法（教科教育法）",
+     "departments_with_it": 17
+    }
+   ]
+  },
+  {
+   "university": "gakugei",
+   "faculty": "教育学部",
+   "department": "初等教育専攻（国際教育プログラム）",
+   "year": 2026,
+   "required": [
+    "国際教育基本文献講読、国際教育フィールド研究Ⅰ・Ⅱ、教育実践概論A〜D、初等○○科教育法（10教科20単位）、教育実習、卒業研究"
+   ],
+   "tags": [
+    "elementary-teacher",
+    "subject-pedagogy",
+    "teaching-practice",
+    "intl-education",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www2.u-gakugei.ac.jp/~syllabus/wp-content/uploads/2026/10/2026StudyGuide_edu202610.pdf",
+   "core_tags": [
+    "japanese-l2",
+    "intercultural",
+    "env-edu"
+   ],
+   "core_source": "スタディガイド2026の選択科目",
+   "features": [
+    {
+     "concept": "intl-education",
+     "label": "国際教育学・国際教育開発学",
+     "departments_with_it": 2,
+     "from": "required"
+    },
+    {
+     "concept": "intercultural",
+     "label": "異文化コミュニケーション",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "japanese-l2",
+     "label": "日本語を第二言語として教える",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "env-edu",
+     "label": "環境教育・国際理解・ボランティア学習",
+     "departments_with_it": 3,
+     "from": "core"
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "elementary-teacher",
+     "label": "小学校教員養成（初等教育）が学科の柱",
+     "departments_with_it": 7
+    },
+    {
+     "concept": "subject-pedagogy",
+     "label": "各教科の指導法（教科教育法）",
+     "departments_with_it": 17
+    }
+   ]
+  },
+  {
+   "university": "gakugei",
+   "faculty": "教育学部",
+   "department": "初等教育専攻（環境教育プログラム）",
+   "year": 2026,
+   "required": [
+    "教育実践概論A〜D、初等○○科教育法（10教科20単位）、教育実習、卒業研究"
+   ],
+   "tags": [
+    "elementary-teacher",
+    "subject-pedagogy",
+    "teaching-practice",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www2.u-gakugei.ac.jp/~syllabus/wp-content/uploads/2026/10/2026StudyGuide_edu202610.pdf",
+   "core_tags": [
+    "env-edu",
+    "nature-social-experience",
+    "ecology-evolution",
+    "field-work"
+   ],
+   "core_source": "スタディガイド2026の選択科目",
+   "features": [
+    {
+     "concept": "ecology-evolution",
+     "label": "生態学・進化・多様性",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "field-work",
+     "label": "野外調査・実習",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "nature-social-experience",
+     "label": "自然体験実習・社会体験実習",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "env-edu",
+     "label": "環境教育・国際理解・ボランティア学習",
+     "departments_with_it": 3,
+     "from": "core"
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "elementary-teacher",
+     "label": "小学校教員養成（初等教育）が学科の柱",
+     "departments_with_it": 7
+    },
+    {
+     "concept": "subject-pedagogy",
+     "label": "各教科の指導法（教科教育法）",
+     "departments_with_it": 17
+    }
+   ]
+  },
+  {
+   "university": "gakugei",
+   "faculty": "教育学部",
+   "department": "初等教育専攻（幼児教育コース）",
+   "year": 2026,
+   "required": [
+    "必修: 乳児保育Ⅰ、保育原理、子ども家庭支援の心理学、保育内容総論、乳幼児心理学、幼児の健康指導研究、保育者論、幼児教育学",
+    "領域に関する専門的事項: 幼児と健康・人間関係・環境・言葉・表現"
+   ],
+   "tags": [
+    "childcare-training",
+    "child-studies",
+    "edu-psych",
+    "teaching-practice",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www2.u-gakugei.ac.jp/~syllabus/wp-content/uploads/2026/10/2026StudyGuide_edu202610.pdf",
+   "core_tags": [
+    "children-culture",
+    "special-needs",
+    "music-subject"
+   ],
+   "core_source": "スタディガイド2026の選択科目",
+   "features": [
+    {
+     "concept": "childcare-training",
+     "label": "保育士・幼稚園教諭の養成（保育実習）",
+     "departments_with_it": 1,
+     "from": "required"
+    },
+    {
+     "concept": "edu-psych",
+     "label": "教育心理学・発達",
+     "departments_with_it": 1,
+     "from": "required"
+    },
+    {
+     "concept": "child-studies",
+     "label": "児童学（発達・社会臨床・創造文化）",
+     "departments_with_it": 2,
+     "from": "required"
+    },
+    {
+     "concept": "children-culture",
+     "label": "児童文化・児童文学・絵本",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "music-subject",
+     "label": "音楽の専門（声楽・器楽・作曲・指揮）",
+     "departments_with_it": 3,
+     "from": "core"
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "special-needs",
+     "label": "特別支援教育",
+     "departments_with_it": 8
+    }
+   ]
+  },
+  {
+   "university": "gakugei",
+   "faculty": "教育学部",
+   "department": "中等教育専攻（国語コース）",
+   "year": 2026,
+   "required": [
+    "必修: 日本語学概論、日本文学概論（古典・近代）、日本文学史、中国古典文学概論、中国古典文献概論、国語科の教材論・カリキュラム論、教育実習、卒業研究"
+   ],
+   "tags": [
+    "japanese-subject",
+    "subject-pedagogy",
+    "teaching-practice",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www2.u-gakugei.ac.jp/~syllabus/wp-content/uploads/2026/10/2026StudyGuide_edu202610.pdf",
+   "core_tags": [
+    "japanese-linguistics",
+    "classical-lit",
+    "modern-lit",
+    "classical-chinese"
+   ],
+   "core_source": "スタディガイド2026の選択科目",
+   "features": [
+    {
+     "concept": "japanese-subject",
+     "label": "国語の専門（日本語学・日本文学・漢文）",
+     "departments_with_it": 2,
+     "from": "required"
+    },
+    {
+     "concept": "classical-chinese",
+     "label": "漢文学",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "classical-lit",
+     "label": "古典文学の基礎",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "japanese-linguistics",
+     "label": "日本語学（国語学）",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "modern-lit",
+     "label": "近代文学の基礎",
+     "departments_with_it": 1,
+     "from": "core"
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "subject-pedagogy",
+     "label": "各教科の指導法（教科教育法）",
+     "departments_with_it": 17
+    }
+   ]
+  },
+  {
+   "university": "gakugei",
+   "faculty": "教育学部",
+   "department": "中等教育専攻（社会コース）",
+   "year": 2026,
+   "required": [
+    "必修: 日本史・外国史概論、地理学概論、地誌学概論、自然環境、哲学・倫理学・宗教学概論、法学概論、政治学概論、社会学概論、経済学概論、社会科教材論・カリキュラム論、教育実習、卒業研究"
+   ],
+   "tags": [
+    "social-subject",
+    "subject-pedagogy",
+    "teaching-practice",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www2.u-gakugei.ac.jp/~syllabus/wp-content/uploads/2026/10/2026StudyGuide_edu202610.pdf",
+   "core_tags": [
+    "regional-history",
+    "geography-intro",
+    "philosophy",
+    "political-science",
+    "sociology"
+   ],
+   "core_source": "スタディガイド2026の選択科目",
+   "features": [
+    {
+     "concept": "social-subject",
+     "label": "社会科の専門（歴史・地理・公民）",
+     "departments_with_it": 1,
+     "from": "required"
+    },
+    {
+     "concept": "geography-intro",
+     "label": "地理学概論",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "philosophy",
+     "label": "哲学",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "political-science",
+     "label": "政治学の入門・原論",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "regional-history",
+     "label": "日本・アジア・欧米の歴史",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "sociology",
+     "label": "社会学",
+     "departments_with_it": 1,
+     "from": "core"
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "subject-pedagogy",
+     "label": "各教科の指導法（教科教育法）",
+     "departments_with_it": 17
+    }
+   ]
+  },
+  {
+   "university": "gakugei",
+   "faculty": "教育学部",
+   "department": "中等教育専攻（数学コース）",
+   "year": 2026,
+   "required": [
+    "必修: 解析学Ⅰ・Ⅱ、代数学Ⅰ・Ⅱ、幾何学Ⅰ・Ⅱ、確率・統計Ⅰ・Ⅱ、コンピュータ概論Ⅰ・Ⅱ、数学科教材論、数学カリキュラム論",
+    "微分・積分学、線形数学、教育実習、卒業研究"
+   ],
+   "tags": [
+    "math-subject",
+    "subject-pedagogy",
+    "teaching-practice",
+    "algebra",
+    "geometry",
+    "analysis",
+    "math-ed",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www2.u-gakugei.ac.jp/~syllabus/wp-content/uploads/2026/10/2026StudyGuide_edu202610.pdf",
+   "features": [
+    {
+     "concept": "algebra",
+     "label": "代数学（群・環・体）",
+     "departments_with_it": 1,
+     "from": "required"
+    },
+    {
+     "concept": "analysis",
+     "label": "解析学（複素関数・微分方程式）",
+     "departments_with_it": 1,
+     "from": "required"
+    },
+    {
+     "concept": "geometry",
+     "label": "幾何学",
+     "departments_with_it": 1,
+     "from": "required"
+    },
+    {
+     "concept": "math-ed",
+     "label": "数学教育",
+     "departments_with_it": 1,
+     "from": "required"
+    },
+    {
+     "concept": "math-subject",
+     "label": "数学の専門（代数・幾何・解析・確率）",
+     "departments_with_it": 2,
+     "from": "required"
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "subject-pedagogy",
+     "label": "各教科の指導法（教科教育法）",
+     "departments_with_it": 17
+    }
+   ]
+  },
+  {
+   "university": "gakugei",
+   "faculty": "教育学部",
+   "department": "中等教育専攻（理科コース）",
+   "year": 2026,
+   "required": [
+    "必修: 物理学・化学・生物学・地学の概論Ⅰ・Ⅱと実験、理科カリキュラム・教材開発基礎、教育実習、卒業研究"
+   ],
+   "tags": [
+    "science-subject",
+    "subject-pedagogy",
+    "teaching-practice",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www2.u-gakugei.ac.jp/~syllabus/wp-content/uploads/2026/10/2026StudyGuide_edu202610.pdf",
+   "core_tags": [
+    "quantum",
+    "organic-chem",
+    "ecology-evolution",
+    "earth-planet",
+    "field-work"
+   ],
+   "core_source": "スタディガイド2026の選択科目",
+   "features": [
+    {
+     "concept": "science-subject",
+     "label": "理科の専門（物理・化学・生物・地学の実験）",
+     "departments_with_it": 1,
+     "from": "required"
+    },
+    {
+     "concept": "earth-planet",
+     "label": "地球惑星科学",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "organic-chem",
+     "label": "有機化学",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "quantum",
+     "label": "量子力学",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "ecology-evolution",
+     "label": "生態学・進化・多様性",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "field-work",
+     "label": "野外調査・実習",
+     "departments_with_it": 2,
+     "from": "core"
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "subject-pedagogy",
+     "label": "各教科の指導法（教科教育法）",
+     "departments_with_it": 17
+    }
+   ]
+  },
+  {
+   "university": "gakugei",
+   "faculty": "教育学部",
+   "department": "中等教育専攻（音楽コース）",
+   "year": 2026,
+   "required": [
+    "必修: 基礎声楽実技、合唱、ソルフェージュ、基礎ピアノ実技、基礎管弦打実技、作曲法、指揮法、音楽学概論A〜C、音楽科カリキュラム論・教材論、教育実習、卒業研究"
+   ],
+   "tags": [
+    "music-subject",
+    "subject-pedagogy",
+    "teaching-practice",
+    "seminar-thesis",
+    "music-history"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www2.u-gakugei.ac.jp/~syllabus/wp-content/uploads/2026/10/2026StudyGuide_edu202610.pdf",
+   "core_tags": [
+    "world-music",
+    "music-performance"
+   ],
+   "core_source": "スタディガイド2026の選択科目",
+   "features": [
+    {
+     "concept": "music-history",
+     "label": "音楽史・音楽理論",
+     "departments_with_it": 1,
+     "from": "required"
+    },
+    {
+     "concept": "music-subject",
+     "label": "音楽の専門（声楽・器楽・作曲・指揮）",
+     "departments_with_it": 1,
+     "from": "required"
+    },
+    {
+     "concept": "music-performance",
+     "label": "声楽・ピアノの演奏",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "world-music",
+     "label": "和楽器・民族音楽",
+     "departments_with_it": 1,
+     "from": "core"
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "subject-pedagogy",
+     "label": "各教科の指導法（教科教育法）",
+     "departments_with_it": 17
+    }
+   ]
+  },
+  {
+   "university": "gakugei",
+   "faculty": "教育学部",
+   "department": "中等教育専攻（美術コース）",
+   "year": 2026,
+   "required": [
+    "必修: 絵画・彫刻・デザイン・工芸の基礎Ⅰ・Ⅱ、日本東洋美術史概論、西洋美術史概論、美学、美術科教材論・カリキュラム論、教育実習、卒業研究"
+   ],
+   "tags": [
+    "art-subject",
+    "subject-pedagogy",
+    "teaching-practice",
+    "art-history",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www2.u-gakugei.ac.jp/~syllabus/wp-content/uploads/2026/10/2026StudyGuide_edu202610.pdf",
+   "core_tags": [
+    "painting",
+    "sculpt",
+    "craft"
+   ],
+   "core_source": "スタディガイド2026の選択科目",
+   "features": [
+    {
+     "concept": "art-history",
+     "label": "美学美術史",
+     "departments_with_it": 1,
+     "from": "required"
+    },
+    {
+     "concept": "art-subject",
+     "label": "美術の専門（絵画・彫刻・デザイン・工芸）",
+     "departments_with_it": 1,
+     "from": "required"
+    },
+    {
+     "concept": "craft",
+     "label": "素材と道具のデザイン",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "painting",
+     "label": "絵画の構成と色彩",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "sculpt",
+     "label": "彫刻と立体造形",
+     "departments_with_it": 1,
+     "from": "core"
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "subject-pedagogy",
+     "label": "各教科の指導法（教科教育法）",
+     "departments_with_it": 17
+    }
+   ]
+  },
+  {
+   "university": "gakugei",
+   "faculty": "教育学部",
+   "department": "中等教育専攻（保健体育コース）",
+   "year": 2026,
+   "required": [
+    "必修: 学校保健学、衛生・公衆衛生学、柔道、剣道、器械運動、陸上、水泳、ダンス、球技、運動生理学、運動方法学総論、体育原理、保健体育科の教材研究・カリキュラム開発論、教育実習、卒業研究"
+   ],
+   "tags": [
+    "pe-subject",
+    "school-health",
+    "exercise-science",
+    "subject-pedagogy",
+    "teaching-practice",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www2.u-gakugei.ac.jp/~syllabus/wp-content/uploads/2026/10/2026StudyGuide_edu202610.pdf",
+   "core_tags": [
+    "body-edu",
+    "coaching"
+   ],
+   "core_source": "スタディガイド2026の選択科目",
+   "features": [
+    {
+     "concept": "exercise-science",
+     "label": "運動生理学・バイオメカニクス",
+     "departments_with_it": 1,
+     "from": "required"
+    },
+    {
+     "concept": "pe-subject",
+     "label": "体育の実技（陸上・水泳・器械運動・球技・武道）",
+     "departments_with_it": 1,
+     "from": "required"
+    },
+    {
+     "concept": "school-health",
+     "label": "学校保健・健康教育",
+     "departments_with_it": 2,
+     "from": "required"
+    },
+    {
+     "concept": "coaching",
+     "label": "コーチングとトレーニング科学",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "body-edu",
+     "label": "身体教育学",
+     "departments_with_it": 2,
+     "from": "core"
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "subject-pedagogy",
+     "label": "各教科の指導法（教科教育法）",
+     "departments_with_it": 17
+    }
+   ]
+  },
+  {
+   "university": "gakugei",
+   "faculty": "教育学部",
+   "department": "中等教育専攻（家庭コース）",
+   "year": 2026,
+   "required": [
+    "必修: 栄養学概論、家庭経営学概論、住居学概論、住居計画学、調理学概論、児童学概論、家族関係学、家庭電気・機械・情報処理、乳幼児と生活Ⅰ、被服学概論、被服構成学、家庭科教材論・カリキュラム論、教育実習、卒業研究"
+   ],
+   "tags": [
+    "home-economics",
+    "subject-pedagogy",
+    "teaching-practice",
+    "child-studies",
+    "housing-life",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www2.u-gakugei.ac.jp/~syllabus/wp-content/uploads/2026/10/2026StudyGuide_edu202610.pdf",
+   "core_tags": [
+    "household-economics"
+   ],
+   "core_source": "スタディガイド2026の選択科目",
+   "features": [
+    {
+     "concept": "home-economics",
+     "label": "家庭科の専門（食物・被服・住居・家族）",
+     "departments_with_it": 1,
+     "from": "required"
+    },
+    {
+     "concept": "housing-life",
+     "label": "住居学・住生活学",
+     "departments_with_it": 1,
+     "from": "required"
+    },
+    {
+     "concept": "child-studies",
+     "label": "児童学（発達・社会臨床・創造文化）",
+     "departments_with_it": 2,
+     "from": "required"
+    },
+    {
+     "concept": "household-economics",
+     "label": "生活経済・家庭経営",
+     "departments_with_it": 1,
+     "from": "core"
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "subject-pedagogy",
+     "label": "各教科の指導法（教科教育法）",
+     "departments_with_it": 17
+    }
+   ]
+  },
+  {
+   "university": "gakugei",
+   "faculty": "教育学部",
+   "department": "中等教育専攻（技術コース）",
+   "year": 2026,
+   "required": [
+    "必修: 基礎製図、木材加工の基礎・応用、金属加工概論、機械工学の基礎、電気回路、情報処理概論、栽培、工業技術、青年期の職業指導、ものづくり・技術教育教材論・カリキュラム論、教育実習、卒業研究"
+   ],
+   "tags": [
+    "tech-making",
+    "subject-pedagogy",
+    "teaching-practice",
+    "circuits",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www2.u-gakugei.ac.jp/~syllabus/wp-content/uploads/2026/10/2026StudyGuide_edu202610.pdf",
+   "core_tags": [
+    "programming",
+    "design-drawing",
+    "control"
+   ],
+   "core_source": "スタディガイド2026の選択科目",
+   "features": [
+    {
+     "concept": "circuits",
+     "label": "電気回路",
+     "departments_with_it": 1,
+     "from": "required"
+    },
+    {
+     "concept": "tech-making",
+     "label": "ものづくり技術（木材・金属加工、電気、栽培）",
+     "departments_with_it": 1,
+     "from": "required"
+    },
+    {
+     "concept": "control",
+     "label": "制御工学",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "design-drawing",
+     "label": "機械設計・製図",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "programming",
+     "label": "プログラミング（演習・実習つき）",
+     "departments_with_it": 2,
+     "from": "core"
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "subject-pedagogy",
+     "label": "各教科の指導法（教科教育法）",
+     "departments_with_it": 17
+    }
+   ]
+  },
+  {
+   "university": "gakugei",
+   "faculty": "教育学部",
+   "department": "中等教育専攻（英語コース）",
+   "year": 2026,
+   "required": [
+    "必修: 英語読解、英会話、英作文、英文法演習、英語音声学概論、英語史概論、イギリス・アメリカ文化概論、英米文学概論、英語科教材論・カリキュラム論、教育実習、卒業研究"
+   ],
+   "tags": [
+    "english-subject",
+    "subject-pedagogy",
+    "teaching-practice",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www2.u-gakugei.ac.jp/~syllabus/wp-content/uploads/2026/10/2026StudyGuide_edu202610.pdf",
+   "core_tags": [
+    "linguistics-tesol",
+    "english-academic",
+    "culture-society"
+   ],
+   "core_source": "スタディガイド2026の選択科目",
+   "features": [
+    {
+     "concept": "english-subject",
+     "label": "英語の専門（英語学・英米文学・英語音声）",
+     "departments_with_it": 1,
+     "from": "required"
+    },
+    {
+     "concept": "culture-society",
+     "label": "語圏の文化と社会",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "english-academic",
+     "label": "英語のアカデミック・スキル（読む・書く・発表）",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "linguistics-tesol",
+     "label": "言語学と英語教育（TESOL）",
+     "departments_with_it": 1,
+     "from": "core"
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "subject-pedagogy",
+     "label": "各教科の指導法（教科教育法）",
+     "departments_with_it": 17
+    }
+   ]
+  },
+  {
+   "university": "gakugei",
+   "faculty": "教育学部",
+   "department": "中等教育専攻（書道コース）",
+   "year": 2026,
+   "required": [
+    "必修: 漢字研究、仮名研究、漢字仮名交じり研究、篆刻・刻字、日本語文法、書道史研究、書論・鑑賞研究、日本語学概論、日本文学概論・文学史、中国古典文基礎、書道科教材論・カリキュラム論、教育実習、卒業研究"
+   ],
+   "tags": [
+    "calligraphy",
+    "calligraphy-history",
+    "seal-engraving",
+    "japanese-subject",
+    "subject-pedagogy",
+    "teaching-practice",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www2.u-gakugei.ac.jp/~syllabus/wp-content/uploads/2026/10/2026StudyGuide_edu202610.pdf",
+   "features": [
+    {
+     "concept": "calligraphy",
+     "label": "書の実技（漢字・仮名）",
+     "departments_with_it": 1,
+     "from": "required"
+    },
+    {
+     "concept": "calligraphy-history",
+     "label": "書道史・書論と鑑賞",
+     "departments_with_it": 1,
+     "from": "required"
+    },
+    {
+     "concept": "seal-engraving",
+     "label": "篆刻・刻字",
+     "departments_with_it": 1,
+     "from": "required"
+    },
+    {
+     "concept": "japanese-subject",
+     "label": "国語の専門（日本語学・日本文学・漢文）",
+     "departments_with_it": 2,
+     "from": "required"
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "subject-pedagogy",
+     "label": "各教科の指導法（教科教育法）",
+     "departments_with_it": 17
+    }
+   ]
+  },
+  {
+   "university": "gakugei",
+   "faculty": "教育学部",
+   "department": "中等教育専攻（情報コース）",
+   "year": 2026,
+   "required": [
+    "必修: コンピュータシステム概論、プログラミングⅠ・Ⅱ、基本解析学・代数学・幾何学Ⅰ、数理・データサイエンスⅠ、情報数学、情報社会と情報倫理、オペレーティングシステム、ネットワークシステム、マルチメディア情報解析、情報科の教材論・カリキュラム論、教育実習、卒業研究"
+   ],
+   "tags": [
+    "informatics-subject",
+    "ict-edu",
+    "math-subject",
+    "subject-pedagogy",
+    "teaching-practice",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www2.u-gakugei.ac.jp/~syllabus/wp-content/uploads/2026/10/2026StudyGuide_edu202610.pdf",
+   "core_tags": [
+    "programming",
+    "network",
+    "ai-ml"
+   ],
+   "core_source": "スタディガイド2026の選択科目",
+   "features": [
+    {
+     "concept": "ict-edu",
+     "label": "情報教育と学校のICT活用",
+     "departments_with_it": 1,
+     "from": "required"
+    },
+    {
+     "concept": "informatics-subject",
+     "label": "情報科の専門（プログラミング・ネットワーク・データ）",
+     "departments_with_it": 1,
+     "from": "required"
+    },
+    {
+     "concept": "math-subject",
+     "label": "数学の専門（代数・幾何・解析・確率）",
+     "departments_with_it": 2,
+     "from": "required"
+    },
+    {
+     "concept": "ai-ml",
+     "label": "知能情報・機械学習",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "network",
+     "label": "ネットワーク・通信",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "programming",
+     "label": "プログラミング（演習・実習つき）",
+     "departments_with_it": 2,
+     "from": "core"
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "subject-pedagogy",
+     "label": "各教科の指導法（教科教育法）",
+     "departments_with_it": 17
+    }
+   ]
+  },
+  {
+   "university": "gakugei",
+   "faculty": "教育学部",
+   "department": "特別支援教育専攻",
+   "year": 2026,
+   "required": [
+    "必修: 特別支援教育概論、聴覚言語障害・知的障害・肢体不自由・病弱の心理・生理・病理と指導法、重複障害教育総論、言語・情緒・発達障害教育総論、視覚障害教育総論、特別支援教育支援方法論、卒業研究"
+   ],
+   "tags": [
+    "special-needs",
+    "hearing-language",
+    "intellectual-physical",
+    "developmental-disability",
+    "teaching-practice",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www2.u-gakugei.ac.jp/~syllabus/wp-content/uploads/2026/10/2026StudyGuide_edu202610.pdf",
+   "core_tags": [
+    "vision-disability"
+   ],
+   "core_source": "スタディガイド2026の選択科目",
+   "features": [
+    {
+     "concept": "developmental-disability",
+     "label": "発達障害・学習障害の理解と支援",
+     "departments_with_it": 1,
+     "from": "required"
+    },
+    {
+     "concept": "hearing-language",
+     "label": "聴覚障害・言語障害の理解と指導",
+     "departments_with_it": 1,
+     "from": "required"
+    },
+    {
+     "concept": "intellectual-physical",
+     "label": "知的障害・肢体不自由・病弱の子の教育",
+     "departments_with_it": 1,
+     "from": "required"
+    },
+    {
+     "concept": "special-needs",
+     "label": "特別支援教育",
+     "departments_with_it": 3,
+     "from": "required"
+    },
+    {
+     "concept": "vision-disability",
+     "label": "視覚障害の教育と点字",
+     "departments_with_it": 2,
+     "from": "core"
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": []
+  },
+  {
+   "university": "gakugei",
+   "faculty": "教育学部",
+   "department": "養護教育専攻",
+   "year": 2026,
+   "required": [
+    "必修: 衛生・公衆衛生学、保健行動科学、学校保健学、小児科学、救急処置の理論と演習、養護概論、健康相談活動の理論と方法、養護活動論、健康と栄養、解剖学、生理学、薬理学、精神保健、臨床医学Ⅰ・Ⅱ、学校看護学理論と演習Ⅰ〜Ⅲ、臨床実習Ⅰ・Ⅱ、健康教育教材論、養護活動カリキュラム論、卒業研究"
+   ],
+   "tags": [
+    "school-nursing",
+    "school-health",
+    "health-counseling",
+    "body-pharma-genetics",
+    "mental-health",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www2.u-gakugei.ac.jp/~syllabus/wp-content/uploads/2026/10/2026StudyGuide_edu202610.pdf",
+   "core_tags": [
+    "special-needs",
+    "intellectual-physical"
+   ],
+   "core_source": "スタディガイド2026の選択科目",
+   "features": [
+    {
+     "concept": "body-pharma-genetics",
+     "label": "解剖・生理・薬理と人類遺伝",
+     "departments_with_it": 1,
+     "from": "required"
+    },
+    {
+     "concept": "health-counseling",
+     "label": "健康相談活動",
+     "departments_with_it": 1,
+     "from": "required"
+    },
+    {
+     "concept": "mental-health",
+     "label": "健康心理と精神保健",
+     "departments_with_it": 1,
+     "from": "required"
+    },
+    {
+     "concept": "school-nursing",
+     "label": "養護学・学校看護と救急処置",
+     "departments_with_it": 1,
+     "from": "required"
+    },
+    {
+     "concept": "school-health",
+     "label": "学校保健・健康教育",
+     "departments_with_it": 2,
+     "from": "required"
+    },
+    {
+     "concept": "intellectual-physical",
+     "label": "知的障害・肢体不自由・病弱の子の教育",
+     "departments_with_it": 3,
+     "from": "core"
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "special-needs",
+     "label": "特別支援教育",
+     "departments_with_it": 8
+    }
+   ]
+  },
+  {
+   "university": "gakugei",
+   "faculty": "教育学部",
+   "department": "教育支援専攻（生涯学習・文化遺産教育コース）",
+   "year": 2026,
+   "required": [
+    "必修: 生涯学習概説Ⅰ、生涯学習社会と博物館、図書館情報学概説Ⅰ、現代社会と生涯学習、文化財科学概説、学校図書館サービス特論、文化遺産教育と考古学、文化遺産と保存科学、卒業研究"
+   ],
+   "tags": [
+    "lifelong-learning",
+    "library-info",
+    "archaeology",
+    "heritage-science",
+    "museum-studies",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www2.u-gakugei.ac.jp/~syllabus/wp-content/uploads/2026/10/2026StudyGuide_sup202610.pdf",
+   "core_tags": [
+    "media-edu"
+   ],
+   "core_source": "スタディガイド2026の選択科目",
+   "features": [
+    {
+     "concept": "archaeology",
+     "label": "考古学",
+     "departments_with_it": 1,
+     "from": "required"
+    },
+    {
+     "concept": "heritage-science",
+     "label": "文化財科学・保存科学",
+     "departments_with_it": 1,
+     "from": "required"
+    },
+    {
+     "concept": "library-info",
+     "label": "図書館情報学",
+     "departments_with_it": 1,
+     "from": "required"
+    },
+    {
+     "concept": "lifelong-learning",
+     "label": "生涯学習・社会教育",
+     "departments_with_it": 1,
+     "from": "required"
+    },
+    {
+     "concept": "museum-studies",
+     "label": "博物館学（学芸員の学び）",
+     "departments_with_it": 1,
+     "from": "required"
+    },
+    {
+     "concept": "media-edu",
+     "label": "教育とメディア・学校図書館",
+     "departments_with_it": 2,
+     "from": "core"
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": []
+  },
+  {
+   "university": "ynu",
+   "faculty": "教育学部",
+   "department": "学校教員養成課程（言語・文化・社会系教育コース）",
+   "year": 2026,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "公開資料に必修・選択の区別がないため、教育学部のカリキュラムから主な分野を挙げた",
+   "source_url": "https://www.edu.ynu.ac.jp/education/curriculum/",
+   "weak_tags": [
+    "japanese-subject",
+    "social-subject",
+    "english-subject",
+    "japanese-teaching",
+    "edu-foundations",
+    "teaching-practice",
+    "subject-pedagogy"
+   ],
+   "features": [],
+   "weak_features": [
+    {
+     "concept": "japanese-teaching",
+     "label": "日本語教育",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "english-subject",
+     "label": "英語の専門（英語学・英米文学・英語音声）",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "social-subject",
+     "label": "社会科の専門（歴史・地理・公民）",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "japanese-subject",
+     "label": "国語の専門（日本語学・日本文学・漢文）",
+     "departments_with_it": 4
+    }
+   ],
+   "standard_type": true,
+   "shared_with_some": []
+  },
+  {
+   "university": "ynu",
+   "faculty": "教育学部",
+   "department": "学校教員養成課程（自然・生活系教育コース）",
+   "year": 2026,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "公開資料に必修・選択の区別がないため、教育学部のカリキュラムから主な分野を挙げた",
+   "source_url": "https://www.edu.ynu.ac.jp/education/curriculum/",
+   "weak_tags": [
+    "math-subject",
+    "science-subject",
+    "tech-making",
+    "home-economics",
+    "teaching-practice",
+    "subject-pedagogy"
+   ],
+   "features": [],
+   "weak_features": [
+    {
+     "concept": "home-economics",
+     "label": "家庭科の専門（食物・被服・住居・家族）",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "science-subject",
+     "label": "理科の専門（物理・化学・生物・地学の実験）",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "tech-making",
+     "label": "ものづくり技術（木材・金属加工、電気、栽培）",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "math-subject",
+     "label": "数学の専門（代数・幾何・解析・確率）",
+     "departments_with_it": 4
+    }
+   ],
+   "standard_type": true,
+   "shared_with_some": []
+  },
+  {
+   "university": "ynu",
+   "faculty": "教育学部",
+   "department": "学校教員養成課程（芸術・身体・発達支援系教育コース）",
+   "year": 2026,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "公開資料に必修・選択の区別がないため、教育学部のカリキュラムから主な分野を挙げた",
+   "source_url": "https://www.edu.ynu.ac.jp/education/curriculum/",
+   "weak_tags": [
+    "music-subject",
+    "art-subject",
+    "pe-subject",
+    "edu-psych",
+    "special-needs",
+    "teaching-practice",
+    "subject-pedagogy"
+   ],
+   "features": [],
+   "weak_features": [
+    {
+     "concept": "art-subject",
+     "label": "美術の専門（絵画・彫刻・デザイン・工芸）",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "edu-psych",
+     "label": "教育心理学・発達",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "music-subject",
+     "label": "音楽の専門（声楽・器楽・作曲・指揮）",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "pe-subject",
+     "label": "体育の実技（陸上・水泳・器械運動・球技・武道）",
+     "departments_with_it": 3
+    }
+   ],
+   "standard_type": true,
+   "shared_with_some": []
   }
  ],
  "_analysis": {
-  "departments_with_data": 8,
+  "departments_with_data": 31,
   "base_threshold": 0.6,
-  "rare_threshold": 2,
+  "rare_threshold": 6,
   "base": [
    {
     "concept": "seminar-thesis",
     "label": "ゼミ・卒業論文（研究）が必修",
-    "departments_with_it": 7
+    "departments_with_it": 28
+   },
+   {
+    "concept": "teaching-practice",
+    "label": "教育実習・学校インターンシップ",
+    "departments_with_it": 20
    }
   ],
   "concept_counts": {
-   "seminar-thesis": 7,
+   "seminar-thesis": 28,
+   "teaching-practice": 20,
+   "subject-pedagogy": 17,
+   "elementary-teacher": 7,
+   "research-methods-edu": 4,
    "edu-foundations": 3,
+   "special-needs": 3,
+   "child-studies": 2,
    "courses-tracks": 2,
-   "elementary-teacher": 2,
-   "research-methods-edu": 2,
+   "intl-education": 2,
+   "japanese-subject": 2,
+   "math-subject": 2,
+   "school-health": 2,
    "seminar-4years": 2,
-   "intl-education": 1,
+   "algebra": 1,
+   "analysis": 1,
+   "archaeology": 1,
+   "art-history": 1,
+   "art-subject": 1,
+   "body-pharma-genetics": 1,
+   "calligraphy": 1,
+   "calligraphy-history": 1,
+   "career-studies": 1,
+   "childcare-training": 1,
+   "circuits": 1,
+   "developmental-disability": 1,
+   "disability-welfare": 1,
+   "edu-psych": 1,
+   "english-subject": 1,
+   "exercise-science": 1,
+   "geometry": 1,
+   "health-counseling": 1,
+   "hearing-language": 1,
+   "heritage-science": 1,
+   "home-economics": 1,
+   "housing-life": 1,
+   "ict-edu": 1,
+   "informatics-subject": 1,
+   "intellectual-physical": 1,
+   "library-info": 1,
+   "lifelong-learning": 1,
+   "math-ed": 1,
+   "mental-health": 1,
+   "museum-studies": 1,
+   "music-history": 1,
+   "music-subject": 1,
    "nature-social-experience": 1,
-   "school-clinical": 1
+   "pe-subject": 1,
+   "psych-stats": 1,
+   "school-clinical": 1,
+   "school-management": 1,
+   "school-nursing": 1,
+   "science-subject": 1,
+   "seal-engraving": 1,
+   "social-subject": 1,
+   "tech-making": 1
   }
  }
 }

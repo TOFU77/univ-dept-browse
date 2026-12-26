@@ -2,9 +2,9 @@
  "_meta": {
   "description": "概念→科研費小区分の対応。2026-12-20に全622概念を人手（Claude）で付け直し、overrides.csv に保存（how=manual、空＝学び方の形式でつながない）。自動対応（文字の重なり。how=match:グループ内一致, cross:グループ外の強い一致, group:小区分不明でグループの中区分(mid)だけ, 学び方の形式は空, manual:人手）。要レビュー。",
   "generated_by": "scripts/concept_kaken_map.py",
-  "retrieved": "2026-12-24",
+  "retrieved": "2026-12-26",
   "stats": {
-   "override": 943,
+   "override": 1182,
    "match": 0,
    "cross": 0,
    "fallback": 0,
@@ -272,6 +272,49 @@
     "how": "manual"
    }
   ],
+  "agriculture-food/bioprocess": [
+   {
+    "code": "27040",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "38020",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "agriculture-food/plant-factory": [
+   {
+    "code": "41040",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "39030",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "agriculture-food/postharvest": [
+   {
+    "code": "39030",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "38050",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "agriculture-food/stats": [
+   {
+    "code": "60030",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
   "applied-chemistry-materials/physical-chem": [
    {
     "code": "32010",
@@ -489,6 +532,100 @@
    },
    {
     "code": "26020",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "applied-chemistry-materials/applied-physics": [
+   {
+    "code": "29010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "29030",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "30020",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "applied-chemistry-materials/catalysis": [
+   {
+    "code": "27030",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "33020",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "applied-chemistry-materials/energy-chem": [
+   {
+    "code": "36020",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "27030",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "applied-chemistry-materials/molecular-electronics": [
+   {
+    "code": "35030",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "28030",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "applied-chemistry-materials/chem-safety": [
+   {
+    "code": "25020",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "64010",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "applied-chemistry-materials/chem-economics": [
+   {
+    "code": "27020",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "07080",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "applied-chemistry-materials/metallurgy": [
+   {
+    "code": "26050",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "26010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "26040",
     "score": 1.0,
     "how": "manual"
    }
@@ -735,6 +872,54 @@
    },
    {
     "code": "22010",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "architecture-civil/river-coast": [
+   {
+    "code": "22040",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "25030",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "architecture-civil/urban-energy": [
+   {
+    "code": "23020",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "22060",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "architecture-civil/infra-maintenance": [
+   {
+    "code": "22010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "22020",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "architecture-civil/timber-structure": [
+   {
+    "code": "23010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "40020",
     "score": 1.0,
     "how": "manual"
    }
@@ -1044,6 +1229,110 @@
     "how": "manual"
    }
   ],
+  "arts/art-support": [
+   {
+    "code": "01070",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "01050",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "arts/calligraphy": [
+   {
+    "code": "01070",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "arts/env-design": [
+   {
+    "code": "90010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "23040",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "arts/product-design": [
+   {
+    "code": "90010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "18030",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "arts/design-science": [
+   {
+    "code": "90010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "61060",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "arts/intro-overview": [],
+  "arts/game-design": [
+   {
+    "code": "62040",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "61020",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "arts/theatre-edu": [
+   {
+    "code": "01070",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "09040",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "arts/art-therapy": [
+   {
+    "code": "01070",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "10030",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "arts/arts-management": [
+   {
+    "code": "03070",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "08010",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
   "biology-life/molecular-bio": [
    {
     "code": "43010",
@@ -1239,6 +1528,35 @@
    },
    {
     "code": "37030",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "biology-life/marine-bio": [
+   {
+    "code": "45030",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "40040",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "biology-life/theoretical-bio": [
+   {
+    "code": "45040",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "43060",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "60100",
     "score": 1.0,
     "how": "manual"
    }
@@ -1503,6 +1821,30 @@
     "how": "manual"
    }
   ],
+  "business/or": [
+   {
+    "code": "25010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "12040",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "business/eco-accounting": [
+   {
+    "code": "07100",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "64060",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
   "chemistry/physical-chem": [
    {
     "code": "32010",
@@ -1630,6 +1972,35 @@
    },
    {
     "code": "01080",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "chemistry/radio-geochem": [
+   {
+    "code": "34010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "34030",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "63010",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "chemistry/chem-safety": [
+   {
+    "code": "25020",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "64010",
     "score": 1.0,
     "how": "manual"
    }
@@ -1819,6 +2190,108 @@
     "how": "manual"
    }
   ],
+  "cultural-studies/comp-lit": [
+   {
+    "code": "02050",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "cultural-studies/cultural-geography": [
+   {
+    "code": "04020",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "04010",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "cultural-studies/religion-studies": [
+   {
+    "code": "01030",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "01020",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "cultural-studies/classical-languages": [
+   {
+    "code": "02060",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "01020",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "cultural-studies/japanese-linguistics": [
+   {
+    "code": "02070",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "cultural-studies/classical-lit": [
+   {
+    "code": "02010",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "cultural-studies/modern-lit": [
+   {
+    "code": "02010",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "cultural-studies/folklore-life": [
+   {
+    "code": "04030",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "cultural-studies/japanese-thought": [
+   {
+    "code": "01040",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "04030",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "cultural-studies/ainu-eurasia": [
+   {
+    "code": "02060",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "04030",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "cultural-studies/global-history": [
+   {
+    "code": "03010",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
   "data-science/stats": [
    {
     "code": "60030",
@@ -1966,6 +2439,47 @@
    },
    {
     "code": "07090",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "data-science/env-sensing": [
+   {
+    "code": "60100",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "63010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "41040",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "data-science/medical-ds": [
+   {
+    "code": "62010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "58030",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "data-science/color-image": [
+   {
+    "code": "61010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "61060",
     "score": 1.0,
     "how": "manual"
    }
@@ -2404,6 +2918,20 @@
    }
   ],
   "economics/english-courses": [],
+  "economics/strategy": [
+   {
+    "code": "07080",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "economics/marketing": [
+   {
+    "code": "07090",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
   "education/edu-foundations": [
    {
     "code": "09010",
@@ -2659,6 +3187,768 @@
     "how": "manual"
    }
   ],
+  "education/school-management": [
+   {
+    "code": "09010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "09020",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "education/teaching-practice": [],
+  "education/disability-welfare": [
+   {
+    "code": "08020",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "09060",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "education/psych-stats": [
+   {
+    "code": "10040",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "60030",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "education/vision-disability": [
+   {
+    "code": "09060",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "education/hearing-language": [
+   {
+    "code": "09060",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "education/intellectual-physical": [
+   {
+    "code": "09060",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "education/developmental-disability": [
+   {
+    "code": "09060",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "10020",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "education/subject-pedagogy": [
+   {
+    "code": "09040",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "education/japanese-subject": [
+   {
+    "code": "02010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "02070",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "02020",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "education/social-subject": [
+   {
+    "code": "03010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "04020",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "06010",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "education/math-subject": [
+   {
+    "code": "11010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "11020",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "12010",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "education/science-subject": [
+   {
+    "code": "09080",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "13010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "45030",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "education/tech-making": [
+   {
+    "code": "09040",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "18020",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "education/music-subject": [
+   {
+    "code": "01070",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "01050",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "education/art-subject": [
+   {
+    "code": "01070",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "01060",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "education/pe-subject": [
+   {
+    "code": "59030",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "59020",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "education/home-economics": [
+   {
+    "code": "08030",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "59040",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "education/english-subject": [
+   {
+    "code": "02080",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "02030",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "02100",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "education/school-nursing": [
+   {
+    "code": "58070",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "58080",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "education/school-health": [
+   {
+    "code": "59030",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "58030",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "education/health-counseling": [
+   {
+    "code": "10030",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "58070",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "education/japanese-l2": [
+   {
+    "code": "02090",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "education/intercultural": [
+   {
+    "code": "10010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "02060",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "education/ecology-evolution": [
+   {
+    "code": "45040",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "45020",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "45030",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "education/field-work": [
+   {
+    "code": "17040",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "education/japanese-linguistics": [
+   {
+    "code": "02070",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "education/classical-lit": [
+   {
+    "code": "02010",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "education/modern-lit": [
+   {
+    "code": "02010",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "education/classical-chinese": [
+   {
+    "code": "02020",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "education/regional-history": [
+   {
+    "code": "03020",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "03030",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "03040",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "education/geography-intro": [
+   {
+    "code": "04010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "04020",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "education/philosophy": [
+   {
+    "code": "01010",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "education/political-science": [
+   {
+    "code": "06010",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "education/sociology": [
+   {
+    "code": "08010",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "education/algebra": [
+   {
+    "code": "11010",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "education/geometry": [
+   {
+    "code": "11020",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "education/analysis": [
+   {
+    "code": "12010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "12020",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "education/math-ed": [
+   {
+    "code": "09040",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "education/quantum": [
+   {
+    "code": "13010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "13020",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "education/organic-chem": [
+   {
+    "code": "33010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "33020",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "education/earth-planet": [
+   {
+    "code": "17040",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "17010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "17020",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "education/music-history": [
+   {
+    "code": "01050",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "01070",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "education/world-music": [
+   {
+    "code": "01070",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "04030",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "education/music-performance": [
+   {
+    "code": "01070",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "education/art-history": [
+   {
+    "code": "01060",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "01050",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "education/painting": [
+   {
+    "code": "01070",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "education/sculpt": [
+   {
+    "code": "01070",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "education/craft": [
+   {
+    "code": "90010",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "education/exercise-science": [
+   {
+    "code": "59020",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "education/coaching": [
+   {
+    "code": "59020",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "59030",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "education/housing-life": [
+   {
+    "code": "08030",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "23030",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "education/household-economics": [
+   {
+    "code": "08030",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "07040",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "education/circuits": [
+   {
+    "code": "21010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "21060",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "education/programming": [
+   {
+    "code": "60050",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "education/design-drawing": [
+   {
+    "code": "18030",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "education/control": [
+   {
+    "code": "21040",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "education/linguistics-tesol": [
+   {
+    "code": "02060",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "02100",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "education/english-academic": [
+   {
+    "code": "02100",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "02080",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "education/culture-society": [
+   {
+    "code": "80010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "04030",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "education/calligraphy": [
+   {
+    "code": "01070",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "education/calligraphy-history": [
+   {
+    "code": "01060",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "01050",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "education/seal-engraving": [
+   {
+    "code": "01070",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "education/informatics-subject": [
+   {
+    "code": "60050",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "60060",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "09070",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "education/ict-edu": [
+   {
+    "code": "09070",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "62030",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "education/network": [
+   {
+    "code": "60060",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "education/ai-ml": [
+   {
+    "code": "61030",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "61040",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "education/body-pharma-genetics": [
+   {
+    "code": "48010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "48030",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "education/mental-health": [
+   {
+    "code": "58030",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "10030",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "education/library-info": [
+   {
+    "code": "90020",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "education/archaeology": [
+   {
+    "code": "03050",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "education/heritage-science": [
+   {
+    "code": "03060",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "education/museum-studies": [
+   {
+    "code": "03070",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "education/japanese-teaching": [
+   {
+    "code": "02090",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
   "electrical-electronic/circuits": [
    {
     "code": "21010",
@@ -2849,6 +4139,42 @@
     "how": "manual"
    }
   ],
+  "electrical-electronic/med-imaging": [
+   {
+    "code": "90130",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "90110",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "electrical-electronic/biomech": [
+   {
+    "code": "90110",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "18010",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "electrical-electronic/medical-eng": [
+   {
+    "code": "90120",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "90110",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
   "environment/env-principles": [
    {
     "code": "64060",
@@ -3015,6 +4341,127 @@
    },
    {
     "code": "06020",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "environment/garden-design": [
+   {
+    "code": "39070",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "23030",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "environment/horticultural-therapy": [
+   {
+    "code": "39070",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "59010",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "environment/landscape-ecology": [
+   {
+    "code": "39070",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "39060",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "environment/env-edu": [
+   {
+    "code": "09040",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "environment/spatial-info": [
+   {
+    "code": "04010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "22050",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "environment/urban-planning-lab": [
+   {
+    "code": "23030",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "22050",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "environment/eco-risk": [
+   {
+    "code": "64010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "63030",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "63040",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "environment/intro-overview": [],
+  "environment/consensus-risk": [
+   {
+    "code": "64060",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "25010",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "environment/geochemistry": [
+   {
+    "code": "17040",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "17050",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "environment/urban-env": [
+   {
+    "code": "23030",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "22050",
     "score": 1.0,
     "how": "manual"
    }
@@ -3441,6 +4888,92 @@
     "how": "manual"
    }
   ],
+  "history-geography/art-history": [
+   {
+    "code": "01060",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "01050",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "history-geography/museum-studies": [
+   {
+    "code": "03070",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "history-geography/landform-climate": [
+   {
+    "code": "04010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "17020",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "17030",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "history-geography/urban-geography": [
+   {
+    "code": "04020",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "history-geography/spatial-info": [
+   {
+    "code": "04010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "22050",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "history-geography/survey": [
+   {
+    "code": "22050",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "history-geography/env-assessment": [
+   {
+    "code": "63040",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "64060",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "history-geography/disaster": [
+   {
+    "code": "25030",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "22020",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
   "home-economics/textile-materials": [
    {
     "code": "08030",
@@ -3764,6 +5297,66 @@
     "how": "manual"
    }
   ],
+  "humanities-general/religion-studies": [
+   {
+    "code": "01030",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "01020",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "humanities-general/folklore-religion": [
+   {
+    "code": "04030",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "01030",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "humanities-general/linguistics-intro": [
+   {
+    "code": "02060",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "02080",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "humanities-general/ancient-languages": [
+   {
+    "code": "03030",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "02060",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "humanities-general/western-classics": [
+   {
+    "code": "02040",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "01010",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
   "information-computer/programming": [
    {
     "code": "60050",
@@ -4071,6 +5664,85 @@
     "how": "manual"
    }
   ],
+  "information-computer/nlp-speech": [
+   {
+    "code": "61030",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "61010",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "information-computer/quantum-computing": [
+   {
+    "code": "60010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "13010",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "information-computer/web-content": [
+   {
+    "code": "62020",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "62040",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "information-computer/library-info": [
+   {
+    "code": "90020",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "information-computer/info-retrieval": [
+   {
+    "code": "90020",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "62020",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "information-computer/archives": [
+   {
+    "code": "03070",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "90020",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "information-computer/ict-edu": [
+   {
+    "code": "09070",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "62030",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
   "japanese/intro-seminar": [],
   "japanese/seminar-thesis": [],
   "japanese/course-choice": [],
@@ -4264,6 +5936,30 @@
    },
    {
     "code": "08010",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "japanese/corpus-dialect": [
+   {
+    "code": "02070",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "02060",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "japanese/second-language-acq": [
+   {
+    "code": "02090",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "02100",
     "score": 1.0,
     "how": "manual"
    }
@@ -4982,6 +6678,18 @@
     "how": "manual"
    }
   ],
+  "liberal-arts-interdisciplinary/disaster": [
+   {
+    "code": "25030",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "22020",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
   "mathematics/linear-algebra": [
    {
     "code": "11010",
@@ -5087,6 +6795,35 @@
   "mathematics/math-ed": [
    {
     "code": "09040",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "mathematics/theory-computation": [
+   {
+    "code": "60010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "12030",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "mathematics/crypto-graph": [
+   {
+    "code": "11010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "12040",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "60070",
     "score": 1.0,
     "how": "manual"
    }
@@ -5281,6 +7018,87 @@
     "how": "manual"
    }
   ],
+  "mechanical-aerospace/robotics": [
+   {
+    "code": "20020",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "61050",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "mechanical-aerospace/space-systems": [
+   {
+    "code": "24010",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "mechanical-aerospace/structural-mech": [
+   {
+    "code": "22020",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "mechanical-aerospace/disaster": [
+   {
+    "code": "25030",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "22020",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "mechanical-aerospace/info-comm": [
+   {
+    "code": "21020",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "60010",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "mechanical-aerospace/automotive": [
+   {
+    "code": "19020",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "20010",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "mechanical-aerospace/assistive-tech": [
+   {
+    "code": "90150",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "20010",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "mechanical-aerospace/naval-arch": [
+   {
+    "code": "24020",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
   "medicine/early-exposure": [],
   "medicine/student-research": [],
   "medicine/ipe": [
@@ -5393,6 +7211,61 @@
   "medicine/forensic-medicine": [
    {
     "code": "58040",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "medicine/organ-integrated": [
+   {
+    "code": "48010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "52010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "49020",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "medicine/medical-english": [],
+  "medicine/clinical-clerkship": [],
+  "medicine/molecular-med": [
+   {
+    "code": "48040",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "43010",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "medicine/genomic-medicine": [
+   {
+    "code": "43050",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "49010",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "medicine/kampo": [
+   {
+    "code": "47050",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "52010",
     "score": 1.0,
     "how": "manual"
    }
@@ -5530,6 +7403,171 @@
     "how": "manual"
    }
   ],
+  "nursing-health/community-nursing": [
+   {
+    "code": "58080",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "nursing-health/end-of-life": [
+   {
+    "code": "58060",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "58050",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "nursing-health/medical-safety": [
+   {
+    "code": "58010",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "nursing-health/genome-testing": [
+   {
+    "code": "49010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "43050",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "nursing-health/physiological-testing": [
+   {
+    "code": "90130",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "48020",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "nursing-health/immuno-infection": [
+   {
+    "code": "49070",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "49050",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "47030",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "nursing-health/nursing-tech": [
+   {
+    "code": "58050",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "90150",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "nursing-health/disaster-nursing": [
+   {
+    "code": "58050",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "25030",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "nursing-health/physical-therapy": [
+   {
+    "code": "59010",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "nursing-health/kinesiology": [
+   {
+    "code": "59010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "59020",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "nursing-health/prosthetics": [
+   {
+    "code": "90150",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "59010",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "nursing-health/occupational-therapy": [
+   {
+    "code": "59010",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "nursing-health/radiography": [
+   {
+    "code": "52040",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "90130",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "nursing-health/radiation-therapy": [
+   {
+    "code": "52040",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "50020",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "nursing-health/radiation-physics": [
+   {
+    "code": "52040",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "63020",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
   "pharmacy/organic-chem": [
    {
     "code": "47010",
@@ -5662,6 +7700,47 @@
   "pharmacy/career": [],
   "pharmacy/pharm-lab": [],
   "pharmacy/seminar-thesis": [],
+  "pharmacy/immuno-infection": [
+   {
+    "code": "49070",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "49050",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "47030",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "pharmacy/pharma-ds": [
+   {
+    "code": "62010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "60030",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "pharmacy/drug-discovery": [
+   {
+    "code": "47010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "90130",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
   "philosophy-religion/intro-seminar": [],
   "philosophy-religion/seminar-thesis": [],
   "philosophy-religion/christianity-intro": [
@@ -6061,6 +8140,73 @@
     "how": "manual"
    }
   ],
+  "physics-astronomy-earth/atmos-hydro": [
+   {
+    "code": "17020",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "63010",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "physics-astronomy-earth/landform-climate": [
+   {
+    "code": "04010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "17020",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "17030",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "physics-astronomy-earth/human-geography": [
+   {
+    "code": "04020",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "physics-astronomy-earth/paleo-strata": [
+   {
+    "code": "17050",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "17040",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "physics-astronomy-earth/rock-mineral": [
+   {
+    "code": "17040",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "physics-astronomy-earth/remote-sensing": [
+   {
+    "code": "63010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "17010",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
   "policy-interdisciplinary-social/intro-seminar": [],
   "policy-interdisciplinary-social/writing": [],
   "policy-interdisciplinary-social/stats": [
@@ -6279,6 +8425,98 @@
     "how": "manual"
    }
   ],
+  "policy-interdisciplinary-social/sociology-theory": [
+   {
+    "code": "08010",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "policy-interdisciplinary-social/legal-intro": [
+   {
+    "code": "05010",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "policy-interdisciplinary-social/civil-law": [
+   {
+    "code": "05060",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "policy-interdisciplinary-social/political-science": [
+   {
+    "code": "06010",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "policy-interdisciplinary-social/economics": [
+   {
+    "code": "07010",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "policy-interdisciplinary-social/constitution": [
+   {
+    "code": "05020",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "policy-interdisciplinary-social/criminal-law": [
+   {
+    "code": "05050",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "policy-interdisciplinary-social/accounting": [
+   {
+    "code": "07100",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "policy-interdisciplinary-social/public-admin": [
+   {
+    "code": "06010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "05020",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "policy-interdisciplinary-social/spatial-info": [
+   {
+    "code": "04010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "22050",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "policy-interdisciplinary-social/disaster": [
+   {
+    "code": "25030",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "22020",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
   "politics-ir/political-science": [
    {
     "code": "06010",
@@ -6454,6 +8692,56 @@
     "how": "manual"
    }
   ],
+  "politics-ir/intl-law": [
+   {
+    "code": "05030",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "politics-ir/human-security": [
+   {
+    "code": "06020",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "politics-ir/development": [
+   {
+    "code": "07040",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "04030",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "80010",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "politics-ir/cultural-anthropology": [
+   {
+    "code": "04030",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "politics-ir/info-science": [
+   {
+    "code": "60010",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "60030",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
   "psychology/intro-seminar": [],
   "psychology/seminar-thesis": [],
   "psychology/course-choice": [],
@@ -6574,6 +8862,84 @@
   "psychology/social-work": [
    {
     "code": "08020",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "psychology/cognitive-psych": [
+   {
+    "code": "10040",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "90030",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "psychology/social-psych": [
+   {
+    "code": "10010",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "psychology/education": [
+   {
+    "code": "09010",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "psychology/comparative-cognition": [
+   {
+    "code": "10040",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "90030",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "psychology/philosophy": [
+   {
+    "code": "01010",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "psychology/soc-theory": [
+   {
+    "code": "08010",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "psychology/social-research": [
+   {
+    "code": "08010",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "psychology/cultural-anthropology": [
+   {
+    "code": "04030",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "psychology/school-counseling": [
+   {
+    "code": "10030",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "10020",
     "score": 1.0,
     "how": "manual"
    }
@@ -6874,6 +9240,51 @@
     "how": "manual"
    }
   ],
+  "sociology-media/language-science": [
+   {
+    "code": "02060",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "90030",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "sociology-media/japanese-l2": [
+   {
+    "code": "02090",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "sociology-media/social-work": [
+   {
+    "code": "08020",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "sociology-media/urban-arts": [
+   {
+    "code": "01070",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "08010",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "sociology-media/ir": [
+   {
+    "code": "06020",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
   "sports-health/sport-science-core": [
    {
     "code": "59020",
@@ -7024,6 +9435,61 @@
    },
    {
     "code": "59020",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "sports-health/budo": [
+   {
+    "code": "59030",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "sports-health/sport-ethics": [
+   {
+    "code": "59030",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "59020",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "sports-health/dance-studies": [
+   {
+    "code": "01070",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "59030",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "sports-health/community-sport": [
+   {
+    "code": "59030",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "59020",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "sports-health/sport-philosophy": [
+   {
+    "code": "59030",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "01010",
     "score": 1.0,
     "how": "manual"
    }
@@ -7329,6 +9795,30 @@
     "how": "manual"
    }
   ],
+  "systems-management-eng/urban-planning-lab": [
+   {
+    "code": "23030",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "22050",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "systems-management-eng/disaster": [
+   {
+    "code": "25030",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "22020",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
   "tourism/tourism-intro": [
    {
     "code": "80020",
@@ -7361,6 +9851,47 @@
    },
    {
     "code": "04020",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "tourism/nature-tourism": [
+   {
+    "code": "80020",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "39070",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "64040",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "tourism/tourism-planning": [
+   {
+    "code": "80020",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "23030",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "tourism/tourism-data": [
+   {
+    "code": "80020",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "04010",
     "score": 1.0,
     "how": "manual"
    }
@@ -7484,6 +10015,18 @@
    },
    {
     "code": "08020",
+    "score": 1.0,
+    "how": "manual"
+   }
+  ],
+  "welfare-community/school-social-work": [
+   {
+    "code": "08020",
+    "score": 1.0,
+    "how": "manual"
+   },
+   {
+    "code": "09020",
     "score": 1.0,
     "how": "manual"
    }

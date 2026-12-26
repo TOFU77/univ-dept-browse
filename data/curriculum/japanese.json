@@ -32,7 +32,9 @@
   "folklore-life": "民俗学と生活文化史",
   "traditional-arts": "花・茶・書・芸能などの伝統文化",
   "art-history": "美学美術史",
-  "contemporary-culture": "現代文化論（都市・ファッション・メディア）"
+  "contemporary-culture": "現代文化論（都市・ファッション・メディア）",
+  "corpus-dialect": "日本語コーパス・方言・日本語史",
+  "second-language-acq": "第二言語習得と外国人児童生徒の教育"
  },
  "departments": [
   {
@@ -261,6 +263,33 @@
    "reference": [],
    "note": "ICUの学科はアーツ・サイエンス学科の1つで、これは学科ではなくメジャー（専修分野）。2年次末までに選ぶ。必修は全学共通のものをタグにし、メジャーの分野（メジャー紹介ページ）を弱いタグにした。",
    "source_url": "https://www.icu.ac.jp/academics/undergraduate/major/major24/index.html"
+  },
+  {
+   "university": "tsukuba",
+   "faculty": "人文・文化学群",
+   "department": "日本語・日本文化学類",
+   "year": 2026,
+   "required": [
+    "専門基礎（必修）: 日本語・日本文化研究法"
+   ],
+   "tags": [
+    "research-methods"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.tsukuba.ac.jp/education/ug-courses-directory/2026/pdf/5-2.pdf",
+   "core_tags": [
+    "japanese-linguistics",
+    "corpus-dialect",
+    "japanese-teaching",
+    "second-language-acq",
+    "japanese-lit-survey",
+    "comparative-culture",
+    "japanese-culture",
+    "intl-coexist",
+    "seminar-thesis"
+   ],
+   "core_source": "開設授業科目一覧2026の専門科目・専門基礎科目"
   }
  ]
 }

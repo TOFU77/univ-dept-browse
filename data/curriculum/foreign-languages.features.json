@@ -1100,7 +1100,7 @@
     {
      "concept": "culture-society",
      "label": "語圏の文化と社会",
-     "departments_with_it": 3
+     "departments_with_it": 4
     }
    ],
    "standard_type": true,
@@ -1194,6 +1194,45 @@
      "departments_with_it": 10
     }
    ]
+  },
+  {
+   "university": "chiba",
+   "faculty": "文学部",
+   "department": "人文学科（国際言語文化学コース）",
+   "year": 2026,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "公開資料に必修・選択の区別がないため、カリキュラム・ツリー2026の専門科目から主な分野を挙げた",
+   "source_url": "https://www.chiba-u.ac.jp/academics/files/pdf/2026_u_02.pdf",
+   "weak_tags": [
+    "linguistics-intro",
+    "lit-history",
+    "culture-society",
+    "comp-lit",
+    "intercultural",
+    "lang-intensive"
+   ],
+   "features": [],
+   "weak_features": [
+    {
+     "concept": "comp-lit",
+     "label": "比較文学・世界文学",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "intercultural",
+     "label": "異文化コミュニケーション",
+     "departments_with_it": 2
+    },
+    {
+     "concept": "culture-society",
+     "label": "語圏の文化と社会",
+     "departments_with_it": 4
+    }
+   ],
+   "standard_type": true,
+   "shared_with_some": []
   }
  ],
  "_analysis": {

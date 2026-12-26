@@ -26,7 +26,13 @@
   "emergency-medicine": "救急医学",
   "orthopedics": "整形外科学",
   "public-health": "公衆衛生学",
-  "forensic-medicine": "法医学"
+  "forensic-medicine": "法医学",
+  "organ-integrated": "機能・構造と病態（臓器ごとに正常と病気をつなぐ）",
+  "medical-english": "医学英語",
+  "clinical-clerkship": "診療参加型の臨床実習（クリニカル・クラークシップ）",
+  "molecular-med": "医科分子生物学・生化学",
+  "genomic-medicine": "遺伝分子医学",
+  "kampo": "和漢診療学（漢方医学）"
  },
  "departments": [
   {
@@ -66,12 +72,6 @@
    "source_url": "https://www.keio.ac.jp/files/7d43fb46271cd14c3551adaea899eb770579a9c125a433dcfcd4bb511a0455bb",
    "features": [
     {
-     "concept": "early-exposure",
-     "label": "早期体験実習（1年から医療現場へ）",
-     "departments_with_it": 1,
-     "from": "required"
-    },
-    {
      "concept": "professionalism",
      "label": "6年一貫のプロフェッショナリズム教育",
      "departments_with_it": 1,
@@ -81,6 +81,18 @@
      "concept": "student-research",
      "label": "学生が研究室に入り研究する（全員）",
      "departments_with_it": 1,
+     "from": "required"
+    },
+    {
+     "concept": "early-exposure",
+     "label": "早期体験実習（1年から医療現場へ）",
+     "departments_with_it": 2,
+     "from": "required"
+    },
+    {
+     "concept": "ipe",
+     "label": "他の医療職の学生と一緒に学ぶ（多職種連携）",
+     "departments_with_it": 2,
      "from": "required"
     }
    ],
@@ -119,9 +131,16 @@
    ],
    "note": "公式の基礎・社会医学系（https://www.m.u-tokyo.ac.jp/daigakuin/apply/faculty/1.html）と臨床医学系（https://www.m.u-tokyo.ac.jp/daigakuin/apply/faculty/2.html）で進級・必修条件を確認。臨床の内科各領域は2020年自己点検評価報告書（https://www.m.u-tokyo.ac.jp/education/file/SelfEvaluationReport_2020ja.pdf）で補足。科目一覧は年度表記なし、内科の詳細は最新版で要確認。",
    "source_url": "https://www.m.u-tokyo.ac.jp/education/faculty.html",
-   "features": [],
+   "features": [
+    {
+     "concept": "neuroscience",
+     "label": "基礎神経科学",
+     "departments_with_it": 2,
+     "from": "required"
+    }
+   ],
    "weak_features": [],
-   "standard_type": true,
+   "standard_type": false,
    "shared_with_some": []
   },
   {
@@ -177,18 +196,156 @@
      "label": "サイエンスPBL（問題基盤型学習）",
      "departments_with_it": 1,
      "from": "required"
+    },
+    {
+     "concept": "ipe",
+     "label": "他の医療職の学生と一緒に学ぶ（多職種連携）",
+     "departments_with_it": 2,
+     "from": "required"
+    },
+    {
+     "concept": "neuroscience",
+     "label": "基礎神経科学",
+     "departments_with_it": 2,
+     "from": "required"
     }
    ],
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": []
+  },
+  {
+   "university": "tsukuba",
+   "faculty": "医学群",
+   "department": "医学類",
+   "year": 2026,
+   "required": [
+    "専門（必修）: 医療・福祉現場でのふれあい等、医療概論、医学の基礎、医科分子生物学、機能・構造と病態Ⅰ・Ⅱ、社会医学実習、クリニカル・クラークシップ（M4〜M6）、アドヴァンストコース"
+   ],
+   "tags": [
+    "early-exposure",
+    "organ-integrated",
+    "public-health",
+    "medical-english",
+    "clinical-clerkship",
+    "molecular-med"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.tsukuba.ac.jp/education/ug-courses-directory/2026/pdf/5-2.pdf",
+   "core_tags": [
+    "student-research",
+    "anatomy",
+    "neuroscience"
+   ],
+   "core_source": "開設授業科目一覧2026の専門科目・専門基礎科目",
+   "features": [
+    {
+     "concept": "clinical-clerkship",
+     "label": "診療参加型の臨床実習（クリニカル・クラークシップ）",
+     "departments_with_it": 1,
+     "from": "required"
+    },
+    {
+     "concept": "medical-english",
+     "label": "医学英語",
+     "departments_with_it": 1,
+     "from": "required"
+    },
+    {
+     "concept": "molecular-med",
+     "label": "医科分子生物学・生化学",
+     "departments_with_it": 1,
+     "from": "required"
+    },
+    {
+     "concept": "organ-integrated",
+     "label": "機能・構造と病態（臓器ごとに正常と病気をつなぐ）",
+     "departments_with_it": 1,
+     "from": "required"
+    },
+    {
+     "concept": "early-exposure",
+     "label": "早期体験実習（1年から医療現場へ）",
+     "departments_with_it": 2,
+     "from": "required"
+    },
+    {
+     "concept": "student-research",
+     "label": "学生が研究室に入り研究する（全員）",
+     "departments_with_it": 2,
+     "from": "core"
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "neuroscience",
+     "label": "基礎神経科学",
+     "departments_with_it": 3
+    }
+   ]
+  },
+  {
+   "university": "chiba",
+   "faculty": "医学部",
+   "department": "医学科",
+   "year": 2026,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "公開資料に必修・選択の区別がないため、カリキュラム・ツリー2026の専門科目から主な分野を挙げた",
+   "source_url": "https://www.chiba-u.ac.jp/academics/files/pdf/2026_u_16.pdf",
+   "weak_tags": [
+    "anatomy",
+    "pathology",
+    "immunology",
+    "neuroscience",
+    "genomic-medicine",
+    "kampo",
+    "public-health",
+    "ipe",
+    "professionalism",
+    "student-research"
+   ],
+   "features": [],
+   "weak_features": [
+    {
+     "concept": "genomic-medicine",
+     "label": "遺伝分子医学",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "kampo",
+     "label": "和漢診療学（漢方医学）",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "professionalism",
+     "label": "6年一貫のプロフェッショナリズム教育",
+     "departments_with_it": 2
+    },
+    {
+     "concept": "student-research",
+     "label": "学生が研究室に入り研究する（全員）",
+     "departments_with_it": 2
+    }
+   ],
+   "standard_type": true,
+   "shared_with_some": []
   }
  ],
  "_analysis": {
-  "departments_with_data": 3,
+  "departments_with_data": 4,
   "base_threshold": 0.6,
   "rare_threshold": 2,
   "base": [
+   {
+    "concept": "public-health",
+    "label": "公衆衛生学",
+    "departments_with_it": 4
+   },
    {
     "concept": "anatomy",
     "label": "人体解剖学",
@@ -243,24 +400,10 @@
     "concept": "psychiatry",
     "label": "精神医学",
     "departments_with_it": 3
-   },
-   {
-    "concept": "public-health",
-    "label": "公衆衛生学",
-    "departments_with_it": 3
-   },
-   {
-    "concept": "ipe",
-    "label": "他の医療職の学生と一緒に学ぶ（多職種連携）",
-    "departments_with_it": 2
-   },
-   {
-    "concept": "neuroscience",
-    "label": "基礎神経科学",
-    "departments_with_it": 2
    }
   ],
   "concept_counts": {
+   "public-health": 4,
    "anatomy": 3,
    "cardiology": 3,
    "emergency-medicine": 3,
@@ -272,12 +415,15 @@
    "pathology": 3,
    "physiology": 3,
    "psychiatry": 3,
-   "public-health": 3,
+   "early-exposure": 2,
    "ipe": 2,
    "neuroscience": 2,
    "ai-bigdata": 1,
+   "clinical-clerkship": 1,
    "craft-talk": 1,
-   "early-exposure": 1,
+   "medical-english": 1,
+   "molecular-med": 1,
+   "organ-integrated": 1,
    "professionalism": 1,
    "science-pbl": 1,
    "student-research": 1

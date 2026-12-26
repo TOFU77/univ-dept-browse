@@ -25,7 +25,9 @@
   "research-project": "研究プロジェクト（学士課程の研究体験）",
   "polymer": "高分子化学",
   "biotech": "バイオテクノロジー・ケミカルバイオロジー",
-  "chem-society": "化学と環境・社会"
+  "chem-society": "化学と環境・社会",
+  "radio-geochem": "放射化学・地球環境化学",
+  "chem-safety": "化学の安全・リスク工学"
  },
  "departments": [
   {
@@ -63,7 +65,7 @@
     {
      "concept": "organic-chem",
      "label": "有機化学",
-     "departments_with_it": 6
+     "departments_with_it": 7
     }
    ]
   },
@@ -139,7 +141,7 @@
     {
      "concept": "organic-chem",
      "label": "有機化学",
-     "departments_with_it": 6
+     "departments_with_it": 7
     }
    ]
   },
@@ -173,6 +175,12 @@
    "core_source": "科目系統図の選択必修科目",
    "features": [
     {
+     "concept": "bio-basics",
+     "label": "生物学・生命科学の基礎も必修",
+     "departments_with_it": 3,
+     "from": "required"
+    },
+    {
      "concept": "polymer",
      "label": "高分子化学",
      "departments_with_it": 1,
@@ -183,11 +191,6 @@
    "standard_type": false,
    "shared_with_some": [
     {
-     "concept": "bio-basics",
-     "label": "生物学・生命科学の基礎も必修",
-     "departments_with_it": 3
-    },
-    {
      "concept": "math-physics-basics",
      "label": "数学・物理の基礎も必修",
      "departments_with_it": 4
@@ -195,12 +198,12 @@
     {
      "concept": "biochem",
      "label": "生化学・生命化学",
-     "departments_with_it": 7
+     "departments_with_it": 9
     },
     {
      "concept": "organic-chem",
      "label": "有機化学",
-     "departments_with_it": 10
+     "departments_with_it": 12
     }
    ]
   },
@@ -249,15 +252,21 @@
      "from": "required"
     },
     {
+     "concept": "bio-basics",
+     "label": "生物学・生命科学の基礎も必修",
+     "departments_with_it": 3,
+     "from": "required"
+    },
+    {
+     "concept": "colloquium",
+     "label": "輪講",
+     "departments_with_it": 3,
+     "from": "required"
+    },
+    {
      "concept": "biotech",
      "label": "バイオテクノロジー・ケミカルバイオロジー",
      "departments_with_it": 1,
-     "from": "core"
-    },
-    {
-     "concept": "quantum-chem",
-     "label": "量子化学",
-     "departments_with_it": 2,
      "from": "core"
     }
    ],
@@ -265,24 +274,19 @@
    "standard_type": false,
    "shared_with_some": [
     {
-     "concept": "bio-basics",
-     "label": "生物学・生命科学の基礎も必修",
-     "departments_with_it": 3
-    },
-    {
-     "concept": "colloquium",
-     "label": "輪講",
-     "departments_with_it": 3
+     "concept": "quantum-chem",
+     "label": "量子化学",
+     "departments_with_it": 4
     },
     {
      "concept": "biochem",
      "label": "生化学・生命化学",
-     "departments_with_it": 7
+     "departments_with_it": 9
     },
     {
      "concept": "organic-chem",
      "label": "有機化学",
-     "departments_with_it": 10
+     "departments_with_it": 12
     }
    ]
   },
@@ -316,16 +320,17 @@
      "label": "科学英語・英語で学ぶ化学",
      "departments_with_it": 2,
      "from": "required"
+    },
+    {
+     "concept": "colloquium",
+     "label": "輪講",
+     "departments_with_it": 3,
+     "from": "required"
     }
    ],
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": [
-    {
-     "concept": "colloquium",
-     "label": "輪講",
-     "departments_with_it": 3
-    },
     {
      "concept": "math-physics-basics",
      "label": "数学・物理の基礎も必修",
@@ -334,7 +339,7 @@
     {
      "concept": "organic-chem",
      "label": "有機化学",
-     "departments_with_it": 6
+     "departments_with_it": 7
     }
    ]
   },
@@ -362,20 +367,23 @@
    "reference": [],
    "note": null,
    "source_url": "https://www.univ.gakushuin.ac.jp/life/docs/2026%20%E5%AD%A6%E7%BF%92%E9%99%A2%E5%A4%A7%E5%AD%A6%204%E3%80%8C%E7%90%86%E5%AD%A6%E9%83%A8%20%E5%B1%A5%E4%BF%AE%E8%A6%81%E8%A6%A7%E3%80%8D.pdf",
-   "features": [],
-   "weak_features": [],
-   "standard_type": true,
-   "shared_with_some": [
+   "features": [
     {
      "concept": "bio-basics",
      "label": "生物学・生命科学の基礎も必修",
-     "departments_with_it": 3
+     "departments_with_it": 3,
+     "from": "required"
     },
     {
      "concept": "colloquium",
      "label": "輪講",
-     "departments_with_it": 3
-    },
+     "departments_with_it": 3,
+     "from": "required"
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
     {
      "concept": "math-physics-basics",
      "label": "数学・物理の基礎も必修",
@@ -384,7 +392,7 @@
     {
      "concept": "organic-chem",
      "label": "有機化学",
-     "departments_with_it": 6
+     "departments_with_it": 7
     }
    ]
   },
@@ -462,7 +470,7 @@
     {
      "concept": "organic-chem",
      "label": "有機化学",
-     "departments_with_it": 6
+     "departments_with_it": 7
     }
    ]
   },
@@ -509,7 +517,7 @@
     {
      "concept": "organic-chem",
      "label": "有機化学",
-     "departments_with_it": 6
+     "departments_with_it": 7
     }
    ]
   },
@@ -554,7 +562,7 @@
     {
      "concept": "organic-chem",
      "label": "有機化学",
-     "departments_with_it": 10
+     "departments_with_it": 12
     }
    ]
   },
@@ -591,59 +599,210 @@
     {
      "concept": "biochem",
      "label": "生化学・生命化学",
-     "departments_with_it": 7
+     "departments_with_it": 9
     },
     {
      "concept": "organic-chem",
      "label": "有機化学",
-     "departments_with_it": 10
+     "departments_with_it": 12
+    }
+   ]
+  },
+  {
+   "university": "tsukuba",
+   "faculty": "理工学群",
+   "department": "化学類",
+   "year": 2026,
+   "required": [
+    "専門基礎（必修）: 化学1〜3",
+    "専門（必修）: 物理化学専門実験、無機・分析化学専門実験、有機化学専門実験、卒業研究"
+   ],
+   "tags": [
+    "chem-lab",
+    "seminar-thesis",
+    "physical-chem",
+    "organic-chem",
+    "inorganic-chem",
+    "analytical-chem"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.tsukuba.ac.jp/education/ug-courses-directory/2026/pdf/5-2.pdf",
+   "core_tags": [
+    "radio-geochem",
+    "biochem",
+    "quantum-chem"
+   ],
+   "core_source": "開設授業科目一覧2026の専門科目・専門基礎科目",
+   "features": [
+    {
+     "concept": "radio-geochem",
+     "label": "放射化学・地球環境化学",
+     "departments_with_it": 2,
+     "from": "core"
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "organic-chem",
+     "label": "有機化学",
+     "departments_with_it": 7
+    },
+    {
+     "concept": "quantum-chem",
+     "label": "量子化学",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "biochem",
+     "label": "生化学・生命化学",
+     "departments_with_it": 9
+    }
+   ]
+  },
+  {
+   "university": "chiba",
+   "faculty": "理学部",
+   "department": "化学科",
+   "year": 2026,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "公開資料に必修・選択の区別がないため、カリキュラム・ツリー2026の専門科目から主な分野を挙げた",
+   "source_url": "https://www.chiba-u.ac.jp/academics/files/pdf/2026_u_07.pdf",
+   "weak_tags": [
+    "physical-chem",
+    "quantum-chem",
+    "inorganic-chem",
+    "analytical-chem",
+    "organic-chem",
+    "biochem",
+    "biotech",
+    "chem-lab"
+   ],
+   "features": [],
+   "weak_features": [
+    {
+     "concept": "biotech",
+     "label": "バイオテクノロジー・ケミカルバイオロジー",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "quantum-chem",
+     "label": "量子化学",
+     "departments_with_it": 2
+    }
+   ],
+   "standard_type": true,
+   "shared_with_some": []
+  },
+  {
+   "university": "tmu",
+   "faculty": "理学部",
+   "department": "化学科",
+   "year": 2024,
+   "required": [
+    "必修: 化学概説、化学実験、無機化学総論、分析化学、化学安全教育、専門実験、特別研究"
+   ],
+   "tags": [
+    "chem-lab",
+    "inorganic-chem",
+    "analytical-chem",
+    "chem-safety",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.tmu.ac.jp/university/kyouikujouhoutop/jugyoutop/coursetable_science.html",
+   "core_tags": [
+    "quantum-chem",
+    "physical-chem",
+    "organic-chem",
+    "biochem",
+    "radio-geochem"
+   ],
+   "core_source": "履修モデルの選択必修・選択科目",
+   "features": [
+    {
+     "concept": "chem-safety",
+     "label": "化学の安全・リスク工学",
+     "departments_with_it": 1,
+     "from": "required"
+    },
+    {
+     "concept": "radio-geochem",
+     "label": "放射化学・地球環境化学",
+     "departments_with_it": 2,
+     "from": "core"
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "quantum-chem",
+     "label": "量子化学",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "biochem",
+     "label": "生化学・生命化学",
+     "departments_with_it": 9
+    },
+    {
+     "concept": "organic-chem",
+     "label": "有機化学",
+     "departments_with_it": 12
     }
    ]
   }
  ],
  "_analysis": {
-  "departments_with_data": 11,
+  "departments_with_data": 13,
   "base_threshold": 0.6,
-  "rare_threshold": 2,
+  "rare_threshold": 3,
   "base": [
    {
     "concept": "chem-lab",
     "label": "化学実験を学期ごとに積み上げる",
-    "departments_with_it": 9
+    "departments_with_it": 11
    },
    {
     "concept": "seminar-thesis",
     "label": "卒業研究が必修",
-    "departments_with_it": 8
+    "departments_with_it": 10
    },
    {
     "concept": "analytical-chem",
     "label": "分析化学",
-    "departments_with_it": 7
+    "departments_with_it": 9
    },
    {
     "concept": "inorganic-chem",
     "label": "無機化学",
-    "departments_with_it": 7
+    "departments_with_it": 9
    },
    {
     "concept": "physical-chem",
     "label": "物理化学",
-    "departments_with_it": 7
+    "departments_with_it": 8
    }
   ],
   "concept_counts": {
-   "chem-lab": 9,
-   "seminar-thesis": 8,
-   "analytical-chem": 7,
-   "inorganic-chem": 7,
-   "physical-chem": 7,
-   "organic-chem": 6,
+   "chem-lab": 11,
+   "seminar-thesis": 10,
+   "analytical-chem": 9,
+   "inorganic-chem": 9,
+   "physical-chem": 8,
+   "organic-chem": 7,
    "biochem": 4,
    "math-physics-basics": 4,
    "bio-basics": 3,
    "colloquium": 3,
    "sci-english": 2,
+   "chem-safety": 1,
    "eng-practice": 1,
    "info-chem": 1,
    "programming": 1,

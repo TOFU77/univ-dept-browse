@@ -24,7 +24,10 @@
   "early-exposure": "早期体験学習",
   "career": "キャリア学習",
   "pharm-lab": "薬学の実習を学年ごとに積み上げる",
-  "seminar-thesis": "卒業研究が必修"
+  "seminar-thesis": "卒業研究が必修",
+  "immuno-infection": "免疫と感染症",
+  "pharma-ds": "薬学データサイエンス",
+  "drug-discovery": "創薬科学・分子イメージング"
  },
  "departments": [
   {
@@ -188,6 +191,60 @@
    "reference": [],
    "note": "薬学部便覧2026の授業科目一覧の印（④薬科学科の必修、⑥薬学科の必修）から読んだ。",
    "source_url": "https://www.u-tokyo.ac.jp/content/400283148.pdf"
+  },
+  {
+   "university": "chiba",
+   "faculty": "薬学部",
+   "department": "薬学科",
+   "year": 2026,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "公開資料に必修・選択の区別がないため、カリキュラム・ツリー2026の専門科目から主な分野を挙げた",
+   "source_url": "https://www.chiba-u.ac.jp/academics/files/pdf/2026_u_17.pdf",
+   "weak_tags": [
+    "organic-chem",
+    "analytical-physchem",
+    "biochem-molbio",
+    "pharmacology",
+    "pharmaceutics",
+    "hygiene",
+    "pathophysiology",
+    "natural-products",
+    "immuno-infection",
+    "clinical-practice",
+    "regulatory",
+    "communication"
+   ]
+  },
+  {
+   "university": "chiba",
+   "faculty": "薬学部",
+   "department": "薬科学科",
+   "year": 2026,
+   "required": [
+    "必修: 有機化学、分析化学、物理化学、生物化学、衛生薬学、薬理学、薬剤学、免疫学、微生物・感染症学、薬学データサイエンス、専門職連携Ⅰ、創薬有機化学"
+   ],
+   "tags": [
+    "organic-chem",
+    "analytical-physchem",
+    "biochem-molbio",
+    "pharmacology",
+    "pharmaceutics",
+    "hygiene",
+    "immuno-infection",
+    "pharma-ds",
+    "communication"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.chiba-u.ac.jp/academics/files/pdf/2026_u_18.pdf",
+   "core_tags": [
+    "drug-discovery",
+    "natural-products",
+    "regulatory"
+   ],
+   "core_source": "カリキュラム・ツリー2026の専門科目"
   }
  ]
 }

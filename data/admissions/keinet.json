@@ -9320,6 +9320,3552 @@
    ],
    "rec_url": "https://search.keinet.ne.jp/1110/recommend/exam_rec",
    "retrieved": "2026-12-23"
+  },
+  "tsukuba": {
+   "code": "1085",
+   "retrieved": "2026-12-26",
+   "border": {
+    "人文・文化学群": {
+     "faculty": null,
+     "departments": {
+      "人文": 62.5,
+      "比較文化": 62.5,
+      "日本語・日本文化": 55.0
+     }
+    },
+    "社会・国際学群": {
+     "faculty": null,
+     "departments": {
+      "社会": 65.0,
+      "国際総合": 62.5
+     }
+    },
+    "理工学群": {
+     "faculty": null,
+     "departments": {
+      "数学": 57.5,
+      "物理": 62.5,
+      "化学": 60.0,
+      "応用理工": 60.0,
+      "工学システム": 60.0,
+      "社会工": 57.5
+     }
+    },
+    "生命環境学群": {
+     "faculty": null,
+     "departments": {
+      "生物": 60.0,
+      "生物資源": 57.5,
+      "地球": 60.0
+     }
+    },
+    "医学群": {
+     "faculty": null,
+     "departments": {
+      "医": 65.0,
+      "看護": 55.0,
+      "医療科学": 57.5
+     }
+    },
+    "芸術専門学群": {
+     "faculty": 57.5,
+     "departments": {
+      "": 57.5
+     }
+    },
+    "体育専門学群": {
+     "faculty": 57.5,
+     "departments": {
+      "": 57.5
+     }
+    },
+    "人間学群": {
+     "faculty": null,
+     "departments": {
+      "教育": 62.5,
+      "心理": 62.5,
+      "障害科学": 60.0
+     }
+    },
+    "情報学群": {
+     "faculty": null,
+     "departments": {
+      "情報科学": 60.0,
+      "情報メディア創成": 57.5,
+      "知識情報・図書館": 57.5
+     }
+    }
+   },
+   "border_by_method": {
+    "総合選抜": {
+     "min": 57.5,
+     "max": 60.0
+    },
+    "人文・文化学群": {
+     "min": 62.5,
+     "max": 62.5
+    },
+    "社会・国際学群": {
+     "min": 62.5,
+     "max": 65.0
+    },
+    "理工学群": {
+     "min": 57.5,
+     "max": 60.0
+    },
+    "生命環境学群": {
+     "min": 57.5,
+     "max": 57.5
+    },
+    "医学群": {
+     "min": 57.5,
+     "max": 65.0
+    },
+    "人間学群": {
+     "min": 62.5,
+     "max": 65.0
+    },
+    "情報学群": {
+     "min": 57.5,
+     "max": 60.0
+    }
+   },
+   "border_url": "https://search.keinet.ne.jp/1085/general/border_rate",
+   "students": {
+    "人文・文化学群": {
+     "total": 946.0,
+     "male": 429.0,
+     "female": 517.0
+    },
+    "社会・国際学群": {
+     "total": 687.0,
+     "male": 360.0,
+     "female": 327.0
+    },
+    "理工学群": {
+     "total": 2133.0,
+     "male": 1779.0,
+     "female": 354.0
+    },
+    "生命環境学群": {
+     "total": 1023.0,
+     "male": 561.0,
+     "female": 462.0
+    },
+    "医学群（医学類）": {
+     "total": 823.0,
+     "male": 528.0,
+     "female": 295.0
+    },
+    "医学群（医学類以外）": {
+     "total": 462.0,
+     "male": 70.0,
+     "female": 392.0
+    },
+    "芸術専門学群": {
+     "total": 450.0,
+     "male": 84.0,
+     "female": 366.0
+    },
+    "体育専門学群": {
+     "total": 1042.0,
+     "male": 726.0,
+     "female": 316.0
+    },
+    "人間学群": {
+     "total": 515.0,
+     "male": 193.0,
+     "female": 322.0
+    },
+    "情報学群": {
+     "total": 1059.0,
+     "male": 796.0,
+     "female": 263.0
+    },
+    "総合学域群（第1類）": {
+     "total": 127.0,
+     "male": 64.0,
+     "female": 63.0
+    },
+    "総合学域群（第2・3類）": {
+     "total": 294.0,
+     "male": 234.0,
+     "female": 60.0
+    }
+   },
+   "students_year": 2025,
+   "students_url": "https://search.keinet.ne.jp/1085/outline/department",
+   "progress": {
+    "人文・文化学群": [
+     {
+      "department": "人文学類",
+      "graduates": 122.0,
+      "further_study": 30.0,
+      "employed": 76.0,
+      "other": 16.0
+     },
+     {
+      "department": "比較文化学類",
+      "graduates": 91.0,
+      "further_study": 15.0,
+      "employed": 69.0,
+      "other": 7.0
+     },
+     {
+      "department": "日本語・日本文化学類",
+      "graduates": 26.0,
+      "further_study": 4.0,
+      "employed": 19.0,
+      "other": 3.0
+     }
+    ],
+    "社会・国際学群": [
+     {
+      "department": "社会学類",
+      "graduates": 85.0,
+      "further_study": 10.0,
+      "employed": 67.0,
+      "other": 8.0
+     },
+     {
+      "department": "国際総合学類",
+      "graduates": 98.0,
+      "further_study": 16.0,
+      "employed": 72.0,
+      "other": 10.0
+     }
+    ],
+    "理工学群": [
+     {
+      "department": "数学類",
+      "graduates": 42.0,
+      "further_study": 22.0,
+      "employed": 17.0,
+      "other": 3.0
+     },
+     {
+      "department": "物理学類",
+      "graduates": 61.0,
+      "further_study": 50.0,
+      "employed": 8.0,
+      "other": 3.0
+     },
+     {
+      "department": "化学類",
+      "graduates": 57.0,
+      "further_study": 52.0,
+      "employed": 4.0,
+      "other": 1.0
+     },
+     {
+      "department": "応用理工学類",
+      "graduates": 128.0,
+      "further_study": 117.0,
+      "employed": 4.0,
+      "other": 7.0
+     },
+     {
+      "department": "工学システム学類",
+      "graduates": 131.0,
+      "further_study": 112.0,
+      "employed": 15.0,
+      "other": 4.0
+     },
+     {
+      "department": "社会工学類",
+      "graduates": 133.0,
+      "further_study": 84.0,
+      "employed": 42.0,
+      "other": 7.0
+     }
+    ],
+    "生命環境学群": [
+     {
+      "department": "生物学類",
+      "graduates": 80.0,
+      "further_study": 61.0,
+      "employed": 15.0,
+      "other": 4.0
+     },
+     {
+      "department": "生物資源学類",
+      "graduates": 131.0,
+      "further_study": 99.0,
+      "employed": 25.0,
+      "other": 7.0
+     },
+     {
+      "department": "地球学類",
+      "graduates": 52.0,
+      "further_study": 39.0,
+      "employed": 13.0,
+      "other": null
+     }
+    ],
+    "医学群": [
+     {
+      "department": "医学類",
+      "graduates": 139.0,
+      "further_study": null,
+      "employed": null,
+      "other": 139.0
+     },
+     {
+      "department": "看護学類",
+      "graduates": 80.0,
+      "further_study": 12.0,
+      "employed": 60.0,
+      "other": 8.0
+     },
+     {
+      "department": "医療科学類",
+      "graduates": 39.0,
+      "further_study": 26.0,
+      "employed": 12.0,
+      "other": 1.0
+     }
+    ],
+    "芸術専門学群": [
+     {
+      "department": null,
+      "graduates": 101.0,
+      "further_study": 36.0,
+      "employed": 56.0,
+      "other": 9.0
+     }
+    ],
+    "体育専門学群": [
+     {
+      "department": null,
+      "graduates": 260.0,
+      "further_study": 63.0,
+      "employed": 188.0,
+      "other": 9.0
+     }
+    ],
+    "人間学群": [
+     {
+      "department": "教育学類",
+      "graduates": 39.0,
+      "further_study": 14.0,
+      "employed": 24.0,
+      "other": 1.0
+     },
+     {
+      "department": "心理学類",
+      "graduates": 53.0,
+      "further_study": 16.0,
+      "employed": 32.0,
+      "other": 5.0
+     },
+     {
+      "department": "障害科学類",
+      "graduates": 39.0,
+      "further_study": 16.0,
+      "employed": 22.0,
+      "other": 1.0
+     }
+    ],
+    "情報学群": [
+     {
+      "department": "情報科学類",
+      "graduates": 88.0,
+      "further_study": 73.0,
+      "employed": 10.0,
+      "other": 5.0
+     },
+     {
+      "department": "情報メディア創成学類",
+      "graduates": 67.0,
+      "further_study": 44.0,
+      "employed": 15.0,
+      "other": 8.0
+     },
+     {
+      "department": "知識情報・図書館学類",
+      "graduates": 115.0,
+      "further_study": 34.0,
+      "employed": 68.0,
+      "other": 13.0
+     }
+    ]
+   },
+   "progress_year": 2024,
+   "progress_url": "https://search.keinet.ne.jp/1085/outline/admission_employment",
+   "ao": [
+    {
+     "faculty": "人文・文化学群",
+     "department": "人文学類",
+     "program": "アドミッションセンター入試（5）"
+    },
+    {
+     "faculty": "人文・文化学群",
+     "department": "比較文化学類",
+     "program": "アドミッションセンター入試（5）"
+    },
+    {
+     "faculty": "人文・文化学群",
+     "department": "日本語・日本文化学類",
+     "program": "アドミッションセンター入試（3）"
+    },
+    {
+     "faculty": "生命環境学群",
+     "department": "生物学類",
+     "program": "アドミッションセンター入試（3）"
+    },
+    {
+     "faculty": "理工学群",
+     "department": "化学類",
+     "program": "国際科学オリンピック特別入試（若干）"
+    },
+    {
+     "faculty": "医学群",
+     "department": "医学類",
+     "program": "研究型人材入試（若干）"
+    },
+    {
+     "faculty": "体育専門学群",
+     "department": "",
+     "program": "アドミッションセンター入試（8）"
+    },
+    {
+     "faculty": "情報学群",
+     "department": "情報科学類",
+     "program": "アドミッションセンター入試（8）"
+    },
+    {
+     "faculty": "情報学群",
+     "department": "情報科学類",
+     "program": "国際科学オリンピック特別入試（若干）"
+    },
+    {
+     "faculty": "情報学群",
+     "department": "情報メディア創成学類",
+     "program": "アドミッションセンター入試（5）"
+    },
+    {
+     "faculty": "情報学群",
+     "department": "情報メディア創成学類",
+     "program": "国際科学オリンピック特別入試（若干）"
+    },
+    {
+     "faculty": "情報学群",
+     "department": "知識情報・図書館学類",
+     "program": "アドミッションセンター入試（5）"
+    },
+    {
+     "faculty": "情報学群",
+     "department": "知識情報・図書館学類",
+     "program": "入試お問い合わせ先"
+    },
+    {
+     "faculty": "情報学群",
+     "department": "知識情報・図書館学類",
+     "program": "担当部署"
+    },
+    {
+     "faculty": "情報学群",
+     "department": "知識情報・図書館学類",
+     "program": "電話番号"
+    },
+    {
+     "faculty": "情報学群",
+     "department": "知識情報・図書館学類",
+     "program": "所在地"
+    },
+    {
+     "faculty": "情報学群",
+     "department": "知識情報・図書館学類",
+     "program": "一緒に見られた大学"
+    },
+    {
+     "faculty": "情報学群",
+     "department": "知識情報・図書館学類",
+     "program": "HOME"
+    },
+    {
+     "faculty": "情報学群",
+     "department": "知識情報・図書館学類",
+     "program": "学問情報"
+    },
+    {
+     "faculty": "情報学群",
+     "department": "知識情報・図書館学類",
+     "program": "大学を探す"
+    },
+    {
+     "faculty": "情報学群",
+     "department": "知識情報・図書館学類",
+     "program": "大学入試情報"
+    },
+    {
+     "faculty": "情報学群",
+     "department": "知識情報・図書館学類",
+     "program": "受験対策・勉強法"
+    },
+    {
+     "faculty": "情報学群",
+     "department": "知識情報・図書館学類",
+     "program": "河合塾グループサイトのご案内"
+    }
+   ],
+   "ao_url": "https://search.keinet.ne.jp/1085/recommend/exam_ao",
+   "rec": [
+    {
+     "faculty": "人文・文化学群",
+     "department": "人文学類",
+     "program": "推薦入試（15）"
+    },
+    {
+     "faculty": "人文・文化学群",
+     "department": "比較文化学類",
+     "program": "推薦入試（16）"
+    },
+    {
+     "faculty": "人文・文化学群",
+     "department": "日本語・日本文化学類",
+     "program": "推薦入試（14）"
+    },
+    {
+     "faculty": "社会・国際学群",
+     "department": "社会学類",
+     "program": "推薦入試（16）"
+    },
+    {
+     "faculty": "社会・国際学群",
+     "department": "国際総合学類",
+     "program": "推薦入試（20）"
+    },
+    {
+     "faculty": "生命環境学群",
+     "department": "生物学類",
+     "program": "推薦入試（22）"
+    },
+    {
+     "faculty": "生命環境学群",
+     "department": "生物資源学類",
+     "program": "推薦入試（27 他方式の募集人員を含む）"
+    },
+    {
+     "faculty": "生命環境学群",
+     "department": "地球学類",
+     "program": "推薦入試（10）"
+    },
+    {
+     "faculty": "理工学群",
+     "department": "数学類",
+     "program": "推薦入試（8）"
+    },
+    {
+     "faculty": "理工学群",
+     "department": "物理学類",
+     "program": "推薦入試（14）"
+    },
+    {
+     "faculty": "理工学群",
+     "department": "化学類",
+     "program": "推薦入試（12）"
+    },
+    {
+     "faculty": "理工学群",
+     "department": "応用理工学類",
+     "program": "推薦入試（16）"
+    },
+    {
+     "faculty": "理工学群",
+     "department": "工学システム学類",
+     "program": "推薦入試（20）"
+    },
+    {
+     "faculty": "理工学群",
+     "department": "社会工学類",
+     "program": "推薦入試（12）"
+    },
+    {
+     "faculty": "医学群",
+     "department": "医学類",
+     "program": "推薦入試（44）"
+    },
+    {
+     "faculty": "医学群",
+     "department": "医学類",
+     "program": "推薦入試〔地域枠〕（23）"
+    },
+    {
+     "faculty": "医学群",
+     "department": "看護学類",
+     "program": "推薦入試（28）"
+    },
+    {
+     "faculty": "医学群",
+     "department": "医療科学類",
+     "program": "推薦入試（10）"
+    },
+    {
+     "faculty": "芸術専門学群",
+     "department": "",
+     "program": "推薦入試（35）"
+    },
+    {
+     "faculty": "体育専門学群",
+     "department": "",
+     "program": "推薦入試（90）"
+    },
+    {
+     "faculty": "情報学群",
+     "department": "情報科学類",
+     "program": "推薦入試（12）"
+    },
+    {
+     "faculty": "情報学群",
+     "department": "情報メディア創成学類",
+     "program": "推薦入試（10）"
+    },
+    {
+     "faculty": "情報学群",
+     "department": "知識情報・図書館学類",
+     "program": "推薦入試（32）"
+    },
+    {
+     "faculty": "人間学群",
+     "department": "教育学類",
+     "program": "推薦入試（7）"
+    },
+    {
+     "faculty": "人間学群",
+     "department": "心理学類",
+     "program": "推薦入試（12）"
+    },
+    {
+     "faculty": "人間学群",
+     "department": "障害科学類",
+     "program": "推薦入試（11）"
+    },
+    {
+     "faculty": "人間学群",
+     "department": "障害科学類",
+     "program": "入試お問い合わせ先"
+    },
+    {
+     "faculty": "人間学群",
+     "department": "障害科学類",
+     "program": "担当部署"
+    },
+    {
+     "faculty": "人間学群",
+     "department": "障害科学類",
+     "program": "電話番号"
+    },
+    {
+     "faculty": "人間学群",
+     "department": "障害科学類",
+     "program": "所在地"
+    },
+    {
+     "faculty": "人間学群",
+     "department": "障害科学類",
+     "program": "一緒に見られた大学"
+    },
+    {
+     "faculty": "人間学群",
+     "department": "障害科学類",
+     "program": "HOME"
+    },
+    {
+     "faculty": "人間学群",
+     "department": "障害科学類",
+     "program": "学問情報"
+    },
+    {
+     "faculty": "人間学群",
+     "department": "障害科学類",
+     "program": "大学を探す"
+    },
+    {
+     "faculty": "人間学群",
+     "department": "障害科学類",
+     "program": "大学入試情報"
+    },
+    {
+     "faculty": "人間学群",
+     "department": "障害科学類",
+     "program": "受験対策・勉強法"
+    },
+    {
+     "faculty": "人間学群",
+     "department": "障害科学類",
+     "program": "河合塾グループサイトのご案内"
+    }
+   ],
+   "rec_url": "https://search.keinet.ne.jp/1085/recommend/exam_rec"
+  },
+  "chiba": {
+   "code": "1105",
+   "retrieved": "2026-12-26",
+   "border": {
+    "文学部": {
+     "faculty": null,
+     "departments": {
+      "行動科学": 60.0,
+      "歴史学": 62.5,
+      "日本・ユーラシア文化": 60.0,
+      "国際言語文化学": 60.0
+     }
+    },
+    "国際教養学部": {
+     "faculty": 60.0,
+     "departments": {
+      "国際教養": 60.0
+     }
+    },
+    "法政経学部": {
+     "faculty": 60.0,
+     "departments": {
+      "法政経": 60.0
+     }
+    },
+    "教育学部": {
+     "faculty": null,
+     "departments": {
+      "小学校": 52.5,
+      "中学－国語科教育": 52.5,
+      "中学－社会科教育": 57.5,
+      "中学－数学科教育": 57.5,
+      "中学－理科教育": 52.5,
+      "中学－技術科教育": 50.0,
+      "小中－音楽科教育": 42.5,
+      "小中－図画工作・美術科教育": 50.0,
+      "小中－保健体育科教育": 47.5,
+      "小中－家庭科教育": 50.0,
+      "英語教育": 55.0,
+      "特別支援教育": 52.5,
+      "乳幼児教育": 52.5,
+      "養護教諭": 50.0
+     }
+    },
+    "理学部": {
+     "faculty": null,
+     "departments": {
+      "数学・情報数理": 60.0,
+      "物理": 62.5,
+      "化学": 60.0,
+      "生物": 57.5,
+      "地球科学": 57.5
+     }
+    },
+    "工学部": {
+     "faculty": null,
+     "departments": {
+      "建築学": 62.5,
+      "都市工学": 62.5,
+      "デザイン": 57.5,
+      "機械工学": 62.5,
+      "医工学": 60.0,
+      "電気電子工学": 62.5,
+      "物質科学": 57.5,
+      "共生応用化学": 57.5
+     }
+    },
+    "情報・データサイエンス学部": {
+     "faculty": 60.0,
+     "departments": {
+      "情報・データサイエンス": 60.0
+     }
+    },
+    "園芸学部": {
+     "faculty": null,
+     "departments": {
+      "園芸": 55.0,
+      "応用生命化学": 57.5,
+      "緑地環境": 55.0,
+      "食料資源経済": 57.5
+     }
+    },
+    "医学部": {
+     "faculty": 67.5,
+     "departments": {
+      "医": 67.5
+     }
+    },
+    "薬学部": {
+     "faculty": 62.5,
+     "departments": {
+      "薬": null,
+      "薬科学": 62.5
+     }
+    },
+    "看護学部": {
+     "faculty": 55.0,
+     "departments": {
+      "看護": 55.0
+     }
+    }
+   },
+   "border_by_method": {
+    "文学部": {
+     "min": 57.5,
+     "max": 60.0
+    },
+    "国際教養学部": {
+     "min": 57.5,
+     "max": 57.5
+    },
+    "法政経学部": {
+     "min": 60.0,
+     "max": 60.0
+    },
+    "教育学部": {
+     "min": 45.0,
+     "max": 57.5
+    },
+    "理学部": {
+     "min": 57.5,
+     "max": 62.5
+    },
+    "工学部": {
+     "min": 57.5,
+     "max": 62.5
+    },
+    "情報・データサイエンス学部": {
+     "min": 57.5,
+     "max": 57.5
+    },
+    "園芸学部": {
+     "min": 52.5,
+     "max": 60.0
+    },
+    "医学部": {
+     "min": 67.5,
+     "max": 70.0
+    },
+    "薬学部": {
+     "min": 62.5,
+     "max": 65.0
+    },
+    "看護学部": {
+     "min": 52.5,
+     "max": 52.5
+    }
+   },
+   "border_url": "https://search.keinet.ne.jp/1105/general/border_rate",
+   "students": {
+    "文学部": {
+     "total": 767.0,
+     "male": 320.0,
+     "female": 447.0
+    },
+    "国際教養学部": {
+     "total": 389.0,
+     "male": 149.0,
+     "female": 240.0
+    },
+    "法政経学部": {
+     "total": 1594.0,
+     "male": 1063.0,
+     "female": 531.0
+    },
+    "教育学部": {
+     "total": 1622.0,
+     "male": 572.0,
+     "female": 1050.0
+    },
+    "理学部": {
+     "total": 882.0,
+     "male": 727.0,
+     "female": 155.0
+    },
+    "工学部": {
+     "total": 2629.0,
+     "male": 2116.0,
+     "female": 513.0
+    },
+    "情報・データサイエンス学部": {
+     "total": 205.0,
+     "male": 170.0,
+     "female": 35.0
+    },
+    "園芸学部": {
+     "total": 827.0,
+     "male": 395.0,
+     "female": 432.0
+    },
+    "医学部": {
+     "total": 715.0,
+     "male": 506.0,
+     "female": 209.0
+    },
+    "薬学部（薬学科）": {
+     "total": 372.0,
+     "male": 132.0,
+     "female": 240.0
+    },
+    "薬学部（薬科学科）": {
+     "total": 108.0,
+     "male": 67.0,
+     "female": 41.0
+    },
+    "看護学部": {
+     "total": 340.0,
+     "male": 13.0,
+     "female": 327.0
+    }
+   },
+   "students_year": 2025,
+   "students_url": "https://search.keinet.ne.jp/1105/outline/department",
+   "progress": {
+    "文学部": [
+     {
+      "department": "人文学科",
+      "graduates": 175.0,
+      "further_study": 24.0,
+      "employed": 141.0,
+      "other": 10.0
+     },
+     {
+      "department": "国際言語文化学科",
+      "graduates": 1.0,
+      "further_study": null,
+      "employed": null,
+      "other": 1.0
+     }
+    ],
+    "国際教養学部": [
+     {
+      "department": "国際教養学科",
+      "graduates": 96.0,
+      "further_study": 3.0,
+      "employed": 83.0,
+      "other": 10.0
+     }
+    ],
+    "法政経学部": [
+     {
+      "department": "法政経学科",
+      "graduates": 344.0,
+      "further_study": 22.0,
+      "employed": 291.0,
+      "other": 31.0
+     }
+    ],
+    "教育学部": [
+     {
+      "department": "学校教員養成課程",
+      "graduates": 367.0,
+      "further_study": 50.0,
+      "employed": 306.0,
+      "other": 11.0
+     },
+     {
+      "department": "小学校教員養成課程",
+      "graduates": 1.0,
+      "further_study": null,
+      "employed": null,
+      "other": 1.0
+     },
+     {
+      "department": "中学校教員養成課程",
+      "graduates": 1.0,
+      "further_study": 1.0,
+      "employed": null,
+      "other": null
+     }
+    ],
+    "理学部": [
+     {
+      "department": "数学・情報数理学科",
+      "graduates": 39.0,
+      "further_study": 19.0,
+      "employed": 20.0,
+      "other": null
+     },
+     {
+      "department": "物理学科",
+      "graduates": 35.0,
+      "further_study": 28.0,
+      "employed": 5.0,
+      "other": 2.0
+     },
+     {
+      "department": "化学科",
+      "graduates": 38.0,
+      "further_study": 31.0,
+      "employed": 6.0,
+      "other": 1.0
+     },
+     {
+      "department": "生物学科",
+      "graduates": 42.0,
+      "further_study": 33.0,
+      "employed": 7.0,
+      "other": 2.0
+     },
+     {
+      "department": "地球科学科",
+      "graduates": 37.0,
+      "further_study": 23.0,
+      "employed": 12.0,
+      "other": 2.0
+     }
+    ],
+    "工学部": [
+     {
+      "department": "総合工学科",
+      "graduates": 644.0,
+      "further_study": 497.0,
+      "employed": 123.0,
+      "other": 24.0
+     },
+     {
+      "department": "画像科学科",
+      "graduates": 2.0,
+      "further_study": null,
+      "employed": 2.0,
+      "other": null
+     }
+    ],
+    "園芸学部": [
+     {
+      "department": "園芸学科",
+      "graduates": 62.0,
+      "further_study": 34.0,
+      "employed": 25.0,
+      "other": 3.0
+     },
+     {
+      "department": "応用生命化学科",
+      "graduates": 32.0,
+      "further_study": 29.0,
+      "employed": 2.0,
+      "other": 1.0
+     },
+     {
+      "department": "緑地環境学科",
+      "graduates": 61.0,
+      "further_study": 27.0,
+      "employed": 31.0,
+      "other": 3.0
+     },
+     {
+      "department": "食料資源経済学科",
+      "graduates": 35.0,
+      "further_study": 4.0,
+      "employed": 30.0,
+      "other": 1.0
+     }
+    ],
+    "医学部": [
+     {
+      "department": "医学科",
+      "graduates": 127.0,
+      "further_study": null,
+      "employed": null,
+      "other": 127.0
+     }
+    ],
+    "薬学部": [
+     {
+      "department": "薬学科",
+      "graduates": 50.0,
+      "further_study": 3.0,
+      "employed": 47.0,
+      "other": null
+     },
+     {
+      "department": "薬科学科",
+      "graduates": 41.0,
+      "further_study": 41.0,
+      "employed": null,
+      "other": null
+     }
+    ],
+    "看護学部": [
+     {
+      "department": "看護学科",
+      "graduates": 75.0,
+      "further_study": 7.0,
+      "employed": 67.0,
+      "other": 1.0
+     }
+    ]
+   },
+   "progress_year": 2024,
+   "progress_url": "https://search.keinet.ne.jp/1105/outline/admission_employment",
+   "ao": [
+    {
+     "faculty": "文学部",
+     "department": "日本・ユーラシア文化",
+     "program": "総合型（3）"
+    },
+    {
+     "faculty": "国際教養学部",
+     "department": "国際教養学科",
+     "program": "総合型（7）"
+    },
+    {
+     "faculty": "法政経学部",
+     "department": "法政経学科",
+     "program": "総合型（5）"
+    },
+    {
+     "faculty": "法政経学部",
+     "department": "法政経学科",
+     "program": "経済学コース経済学特進プログラム"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "小学校",
+     "program": "総合型(方式Ⅰ)（4）"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "小学校",
+     "program": "国語科"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "小学校",
+     "program": "総合型(方式Ⅰ)（4）"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "小学校",
+     "program": "社会科"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "小学校",
+     "program": "総合型(方式Ⅰ)（4）"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "小学校",
+     "program": "算数科"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "小学校",
+     "program": "総合型(方式Ⅰ)（4）"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "小学校",
+     "program": "理科"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "小学校",
+     "program": "総合型(方式Ⅰ)（4）"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "小学校",
+     "program": "教育学"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "小学校",
+     "program": "総合型(方式Ⅰ)（4）"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "小学校",
+     "program": "教育心理学"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "小学校",
+     "program": "総合型(方式Ⅰ)（1）"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "小学校",
+     "program": "技術・ものづくり"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "小学校",
+     "program": "総合型(方式Ⅲ)（6）"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "小学校",
+     "program": "国語科"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "小学校",
+     "program": "総合型(方式Ⅲ)（6）"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "小学校",
+     "program": "社会科"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "小学校",
+     "program": "総合型(方式Ⅲ)（6）"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "小学校",
+     "program": "算数科"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "小学校",
+     "program": "総合型(方式Ⅲ)（6）"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "小学校",
+     "program": "理科"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "小学校",
+     "program": "総合型(方式Ⅲ)（6）"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "小学校",
+     "program": "教育学"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "小学校",
+     "program": "総合型(方式Ⅲ)（6）"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "小学校",
+     "program": "教育心理学"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "小学校",
+     "program": "総合型(方式Ⅲ)（2）"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "小学校",
+     "program": "技術・ものづくり"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "中学－国語科教育",
+     "program": "総合型(方式Ⅰ)（2）"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "中学－社会科教育",
+     "program": "総合型(方式Ⅰ)（2）"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "中学－数学科教育",
+     "program": "総合型(方式Ⅰ)（2）"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "中学－理科教育",
+     "program": "総合型(方式Ⅰ)（2）"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "特別支援教育",
+     "program": "総合型(方式Ⅲ)（8）"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "乳幼児教育",
+     "program": "総合型(方式Ⅰ)（5）"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "養護教諭",
+     "program": "総合型(方式Ⅰ)（5）"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "小中－音楽科教育",
+     "program": "総合型(方式Ⅰ)（6）"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "小中－図画工作・美術科教育",
+     "program": "総合型(方式Ⅰ)（3）"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "小中－図画工作・美術科教育",
+     "program": "総合型(方式Ⅲ)（2）"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "小中－保健体育科教育",
+     "program": "総合型(方式Ⅰ)（2）"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "小中－保健体育科教育",
+     "program": "総合型(方式Ⅲ)（5）"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "小中－家庭科教育",
+     "program": "総合型(方式Ⅰ)（3）"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "英語教育",
+     "program": "総合型(方式Ⅲ)（10）"
+    },
+    {
+     "faculty": "理学部",
+     "department": "物理学科",
+     "program": "総合型（4）"
+    },
+    {
+     "faculty": "理学部",
+     "department": "地球科学科",
+     "program": "総合型（4）"
+    },
+    {
+     "faculty": "工学部",
+     "department": "デザイン",
+     "program": "総合型（20）"
+    },
+    {
+     "faculty": "工学部",
+     "department": "物質科学",
+     "program": "総合型 理数大好き学生(方式Ⅰ)（9 方式Ⅰ・Ⅱの合計）"
+    },
+    {
+     "faculty": "工学部",
+     "department": "物質科学",
+     "program": "総合型 理数大好き学生(方式Ⅱ)（9 方式Ⅰ・Ⅱの合計）"
+    },
+    {
+     "faculty": "園芸学部",
+     "department": "園芸学科",
+     "program": "総合型（5）"
+    },
+    {
+     "faculty": "園芸学部",
+     "department": "園芸学科",
+     "program": "園芸産業創発学プログラム選抜（6）"
+    },
+    {
+     "faculty": "園芸学部",
+     "department": "応用生命化学科",
+     "program": "総合型（4）"
+    },
+    {
+     "faculty": "園芸学部",
+     "department": "緑地環境学科",
+     "program": "総合型（9）"
+    },
+    {
+     "faculty": "園芸学部",
+     "department": "食料資源経済学科",
+     "program": "園芸産業創発学プログラム選抜（4）"
+    },
+    {
+     "faculty": "園芸学部",
+     "department": "食料資源経済学科",
+     "program": "入試お問い合わせ先"
+    },
+    {
+     "faculty": "園芸学部",
+     "department": "食料資源経済学科",
+     "program": "担当部署"
+    },
+    {
+     "faculty": "園芸学部",
+     "department": "食料資源経済学科",
+     "program": "電話番号"
+    },
+    {
+     "faculty": "園芸学部",
+     "department": "食料資源経済学科",
+     "program": "所在地"
+    },
+    {
+     "faculty": "園芸学部",
+     "department": "食料資源経済学科",
+     "program": "担当部署"
+    },
+    {
+     "faculty": "園芸学部",
+     "department": "食料資源経済学科",
+     "program": "電話番号"
+    },
+    {
+     "faculty": "園芸学部",
+     "department": "食料資源経済学科",
+     "program": "所在地"
+    },
+    {
+     "faculty": "園芸学部",
+     "department": "食料資源経済学科",
+     "program": "担当部署"
+    },
+    {
+     "faculty": "園芸学部",
+     "department": "食料資源経済学科",
+     "program": "電話番号"
+    },
+    {
+     "faculty": "園芸学部",
+     "department": "食料資源経済学科",
+     "program": "所在地"
+    },
+    {
+     "faculty": "園芸学部",
+     "department": "食料資源経済学科",
+     "program": "担当部署"
+    },
+    {
+     "faculty": "園芸学部",
+     "department": "食料資源経済学科",
+     "program": "電話番号"
+    },
+    {
+     "faculty": "園芸学部",
+     "department": "食料資源経済学科",
+     "program": "所在地"
+    },
+    {
+     "faculty": "園芸学部",
+     "department": "食料資源経済学科",
+     "program": "担当部署"
+    },
+    {
+     "faculty": "園芸学部",
+     "department": "食料資源経済学科",
+     "program": "電話番号"
+    },
+    {
+     "faculty": "園芸学部",
+     "department": "食料資源経済学科",
+     "program": "所在地"
+    },
+    {
+     "faculty": "園芸学部",
+     "department": "食料資源経済学科",
+     "program": "担当部署"
+    },
+    {
+     "faculty": "園芸学部",
+     "department": "食料資源経済学科",
+     "program": "電話番号"
+    },
+    {
+     "faculty": "園芸学部",
+     "department": "食料資源経済学科",
+     "program": "所在地"
+    },
+    {
+     "faculty": "園芸学部",
+     "department": "食料資源経済学科",
+     "program": "担当部署"
+    },
+    {
+     "faculty": "園芸学部",
+     "department": "食料資源経済学科",
+     "program": "電話番号"
+    },
+    {
+     "faculty": "園芸学部",
+     "department": "食料資源経済学科",
+     "program": "所在地"
+    },
+    {
+     "faculty": "園芸学部",
+     "department": "食料資源経済学科",
+     "program": "担当部署"
+    },
+    {
+     "faculty": "園芸学部",
+     "department": "食料資源経済学科",
+     "program": "電話番号"
+    },
+    {
+     "faculty": "園芸学部",
+     "department": "食料資源経済学科",
+     "program": "所在地"
+    },
+    {
+     "faculty": "園芸学部",
+     "department": "食料資源経済学科",
+     "program": "担当部署"
+    },
+    {
+     "faculty": "園芸学部",
+     "department": "食料資源経済学科",
+     "program": "電話番号"
+    },
+    {
+     "faculty": "園芸学部",
+     "department": "食料資源経済学科",
+     "program": "所在地"
+    },
+    {
+     "faculty": "園芸学部",
+     "department": "食料資源経済学科",
+     "program": "担当部署"
+    },
+    {
+     "faculty": "園芸学部",
+     "department": "食料資源経済学科",
+     "program": "電話番号"
+    },
+    {
+     "faculty": "園芸学部",
+     "department": "食料資源経済学科",
+     "program": "所在地"
+    },
+    {
+     "faculty": "園芸学部",
+     "department": "食料資源経済学科",
+     "program": "担当部署"
+    },
+    {
+     "faculty": "園芸学部",
+     "department": "食料資源経済学科",
+     "program": "電話番号"
+    },
+    {
+     "faculty": "園芸学部",
+     "department": "食料資源経済学科",
+     "program": "所在地"
+    },
+    {
+     "faculty": "園芸学部",
+     "department": "食料資源経済学科",
+     "program": "一緒に見られた大学"
+    },
+    {
+     "faculty": "園芸学部",
+     "department": "食料資源経済学科",
+     "program": "HOME"
+    },
+    {
+     "faculty": "園芸学部",
+     "department": "食料資源経済学科",
+     "program": "学問情報"
+    },
+    {
+     "faculty": "園芸学部",
+     "department": "食料資源経済学科",
+     "program": "大学を探す"
+    },
+    {
+     "faculty": "園芸学部",
+     "department": "食料資源経済学科",
+     "program": "大学入試情報"
+    },
+    {
+     "faculty": "園芸学部",
+     "department": "食料資源経済学科",
+     "program": "受験対策・勉強法"
+    },
+    {
+     "faculty": "園芸学部",
+     "department": "食料資源経済学科",
+     "program": "河合塾グループサイトのご案内"
+    }
+   ],
+   "ao_url": "https://search.keinet.ne.jp/1105/recommend/exam_ao",
+   "rec": [
+    {
+     "faculty": "文学部",
+     "department": "行動科学",
+     "program": "学校推薦型（9）"
+    },
+    {
+     "faculty": "文学部",
+     "department": "歴史学",
+     "program": "学校推薦型（5）"
+    },
+    {
+     "faculty": "文学部",
+     "department": "国際言語文化学",
+     "program": "学校推薦型（10）"
+    },
+    {
+     "faculty": "医学部",
+     "department": "医学科",
+     "program": "学校推薦型(千葉県地域枠)（10）"
+    },
+    {
+     "faculty": "薬学部",
+     "department": "薬学科",
+     "program": "学校推薦型（10）"
+    },
+    {
+     "faculty": "看護学部",
+     "department": "看護学科",
+     "program": "学校推薦型（24）"
+    },
+    {
+     "faculty": "情報・データサイエンス学部",
+     "department": "情報・データサイエンス学科",
+     "program": "学校推薦型(一般枠)（15）"
+    },
+    {
+     "faculty": "情報・データサイエンス学部",
+     "department": "情報・データサイエンス学科",
+     "program": "学校推薦型(女子枠)（15）"
+    },
+    {
+     "faculty": "情報・データサイエンス学部",
+     "department": "情報・データサイエンス学科",
+     "program": "入試お問い合わせ先"
+    },
+    {
+     "faculty": "情報・データサイエンス学部",
+     "department": "情報・データサイエンス学科",
+     "program": "担当部署"
+    },
+    {
+     "faculty": "情報・データサイエンス学部",
+     "department": "情報・データサイエンス学科",
+     "program": "電話番号"
+    },
+    {
+     "faculty": "情報・データサイエンス学部",
+     "department": "情報・データサイエンス学科",
+     "program": "所在地"
+    },
+    {
+     "faculty": "情報・データサイエンス学部",
+     "department": "情報・データサイエンス学科",
+     "program": "担当部署"
+    },
+    {
+     "faculty": "情報・データサイエンス学部",
+     "department": "情報・データサイエンス学科",
+     "program": "電話番号"
+    },
+    {
+     "faculty": "情報・データサイエンス学部",
+     "department": "情報・データサイエンス学科",
+     "program": "所在地"
+    },
+    {
+     "faculty": "情報・データサイエンス学部",
+     "department": "情報・データサイエンス学科",
+     "program": "担当部署"
+    },
+    {
+     "faculty": "情報・データサイエンス学部",
+     "department": "情報・データサイエンス学科",
+     "program": "電話番号"
+    },
+    {
+     "faculty": "情報・データサイエンス学部",
+     "department": "情報・データサイエンス学科",
+     "program": "所在地"
+    },
+    {
+     "faculty": "情報・データサイエンス学部",
+     "department": "情報・データサイエンス学科",
+     "program": "担当部署"
+    },
+    {
+     "faculty": "情報・データサイエンス学部",
+     "department": "情報・データサイエンス学科",
+     "program": "電話番号"
+    },
+    {
+     "faculty": "情報・データサイエンス学部",
+     "department": "情報・データサイエンス学科",
+     "program": "所在地"
+    },
+    {
+     "faculty": "情報・データサイエンス学部",
+     "department": "情報・データサイエンス学科",
+     "program": "担当部署"
+    },
+    {
+     "faculty": "情報・データサイエンス学部",
+     "department": "情報・データサイエンス学科",
+     "program": "電話番号"
+    },
+    {
+     "faculty": "情報・データサイエンス学部",
+     "department": "情報・データサイエンス学科",
+     "program": "所在地"
+    },
+    {
+     "faculty": "情報・データサイエンス学部",
+     "department": "情報・データサイエンス学科",
+     "program": "担当部署"
+    },
+    {
+     "faculty": "情報・データサイエンス学部",
+     "department": "情報・データサイエンス学科",
+     "program": "電話番号"
+    },
+    {
+     "faculty": "情報・データサイエンス学部",
+     "department": "情報・データサイエンス学科",
+     "program": "所在地"
+    },
+    {
+     "faculty": "情報・データサイエンス学部",
+     "department": "情報・データサイエンス学科",
+     "program": "担当部署"
+    },
+    {
+     "faculty": "情報・データサイエンス学部",
+     "department": "情報・データサイエンス学科",
+     "program": "電話番号"
+    },
+    {
+     "faculty": "情報・データサイエンス学部",
+     "department": "情報・データサイエンス学科",
+     "program": "所在地"
+    },
+    {
+     "faculty": "情報・データサイエンス学部",
+     "department": "情報・データサイエンス学科",
+     "program": "担当部署"
+    },
+    {
+     "faculty": "情報・データサイエンス学部",
+     "department": "情報・データサイエンス学科",
+     "program": "電話番号"
+    },
+    {
+     "faculty": "情報・データサイエンス学部",
+     "department": "情報・データサイエンス学科",
+     "program": "所在地"
+    },
+    {
+     "faculty": "情報・データサイエンス学部",
+     "department": "情報・データサイエンス学科",
+     "program": "担当部署"
+    },
+    {
+     "faculty": "情報・データサイエンス学部",
+     "department": "情報・データサイエンス学科",
+     "program": "電話番号"
+    },
+    {
+     "faculty": "情報・データサイエンス学部",
+     "department": "情報・データサイエンス学科",
+     "program": "所在地"
+    },
+    {
+     "faculty": "情報・データサイエンス学部",
+     "department": "情報・データサイエンス学科",
+     "program": "担当部署"
+    },
+    {
+     "faculty": "情報・データサイエンス学部",
+     "department": "情報・データサイエンス学科",
+     "program": "電話番号"
+    },
+    {
+     "faculty": "情報・データサイエンス学部",
+     "department": "情報・データサイエンス学科",
+     "program": "所在地"
+    },
+    {
+     "faculty": "情報・データサイエンス学部",
+     "department": "情報・データサイエンス学科",
+     "program": "担当部署"
+    },
+    {
+     "faculty": "情報・データサイエンス学部",
+     "department": "情報・データサイエンス学科",
+     "program": "電話番号"
+    },
+    {
+     "faculty": "情報・データサイエンス学部",
+     "department": "情報・データサイエンス学科",
+     "program": "所在地"
+    },
+    {
+     "faculty": "情報・データサイエンス学部",
+     "department": "情報・データサイエンス学科",
+     "program": "一緒に見られた大学"
+    },
+    {
+     "faculty": "情報・データサイエンス学部",
+     "department": "情報・データサイエンス学科",
+     "program": "HOME"
+    },
+    {
+     "faculty": "情報・データサイエンス学部",
+     "department": "情報・データサイエンス学科",
+     "program": "学問情報"
+    },
+    {
+     "faculty": "情報・データサイエンス学部",
+     "department": "情報・データサイエンス学科",
+     "program": "大学を探す"
+    },
+    {
+     "faculty": "情報・データサイエンス学部",
+     "department": "情報・データサイエンス学科",
+     "program": "大学入試情報"
+    },
+    {
+     "faculty": "情報・データサイエンス学部",
+     "department": "情報・データサイエンス学科",
+     "program": "受験対策・勉強法"
+    },
+    {
+     "faculty": "情報・データサイエンス学部",
+     "department": "情報・データサイエンス学科",
+     "program": "河合塾グループサイトのご案内"
+    }
+   ],
+   "rec_url": "https://search.keinet.ne.jp/1105/recommend/exam_rec"
+  },
+  "tmu": {
+   "code": "1532",
+   "retrieved": "2026-12-26",
+   "border": {
+    "人文社会学部": {
+     "faculty": 60.0,
+     "departments": {
+      "人間社会": 60.0,
+      "人文": 60.0
+     }
+    },
+    "法学部": {
+     "faculty": 60.0,
+     "departments": {
+      "法": 60.0
+     }
+    },
+    "経済経営学部": {
+     "faculty": 60.0,
+     "departments": {
+      "経済経営": 60.0
+     }
+    },
+    "理学部": {
+     "faculty": null,
+     "departments": {
+      "数理科学": 57.5,
+      "物理": 60.0,
+      "化学": 57.5,
+      "生命科学": 57.5
+     }
+    },
+    "都市環境学部": {
+     "faculty": null,
+     "departments": {
+      "地理環境": 57.5,
+      "都市基盤環境": 55.0,
+      "建築": 60.0,
+      "環境応用化学": 55.0,
+      "観光科学": 55.0,
+      "都市政策科学": 57.5
+     }
+    },
+    "システムデザイン学部": {
+     "faculty": null,
+     "departments": {
+      "情報科学": 57.5,
+      "電気電子工": 57.5,
+      "機械システム工": 57.5,
+      "航空宇宙システム工": 60.0,
+      "インダストリアルアート": 55.0
+     }
+    },
+    "健康福祉学部": {
+     "faculty": null,
+     "departments": {
+      "看護": 52.5,
+      "理学療法": 52.5,
+      "作業療法": 50.0,
+      "放射線": 52.5
+     }
+    }
+   },
+   "border_by_method": {
+    "人文社会学部": {
+     "min": 60.0,
+     "max": 60.0
+    },
+    "法学部": {
+     "min": 60.0,
+     "max": 60.0
+    },
+    "経済経営学部": {
+     "min": 57.5,
+     "max": 57.5
+    },
+    "理学部": {
+     "min": 55.0,
+     "max": 60.0
+    },
+    "都市環境学部": {
+     "min": 52.5,
+     "max": 60.0
+    },
+    "システムデザイン学部": {
+     "min": 55.0,
+     "max": 60.0
+    },
+    "健康福祉学部": {
+     "min": 52.5,
+     "max": 52.5
+    }
+   },
+   "border_url": "https://search.keinet.ne.jp/1532/general/border_rate",
+   "students": {
+    "人文社会学部": {
+     "total": 907.0,
+     "male": 353.0,
+     "female": 554.0
+    },
+    "法学部": {
+     "total": 913.0,
+     "male": 482.0,
+     "female": 431.0
+    },
+    "経済経営学部": {
+     "total": 888.0,
+     "male": 533.0,
+     "female": 355.0
+    },
+    "理学部": {
+     "total": 862.0,
+     "male": 596.0,
+     "female": 266.0
+    },
+    "都市環境学部": {
+     "total": 1135.0,
+     "male": 733.0,
+     "female": 402.0
+    },
+    "システムデザイン学部": {
+     "total": 1406.0,
+     "male": 1137.0,
+     "female": 269.0
+    },
+    "健康福祉学部": {
+     "total": 824.0,
+     "male": 158.0,
+     "female": 666.0
+    }
+   },
+   "students_year": 2025,
+   "students_url": "https://search.keinet.ne.jp/1532/outline/department",
+   "progress": {
+    "都市教養学部": [
+     {
+      "department": "都市教養学科",
+      "graduates": 5.0,
+      "further_study": null,
+      "employed": 2.0,
+      "other": 3.0
+     }
+    ],
+    "人文社会学部": [
+     {
+      "department": "人間社会学科",
+      "graduates": 120.0,
+      "further_study": 6.0,
+      "employed": 108.0,
+      "other": 6.0
+     },
+     {
+      "department": "人文学科",
+      "graduates": 91.0,
+      "further_study": 6.0,
+      "employed": 81.0,
+      "other": 4.0
+     }
+    ],
+    "法学部": [
+     {
+      "department": "法学科",
+      "graduates": 190.0,
+      "further_study": 16.0,
+      "employed": 155.0,
+      "other": 19.0
+     }
+    ],
+    "経済経営学部": [
+     {
+      "department": "経済経営学科",
+      "graduates": 180.0,
+      "further_study": 5.0,
+      "employed": 167.0,
+      "other": 8.0
+     }
+    ],
+    "理学部": [
+     {
+      "department": "数理科学科",
+      "graduates": 40.0,
+      "further_study": 16.0,
+      "employed": 23.0,
+      "other": 1.0
+     },
+     {
+      "department": "物理学科",
+      "graduates": 42.0,
+      "further_study": 33.0,
+      "employed": 2.0,
+      "other": 7.0
+     },
+     {
+      "department": "化学科",
+      "graduates": 46.0,
+      "further_study": 40.0,
+      "employed": 3.0,
+      "other": 3.0
+     },
+     {
+      "department": "生命科学科",
+      "graduates": 57.0,
+      "further_study": 40.0,
+      "employed": 9.0,
+      "other": 8.0
+     }
+    ],
+    "都市環境学部": [
+     {
+      "department": "地理環境学科",
+      "graduates": 30.0,
+      "further_study": 8.0,
+      "employed": 22.0,
+      "other": null
+     },
+     {
+      "department": "都市基盤環境学科",
+      "graduates": 47.0,
+      "further_study": 26.0,
+      "employed": 19.0,
+      "other": 2.0
+     },
+     {
+      "department": "建築学科",
+      "graduates": 58.0,
+      "further_study": 35.0,
+      "employed": 21.0,
+      "other": 2.0
+     },
+     {
+      "department": "環境応用化学科",
+      "graduates": 57.0,
+      "further_study": 50.0,
+      "employed": 6.0,
+      "other": 1.0
+     },
+     {
+      "department": "観光科学科",
+      "graduates": 25.0,
+      "further_study": 8.0,
+      "employed": 16.0,
+      "other": 1.0
+     },
+     {
+      "department": "都市政策科学科",
+      "graduates": 35.0,
+      "further_study": 3.0,
+      "employed": 32.0,
+      "other": null
+     }
+    ],
+    "システムデザイン学部": [
+     {
+      "department": "情報科学科",
+      "graduates": 50.0,
+      "further_study": 35.0,
+      "employed": 15.0,
+      "other": null
+     },
+     {
+      "department": "電子情報システム工学科",
+      "graduates": 90.0,
+      "further_study": 49.0,
+      "employed": 40.0,
+      "other": 1.0
+     },
+     {
+      "department": "機械システム工学科",
+      "graduates": 94.0,
+      "further_study": 70.0,
+      "employed": 21.0,
+      "other": 3.0
+     },
+     {
+      "department": "航空宇宙システム工学科",
+      "graduates": 49.0,
+      "further_study": 41.0,
+      "employed": 8.0,
+      "other": null
+     },
+     {
+      "department": "インダストリアルアート学科",
+      "graduates": 56.0,
+      "further_study": 29.0,
+      "employed": 24.0,
+      "other": 3.0
+     },
+     {
+      "department": "システムデザイン",
+      "graduates": 1.0,
+      "further_study": null,
+      "employed": null,
+      "other": 1.0
+     }
+    ],
+    "健康福祉学部": [
+     {
+      "department": "看護学科",
+      "graduates": 78.0,
+      "further_study": 6.0,
+      "employed": 72.0,
+      "other": null
+     },
+     {
+      "department": "理学療法学科",
+      "graduates": 26.0,
+      "further_study": 2.0,
+      "employed": 24.0,
+      "other": null
+     },
+     {
+      "department": "作業療法学科",
+      "graduates": 45.0,
+      "further_study": 3.0,
+      "employed": 39.0,
+      "other": 3.0
+     },
+     {
+      "department": "放射線学科",
+      "graduates": 41.0,
+      "further_study": 15.0,
+      "employed": 24.0,
+      "other": 2.0
+     }
+    ]
+   },
+   "progress_year": 2024,
+   "progress_url": "https://search.keinet.ne.jp/1532/outline/admission_employment",
+   "ao": [
+    {
+     "faculty": "人文社会学部",
+     "department": "人間社会学科",
+     "program": "総合型-グローバル人材育成入試（2）"
+    },
+    {
+     "faculty": "人文社会学部",
+     "department": "人文学科",
+     "program": "総合型-グローバル人材育成入試（2）"
+    },
+    {
+     "faculty": "経済経営学部",
+     "department": "経済経営学科",
+     "program": "総合型-グローバル人材育成入試（5）"
+    },
+    {
+     "faculty": "理学部",
+     "department": "物理学科",
+     "program": "総合型-科学オリンピック入試（若干）"
+    },
+    {
+     "faculty": "理学部",
+     "department": "化学科",
+     "program": "総合型-科学オリンピック入試（若干）"
+    },
+    {
+     "faculty": "理学部",
+     "department": "生命科学科",
+     "program": "総合型-ゼミナール入試（15）"
+    },
+    {
+     "faculty": "理学部",
+     "department": "生命科学科",
+     "program": "総合型-科学オリンピック入試（若干）"
+    },
+    {
+     "faculty": "理学部",
+     "department": "生命科学科",
+     "program": "総合型-SAT/ACT入試（2）"
+    },
+    {
+     "faculty": "都市環境学部",
+     "department": "地理環境学科",
+     "program": "総合型-ゼミナール入試（3）"
+    },
+    {
+     "faculty": "都市環境学部",
+     "department": "地理環境学科",
+     "program": "総合型-科学オリンピック入試（若干）"
+    },
+    {
+     "faculty": "都市環境学部",
+     "department": "地理環境学科",
+     "program": "総合型-グローバル人材育成入試（若干）"
+    },
+    {
+     "faculty": "都市環境学部",
+     "department": "地理環境学科",
+     "program": "総合型-T-GLIPs入試Ⅰ（3）"
+    },
+    {
+     "faculty": "都市環境学部",
+     "department": "都市基盤環境学科",
+     "program": "総合型-グローバル人材育成入試（若干）"
+    },
+    {
+     "faculty": "都市環境学部",
+     "department": "都市基盤環境学科",
+     "program": "総合型-T-GLIPs入試Ⅰ（3）"
+    },
+    {
+     "faculty": "都市環境学部",
+     "department": "都市基盤環境学科",
+     "program": "総合型-T-GLIPs入試Ⅱ（2）"
+    },
+    {
+     "faculty": "都市環境学部",
+     "department": "建築学科",
+     "program": "総合型-グローバル人材育成入試（若干）"
+    },
+    {
+     "faculty": "都市環境学部",
+     "department": "環境応用化学科",
+     "program": "総合型-科学オリンピック入試（若干）"
+    },
+    {
+     "faculty": "都市環境学部",
+     "department": "環境応用化学科",
+     "program": "総合型-グローバル人材育成入試（若干）"
+    },
+    {
+     "faculty": "都市環境学部",
+     "department": "環境応用化学科",
+     "program": "総合型-研究室探検入試（4）"
+    },
+    {
+     "faculty": "都市環境学部",
+     "department": "環境応用化学科",
+     "program": "総合型-T-GLIPs入試Ⅰ（6）"
+    },
+    {
+     "faculty": "都市環境学部",
+     "department": "観光科学科",
+     "program": "総合型-グローバル人材育成入試（若干）"
+    },
+    {
+     "faculty": "都市環境学部",
+     "department": "観光科学科",
+     "program": "総合型-T-GLIPs入試Ⅰ（2）"
+    },
+    {
+     "faculty": "都市環境学部",
+     "department": "都市政策科学科",
+     "program": "総合型-グローバル人材育成入試（若干）"
+    },
+    {
+     "faculty": "システムデザイン学部",
+     "department": "情報科学科",
+     "program": "総合型-科学オリンピック入試（若干）"
+    },
+    {
+     "faculty": "システムデザイン学部",
+     "department": "情報科学科",
+     "program": "総合型-グローバル人材育成入試（若干）"
+    },
+    {
+     "faculty": "システムデザイン学部",
+     "department": "情報科学科",
+     "program": "総合型-情報Ⅰ・Ⅱ利用（5）"
+    },
+    {
+     "faculty": "健康福祉学部",
+     "department": "看護学科",
+     "program": "総合型-ゼミナール入試（1）"
+    },
+    {
+     "faculty": "健康福祉学部",
+     "department": "理学療法学科",
+     "program": "総合型-ゼミナール入試（2）"
+    },
+    {
+     "faculty": "健康福祉学部",
+     "department": "作業療法学科",
+     "program": "総合型-ゼミナール入試（2）"
+    },
+    {
+     "faculty": "健康福祉学部",
+     "department": "作業療法学科",
+     "program": "入試お問い合わせ先"
+    },
+    {
+     "faculty": "健康福祉学部",
+     "department": "作業療法学科",
+     "program": "担当部署"
+    },
+    {
+     "faculty": "健康福祉学部",
+     "department": "作業療法学科",
+     "program": "電話番号"
+    },
+    {
+     "faculty": "健康福祉学部",
+     "department": "作業療法学科",
+     "program": "所在地"
+    },
+    {
+     "faculty": "健康福祉学部",
+     "department": "作業療法学科",
+     "program": "一緒に見られた大学"
+    },
+    {
+     "faculty": "健康福祉学部",
+     "department": "作業療法学科",
+     "program": "HOME"
+    },
+    {
+     "faculty": "健康福祉学部",
+     "department": "作業療法学科",
+     "program": "学問情報"
+    },
+    {
+     "faculty": "健康福祉学部",
+     "department": "作業療法学科",
+     "program": "大学を探す"
+    },
+    {
+     "faculty": "健康福祉学部",
+     "department": "作業療法学科",
+     "program": "大学入試情報"
+    },
+    {
+     "faculty": "健康福祉学部",
+     "department": "作業療法学科",
+     "program": "受験対策・勉強法"
+    },
+    {
+     "faculty": "健康福祉学部",
+     "department": "作業療法学科",
+     "program": "河合塾グループサイトのご案内"
+    }
+   ],
+   "ao_url": "https://search.keinet.ne.jp/1532/recommend/exam_ao",
+   "rec": [
+    {
+     "faculty": "人文社会学部",
+     "department": "人間社会学科",
+     "program": "学校推薦型-一般推薦（10）"
+    },
+    {
+     "faculty": "人文社会学部",
+     "department": "人文学科",
+     "program": "学校推薦型-一般推薦（5）"
+    },
+    {
+     "faculty": "理学部",
+     "department": "数理科学科",
+     "program": "学校推薦型-一般推薦（6）"
+    },
+    {
+     "faculty": "理学部",
+     "department": "物理学科",
+     "program": "学校推薦型-一般推薦（5）"
+    },
+    {
+     "faculty": "理学部",
+     "department": "化学科",
+     "program": "学校推薦型-一般推薦（5）"
+    },
+    {
+     "faculty": "理学部",
+     "department": "生命科学科",
+     "program": "学校推薦型-一般推薦（6）"
+    },
+    {
+     "faculty": "都市環境学部",
+     "department": "地理環境学科",
+     "program": "学校推薦型-一般推薦（3）"
+    },
+    {
+     "faculty": "都市環境学部",
+     "department": "都市基盤環境学科",
+     "program": "学校推薦型-一般推薦（4）"
+    },
+    {
+     "faculty": "都市環境学部",
+     "department": "建築学科",
+     "program": "学校推薦型-一般推薦（7）"
+    },
+    {
+     "faculty": "都市環境学部",
+     "department": "環境応用化学科",
+     "program": "学校推薦型-一般推薦（7）"
+    },
+    {
+     "faculty": "都市環境学部",
+     "department": "観光科学科",
+     "program": "学校推薦型-一般推薦（3）"
+    },
+    {
+     "faculty": "システムデザイン学部",
+     "department": "電気電子工学科",
+     "program": "学校推薦型-一般推薦（4）"
+    },
+    {
+     "faculty": "システムデザイン学部",
+     "department": "情報科学科",
+     "program": "学校推薦型-一般推薦（15）"
+    },
+    {
+     "faculty": "システムデザイン学部",
+     "department": "機械システム工学科",
+     "program": "学校推薦型-一般推薦（15）"
+    },
+    {
+     "faculty": "システムデザイン学部",
+     "department": "インダストリアルアート学科",
+     "program": "学校推薦型-一般推薦（11）"
+    },
+    {
+     "faculty": "健康福祉学部",
+     "department": "看護学科",
+     "program": "学校推薦型-一般推薦（31）"
+    },
+    {
+     "faculty": "健康福祉学部",
+     "department": "理学療法学科",
+     "program": "学校推薦型-一般推薦（15）"
+    },
+    {
+     "faculty": "健康福祉学部",
+     "department": "作業療法学科",
+     "program": "学校推薦型-一般推薦（15）"
+    },
+    {
+     "faculty": "健康福祉学部",
+     "department": "放射線学科",
+     "program": "学校推薦型-一般推薦（7）"
+    },
+    {
+     "faculty": "健康福祉学部",
+     "department": "放射線学科",
+     "program": "入試お問い合わせ先"
+    },
+    {
+     "faculty": "健康福祉学部",
+     "department": "放射線学科",
+     "program": "担当部署"
+    },
+    {
+     "faculty": "健康福祉学部",
+     "department": "放射線学科",
+     "program": "電話番号"
+    },
+    {
+     "faculty": "健康福祉学部",
+     "department": "放射線学科",
+     "program": "所在地"
+    },
+    {
+     "faculty": "健康福祉学部",
+     "department": "放射線学科",
+     "program": "一緒に見られた大学"
+    },
+    {
+     "faculty": "健康福祉学部",
+     "department": "放射線学科",
+     "program": "HOME"
+    },
+    {
+     "faculty": "健康福祉学部",
+     "department": "放射線学科",
+     "program": "学問情報"
+    },
+    {
+     "faculty": "健康福祉学部",
+     "department": "放射線学科",
+     "program": "大学を探す"
+    },
+    {
+     "faculty": "健康福祉学部",
+     "department": "放射線学科",
+     "program": "大学入試情報"
+    },
+    {
+     "faculty": "健康福祉学部",
+     "department": "放射線学科",
+     "program": "受験対策・勉強法"
+    },
+    {
+     "faculty": "健康福祉学部",
+     "department": "放射線学科",
+     "program": "河合塾グループサイトのご案内"
+    }
+   ],
+   "rec_url": "https://search.keinet.ne.jp/1532/recommend/exam_rec"
+  },
+  "gakugei": {
+   "code": "1135",
+   "retrieved": "2026-12-26",
+   "border": {
+    "教育学部": {
+     "faculty": null,
+     "departments": {
+      "初等－国語": 52.5,
+      "初等－社会": 52.5,
+      "初等－数学": 50.0,
+      "初等－理科": 47.5,
+      "初等－音楽": 47.5,
+      "初等－美術": 47.5,
+      "初等－保健体育": 50.0,
+      "初等－家庭": 52.5,
+      "初等－英語": 55.0,
+      "初等－学校教育": 55.0,
+      "初等－学校心理": 52.5,
+      "初等－国際教育": 52.5,
+      "初等－環境教育": 52.5,
+      "初等－ものづくり技術": 50.0,
+      "初等－幼児教育": 55.0,
+      "中等－国語": 55.0,
+      "中等－社会": 57.5,
+      "中等－数学": 55.0,
+      "中等－理科": 50.0,
+      "中等－音楽": 52.5,
+      "中等－美術": 50.0,
+      "中等－保健体育": 50.0,
+      "中等－家庭": 50.0,
+      "中等－技術": 45.0,
+      "中等－英語": 57.5,
+      "中等－書道": 47.5,
+      "中等－情報": 47.5,
+      "特別支援教育": 50.0,
+      "養護教育": 52.5,
+      "教育－生涯学習・文化遺産教育": 52.5,
+      "教育－カウンセリング": 52.5,
+      "教育－ソーシャルワーク": 52.5,
+      "教育－多文化共生教育": 52.5,
+      "教育－情報教育": 47.5,
+      "教育－表現教育": 52.5,
+      "教育－生涯スポーツ": 50.0
+     }
+    }
+   },
+   "border_by_method": {
+    "教育学部": {
+     "min": 47.5,
+     "max": 60.0
+    }
+   },
+   "border_url": "https://search.keinet.ne.jp/1135/general/border_rate",
+   "students": {
+    "教育学部（教員養成）": {
+     "total": 3611.0,
+     "male": 1572.0,
+     "female": 2039.0
+    },
+    "教育学部（教員養成以外）": {
+     "total": 805.0,
+     "male": 234.0,
+     "female": 571.0
+    }
+   },
+   "students_year": 2025,
+   "students_url": "https://search.keinet.ne.jp/1135/outline/department",
+   "progress": {
+    "教育学部": [
+     {
+      "department": "初等教育専攻",
+      "graduates": 538.0,
+      "further_study": 64.0,
+      "employed": 441.0,
+      "other": 33.0
+     },
+     {
+      "department": "中等教育専攻",
+      "graduates": 228.0,
+      "further_study": 46.0,
+      "employed": 157.0,
+      "other": 25.0
+     },
+     {
+      "department": "特別支援教育専攻",
+      "graduates": 42.0,
+      "further_study": 10.0,
+      "employed": 31.0,
+      "other": 1.0
+     },
+     {
+      "department": "養護教育専攻",
+      "graduates": 12.0,
+      "further_study": 2.0,
+      "employed": 9.0,
+      "other": 1.0
+     },
+     {
+      "department": "教育支援課程",
+      "graduates": 192.0,
+      "further_study": 36.0,
+      "employed": 142.0,
+      "other": 14.0
+     },
+     {
+      "department": "教育支援専攻",
+      "graduates": 192.0,
+      "further_study": 36.0,
+      "employed": 142.0,
+      "other": 14.0
+     },
+     {
+      "department": "教育支援課程",
+      "graduates": 192.0,
+      "further_study": 36.0,
+      "employed": 142.0,
+      "other": 14.0
+     },
+     {
+      "department": "教育支援専攻",
+      "graduates": 192.0,
+      "further_study": 36.0,
+      "employed": 142.0,
+      "other": 14.0
+     }
+    ]
+   },
+   "progress_year": 2024,
+   "progress_url": "https://search.keinet.ne.jp/1135/outline/admission_employment",
+   "ao": [
+    {
+     "faculty": "教育学部",
+     "department": "初等－音楽",
+     "program": "総合型（8）"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "初等－美術",
+     "program": "総合型（3）"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "中等－音楽",
+     "program": "総合型（5）"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "中等－美術",
+     "program": "総合型（3）"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "中等－保健体育",
+     "program": "総合型（4）"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "中等－家庭",
+     "program": "総合型（2）"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "中等－技術",
+     "program": "総合型（1）"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "初等－ものづくり技術",
+     "program": "総合型（1）"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "初等－環境教育",
+     "program": "総合型（3）"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "教育－生涯スポーツ",
+     "program": "総合型（17）"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "中等－情報",
+     "program": "総合型（5）"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "中等－情報",
+     "program": "入試お問い合わせ先"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "中等－情報",
+     "program": "担当部署"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "中等－情報",
+     "program": "電話番号"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "中等－情報",
+     "program": "所在地"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "中等－情報",
+     "program": "一緒に見られた大学"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "中等－情報",
+     "program": "HOME"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "中等－情報",
+     "program": "学問情報"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "中等－情報",
+     "program": "大学を探す"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "中等－情報",
+     "program": "大学入試情報"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "中等－情報",
+     "program": "受験対策・勉強法"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "中等－情報",
+     "program": "河合塾グループサイトのご案内"
+    }
+   ],
+   "ao_url": "https://search.keinet.ne.jp/1135/recommend/exam_ao",
+   "rec": [
+    {
+     "faculty": "教育学部",
+     "department": "特別支援教育専攻",
+     "program": "学校推薦型（8）"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "養護教育専攻",
+     "program": "学校推薦型（4）"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "初等－国語",
+     "program": "学校推薦型（20）"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "初等－理科",
+     "program": "学校推薦型（15）"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "初等－美術",
+     "program": "学校推薦型（7）"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "初等－保健体育",
+     "program": "学校推薦型（10）"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "初等－家庭",
+     "program": "学校推薦型（3）"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "初等－幼児教育",
+     "program": "学校推薦型（4）"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "中等－国語",
+     "program": "学校推薦型（5）"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "中等－理科",
+     "program": "学校推薦型（5）"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "中等－美術",
+     "program": "学校推薦型（5）"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "中等－保健体育",
+     "program": "学校推薦型（4）"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "中等－技術",
+     "program": "学校推薦型（2）"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "中等－英語",
+     "program": "学校推薦型（7）"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "中等－書道",
+     "program": "学校推薦型（4）"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "初等－英語",
+     "program": "学校推薦型（7）"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "初等－学校心理",
+     "program": "学校推薦型（5）"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "初等－国際教育",
+     "program": "学校推薦型（3）"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "初等－ものづくり技術",
+     "program": "学校推薦型（2）"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "教育－カウンセリング",
+     "program": "学校推薦型（7）"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "教育－ソーシャルワーク",
+     "program": "学校推薦型（2）"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "教育－表現教育",
+     "program": "学校推薦型（5）"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "教育－表現教育",
+     "program": "入試お問い合わせ先"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "教育－表現教育",
+     "program": "担当部署"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "教育－表現教育",
+     "program": "電話番号"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "教育－表現教育",
+     "program": "所在地"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "教育－表現教育",
+     "program": "一緒に見られた大学"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "教育－表現教育",
+     "program": "HOME"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "教育－表現教育",
+     "program": "学問情報"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "教育－表現教育",
+     "program": "大学を探す"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "教育－表現教育",
+     "program": "大学入試情報"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "教育－表現教育",
+     "program": "受験対策・勉強法"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "教育－表現教育",
+     "program": "河合塾グループサイトのご案内"
+    }
+   ],
+   "rec_url": "https://search.keinet.ne.jp/1135/recommend/exam_rec"
+  },
+  "ynu": {
+   "code": "1170",
+   "retrieved": "2026-12-26",
+   "border": {
+    "経済学部": {
+     "faculty": 62.5,
+     "departments": {
+      "経済": 62.5
+     }
+    },
+    "経営学部": {
+     "faculty": 62.5,
+     "departments": {
+      "経営": 62.5
+     }
+    },
+    "教育学部": {
+     "faculty": null,
+     "departments": {
+      "言語・文化・社会系教育": 55.0,
+      "自然・生活系教育": 55.0,
+      "芸術－音楽": 52.5,
+      "芸術－美術": 52.5,
+      "芸術－保健体育": 52.5,
+      "芸術－心理学": 57.5,
+      "芸術－特別支援教育": 55.0
+     }
+    },
+    "都市科学部": {
+     "faculty": null,
+     "departments": {
+      "都市社会共生": 60.0,
+      "建築": 62.5,
+      "都市基盤": 62.5,
+      "環境リスク共生": 57.5
+     }
+    },
+    "理工学部": {
+     "faculty": null,
+     "departments": {
+      "機械－機械工学": 60.0,
+      "機械－材料工学": 60.0,
+      "機械－海洋空間のシステムデザイン": 60.0,
+      "化学・生命系": 60.0,
+      "数物－数理科学": 62.5,
+      "数物－物理工学": 62.5,
+      "数物－電子情報システム": 60.0,
+      "数物－情報工学": 62.5
+     }
+    }
+   },
+   "border_by_method": {
+    "経済学部": {
+     "min": 62.5,
+     "max": 67.5
+    },
+    "経営学部": {
+     "min": 65.0,
+     "max": 67.5
+    },
+    "都市科学部": {
+     "min": 55.0,
+     "max": 65.0
+    },
+    "理工学部": {
+     "min": 55.0,
+     "max": 62.5
+    }
+   },
+   "border_url": "https://search.keinet.ne.jp/1170/general/border_rate",
+   "students": {
+    "経済学部": {
+     "total": 1179.0,
+     "male": 932.0,
+     "female": 247.0
+    },
+    "経営学部": {
+     "total": 1318.0,
+     "male": 848.0,
+     "female": 470.0
+    },
+    "教育学部": {
+     "total": 885.0,
+     "male": 333.0,
+     "female": 552.0
+    },
+    "都市科学部": {
+     "total": 1126.0,
+     "male": 704.0,
+     "female": 422.0
+    },
+    "理工学部": {
+     "total": 2901.0,
+     "male": 2405.0,
+     "female": 496.0
+    }
+   },
+   "students_year": 2025,
+   "students_url": "https://search.keinet.ne.jp/1170/outline/department",
+   "progress": {
+    "経済学部": [
+     {
+      "department": "経済学科",
+      "graduates": 256.0,
+      "further_study": 17.0,
+      "employed": 215.0,
+      "other": 24.0
+     },
+     {
+      "department": "国際経済学科",
+      "graduates": 1.0,
+      "further_study": null,
+      "employed": null,
+      "other": 1.0
+     }
+    ],
+    "経営学部": [
+     {
+      "department": "経営学科",
+      "graduates": 271.0,
+      "further_study": 9.0,
+      "employed": 242.0,
+      "other": 20.0
+     }
+    ],
+    "教育学部": [
+     {
+      "department": "学校教員養成課程",
+      "graduates": 190.0,
+      "further_study": 22.0,
+      "employed": 165.0,
+      "other": 3.0
+     },
+     {
+      "department": "学校教育課程",
+      "graduates": 16.0,
+      "further_study": null,
+      "employed": 15.0,
+      "other": 1.0
+     }
+    ],
+    "都市科学部": [
+     {
+      "department": "都市社会共生学科",
+      "graduates": 74.0,
+      "further_study": 5.0,
+      "employed": 62.0,
+      "other": 7.0
+     },
+     {
+      "department": "建築学科",
+      "graduates": 62.0,
+      "further_study": 38.0,
+      "employed": 17.0,
+      "other": 7.0
+     },
+     {
+      "department": "都市基盤学科",
+      "graduates": 51.0,
+      "further_study": 28.0,
+      "employed": 21.0,
+      "other": 2.0
+     },
+     {
+      "department": "環境リスク共生学科",
+      "graduates": 50.0,
+      "further_study": 29.0,
+      "employed": 18.0,
+      "other": 3.0
+     }
+    ],
+    "理工学部": [
+     {
+      "department": "機械・材料・海洋系学科",
+      "graduates": 180.0,
+      "further_study": 135.0,
+      "employed": 40.0,
+      "other": 5.0
+     },
+     {
+      "department": "化学・生命系学科",
+      "graduates": 182.0,
+      "further_study": 157.0,
+      "employed": 21.0,
+      "other": 4.0
+     },
+     {
+      "department": "数物・電子情報系学科",
+      "graduates": 260.0,
+      "further_study": 206.0,
+      "employed": 42.0,
+      "other": 12.0
+     }
+    ]
+   },
+   "progress_year": 2024,
+   "progress_url": "https://search.keinet.ne.jp/1170/outline/admission_employment",
+   "ao": [
+    {
+     "faculty": "経済学部",
+     "department": "経済学科",
+     "program": "総合型（15）"
+    },
+    {
+     "faculty": "経済学部",
+     "department": "経済学科",
+     "program": "一般プログラム"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "学校教員養成課程",
+     "program": "総合型(地域教員利用枠)（36）"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "言語・文化・社会系教育",
+     "program": "総合型(専門領域枠)（4）"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "言語・文化・社会系教育",
+     "program": "国語"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "言語・文化・社会系教育",
+     "program": "総合型(専門領域枠)（4）"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "言語・文化・社会系教育",
+     "program": "社会"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "言語・文化・社会系教育",
+     "program": "総合型(専門領域枠)（4）"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "言語・文化・社会系教育",
+     "program": "英語"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "言語・文化・社会系教育",
+     "program": "総合型(専門領域枠)（3）"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "言語・文化・社会系教育",
+     "program": "日本語教育"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "言語・文化・社会系教育",
+     "program": "総合型(専門領域枠)（4）"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "言語・文化・社会系教育",
+     "program": "教育学"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "自然・生活系教育",
+     "program": "総合型(専門領域枠)（4）"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "自然・生活系教育",
+     "program": "数学"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "自然・生活系教育",
+     "program": "総合型(専門領域枠)（4）"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "自然・生活系教育",
+     "program": "理科"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "自然・生活系教育",
+     "program": "総合型(専門領域枠)（6）"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "自然・生活系教育",
+     "program": "技術"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "自然・生活系教育",
+     "program": "総合型(専門領域枠)（6）"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "自然・生活系教育",
+     "program": "家庭科"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "芸術－音楽",
+     "program": "総合型(専門領域枠)（4）"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "芸術－美術",
+     "program": "総合型(専門領域枠)（6）"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "芸術－保健体育",
+     "program": "総合型(専門領域枠)（4）"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "芸術－心理学",
+     "program": "総合型(専門領域枠)（5）"
+    },
+    {
+     "faculty": "教育学部",
+     "department": "芸術－特別支援教育",
+     "program": "総合型(専門領域枠)（6）"
+    },
+    {
+     "faculty": "理工学部",
+     "department": "機械－材料工学",
+     "program": "総合型（8）"
+    },
+    {
+     "faculty": "理工学部",
+     "department": "機械－海洋空間のシステムデザイン",
+     "program": "総合型（10）"
+    },
+    {
+     "faculty": "都市科学部",
+     "department": "都市社会共生学科",
+     "program": "総合型（28）"
+    },
+    {
+     "faculty": "都市科学部",
+     "department": "建築学科",
+     "program": "総合型（7）"
+    },
+    {
+     "faculty": "都市科学部",
+     "department": "都市基盤学科",
+     "program": "総合型（10）"
+    },
+    {
+     "faculty": "都市科学部",
+     "department": "環境リスク共生学科",
+     "program": "総合型（10）"
+    },
+    {
+     "faculty": "都市科学部",
+     "department": "環境リスク共生学科",
+     "program": "入試お問い合わせ先"
+    },
+    {
+     "faculty": "都市科学部",
+     "department": "環境リスク共生学科",
+     "program": "担当部署"
+    },
+    {
+     "faculty": "都市科学部",
+     "department": "環境リスク共生学科",
+     "program": "電話番号"
+    },
+    {
+     "faculty": "都市科学部",
+     "department": "環境リスク共生学科",
+     "program": "所在地"
+    },
+    {
+     "faculty": "都市科学部",
+     "department": "環境リスク共生学科",
+     "program": "担当部署"
+    },
+    {
+     "faculty": "都市科学部",
+     "department": "環境リスク共生学科",
+     "program": "電話番号"
+    },
+    {
+     "faculty": "都市科学部",
+     "department": "環境リスク共生学科",
+     "program": "所在地"
+    },
+    {
+     "faculty": "都市科学部",
+     "department": "環境リスク共生学科",
+     "program": "担当部署"
+    },
+    {
+     "faculty": "都市科学部",
+     "department": "環境リスク共生学科",
+     "program": "電話番号"
+    },
+    {
+     "faculty": "都市科学部",
+     "department": "環境リスク共生学科",
+     "program": "所在地"
+    },
+    {
+     "faculty": "都市科学部",
+     "department": "環境リスク共生学科",
+     "program": "担当部署"
+    },
+    {
+     "faculty": "都市科学部",
+     "department": "環境リスク共生学科",
+     "program": "電話番号"
+    },
+    {
+     "faculty": "都市科学部",
+     "department": "環境リスク共生学科",
+     "program": "所在地"
+    },
+    {
+     "faculty": "都市科学部",
+     "department": "環境リスク共生学科",
+     "program": "担当部署"
+    },
+    {
+     "faculty": "都市科学部",
+     "department": "環境リスク共生学科",
+     "program": "電話番号"
+    },
+    {
+     "faculty": "都市科学部",
+     "department": "環境リスク共生学科",
+     "program": "所在地"
+    },
+    {
+     "faculty": "都市科学部",
+     "department": "環境リスク共生学科",
+     "program": "担当部署"
+    },
+    {
+     "faculty": "都市科学部",
+     "department": "環境リスク共生学科",
+     "program": "電話番号"
+    },
+    {
+     "faculty": "都市科学部",
+     "department": "環境リスク共生学科",
+     "program": "所在地"
+    },
+    {
+     "faculty": "都市科学部",
+     "department": "環境リスク共生学科",
+     "program": "一緒に見られた大学"
+    },
+    {
+     "faculty": "都市科学部",
+     "department": "環境リスク共生学科",
+     "program": "HOME"
+    },
+    {
+     "faculty": "都市科学部",
+     "department": "環境リスク共生学科",
+     "program": "学問情報"
+    },
+    {
+     "faculty": "都市科学部",
+     "department": "環境リスク共生学科",
+     "program": "大学を探す"
+    },
+    {
+     "faculty": "都市科学部",
+     "department": "環境リスク共生学科",
+     "program": "大学入試情報"
+    },
+    {
+     "faculty": "都市科学部",
+     "department": "環境リスク共生学科",
+     "program": "受験対策・勉強法"
+    },
+    {
+     "faculty": "都市科学部",
+     "department": "環境リスク共生学科",
+     "program": "河合塾グループサイトのご案内"
+    }
+   ],
+   "ao_url": "https://search.keinet.ne.jp/1170/recommend/exam_ao",
+   "rec": [
+    {
+     "faculty": "経営学部",
+     "department": "経営学科",
+     "program": "学校推薦型（49）"
+    },
+    {
+     "faculty": "理工学部",
+     "department": "化学・生命系学科",
+     "program": "学校推薦型（一般枠）（33）"
+    },
+    {
+     "faculty": "理工学部",
+     "department": "数物－電子情報システム",
+     "program": "学校推薦型（一般枠）（8）"
+    },
+    {
+     "faculty": "理工学部",
+     "department": "数物－電子情報システム",
+     "program": "学校推薦型（女子枠）（8）"
+    },
+    {
+     "faculty": "理工学部",
+     "department": "数物－電子情報システム",
+     "program": "入試お問い合わせ先"
+    },
+    {
+     "faculty": "理工学部",
+     "department": "数物－電子情報システム",
+     "program": "担当部署"
+    },
+    {
+     "faculty": "理工学部",
+     "department": "数物－電子情報システム",
+     "program": "電話番号"
+    },
+    {
+     "faculty": "理工学部",
+     "department": "数物－電子情報システム",
+     "program": "所在地"
+    },
+    {
+     "faculty": "理工学部",
+     "department": "数物－電子情報システム",
+     "program": "担当部署"
+    },
+    {
+     "faculty": "理工学部",
+     "department": "数物－電子情報システム",
+     "program": "電話番号"
+    },
+    {
+     "faculty": "理工学部",
+     "department": "数物－電子情報システム",
+     "program": "所在地"
+    },
+    {
+     "faculty": "理工学部",
+     "department": "数物－電子情報システム",
+     "program": "担当部署"
+    },
+    {
+     "faculty": "理工学部",
+     "department": "数物－電子情報システム",
+     "program": "電話番号"
+    },
+    {
+     "faculty": "理工学部",
+     "department": "数物－電子情報システム",
+     "program": "所在地"
+    },
+    {
+     "faculty": "理工学部",
+     "department": "数物－電子情報システム",
+     "program": "担当部署"
+    },
+    {
+     "faculty": "理工学部",
+     "department": "数物－電子情報システム",
+     "program": "電話番号"
+    },
+    {
+     "faculty": "理工学部",
+     "department": "数物－電子情報システム",
+     "program": "所在地"
+    },
+    {
+     "faculty": "理工学部",
+     "department": "数物－電子情報システム",
+     "program": "担当部署"
+    },
+    {
+     "faculty": "理工学部",
+     "department": "数物－電子情報システム",
+     "program": "電話番号"
+    },
+    {
+     "faculty": "理工学部",
+     "department": "数物－電子情報システム",
+     "program": "所在地"
+    },
+    {
+     "faculty": "理工学部",
+     "department": "数物－電子情報システム",
+     "program": "担当部署"
+    },
+    {
+     "faculty": "理工学部",
+     "department": "数物－電子情報システム",
+     "program": "電話番号"
+    },
+    {
+     "faculty": "理工学部",
+     "department": "数物－電子情報システム",
+     "program": "所在地"
+    },
+    {
+     "faculty": "理工学部",
+     "department": "数物－電子情報システム",
+     "program": "一緒に見られた大学"
+    },
+    {
+     "faculty": "理工学部",
+     "department": "数物－電子情報システム",
+     "program": "HOME"
+    },
+    {
+     "faculty": "理工学部",
+     "department": "数物－電子情報システム",
+     "program": "学問情報"
+    },
+    {
+     "faculty": "理工学部",
+     "department": "数物－電子情報システム",
+     "program": "大学を探す"
+    },
+    {
+     "faculty": "理工学部",
+     "department": "数物－電子情報システム",
+     "program": "大学入試情報"
+    },
+    {
+     "faculty": "理工学部",
+     "department": "数物－電子情報システム",
+     "program": "受験対策・勉強法"
+    },
+    {
+     "faculty": "理工学部",
+     "department": "数物－電子情報システム",
+     "program": "河合塾グループサイトのご案内"
+    }
+   ],
+   "rec_url": "https://search.keinet.ne.jp/1170/recommend/exam_rec"
   }
  }
 }

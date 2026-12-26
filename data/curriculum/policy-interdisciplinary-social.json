@@ -30,7 +30,18 @@
   "local-finance": "地方財政と自治体経営",
   "urban-policy": "都市政策・地域行政",
   "welfare-policy": "社会保障と福祉政策",
-  "regional-industry": "地域産業と中小企業"
+  "regional-industry": "地域産業と中小企業",
+  "sociology-theory": "社会学原論",
+  "legal-intro": "法学入門",
+  "civil-law": "民法",
+  "political-science": "政治学の入門・原論",
+  "economics": "経済学（ミクロ・マクロ）",
+  "constitution": "憲法",
+  "criminal-law": "刑法",
+  "accounting": "簿記・会計学の入門",
+  "public-admin": "行政学・公共政策",
+  "spatial-info": "空間情報学（地図データとGIS）",
+  "disaster": "防災"
  },
  "departments": [
   {
@@ -254,6 +265,75 @@
    "source_url": "https://www.kaiyodai.ac.jp/faculty/s/MPC/",
    "department_url": "https://www.kaiyodai.ac.jp/faculty/s/MPC/",
    "retrieved": "2026-12-23"
+  },
+  {
+   "university": "tsukuba",
+   "faculty": "社会・国際学群",
+   "department": "社会学類",
+   "year": 2026,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "コースにより必修が異なるため、開設授業科目一覧2026の専門科目・専門基礎科目から主な分野を挙げた",
+   "source_url": "https://www.tsukuba.ac.jp/education/ug-courses-directory/2026/pdf/5-2.pdf",
+   "weak_tags": [
+    "sociology-theory",
+    "legal-intro",
+    "civil-law",
+    "political-science",
+    "economics",
+    "social-research",
+    "intl-coexist",
+    "econ-policy"
+   ]
+  },
+  {
+   "university": "chiba",
+   "faculty": "法政経学部",
+   "department": "法政経学科",
+   "year": 2026,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "公開資料に必修・選択の区別がないため、カリキュラム・ツリー2026の専門科目から主な分野を挙げた",
+   "source_url": "https://www.chiba-u.ac.jp/academics/files/pdf/2026_u_03.pdf",
+   "weak_tags": [
+    "constitution",
+    "civil-law",
+    "criminal-law",
+    "economics",
+    "accounting",
+    "public-admin",
+    "welfare-policy",
+    "course-choice"
+   ]
+  },
+  {
+   "university": "tmu",
+   "faculty": "都市環境学部",
+   "department": "都市政策科学科",
+   "year": 2026,
+   "required": [
+    "必修: 都市政策科学の学び、都市政策科学の現場、プロジェクト型総合研究、課題別総合研究、卒業研究"
+   ],
+   "tags": [
+    "policy-intro",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.tmu.ac.jp/university/kyouikujouhoutop/jugyoutop/coursetable_ues.html",
+   "core_tags": [
+    "urban-policy",
+    "local-finance",
+    "stats",
+    "spatial-info",
+    "disaster",
+    "community",
+    "welfare-policy",
+    "econ-policy"
+   ],
+   "core_source": "履修モデルの選択必修・選択科目"
   }
  ]
 }

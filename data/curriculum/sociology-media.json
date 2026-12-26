@@ -42,7 +42,12 @@
   "education": "教育学",
   "sport-society": "スポーツ社会学",
   "welfare-policy": "社会保障と福祉政策",
-  "gender": "ジェンダー・セクシュアリティ"
+  "gender": "ジェンダー・セクシュアリティ",
+  "language-science": "言語科学（文法理論・言語と脳）",
+  "japanese-l2": "日本語を第二言語として教える",
+  "social-work": "ソーシャルワーク",
+  "urban-arts": "現代アート・音響・映像から見る都市文化",
+  "ir": "国際政治・国際関係論"
  },
  "departments": [
   {
@@ -400,6 +405,61 @@
    "department_url": "https://www.li.ocha.ac.jp/ug/hss/index.html",
    "retrieved": "2026-12-23",
    "core_source": "専門領域：社会学・教育科学・子ども学"
+  },
+  {
+   "university": "tmu",
+   "faculty": "人文社会学部",
+   "department": "人間社会学科",
+   "year": 2025,
+   "required": [
+    "必修: 人間社会学科の研究方法、卒業論文",
+    "7教室: 社会学、社会人類学、社会福祉学、心理学、教育学、言語科学、日本語教育学"
+   ],
+   "tags": [
+    "seminar-thesis",
+    "social-research"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.tmu.ac.jp/university/kyouikujouhoutop/jugyoutop/coursetable_hum.html",
+   "core_tags": [
+    "soc-theory",
+    "cultural-anthropology",
+    "clinical-psych",
+    "education",
+    "language-science",
+    "japanese-l2",
+    "social-work"
+   ],
+   "core_source": "履修モデルの選択必修・選択科目"
+  },
+  {
+   "university": "ynu",
+   "faculty": "都市科学部",
+   "department": "都市社会共生学科",
+   "year": 2026,
+   "required": [
+    "必修: 人文社会科学基礎演習、海外研究基礎論、社会文化批評基礎論、社会分析基礎論、文化創成基礎論"
+   ],
+   "tags": [
+    "social-research",
+    "culture-representation",
+    "intro-seminar"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.cus.ynu.ac.jp/education/orientation/1nen/risyuannai.pdf",
+   "core_tags": [
+    "urban-community",
+    "cultural-anthropology",
+    "urban-arts",
+    "gender",
+    "migration",
+    "ir",
+    "media",
+    "philosophy"
+   ],
+   "core_source": "履修案内の専門コア科目（選択必修・選択）"
   }
  ]
 }

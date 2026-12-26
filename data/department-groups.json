@@ -3846,5 +3846,1021 @@
   "group": "情報・コンピュータ",
   "major": "工学",
   "group_id": "information-computer"
+ },
+ {
+  "univ": "筑波大学",
+  "faculty": "人文・文化学群",
+  "dept": "人文学類",
+  "group": "人文学（総合）",
+  "major": "人文科学",
+  "group_id": "humanities-general"
+ },
+ {
+  "univ": "筑波大学",
+  "faculty": "人文・文化学群",
+  "dept": "比較文化学類",
+  "group": "文化・国際文化研究",
+  "major": "人文科学",
+  "group_id": "cultural-studies"
+ },
+ {
+  "univ": "筑波大学",
+  "faculty": "人文・文化学群",
+  "dept": "日本語・日本文化学類",
+  "group": "日本語・日本文学・日本文化",
+  "major": "人文科学",
+  "group_id": "japanese"
+ },
+ {
+  "univ": "筑波大学",
+  "faculty": "社会・国際学群",
+  "dept": "社会学類",
+  "group": "総合政策・学際社会科学",
+  "major": "社会科学",
+  "group_id": "policy-interdisciplinary-social"
+ },
+ {
+  "univ": "筑波大学",
+  "faculty": "社会・国際学群",
+  "dept": "国際総合学類",
+  "group": "政治学・国際関係",
+  "major": "社会科学",
+  "group_id": "politics-ir"
+ },
+ {
+  "univ": "筑波大学",
+  "faculty": "人間学群",
+  "dept": "教育学類",
+  "group": "教育学",
+  "major": "教育",
+  "group_id": "education"
+ },
+ {
+  "univ": "筑波大学",
+  "faculty": "人間学群",
+  "dept": "心理学類",
+  "group": "心理学",
+  "major": "人文科学",
+  "group_id": "psychology"
+ },
+ {
+  "univ": "筑波大学",
+  "faculty": "人間学群",
+  "dept": "障害科学類",
+  "group": "教育学",
+  "major": "教育",
+  "group_id": "education"
+ },
+ {
+  "univ": "筑波大学",
+  "faculty": "生命環境学群",
+  "dept": "生物学類",
+  "group": "生物・生命科学",
+  "major": "理学",
+  "group_id": "biology-life"
+ },
+ {
+  "univ": "筑波大学",
+  "faculty": "生命環境学群",
+  "dept": "生物資源学類",
+  "group": "獣医・農学・食",
+  "major": "農学",
+  "group_id": "agriculture-food"
+ },
+ {
+  "univ": "筑波大学",
+  "faculty": "生命環境学群",
+  "dept": "地球学類",
+  "group": "物理・天文・地球",
+  "major": "理学",
+  "group_id": "physics-astronomy-earth"
+ },
+ {
+  "univ": "筑波大学",
+  "faculty": "理工学群",
+  "dept": "数学類",
+  "group": "数学・数理",
+  "major": "理学",
+  "group_id": "mathematics"
+ },
+ {
+  "univ": "筑波大学",
+  "faculty": "理工学群",
+  "dept": "物理学類",
+  "group": "物理・天文・地球",
+  "major": "理学",
+  "group_id": "physics-astronomy-earth"
+ },
+ {
+  "univ": "筑波大学",
+  "faculty": "理工学群",
+  "dept": "化学類",
+  "group": "化学",
+  "major": "理学",
+  "group_id": "chemistry"
+ },
+ {
+  "univ": "筑波大学",
+  "faculty": "理工学群",
+  "dept": "応用理工学類",
+  "group": "応用化学・材料",
+  "major": "工学",
+  "group_id": "applied-chemistry-materials"
+ },
+ {
+  "univ": "筑波大学",
+  "faculty": "理工学群",
+  "dept": "工学システム学類",
+  "group": "機械・航空宇宙",
+  "major": "工学",
+  "group_id": "mechanical-aerospace"
+ },
+ {
+  "univ": "筑波大学",
+  "faculty": "理工学群",
+  "dept": "社会工学類",
+  "group": "経営工学・システム",
+  "major": "工学",
+  "group_id": "systems-management-eng"
+ },
+ {
+  "univ": "筑波大学",
+  "faculty": "情報学群",
+  "dept": "情報科学類",
+  "group": "情報・コンピュータ",
+  "major": "工学",
+  "group_id": "information-computer"
+ },
+ {
+  "univ": "筑波大学",
+  "faculty": "情報学群",
+  "dept": "情報メディア創成学類",
+  "group": "情報・コンピュータ",
+  "major": "工学",
+  "group_id": "information-computer"
+ },
+ {
+  "univ": "筑波大学",
+  "faculty": "情報学群",
+  "dept": "知識情報・図書館学類",
+  "group": "情報・コンピュータ",
+  "major": "工学",
+  "group_id": "information-computer"
+ },
+ {
+  "univ": "筑波大学",
+  "faculty": "医学群",
+  "dept": "医学類",
+  "group": "医学",
+  "major": "保健",
+  "group_id": "medicine"
+ },
+ {
+  "univ": "筑波大学",
+  "faculty": "医学群",
+  "dept": "看護学類",
+  "group": "看護・保健",
+  "major": "保健",
+  "group_id": "nursing-health"
+ },
+ {
+  "univ": "筑波大学",
+  "faculty": "医学群",
+  "dept": "医療科学類",
+  "group": "看護・保健",
+  "major": "保健",
+  "group_id": "nursing-health"
+ },
+ {
+  "univ": "筑波大学",
+  "faculty": "体育専門学群",
+  "dept": "体育専門学群",
+  "group": "スポーツ・健康",
+  "major": "その他",
+  "group_id": "sports-health"
+ },
+ {
+  "univ": "筑波大学",
+  "faculty": "芸術専門学群",
+  "dept": "芸術専門学群",
+  "group": "芸術・表現",
+  "major": "芸術",
+  "group_id": "arts"
+ },
+ {
+  "univ": "千葉大学",
+  "faculty": "国際教養学部",
+  "dept": "国際教養学科",
+  "group": "教養・学際・グローバル",
+  "major": "その他",
+  "group_id": "liberal-arts-interdisciplinary"
+ },
+ {
+  "univ": "千葉大学",
+  "faculty": "文学部",
+  "dept": "人文学科（行動科学コース）",
+  "group": "心理学",
+  "major": "人文科学",
+  "group_id": "psychology"
+ },
+ {
+  "univ": "千葉大学",
+  "faculty": "文学部",
+  "dept": "人文学科（歴史学コース）",
+  "group": "歴史・地理・文化財",
+  "major": "人文科学",
+  "group_id": "history-geography"
+ },
+ {
+  "univ": "千葉大学",
+  "faculty": "文学部",
+  "dept": "人文学科（日本・ユーラシア文化コース）",
+  "group": "文化・国際文化研究",
+  "major": "人文科学",
+  "group_id": "cultural-studies"
+ },
+ {
+  "univ": "千葉大学",
+  "faculty": "文学部",
+  "dept": "人文学科（国際言語文化学コース）",
+  "group": "外国語・外国文学・異文化",
+  "major": "人文科学",
+  "group_id": "foreign-languages"
+ },
+ {
+  "univ": "千葉大学",
+  "faculty": "法政経学部",
+  "dept": "法政経学科",
+  "group": "総合政策・学際社会科学",
+  "major": "社会科学",
+  "group_id": "policy-interdisciplinary-social"
+ },
+ {
+  "univ": "千葉大学",
+  "faculty": "教育学部",
+  "dept": "学校教員養成課程（小学校コース）",
+  "group": "教育学",
+  "major": "教育",
+  "group_id": "education"
+ },
+ {
+  "univ": "千葉大学",
+  "faculty": "教育学部",
+  "dept": "学校教員養成課程（中学校コース）",
+  "group": "教育学",
+  "major": "教育",
+  "group_id": "education"
+ },
+ {
+  "univ": "千葉大学",
+  "faculty": "教育学部",
+  "dept": "学校教員養成課程（小中専門教科コース）",
+  "group": "教育学",
+  "major": "教育",
+  "group_id": "education"
+ },
+ {
+  "univ": "千葉大学",
+  "faculty": "教育学部",
+  "dept": "学校教員養成課程（英語教育コース）",
+  "group": "教育学",
+  "major": "教育",
+  "group_id": "education"
+ },
+ {
+  "univ": "千葉大学",
+  "faculty": "教育学部",
+  "dept": "学校教員養成課程（特別支援教育コース）",
+  "group": "教育学",
+  "major": "教育",
+  "group_id": "education"
+ },
+ {
+  "univ": "千葉大学",
+  "faculty": "教育学部",
+  "dept": "学校教員養成課程（乳幼児教育コース）",
+  "group": "教育学",
+  "major": "教育",
+  "group_id": "education"
+ },
+ {
+  "univ": "千葉大学",
+  "faculty": "教育学部",
+  "dept": "学校教員養成課程（養護教諭コース）",
+  "group": "教育学",
+  "major": "教育",
+  "group_id": "education"
+ },
+ {
+  "univ": "千葉大学",
+  "faculty": "理学部",
+  "dept": "数学・情報数理学科",
+  "group": "数学・数理",
+  "major": "理学",
+  "group_id": "mathematics"
+ },
+ {
+  "univ": "千葉大学",
+  "faculty": "理学部",
+  "dept": "物理学科",
+  "group": "物理・天文・地球",
+  "major": "理学",
+  "group_id": "physics-astronomy-earth"
+ },
+ {
+  "univ": "千葉大学",
+  "faculty": "理学部",
+  "dept": "化学科",
+  "group": "化学",
+  "major": "理学",
+  "group_id": "chemistry"
+ },
+ {
+  "univ": "千葉大学",
+  "faculty": "理学部",
+  "dept": "生物学科",
+  "group": "生物・生命科学",
+  "major": "理学",
+  "group_id": "biology-life"
+ },
+ {
+  "univ": "千葉大学",
+  "faculty": "理学部",
+  "dept": "地球科学科",
+  "group": "物理・天文・地球",
+  "major": "理学",
+  "group_id": "physics-astronomy-earth"
+ },
+ {
+  "univ": "千葉大学",
+  "faculty": "工学部",
+  "dept": "総合工学科（建築学コース）",
+  "group": "建築・都市・土木",
+  "major": "工学",
+  "group_id": "architecture-civil"
+ },
+ {
+  "univ": "千葉大学",
+  "faculty": "工学部",
+  "dept": "総合工学科（都市工学コース）",
+  "group": "建築・都市・土木",
+  "major": "工学",
+  "group_id": "architecture-civil"
+ },
+ {
+  "univ": "千葉大学",
+  "faculty": "工学部",
+  "dept": "総合工学科（デザインコース）",
+  "group": "芸術・表現",
+  "major": "芸術",
+  "group_id": "arts"
+ },
+ {
+  "univ": "千葉大学",
+  "faculty": "工学部",
+  "dept": "総合工学科（機械工学コース）",
+  "group": "機械・航空宇宙",
+  "major": "工学",
+  "group_id": "mechanical-aerospace"
+ },
+ {
+  "univ": "千葉大学",
+  "faculty": "工学部",
+  "dept": "総合工学科（医工学コース）",
+  "group": "電気電子",
+  "major": "工学",
+  "group_id": "electrical-electronic"
+ },
+ {
+  "univ": "千葉大学",
+  "faculty": "工学部",
+  "dept": "総合工学科（電気電子工学コース）",
+  "group": "電気電子",
+  "major": "工学",
+  "group_id": "electrical-electronic"
+ },
+ {
+  "univ": "千葉大学",
+  "faculty": "工学部",
+  "dept": "総合工学科（物質科学コース）",
+  "group": "応用化学・材料",
+  "major": "工学",
+  "group_id": "applied-chemistry-materials"
+ },
+ {
+  "univ": "千葉大学",
+  "faculty": "工学部",
+  "dept": "総合工学科（共生応用化学コース）",
+  "group": "応用化学・材料",
+  "major": "工学",
+  "group_id": "applied-chemistry-materials"
+ },
+ {
+  "univ": "千葉大学",
+  "faculty": "情報・データサイエンス学部",
+  "dept": "情報・データサイエンス学科",
+  "group": "データサイエンス・統計",
+  "major": "工学",
+  "group_id": "data-science"
+ },
+ {
+  "univ": "千葉大学",
+  "faculty": "園芸学部",
+  "dept": "園芸学科",
+  "group": "獣医・農学・食",
+  "major": "農学",
+  "group_id": "agriculture-food"
+ },
+ {
+  "univ": "千葉大学",
+  "faculty": "園芸学部",
+  "dept": "応用生命化学科",
+  "group": "獣医・農学・食",
+  "major": "農学",
+  "group_id": "agriculture-food"
+ },
+ {
+  "univ": "千葉大学",
+  "faculty": "園芸学部",
+  "dept": "緑地環境学科",
+  "group": "環境学",
+  "major": "その他",
+  "group_id": "environment"
+ },
+ {
+  "univ": "千葉大学",
+  "faculty": "園芸学部",
+  "dept": "食料資源経済学科",
+  "group": "獣医・農学・食",
+  "major": "農学",
+  "group_id": "agriculture-food"
+ },
+ {
+  "univ": "千葉大学",
+  "faculty": "医学部",
+  "dept": "医学科",
+  "group": "医学",
+  "major": "保健",
+  "group_id": "medicine"
+ },
+ {
+  "univ": "千葉大学",
+  "faculty": "薬学部",
+  "dept": "薬学科",
+  "group": "薬学",
+  "major": "保健",
+  "group_id": "pharmacy"
+ },
+ {
+  "univ": "千葉大学",
+  "faculty": "薬学部",
+  "dept": "薬科学科",
+  "group": "薬学",
+  "major": "保健",
+  "group_id": "pharmacy"
+ },
+ {
+  "univ": "千葉大学",
+  "faculty": "看護学部",
+  "dept": "看護学科",
+  "group": "看護・保健",
+  "major": "保健",
+  "group_id": "nursing-health"
+ },
+ {
+  "univ": "東京都立大学",
+  "faculty": "人文社会学部",
+  "dept": "人間社会学科",
+  "group": "社会学・メディア",
+  "major": "社会科学",
+  "group_id": "sociology-media"
+ },
+ {
+  "univ": "東京都立大学",
+  "faculty": "人文社会学部",
+  "dept": "人文学科",
+  "group": "人文学（総合）",
+  "major": "人文科学",
+  "group_id": "humanities-general"
+ },
+ {
+  "univ": "東京都立大学",
+  "faculty": "法学部",
+  "dept": "法学科",
+  "group": "法学",
+  "major": "社会科学",
+  "group_id": "law"
+ },
+ {
+  "univ": "東京都立大学",
+  "faculty": "経済経営学部",
+  "dept": "経済経営学科",
+  "group": "経済学",
+  "major": "社会科学",
+  "group_id": "economics"
+ },
+ {
+  "univ": "東京都立大学",
+  "faculty": "理学部",
+  "dept": "数理科学科",
+  "group": "数学・数理",
+  "major": "理学",
+  "group_id": "mathematics"
+ },
+ {
+  "univ": "東京都立大学",
+  "faculty": "理学部",
+  "dept": "物理学科",
+  "group": "物理・天文・地球",
+  "major": "理学",
+  "group_id": "physics-astronomy-earth"
+ },
+ {
+  "univ": "東京都立大学",
+  "faculty": "理学部",
+  "dept": "化学科",
+  "group": "化学",
+  "major": "理学",
+  "group_id": "chemistry"
+ },
+ {
+  "univ": "東京都立大学",
+  "faculty": "理学部",
+  "dept": "生命科学科",
+  "group": "生物・生命科学",
+  "major": "理学",
+  "group_id": "biology-life"
+ },
+ {
+  "univ": "東京都立大学",
+  "faculty": "都市環境学部",
+  "dept": "地理環境学科",
+  "group": "歴史・地理・文化財",
+  "major": "人文科学",
+  "group_id": "history-geography"
+ },
+ {
+  "univ": "東京都立大学",
+  "faculty": "都市環境学部",
+  "dept": "都市基盤環境学科",
+  "group": "建築・都市・土木",
+  "major": "工学",
+  "group_id": "architecture-civil"
+ },
+ {
+  "univ": "東京都立大学",
+  "faculty": "都市環境学部",
+  "dept": "建築学科",
+  "group": "建築・都市・土木",
+  "major": "工学",
+  "group_id": "architecture-civil"
+ },
+ {
+  "univ": "東京都立大学",
+  "faculty": "都市環境学部",
+  "dept": "環境応用化学科",
+  "group": "応用化学・材料",
+  "major": "工学",
+  "group_id": "applied-chemistry-materials"
+ },
+ {
+  "univ": "東京都立大学",
+  "faculty": "都市環境学部",
+  "dept": "観光科学科",
+  "group": "観光・交流文化",
+  "major": "社会科学",
+  "group_id": "tourism"
+ },
+ {
+  "univ": "東京都立大学",
+  "faculty": "都市環境学部",
+  "dept": "都市政策科学科",
+  "group": "総合政策・学際社会科学",
+  "major": "社会科学",
+  "group_id": "policy-interdisciplinary-social"
+ },
+ {
+  "univ": "東京都立大学",
+  "faculty": "システムデザイン学部",
+  "dept": "情報科学科",
+  "group": "情報・コンピュータ",
+  "major": "工学",
+  "group_id": "information-computer"
+ },
+ {
+  "univ": "東京都立大学",
+  "faculty": "システムデザイン学部",
+  "dept": "電気電子工学科",
+  "group": "電気電子",
+  "major": "工学",
+  "group_id": "electrical-electronic"
+ },
+ {
+  "univ": "東京都立大学",
+  "faculty": "システムデザイン学部",
+  "dept": "機械システム工学科",
+  "group": "機械・航空宇宙",
+  "major": "工学",
+  "group_id": "mechanical-aerospace"
+ },
+ {
+  "univ": "東京都立大学",
+  "faculty": "システムデザイン学部",
+  "dept": "航空宇宙システム工学科",
+  "group": "機械・航空宇宙",
+  "major": "工学",
+  "group_id": "mechanical-aerospace"
+ },
+ {
+  "univ": "東京都立大学",
+  "faculty": "システムデザイン学部",
+  "dept": "インダストリアルアート学科",
+  "group": "芸術・表現",
+  "major": "芸術",
+  "group_id": "arts"
+ },
+ {
+  "univ": "東京都立大学",
+  "faculty": "健康福祉学部",
+  "dept": "看護学科",
+  "group": "看護・保健",
+  "major": "保健",
+  "group_id": "nursing-health"
+ },
+ {
+  "univ": "東京都立大学",
+  "faculty": "健康福祉学部",
+  "dept": "理学療法学科",
+  "group": "看護・保健",
+  "major": "保健",
+  "group_id": "nursing-health"
+ },
+ {
+  "univ": "東京都立大学",
+  "faculty": "健康福祉学部",
+  "dept": "作業療法学科",
+  "group": "看護・保健",
+  "major": "保健",
+  "group_id": "nursing-health"
+ },
+ {
+  "univ": "東京都立大学",
+  "faculty": "健康福祉学部",
+  "dept": "放射線学科",
+  "group": "看護・保健",
+  "major": "保健",
+  "group_id": "nursing-health"
+ },
+ {
+  "univ": "東京学芸大学",
+  "faculty": "教育学部",
+  "dept": "初等教育専攻（教科コース）",
+  "group": "教育学",
+  "major": "教育",
+  "group_id": "education"
+ },
+ {
+  "univ": "東京学芸大学",
+  "faculty": "教育学部",
+  "dept": "初等教育専攻（学校教育プログラム）",
+  "group": "教育学",
+  "major": "教育",
+  "group_id": "education"
+ },
+ {
+  "univ": "東京学芸大学",
+  "faculty": "教育学部",
+  "dept": "初等教育専攻（学校心理プログラム）",
+  "group": "教育学",
+  "major": "教育",
+  "group_id": "education"
+ },
+ {
+  "univ": "東京学芸大学",
+  "faculty": "教育学部",
+  "dept": "初等教育専攻（国際教育プログラム）",
+  "group": "教育学",
+  "major": "教育",
+  "group_id": "education"
+ },
+ {
+  "univ": "東京学芸大学",
+  "faculty": "教育学部",
+  "dept": "初等教育専攻（環境教育プログラム）",
+  "group": "教育学",
+  "major": "教育",
+  "group_id": "education"
+ },
+ {
+  "univ": "東京学芸大学",
+  "faculty": "教育学部",
+  "dept": "初等教育専攻（幼児教育コース）",
+  "group": "教育学",
+  "major": "教育",
+  "group_id": "education"
+ },
+ {
+  "univ": "東京学芸大学",
+  "faculty": "教育学部",
+  "dept": "中等教育専攻（国語コース）",
+  "group": "教育学",
+  "major": "教育",
+  "group_id": "education"
+ },
+ {
+  "univ": "東京学芸大学",
+  "faculty": "教育学部",
+  "dept": "中等教育専攻（社会コース）",
+  "group": "教育学",
+  "major": "教育",
+  "group_id": "education"
+ },
+ {
+  "univ": "東京学芸大学",
+  "faculty": "教育学部",
+  "dept": "中等教育専攻（数学コース）",
+  "group": "教育学",
+  "major": "教育",
+  "group_id": "education"
+ },
+ {
+  "univ": "東京学芸大学",
+  "faculty": "教育学部",
+  "dept": "中等教育専攻（理科コース）",
+  "group": "教育学",
+  "major": "教育",
+  "group_id": "education"
+ },
+ {
+  "univ": "東京学芸大学",
+  "faculty": "教育学部",
+  "dept": "中等教育専攻（音楽コース）",
+  "group": "教育学",
+  "major": "教育",
+  "group_id": "education"
+ },
+ {
+  "univ": "東京学芸大学",
+  "faculty": "教育学部",
+  "dept": "中等教育専攻（美術コース）",
+  "group": "教育学",
+  "major": "教育",
+  "group_id": "education"
+ },
+ {
+  "univ": "東京学芸大学",
+  "faculty": "教育学部",
+  "dept": "中等教育専攻（保健体育コース）",
+  "group": "教育学",
+  "major": "教育",
+  "group_id": "education"
+ },
+ {
+  "univ": "東京学芸大学",
+  "faculty": "教育学部",
+  "dept": "中等教育専攻（家庭コース）",
+  "group": "教育学",
+  "major": "教育",
+  "group_id": "education"
+ },
+ {
+  "univ": "東京学芸大学",
+  "faculty": "教育学部",
+  "dept": "中等教育専攻（技術コース）",
+  "group": "教育学",
+  "major": "教育",
+  "group_id": "education"
+ },
+ {
+  "univ": "東京学芸大学",
+  "faculty": "教育学部",
+  "dept": "中等教育専攻（英語コース）",
+  "group": "教育学",
+  "major": "教育",
+  "group_id": "education"
+ },
+ {
+  "univ": "東京学芸大学",
+  "faculty": "教育学部",
+  "dept": "中等教育専攻（書道コース）",
+  "group": "教育学",
+  "major": "教育",
+  "group_id": "education"
+ },
+ {
+  "univ": "東京学芸大学",
+  "faculty": "教育学部",
+  "dept": "中等教育専攻（情報コース）",
+  "group": "教育学",
+  "major": "教育",
+  "group_id": "education"
+ },
+ {
+  "univ": "東京学芸大学",
+  "faculty": "教育学部",
+  "dept": "特別支援教育専攻",
+  "group": "教育学",
+  "major": "教育",
+  "group_id": "education"
+ },
+ {
+  "univ": "東京学芸大学",
+  "faculty": "教育学部",
+  "dept": "養護教育専攻",
+  "group": "教育学",
+  "major": "教育",
+  "group_id": "education"
+ },
+ {
+  "univ": "東京学芸大学",
+  "faculty": "教育学部",
+  "dept": "教育支援専攻（生涯学習・文化遺産教育コース）",
+  "group": "教育学",
+  "major": "教育",
+  "group_id": "education"
+ },
+ {
+  "univ": "東京学芸大学",
+  "faculty": "教育学部",
+  "dept": "教育支援専攻（カウンセリングコース）",
+  "group": "心理学",
+  "major": "人文科学",
+  "group_id": "psychology"
+ },
+ {
+  "univ": "東京学芸大学",
+  "faculty": "教育学部",
+  "dept": "教育支援専攻（ソーシャルワークコース）",
+  "group": "福祉・コミュニティ",
+  "major": "社会科学",
+  "group_id": "welfare-community"
+ },
+ {
+  "univ": "東京学芸大学",
+  "faculty": "教育学部",
+  "dept": "教育支援専攻（多文化共生教育コース）",
+  "group": "文化・国際文化研究",
+  "major": "人文科学",
+  "group_id": "cultural-studies"
+ },
+ {
+  "univ": "東京学芸大学",
+  "faculty": "教育学部",
+  "dept": "教育支援専攻（情報教育コース）",
+  "group": "情報・コンピュータ",
+  "major": "工学",
+  "group_id": "information-computer"
+ },
+ {
+  "univ": "東京学芸大学",
+  "faculty": "教育学部",
+  "dept": "教育支援専攻（表現教育コース）",
+  "group": "芸術・表現",
+  "major": "芸術",
+  "group_id": "arts"
+ },
+ {
+  "univ": "東京学芸大学",
+  "faculty": "教育学部",
+  "dept": "教育支援専攻（生涯スポーツコース）",
+  "group": "スポーツ・健康",
+  "major": "その他",
+  "group_id": "sports-health"
+ },
+ {
+  "univ": "横浜国立大学",
+  "faculty": "教育学部",
+  "dept": "学校教員養成課程（言語・文化・社会系教育コース）",
+  "group": "教育学",
+  "major": "教育",
+  "group_id": "education"
+ },
+ {
+  "univ": "横浜国立大学",
+  "faculty": "教育学部",
+  "dept": "学校教員養成課程（自然・生活系教育コース）",
+  "group": "教育学",
+  "major": "教育",
+  "group_id": "education"
+ },
+ {
+  "univ": "横浜国立大学",
+  "faculty": "教育学部",
+  "dept": "学校教員養成課程（芸術・身体・発達支援系教育コース）",
+  "group": "教育学",
+  "major": "教育",
+  "group_id": "education"
+ },
+ {
+  "univ": "横浜国立大学",
+  "faculty": "経済学部",
+  "dept": "経済学科",
+  "group": "経済学",
+  "major": "社会科学",
+  "group_id": "economics"
+ },
+ {
+  "univ": "横浜国立大学",
+  "faculty": "経営学部",
+  "dept": "経営学科",
+  "group": "経営・商学・会計",
+  "major": "社会科学",
+  "group_id": "business"
+ },
+ {
+  "univ": "横浜国立大学",
+  "faculty": "理工学部",
+  "dept": "機械・材料・海洋系学科（機械工学EP）",
+  "group": "機械・航空宇宙",
+  "major": "工学",
+  "group_id": "mechanical-aerospace"
+ },
+ {
+  "univ": "横浜国立大学",
+  "faculty": "理工学部",
+  "dept": "機械・材料・海洋系学科（材料工学EP）",
+  "group": "応用化学・材料",
+  "major": "工学",
+  "group_id": "applied-chemistry-materials"
+ },
+ {
+  "univ": "横浜国立大学",
+  "faculty": "理工学部",
+  "dept": "機械・材料・海洋系学科（海洋空間のシステムデザインEP）",
+  "group": "機械・航空宇宙",
+  "major": "工学",
+  "group_id": "mechanical-aerospace"
+ },
+ {
+  "univ": "横浜国立大学",
+  "faculty": "理工学部",
+  "dept": "化学・生命系学科",
+  "group": "応用化学・材料",
+  "major": "工学",
+  "group_id": "applied-chemistry-materials"
+ },
+ {
+  "univ": "横浜国立大学",
+  "faculty": "理工学部",
+  "dept": "数物・電子情報系学科（数理科学EP）",
+  "group": "数学・数理",
+  "major": "理学",
+  "group_id": "mathematics"
+ },
+ {
+  "univ": "横浜国立大学",
+  "faculty": "理工学部",
+  "dept": "数物・電子情報系学科（物理工学EP）",
+  "group": "物理・天文・地球",
+  "major": "理学",
+  "group_id": "physics-astronomy-earth"
+ },
+ {
+  "univ": "横浜国立大学",
+  "faculty": "理工学部",
+  "dept": "数物・電子情報系学科（電子情報システムEP）",
+  "group": "電気電子",
+  "major": "工学",
+  "group_id": "electrical-electronic"
+ },
+ {
+  "univ": "横浜国立大学",
+  "faculty": "理工学部",
+  "dept": "数物・電子情報系学科（情報工学EP）",
+  "group": "情報・コンピュータ",
+  "major": "工学",
+  "group_id": "information-computer"
+ },
+ {
+  "univ": "横浜国立大学",
+  "faculty": "都市科学部",
+  "dept": "都市社会共生学科",
+  "group": "社会学・メディア",
+  "major": "社会科学",
+  "group_id": "sociology-media"
+ },
+ {
+  "univ": "横浜国立大学",
+  "faculty": "都市科学部",
+  "dept": "建築学科",
+  "group": "建築・都市・土木",
+  "major": "工学",
+  "group_id": "architecture-civil"
+ },
+ {
+  "univ": "横浜国立大学",
+  "faculty": "都市科学部",
+  "dept": "都市基盤学科",
+  "group": "建築・都市・土木",
+  "major": "工学",
+  "group_id": "architecture-civil"
+ },
+ {
+  "univ": "横浜国立大学",
+  "faculty": "都市科学部",
+  "dept": "環境リスク共生学科",
+  "group": "環境学",
+  "major": "その他",
+  "group_id": "environment"
  }
 ]

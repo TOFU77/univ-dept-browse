@@ -9,7 +9,10 @@
  "concepts": {
   "tourism-intro": "観光学概論",
   "tourism-business": "観光事業・経済・経営",
-  "tourism-humanities": "観光の人文学・社会学・人類学・地理学"
+  "tourism-humanities": "観光の人文学・社会学・人類学・地理学",
+  "nature-tourism": "自然環境の保全と観光",
+  "tourism-planning": "観光まちづくり・地域計画",
+  "tourism-data": "観光統計・地理情報の分析"
  },
  "departments": [
   {
@@ -42,7 +45,7 @@
     {
      "concept": "tourism-business",
      "label": "観光事業・経済・経営",
-     "departments_with_it": 1
+     "departments_with_it": 2
     }
    ],
    "standard_type": false,
@@ -82,6 +85,49 @@
     }
    ],
    "standard_type": false,
+   "shared_with_some": []
+  },
+  {
+   "university": "tmu",
+   "faculty": "都市環境学部",
+   "department": "観光科学科",
+   "year": 2026,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "公開資料に必修・選択の区別がないため、履修モデルの選択必修・選択科目から主な分野を挙げた",
+   "source_url": "https://www.tmu.ac.jp/university/kyouikujouhoutop/jugyoutop/coursetable_ues.html",
+   "weak_tags": [
+    "tourism-intro",
+    "nature-tourism",
+    "tourism-planning",
+    "tourism-data",
+    "tourism-business"
+   ],
+   "features": [],
+   "weak_features": [
+    {
+     "concept": "nature-tourism",
+     "label": "自然環境の保全と観光",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "tourism-data",
+     "label": "観光統計・地理情報の分析",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "tourism-planning",
+     "label": "観光まちづくり・地域計画",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "tourism-business",
+     "label": "観光事業・経済・経営",
+     "departments_with_it": 2
+    }
+   ],
+   "standard_type": true,
    "shared_with_some": []
   }
  ],

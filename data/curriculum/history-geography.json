@@ -25,7 +25,15 @@
   "global-history": "グローバル・ヒストリー",
   "transcultural-env": "超域文化学（人類学・地理学・環境）",
   "war-peace": "戦争と平和の近現代史",
-  "social-history": "社会史（都市・村・女性・少数者）"
+  "social-history": "社会史（都市・村・女性・少数者）",
+  "art-history": "美学美術史",
+  "museum-studies": "博物館学（学芸員の学び）",
+  "landform-climate": "地形学・気候学",
+  "urban-geography": "都市地理学・地誌",
+  "spatial-info": "空間情報学（地図データとGIS）",
+  "survey": "測量",
+  "env-assessment": "環境アセスメント",
+  "disaster": "防災"
  },
  "departments": [
   {
@@ -248,6 +256,50 @@
    "reference": [],
    "note": "ICUの学科はアーツ・サイエンス学科の1つで、これは学科ではなくメジャー（専修分野）。2年次末までに選ぶ。必修は全学共通のものをタグにし、メジャーの分野（メジャー紹介ページ）を弱いタグにした。",
    "source_url": "https://www.icu.ac.jp/academics/undergraduate/major/major07/index.html"
+  },
+  {
+   "university": "chiba",
+   "faculty": "文学部",
+   "department": "人文学科（歴史学コース）",
+   "year": 2026,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "公開資料に必修・選択の区別がないため、カリキュラム・ツリー2026の専門科目から主な分野を挙げた",
+   "source_url": "https://www.chiba-u.ac.jp/academics/files/pdf/2026_u_02.pdf",
+   "weak_tags": [
+    "history-intro",
+    "archaeology",
+    "source-reading",
+    "regional-history",
+    "art-history",
+    "museum-studies"
+   ]
+  },
+  {
+   "university": "tmu",
+   "faculty": "都市環境学部",
+   "department": "地理環境学科",
+   "year": 2026,
+   "required": [
+    "必修: 地球環境科学、地理学、地形学、気候学、地理情報科学、都市地理学、測量実習、環境アセスメント論、災害論、研究法"
+   ],
+   "tags": [
+    "geography-intro",
+    "landform-climate",
+    "urban-geography",
+    "spatial-info",
+    "survey",
+    "env-assessment",
+    "disaster"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.tmu.ac.jp/university/kyouikujouhoutop/jugyoutop/coursetable_ues.html",
+   "core_tags": [
+    "field-practice"
+   ],
+   "core_source": "履修モデルの選択必修・選択科目"
   }
  ]
 }

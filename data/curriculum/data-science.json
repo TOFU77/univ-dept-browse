@@ -27,7 +27,10 @@
   "finance-math": "金融の数理",
   "math-bio": "数理生物学",
   "quality": "品質管理",
-  "business-data": "ビジネスへのデータ応用"
+  "business-data": "ビジネスへのデータ応用",
+  "env-sensing": "リモートセンシング・環境センシング",
+  "medical-ds": "医療データサイエンス・疫学",
+  "color-image": "画像処理とカラーサイエンス"
  },
  "departments": [
   {
@@ -167,6 +170,28 @@
    "department_url": "https://www.uec.ac.jp/education/undergraduate/cluster1/program5.html",
    "retrieved": "2026-12-23",
    "core_source": "公式の専門科目・プログラム紹介／プログラムの専門科目"
+  },
+  {
+   "university": "chiba",
+   "faculty": "情報・データサイエンス学部",
+   "department": "情報・データサイエンス学科",
+   "year": 2026,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "公開資料に必修・選択の区別がないため、カリキュラム・ツリー2026の専門科目から主な分野を挙げた",
+   "source_url": "https://www.chiba-u.ac.jp/academics/files/pdf/2026_u_11.pdf",
+   "weak_tags": [
+    "programming",
+    "stats",
+    "ai-ml",
+    "or",
+    "env-sensing",
+    "medical-ds",
+    "color-image",
+    "law-ethics",
+    "math-basics"
+   ]
   }
  ]
 }

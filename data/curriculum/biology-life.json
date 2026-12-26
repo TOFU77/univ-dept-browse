@@ -32,7 +32,9 @@
   "research-project": "研究プロジェクト（学士課程の研究体験）",
   "biomed": "生体計測と医療機器",
   "neuro-dev": "神経科学・発生生物学",
-  "medicinal-chem": "医薬品化学"
+  "medicinal-chem": "医薬品化学",
+  "marine-bio": "海洋生物学と臨海実習",
+  "theoretical-bio": "数理生物学・理論生態学"
  },
  "departments": [
   {
@@ -422,6 +424,84 @@
    "department_url": "https://www.sci.ocha.ac.jp/ug/bios/index.html",
    "retrieved": "2026-12-23",
    "core_source": "専門領域：細胞や分子の働きを調べる実験"
+  },
+  {
+   "university": "tsukuba",
+   "faculty": "生命環境学群",
+   "department": "生物学類",
+   "year": 2026,
+   "required": [
+    "必修: 系統分類・進化学概論、分子細胞生物学概論、遺伝学概論、生態学概論、動物生理学概論、植物生理学概論、基礎生物学実験、専門語学（英語）"
+   ],
+   "tags": [
+    "ecology-evolution",
+    "molecular-bio",
+    "cell-bio",
+    "genetics",
+    "physiology",
+    "bio-lab",
+    "sci-english",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.tsukuba.ac.jp/education/ug-courses-directory/2026/pdf/5-2.pdf",
+   "core_tags": [
+    "marine-bio",
+    "theoretical-bio",
+    "bioinformatics",
+    "microbiology",
+    "neuro-dev"
+   ],
+   "core_source": "開設授業科目一覧2026の専門科目・専門基礎科目"
+  },
+  {
+   "university": "chiba",
+   "faculty": "理学部",
+   "department": "生物学科",
+   "year": 2026,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "公開資料に必修・選択の区別がないため、カリキュラム・ツリー2026の専門科目から主な分野を挙げた",
+   "source_url": "https://www.chiba-u.ac.jp/academics/files/pdf/2026_u_08.pdf",
+   "weak_tags": [
+    "molecular-bio",
+    "cell-bio",
+    "ecology-evolution",
+    "physiology",
+    "neuro-dev",
+    "marine-bio",
+    "theoretical-bio",
+    "genetics",
+    "bio-lab"
+   ]
+  },
+  {
+   "university": "tmu",
+   "faculty": "理学部",
+   "department": "生命科学科",
+   "year": 2022,
+   "required": [
+    "必修: 生物学実験1〜4"
+   ],
+   "tags": [
+    "bio-lab"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.tmu.ac.jp/university/kyouikujouhoutop/jugyoutop/coursetable_science.html",
+   "core_tags": [
+    "genetics",
+    "molecular-bio",
+    "cell-bio",
+    "biochem",
+    "microbiology",
+    "ecology-evolution",
+    "physiology",
+    "marine-bio"
+   ],
+   "core_source": "履修モデルの選択必修・選択科目"
   }
  ]
 }

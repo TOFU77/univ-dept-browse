@@ -40,7 +40,17 @@
   "film-history": "映画史・映像文化論",
   "scenario": "シナリオ・ドキュメンタリー制作",
   "dance-studies": "舞踊学・動作学",
-  "music-performance": "声楽・ピアノの演奏"
+  "music-performance": "声楽・ピアノの演奏",
+  "art-support": "芸術支援・芸術とウェルビーイング",
+  "calligraphy": "書の実技（漢字・仮名）",
+  "env-design": "環境デザイン・建築デザイン",
+  "product-design": "プロダクトデザイン（製品・乗り物・家具）",
+  "design-science": "デザイン科学・人間工学",
+  "intro-overview": "学科の概論・通論（入口の科目）",
+  "game-design": "ゲーム・ネットワークコンテンツ制作",
+  "theatre-edu": "演劇と教育・インプロ（即興劇）",
+  "art-therapy": "アートセラピー",
+  "arts-management": "地域文化とアートマネジメント"
  },
  "departments": [
   {
@@ -82,7 +92,7 @@
     {
      "concept": "seminar-thesis",
      "label": "ゼミ・卒業論文（研究）が必修",
-     "departments_with_it": 4
+     "departments_with_it": 7
     }
    ]
   },
@@ -110,15 +120,15 @@
      "from": "required"
     },
     {
-     "concept": "career-link",
-     "label": "学びとキャリアをつなぐ科目",
+     "concept": "psych-intro",
+     "label": "現代心理学入門（学部共通）",
      "departments_with_it": 1,
      "from": "required"
     },
     {
-     "concept": "psych-intro",
-     "label": "現代心理学入門（学部共通）",
-     "departments_with_it": 1,
+     "concept": "career-link",
+     "label": "学びとキャリアをつなぐ科目",
+     "departments_with_it": 3,
      "from": "required"
     }
    ],
@@ -148,21 +158,9 @@
    "source_url": "https://www.icu.ac.jp/academics/undergraduate/major/major01/index.html",
    "features": [
     {
-     "concept": "seminar-thesis",
-     "label": "ゼミ・卒業論文（研究）が必修",
-     "departments_with_it": 3,
-     "from": "required"
-    },
-    {
      "concept": "archaeology",
      "label": "考古学",
      "departments_with_it": 1,
-     "from": "core"
-    },
-    {
-     "concept": "art-history",
-     "label": "美学美術史",
-     "departments_with_it": 2,
      "from": "core"
     },
     {
@@ -175,6 +173,12 @@
      "concept": "compare-arts",
      "label": "美術・音楽・演劇映像を西洋と日本・東洋で比べる",
      "departments_with_it": 3,
+     "from": "core"
+    },
+    {
+     "concept": "art-history",
+     "label": "美学美術史",
+     "departments_with_it": 4,
      "from": "core"
     }
    ],
@@ -201,7 +205,13 @@
     }
    ],
    "standard_type": false,
-   "shared_with_some": []
+   "shared_with_some": [
+    {
+     "concept": "seminar-thesis",
+     "label": "ゼミ・卒業論文（研究）が必修",
+     "departments_with_it": 6
+    }
+   ]
   },
   {
    "university": "icu",
@@ -223,20 +233,14 @@
    "source_url": "https://www.icu.ac.jp/academics/undergraduate/major/major02/index.html",
    "features": [
     {
-     "concept": "seminar-thesis",
-     "label": "ゼミ・卒業論文（研究）が必修",
+     "concept": "compare-arts",
+     "label": "美術・音楽・演劇映像を西洋と日本・東洋で比べる",
      "departments_with_it": 3,
-     "from": "required"
+     "from": "core"
     },
     {
      "concept": "music-history",
      "label": "音楽史・音楽理論",
-     "departments_with_it": 2,
-     "from": "core"
-    },
-    {
-     "concept": "compare-arts",
-     "label": "美術・音楽・演劇映像を西洋と日本・東洋で比べる",
      "departments_with_it": 3,
      "from": "core"
     }
@@ -254,7 +258,13 @@
     }
    ],
    "standard_type": false,
-   "shared_with_some": []
+   "shared_with_some": [
+    {
+     "concept": "seminar-thesis",
+     "label": "ゼミ・卒業論文（研究）が必修",
+     "departments_with_it": 6
+    }
+   ]
   },
   {
    "university": "musabi",
@@ -282,13 +292,13 @@
     {
      "concept": "pigment",
      "label": "日本画の素材と技法",
-     "departments_with_it": 1,
+     "departments_with_it": 2,
      "from": "core"
     },
     {
      "concept": "painting",
      "label": "絵画の構成と色彩",
-     "departments_with_it": 3,
+     "departments_with_it": 4,
      "from": "core"
     }
    ],
@@ -335,7 +345,7 @@
     {
      "concept": "painting",
      "label": "絵画の構成と色彩",
-     "departments_with_it": 3,
+     "departments_with_it": 4,
      "from": "core"
     }
    ],
@@ -369,13 +379,13 @@
     {
      "concept": "print",
      "label": "版画と複製表現",
-     "departments_with_it": 1,
+     "departments_with_it": 2,
      "from": "core"
     },
     {
      "concept": "painting",
      "label": "絵画の構成と色彩",
-     "departments_with_it": 3,
+     "departments_with_it": 4,
      "from": "core"
     }
    ],
@@ -422,7 +432,7 @@
     {
      "concept": "sculpt",
      "label": "彫刻と立体造形",
-     "departments_with_it": 2,
+     "departments_with_it": 3,
      "from": "core"
     }
    ],
@@ -458,17 +468,17 @@
      "label": "色・形と記号の意味",
      "departments_with_it": 2,
      "from": "core"
-    },
-    {
-     "concept": "visual",
-     "label": "視覚伝達デザイン",
-     "departments_with_it": 3,
-     "from": "core"
     }
    ],
    "weak_features": [],
    "standard_type": false,
-   "shared_with_some": []
+   "shared_with_some": [
+    {
+     "concept": "visual",
+     "label": "視覚伝達デザイン",
+     "departments_with_it": 6
+    }
+   ]
   },
   {
    "university": "musabi",
@@ -496,13 +506,13 @@
     {
      "concept": "craft",
      "label": "素材と道具のデザイン",
-     "departments_with_it": 2,
+     "departments_with_it": 3,
      "from": "core"
     },
     {
      "concept": "sculpt",
      "label": "彫刻と立体造形",
-     "departments_with_it": 2,
+     "departments_with_it": 3,
      "from": "core"
     }
    ],
@@ -534,15 +544,15 @@
    "core_source": "授業例：造空基礎・デザイン基礎",
    "features": [
     {
-     "concept": "space",
-     "label": "空間演出と舞台",
-     "departments_with_it": 1,
+     "concept": "craft",
+     "label": "素材と道具のデザイン",
+     "departments_with_it": 3,
      "from": "core"
     },
     {
-     "concept": "craft",
-     "label": "素材と道具のデザイン",
-     "departments_with_it": 2,
+     "concept": "space",
+     "label": "空間演出と舞台",
+     "departments_with_it": 3,
      "from": "core"
     }
    ],
@@ -578,17 +588,17 @@
      "label": "色・形と記号の意味",
      "departments_with_it": 2,
      "from": "core"
-    },
-    {
-     "concept": "visual",
-     "label": "視覚伝達デザイン",
-     "departments_with_it": 3,
-     "from": "core"
     }
    ],
    "weak_features": [],
    "standard_type": false,
-   "shared_with_some": []
+   "shared_with_some": [
+    {
+     "concept": "visual",
+     "label": "視覚伝達デザイン",
+     "departments_with_it": 6
+    }
+   ]
   },
   {
    "university": "musabi",
@@ -614,15 +624,15 @@
    "core_source": "授業例：芸術文化演習・ミュゼオロジー",
    "features": [
     {
-     "concept": "art-history",
-     "label": "美学美術史",
+     "concept": "curate",
+     "label": "展覧会の企画と運営",
      "departments_with_it": 2,
      "from": "core"
     },
     {
-     "concept": "curate",
-     "label": "展覧会の企画と運営",
-     "departments_with_it": 2,
+     "concept": "art-history",
+     "label": "美学美術史",
+     "departments_with_it": 4,
      "from": "core"
     }
    ],
@@ -656,19 +666,19 @@
     {
      "concept": "interactive",
      "label": "情報と体験のデザイン",
-     "departments_with_it": 1,
-     "from": "core"
-    },
-    {
-     "concept": "visual",
-     "label": "視覚伝達デザイン",
-     "departments_with_it": 3,
+     "departments_with_it": 2,
      "from": "core"
     }
    ],
    "weak_features": [],
    "standard_type": false,
-   "shared_with_some": []
+   "shared_with_some": [
+    {
+     "concept": "visual",
+     "label": "視覚伝達デザイン",
+     "departments_with_it": 6
+    }
+   ]
   },
   {
    "university": "musabi",
@@ -744,20 +754,8 @@
      "from": "core"
     },
     {
-     "concept": "film",
-     "label": "映像の撮影と編集",
-     "departments_with_it": 1,
-     "from": "core"
-    },
-    {
      "concept": "film-history",
      "label": "映画史・映像文化論",
-     "departments_with_it": 1,
-     "from": "core"
-    },
-    {
-     "concept": "media-art",
-     "label": "メディアアート・インスタレーション",
      "departments_with_it": 1,
      "from": "core"
     },
@@ -768,9 +766,21 @@
      "from": "core"
     },
     {
+     "concept": "film",
+     "label": "映像の撮影と編集",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "media-art",
+     "label": "メディアアート・インスタレーション",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
      "concept": "scenario",
      "label": "シナリオ・ドキュメンタリー制作",
-     "departments_with_it": 1,
+     "departments_with_it": 2,
      "from": "core"
     }
    ],
@@ -804,12 +814,6 @@
    "core_source": "専門領域：舞踊教育・音楽表現／舞踊教育学・音楽表現の専門科目",
    "features": [
     {
-     "concept": "seminar-thesis",
-     "label": "ゼミ・卒業論文（研究）が必修",
-     "departments_with_it": 3,
-     "from": "required"
-    },
-    {
      "concept": "dance-studies",
      "label": "舞踊学・動作学",
      "departments_with_it": 1,
@@ -824,25 +828,387 @@
     {
      "concept": "perform",
      "label": "身体表現と音楽",
-     "departments_with_it": 1,
+     "departments_with_it": 2,
      "from": "core"
     },
     {
      "concept": "music-history",
      "label": "音楽史・音楽理論",
-     "departments_with_it": 2,
+     "departments_with_it": 3,
      "from": "core"
     }
    ],
    "weak_features": [],
    "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "seminar-thesis",
+     "label": "ゼミ・卒業論文（研究）が必修",
+     "departments_with_it": 6
+    }
+   ]
+  },
+  {
+   "university": "tsukuba",
+   "faculty": "芸術専門学群",
+   "department": "芸術専門学群",
+   "year": 2026,
+   "required": [
+    "専門基礎（必修）: 芸術キャリア教育、アート&デザイン入門、英語基礎演習",
+    "専門（必修）: 領域特別演習Ⅰ〜Ⅲ"
+   ],
+   "tags": [
+    "career-link",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.tsukuba.ac.jp/education/ug-courses-directory/2026/pdf/5-2.pdf",
+   "core_tags": [
+    "art-history",
+    "art-support",
+    "painting",
+    "pigment",
+    "print",
+    "sculpt",
+    "calligraphy",
+    "craft",
+    "visual",
+    "env-design"
+   ],
+   "core_source": "開設授業科目一覧2026の専門科目・専門基礎科目",
+   "features": [
+    {
+     "concept": "career-link",
+     "label": "学びとキャリアをつなぐ科目",
+     "departments_with_it": 3,
+     "from": "required"
+    },
+    {
+     "concept": "art-support",
+     "label": "芸術支援・芸術とウェルビーイング",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "calligraphy",
+     "label": "書の実技（漢字・仮名）",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "env-design",
+     "label": "環境デザイン・建築デザイン",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "pigment",
+     "label": "日本画の素材と技法",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "print",
+     "label": "版画と複製表現",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "craft",
+     "label": "素材と道具のデザイン",
+     "departments_with_it": 3,
+     "from": "core"
+    },
+    {
+     "concept": "sculpt",
+     "label": "彫刻と立体造形",
+     "departments_with_it": 3,
+     "from": "core"
+    },
+    {
+     "concept": "art-history",
+     "label": "美学美術史",
+     "departments_with_it": 4,
+     "from": "core"
+    },
+    {
+     "concept": "painting",
+     "label": "絵画の構成と色彩",
+     "departments_with_it": 4,
+     "from": "core"
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "seminar-thesis",
+     "label": "ゼミ・卒業論文（研究）が必修",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "visual",
+     "label": "視覚伝達デザイン",
+     "departments_with_it": 6
+    }
+   ]
+  },
+  {
+   "university": "chiba",
+   "faculty": "工学部",
+   "department": "総合工学科（デザインコース）",
+   "year": 2026,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "公開資料に必修・選択の区別がないため、カリキュラム・ツリー2026の専門科目から主な分野を挙げた",
+   "source_url": "https://www.chiba-u.ac.jp/academics/files/pdf/2026_u_10.pdf",
+   "weak_tags": [
+    "product-design",
+    "design-science",
+    "visual",
+    "env-design",
+    "signs",
+    "interactive",
+    "design-thinking"
+   ],
+   "features": [],
+   "weak_features": [
+    {
+     "concept": "design-science",
+     "label": "デザイン科学・人間工学",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "design-thinking",
+     "label": "ビジュアルシンキング・デザイン思考",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "env-design",
+     "label": "環境デザイン・建築デザイン",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "interactive",
+     "label": "情報と体験のデザイン",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "product-design",
+     "label": "プロダクトデザイン（製品・乗り物・家具）",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "signs",
+     "label": "色・形と記号の意味",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "visual",
+     "label": "視覚伝達デザイン",
+     "departments_with_it": 2
+    }
+   ],
+   "standard_type": true,
    "shared_with_some": []
+  },
+  {
+   "university": "tmu",
+   "faculty": "システムデザイン学部",
+   "department": "インダストリアルアート学科",
+   "year": 2026,
+   "required": [
+    "必修: インダストリアルアート概論、特別研究"
+   ],
+   "tags": [
+    "intro-overview",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.tmu.ac.jp/university/kyouikujouhoutop/jugyoutop/coursetable_sd.html",
+   "core_tags": [
+    "product-design",
+    "design-science",
+    "media-art",
+    "game-design",
+    "film",
+    "visual",
+    "space",
+    "art-history",
+    "interactive"
+   ],
+   "core_source": "履修モデルの選択必修・選択科目",
+   "features": [
+    {
+     "concept": "intro-overview",
+     "label": "学科の概論・通論（入口の科目）",
+     "departments_with_it": 1,
+     "from": "required"
+    },
+    {
+     "concept": "design-science",
+     "label": "デザイン科学・人間工学",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "game-design",
+     "label": "ゲーム・ネットワークコンテンツ制作",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "product-design",
+     "label": "プロダクトデザイン（製品・乗り物・家具）",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "film",
+     "label": "映像の撮影と編集",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "interactive",
+     "label": "情報と体験のデザイン",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "media-art",
+     "label": "メディアアート・インスタレーション",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "space",
+     "label": "空間演出と舞台",
+     "departments_with_it": 3,
+     "from": "core"
+    },
+    {
+     "concept": "art-history",
+     "label": "美学美術史",
+     "departments_with_it": 4,
+     "from": "core"
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "seminar-thesis",
+     "label": "ゼミ・卒業論文（研究）が必修",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "visual",
+     "label": "視覚伝達デザイン",
+     "departments_with_it": 6
+    }
+   ]
+  },
+  {
+   "university": "gakugei",
+   "faculty": "教育学部",
+   "department": "教育支援専攻（表現教育コース）",
+   "year": 2026,
+   "required": [
+    "必修: 表現教育とキャリア形成、演劇と社会、演劇と教育、ビジュアルデザイン表現概説、音楽表現概説、卒業研究"
+   ],
+   "tags": [
+    "theatre-edu",
+    "visual",
+    "perform",
+    "seminar-thesis",
+    "career-link"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www2.u-gakugei.ac.jp/~syllabus/wp-content/uploads/2026/10/2026StudyGuide_sup202610.pdf",
+   "core_tags": [
+    "art-therapy",
+    "scenario",
+    "arts-management",
+    "space",
+    "music-history"
+   ],
+   "core_source": "スタディガイド2026の選択科目",
+   "features": [
+    {
+     "concept": "perform",
+     "label": "身体表現と音楽",
+     "departments_with_it": 1,
+     "from": "required"
+    },
+    {
+     "concept": "theatre-edu",
+     "label": "演劇と教育・インプロ（即興劇）",
+     "departments_with_it": 1,
+     "from": "required"
+    },
+    {
+     "concept": "visual",
+     "label": "視覚伝達デザイン",
+     "departments_with_it": 1,
+     "from": "required"
+    },
+    {
+     "concept": "career-link",
+     "label": "学びとキャリアをつなぐ科目",
+     "departments_with_it": 3,
+     "from": "required"
+    },
+    {
+     "concept": "art-therapy",
+     "label": "アートセラピー",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "arts-management",
+     "label": "地域文化とアートマネジメント",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "scenario",
+     "label": "シナリオ・ドキュメンタリー制作",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "music-history",
+     "label": "音楽史・音楽理論",
+     "departments_with_it": 3,
+     "from": "core"
+    },
+    {
+     "concept": "space",
+     "label": "空間演出と舞台",
+     "departments_with_it": 3,
+     "from": "core"
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "seminar-thesis",
+     "label": "ゼミ・卒業論文（研究）が必修",
+     "departments_with_it": 6
+    }
+   ]
   }
  ],
  "_analysis": {
-  "departments_with_data": 17,
+  "departments_with_data": 20,
   "base_threshold": 0.6,
-  "rare_threshold": 3,
+  "rare_threshold": 4,
   "base": [
    {
     "concept": "studio-final",
@@ -852,14 +1218,18 @@
   ],
   "concept_counts": {
    "studio-final": 12,
-   "seminar-thesis": 3,
+   "seminar-thesis": 6,
+   "career-link": 3,
    "art-and-law": 1,
    "body-image": 1,
-   "career-link": 1,
    "compare-arts": 1,
+   "intro-overview": 1,
    "painting-technique": 1,
+   "perform": 1,
    "psych-intro": 1,
-   "sculpture-materials": 1
+   "sculpture-materials": 1,
+   "theatre-edu": 1,
+   "visual": 1
   }
  }
 }

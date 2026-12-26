@@ -33,7 +33,14 @@
   "project": "プロジェクト研究",
   "neuro-dev": "神経科学・発生生物学",
   "materials-informatics": "マテリアルズ・インフォマティクス",
-  "semiconductor-materials": "半導体・デバイス材料"
+  "semiconductor-materials": "半導体・デバイス材料",
+  "applied-physics": "応用物理（量子・固体・光）",
+  "catalysis": "触媒化学",
+  "energy-chem": "電気化学・エネルギー材料",
+  "molecular-electronics": "分子エレクトロニクス・有機デバイス",
+  "chem-safety": "化学の安全・リスク工学",
+  "chem-economics": "化学技術と経済",
+  "metallurgy": "金属組織学・鉄鋼・塑性加工"
  },
  "departments": [
   {
@@ -565,6 +572,162 @@
    "department_url": "https://www.uec.ac.jp/education/undergraduate/cluster3/program5.html",
    "retrieved": "2026-12-23",
    "core_source": "公式の専門科目・プログラム紹介"
+  },
+  {
+   "university": "tsukuba",
+   "faculty": "理工学群",
+   "department": "応用理工学類",
+   "year": 2026,
+   "required": [
+    "必修: 応用理工学概論、熱力学、応用理工物理学実験、応用理工化学実験、専門英語、主専攻ごとの専攻実験A・B、卒業研究",
+    "主専攻: 応用物理、電子・量子工学、物性工学、物質・分子工学"
+   ],
+   "tags": [
+    "intro-overview",
+    "math-physics-basics",
+    "chem-lab",
+    "materials-lab",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.tsukuba.ac.jp/education/ug-courses-directory/2026/pdf/5-2.pdf",
+   "core_tags": [
+    "applied-physics",
+    "semiconductor-materials",
+    "quantum-materials",
+    "materials-sci",
+    "polymer",
+    "catalysis",
+    "energy-chem"
+   ],
+   "core_source": "開設授業科目一覧2026の専門科目・専門基礎科目"
+  },
+  {
+   "university": "chiba",
+   "faculty": "工学部",
+   "department": "総合工学科（物質科学コース）",
+   "year": 2026,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "公開資料に必修・選択の区別がないため、カリキュラム・ツリー2026の専門科目から主な分野を挙げた",
+   "source_url": "https://www.chiba-u.ac.jp/academics/files/pdf/2026_u_10.pdf",
+   "weak_tags": [
+    "quantum-materials",
+    "semiconductor-materials",
+    "polymer",
+    "organic-chem",
+    "molecular-electronics",
+    "energy-chem",
+    "materials-lab"
+   ]
+  },
+  {
+   "university": "chiba",
+   "faculty": "工学部",
+   "department": "総合工学科（共生応用化学コース）",
+   "year": 2026,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "公開資料に必修・選択の区別がないため、カリキュラム・ツリー2026の専門科目から主な分野を挙げた",
+   "source_url": "https://www.chiba-u.ac.jp/academics/files/pdf/2026_u_10.pdf",
+   "weak_tags": [
+    "analytical-chem",
+    "inorganic-chem",
+    "organic-chem",
+    "polymer",
+    "biochem",
+    "green-env",
+    "chem-eng",
+    "catalysis",
+    "chem-safety"
+   ]
+  },
+  {
+   "university": "tmu",
+   "faculty": "都市環境学部",
+   "department": "環境応用化学科",
+   "year": 2026,
+   "required": [
+    "必修: 物質量子化学、材料熱力学、物理化学、有機物質化学、無機物質化学、生命化学、エネルギー環境化学、環境分析化学、実験"
+   ],
+   "tags": [
+    "physical-chem",
+    "organic-chem",
+    "inorganic-chem",
+    "biochem",
+    "analytical-chem",
+    "energy-chem",
+    "green-env",
+    "chem-lab"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.tmu.ac.jp/university/kyouikujouhoutop/jugyoutop/coursetable_ues.html",
+   "core_tags": [
+    "chem-eng",
+    "polymer",
+    "medical-eng",
+    "chem-safety",
+    "chem-economics"
+   ],
+   "core_source": "履修モデルの選択必修・選択科目"
+  },
+  {
+   "university": "ynu",
+   "faculty": "理工学部",
+   "department": "機械・材料・海洋系学科（材料工学EP）",
+   "year": 2026,
+   "required": [
+    "必修: 材料設計ゼミナール、材料工学実験、機械要素設計製図、基礎演習、卒業研究"
+   ],
+   "tags": [
+    "materials-lab",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.es.ynu.ac.jp/education/learning_program/2026/imgs/LP2026_03a.pdf",
+   "core_tags": [
+    "materials-sci",
+    "metallurgy",
+    "semiconductor-materials",
+    "quantum-materials",
+    "energy-chem"
+   ],
+   "core_source": "履修プログラム2026の選択必修・選択科目"
+  },
+  {
+   "university": "ynu",
+   "faculty": "理工学部",
+   "department": "化学・生命系学科",
+   "year": 2026,
+   "required": [
+    "必修: 化学基礎実験・特別実験、技術者の安全・倫理、卒業研究",
+    "教育プログラム: 化学、化学応用、バイオ"
+   ],
+   "tags": [
+    "chem-lab",
+    "chem-safety",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.es.ynu.ac.jp/education/learning_program/2026/imgs/LP2026_03c.pdf",
+   "core_tags": [
+    "quantum-materials",
+    "organic-chem",
+    "polymer",
+    "catalysis",
+    "energy-chem",
+    "chem-eng",
+    "medical-eng",
+    "biochem",
+    "green-env"
+   ],
+   "core_source": "履修プログラム2026の選択必修・選択科目"
   }
  ]
 }

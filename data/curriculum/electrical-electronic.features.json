@@ -35,7 +35,10 @@
   "biomed": "生体計測と医療機器",
   "circuits-design": "集積回路の設計",
   "laser": "レーザーと光計測",
-  "power": "電力工学・パワーエレクトロニクス"
+  "power": "電力工学・パワーエレクトロニクス",
+  "med-imaging": "医用画像・医療支援機器",
+  "biomech": "生体機械工学",
+  "medical-eng": "医療・生体の工学（生理学・バイオマテリアル）"
  },
  "departments": [
   {
@@ -119,7 +122,12 @@
     {
      "concept": "programming",
      "label": "計算機・プログラミング",
-     "departments_with_it": 7
+     "departments_with_it": 8
+    },
+    {
+     "concept": "circuits",
+     "label": "電気回路",
+     "departments_with_it": 9
     }
    ]
   },
@@ -185,9 +193,14 @@
      "departments_with_it": 5
     },
     {
+     "concept": "circuits",
+     "label": "電気回路",
+     "departments_with_it": 9
+    },
+    {
      "concept": "em",
      "label": "電磁気学",
-     "departments_with_it": 9
+     "departments_with_it": 11
     }
    ]
   },
@@ -240,7 +253,12 @@
     {
      "concept": "programming",
      "label": "計算機・プログラミング",
-     "departments_with_it": 7
+     "departments_with_it": 8
+    },
+    {
+     "concept": "circuits",
+     "label": "電気回路",
+     "departments_with_it": 9
     }
    ]
   },
@@ -323,7 +341,12 @@
     {
      "concept": "programming",
      "label": "計算機・プログラミング",
-     "departments_with_it": 7
+     "departments_with_it": 8
+    },
+    {
+     "concept": "circuits",
+     "label": "電気回路",
+     "departments_with_it": 9
     }
    ]
   },
@@ -378,12 +401,6 @@
      "label": "電気電子計測",
      "departments_with_it": 2,
      "from": "required"
-    },
-    {
-     "concept": "wave-eng",
-     "label": "波動工学",
-     "departments_with_it": 3,
-     "from": "core"
     }
    ],
    "weak_features": [],
@@ -417,7 +434,17 @@
     {
      "concept": "programming",
      "label": "計算機・プログラミング",
-     "departments_with_it": 7
+     "departments_with_it": 8
+    },
+    {
+     "concept": "circuits",
+     "label": "電気回路",
+     "departments_with_it": 9
+    },
+    {
+     "concept": "wave-eng",
+     "label": "波動工学",
+     "departments_with_it": 4
     }
    ]
   },
@@ -464,20 +491,14 @@
      "from": "core"
     },
     {
-     "concept": "power",
-     "label": "電力工学・パワーエレクトロニクス",
-     "departments_with_it": 1,
-     "from": "core"
-    },
-    {
      "concept": "bio-life",
      "label": "生命科学（電気と生命の融合）",
      "departments_with_it": 2,
      "from": "core"
     },
     {
-     "concept": "info-comm",
-     "label": "情報理論・通信",
+     "concept": "power",
+     "label": "電力工学・パワーエレクトロニクス",
      "departments_with_it": 3,
      "from": "core"
     },
@@ -493,11 +514,6 @@
      "concept": "bio-life",
      "label": "生命科学（電気と生命の融合）",
      "departments_with_it": 3
-    },
-    {
-     "concept": "signal-math",
-     "label": "信号とシステムの数学（フーリエ・ラプラス・確率）",
-     "departments_with_it": 3
     }
    ],
    "standard_type": false,
@@ -508,39 +524,49 @@
      "departments_with_it": 6
     },
     {
+     "concept": "info-comm",
+     "label": "情報理論・通信",
+     "departments_with_it": 5
+    },
+    {
      "concept": "measurement",
      "label": "電気電子計測",
-     "departments_with_it": 4
+     "departments_with_it": 5
     },
     {
      "concept": "optics",
      "label": "光エレクトロニクス",
-     "departments_with_it": 4
+     "departments_with_it": 5
     },
     {
      "concept": "control",
      "label": "制御工学",
-     "departments_with_it": 5
+     "departments_with_it": 6
     },
     {
      "concept": "semiconductor",
      "label": "半導体・電子デバイス・電気物性",
-     "departments_with_it": 6
-    },
-    {
-     "concept": "electronic-circuits",
-     "label": "電子回路（アナログ・デジタル）",
-     "departments_with_it": 9
-    },
-    {
-     "concept": "em",
-     "label": "電磁気学",
-     "departments_with_it": 9
+     "departments_with_it": 8
     },
     {
      "concept": "programming",
      "label": "計算機・プログラミング",
-     "departments_with_it": 9
+     "departments_with_it": 10
+    },
+    {
+     "concept": "electronic-circuits",
+     "label": "電子回路（アナログ・デジタル）",
+     "departments_with_it": 11
+    },
+    {
+     "concept": "em",
+     "label": "電磁気学",
+     "departments_with_it": 11
+    },
+    {
+     "concept": "circuits",
+     "label": "電気回路",
+     "departments_with_it": 12
     }
    ]
   },
@@ -630,7 +656,12 @@
     {
      "concept": "programming",
      "label": "計算機・プログラミング",
-     "departments_with_it": 7
+     "departments_with_it": 8
+    },
+    {
+     "concept": "circuits",
+     "label": "電気回路",
+     "departments_with_it": 9
     }
    ]
   },
@@ -707,7 +738,12 @@
     {
      "concept": "programming",
      "label": "計算機・プログラミング",
-     "departments_with_it": 7
+     "departments_with_it": 8
+    },
+    {
+     "concept": "circuits",
+     "label": "電気回路",
+     "departments_with_it": 9
     }
    ]
   },
@@ -752,7 +788,12 @@
     {
      "concept": "programming",
      "label": "計算機・プログラミング",
-     "departments_with_it": 7
+     "departments_with_it": 8
+    },
+    {
+     "concept": "circuits",
+     "label": "電気回路",
+     "departments_with_it": 9
     }
    ]
   },
@@ -826,6 +867,11 @@
      "concept": "em",
      "label": "電磁気学",
      "departments_with_it": 7
+    },
+    {
+     "concept": "circuits",
+     "label": "電気回路",
+     "departments_with_it": 9
     }
    ]
   },
@@ -852,7 +898,7 @@
     {
      "concept": "biomed",
      "label": "生体計測と医療機器",
-     "departments_with_it": 1
+     "departments_with_it": 2
     },
     {
      "concept": "bio-life",
@@ -890,21 +936,19 @@
    "department_url": "https://www.uec.ac.jp/education/undergraduate/cluster2/program2.html",
    "retrieved": "2026-12-23",
    "core_source": "公式の専門科目・プログラム紹介",
-   "features": [
+   "features": [],
+   "weak_features": [],
+   "standard_type": true,
+   "shared_with_some": [
     {
      "concept": "info-comm",
      "label": "情報理論・通信",
-     "departments_with_it": 3,
-     "from": "core"
-    }
-   ],
-   "weak_features": [],
-   "standard_type": false,
-   "shared_with_some": [
+     "departments_with_it": 5
+    },
     {
      "concept": "optics",
      "label": "光エレクトロニクス",
-     "departments_with_it": 4
+     "departments_with_it": 5
     }
    ]
   },
@@ -938,17 +982,17 @@
     {
      "concept": "semiconductor",
      "label": "半導体・電子デバイス・電気物性",
-     "departments_with_it": 6
-    },
-    {
-     "concept": "electronic-circuits",
-     "label": "電子回路（アナログ・デジタル）",
-     "departments_with_it": 9
+     "departments_with_it": 8
     },
     {
      "concept": "programming",
      "label": "計算機・プログラミング",
-     "departments_with_it": 9
+     "departments_with_it": 10
+    },
+    {
+     "concept": "electronic-circuits",
+     "label": "電子回路（アナログ・デジタル）",
+     "departments_with_it": 11
     }
    ]
   },
@@ -981,12 +1025,12 @@
     {
      "concept": "measurement",
      "label": "電気電子計測",
-     "departments_with_it": 4
+     "departments_with_it": 5
     },
     {
      "concept": "control",
      "label": "制御工学",
-     "departments_with_it": 5
+     "departments_with_it": 6
     }
    ]
   },
@@ -1016,7 +1060,7 @@
     {
      "concept": "circuits-design",
      "label": "集積回路の設計",
-     "departments_with_it": 1,
+     "departments_with_it": 2,
      "from": "core"
     }
    ],
@@ -1026,7 +1070,7 @@
     {
      "concept": "semiconductor",
      "label": "半導体・電子デバイス・電気物性",
-     "departments_with_it": 6
+     "departments_with_it": 8
     }
    ]
   },
@@ -1066,39 +1110,295 @@
     {
      "concept": "optics",
      "label": "光エレクトロニクス",
+     "departments_with_it": 5
+    }
+   ]
+  },
+  {
+   "university": "chiba",
+   "faculty": "工学部",
+   "department": "総合工学科（医工学コース）",
+   "year": 2026,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "公開資料に必修・選択の区別がないため、カリキュラム・ツリー2026の専門科目から主な分野を挙げた",
+   "source_url": "https://www.chiba-u.ac.jp/academics/files/pdf/2026_u_10.pdf",
+   "weak_tags": [
+    "biomed",
+    "med-imaging",
+    "circuits",
+    "signal-math",
+    "control",
+    "biomech",
+    "medical-eng"
+   ],
+   "features": [],
+   "weak_features": [
+    {
+     "concept": "biomech",
+     "label": "生体機械工学",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "med-imaging",
+     "label": "医用画像・医療支援機器",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "medical-eng",
+     "label": "医療・生体の工学（生理学・バイオマテリアル）",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "biomed",
+     "label": "生体計測と医療機器",
+     "departments_with_it": 2
+    }
+   ],
+   "standard_type": true,
+   "shared_with_some": []
+  },
+  {
+   "university": "chiba",
+   "faculty": "工学部",
+   "department": "総合工学科（電気電子工学コース）",
+   "year": 2026,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "公開資料に必修・選択の区別がないため、カリキュラム・ツリー2026の専門科目から主な分野を挙げた",
+   "source_url": "https://www.chiba-u.ac.jp/academics/files/pdf/2026_u_10.pdf",
+   "weak_tags": [
+    "circuits",
+    "em",
+    "electronic-circuits",
+    "semiconductor",
+    "optics",
+    "power",
+    "info-comm",
+    "control",
+    "circuits-design",
+    "ee-lab"
+   ],
+   "features": [],
+   "weak_features": [
+    {
+     "concept": "circuits-design",
+     "label": "集積回路の設計",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "power",
+     "label": "電力工学・パワーエレクトロニクス",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "info-comm",
+     "label": "情報理論・通信",
+     "departments_with_it": 2
+    },
+    {
+     "concept": "optics",
+     "label": "光エレクトロニクス",
+     "departments_with_it": 2
+    }
+   ],
+   "standard_type": true,
+   "shared_with_some": []
+  },
+  {
+   "university": "tmu",
+   "faculty": "システムデザイン学部",
+   "department": "電気電子工学科",
+   "year": 2026,
+   "required": [
+    "必修: 電気電子工学実験Ⅰ〜Ⅲ、特別研究"
+   ],
+   "tags": [
+    "ee-lab",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.tmu.ac.jp/university/kyouikujouhoutop/jugyoutop/coursetable_sd.html",
+   "core_tags": [
+    "em",
+    "circuits",
+    "electronic-circuits",
+    "semiconductor",
+    "power",
+    "info-comm",
+    "control",
+    "circuits-design",
+    "optics",
+    "measurement"
+   ],
+   "core_source": "履修モデルの選択必修・選択科目",
+   "features": [
+    {
+     "concept": "circuits-design",
+     "label": "集積回路の設計",
+     "departments_with_it": 2,
+     "from": "core"
+    },
+    {
+     "concept": "power",
+     "label": "電力工学・パワーエレクトロニクス",
+     "departments_with_it": 3,
+     "from": "core"
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "info-comm",
+     "label": "情報理論・通信",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "measurement",
+     "label": "電気電子計測",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "optics",
+     "label": "光エレクトロニクス",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "control",
+     "label": "制御工学",
+     "departments_with_it": 6
+    },
+    {
+     "concept": "semiconductor",
+     "label": "半導体・電子デバイス・電気物性",
+     "departments_with_it": 8
+    },
+    {
+     "concept": "electronic-circuits",
+     "label": "電子回路（アナログ・デジタル）",
+     "departments_with_it": 11
+    },
+    {
+     "concept": "em",
+     "label": "電磁気学",
+     "departments_with_it": 11
+    },
+    {
+     "concept": "circuits",
+     "label": "電気回路",
+     "departments_with_it": 12
+    }
+   ]
+  },
+  {
+   "university": "ynu",
+   "faculty": "理工学部",
+   "department": "数物・電子情報系学科（電子情報システムEP）",
+   "year": 2026,
+   "required": [
+    "必修: 電子情報システム実験、プログラミング演習、卒業研究"
+   ],
+   "tags": [
+    "ee-lab",
+    "programming",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.es.ynu.ac.jp/education/learning_program/2026/imgs/LP2026_03f.pdf",
+   "core_tags": [
+    "em",
+    "circuits",
+    "logic-computer",
+    "electronic-circuits",
+    "semiconductor",
+    "info-comm",
+    "power",
+    "wave-eng"
+   ],
+   "core_source": "履修プログラム2026の選択必修・選択科目",
+   "features": [
+    {
+     "concept": "logic-computer",
+     "label": "論理回路・コンピュータの仕組み",
+     "departments_with_it": 3,
+     "from": "core"
+    },
+    {
+     "concept": "power",
+     "label": "電力工学・パワーエレクトロニクス",
+     "departments_with_it": 3,
+     "from": "core"
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "programming",
+     "label": "計算機・プログラミング",
+     "departments_with_it": 8
+    },
+    {
+     "concept": "wave-eng",
+     "label": "波動工学",
      "departments_with_it": 4
+    },
+    {
+     "concept": "info-comm",
+     "label": "情報理論・通信",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "semiconductor",
+     "label": "半導体・電子デバイス・電気物性",
+     "departments_with_it": 8
+    },
+    {
+     "concept": "electronic-circuits",
+     "label": "電子回路（アナログ・デジタル）",
+     "departments_with_it": 11
+    },
+    {
+     "concept": "em",
+     "label": "電磁気学",
+     "departments_with_it": 11
+    },
+    {
+     "concept": "circuits",
+     "label": "電気回路",
+     "departments_with_it": 12
     }
    ]
   }
  ],
  "_analysis": {
-  "departments_with_data": 15,
+  "departments_with_data": 17,
   "base_threshold": 0.6,
   "rare_threshold": 3,
   "base": [
    {
     "concept": "seminar-thesis",
     "label": "卒業研究が必修",
-    "departments_with_it": 14
-   },
-   {
-    "concept": "circuits",
-    "label": "電気回路",
-    "departments_with_it": 9
+    "departments_with_it": 16
    },
    {
     "concept": "ee-lab",
     "label": "電気電子の実験を学期ごとに積み上げる",
-    "departments_with_it": 9
+    "departments_with_it": 11
    }
   ],
   "concept_counts": {
-   "seminar-thesis": 14,
+   "seminar-thesis": 16,
+   "ee-lab": 11,
    "circuits": 9,
-   "ee-lab": 9,
+   "programming": 8,
    "electronic-circuits": 7,
    "em": 7,
-   "programming": 7,
    "colloquium": 6,
    "math-basics": 5,
    "physics-chem-basics": 5,

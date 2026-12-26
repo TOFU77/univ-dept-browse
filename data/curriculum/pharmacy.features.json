@@ -24,7 +24,10 @@
   "early-exposure": "早期体験学習",
   "career": "キャリア学習",
   "pharm-lab": "薬学の実習を学年ごとに積み上げる",
-  "seminar-thesis": "卒業研究が必修"
+  "seminar-thesis": "卒業研究が必修",
+  "immuno-infection": "免疫と感染症",
+  "pharma-ds": "薬学データサイエンス",
+  "drug-discovery": "創薬科学・分子イメージング"
  },
  "departments": [
   {
@@ -66,7 +69,23 @@
    ],
    "weak_features": [],
    "standard_type": false,
-   "shared_with_some": []
+   "shared_with_some": [
+    {
+     "concept": "clinical-practice",
+     "label": "病院・薬局での実務実習",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "natural-products",
+     "label": "生薬・天然物・漢方",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "regulatory",
+     "label": "薬事法規・レギュラトリーサイエンス",
+     "departments_with_it": 3
+    }
+   ]
   },
   {
    "university": "keio",
@@ -126,15 +145,15 @@
    "source_url": "https://www.tus.ac.jp/academics/subject_system/files/yaku_med_fac_system_2026.pdf",
    "features": [
     {
-     "concept": "communication",
-     "label": "医療コミュニケーション・多職種連携",
+     "concept": "self-medication",
+     "label": "セルフメディケーション",
      "departments_with_it": 1,
      "from": "required"
     },
     {
-     "concept": "self-medication",
-     "label": "セルフメディケーション",
-     "departments_with_it": 1,
+     "concept": "communication",
+     "label": "医療コミュニケーション・多職種連携",
+     "departments_with_it": 2,
      "from": "required"
     },
     {
@@ -152,7 +171,23 @@
    ],
    "weak_features": [],
    "standard_type": false,
-   "shared_with_some": []
+   "shared_with_some": [
+    {
+     "concept": "clinical-practice",
+     "label": "病院・薬局での実務実習",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "natural-products",
+     "label": "生薬・天然物・漢方",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "regulatory",
+     "label": "薬事法規・レギュラトリーサイエンス",
+     "departments_with_it": 3
+    }
+   ]
   },
   {
    "university": "tus",
@@ -256,32 +291,162 @@
    "features": [],
    "weak_features": [],
    "standard_type": true,
+   "shared_with_some": [
+    {
+     "concept": "clinical-practice",
+     "label": "病院・薬局での実務実習",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "natural-products",
+     "label": "生薬・天然物・漢方",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "regulatory",
+     "label": "薬事法規・レギュラトリーサイエンス",
+     "departments_with_it": 3
+    }
+   ]
+  },
+  {
+   "university": "chiba",
+   "faculty": "薬学部",
+   "department": "薬学科",
+   "year": 2026,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "公開資料に必修・選択の区別がないため、カリキュラム・ツリー2026の専門科目から主な分野を挙げた",
+   "source_url": "https://www.chiba-u.ac.jp/academics/files/pdf/2026_u_17.pdf",
+   "weak_tags": [
+    "organic-chem",
+    "analytical-physchem",
+    "biochem-molbio",
+    "pharmacology",
+    "pharmaceutics",
+    "hygiene",
+    "pathophysiology",
+    "natural-products",
+    "immuno-infection",
+    "clinical-practice",
+    "regulatory",
+    "communication"
+   ],
+   "features": [],
+   "weak_features": [
+    {
+     "concept": "immuno-infection",
+     "label": "免疫と感染症",
+     "departments_with_it": 2
+    }
+   ],
+   "standard_type": true,
    "shared_with_some": []
+  },
+  {
+   "university": "chiba",
+   "faculty": "薬学部",
+   "department": "薬科学科",
+   "year": 2026,
+   "required": [
+    "必修: 有機化学、分析化学、物理化学、生物化学、衛生薬学、薬理学、薬剤学、免疫学、微生物・感染症学、薬学データサイエンス、専門職連携Ⅰ、創薬有機化学"
+   ],
+   "tags": [
+    "organic-chem",
+    "analytical-physchem",
+    "biochem-molbio",
+    "pharmacology",
+    "pharmaceutics",
+    "hygiene",
+    "immuno-infection",
+    "pharma-ds",
+    "communication"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.chiba-u.ac.jp/academics/files/pdf/2026_u_18.pdf",
+   "core_tags": [
+    "drug-discovery",
+    "natural-products",
+    "regulatory"
+   ],
+   "core_source": "カリキュラム・ツリー2026の専門科目",
+   "features": [
+    {
+     "concept": "immuno-infection",
+     "label": "免疫と感染症",
+     "departments_with_it": 1,
+     "from": "required"
+    },
+    {
+     "concept": "pharma-ds",
+     "label": "薬学データサイエンス",
+     "departments_with_it": 1,
+     "from": "required"
+    },
+    {
+     "concept": "communication",
+     "label": "医療コミュニケーション・多職種連携",
+     "departments_with_it": 2,
+     "from": "required"
+    },
+    {
+     "concept": "drug-discovery",
+     "label": "創薬科学・分子イメージング",
+     "departments_with_it": 1,
+     "from": "core"
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "natural-products",
+     "label": "生薬・天然物・漢方",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "regulatory",
+     "label": "薬事法規・レギュラトリーサイエンス",
+     "departments_with_it": 4
+    }
+   ]
   }
  ],
  "_analysis": {
-  "departments_with_data": 5,
+  "departments_with_data": 6,
   "base_threshold": 0.6,
   "rare_threshold": 2,
   "base": [
    {
     "concept": "analytical-physchem",
     "label": "分析化学・物理化学",
-    "departments_with_it": 5
+    "departments_with_it": 6
    },
    {
     "concept": "biochem-molbio",
     "label": "生化学・分子生物学・微生物",
-    "departments_with_it": 5
+    "departments_with_it": 6
    },
    {
     "concept": "organic-chem",
     "label": "有機化学・医薬品化学",
+    "departments_with_it": 6
+   },
+   {
+    "concept": "hygiene",
+    "label": "衛生薬学・公衆衛生（栄養・環境・疾病予防）",
     "departments_with_it": 5
    },
    {
     "concept": "pharm-lab",
     "label": "薬学の実習を学年ごとに積み上げる",
+    "departments_with_it": 5
+   },
+   {
+    "concept": "pharmaceutics",
+    "label": "薬剤学・製剤学・薬物動態",
     "departments_with_it": 5
    },
    {
@@ -295,59 +460,36 @@
     "departments_with_it": 4
    },
    {
-    "concept": "hygiene",
-    "label": "衛生薬学・公衆衛生（栄養・環境・疾病予防）",
-    "departments_with_it": 4
-   },
-   {
-    "concept": "pharmaceutics",
-    "label": "薬剤学・製剤学・薬物動態",
+    "concept": "pharmacology",
+    "label": "薬理学",
     "departments_with_it": 4
    },
    {
     "concept": "seminar-thesis",
     "label": "卒業研究が必修",
     "departments_with_it": 4
-   },
-   {
-    "concept": "clinical-practice",
-    "label": "病院・薬局での実務実習",
-    "departments_with_it": 3
-   },
-   {
-    "concept": "natural-products",
-    "label": "生薬・天然物・漢方",
-    "departments_with_it": 3
-   },
-   {
-    "concept": "pharmacology",
-    "label": "薬理学",
-    "departments_with_it": 3
-   },
-   {
-    "concept": "regulatory",
-    "label": "薬事法規・レギュラトリーサイエンス",
-    "departments_with_it": 3
    }
   ],
   "concept_counts": {
-   "analytical-physchem": 5,
-   "biochem-molbio": 5,
-   "organic-chem": 5,
+   "analytical-physchem": 6,
+   "biochem-molbio": 6,
+   "organic-chem": 6,
+   "hygiene": 5,
    "pharm-lab": 5,
+   "pharmaceutics": 5,
    "physiology": 5,
    "drug-info": 4,
-   "hygiene": 4,
-   "pharmaceutics": 4,
+   "pharmacology": 4,
    "seminar-thesis": 4,
    "clinical-practice": 3,
    "natural-products": 3,
-   "pharmacology": 3,
    "regulatory": 3,
+   "communication": 2,
    "early-exposure": 2,
    "pathophysiology": 2,
    "career": 1,
-   "communication": 1,
+   "immuno-infection": 1,
+   "pharma-ds": 1,
    "self-medication": 1
   }
  }

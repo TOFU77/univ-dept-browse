@@ -25,7 +25,9 @@
   "research-project": "研究プロジェクト（学士課程の研究体験）",
   "polymer": "高分子化学",
   "biotech": "バイオテクノロジー・ケミカルバイオロジー",
-  "chem-society": "化学と環境・社会"
+  "chem-society": "化学と環境・社会",
+  "radio-geochem": "放射化学・地球環境化学",
+  "chem-safety": "化学の安全・リスク工学"
  },
  "departments": [
   {
@@ -327,6 +329,81 @@
    "department_url": "https://www.sci.ocha.ac.jp/ug/chemhp/index.html",
    "retrieved": "2026-12-23",
    "core_source": "専門領域：有機化学・無機化学と化学実験／専門科目（5分野）"
+  },
+  {
+   "university": "tsukuba",
+   "faculty": "理工学群",
+   "department": "化学類",
+   "year": 2026,
+   "required": [
+    "専門基礎（必修）: 化学1〜3",
+    "専門（必修）: 物理化学専門実験、無機・分析化学専門実験、有機化学専門実験、卒業研究"
+   ],
+   "tags": [
+    "chem-lab",
+    "seminar-thesis",
+    "physical-chem",
+    "organic-chem",
+    "inorganic-chem",
+    "analytical-chem"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.tsukuba.ac.jp/education/ug-courses-directory/2026/pdf/5-2.pdf",
+   "core_tags": [
+    "radio-geochem",
+    "biochem",
+    "quantum-chem"
+   ],
+   "core_source": "開設授業科目一覧2026の専門科目・専門基礎科目"
+  },
+  {
+   "university": "chiba",
+   "faculty": "理学部",
+   "department": "化学科",
+   "year": 2026,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "公開資料に必修・選択の区別がないため、カリキュラム・ツリー2026の専門科目から主な分野を挙げた",
+   "source_url": "https://www.chiba-u.ac.jp/academics/files/pdf/2026_u_07.pdf",
+   "weak_tags": [
+    "physical-chem",
+    "quantum-chem",
+    "inorganic-chem",
+    "analytical-chem",
+    "organic-chem",
+    "biochem",
+    "biotech",
+    "chem-lab"
+   ]
+  },
+  {
+   "university": "tmu",
+   "faculty": "理学部",
+   "department": "化学科",
+   "year": 2024,
+   "required": [
+    "必修: 化学概説、化学実験、無機化学総論、分析化学、化学安全教育、専門実験、特別研究"
+   ],
+   "tags": [
+    "chem-lab",
+    "inorganic-chem",
+    "analytical-chem",
+    "chem-safety",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.tmu.ac.jp/university/kyouikujouhoutop/jugyoutop/coursetable_science.html",
+   "core_tags": [
+    "quantum-chem",
+    "physical-chem",
+    "organic-chem",
+    "biochem",
+    "radio-geochem"
+   ],
+   "core_source": "履修モデルの選択必修・選択科目"
   }
  ]
 }

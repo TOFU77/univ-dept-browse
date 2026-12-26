@@ -702,7 +702,7 @@
           ]
         }
       ],
-      "display_order": 11
+      "display_order": 13
     },
     {
       "id": "rikkyo",
@@ -823,7 +823,7 @@
           "departments": []
         }
       ],
-      "display_order": 12
+      "display_order": 14
     },
     {
       "id": "chuo",
@@ -940,7 +940,7 @@
           "departments": null
         }
       ],
-      "display_order": 13
+      "display_order": 15
     },
     {
       "id": "hosei",
@@ -1099,7 +1099,7 @@
           "departments_source": "https://www.hosei.ac.jp/application/files/5817/8243/3878/712026.pdf"
         }
       ],
-      "display_order": 14
+      "display_order": 16
     },
     {
       "id": "gakushuin",
@@ -1177,7 +1177,7 @@
           "departments_source": "https://www.univ.gakushuin.ac.jp/academics/"
         }
       ],
-      "display_order": 15
+      "display_order": 17
     },
     {
       "id": "jwu",
@@ -1276,7 +1276,7 @@
           ]
         }
       ],
-      "display_order": 20
+      "display_order": 25
     },
     {
       "id": "utokyo",
@@ -1569,7 +1569,7 @@
           "departments_source": "https://www.kaiyodai.ac.jp/faculty/r/"
         }
       ],
-      "display_order": 18
+      "display_order": 22
     },
     {
       "id": "tuat",
@@ -1610,7 +1610,7 @@
           "departments_source": "https://www.tuat.ac.jp/department/engineering/"
         }
       ],
-      "display_order": 19
+      "display_order": 23
     },
     {
       "id": "uec",
@@ -1647,10 +1647,11 @@
             "先端工学基礎課程（夜間主）"
           ],
           "departments_source": "https://www.uec.ac.jp/education/undergraduate/",
+          "unit": "track",
           "unit_note": "昼間は入学時の類ごとに、入学後に所属する専門プログラムを掲載。夜間主は課程単位。 入試と卒業後の進路は類・課程の集計、業種は学域の集計です。"
         }
       ],
-      "display_order": 16
+      "display_order": 18
     },
     {
       "id": "tufs",
@@ -1690,7 +1691,7 @@
           "departments_source": "https://www.tufs.ac.jp/education/js/index.html"
         }
       ],
-      "display_order": 17
+      "display_order": 19
     },
     {
       "id": "musabi",
@@ -1733,7 +1734,7 @@
           "departments_source": "https://www.musabi.ac.jp/course/undergraduate-ctsi/"
         }
       ],
-      "display_order": 21
+      "display_order": 26
     },
     {
       "id": "ocha",
@@ -1791,7 +1792,458 @@
           "departments_source": "https://www.te.ocha.ac.jp/"
         }
       ],
+      "display_order": 12
+    },
+    {
+      "id": "tsukuba",
+      "name": "筑波大学",
+      "type": "national",
+      "keinet_code": "1085",
+      "kaken_names": [
+        "筑波大学"
+      ],
+      "homepage": "https://www.tsukuba.ac.jp/",
+      "faculty_list_source": "https://www.tsukuba.ac.jp/education/ug-courses-openclass/",
+      "retrieved": "2026-12-26",
+      "note": "学部・学科の代わりに学群・学類を置く。総合選抜の入学者は2年次に学類へ移行する。マレーシア校の学際サイエンス・デザイン専門学群は対象外。",
+      "faculties": [
+        {
+          "name": "人文・文化学群",
+          "url": "https://www.tsukuba.ac.jp/education/organization-ug-list-0110/",
+          "departments": [
+            "人文学類",
+            "比較文化学類",
+            "日本語・日本文化学類"
+          ],
+          "departments_source": "https://www.tsukuba.ac.jp/education/ug-courses-openclass/"
+        },
+        {
+          "name": "社会・国際学群",
+          "url": "https://www.tsukuba.ac.jp/education/organization-ug-list-0120/",
+          "departments": [
+            "社会学類",
+            "国際総合学類"
+          ],
+          "departments_source": "https://www.tsukuba.ac.jp/education/ug-courses-openclass/"
+        },
+        {
+          "name": "人間学群",
+          "url": "https://www.tsukuba.ac.jp/education/organization-ug-list-0130/",
+          "departments": [
+            "教育学類",
+            "心理学類",
+            "障害科学類"
+          ],
+          "departments_source": "https://www.tsukuba.ac.jp/education/ug-courses-openclass/"
+        },
+        {
+          "name": "生命環境学群",
+          "url": "https://www.tsukuba.ac.jp/education/organization-ug-list-0140/",
+          "departments": [
+            "生物学類",
+            "生物資源学類",
+            "地球学類"
+          ],
+          "departments_source": "https://www.tsukuba.ac.jp/education/ug-courses-openclass/"
+        },
+        {
+          "name": "理工学群",
+          "url": "https://www.tsukuba.ac.jp/education/organization-ug-list-0150/",
+          "departments": [
+            "数学類",
+            "物理学類",
+            "化学類",
+            "応用理工学類",
+            "工学システム学類",
+            "社会工学類"
+          ],
+          "departments_source": "https://www.tsukuba.ac.jp/education/ug-courses-openclass/"
+        },
+        {
+          "name": "情報学群",
+          "url": "https://www.tsukuba.ac.jp/education/organization-ug-list-0160/",
+          "departments": [
+            "情報科学類",
+            "情報メディア創成学類",
+            "知識情報・図書館学類"
+          ],
+          "departments_source": "https://www.tsukuba.ac.jp/education/ug-courses-openclass/"
+        },
+        {
+          "name": "医学群",
+          "url": "https://www.tsukuba.ac.jp/education/organization-ug-list-0170/",
+          "departments": [
+            "医学類",
+            "看護学類",
+            "医療科学類"
+          ],
+          "departments_source": "https://www.tsukuba.ac.jp/education/ug-courses-openclass/"
+        },
+        {
+          "name": "体育専門学群",
+          "url": "https://www.tsukuba.ac.jp/education/organization-ug-list-0180/",
+          "departments": [
+            "体育専門学群"
+          ],
+          "departments_source": "https://www.tsukuba.ac.jp/education/ug-courses-openclass/"
+        },
+        {
+          "name": "芸術専門学群",
+          "url": "https://www.tsukuba.ac.jp/education/organization-ug-list-0190/",
+          "departments": [
+            "芸術専門学群"
+          ],
+          "departments_source": "https://www.tsukuba.ac.jp/education/ug-courses-openclass/"
+        }
+      ],
       "display_order": 10
+    },
+    {
+      "id": "chiba",
+      "name": "千葉大学",
+      "type": "national",
+      "keinet_code": "1105",
+      "kaken_names": [
+        "千葉大学"
+      ],
+      "homepage": "https://www.chiba-u.ac.jp/",
+      "faculty_list_source": "https://www.chiba-u.ac.jp/organisation/index.html",
+      "retrieved": "2026-12-26",
+      "note": null,
+      "faculties": [
+        {
+          "name": "国際教養学部",
+          "url": "https://www.chiba-u.ac.jp/section/faculty/las.html",
+          "departments": [
+            "国際教養学科"
+          ],
+          "departments_source": "https://www.chiba-u.ac.jp/academics/curriculum_tree/2026.html"
+        },
+        {
+          "name": "文学部",
+          "url": "https://www.chiba-u.ac.jp/section/faculty/letters.html",
+          "departments": [
+            "人文学科（行動科学コース）",
+            "人文学科（歴史学コース）",
+            "人文学科（日本・ユーラシア文化コース）",
+            "人文学科（国際言語文化学コース）"
+          ],
+          "departments_source": "https://www.chiba-u.ac.jp/academics/curriculum_tree/2026.html",
+          "unit": "course",
+          "unit_note": "文学部の学科は人文学科の1つで、入試も学ぶ内容も4つのコースに分かれています。ここではコースごとに並べています。"
+        },
+        {
+          "name": "法政経学部",
+          "url": "https://www.chiba-u.ac.jp/section/faculty/le.html",
+          "departments": [
+            "法政経学科"
+          ],
+          "departments_source": "https://www.chiba-u.ac.jp/academics/curriculum_tree/2026.html"
+        },
+        {
+          "name": "教育学部",
+          "url": "https://www.chiba-u.ac.jp/section/faculty/education.html",
+          "departments": [
+            "学校教員養成課程（小学校コース）",
+            "学校教員養成課程（中学校コース）",
+            "学校教員養成課程（小中専門教科コース）",
+            "学校教員養成課程（英語教育コース）",
+            "学校教員養成課程（特別支援教育コース）",
+            "学校教員養成課程（乳幼児教育コース）",
+            "学校教員養成課程（養護教諭コース）"
+          ],
+          "departments_source": "https://www.chiba-u.ac.jp/academics/curriculum_tree/2026.html",
+          "unit": "course",
+          "unit_note": "教育学部は学校教員養成課程の1課程で、入試も学ぶ内容もコースに分かれています。ここではコースごとに並べています。"
+        },
+        {
+          "name": "理学部",
+          "url": "https://www.chiba-u.ac.jp/section/faculty/science.html",
+          "departments": [
+            "数学・情報数理学科",
+            "物理学科",
+            "化学科",
+            "生物学科",
+            "地球科学科"
+          ],
+          "departments_source": "https://www.chiba-u.ac.jp/academics/curriculum_tree/2026.html"
+        },
+        {
+          "name": "工学部",
+          "url": "https://www.chiba-u.ac.jp/section/faculty/engineering.html",
+          "departments": [
+            "総合工学科（建築学コース）",
+            "総合工学科（都市工学コース）",
+            "総合工学科（デザインコース）",
+            "総合工学科（機械工学コース）",
+            "総合工学科（医工学コース）",
+            "総合工学科（電気電子工学コース）",
+            "総合工学科（物質科学コース）",
+            "総合工学科（共生応用化学コース）"
+          ],
+          "departments_source": "https://www.chiba-u.ac.jp/academics/curriculum_tree/2026.html",
+          "unit": "course",
+          "unit_note": "工学部の学科は総合工学科の1つで、入試も学ぶ内容も8つのコースに分かれています。ここではコースごとに並べています。"
+        },
+        {
+          "name": "情報・データサイエンス学部",
+          "url": "https://www.chiba-u.ac.jp/organisation/faculty/informatics.html",
+          "departments": [
+            "情報・データサイエンス学科"
+          ],
+          "departments_source": "https://www.chiba-u.ac.jp/academics/curriculum_tree/2026.html"
+        },
+        {
+          "name": "園芸学部",
+          "url": "https://www.chiba-u.ac.jp/section/faculty/horticulture.html",
+          "departments": [
+            "園芸学科",
+            "応用生命化学科",
+            "緑地環境学科",
+            "食料資源経済学科"
+          ],
+          "departments_source": "https://www.chiba-u.ac.jp/academics/curriculum_tree/2026.html"
+        },
+        {
+          "name": "医学部",
+          "url": "https://www.chiba-u.ac.jp/section/faculty/medical.html",
+          "departments": [
+            "医学科"
+          ],
+          "departments_source": "https://www.chiba-u.ac.jp/academics/curriculum_tree/2026.html"
+        },
+        {
+          "name": "薬学部",
+          "url": "https://www.chiba-u.ac.jp/section/faculty/pharmaceutical.html",
+          "departments": [
+            "薬学科",
+            "薬科学科"
+          ],
+          "departments_source": "https://www.chiba-u.ac.jp/academics/curriculum_tree/2026.html"
+        },
+        {
+          "name": "看護学部",
+          "url": "https://www.chiba-u.ac.jp/section/faculty/nursing.html",
+          "departments": [
+            "看護学科"
+          ],
+          "departments_source": "https://www.chiba-u.ac.jp/academics/curriculum_tree/2026.html"
+        }
+      ],
+      "display_order": 20
+    },
+    {
+      "id": "tmu",
+      "name": "東京都立大学",
+      "type": "public",
+      "keinet_code": "1532",
+      "kaken_names": [
+        "東京都立大学",
+        "首都大学東京"
+      ],
+      "homepage": "https://www.tmu.ac.jp/",
+      "faculty_list_source": "https://www.tmu.ac.jp/university/kyouikujouhoutop/kyouikusosiki.html",
+      "retrieved": "2026-12-26",
+      "note": "2020年に首都大学東京から改称。",
+      "faculties": [
+        {
+          "name": "人文社会学部",
+          "url": "https://www.tmu.ac.jp/academics/hum.html",
+          "departments": [
+            "人間社会学科",
+            "人文学科"
+          ],
+          "departments_source": "https://www.tmu.ac.jp/university/kyouikujouhoutop/kyouikusosiki.html"
+        },
+        {
+          "name": "法学部",
+          "url": "https://www.tmu.ac.jp/academics/law_politics.html",
+          "departments": [
+            "法学科"
+          ],
+          "departments_source": "https://www.tmu.ac.jp/university/kyouikujouhoutop/kyouikusosiki.html"
+        },
+        {
+          "name": "経済経営学部",
+          "url": "https://www.tmu.ac.jp/academics/management.html",
+          "departments": [
+            "経済経営学科"
+          ],
+          "departments_source": "https://www.tmu.ac.jp/university/kyouikujouhoutop/kyouikusosiki.html"
+        },
+        {
+          "name": "理学部",
+          "url": "https://www.tmu.ac.jp/academics/science.html",
+          "departments": [
+            "数理科学科",
+            "物理学科",
+            "化学科",
+            "生命科学科"
+          ],
+          "departments_source": "https://www.tmu.ac.jp/university/kyouikujouhoutop/kyouikusosiki.html"
+        },
+        {
+          "name": "都市環境学部",
+          "url": "https://www.tmu.ac.jp/academics/ues.html",
+          "departments": [
+            "地理環境学科",
+            "都市基盤環境学科",
+            "建築学科",
+            "環境応用化学科",
+            "観光科学科",
+            "都市政策科学科"
+          ],
+          "departments_source": "https://www.tmu.ac.jp/university/kyouikujouhoutop/kyouikusosiki.html"
+        },
+        {
+          "name": "システムデザイン学部",
+          "url": "https://www.tmu.ac.jp/academics/sd.html",
+          "departments": [
+            "情報科学科",
+            "電気電子工学科",
+            "機械システム工学科",
+            "航空宇宙システム工学科",
+            "インダストリアルアート学科"
+          ],
+          "departments_source": "https://www.tmu.ac.jp/university/kyouikujouhoutop/kyouikusosiki.html"
+        },
+        {
+          "name": "健康福祉学部",
+          "url": "https://www.tmu.ac.jp/academics/hs.html",
+          "departments": [
+            "看護学科",
+            "理学療法学科",
+            "作業療法学科",
+            "放射線学科"
+          ],
+          "departments_source": "https://www.tmu.ac.jp/university/kyouikujouhoutop/kyouikusosiki.html"
+        }
+      ],
+      "display_order": 21
+    },
+    {
+      "id": "gakugei",
+      "name": "東京学芸大学",
+      "type": "national",
+      "keinet_code": "1135",
+      "kaken_names": [
+        "東京学芸大学"
+      ],
+      "homepage": "https://www.u-gakugei.ac.jp/",
+      "faculty_list_source": "https://www.u-gakugei.ac.jp/03gakubu/r5/index.html",
+      "retrieved": "2026-12-26",
+      "note": null,
+      "faculties": [
+        {
+          "name": "教育学部",
+          "url": "https://www.u-gakugei.ac.jp/03gakubu/",
+          "departments": [
+            "初等教育専攻（教科コース）",
+            "初等教育専攻（学校教育プログラム）",
+            "初等教育専攻（学校心理プログラム）",
+            "初等教育専攻（国際教育プログラム）",
+            "初等教育専攻（環境教育プログラム）",
+            "初等教育専攻（幼児教育コース）",
+            "中等教育専攻（国語コース）",
+            "中等教育専攻（社会コース）",
+            "中等教育専攻（数学コース）",
+            "中等教育専攻（理科コース）",
+            "中等教育専攻（音楽コース）",
+            "中等教育専攻（美術コース）",
+            "中等教育専攻（保健体育コース）",
+            "中等教育専攻（家庭コース）",
+            "中等教育専攻（技術コース）",
+            "中等教育専攻（英語コース）",
+            "中等教育専攻（書道コース）",
+            "中等教育専攻（情報コース）",
+            "特別支援教育専攻",
+            "養護教育専攻",
+            "教育支援専攻（生涯学習・文化遺産教育コース）",
+            "教育支援専攻（カウンセリングコース）",
+            "教育支援専攻（ソーシャルワークコース）",
+            "教育支援専攻（多文化共生教育コース）",
+            "教育支援専攻（情報教育コース）",
+            "教育支援専攻（表現教育コース）",
+            "教育支援専攻（生涯スポーツコース）"
+          ],
+          "departments_source": "https://www.u-gakugei.ac.jp/03gakubu/r5/index.html",
+          "unit": "course",
+          "unit_note": "教育学部だけの大学で、入試も学ぶ内容もコース・プログラムに分かれています。ここではコースごとに並べ、小学校の先生を目指す教科別の10コースは1つにまとめています。"
+        }
+      ],
+      "display_order": 24
+    },
+    {
+      "id": "ynu",
+      "name": "横浜国立大学",
+      "type": "national",
+      "keinet_code": "1170",
+      "kaken_names": [
+        "横浜国立大学"
+      ],
+      "homepage": "https://www.ynu.ac.jp/",
+      "faculty_list_source": "https://www.ynu.ac.jp/academics/",
+      "retrieved": "2026-12-26",
+      "note": null,
+      "faculties": [
+        {
+          "name": "教育学部",
+          "url": "https://www.edu.ynu.ac.jp/",
+          "departments": [
+            "学校教員養成課程（言語・文化・社会系教育コース）",
+            "学校教員養成課程（自然・生活系教育コース）",
+            "学校教員養成課程（芸術・身体・発達支援系教育コース）"
+          ],
+          "departments_source": "https://www.ynu.ac.jp/academics/",
+          "unit": "course",
+          "unit_note": "教育学部は学校教員養成課程の1課程で、3つのコースに分かれて募集します。ここではコースごとに並べています。"
+        },
+        {
+          "name": "経済学部",
+          "url": "https://www.econ.ynu.ac.jp/",
+          "departments": [
+            "経済学科"
+          ],
+          "departments_source": "https://www.ynu.ac.jp/academics/"
+        },
+        {
+          "name": "経営学部",
+          "url": "https://www.ynu.ac.jp/cba/",
+          "departments": [
+            "経営学科"
+          ],
+          "departments_source": "https://www.ynu.ac.jp/academics/"
+        },
+        {
+          "name": "理工学部",
+          "url": "https://www.es.ynu.ac.jp/",
+          "departments": [
+            "機械・材料・海洋系学科（機械工学EP）",
+            "機械・材料・海洋系学科（材料工学EP）",
+            "機械・材料・海洋系学科（海洋空間のシステムデザインEP）",
+            "化学・生命系学科",
+            "数物・電子情報系学科（数理科学EP）",
+            "数物・電子情報系学科（物理工学EP）",
+            "数物・電子情報系学科（電子情報システムEP）",
+            "数物・電子情報系学科（情報工学EP）"
+          ],
+          "departments_source": "https://www.ynu.ac.jp/academics/",
+          "unit": "program",
+          "unit_note": "理工学部は3学科の中が教育プログラム（EP）に分かれ、多くはEPごとに募集します。ここではEPごとに並べ、まとめて募集する化学・生命系は学科のまま載せています。"
+        },
+        {
+          "name": "都市科学部",
+          "url": "https://www.cus.ynu.ac.jp/",
+          "departments": [
+            "都市社会共生学科",
+            "建築学科",
+            "都市基盤学科",
+            "環境リスク共生学科"
+          ],
+          "departments_source": "https://www.ynu.ac.jp/academics/"
+        }
+      ],
+      "display_order": 11
     }
   ],
   "_meta": {

@@ -24,7 +24,9 @@
         "sociology-media/stats",
         "systems-management-eng/stats",
         "psychology/psych-stats",
-        "liberal-arts-interdisciplinary/data-literacy"
+        "liberal-arts-interdisciplinary/data-literacy",
+        "agriculture-food/stats",
+        "education/psych-stats"
       ]
     },
     {
@@ -43,7 +45,8 @@
         "liberal-arts-interdisciplinary/programming-required",
         "economics/ict",
         "systems-management-eng/info-systems",
-        "sports-health/programming"
+        "sports-health/programming",
+        "education/programming"
       ]
     },
     {
@@ -99,7 +102,8 @@
       "members": [
         "data-science/or",
         "systems-management-eng/or",
-        "information-computer/optimization"
+        "information-computer/optimization",
+        "business/or"
       ]
     },
     {
@@ -146,7 +150,8 @@
       "members": [
         "law/economics",
         "politics-ir/economics",
-        "systems-management-eng/econ-theory"
+        "systems-management-eng/econ-theory",
+        "policy-interdisciplinary-social/economics"
       ]
     },
     {
@@ -155,7 +160,9 @@
       "explanation": "社会の決まりを誰がどう決めるのか、権力や制度の働きを調べる。",
       "members": [
         "law/political-science",
-        "politics-ir/political-science"
+        "politics-ir/political-science",
+        "education/political-science",
+        "policy-interdisciplinary-social/political-science"
       ]
     },
     {
@@ -165,7 +172,8 @@
       "members": [
         "economics/public-admin",
         "politics-ir/public-admin",
-        "welfare-community/administration"
+        "welfare-community/administration",
+        "policy-interdisciplinary-social/public-admin"
       ]
     },
     {
@@ -174,7 +182,8 @@
       "explanation": "国ができることの限界や、一人ひとりの権利を守る仕組みを考える。",
       "members": [
         "law/constitution",
-        "politics-ir/constitution"
+        "politics-ir/constitution",
+        "policy-interdisciplinary-social/constitution"
       ]
     },
     {
@@ -197,7 +206,8 @@
         "law/social-research",
         "policy-interdisciplinary-social/social-research",
         "sociology-media/social-research",
-        "welfare-community/social-research"
+        "welfare-community/social-research",
+        "psychology/social-research"
       ]
     },
     {
@@ -208,7 +218,10 @@
         "humanities-general/sociology",
         "politics-ir/sociology",
         "cultural-studies/sociology-theory",
-        "sociology-media/soc-theory"
+        "sociology-media/soc-theory",
+        "education/sociology",
+        "policy-interdisciplinary-social/sociology-theory",
+        "psychology/soc-theory"
       ]
     },
     {
@@ -230,7 +243,9 @@
       "members": [
         "humanities-general/philosophy",
         "sociology-media/philosophy",
-        "philosophy-religion/philosophy-intro"
+        "philosophy-religion/philosophy-intro",
+        "education/philosophy",
+        "psychology/philosophy"
       ]
     },
     {
@@ -240,7 +255,8 @@
       "members": [
         "history-geography/archaeology",
         "humanities-general/archaeology",
-        "arts/archaeology"
+        "arts/archaeology",
+        "education/archaeology"
       ]
     },
     {
@@ -259,7 +275,8 @@
       "explanation": "困りごとを抱えた人と一緒に、生活を支える人や制度とのつながりをつくる。",
       "members": [
         "psychology/social-work",
-        "welfare-community/social-work"
+        "welfare-community/social-work",
+        "sociology-media/social-work"
       ]
     },
     {
@@ -312,7 +329,8 @@
       "explanation": "英語で文献を読み、自分の考えを文章や発表で伝える。",
       "members": [
         "foreign-languages/english-academic",
-        "liberal-arts-interdisciplinary/english-academic"
+        "liberal-arts-interdisciplinary/english-academic",
+        "education/english-academic"
       ]
     },
     {
@@ -406,7 +424,8 @@
       "members": [
         "applied-chemistry-materials/organic-chem",
         "chemistry/organic-chem",
-        "pharmacy/organic-chem"
+        "pharmacy/organic-chem",
+        "education/organic-chem"
       ]
     },
     {
@@ -433,7 +452,8 @@
       "explanation": "原子や電子のような小さな世界を支配する法則を学ぶ。",
       "members": [
         "electrical-electronic/quantum",
-        "physics-astronomy-earth/quantum"
+        "physics-astronomy-earth/quantum",
+        "education/quantum"
       ]
     },
     {
@@ -452,7 +472,8 @@
       "members": [
         "electrical-electronic/control",
         "information-computer/control",
-        "mechanical-aerospace/control"
+        "mechanical-aerospace/control",
+        "education/control"
       ]
     },
     {
@@ -464,7 +485,8 @@
         "mechanical-aerospace/electrical-basics",
         "electrical-electronic/circuits",
         "electrical-electronic/electronic-circuits",
-        "physics-astronomy-earth/electric-circuits"
+        "physics-astronomy-earth/electric-circuits",
+        "education/circuits"
       ]
     },
     {
@@ -539,7 +561,8 @@
         "environment/env-fieldstudy",
         "environment/fieldstudy",
         "history-geography/field-practice",
-        "physics-astronomy-earth/field-work"
+        "physics-astronomy-earth/field-work",
+        "education/field-work"
       ]
     },
     {
@@ -586,7 +609,8 @@
       "explanation": "建物や橋に重さや揺れが加わったとき、どこにどんな力がかかるかを計算する。",
       "members": [
         "architecture-civil/structure",
-        "architecture-civil/structural-mech"
+        "architecture-civil/structural-mech",
+        "mechanical-aerospace/structural-mech"
       ]
     },
     {
@@ -603,7 +627,9 @@
         "mechanical-aerospace/intro-overview",
         "sociology-media/faculty-intro",
         "systems-management-eng/intro-overview",
-        "welfare-community/faculty-intro"
+        "welfare-community/faculty-intro",
+        "arts/intro-overview",
+        "environment/intro-overview"
       ]
     },
     {
@@ -827,7 +853,8 @@
         "foreign-languages/global-studies",
         "liberal-arts-interdisciplinary/global-studies-intro",
         "cultural-studies/intl-society",
-        "politics-ir/ir"
+        "politics-ir/ir",
+        "sociology-media/ir"
       ]
     },
     {
@@ -856,7 +883,8 @@
       "members": [
         "humanities-general/info-processing",
         "japanese/ict-literacy",
-        "policy-interdisciplinary-social/info-science"
+        "policy-interdisciplinary-social/info-science",
+        "politics-ir/info-science"
       ]
     },
     {
@@ -883,7 +911,8 @@
       "explanation": "身近なトラブルを例に、法律の条文をどう読み、現実の出来事に当てはめるかを学ぶ。",
       "members": [
         "law/legal-intro",
-        "politics-ir/law-basics"
+        "politics-ir/law-basics",
+        "policy-interdisciplinary-social/legal-intro"
       ]
     },
     {
@@ -921,7 +950,9 @@
         "electrical-electronic/info-comm",
         "information-computer/network",
         "information-computer/signal",
-        "liberal-arts-interdisciplinary/info-tech-basics"
+        "liberal-arts-interdisciplinary/info-tech-basics",
+        "education/network",
+        "mechanical-aerospace/info-comm"
       ]
     },
     {
@@ -942,7 +973,9 @@
         "agriculture-food/landscape-ecology",
         "biology-life/ecology-evolution",
         "environment/biodiversity",
-        "systems-management-eng/ecology"
+        "systems-management-eng/ecology",
+        "education/ecology-evolution",
+        "environment/landscape-ecology"
       ]
     },
     {
@@ -952,7 +985,9 @@
       "members": [
         "architecture-civil/earth-resources",
         "physics-astronomy-earth/earth-planet",
-        "physics-astronomy-earth/geochemistry"
+        "physics-astronomy-earth/geochemistry",
+        "education/earth-planet",
+        "environment/geochemistry"
       ]
     },
     {
@@ -1011,7 +1046,9 @@
         "humanities-general/art-history",
         "arts/art-history",
         "japanese/art-history",
-        "philosophy-religion/art-history"
+        "philosophy-religion/art-history",
+        "education/art-history",
+        "history-geography/art-history"
       ]
     },
     {
@@ -1089,7 +1126,10 @@
       "explanation": "地図や人工衛星、位置情報を重ねると、街や自然の見えなかった姿が見えてくる。",
       "members": [
         "architecture-civil/spatial-info",
-        "liberal-arts-interdisciplinary/spatial-info"
+        "liberal-arts-interdisciplinary/spatial-info",
+        "environment/spatial-info",
+        "history-geography/spatial-info",
+        "policy-interdisciplinary-social/spatial-info"
       ]
     },
     {
@@ -1179,7 +1219,8 @@
       "explanation": "年中行事や食べ物、昔話。ふつうの人々の暮らしがどう受け継がれてきたかを調べる。",
       "members": [
         "home-economics/folklore-life",
-        "japanese/folklore-life"
+        "japanese/folklore-life",
+        "cultural-studies/folklore-life"
       ]
     },
     {
@@ -1215,7 +1256,8 @@
       "explanation": "コンピュータはどうやって学ぶのか。データから予測や判断をするAIの仕組みを学ぶ。",
       "members": [
         "information-computer/ai-ml",
-        "data-science/ai-ml"
+        "data-science/ai-ml",
+        "education/ai-ml"
       ]
     },
     {
@@ -1260,7 +1302,9 @@
       "explanation": "知らない土地で共に過ごし、話を聞き、自分の「当たり前」を見直す。",
       "members": [
         "cultural-studies/cultural-anthropology",
-        "sociology-media/cultural-anthropology"
+        "sociology-media/cultural-anthropology",
+        "politics-ir/cultural-anthropology",
+        "psychology/cultural-anthropology"
       ]
     },
     {
@@ -1269,7 +1313,8 @@
       "explanation": "人はどう育ち、どう学ぶのか。学校だけでなく、社会全体の教育を考える。",
       "members": [
         "humanities-general/education",
-        "sociology-media/education"
+        "sociology-media/education",
+        "psychology/education"
       ]
     },
     {
@@ -1279,6 +1324,519 @@
       "members": [
         "applied-chemistry-materials/polymer",
         "chemistry/polymer"
+      ]
+    },
+    {
+      "id": "topic/chem-safety",
+      "label": "化学の安全・リスク工学",
+      "explanation": "火災や爆発、有害物質の危険を見積もり、事故を防ぐ方法を学びます。",
+      "members": [
+        "chemistry/chem-safety",
+        "applied-chemistry-materials/chem-safety"
+      ]
+    },
+    {
+      "id": "topic/calligraphy",
+      "label": "書の実技（漢字・仮名）",
+      "explanation": "漢字と仮名の書を、古典を手本にくり返し書いて身につけます。",
+      "members": [
+        "education/calligraphy",
+        "arts/calligraphy"
+      ]
+    },
+    {
+      "id": "topic/arts-management",
+      "label": "地域文化とアートマネジメント",
+      "explanation": "美術館や祭り、舞台などの文化活動を、地域で企画し続けていく方法を学びます。",
+      "members": [
+        "education/arts-management",
+        "arts/arts-management"
+      ]
+    },
+    {
+      "id": "topic/comp-lit",
+      "label": "比較文学・世界文学",
+      "explanation": "国や時代のちがう作品を読み比べ、物語がどう影響し合い、変わってきたかを調べます。",
+      "members": [
+        "foreign-languages/comp-lit",
+        "cultural-studies/comp-lit"
+      ]
+    },
+    {
+      "id": "topic/religion-studies",
+      "label": "宗教学・比較宗教",
+      "explanation": "世界のさまざまな宗教を、信じる立場とは別に比べながら調べます。",
+      "members": [
+        "humanities-general/religion-studies",
+        "cultural-studies/religion-studies"
+      ]
+    },
+    {
+      "id": "topic/japanese-linguistics",
+      "label": "日本語学（国語学）",
+      "explanation": "日本語の音・文字・文法・語彙のしくみと、その歴史を科学的に研究します。",
+      "members": [
+        "education/japanese-linguistics",
+        "japanese/japanese-linguistics",
+        "cultural-studies/japanese-linguistics"
+      ]
+    },
+    {
+      "id": "topic/classical-lit",
+      "label": "古典文学の基礎",
+      "explanation": "源氏物語や枕草子など、昔の日本の文学を原文で読む基礎を学びます。",
+      "members": [
+        "education/classical-lit",
+        "japanese/classical-lit",
+        "cultural-studies/classical-lit"
+      ]
+    },
+    {
+      "id": "topic/modern-lit",
+      "label": "近代文学の基礎",
+      "explanation": "明治以降の小説や詩を読み、作品と時代・作者の関係を研究します。",
+      "members": [
+        "education/modern-lit",
+        "japanese/modern-lit",
+        "cultural-studies/modern-lit"
+      ]
+    },
+    {
+      "id": "topic/japanese-thought",
+      "label": "日本の思想と伝統文化",
+      "explanation": "神道や仏教、武道や能、江戸の暮らしなど、日本文化の奥にある考え方を学びます。",
+      "members": [
+        "japanese/japanese-thought",
+        "cultural-studies/japanese-thought"
+      ]
+    },
+    {
+      "id": "topic/global-history",
+      "label": "グローバル・ヒストリー",
+      "explanation": "国ごとに分けず、人や物、病気や考え方の移動から世界の歴史をつなげて見ます。",
+      "members": [
+        "history-geography/global-history",
+        "cultural-studies/global-history"
+      ]
+    },
+    {
+      "id": "topic/strategy",
+      "label": "経営戦略・イノベーション",
+      "explanation": "ライバルに勝つための会社の方針や、新しい価値を生むイノベーションを学びます。",
+      "members": [
+        "business/strategy",
+        "economics/strategy"
+      ]
+    },
+    {
+      "id": "topic/marketing",
+      "label": "マーケティング入門",
+      "explanation": "商品をどう作り、どう知らせ、どう売るかを、お客さんの気持ちから考える学問です。",
+      "members": [
+        "business/marketing",
+        "economics/marketing"
+      ]
+    },
+    {
+      "id": "topic/japanese-l2",
+      "label": "日本語を第二言語として教える",
+      "explanation": "母語が異なる人の視点で日本語を見直し、伝わる教え方を試します。",
+      "members": [
+        "cultural-studies/japanese-l2",
+        "sociology-media/japanese-l2",
+        "education/japanese-l2"
+      ]
+    },
+    {
+      "id": "topic/intercultural",
+      "label": "異文化コミュニケーション",
+      "explanation": "文化の違う人どうしが理解し合うためのコミュニケーションを学びます。",
+      "members": [
+        "foreign-languages/intercultural",
+        "education/intercultural"
+      ]
+    },
+    {
+      "id": "topic/classical-chinese",
+      "label": "漢文学",
+      "explanation": "中国の古典（漢詩や漢文）を読み、日本文化への影響も学びます。",
+      "members": [
+        "japanese/classical-chinese",
+        "education/classical-chinese"
+      ]
+    },
+    {
+      "id": "topic/regional-history",
+      "label": "日本・アジア・欧米の歴史",
+      "explanation": "日本、アジア、ヨーロッパやアメリカなど、地域ごとの歴史の流れをつかみます。",
+      "members": [
+        "history-geography/regional-history",
+        "education/regional-history"
+      ]
+    },
+    {
+      "id": "topic/geography-intro",
+      "label": "地理学概論",
+      "explanation": "地形や気候、人口や都市など、地域の特徴を空間的に考える地理学の基本です。",
+      "members": [
+        "history-geography/geography-intro",
+        "education/geography-intro"
+      ]
+    },
+    {
+      "id": "topic/algebra",
+      "label": "代数学（群・環・体）",
+      "explanation": "足し算や掛け算のルールだけを取り出して、その構造を研究する数学です。",
+      "members": [
+        "mathematics/algebra",
+        "education/algebra"
+      ]
+    },
+    {
+      "id": "topic/geometry",
+      "label": "幾何学",
+      "explanation": "図形や空間の形と性質を、さまざまな方法で研究する数学です。",
+      "members": [
+        "mathematics/geometry",
+        "education/geometry"
+      ]
+    },
+    {
+      "id": "topic/analysis-shared",
+      "label": "解析学（複素関数・微分方程式）",
+      "explanation": "複素数の関数や微分方程式など、微積分をさらに発展させた数学です。",
+      "members": [
+        "mathematics/analysis",
+        "education/analysis"
+      ]
+    },
+    {
+      "id": "topic/math-ed",
+      "label": "数学教育",
+      "explanation": "中学・高校で数学をどう教えるかを学びます。数学の先生をめざす人に関係します。",
+      "members": [
+        "mathematics/math-ed",
+        "education/math-ed"
+      ]
+    },
+    {
+      "id": "topic/music-history",
+      "label": "音楽史・音楽理論",
+      "explanation": "時代や地域ごとの音楽を聴き比べ、曲の仕組みや、音楽と社会とのつながりを学びます。",
+      "members": [
+        "arts/music-history",
+        "education/music-history"
+      ]
+    },
+    {
+      "id": "topic/music-performance",
+      "label": "声楽・ピアノの演奏",
+      "explanation": "歌やピアノの演奏技術を個人レッスンなどで磨き、曲をどう表現するかを追究します。",
+      "members": [
+        "arts/music-performance",
+        "education/music-performance"
+      ]
+    },
+    {
+      "id": "topic/painting",
+      "label": "絵画の構成と色彩",
+      "explanation": "画面に置く形や色の関係を変えながら、見え方や印象を探ります。",
+      "members": [
+        "arts/painting",
+        "education/painting"
+      ]
+    },
+    {
+      "id": "topic/sculpt",
+      "label": "彫刻と立体造形",
+      "explanation": "素材を削ったり積み上げたりして、見る角度で変化する形をつくります。",
+      "members": [
+        "arts/sculpt",
+        "education/sculpt"
+      ]
+    },
+    {
+      "id": "topic/craft",
+      "label": "素材と道具のデザイン",
+      "explanation": "素材を手で加工して試作品をつくり、道具の持ちやすさや使い心地を調べます。",
+      "members": [
+        "arts/craft",
+        "education/craft"
+      ]
+    },
+    {
+      "id": "topic/coaching",
+      "label": "コーチングとトレーニング科学",
+      "explanation": "選手のやる気と力を引き出す教え方や、効果的な練習の組み立て方を学びます。",
+      "members": [
+        "sports-health/coaching",
+        "education/coaching"
+      ]
+    },
+    {
+      "id": "topic/housing-life",
+      "label": "住居学・住生活学",
+      "explanation": "人がどう住み、暮らすかを中心に住まいを考える学問です。建物だけでなく生活から設計を考えます。",
+      "members": [
+        "architecture-civil/housing-life",
+        "education/housing-life"
+      ]
+    },
+    {
+      "id": "topic/household-economics",
+      "label": "生活経済・家庭経営",
+      "explanation": "家計や働き方、暮らしを経済学の目で考えます。社会全体ではなく生活の側から経済を見るのが特徴です。",
+      "members": [
+        "economics/household-economics",
+        "education/household-economics"
+      ]
+    },
+    {
+      "id": "topic/design-drawing",
+      "label": "機械設計・製図",
+      "explanation": "機械の部品や全体を設計し、図面に正確に描く方法を学びます。",
+      "members": [
+        "mechanical-aerospace/design-drawing",
+        "education/design-drawing"
+      ]
+    },
+    {
+      "id": "topic/linguistics-tesol",
+      "label": "言語学と英語教育（TESOL）",
+      "explanation": "言葉の音や文の仕組みを学び、英語をどう教えると身につくかを考えます。",
+      "members": [
+        "liberal-arts-interdisciplinary/linguistics-tesol",
+        "education/linguistics-tesol"
+      ]
+    },
+    {
+      "id": "topic/culture-society",
+      "label": "語圏の文化と社会",
+      "explanation": "その言語が話される地域の文化と社会のしくみを学びます。",
+      "members": [
+        "foreign-languages/culture-society",
+        "education/culture-society"
+      ]
+    },
+    {
+      "id": "topic/ict-edu",
+      "label": "情報教育と学校のICT活用",
+      "explanation": "プログラミングや情報の授業の教え方と、学校でのICTの使い方を学びます。",
+      "members": [
+        "information-computer/ict-edu",
+        "education/ict-edu"
+      ]
+    },
+    {
+      "id": "topic/body-pharma-genetics",
+      "label": "解剖・生理・薬理と人類遺伝",
+      "explanation": "体のつくりと働き、薬の効き方、遺伝と病気の関係を学びます。",
+      "members": [
+        "nursing-health/body-pharma-genetics",
+        "education/body-pharma-genetics"
+      ]
+    },
+    {
+      "id": "topic/mental-health",
+      "label": "健康心理と精神保健",
+      "explanation": "ストレスや心の病気、生活習慣と健康の関係を、心理と社会の両面から学びます。",
+      "members": [
+        "nursing-health/mental-health",
+        "education/mental-health"
+      ]
+    },
+    {
+      "id": "topic/library-info",
+      "label": "図書館情報学",
+      "explanation": "図書館の運営や、情報をどう整理して探しやすくするかを学ぶ分野です。司書資格にもつながります。",
+      "members": [
+        "humanities-general/library-info",
+        "information-computer/library-info",
+        "education/library-info"
+      ]
+    },
+    {
+      "id": "topic/museum-studies",
+      "label": "博物館学（学芸員の学び）",
+      "explanation": "資料の集め方、保存、展示、教育活動など、博物館の仕事を学びます。",
+      "members": [
+        "history-geography/museum-studies",
+        "education/museum-studies"
+      ]
+    },
+    {
+      "id": "topic/japanese-teaching",
+      "label": "日本語教育",
+      "explanation": "外国の人に日本語を教えるための知識と教え方を学びます。",
+      "members": [
+        "japanese/japanese-teaching",
+        "education/japanese-teaching"
+      ]
+    },
+    {
+      "id": "topic/biomech",
+      "label": "生体機械工学",
+      "explanation": "体の動きや血液の流れを機械の力学で調べ、医療や福祉の道具に生かします。",
+      "members": [
+        "mechanical-aerospace/biomech",
+        "electrical-electronic/biomech"
+      ]
+    },
+    {
+      "id": "topic/medical-eng",
+      "label": "医療・生体の工学（生理学・バイオマテリアル）",
+      "explanation": "体の中で使う材料（人工関節など）や医療機器を、工学の力で作るための分野です。",
+      "members": [
+        "applied-chemistry-materials/medical-eng",
+        "electrical-electronic/medical-eng"
+      ]
+    },
+    {
+      "id": "topic/env-edu",
+      "label": "環境教育・国際理解・ボランティア学習",
+      "explanation": "自然や世界の問題、人助けの体験を、学校の学びにどう取り入れるかを考えます。",
+      "members": [
+        "education/env-edu",
+        "environment/env-edu"
+      ]
+    },
+    {
+      "id": "topic/urban-planning-lab",
+      "label": "都市計画の演習（調査・提案）",
+      "explanation": "街を調べて課題を見つけ、図面と文章で改善の計画を提案します。",
+      "members": [
+        "systems-management-eng/urban-planning-lab",
+        "environment/urban-planning-lab"
+      ]
+    },
+    {
+      "id": "topic/urban-env",
+      "label": "都市環境のデザイン",
+      "explanation": "人の暮らしと自然の両方に目を配りながら、まちや公共の空間を計画します。",
+      "members": [
+        "systems-management-eng/urban-env",
+        "environment/urban-env"
+      ]
+    },
+    {
+      "id": "topic/landform-climate",
+      "label": "地形学・気候学",
+      "explanation": "山や川、平野のできかたと、気温や雨の分布の理由を調べます。",
+      "members": [
+        "physics-astronomy-earth/landform-climate",
+        "history-geography/landform-climate"
+      ]
+    },
+    {
+      "id": "topic/survey-shared",
+      "label": "測量",
+      "explanation": "土地の位置・高さ・形を正確に測る技術です。工事や地図づくりの出発点です。",
+      "members": [
+        "architecture-civil/survey",
+        "history-geography/survey"
+      ]
+    },
+    {
+      "id": "topic/disaster",
+      "label": "防災",
+      "explanation": "地震・洪水・土砂災害などから人とまちを守る方法を考える分野です。",
+      "members": [
+        "architecture-civil/disaster",
+        "liberal-arts-interdisciplinary/disaster",
+        "mechanical-aerospace/disaster",
+        "policy-interdisciplinary-social/disaster",
+        "systems-management-eng/disaster",
+        "history-geography/disaster"
+      ]
+    },
+    {
+      "id": "topic/folklore-religion",
+      "label": "民俗学・宗教学・文化人類学の方法",
+      "explanation": "昔からの暮らしや信仰、祭りなどを調べて、人々の文化を理解する方法を学びます。",
+      "members": [
+        "history-geography/folklore-religion",
+        "humanities-general/folklore-religion"
+      ]
+    },
+    {
+      "id": "topic/linguistics-intro",
+      "label": "言語学・英語学の概論",
+      "explanation": "言葉のしくみ（音・単語・文法・意味）を科学的に分析する言語学・英語学の基本です。",
+      "members": [
+        "foreign-languages/linguistics-intro",
+        "humanities-general/linguistics-intro"
+      ]
+    },
+    {
+      "id": "topic/archives",
+      "label": "アーカイブズ学",
+      "explanation": "公文書や記録を整理して保存し、後世の人が使えるようにする方法を学びます。",
+      "members": [
+        "history-geography/archives",
+        "information-computer/archives"
+      ]
+    },
+    {
+      "id": "topic/immuno-infection",
+      "label": "免疫と感染症",
+      "explanation": "体を守る免疫のしくみと、細菌やウイルスによる病気を学びます。",
+      "members": [
+        "pharmacy/immuno-infection",
+        "nursing-health/immuno-infection"
+      ]
+    },
+    {
+      "id": "topic/remote-sensing",
+      "label": "宇宙と地球の計測・リモートセンシング",
+      "explanation": "人工衛星や望遠鏡、センサのデータから、地球や宇宙の様子を調べます。",
+      "members": [
+        "systems-management-eng/remote-sensing",
+        "physics-astronomy-earth/remote-sensing"
+      ]
+    },
+    {
+      "id": "topic/civil-law",
+      "label": "民法",
+      "explanation": "お金の貸し借り、売買、家族、相続など、人と人の間のルールを定めた法律です。",
+      "members": [
+        "law/civil-law",
+        "policy-interdisciplinary-social/civil-law"
+      ]
+    },
+    {
+      "id": "topic/criminal-law",
+      "label": "刑法",
+      "explanation": "どんな行為が犯罪になり、どんな刑罰が科されるかを定めた法律です。",
+      "members": [
+        "law/criminal-law",
+        "policy-interdisciplinary-social/criminal-law"
+      ]
+    },
+    {
+      "id": "topic/accounting",
+      "label": "簿記・会計学の入門",
+      "explanation": "会社のお金の出入りを記録する「簿記」と、その結果を読む「会計」の基本です。",
+      "members": [
+        "business/accounting",
+        "policy-interdisciplinary-social/accounting"
+      ]
+    },
+    {
+      "id": "topic/intl-law",
+      "label": "国際法",
+      "explanation": "国と国との約束（条約）など、国際社会のルールを学びます。",
+      "members": [
+        "law/intl-law",
+        "politics-ir/intl-law"
+      ]
+    },
+    {
+      "id": "topic/dance-studies",
+      "label": "舞踊学・動作学",
+      "explanation": "ダンスを踊るだけでなく、体の動きの仕組みや、世界の踊りの歴史と文化も学びます。",
+      "members": [
+        "arts/dance-studies",
+        "sports-health/dance-studies"
       ]
     }
   ],
@@ -1294,7 +1852,7 @@
       "label": "日本文学と近代文学",
       "members": [
         "topic/literature",
-        "japanese/modern-lit"
+        "topic/modern-lit"
       ]
     },
     {
@@ -1424,7 +1982,7 @@
       "label": "建築とまちの計画",
       "members": [
         "architecture-civil/arch-planning",
-        "systems-management-eng/urban-env"
+        "topic/urban-env"
       ]
     },
     {
@@ -1540,14 +2098,15 @@
       "label": "スポーツ医学と身体の科学",
       "members": [
         "sports-health/sports-medicine",
-        "liberal-arts-interdisciplinary/sports-science"
+        "liberal-arts-interdisciplinary/sports-science",
+        "education/exercise-science"
       ]
     },
     {
       "label": "医療と生体の工学",
       "members": [
-        "applied-chemistry-materials/medical-eng",
-        "mechanical-aerospace/biomech"
+        "topic/medical-eng",
+        "topic/biomech"
       ]
     },
     {
@@ -1568,7 +2127,7 @@
       "label": "民俗学と生活文化",
       "members": [
         "topic/folklore-life",
-        "history-geography/folklore-religion"
+        "topic/folklore-religion"
       ]
     },
     {
@@ -1582,7 +2141,7 @@
       "label": "日本・アジア・欧米の歴史",
       "members": [
         "history-geography/survey-all-regions",
-        "history-geography/regional-history"
+        "topic/regional-history"
       ]
     },
     {
@@ -1602,7 +2161,7 @@
     {
       "label": "経営戦略とイノベーション",
       "members": [
-        "business/strategy",
+        "topic/strategy",
         "policy-interdisciplinary-social/social-innovation"
       ]
     },
@@ -1623,7 +2182,7 @@
     {
       "label": "地理学と空間の科学",
       "members": [
-        "history-geography/geography-intro",
+        "topic/geography-intro",
         "liberal-arts-interdisciplinary/geography-space"
       ]
     },
@@ -1645,7 +2204,7 @@
       "label": "医学の基礎（解剖・生理・薬理）",
       "members": [
         "biology-life/med-science",
-        "nursing-health/body-pharma-genetics"
+        "topic/body-pharma-genetics"
       ]
     },
     {
@@ -1674,6 +2233,84 @@
       "members": [
         "business/design",
         "systems-management-eng/global-design"
+      ]
+    },
+    {
+      "label": "人間工学と道具のデザイン",
+      "members": [
+        "topic/ergonomics",
+        "arts/design-science"
+      ]
+    },
+    {
+      "label": "数理生物学",
+      "members": [
+        "data-science/math-bio",
+        "biology-life/theoretical-bio"
+      ]
+    },
+    {
+      "label": "人文地理学・文化地理学・地誌",
+      "members": [
+        "physics-astronomy-earth/human-geography",
+        "cultural-studies/cultural-geography",
+        "history-geography/urban-geography"
+      ]
+    },
+    {
+      "label": "宗教学・比較宗教",
+      "members": [
+        "topic/religion-studies",
+        "philosophy-religion/comparative-religion"
+      ]
+    },
+    {
+      "label": "古典語（ラテン語・ギリシア語など）",
+      "members": [
+        "philosophy-religion/classical-language",
+        "cultural-studies/classical-languages"
+      ]
+    },
+    {
+      "label": "リモートセンシングと環境の計測",
+      "members": [
+        "topic/remote-sensing",
+        "data-science/env-sensing"
+      ]
+    },
+    {
+      "label": "ソーシャルワークと障害者福祉",
+      "members": [
+        "topic/welfare",
+        "education/disability-welfare"
+      ]
+    },
+    {
+      "label": "ロボットと知能機械",
+      "members": [
+        "topic/robot",
+        "mechanical-aerospace/robotics"
+      ]
+    },
+    {
+      "label": "科学英語・医学英語",
+      "members": [
+        "topic/science-english",
+        "medicine/medical-english"
+      ]
+    },
+    {
+      "label": "生命の仕組みと分子生物学",
+      "members": [
+        "topic/molecular",
+        "medicine/molecular-med"
+      ]
+    },
+    {
+      "label": "国際協力・開発",
+      "members": [
+        "topic/development",
+        "politics-ir/development"
       ]
     }
   ]

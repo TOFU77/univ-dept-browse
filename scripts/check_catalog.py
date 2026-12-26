@@ -1,5 +1,6 @@
 """公開データから学科・概念・出典の参照整合性を検査する。リポジトリ直下で実行。"""
 import json
+import re
 from pathlib import Path
 
 from university_order import ordered
@@ -49,6 +50,23 @@ for d in rows:
         assert ("夜間主" in name) == ("夜間主" in a["students"]["label"])
     if u == "tuat" and f == "農学部":
         assert ("以外" in a["students"]["label"]) == (name != "共同獣医学科")
+    # コースやプログラム単位で募集する大学は、別のコースの偏差値・学生数を付けていないか
+    border = (a.get("border") or {}).get("label", "")
+    if u == "gakugei":
+        assert ("以外" in a["students"]["label"]) == name.startswith("教育支援専攻"), key
+        assert ("以外" in a["employment"]["label"]) == name.startswith("教育支援専攻"), key
+        head = {"初等": "初等－", "中等": "中等－", "教育": "教育－", "特別": "特別支援教育", "養護": "養護教育"}[name[:2]]
+        assert all(x.startswith(head) for x in border.removeprefix("教育学部 ").split("・") if "－" in x), (key, border)
+        if "（" in name and "教科コース" not in name:
+            assert re.sub(r"(コース|プログラム)$", "", name.split("（")[1][:-1]) in border, (key, border)
+    if u == "chiba" and "コース）" in name:
+        course = name.split("（")[1].removesuffix("コース）")
+        assert {"中学校": "中学－", "小中専門教科": "小中－"}.get(course, course) in border, (key, border)
+    if (u, f) == ("ynu", "理工学部") and "EP）" in name:
+        assert border.endswith("－" + name.split("（")[1].removesuffix("EP）")), (key, border)
+    if (u, f) in (("tsukuba", "医学群"), ("chiba", "薬学部")):
+        want = {"医学類": "（医学類）", "薬学科": "（薬学科）", "薬科学科": "（薬科学科）"}.get(name, "（医学類以外）")
+        assert want in a["students"]["label"], key
 
 # 値の欠けは、理由つきで data/known-gaps.json に記録したものだけを認める
 missing = new_gaps(find_gaps(), known())
@@ -75,7 +93,7 @@ for t, code in medicine_fields.items():
     assert code in codes and any(l.get("code") == code for l in links[f"medicine/{t}"]), t
     holders = [d for d in medicine if t in {c for k in ("features", "group_base", "weak_features", "shared_with_some") for c in d[k]}]
     assert len(holders) >= 2, (t, holders)
-    assert all(d["source_url"] and d["required"] and d["status"] == "required" for d in holders), t
+    assert all(d["source_url"] and (d["required"] or d["weak_features"]) for d in holders), t
     item = catalog["glossary"]["medicine"][t]
     assert all(item[k] for k in ("label", "explanation", "social", "strengths")), t
 print(len(medicine), "medicine departments,", len(medicine_fields), "linked small fields")

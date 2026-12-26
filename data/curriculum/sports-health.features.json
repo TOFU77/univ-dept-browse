@@ -25,7 +25,12 @@
   "sports-medicine": "スポーツ医学・生理学・バイオメカニクス",
   "sport-culture": "スポーツ文化とジャーナリズム",
   "adapted-sport": "アダプテッド・スポーツ",
-  "sport-nutrition": "運動・スポーツ栄養学"
+  "sport-nutrition": "運動・スポーツ栄養学",
+  "budo": "武道学と武道のコーチング",
+  "sport-ethics": "スポーツ倫理とアンチ・ドーピング",
+  "dance-studies": "舞踊学・動作学",
+  "community-sport": "地域スポーツの支援とコーディネート",
+  "sport-philosophy": "スポーツ哲学・体育原理"
  },
  "departments": [
   {
@@ -66,44 +71,14 @@
      "from": "required"
     },
     {
-     "concept": "athletic-training",
-     "label": "アスレティックトレーニングとリハビリ",
-     "departments_with_it": 2,
-     "from": "core"
-    },
-    {
-     "concept": "coaching",
-     "label": "コーチングとトレーニング科学",
-     "departments_with_it": 2,
-     "from": "core"
-    },
-    {
      "concept": "courses-tracks",
      "label": "コースに分かれて学ぶ",
      "departments_with_it": 2,
      "from": "core"
     },
     {
-     "concept": "seminar-thesis",
-     "label": "ゼミ・卒業論文（研究）が必修",
-     "departments_with_it": 2,
-     "from": "core"
-    },
-    {
      "concept": "sport-culture",
      "label": "スポーツ文化とジャーナリズム",
-     "departments_with_it": 2,
-     "from": "core"
-    },
-    {
-     "concept": "sport-science-core",
-     "label": "スポーツ科学の基礎（生理学・解剖学・心理学・社会学など）を全員が学ぶ",
-     "departments_with_it": 2,
-     "from": "core"
-    },
-    {
-     "concept": "sports-medicine",
-     "label": "スポーツ医学・生理学・バイオメカニクス",
      "departments_with_it": 2,
      "from": "core"
     }
@@ -113,29 +88,44 @@
      "concept": "courses-tracks",
      "label": "コースに分かれて学ぶ",
      "departments_with_it": 2
-    },
-    {
-     "concept": "seminar-thesis",
-     "label": "ゼミ・卒業論文（研究）が必修",
-     "departments_with_it": 2
-    },
-    {
-     "concept": "sport-science-core",
-     "label": "スポーツ科学の基礎（生理学・解剖学・心理学・社会学など）を全員が学ぶ",
-     "departments_with_it": 2
     }
    ],
    "standard_type": false,
    "shared_with_some": [
     {
+     "concept": "seminar-thesis",
+     "label": "ゼミ・卒業論文（研究）が必修",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "athletic-training",
+     "label": "アスレティックトレーニングとリハビリ",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "coaching",
+     "label": "コーチングとトレーニング科学",
+     "departments_with_it": 4
+    },
+    {
      "concept": "health-design",
      "label": "ヘルスデザイン（健康づくり）",
-     "departments_with_it": 3
+     "departments_with_it": 4
+    },
+    {
+     "concept": "sport-science-core",
+     "label": "スポーツ科学の基礎（生理学・解剖学・心理学・社会学など）を全員が学ぶ",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "sports-medicine",
+     "label": "スポーツ医学・生理学・バイオメカニクス",
+     "departments_with_it": 4
     },
     {
      "concept": "sport-business",
      "label": "スポーツビジネス・マネジメント",
-     "departments_with_it": 4
+     "departments_with_it": 6
     }
    ]
   },
@@ -168,12 +158,6 @@
    "core_source": "カリキュラム・マップの専門科目",
    "features": [
     {
-     "concept": "seminar-thesis",
-     "label": "ゼミ・卒業論文（研究）が必修",
-     "departments_with_it": 1,
-     "from": "required"
-    },
-    {
      "concept": "sportsmanship-leadership",
      "label": "スポーツマンシップ論・リーダーシップ論",
      "departments_with_it": 1,
@@ -186,26 +170,14 @@
      "from": "required"
     },
     {
+     "concept": "seminar-thesis",
+     "label": "ゼミ・卒業論文（研究）が必修",
+     "departments_with_it": 2,
+     "from": "required"
+    },
+    {
      "concept": "adapted-sport",
      "label": "アダプテッド・スポーツ",
-     "departments_with_it": 1,
-     "from": "core"
-    },
-    {
-     "concept": "sport-nutrition",
-     "label": "運動・スポーツ栄養学",
-     "departments_with_it": 1,
-     "from": "core"
-    },
-    {
-     "concept": "athletic-training",
-     "label": "アスレティックトレーニングとリハビリ",
-     "departments_with_it": 2,
-     "from": "core"
-    },
-    {
-     "concept": "coaching",
-     "label": "コーチングとトレーニング科学",
      "departments_with_it": 2,
      "from": "core"
     },
@@ -214,26 +186,40 @@
      "label": "スポーツ文化とジャーナリズム",
      "departments_with_it": 2,
      "from": "core"
-    },
-    {
-     "concept": "sports-medicine",
-     "label": "スポーツ医学・生理学・バイオメカニクス",
-     "departments_with_it": 2,
-     "from": "core"
     }
    ],
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": [
     {
+     "concept": "sport-nutrition",
+     "label": "運動・スポーツ栄養学",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "athletic-training",
+     "label": "アスレティックトレーニングとリハビリ",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "coaching",
+     "label": "コーチングとトレーニング科学",
+     "departments_with_it": 4
+    },
+    {
      "concept": "health-design",
      "label": "ヘルスデザイン（健康づくり）",
-     "departments_with_it": 3
+     "departments_with_it": 4
+    },
+    {
+     "concept": "sports-medicine",
+     "label": "スポーツ医学・生理学・バイオメカニクス",
+     "departments_with_it": 4
     },
     {
      "concept": "sport-business",
      "label": "スポーツビジネス・マネジメント",
-     "departments_with_it": 4
+     "departments_with_it": 6
     }
    ]
   },
@@ -332,20 +318,20 @@
      "from": "required"
     },
     {
+     "concept": "sport-business",
+     "label": "スポーツビジネス・マネジメント",
+     "departments_with_it": 2,
+     "from": "required"
+    },
+    {
      "concept": "sport-practice-intro",
      "label": "スポーツ実習入門（実技）",
-     "departments_with_it": 1,
+     "departments_with_it": 2,
      "from": "required"
     },
     {
      "concept": "sport-science-core",
      "label": "スポーツ科学の基礎（生理学・解剖学・心理学・社会学など）を全員が学ぶ",
-     "departments_with_it": 1,
-     "from": "required"
-    },
-    {
-     "concept": "sport-business",
-     "label": "スポーツビジネス・マネジメント",
      "departments_with_it": 2,
      "from": "required"
     }
@@ -353,24 +339,211 @@
    "weak_features": [],
    "standard_type": false,
    "shared_with_some": []
+  },
+  {
+   "university": "tsukuba",
+   "faculty": "体育専門学群",
+   "department": "体育専門学群",
+   "year": 2026,
+   "required": [
+    "専門基礎（必修）: 体育科学シンポジウム、専門基礎共通演習、体育・スポーツ専門英語基礎演習、実技理論・実習、テーピング・マッサージ",
+    "専門（必修）: 種目別コーチング演習、スポーツキャリア形成A・B"
+   ],
+   "tags": [
+    "sport-science-core",
+    "sport-practice-intro",
+    "athletic-training"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.tsukuba.ac.jp/education/ug-courses-directory/2026/pdf/5-2.pdf",
+   "core_tags": [
+    "coaching",
+    "budo",
+    "sport-ethics",
+    "sports-medicine",
+    "sport-nutrition",
+    "health-design",
+    "sport-business",
+    "dance-studies"
+   ],
+   "core_source": "開設授業科目一覧2026の専門科目・専門基礎科目",
+   "features": [
+    {
+     "concept": "athletic-training",
+     "label": "アスレティックトレーニングとリハビリ",
+     "departments_with_it": 2,
+     "from": "required"
+    },
+    {
+     "concept": "sport-practice-intro",
+     "label": "スポーツ実習入門（実技）",
+     "departments_with_it": 2,
+     "from": "required"
+    },
+    {
+     "concept": "sport-science-core",
+     "label": "スポーツ科学の基礎（生理学・解剖学・心理学・社会学など）を全員が学ぶ",
+     "departments_with_it": 2,
+     "from": "required"
+    },
+    {
+     "concept": "budo",
+     "label": "武道学と武道のコーチング",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "dance-studies",
+     "label": "舞踊学・動作学",
+     "departments_with_it": 1,
+     "from": "core"
+    },
+    {
+     "concept": "sport-ethics",
+     "label": "スポーツ倫理とアンチ・ドーピング",
+     "departments_with_it": 1,
+     "from": "core"
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "sport-nutrition",
+     "label": "運動・スポーツ栄養学",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "coaching",
+     "label": "コーチングとトレーニング科学",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "health-design",
+     "label": "ヘルスデザイン（健康づくり）",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "sports-medicine",
+     "label": "スポーツ医学・生理学・バイオメカニクス",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "sport-business",
+     "label": "スポーツビジネス・マネジメント",
+     "departments_with_it": 6
+    }
+   ]
+  },
+  {
+   "university": "gakugei",
+   "faculty": "教育学部",
+   "department": "教育支援専攻（生涯スポーツコース）",
+   "year": 2026,
+   "required": [
+    "必修: 生涯スポーツとキャリア形成、スポーツ支援ネットワーク形成実践演習、スポーツ哲学、運動処方論、生涯スポーツ研究法A・B、卒業研究"
+   ],
+   "tags": [
+    "community-sport",
+    "sport-philosophy",
+    "athletic-training",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www2.u-gakugei.ac.jp/~syllabus/wp-content/uploads/2026/10/2026StudyGuide_sup202610.pdf",
+   "core_tags": [
+    "sport-science-core",
+    "coaching",
+    "sport-business",
+    "sports-medicine",
+    "sport-nutrition",
+    "adapted-sport"
+   ],
+   "core_source": "スタディガイド2026の選択科目",
+   "features": [
+    {
+     "concept": "community-sport",
+     "label": "地域スポーツの支援とコーディネート",
+     "departments_with_it": 1,
+     "from": "required"
+    },
+    {
+     "concept": "sport-philosophy",
+     "label": "スポーツ哲学・体育原理",
+     "departments_with_it": 1,
+     "from": "required"
+    },
+    {
+     "concept": "athletic-training",
+     "label": "アスレティックトレーニングとリハビリ",
+     "departments_with_it": 2,
+     "from": "required"
+    },
+    {
+     "concept": "seminar-thesis",
+     "label": "ゼミ・卒業論文（研究）が必修",
+     "departments_with_it": 2,
+     "from": "required"
+    },
+    {
+     "concept": "adapted-sport",
+     "label": "アダプテッド・スポーツ",
+     "departments_with_it": 2,
+     "from": "core"
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "sport-nutrition",
+     "label": "運動・スポーツ栄養学",
+     "departments_with_it": 3
+    },
+    {
+     "concept": "coaching",
+     "label": "コーチングとトレーニング科学",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "sport-science-core",
+     "label": "スポーツ科学の基礎（生理学・解剖学・心理学・社会学など）を全員が学ぶ",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "sports-medicine",
+     "label": "スポーツ医学・生理学・バイオメカニクス",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "sport-business",
+     "label": "スポーツビジネス・マネジメント",
+     "departments_with_it": 6
+    }
+   ]
   }
  ],
  "_analysis": {
-  "departments_with_data": 4,
+  "departments_with_data": 6,
   "base_threshold": 0.6,
   "rare_threshold": 2,
   "base": [],
   "concept_counts": {
+   "athletic-training": 2,
+   "seminar-thesis": 2,
    "sport-business": 2,
+   "sport-practice-intro": 2,
+   "sport-science-core": 2,
+   "community-sport": 1,
    "courses-tracks": 1,
    "health-design": 1,
    "math-basics": 1,
    "mgmt-econ": 1,
    "programming": 1,
-   "seminar-thesis": 1,
    "sport-data": 1,
-   "sport-practice-intro": 1,
-   "sport-science-core": 1,
+   "sport-philosophy": 1,
    "sportsmanship-leadership": 1,
    "tutorial-english": 1,
    "workshop-practice": 1

@@ -35,7 +35,10 @@
   "biomed": "生体計測と医療機器",
   "circuits-design": "集積回路の設計",
   "laser": "レーザーと光計測",
-  "power": "電力工学・パワーエレクトロニクス"
+  "power": "電力工学・パワーエレクトロニクス",
+  "med-imaging": "医用画像・医療支援機器",
+  "biomech": "生体機械工学",
+  "medical-eng": "医療・生体の工学（生理学・バイオマテリアル）"
  },
  "departments": [
   {
@@ -457,6 +460,106 @@
    "department_url": "https://www.uec.ac.jp/education/undergraduate/cluster3/program3.html",
    "retrieved": "2026-12-23",
    "core_source": "公式の専門科目・プログラム紹介"
+  },
+  {
+   "university": "chiba",
+   "faculty": "工学部",
+   "department": "総合工学科（医工学コース）",
+   "year": 2026,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "公開資料に必修・選択の区別がないため、カリキュラム・ツリー2026の専門科目から主な分野を挙げた",
+   "source_url": "https://www.chiba-u.ac.jp/academics/files/pdf/2026_u_10.pdf",
+   "weak_tags": [
+    "biomed",
+    "med-imaging",
+    "circuits",
+    "signal-math",
+    "control",
+    "biomech",
+    "medical-eng"
+   ]
+  },
+  {
+   "university": "chiba",
+   "faculty": "工学部",
+   "department": "総合工学科（電気電子工学コース）",
+   "year": 2026,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "公開資料に必修・選択の区別がないため、カリキュラム・ツリー2026の専門科目から主な分野を挙げた",
+   "source_url": "https://www.chiba-u.ac.jp/academics/files/pdf/2026_u_10.pdf",
+   "weak_tags": [
+    "circuits",
+    "em",
+    "electronic-circuits",
+    "semiconductor",
+    "optics",
+    "power",
+    "info-comm",
+    "control",
+    "circuits-design",
+    "ee-lab"
+   ]
+  },
+  {
+   "university": "tmu",
+   "faculty": "システムデザイン学部",
+   "department": "電気電子工学科",
+   "year": 2026,
+   "required": [
+    "必修: 電気電子工学実験Ⅰ〜Ⅲ、特別研究"
+   ],
+   "tags": [
+    "ee-lab",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.tmu.ac.jp/university/kyouikujouhoutop/jugyoutop/coursetable_sd.html",
+   "core_tags": [
+    "em",
+    "circuits",
+    "electronic-circuits",
+    "semiconductor",
+    "power",
+    "info-comm",
+    "control",
+    "circuits-design",
+    "optics",
+    "measurement"
+   ],
+   "core_source": "履修モデルの選択必修・選択科目"
+  },
+  {
+   "university": "ynu",
+   "faculty": "理工学部",
+   "department": "数物・電子情報系学科（電子情報システムEP）",
+   "year": 2026,
+   "required": [
+    "必修: 電子情報システム実験、プログラミング演習、卒業研究"
+   ],
+   "tags": [
+    "ee-lab",
+    "programming",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.es.ynu.ac.jp/education/learning_program/2026/imgs/LP2026_03f.pdf",
+   "core_tags": [
+    "em",
+    "circuits",
+    "logic-computer",
+    "electronic-circuits",
+    "semiconductor",
+    "info-comm",
+    "power",
+    "wave-eng"
+   ],
+   "core_source": "履修プログラム2026の選択必修・選択科目"
   }
  ]
 }

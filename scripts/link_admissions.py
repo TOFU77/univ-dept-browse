@@ -61,6 +61,37 @@ def _slim(methods):
     return out
 
 
+def units_for(u, dep, names):
+    """学科の中をコースやプログラムに分けて募集する大学で、タイルに対応する Kei-Net の募集単位を選ぶ。
+
+    names は Kei-Net の募集単位名。対応を決めていない大学・学科なら None（ふつうの学科名の一致に任せる）。
+    対応は決まっているが names に無いときは空のリストを返す（別のコースの値で埋めない）。
+    """
+    m = re.fullmatch(r"(.+?)（(.+)）", dep)
+    course = re.sub(r"(コース|プログラム|EP)$", "", m.group(2)) if m else None
+    want = None
+    if u == "chiba" and dep == "薬学科":
+        want = ["薬", "薬学科"]
+    elif u == "chiba" and m:
+        if course in ("中学校", "小中専門教科"):
+            head = {"中学校": "中学－", "小中専門教科": "小中－"}[course]
+            return [n for n in names if n.startswith(head)]
+        want = [course]
+    elif u == "gakugei":
+        if course == "教科":  # 教科別のコースをまとめた1件
+            return [n for n in names if n.startswith("初等－") and n.split("－")[1] in GAKUGEI_SUBJECTS]
+        head = {"初等教育専攻": "初等－", "中等教育専攻": "中等－", "教育支援専攻": "教育－"}.get(m.group(1)) if m else ""
+        want = [head + (course or re.sub(r"専攻$", "", dep)), dep]
+    elif u == "ynu" and m:
+        if course == "芸術・身体・発達支援系教育":
+            return [n for n in names if n.startswith("芸術－")]
+        want = [{"機械": "機械－", "数物": "数物－"}.get(dep[:2], "") + course]
+    return None if want is None else [n for n in names if n in want]
+
+
+GAKUGEI_SUBJECTS = {"国語", "社会", "数学", "理科", "音楽", "美術", "保健体育", "家庭", "英語", "ものづくり技術"}
+
+
 def subjects_for(u, fac, dep):
     su = SUBJ["universities"].get(u)
     if not su:
@@ -80,7 +111,17 @@ def subjects_for(u, fac, dep):
     if not fr:
         return None
     named = {r["department"]: r for r in fr if r["department"]}
-    k = dep_match(list(named), dep.replace("食糧", "食料"))
+    units = units_for(u, dep, list(named))
+    if units is not None and len(units) != 1:
+        if u == "chiba" and dep == "薬学科":  # 薬学科の行は学科名が空で載っている
+            units = None
+        else:
+            return {"level": "department", "label": dep + "（募集単位別）", "methods": None,
+                    "groups": [{"label": n, "methods": _slim(named[n]["methods"])} for n in units],
+                    "source_url": su["url"]} if units else None
+    k = units[0] if units else dep_match(list(named), dep.replace("食糧", "食料"))
+    if u == "chiba" and dep == "薬学科" and not units:
+        k = None
     pre = [x for x in named if "－" in x and ndep(dep).startswith(ndep(x.split("－")[0])) and len(ndep(x.split("－")[0])) >= 1]
     if u == "ocha" and dep in ("芸術・表現行動学科", "人間社会科学科"):
         units = [r for r in fr if r["department"].startswith(dep[:2])]
@@ -179,16 +220,20 @@ def main():
         b = None
         if bf:
             deps = ku["border"][bf]["departments"]
-            k = dep_match([x for x in deps if deps[x] is not None], dep)
+            units = units_for(u, dep, [x for x in deps if deps[x] is not None])
+            k = dep_match([x for x in deps if deps[x] is not None], dep) if units is None else (units[0] if len(units) == 1 else None)
             # 「保健－看護学」「保健－検査技術学」のように専攻で分かれ、学科名（保健衛生学科）と一致しない場合は幅
             pre = [x for x in deps if deps[x] is not None and "－" in x
                    and len(ndep(x.split("－")[0])) >= 2 and ndep(dep).startswith(ndep(x.split("－")[0]))]
+            pre = pre if units is None else units
             if k:
                 b = {"value": deps[k], "level": "department", "label": f"{bf} {k}"}
             elif pre:
                 vals = [deps[x] for x in pre]
                 b = {"value": max(vals), "min": min(vals), "max": max(vals), "level": "department",
                      "label": f"{bf} " + "・".join(pre)}
+            elif units is not None:  # 募集単位は分かっているが、値が公表されていない
+                b = None
             elif ku["border"][bf]["faculty"] is not None:
                 b = {"value": ku["border"][bf]["faculty"], "level": "faculty", "label": f"{bf}（学部全体）"}
             else:
@@ -219,6 +264,11 @@ def main():
         sf = find_fac(ku["students"], fac)
         if u == "tuat" and fac == "農学部":
             sf = "農学部（共同獣医学科）" if dep == "共同獣医学科" else "農学部（共同獣医学科以外）"
+        split = {("tsukuba", "医学群"): lambda: "医学類" if dep == "医学類" else "医学類以外",
+                 ("chiba", "薬学部"): lambda: dep,
+                 ("gakugei", "教育学部"): lambda: "教員養成以外" if dep.startswith("教育支援専攻") else "教員養成"}.get((u, fac))
+        if split:  # 学生数が学部の中で分けて載っている
+            sf = f"{fac}（{split()}）"
         lv = "faculty"
         if not sf and (u, nfac(fac)) in OLD_FACULTY:
             sf = find_fac(ku["students"], OLD_FACULTY[(u, nfac(fac))] + "学部")
@@ -274,8 +324,12 @@ def main():
             if not items:
                 continue
             named = [x for x in items if x["department"]]
-            k = dep_match(sorted({x["department"] for x in named}), dep) if named else None
-            if u == "ocha" and dep in ("芸術・表現行動学科", "人間社会科学科"):
+            names = sorted({x["department"] for x in named})
+            units = units_for(u, dep, names)
+            k = dep_match(names, dep) if named and units is None else None
+            if units is not None:
+                pick = [x for x in named if x["department"] in units]
+            elif u == "ocha" and dep in ("芸術・表現行動学科", "人間社会科学科"):
                 pick = [x for x in items if not x["department"] or x["department"].startswith(dep[:2])]
             elif u == "tufs":
                 pick = items
@@ -285,6 +339,8 @@ def main():
                 pick = named  # 学部に学科が1つだけ（ICUのメジャーなど）
             else:
                 pick = [x for x in items if not x["department"]] or []
+            if u in ("chiba", "ynu"):  # 方式名の下に並ぶ募集単位の名前（国語科、数学など）は方式ではない
+                pick = [x for x in pick if re.search(r"型|選抜|入試|特進", x["program"])]
             sel[kind] = sorted({x["program"] for x in pick})
         rec["selection"] = {"ao": sel.get("ao", []), "rec": sel.get("rec", []),
                             "source_url": ku.get("ao_url") or ku.get("rec_url"),
@@ -299,6 +355,8 @@ def main():
         # --- 就職先の業種分布（学部単位。scripts/employment_build.py） ---
         eu = EMP.get(u, {})
         ef = find_fac(eu, "情報理工学域" if u == "uec" else fac)
+        if u == "gakugei":  # 教員養成と、それ以外（教育支援課程）が分かれて載っている
+            ef = "教育学部（教員養成以外）" if dep.startswith("教育支援専攻") else "教育学部（教員養成）"
         lv = "faculty"
         if not ef and "全学" in eu:
             ef, lv = "全学", "university"

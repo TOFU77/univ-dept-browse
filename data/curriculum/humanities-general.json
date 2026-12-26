@@ -35,7 +35,12 @@
   "modern-human": "現代人間論",
   "social-construct": "社会構築論",
   "middle-east": "中東・イスラーム研究",
-  "eastern-philosophy": "東洋哲学"
+  "eastern-philosophy": "東洋哲学",
+  "religion-studies": "宗教学・比較宗教",
+  "folklore-religion": "民俗学・宗教学・文化人類学の方法",
+  "linguistics-intro": "言語学・英語学の概論",
+  "ancient-languages": "古代・アジアの言語で史料を読む（アッカド語・満洲語など）",
+  "western-classics": "西洋古典学（古代ギリシャ・ローマ）"
  },
  "departments": [
   {
@@ -306,6 +311,59 @@
    "department_url": "https://www.li.ocha.ac.jp/ug/llc/index.html",
    "retrieved": "2026-12-23",
    "core_source": "専門領域：日本と海外の言語・文学"
+  },
+  {
+   "university": "tsukuba",
+   "faculty": "人文・文化学群",
+   "department": "人文学類",
+   "year": 2026,
+   "required": [
+    "専門（必修）: 主専攻ごとの研究科目と卒業論文",
+    "主専攻: 哲学、史学、考古学・民俗学、言語学"
+   ],
+   "tags": [
+    "seminar-thesis",
+    "major-choice"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.tsukuba.ac.jp/education/ug-courses-directory/2026/pdf/5-2.pdf",
+   "core_tags": [
+    "philosophy",
+    "religion-studies",
+    "history",
+    "archaeology",
+    "folklore-religion",
+    "linguistics-intro",
+    "ancient-languages"
+   ],
+   "core_source": "開設授業科目一覧2026の専門科目・専門基礎科目"
+  },
+  {
+   "university": "tmu",
+   "faculty": "人文社会学部",
+   "department": "人文学科",
+   "year": 2025,
+   "required": [
+    "必修: 卒業論文"
+   ],
+   "tags": [
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.tmu.ac.jp/university/kyouikujouhoutop/jugyoutop/coursetable_hum.html",
+   "core_tags": [
+    "philosophy",
+    "western-classics",
+    "history",
+    "archaeology",
+    "representation-media",
+    "japanese-lit",
+    "foreign-lit",
+    "linguistics-intro"
+   ],
+   "core_source": "履修モデルの選択必修・選択科目"
   }
  ]
 }

@@ -22,7 +22,16 @@
   "data-science": "データサイエンス",
   "clinical-psych": "臨床心理学（アセスメント・支援法）",
   "community-psych": "コミュニティ心理学・地域問題",
-  "social-work": "ソーシャルワーク"
+  "social-work": "ソーシャルワーク",
+  "cognitive-psych": "知覚・認知・学習の心理学",
+  "social-psych": "社会・集団・家族の心理学",
+  "education": "教育学",
+  "comparative-cognition": "比較認知・動物心理",
+  "philosophy": "哲学",
+  "soc-theory": "社会学理論・社会学原論",
+  "social-research": "社会調査法",
+  "cultural-anthropology": "文化人類学",
+  "school-counseling": "スクールカウンセリング・教育相談"
  },
  "departments": [
   {
@@ -56,19 +65,24 @@
    "standard_type": false,
    "shared_with_some": [
     {
+     "concept": "psych-intro",
+     "label": "心理学概論",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "intro-seminar",
+     "label": "1年次の少人数演習（導入演習・基礎演習）",
+     "departments_with_it": 5
+    },
+    {
      "concept": "psych-stats",
      "label": "心理学統計法",
-     "departments_with_it": 3
+     "departments_with_it": 5
     },
     {
      "concept": "research-methods",
      "label": "研究法・研究入門の講義",
-     "departments_with_it": 3
-    },
-    {
-     "concept": "psych-intro",
-     "label": "心理学概論",
-     "departments_with_it": 4
+     "departments_with_it": 5
     }
    ]
   },
@@ -114,22 +128,27 @@
     {
      "concept": "experiment",
      "label": "心理学実験・実習",
-     "departments_with_it": 3
-    },
-    {
-     "concept": "psych-stats",
-     "label": "心理学統計法",
-     "departments_with_it": 3
-    },
-    {
-     "concept": "research-methods",
-     "label": "研究法・研究入門の講義",
-     "departments_with_it": 3
+     "departments_with_it": 4
     },
     {
      "concept": "psych-intro",
      "label": "心理学概論",
      "departments_with_it": 4
+    },
+    {
+     "concept": "intro-seminar",
+     "label": "1年次の少人数演習（導入演習・基礎演習）",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "psych-stats",
+     "label": "心理学統計法",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "research-methods",
+     "label": "研究法・研究入門の講義",
+     "departments_with_it": 5
     }
    ]
   },
@@ -153,15 +172,15 @@
    "source_url": "https://www.rikkyo.ac.jp/about/disclosure/educational_policy/qo9edr000000et2n-att/cp_department_01.pdf",
    "features": [
     {
-     "concept": "career-psych",
-     "label": "キャリアと心理学",
+     "concept": "literature-reading",
+     "label": "心理学の文献講読",
      "departments_with_it": 1,
      "from": "required"
     },
     {
-     "concept": "literature-reading",
-     "label": "心理学の文献講読",
-     "departments_with_it": 1,
+     "concept": "career-psych",
+     "label": "キャリアと心理学",
+     "departments_with_it": 2,
      "from": "required"
     }
    ],
@@ -171,17 +190,17 @@
     {
      "concept": "experiment",
      "label": "心理学実験・実習",
-     "departments_with_it": 3
-    },
-    {
-     "concept": "psych-stats",
-     "label": "心理学統計法",
-     "departments_with_it": 3
+     "departments_with_it": 4
     },
     {
      "concept": "psych-intro",
      "label": "心理学概論",
      "departments_with_it": 4
+    },
+    {
+     "concept": "psych-stats",
+     "label": "心理学統計法",
+     "departments_with_it": 5
     }
    ]
   },
@@ -214,12 +233,6 @@
      "label": "データサイエンス",
      "departments_with_it": 1,
      "from": "core"
-    },
-    {
-     "concept": "brain-science",
-     "label": "脳科学（ブレインサイエンス）",
-     "departments_with_it": 2,
-     "from": "core"
     }
    ],
    "weak_features": [
@@ -227,29 +240,34 @@
      "concept": "data-science",
      "label": "データサイエンス",
      "departments_with_it": 1
-    },
-    {
-     "concept": "brain-science",
-     "label": "脳科学（ブレインサイエンス）",
-     "departments_with_it": 2
     }
    ],
    "standard_type": false,
    "shared_with_some": [
     {
-     "concept": "psych-stats",
-     "label": "心理学統計法",
-     "departments_with_it": 6
+     "concept": "intro-seminar",
+     "label": "1年次の少人数演習（導入演習・基礎演習）",
+     "departments_with_it": 5
     },
     {
-     "concept": "experiment",
-     "label": "心理学実験・実習",
-     "departments_with_it": 7
+     "concept": "brain-science",
+     "label": "脳科学（ブレインサイエンス）",
+     "departments_with_it": 4
     },
     {
      "concept": "psych-intro",
      "label": "心理学概論",
      "departments_with_it": 7
+    },
+    {
+     "concept": "psych-stats",
+     "label": "心理学統計法",
+     "departments_with_it": 8
+    },
+    {
+     "concept": "experiment",
+     "label": "心理学実験・実習",
+     "departments_with_it": 9
     }
    ]
   },
@@ -283,21 +301,15 @@
    "core_source": "専門基幹科目（公認心理師の職責・心理的アセスメントなど）と情報・調査系（心理学統計法・心理データ解析）",
    "features": [
     {
-     "concept": "clinical-psych",
-     "label": "臨床心理学（アセスメント・支援法）",
+     "concept": "social-work",
+     "label": "ソーシャルワーク",
      "departments_with_it": 1,
      "from": "core"
     },
     {
      "concept": "community-psych",
      "label": "コミュニティ心理学・地域問題",
-     "departments_with_it": 1,
-     "from": "core"
-    },
-    {
-     "concept": "social-work",
-     "label": "ソーシャルワーク",
-     "departments_with_it": 1,
+     "departments_with_it": 2,
      "from": "core"
     }
    ],
@@ -316,19 +328,29 @@
    "standard_type": false,
    "shared_with_some": [
     {
-     "concept": "psych-stats",
-     "label": "心理学統計法",
-     "departments_with_it": 6
+     "concept": "intro-seminar",
+     "label": "1年次の少人数演習（導入演習・基礎演習）",
+     "departments_with_it": 5
     },
     {
-     "concept": "experiment",
-     "label": "心理学実験・実習",
-     "departments_with_it": 7
+     "concept": "clinical-psych",
+     "label": "臨床心理学（アセスメント・支援法）",
+     "departments_with_it": 3
     },
     {
      "concept": "psych-intro",
      "label": "心理学概論",
      "departments_with_it": 7
+    },
+    {
+     "concept": "psych-stats",
+     "label": "心理学統計法",
+     "departments_with_it": 8
+    },
+    {
+     "concept": "experiment",
+     "label": "心理学実験・実習",
+     "departments_with_it": 9
     }
    ]
   },
@@ -358,17 +380,22 @@
     {
      "concept": "experiment",
      "label": "心理学実験・実習",
-     "departments_with_it": 3
-    },
-    {
-     "concept": "research-methods",
-     "label": "研究法・研究入門の講義",
-     "departments_with_it": 3
+     "departments_with_it": 4
     },
     {
      "concept": "psych-intro",
      "label": "心理学概論",
      "departments_with_it": 4
+    },
+    {
+     "concept": "intro-seminar",
+     "label": "1年次の少人数演習（導入演習・基礎演習）",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "research-methods",
+     "label": "研究法・研究入門の講義",
+     "departments_with_it": 5
     }
    ]
   },
@@ -437,37 +464,29 @@
    "reference": [],
    "note": "ICUの学科はアーツ・サイエンス学科の1つで、これは学科ではなくメジャー（専修分野）。2年次末までに選ぶ。必修は全学共通のものをタグにし、メジャーの分野（メジャー紹介ページ）を弱いタグにした。",
    "source_url": "https://www.icu.ac.jp/academics/undergraduate/major/major22/index.html",
-   "features": [
-    {
-     "concept": "brain-science",
-     "label": "脳科学（ブレインサイエンス）",
-     "departments_with_it": 2,
-     "from": "core"
-    }
-   ],
-   "weak_features": [
-    {
-     "concept": "brain-science",
-     "label": "脳科学（ブレインサイエンス）",
-     "departments_with_it": 2
-    }
-   ],
-   "standard_type": false,
+   "features": [],
+   "weak_features": [],
+   "standard_type": true,
    "shared_with_some": [
     {
-     "concept": "psych-stats",
-     "label": "心理学統計法",
-     "departments_with_it": 6
-    },
-    {
-     "concept": "experiment",
-     "label": "心理学実験・実習",
-     "departments_with_it": 7
+     "concept": "brain-science",
+     "label": "脳科学（ブレインサイエンス）",
+     "departments_with_it": 4
     },
     {
      "concept": "psych-intro",
      "label": "心理学概論",
      "departments_with_it": 7
+    },
+    {
+     "concept": "psych-stats",
+     "label": "心理学統計法",
+     "departments_with_it": 8
+    },
+    {
+     "concept": "experiment",
+     "label": "心理学実験・実習",
+     "departments_with_it": 9
     }
    ]
   },
@@ -507,39 +526,243 @@
     {
      "concept": "experiment",
      "label": "心理学実験・実習",
-     "departments_with_it": 7
+     "departments_with_it": 9
+    }
+   ]
+  },
+  {
+   "university": "tsukuba",
+   "faculty": "人間学群",
+   "department": "心理学類",
+   "year": 2026,
+   "required": [
+    "専門（必修）: 知覚・認知心理学、学習・言語心理学、感情・人格心理学、神経・生理心理学、社会・集団・家族心理学、臨床心理学概論、卒業研究セミナー",
+    "専門基礎（必修）: 心理学研究法、心理学統計法Ⅰ・Ⅱ、心理学統計法実習、心理学英語セミナー、心理学研究実習Ⅰ"
+   ],
+   "tags": [
+    "experiment",
+    "psych-stats",
+    "clinical-psych",
+    "brain-science",
+    "research-methods",
+    "seminar-thesis",
+    "cognitive-psych",
+    "social-psych"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www.tsukuba.ac.jp/education/ug-courses-directory/2026/pdf/5-2.pdf",
+   "core_tags": [
+    "education"
+   ],
+   "core_source": "開設授業科目一覧2026の専門科目・専門基礎科目",
+   "features": [
+    {
+     "concept": "brain-science",
+     "label": "脳科学（ブレインサイエンス）",
+     "departments_with_it": 1,
+     "from": "required"
+    },
+    {
+     "concept": "cognitive-psych",
+     "label": "知覚・認知・学習の心理学",
+     "departments_with_it": 1,
+     "from": "required"
+    },
+    {
+     "concept": "social-psych",
+     "label": "社会・集団・家族の心理学",
+     "departments_with_it": 1,
+     "from": "required"
+    },
+    {
+     "concept": "clinical-psych",
+     "label": "臨床心理学（アセスメント・支援法）",
+     "departments_with_it": 2,
+     "from": "required"
+    },
+    {
+     "concept": "education",
+     "label": "教育学",
+     "departments_with_it": 1,
+     "from": "core"
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "experiment",
+     "label": "心理学実験・実習",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "psych-stats",
+     "label": "心理学統計法",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "research-methods",
+     "label": "研究法・研究入門の講義",
+     "departments_with_it": 5
+    }
+   ]
+  },
+  {
+   "university": "chiba",
+   "faculty": "文学部",
+   "department": "人文学科（行動科学コース）",
+   "year": 2026,
+   "required": [],
+   "tags": [],
+   "reference": [],
+   "note": "公開資料に必修・選択の区別がないため、カリキュラム・ツリー2026の専門科目から主な分野を挙げた",
+   "source_url": "https://www.chiba-u.ac.jp/academics/files/pdf/2026_u_02.pdf",
+   "weak_tags": [
+    "psych-intro",
+    "experiment",
+    "comparative-cognition",
+    "philosophy",
+    "soc-theory",
+    "social-research",
+    "cultural-anthropology"
+   ],
+   "features": [],
+   "weak_features": [
+    {
+     "concept": "comparative-cognition",
+     "label": "比較認知・動物心理",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "cultural-anthropology",
+     "label": "文化人類学",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "philosophy",
+     "label": "哲学",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "soc-theory",
+     "label": "社会学理論・社会学原論",
+     "departments_with_it": 1
+    },
+    {
+     "concept": "social-research",
+     "label": "社会調査法",
+     "departments_with_it": 1
+    }
+   ],
+   "standard_type": true,
+   "shared_with_some": []
+  },
+  {
+   "university": "gakugei",
+   "faculty": "教育学部",
+   "department": "教育支援専攻（カウンセリングコース）",
+   "year": 2026,
+   "required": [
+    "必修: 臨床心理学概論、カウンセリングとキャリア形成、心理学研究法Ⅰ・Ⅱ、教育・心理データ解析法、臨床心理学基礎演習・応用演習、スクールカウンセリング概論、心理療法実践演習、人間理解の心理学、卒業研究"
+   ],
+   "tags": [
+    "clinical-psych",
+    "school-counseling",
+    "psych-stats",
+    "research-methods",
+    "career-psych",
+    "seminar-thesis"
+   ],
+   "reference": [],
+   "note": null,
+   "source_url": "https://www2.u-gakugei.ac.jp/~syllabus/wp-content/uploads/2026/10/2026StudyGuide_sup202610.pdf",
+   "core_tags": [
+    "experiment",
+    "brain-science",
+    "community-psych"
+   ],
+   "core_source": "スタディガイド2026の選択科目",
+   "features": [
+    {
+     "concept": "school-counseling",
+     "label": "スクールカウンセリング・教育相談",
+     "departments_with_it": 1,
+     "from": "required"
+    },
+    {
+     "concept": "career-psych",
+     "label": "キャリアと心理学",
+     "departments_with_it": 2,
+     "from": "required"
+    },
+    {
+     "concept": "clinical-psych",
+     "label": "臨床心理学（アセスメント・支援法）",
+     "departments_with_it": 2,
+     "from": "required"
+    },
+    {
+     "concept": "community-psych",
+     "label": "コミュニティ心理学・地域問題",
+     "departments_with_it": 2,
+     "from": "core"
+    }
+   ],
+   "weak_features": [],
+   "standard_type": false,
+   "shared_with_some": [
+    {
+     "concept": "psych-stats",
+     "label": "心理学統計法",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "research-methods",
+     "label": "研究法・研究入門の講義",
+     "departments_with_it": 5
+    },
+    {
+     "concept": "brain-science",
+     "label": "脳科学（ブレインサイエンス）",
+     "departments_with_it": 4
+    },
+    {
+     "concept": "experiment",
+     "label": "心理学実験・実習",
+     "departments_with_it": 9
     }
    ]
   }
  ],
  "_analysis": {
-  "departments_with_data": 8,
+  "departments_with_data": 10,
   "base_threshold": 0.6,
   "rare_threshold": 2,
   "base": [
    {
     "concept": "seminar-thesis",
     "label": "ゼミ・卒業論文（研究）が必修",
-    "departments_with_it": 6
-   },
-   {
-    "concept": "intro-seminar",
-    "label": "1年次の少人数演習（導入演習・基礎演習）",
-    "departments_with_it": 5
+    "departments_with_it": 8
    }
   ],
   "concept_counts": {
-   "seminar-thesis": 6,
+   "seminar-thesis": 8,
    "intro-seminar": 5,
+   "psych-stats": 5,
+   "research-methods": 5,
+   "experiment": 4,
    "psych-intro": 4,
-   "experiment": 3,
-   "psych-stats": 3,
-   "research-methods": 3,
-   "career-psych": 1,
+   "career-psych": 2,
+   "clinical-psych": 2,
+   "brain-science": 1,
+   "cognitive-psych": 1,
    "course-choice": 1,
    "literature-reading": 1,
    "mind-issues": 1,
-   "psych-theory": 1
+   "psych-theory": 1,
+   "school-counseling": 1,
+   "social-psych": 1
   }
  }
 }
