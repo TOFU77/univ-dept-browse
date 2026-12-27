@@ -43,3 +43,6 @@ for d,src,pat in(('kaken','docs/assets/kaken-icons','kakenhi_icons_0*.png'),('st
 print(len(shops),'店',len(con),'概念',(HERE/'walk-data.json').stat().st_size//1024,'KB')
 # 犬の絵と動きは共用の束から
 for f,t in(('dog.webp','art/dog.webp'),('motion.js','dog.js')): shutil.copy(REPO/'assets'/'mascot'/'dog'/f,HERE/t)
+# 地下街の並び。概念の番号が walk-data.json と同じなので、そのあとに作る
+import subprocess
+subprocess.run([sys.executable,str(HERE.parent/'layout'/'bundles.py')],check=True); shutil.copy(HERE.parent/'layout'/'under-layout.json',HERE/'under.json')

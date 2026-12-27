@@ -1,5 +1,6 @@
 // 散策モードの試作。街（外）と店の中を別の場面として持ち、同じ操作で歩く
 import{createHints}from'./hints.js';
+import{drawUnder}from'./under.js';
 import * as THREE from 'three';
 import {renderInfo} from './info.js';
 import {createDog,placeDog,stepDog,dogView} from './dog.js';
@@ -206,7 +207,7 @@ function hintStep(dt){if(!hint)return;const{p}=hint,c=$('hint');hint.t+=dt;const
 const keys=new Set(),stick={x:0,y:0,id:null},pad={f:0,t:0,s:0,b:[]};
 const KEY={ArrowUp:'f',KeyW:'f',ArrowDown:'b',KeyS:'b',ArrowLeft:'l',KeyA:'l',ArrowRight:'r',KeyD:'r',KeyQ:'sl',KeyE:'sr',ShiftLeft:'run',ShiftRight:'run'};
 const sheet=()=>[...document.querySelectorAll('.sheet')].find(s=>!s.hidden);
-const closeAll=()=>{const s=sheet();if(s){s.hidden=true;view.focus();return true}if(!$('item').hidden){$('item').hidden=true;return true}if(hint){hideHint();return true}return false};
+const closeAll=()=>{if(!$('stall').hidden){$('stall').hidden=true;return true}const s=sheet();if(s){s.hidden=true;view.focus();return true}if(!$('item').hidden){$('item').hidden=true;return true}if(hint){hideHint();return true}return false};
 addEventListener('keydown',e=>{if(e.ctrlKey||e.metaKey||e.altKey)return;if(e.code==='Escape'){if(!closeAll()&&inside)leave();return}if(sheet())return;
  if(e.code==='KeyM'){$('bmap').click();return}if(e.code==='KeyF'){if(!e.repeat&&(inside||dog.visible))touchDog();return}const k=KEY[e.code];if(k){e.preventDefault();keys.add(k);if(k!=='run')$('item').hidden=true;return}
  if(e.code==='Enter'&&inside&&!e.target.closest?.('button,a')){e.preventDefault();if(!e.repeat)toggleInfo();return}
@@ -308,7 +309,10 @@ function drawMap(){const g=mc.getContext('2d'),q=(c,x,y,p=0)=>{g.fillStyle=c;g.f
  for(const[x,y,k]of DATA.paths)q(C[k]||'#454860',x,y);for(const s of shops)q(visited.has(s.i)?'#fff':COL[G[s.g][2]],s.x,s.y,1);
  g.textAlign='center';g.font=`700 20px ${FONT}`;g.lineWidth=5;g.strokeStyle='#1f2233';for(const[n,x,y]of[['ことばと歴史',8,23],['人と表現',31,27],['計算とものづくり',50,26],['社会のしくみ',13,-23],['いのちと環境',30,-25],['自然の法則',49,-21]]){const a=(x-MX)*MP,b=(MY-y)*MP;g.strokeText(n,a,b);g.fillStyle=COL[n];g.fillText(n,a,b)}
  const s=inside?.s,px=s?s.x:me.x,py=s?s.y:me.y;g.save();g.translate((px-MX+.5)*MP,(MY-py+.5)*MP);g.rotate(-me.yaw);g.fillStyle='#a13567';g.strokeStyle='#fff';g.lineWidth=3;g.beginPath();g.moveTo(0,-17);g.lineTo(12,12);g.lineTo(0,5);g.lineTo(-12,12);g.closePath();g.fill();g.stroke();g.restore()}
-const layer=down=>{const m=$('map');$('mup').setAttribute('aria-pressed',!down);$('mdown').setAttribute('aria-pressed',down);mc.hidden=down;$('under').hidden=!down;if(down)$('under').firstChild.src='art/under_map.webp';m.querySelector('p').textContent=down?'活かせる強みごとの部屋に、カリキュラムの屋台が並びます。まだ歩けない下描きです。屋台は見本の3つです。':'道を押すと、そこへ移ります。白い店は、もう入った店です。'};
+// 地下街の屋台の絵。窓に、いちばん多くの学科にある学びのアイコンを飾る
+const stallPic=async ks=>{const k=ks.find(k=>CON[k][2].some(c=>DATA.kicon[c])),ic=k==null?null:await conIcon(k),s=crop('landmarks',2,208);return canvas(s.width,s.height,(g,w,h)=>{g.fillStyle='#3a2a4a';g.fillRect(w*.15,h*.4,w*.7,h*.32);if(ic){g.imageSmoothingEnabled=false;g.drawImage(ic[0],ic[1],ic[2],ic[3],ic[3],w*.5-h*.16,h*.42,h*.32,h*.32)}g.drawImage(s,0,0)})};
+let townP=null;const drawTown=()=>townP??=drawUnder($('under'),$('stall'),{CON,STR,U,shops,stallPic,jump:s=>{$('map').hidden=true;view.focus();if(!busy){if(ride)endRide('車を降りました。');jump(s)}}}).catch(e=>{townP=null;$('under').textContent='地下街を読み込めませんでした。もう一度「地下」を押してください。';console.error(e)});
+const layer=down=>{const m=$('map');$('mup').setAttribute('aria-pressed',!down);$('mdown').setAttribute('aria-pressed',down);mc.hidden=down;$('under').hidden=!down;$('stall').hidden=true;if(down)drawTown();m.querySelector('p').textContent=down?'内容で束ねたカリキュラムの屋台です。隣り合う屋台は、間の絵の強みを共有します。強みを押すと、活かせる屋台が灯ります。':'道を押すと、そこへ移ります。白い店は、もう入った店です。'};
 $('mup').onclick=()=>layer(false);$('mdown').onclick=()=>layer(true);$('bmap').onclick=()=>{keys.clear();layer(false);drawMap();$('map').hidden=false};
 mc.onclick=async e=>{if(ride||busy)return;const r=mc.getBoundingClientRect(),x=(e.clientX-r.left)/r.width*mc.width/MP+MX-.5,y=MY+.5-(e.clientY-r.top)/r.height*mc.height/MP;const c=DATA.paths.filter(p=>p[2]!=='stairs').map(p=>[Math.hypot(p[0]-x,p[1]-y),p]).sort((a,b)=>a[0]-b[0])[0];if(c[0]>2)return;const[a,b]=c[1],d=DIR.find(([i,j])=>path.has(key(a+i,b+j)));$('map').hidden=true;view.focus();await jump({x:a+d[0],y:b+d[1],fx:a,fy:b,special:1});look=null;caption()};
 document.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>{b.closest('.sheet').hidden=true;view.focus()});
