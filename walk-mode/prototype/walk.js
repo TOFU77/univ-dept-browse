@@ -130,7 +130,8 @@ const gates=[];{const e=SP.landmarks[1],[bx,by,bw,bh]=e.box,[sx,sy,sw,sh]=e.sign
    const m=basic({map:tex(c),alphaTest:.4}),o=new THREE.Group(),ge=new THREE.PlaneGeometry(W,H).translate(0,H/2,0);const a=new THREE.Mesh(ge,m),b=new THREE.Mesh(ge,m);b.rotation.y=Math.PI;a.position.z=GD/2;b.position.z=-GD/2;const e=new THREE.Mesh(rimG,rimM);e.position.z=GD/2;o.add(a,b,e);o.position.set(x,0,-y);town.add(o);gates.push(o)}}}
 // 犬
 const flip=c=>canvas(c.width,c.height,(g,w)=>{g.translate(w,0);g.scale(-1,1);g.drawImage(c,0,0)}),dogMat=c=>new THREE.SpriteMaterial({map:tex(c),alphaTest:.4});
-const dogSet=n=>SP[n]?.map((_,i)=>{const c=crop(n,i,250,1);return[dogMat(c),dogMat(flip(c))]}),dogA=dogSet('dog'),dogB=dogSet('dog_2'); // dog_2=斜めの歩きと立ち姿（届く前は近い向きの絵で代える）
+const // 足元の高さと左右の中心を全コマでそろえる。跳ねるコマの高さと、光の線が付くコマの左右はそのまま
+dogCell=(n,i)=>{const{cell:[cx,cy,cw,ch],box:[bx,by,bw,bh]}=SP[n][i],own=n==='dog'&&i>12,S=314,k=250/S,x=own?bx-cx:S/2-bw/2,y=n==='dog'&&i===14?by-cy:S-25-bh;return canvas(250,250,g=>{g.imageSmoothingQuality='high';g.drawImage(IMG[n],bx,by,bw,bh,x*k,y*k,bw*k,bh*k)})},dogSet=n=>SP[n]?.map((_,i)=>{const c=dogCell(n,i);return[dogMat(c),dogMat(flip(c))]}),dogA=dogSet('dog'),dogB=dogSet('dog_2'); // dog_2=斜めの歩きと立ち姿（なければ近い向きの絵で代える）
 const dogM=dogA.map(m=>m[0]),dog=new THREE.Sprite(dogM[12]);dog.center.set(.5,.1);town.add(dog);const dp=createDog(me.x,me.y);placeDog(dp,me);let dogDir=null,dogWide=1;
 // 触ったときの反応。1回目は跳ねて喜び、続けて触ると指さして近くの学びを教える
 const heartM=dogMat(canvas(56,48,g=>{const rows=['.##.##.','#######','#######','.#####.','..###..','...#...'];for(const[c,o]of[['#252945',0],['#e06767',1]])rows.forEach((l,y)=>[...l].forEach((q,x)=>{if(q==='#'){g.fillStyle=c;o?g.fillRect(x*7+5,y*7+5,5,5):g.fillRect(x*7+1,y*7+1,13,13)}}));rows.forEach((l,y)=>[...l].forEach((q,x)=>{if(q==='#'){g.fillStyle=y<2&&x<3?'#ffb3a8':'#e06767';g.fillRect(x*7+4,y*7+4,7,7)}}))}));
@@ -304,7 +305,7 @@ function skyStep(dt){town.fog.color.lerp(TINT[zone],Math.min(1,dt*.9));if(skyNex
  if(zone===skyNow)return;const t=skies[zone];if(t===undefined){const z=zone;skies[z]=null;image(`art/sky_${PAPER[z]}.webp`).then(i=>skies[z]=skyTex(i)).catch(()=>{})}else if(t){skyNext=zone;sky2.material.map=t;sky2.material.opacity=0;sky2.visible=true}}
 function dogStep(dt,t){stepDog(dp,me,speed,!!look,open,dt);const v=dogView(dp,me.x,me.y,dogDir),a=Math.abs(v),side=v<0?1:0,f=dp.step|0,on=dp.moving||dp.turning||dp.v>.2;
  if(v!==dogDir){dogDir=v;dogWide=dogB?.9:.76}dogWide+=(1-dogWide)*Math.min(1,dt*9);
- let m;if(!on&&a===4&&dp.idle>.35){const s=[...signs.keys()].some(q=>{const[x,y]=q.split(',');return Math.abs(x-me.x)+Math.abs(y-me.y)<1.6});m=s&&dp.idle<4?dogA[13][0]:dp.idle>14?dogA[15][0]:dogA[12][0]}
+ let m;if(!on&&a===4&&dp.idle>.35){const s=[...signs.keys()].some(q=>{const[x,y]=q.split(',');return Math.abs(x-me.x)+Math.abs(y-me.y)<1.6});const z=dp.idle%7;m=dogB&&dp.idle<.62?dogB[13][0]:s&&dp.idle<4?dogA[13][0]:dp.idle>18?dogA[15][0]:dogB&&dp.idle>3&&z>3&&z<4.3?dogB[14][dp.idle%14<7?0:1]:dogB&&dp.idle>3&&z>5.4&&z<6.6?dogB[15][0]:dogA[12][0]}
  else if(dogB)m=on?[dogA[f%4],dogB[f%4],dogA[4+f%4],dogB[4+f%4],dogA[8+f%4]][a][side]:dogB[8+a][side];
  else m=dogA[[0,0,4,8,8][a]+(on?f%4:0)][side];
  const p=petStep(dt,{x:dp.x,z:-dp.y},.24);if(p){m=dogA[p.f][0];dogWide=1;dp.idle=.4}
@@ -319,6 +320,6 @@ function tick(dt,t){pollPad(t);zoom?.(t);const stop=busy||!!sheet();
 stream(90);label();caption();tick(.016,performance.now());$('load').remove();view.focus();
 toast(matchMedia('(pointer:coarse)').matches?'左下のスティックで歩きます。画面をなぞると見回せます。':'矢印キーかWASDを押している間、歩きます。画面をなぞると見回せます。',5200);
 let last=performance.now();R.setAnimationLoop(t=>{const raw=t-last;last=t;if(raw>40&&raw<400&&!busy){if(++slow>45&&quality>1){quality=quality>1.5?1.5:1;slow=0;size()}}else slow=Math.max(0,slow-1);tick(Math.min(.05,Math.max(.001,raw/1000)),t)});
-window.__walk={pet,dogAt:()=>{const v=(inside?inside.dog:dog).position.clone();v.y+=inside?.2:.1;v.project(cam);return[(v.x+1)/2*cv.clientWidth,(1-v.y)/2*cv.clientHeight]},toggleInfo,me,shops,jump,enter,leave,look:()=>look,inside:()=>inside,ride:()=>ride,info:()=>R.info.render,pick,signs};
+window.__walk={pet,dp,dogAt:()=>{const v=(inside?inside.dog:dog).position.clone();v.y+=inside?.2:.1;v.project(cam);return[(v.x+1)/2*cv.clientWidth,(1-v.y)/2*cv.clientHeight]},toggleInfo,me,shops,jump,enter,leave,look:()=>look,inside:()=>inside,ride:()=>ride,info:()=>R.info.render,pick,signs};
 }
 main().catch(e=>{const m=$('loadmsg');if(m)m.textContent='街を開けませんでした。ページを読み込み直してください。（'+e.message+'）';throw e});
