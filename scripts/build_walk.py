@@ -3,7 +3,7 @@
 
 学科が増減していれば街の配置も作り直す。numpy と Pillow が要る。
 """
-import json, pathlib, shutil, subprocess, sys
+import hashlib, json, pathlib, re, shutil, subprocess, sys
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 WALK, SRC, OUT = ROOT / "walk-mode", ROOT / "walk-mode/prototype", ROOT / "docs/walk"
 SITE = "https://tofu77.github.io/univ-dept-browse/"
@@ -23,6 +23,16 @@ HEAD = """<link rel="canonical" href="%swalk/">
 def once(s, a, b):
     assert s.count(a) == 1, (a, s.count(a))
     return s.replace(a, b)
+
+
+def stamp():
+    """プログラム・配色・データの読み込み先に版の印を付ける。端末に残った古いファイルと混ざらないようにする"""
+    names = [f for f in CODE + DATA if (OUT / f).exists()]
+    v = hashlib.sha256(b"".join((OUT / f).read_bytes() for f in names)).hexdigest()[:10]
+    pat = re.compile(r"""(['"])((?:\./)?(?:%s))\1""" % "|".join(map(re.escape, names)))
+    for f in [n for n in names if n.endswith(".js")] + ["index.html"]:
+        s = (OUT / f).read_text()
+        (OUT / f).write_text(pat.sub(lambda m: f"{m[1]}{m[2]}?v={v}{m[1]}", s))
 
 
 def main():
@@ -57,6 +67,7 @@ def main():
     i = h.index('"three":"') + 9
     h = h[:i] + "./vendor/three.module.js" + h[h.index('"', i):]
     (OUT / "index.html").write_text(h.replace(SITE + '"', '../"').replace(SITE + "walk/", SITE + "walk/"))
+    stamp()
     size = sum(f.stat().st_size for f in OUT.rglob("*") if f.is_file())
     print(f"docs/walk built: {size/1e6:.1f} MB")
 

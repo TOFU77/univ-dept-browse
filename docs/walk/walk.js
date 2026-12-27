@@ -1,12 +1,12 @@
 // 散策モードの試作。街（外）と店の中を別の場面として持ち、同じ操作で歩く
-import{createHints}from'./hints.js';
-import{drawUnder,openStall}from'./under.js';
-import{buildCellar}from'./cellar.js';
-import{createSky}from'./sky.js';
+import{createHints}from'./hints.js?v=97bf331f08';
+import{drawUnder,openStall}from'./under.js?v=97bf331f08';
+import{buildCellar}from'./cellar.js?v=97bf331f08';
+import{createSky}from'./sky.js?v=97bf331f08';
 import * as THREE from 'three';
-import {renderInfo} from './info.js';
-import {createDog,placeDog,stepDog,dogView} from './dog.js';
-import {sides,symmetric} from './thick.js';
+import {renderInfo} from './info.js?v=97bf331f08';
+import {createDog,placeDog,stepDog,dogView} from './dog.js?v=97bf331f08';
+import {sides,symmetric} from './thick.js?v=97bf331f08';
 const $=i=>document.getElementById(i), sleep=ms=>new Promise(r=>setTimeout(r,ms));
 const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const FONT='"Yu Gothic UI","Hiragino Sans","Noto Sans JP",sans-serif';
@@ -25,7 +25,7 @@ async function main(){
 let got=0;const ART=['facade_1','facade_2','facade_3','landmarks','props','dog','guide_cart','transport','cobble','grass','slab','sky_town','back','w_brick','w_plaster','w_stone','w_plank','w_slate','w_hedge','w_ivy'];
 const image=async u=>{const i=new Image();i.src=u;await i.decode();return i};
 const SP=await fetch('art/sprites.json').then(r=>r.json());
-const [DATA,...imgs]=await Promise.all([fetch('walk-data.json').then(r=>r.json()),...ART.map(async n=>{const i=await image((n==='dog'?'../assets/mascot/dog/dog.webp':`art/${n}.webp`));$('loadmsg').textContent=`街を組み立てています。${++got}/${ART.length}`;return i})]);
+const [DATA,...imgs]=await Promise.all([fetch('walk-data.json?v=97bf331f08').then(r=>r.json()),...ART.map(async n=>{const i=await image((n==='dog'?'../assets/mascot/dog/dog.webp':`art/${n}.webp`));$('loadmsg').textContent=`街を組み立てています。${++got}/${ART.length}`;return i})]);
 const IMG=Object.fromEntries(ART.map((n,i)=>[n,imgs[i]]));
 // 店内の絵は街を出したあとに読む
 const PAPER={'ことばと歴史':'kotoba','人と表現':'hyogen','計算とものづくり':'keisan','自然の法則':'shizen','いのちと環境':'inochi','社会のしくみ':'shakai','中央広場':'hiroba'};
@@ -278,7 +278,7 @@ function walkRoom(dt){const o=inside,i=input();o.yaw-=i.t*dt*1.9*(.45+.55*Math.a
  push=out?push+dt:Math.min(push+dt,0);if(push>.3){push=0;leave();return}
  ray.setFromCamera(new THREE.Vector2(0,0),cam);let b=null,ba=.3;for(const q of o.items){if(!q.visible)continue;const v=q.position.clone().sub(cam.position).normalize(),a=v.angleTo(ray.ray.direction);if(a<ba){ba=a;b=q}}
  if(b!==o.sel){if(o.sel)o.sel.scale.setScalar(1);o.sel=b;if(b)b.scale.setScalar(1.07)}}
-let infoOpen=true,details=null,panel=null;const detailP=fetch('walk-detail.json').then(r=>r.json()).then(d=>details=d);detailP.catch(()=>{});
+let infoOpen=true,details=null,panel=null;const detailP=fetch('walk-detail.json?v=97bf331f08').then(r=>r.json()).then(d=>details=d);detailP.catch(()=>{});
 function drawInfo(s){const c=$('info');panel=null;c.hidden=!s||!infoOpen;c.dataset.s=s?s.i:'';if(!s)return;const go=()=>{if(c.dataset.s!==String(s.i))return;panel=renderInfo(c,s,details[s.i],{uni:U[s.u],group:G[s.g],CON,STR,toStall,leave,close:toggleInfo,touch:document.body.classList.contains('touch')})};c.replaceChildren(el('p',{textContent:'学科の情報を読み込んでいます。'}));if(details)go();else detailP.then(go).catch(()=>c.replaceChildren(el('p',{textContent:'学科の情報を読み込めませんでした。'})))}
 function toggleInfo(){infoOpen=!infoOpen;$('item').hidden=true;if(inside){$('info').hidden=!infoOpen;size();caption()}view.focus()}
 function pick(o){const u=o.userData,c=$('item');if(!u.ic)return;if(infoOpen&&panel){panel.open(u);return}const ic=canvas(144,144,g=>{g.imageSmoothingEnabled=false;g.drawImage(u.ic[0],u.ic[1],u.ic[2],u.ic[3],u.ic[3],0,0,144,144)}),x=el('button',{textContent:'棚に戻す'});x.onclick=()=>{c.hidden=true;view.focus()};
@@ -352,7 +352,7 @@ const outOfShop=()=>{inside=null;drawInfo(null);size();$('item').hidden=true};
 // 屋台の前へ移る。k があれば、その学びを開いて見せる
 const visitStall=async(i,k)=>{if(busy)return;busy=true;await fade(1);try{await loadCellar();markUp();const o=cellar.stalls[i];if(inside)outOfShop();await moveTo(o.x,o.y-1,0);look=findLook();caption();if(k!=null)showStall(o.s,null,k)}catch(e){console.error(e);toast('地下街を読み込めませんでした。もう一度お試しください。')}await fade(0);busy=false;save()};
 // 学び → 屋台。店の中からも使うので、並びだけ先に読んでおく
-let stallOf=new Map();const bunchP=fetch('under.json').then(r=>r.json()).then(D=>{D.stalls.forEach((s,i)=>s.cards.flat().forEach(k=>stallOf.set(k,i)));return D});bunchP.catch(()=>{});
+let stallOf=new Map();const bunchP=fetch('under.json?v=97bf331f08').then(r=>r.json()).then(D=>{D.stalls.forEach((s,i)=>s.cards.flat().forEach(k=>stallOf.set(k,i)));return D});bunchP.catch(()=>{});
 const toStall=k=>{const i=stallOf.get(k);return i==null?null:{name:bunch.stalls[i].name,go:()=>{if(ride)endRide('車を降りました。');visitStall(i,k)}}};let bunch=null;bunchP.then(D=>bunch=D).catch(()=>{});
 const drawTown=async()=>{const b=$('under');try{await loadCellar()}catch(e){b.textContent='地下街を読み込めませんでした。もう一度「地下」を押してください。';console.error(e);return}
  const D=cellar.D;if(!b.children.length)drawUnder(b,D,{STR,stallPic,open:s=>showStall(s,ride||!below()?null:async()=>{$('map').hidden=true;view.focus();await visitStall(D.stalls.indexOf(s))})});
