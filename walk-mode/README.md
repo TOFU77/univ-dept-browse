@@ -5,6 +5,7 @@
 
 | 置き場 | 中身 |
 |---|---|
+| [how-it-works.md](how-it-works.md) | 動く仕組みの手引き。どのデータと絵から、WebGL で街ができるか |
 | [design.md](design.md) | 街の設計メモ。原則、配置、移動手段、検査の結果、未決のこと |
 | [asset-request.md](asset-request.md) | ChatGPT に頼む素材の依頼書 |
 | [school-colors.json](school-colors.json) | 看板の縁に使う大学の色。26校の色名、出典、値の根拠 |
