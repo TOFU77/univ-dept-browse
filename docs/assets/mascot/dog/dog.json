@@ -1,0 +1,289 @@
+{
+ "image": "dog.webp",
+ "frame": [
+  256,
+  256
+ ],
+ "columns": 8,
+ "rows": 4,
+ "foot": 0.9204,
+ "facing": "right",
+ "note": "steps は [コマ番号, 表示する長さ(ms), 1なら左右反転]。左向きは反転して使う",
+ "frames": [
+  "walk-back-0",
+  "walk-back-1",
+  "walk-back-2",
+  "walk-back-3",
+  "walk-side-0",
+  "walk-side-1",
+  "walk-side-2",
+  "walk-side-3",
+  "walk-front-0",
+  "walk-front-1",
+  "walk-front-2",
+  "walk-front-3",
+  "sit",
+  "point",
+  "joy",
+  "sleep",
+  "walk-back-side-0",
+  "walk-back-side-1",
+  "walk-back-side-2",
+  "walk-back-side-3",
+  "walk-front-side-0",
+  "walk-front-side-1",
+  "walk-front-side-2",
+  "walk-front-side-3",
+  "stand-back",
+  "stand-back-side",
+  "stand-side",
+  "stand-front-side",
+  "stand-front",
+  "sit-down",
+  "sit-look",
+  "sit-tilt"
+ ],
+ "anims": {
+  "idle": {
+   "loop": true,
+   "steps": [
+    [
+     12,
+     3000
+    ],
+    [
+     30,
+     1300
+    ],
+    [
+     12,
+     2200
+    ],
+    [
+     31,
+     1200
+    ],
+    [
+     12,
+     3000
+    ],
+    [
+     30,
+     1300,
+     1
+    ],
+    [
+     12,
+     2400
+    ]
+   ]
+  },
+  "walk-back": {
+   "loop": true,
+   "steps": [
+    [
+     0,
+     130
+    ],
+    [
+     1,
+     130
+    ],
+    [
+     2,
+     130
+    ],
+    [
+     3,
+     130
+    ]
+   ]
+  },
+  "walk-back-side": {
+   "loop": true,
+   "steps": [
+    [
+     16,
+     130
+    ],
+    [
+     17,
+     130
+    ],
+    [
+     18,
+     130
+    ],
+    [
+     19,
+     130
+    ]
+   ]
+  },
+  "walk-side": {
+   "loop": true,
+   "steps": [
+    [
+     4,
+     130
+    ],
+    [
+     5,
+     130
+    ],
+    [
+     6,
+     130
+    ],
+    [
+     7,
+     130
+    ]
+   ]
+  },
+  "walk-front-side": {
+   "loop": true,
+   "steps": [
+    [
+     20,
+     130
+    ],
+    [
+     21,
+     130
+    ],
+    [
+     22,
+     130
+    ],
+    [
+     23,
+     130
+    ]
+   ]
+  },
+  "walk-front": {
+   "loop": true,
+   "steps": [
+    [
+     8,
+     130
+    ],
+    [
+     9,
+     130
+    ],
+    [
+     10,
+     130
+    ],
+    [
+     11,
+     130
+    ]
+   ]
+  },
+  "turn": {
+   "loop": true,
+   "steps": [
+    [
+     24,
+     220
+    ],
+    [
+     25,
+     160
+    ],
+    [
+     26,
+     160
+    ],
+    [
+     27,
+     160
+    ],
+    [
+     28,
+     220
+    ],
+    [
+     27,
+     160,
+     1
+    ],
+    [
+     26,
+     160,
+     1
+    ],
+    [
+     25,
+     160,
+     1
+    ]
+   ]
+  },
+  "sit-down": {
+   "loop": false,
+   "steps": [
+    [
+     28,
+     260
+    ],
+    [
+     29,
+     220
+    ],
+    [
+     12,
+     700
+    ]
+   ]
+  },
+  "joy": {
+   "loop": false,
+   "steps": [
+    [
+     14,
+     1050
+    ]
+   ]
+  },
+  "point": {
+   "loop": false,
+   "steps": [
+    [
+     13,
+     2400
+    ]
+   ]
+  },
+  "stand": {
+   "loop": true,
+   "steps": [
+    [
+     28,
+     1000
+    ]
+   ]
+  },
+  "sit": {
+   "loop": true,
+   "steps": [
+    [
+     12,
+     1000
+    ]
+   ]
+  },
+  "sleep": {
+   "loop": true,
+   "steps": [
+    [
+     15,
+     1000
+    ]
+   ]
+  }
+ }
+}

@@ -9,6 +9,7 @@
 | [asset-request.md](asset-request.md) | ChatGPT に頼む素材の依頼書 |
 | [school-colors.json](school-colors.json) | 看板の縁に使う大学の色。26校の色名、出典、値の根拠 |
 | [layout/town-map.png](layout/town-map.png) | 街の配置図 |
+| [layout/under-map.png](layout/under-map.png) | 地下道の地図の下描き |
 | layout/ | 全店の座標 `town-layout.json` と、配置を作るスクリプト |
 | prototype/ | 歩ける試作。`walk.js`=街と店内、`info.js`=学科情報の枠、`dog.js`=犬の動き、`thick.js`=絵の厚み、`build_data.py`=データと画像を用意 |
 | assets/raw/ | 受け取った素材の原本。依頼書のファイル名のまま入れ、加工しない |

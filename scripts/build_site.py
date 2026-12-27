@@ -39,6 +39,9 @@ def main():
             if name.lower().endswith((".png", ".csv", ".webp", ".svg")):
                 os.makedirs(os.path.join(SITE, d), exist_ok=True)
                 shutil.copy2(os.path.join(src, name), os.path.join(SITE, d, name))
+    # ほかのアプリからも読む、犬の素材集（build.py と README は出さない）
+    shutil.copytree(os.path.join(ROOT, "assets/mascot/dog"), os.path.join(SITE, "assets/mascot/dog"),
+                    ignore=shutil.ignore_patterns("*.py", "*.md", "__pycache__"), dirs_exist_ok=True)
     # GitHub Pages で Jekyll の処理をさせない
     open(os.path.join(SITE, ".nojekyll"), "w").close()
     size = sum(os.path.getsize(os.path.join(a, f)) for a, _, fs in os.walk(SITE) for f in fs)

@@ -18,7 +18,7 @@
   <section id="item" hidden aria-live="polite"></section>
   <div id="fade"></div>
   <section class="sheet" id="skip" hidden><header><h2 id="sktitle"></h2><button data-close>閉じる</button></header><p id="skip-help"></p><div id="tiles"></div></section>
-  <section class="sheet" id="map" hidden><header><h2>街の地図</h2><button data-close>閉じる</button></header><p>道を押すと、そこへ移ります。白い店は、もう入った店です。</p><canvas></canvas></section>
+  <section class="sheet" id="map" hidden><header><h2>街の地図</h2><button data-close>閉じる</button></header><div id="layer"><button id="mup" aria-pressed="true">地上</button><button id="mdown" aria-pressed="false">地下</button></div><p>道を押すと、そこへ移ります。白い店は、もう入った店です。</p><canvas></canvas><div id="under" hidden><img alt="地下道の下描き。木の根が4つに分かれ、28の強みへ伸びる。人と関わる、掘り下げて表す、確かめて解く、見渡して組み立てる。"></div></section>
   <section class="sheet" id="cart" hidden><header><h2>案内人の人力車</h2><button data-close>閉じる</button></header><p>大学を選ぶと、その大学の店だけを順に回ります。気になった店では、降りずに中をのぞけます。</p><div id="riders"></div></section>
   <div id="load"><h1>散策モード</h1><p id="loadmsg" role="status">街を組み立てています。</p></div>
  </div>

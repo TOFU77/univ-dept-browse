@@ -20,7 +20,7 @@ async function main(){
 // ---- 読み込み
 let got=0;const ART=['facade_1','facade_2','facade_3','landmarks','props','dog','guide_cart','transport','cobble','grass','slab','sky_town','back','w_brick','w_plaster','w_stone','w_plank','w_slate','w_hedge','w_ivy'];
 const image=async u=>{const i=new Image();i.src=u;await i.decode();return i};
-const SP=await fetch('art/sprites.json').then(r=>r.json());if(SP.dog_2)ART.push('dog_2');
+const SP=await fetch('art/sprites.json').then(r=>r.json());
 const [DATA,...imgs]=await Promise.all([fetch('walk-data.json').then(r=>r.json()),...ART.map(async n=>{const i=await image(`art/${n}.webp`);$('loadmsg').textContent=`街を組み立てています。${++got}/${ART.length}`;return i})]);
 const IMG=Object.fromEntries(ART.map((n,i)=>[n,imgs[i]]));
 // 店内の絵は街を出したあとに読む
@@ -130,8 +130,8 @@ const gates=[];{const e=SP.landmarks[1],[bx,by,bw,bh]=e.box,[sx,sy,sw,sh]=e.sign
    const m=basic({map:tex(c),alphaTest:.4}),o=new THREE.Group(),ge=new THREE.PlaneGeometry(W,H).translate(0,H/2,0);const a=new THREE.Mesh(ge,m),b=new THREE.Mesh(ge,m);b.rotation.y=Math.PI;a.position.z=GD/2;b.position.z=-GD/2;const e=new THREE.Mesh(rimG,rimM);e.position.z=GD/2;o.add(a,b,e);o.position.set(x,0,-y);town.add(o);gates.push(o)}}}
 // 犬
 const flip=c=>canvas(c.width,c.height,(g,w)=>{g.translate(w,0);g.scale(-1,1);g.drawImage(c,0,0)}),dogMat=c=>new THREE.SpriteMaterial({map:tex(c),alphaTest:.4});
-const // 足元の高さと左右の中心を全コマでそろえる。跳ねるコマの高さと、光の線が付くコマの左右はそのまま
-dogCell=(n,i)=>{const{cell:[cx,cy,cw,ch],box:[bx,by,bw,bh]}=SP[n][i],own=n==='dog'&&i>12,S=314,k=250/S,x=own?bx-cx:S/2-bw/2,y=n==='dog'&&i===14?by-cy:S-25-bh;return canvas(250,250,g=>{g.imageSmoothingQuality='high';g.drawImage(IMG[n],bx,by,bw,bh,x*k,y*k,bw*k,bh*k)})},dogSet=n=>SP[n]?.map((_,i)=>{const c=dogCell(n,i);return[dogMat(c),dogMat(flip(c))]}),dogA=dogSet('dog'),dogB=dogSet('dog_2'); // dog_2=斜めの歩きと立ち姿（なければ近い向きの絵で代える）
+const // 全32コマの束（assets/mascot/dog）。0〜15 が dogA、16〜31 が dogB
+dogF=Array.from({length:32},(_,i)=>{const c=canvas(250,250,g=>{g.imageSmoothingQuality='high';g.drawImage(IMG.dog,i%8*256,(i>>3)*256,256,256,0,0,250,250)});return[dogMat(c),dogMat(flip(c))]}),dogA=dogF.slice(0,16),dogB=dogF.slice(16);
 const dogM=dogA.map(m=>m[0]),dog=new THREE.Sprite(dogM[12]);dog.center.set(.5,.1);town.add(dog);const dp=createDog(me.x,me.y);placeDog(dp,me);let dogDir=null,dogWide=1;
 // 触ったときの反応。1回目は跳ねて喜び、続けて触ると指さして近くの学びを教える
 const heartM=dogMat(canvas(56,48,g=>{const rows=['.##.##.','#######','#######','.#####.','..###..','...#...'];for(const[c,o]of[['#252945',0],['#e06767',1]])rows.forEach((l,y)=>[...l].forEach((q,x)=>{if(q==='#'){g.fillStyle=c;o?g.fillRect(x*7+5,y*7+5,5,5):g.fillRect(x*7+1,y*7+1,13,13)}}));rows.forEach((l,y)=>[...l].forEach((q,x)=>{if(q==='#'){g.fillStyle=y<2&&x<3?'#ffb3a8':'#e06767';g.fillRect(x*7+4,y*7+4,7,7)}}))}));
@@ -268,8 +268,7 @@ let lastCell='',lastLook=0,tt;
 function toast(s,ms=2800){$('toast').hidden=false;$('toast').firstChild.textContent=s;clearTimeout(tt);tt=setTimeout(()=>$('toast').hidden=true,ms)}
 function label(){const cx=Math.round(me.x),cy=Math.round(me.y),q=key(cx,cy);if(q===lastCell)return;lastCell=q;const k=path.get(q),n=distOf(cx,cy),g=G[n.g],_=zone=g[2],st=k==='street'||k==='pocket',onSt=cx===DATA.station[0]&&cy<-7&&cy>=DATA.station[1];
  $('pname').textContent=onSt?'駅前通り':st?g[1]:KIND[k];$('pdist').textContent=onSt?'散策の出発点':(k==='pocket'?'ひと息つく場所、':'')+(st?g[2]:g[2]+'のあたり');
- if(signs.has(q)){const l=signs.get(q)[0];toast(`${l[1]}の「${l[2]}」と、${l[3]}の「${l[4]}」が隣り合う道です。`,5200)}
- else if(DIR.some(([a,b])=>path.get(key(cx+a,cy+b))==='stairs'))toast('この階段は地下道へ続きます。まだ工事中です。');else if(!ride&&DATA.balloons.some(([x,y])=>Math.abs(x-cx)+Math.abs(y-cy)<2))toast('気球の乗り場です。まだ準備中です。')}
+ if(DIR.some(([a,b])=>path.get(key(cx+a,cy+b))==='stairs'))toast('この階段は地下道へ続きます。まだ工事中です。');else if(!ride&&DATA.balloons.some(([x,y])=>Math.abs(x-cx)+Math.abs(y-cy)<2))toast('気球の乗り場です。まだ準備中です。')}
 // ---- 大学のスキップタイル
 const here=()=>inside?.s||(look&&!look.special?look:distOf(me.x,me.y)),tileUrl=[2,3].map(i=>`url(${crop('transport',i,200).toDataURL()})`);
 async function jump(s){busy=true;await fade(1);inside=null;drawInfo(null);size();$('item').hidden=true;me.x=s.fx;me.y=s.fy;me.yaw=yawTo(s.x,s.y);me.pitch=0;me.free=performance.now();push=-.4;auto=null;placeDog(dp,me);dogDir=null;stream(60);lastCell='';look=s;caption();await fade(0);busy=false;save()}
@@ -290,7 +289,8 @@ function drawMap(){const g=mc.getContext('2d'),q=(c,x,y,p=0)=>{g.fillStyle=c;g.f
  for(const[x,y,k]of DATA.paths)q(C[k]||'#454860',x,y);for(const s of shops)q(visited.has(s.i)?'#fff':COL[G[s.g][2]],s.x,s.y,1);
  g.textAlign='center';g.font=`700 20px ${FONT}`;g.lineWidth=5;g.strokeStyle='#1f2233';for(const[n,x,y]of[['ことばと歴史',8,23],['人と表現',31,27],['計算とものづくり',50,26],['社会のしくみ',13,-23],['いのちと環境',30,-25],['自然の法則',49,-21]]){const a=(x-MX)*MP,b=(MY-y)*MP;g.strokeText(n,a,b);g.fillStyle=COL[n];g.fillText(n,a,b)}
  const s=inside?.s,px=s?s.x:me.x,py=s?s.y:me.y;g.save();g.translate((px-MX+.5)*MP,(MY-py+.5)*MP);g.rotate(-me.yaw);g.fillStyle='#a13567';g.strokeStyle='#fff';g.lineWidth=3;g.beginPath();g.moveTo(0,-17);g.lineTo(12,12);g.lineTo(0,5);g.lineTo(-12,12);g.closePath();g.fill();g.stroke();g.restore()}
-$('bmap').onclick=()=>{keys.clear();drawMap();$('map').hidden=false};
+const layer=down=>{const m=$('map');$('mup').setAttribute('aria-pressed',!down);$('mdown').setAttribute('aria-pressed',down);mc.hidden=down;$('under').hidden=!down;if(down)$('under').firstChild.src='art/under_map.webp';m.querySelector('p').textContent=down?'活かせる強みをたどる地下道の下描きです。まだ歩けません。':'道を押すと、そこへ移ります。白い店は、もう入った店です。'};
+$('mup').onclick=()=>layer(false);$('mdown').onclick=()=>layer(true);$('bmap').onclick=()=>{keys.clear();layer(false);drawMap();$('map').hidden=false};
 mc.onclick=async e=>{if(ride||busy)return;const r=mc.getBoundingClientRect(),x=(e.clientX-r.left)/r.width*mc.width/MP+MX-.5,y=MY+.5-(e.clientY-r.top)/r.height*mc.height/MP;const c=DATA.paths.filter(p=>p[2]!=='stairs').map(p=>[Math.hypot(p[0]-x,p[1]-y),p]).sort((a,b)=>a[0]-b[0])[0];if(c[0]>2)return;const[a,b]=c[1],d=DIR.find(([i,j])=>path.has(key(a+i,b+j)));$('map').hidden=true;view.focus();await jump({x:a+d[0],y:b+d[1],fx:a,fy:b,special:1});look=null;caption()};
 document.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>{b.closest('.sheet').hidden=true;view.focus()});
 // ---- 毎フレーム

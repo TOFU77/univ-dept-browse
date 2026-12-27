@@ -51,7 +51,7 @@
 docs/                     公開フォルダ（GitHub Pages）。index.html=カタログ、explore/=関心占い、app-data・assets=自動コピー、data/=研究用の配布データ（自動生成）
 data/                     元データと生成物（何がどちらかは notes/architecture.md）
 scripts/                  取得・集計・検査。入口は publish_data.sh、university_*.{py,sh}、explore_candidates.py
-assets/                   グループ・強み・科研費小区分のアイコン、マスコット、配色（rampy16）
+assets/                   グループ・強み・科研費小区分のアイコン、マスコット（犬の全コマと動きは mascot/dog/、ほかのアプリからも参照するのでファイル名を変えない）、配色（rampy16）
 walk-mode/                散策モード（検討中・未公開）の設計メモ、配置図、素材。入口は walk-mode/README.md
 .claude/skills/           add-university、curriculum-concepts
 notes/progress.md         いまの状態、決定事項、記録

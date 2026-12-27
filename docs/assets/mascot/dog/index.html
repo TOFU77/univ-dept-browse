@@ -1,0 +1,10 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>ロボット犬の素材集</title>
+<style>:root{color-scheme:dark}body{margin:0;background:#1f2233;color:#ece8d6;font:16px/1.7 "Yu Gothic UI","Hiragino Sans",sans-serif}main{max-width:880px;margin:0 auto;padding:48px 16px 60px}h1{font-size:24px;margin:0 0 4px}h2{font-size:18px;margin:32px 0 8px}
+ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:12px}li{background:#2b2f47;border-radius:10px;padding:10px;text-align:center}code{font:14px/1.6 ui-monospace,Consolas,monospace}pre{background:#151827;border-radius:8px;padding:14px;overflow-x:auto}a{color:#79bee0}.top{display:flex;gap:16px;align-items:center;flex-wrap:wrap}</style>
+<script type="module">import {data} from './dog.js';data.then(d=>{const u=document.querySelector('ul');for(const[n,a]of Object.entries(d.anims)){const l=document.createElement('li'),g=document.createElement('robo-dog'),c=document.createElement('code');c.textContent=n;g.setAttribute('size',110);g.setAttribute('still','');
+if(a.loop)g.setAttribute('anim',n);else{g.setAttribute('anim','sit');const go=()=>g.play(n).then(()=>setTimeout(go,1500));setTimeout(go,600)}l.append(g,document.createElement('br'),c);u.append(l)}});</script></head>
+<body><main><div class="top"><robo-dog size="150"></robo-dog><div><h1>ロボット犬の素材集</h1>犬を押すと喜びます。</div></div>
+<h2>貼り付けて使う</h2><pre><code>&lt;script type="module" src="https://tofu77.github.io/univ-dept-browse/assets/mascot/dog/dog.js"&gt;&lt;/script&gt;
+&lt;robo-dog anim="idle" size="120"&gt;&lt;/robo-dog&gt;</code></pre>
+<h2>動きの名前</h2><ul></ul>
+<h2>ファイル</h2><p><a href="dog.webp">dog.webp</a>（全32コマ、8列×4段、1コマ256px、背景は透明）、<a href="dog.json">dog.json</a>（コマの名前と動き）、<a href="dog.js">dog.js</a>（部品）、<a href="motion.js">motion.js</a>（人に付いて歩く動きの計算）</p></main></body></html>
