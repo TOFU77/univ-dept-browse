@@ -1,6 +1,7 @@
 // 散策モードの試作。街（外）と店の中を別の場面として持ち、同じ操作で歩く
 import{createHints}from'./hints.js';
-import{drawUnder}from'./under.js';
+import{drawUnder,openStall}from'./under.js';
+import{buildCellar}from'./cellar.js';
 import * as THREE from 'three';
 import {renderInfo} from './info.js';
 import {createDog,placeDog,stepDog,dogView} from './dog.js';
@@ -42,7 +43,7 @@ const near=(a,b)=>{let n=0;for(const k of a.set)if(b.set.has(k))n++;return n/(a.
 // ---- 前回の場所
 let visited=new Set();const me={x:DATA.station[0],y:DATA.station[1],yaw:0,pitch:0};
 try{const v=JSON.parse(localStorage.getItem('walk.proto.v2'));if(v&&path.has(key(Math.round(v.x),Math.round(v.y)))){me.x=v.x;me.y=v.y;me.yaw=+v.yaw||0;visited=new Set(v.seen)}}catch{}
-let saved=0;const save=()=>{saved=performance.now();try{localStorage.setItem('walk.proto.v2',JSON.stringify({x:me.x,y:me.y,yaw:me.yaw,seen:[...visited]}))}catch{}};
+let saved=0;const save=()=>{saved=performance.now();try{localStorage.setItem('walk.proto.v2',JSON.stringify({...(below()?{x:(stairAt||[])[2]??DATA.station[0],y:(stairAt||[])[3]??DATA.station[1]}:{x:me.x,y:me.y}),yaw:me.yaw,seen:[...visited]}))}catch{}};
 // ---- 描画の土台
 let quality=2,slow=0;const view=$('view'),R=new THREE.WebGLRenderer({antialias:true});view.prepend(R.domElement);const cv=R.domElement;
 const town=new THREE.Scene(),cam=new THREE.PerspectiveCamera(75,1,.04,120);cam.rotation.order='YXZ';
@@ -125,8 +126,9 @@ prop('tower',DATA.tower[0],DATA.tower[1],2.9);const fount=[28.5,.5];prop('founta
 // 裏道の黒板: 両側の通りが共通して学ぶこと
 for(const [k,l] of signs){const [x,y]=k.split(',').map(Number),n=l[0][0].replace(/関連$/,'');const c=crop('props',7,460),W=c.width,H=c.height,g=c.getContext('2d');g.save();g.translate(W*.5,H*.4);g.textAlign='center';g.fillStyle='#d9cf91';g.font=`700 ${W*.062}px ${FONT}`;g.fillText('つながる学び',0,-H*.17);g.fillStyle='#fff';let z=W*.12,L;do{g.font=`700 ${z}px ${FONT}`;L=wrap(g,n,W*.5,9);z-=1}while(L.length*z*1.2>H*.4&&z>10);L.forEach((t,i)=>g.fillText(t,0,-H*.06+i*z*1.2));g.restore();mat('s'+k,c);const h=[0,1].some(a=>path.has(key(x+(a?1:-1),y)));prop('s'+k,x+(h?.1:.4),y+(h?.4:.1),.44)}
 // 通りの門
-const gates=[];{const e=SP.landmarks[1],[bx,by,bw,bh]=e.box,[sx,sy,sw,sh]=e.sign,base=symmetric(crop('landmarks',1,540)),k=base.width/bw,W=1.86,H=W*bh/bw,GD=.2,rimG=sides(base,W,H,GD),rimM=basic({vertexColors:true,side:THREE.DoubleSide});
+let gateArt;const gates=[];{const e=SP.landmarks[1],[bx,by,bw,bh]=e.box,[sx,sy,sw,sh]=e.sign,base=symmetric(crop('landmarks',1,540)),k=base.width/bw,W=1.86,H=W*bh/bw,GD=.2,rimG=sides(base,W,H,GD),rimM=basic({vertexColors:true,side:THREE.DoubleSide});
  const nm=s=>s.replace(/ [一二三]丁目/,'').replace('人文学（総合）','人文学');
+ gateArt=(front,rear)=>{const pic=n=>basic({map:tex(canvas(base.width,base.height,g=>{g.drawImage(base,0,0);g.textAlign='center';g.fillStyle='#252945';const z=fit(g,n,sw*k*.94,40);g.fillText(n,(sx+sw/2-bx)*k,(sy+sh/2-by)*k+z*.36)})),alphaTest:.4}),o=new THREE.Group(),ge=new THREE.PlaneGeometry(W,H).translate(0,H/2,0),a=new THREE.Mesh(ge,pic(front)),b=new THREE.Mesh(ge,pic(rear)),e=new THREE.Mesh(rimG,rimM);b.rotation.y=Math.PI;a.position.z=GD/2;b.position.z=-GD/2;e.position.z=GD/2;o.add(a,b,e);return o};
  for(const s of DATA.streets){if(!s.dir)continue;const p=s.name.split(' → ').map(nm),ends=[[s.x,s.y+s.dir*.5,p[0]]];if(s.inner)ends.push([s.x,s.y+s.dir*(s.len+.5),p.at(-1)]);
   for(const[x,y,n]of ends){const c=canvas(base.width,base.height,g=>{g.drawImage(base,0,0);g.textAlign='center';g.fillStyle='#252945';const z=fit(g,n,sw*k*.94,40);g.fillText(n,(sx+sw/2-bx)*k,(sy+sh/2-by)*k+z*.36)});
    const m=basic({map:tex(c),alphaTest:.4}),o=new THREE.Group(),ge=new THREE.PlaneGeometry(W,H).translate(0,H/2,0);const a=new THREE.Mesh(ge,m),b=new THREE.Mesh(ge,m);b.rotation.y=Math.PI;a.position.z=GD/2;b.position.z=-GD/2;const e=new THREE.Mesh(rimG,rimM);e.position.z=GD/2;o.add(a,b,e);o.position.set(x,0,-y);town.add(o);gates.push(o)}}}
@@ -190,14 +192,15 @@ async function buildRoom(s){await roomArt;for(const n of['r_floor','r_beam','r_p
 const hints=createHints({DATA,CON,G,U,shops,topic,signs:[...signs]}),masks=new Map();let hint=null;
 // 絵の透明なところは、触れていないことにする
 const solid=(m,uv)=>{let d=masks.get(m);if(!d){const c=canvas(48,48,g=>g.drawImage(m.map.image,0,0,48,48));masks.set(m,d=c.getContext('2d').getImageData(0,0,48,48).data)}return d[(clamp((1-uv.y)*48|0,0,47)*48+clamp(uv.x*48|0,0,47))*4+3]>60};
+const walledTo=o=>{const dx=o.x-me.x,dy=o.y-me.y,n=Math.ceil(Math.hypot(dx,dy)/.1);for(let i=1;i<n;i++){const k=key(Math.round(me.x+dx*i/n),Math.round(me.y+dy*i/n));if(k!==key(o.x,o.y)&&buildAt.has(k))return true}return false};
 const walled=(x,y)=>{const dx=x-me.x,dy=y-me.y,n=Math.ceil(Math.hypot(dx,dy)/.1);for(let i=1;i<n-4;i++)if(buildAt.has(key(Math.round(me.x+dx*i/n),Math.round(me.y+dy*i/n))))return true;return false};
-const talkable=p=>p.visible&&hints.has(p.userData.n)&&Math.hypot(p.position.x-me.x,p.position.z+me.y)<(p.userData.h>1.5?14:6);
+const talkable=p=>p.visible&&(p.userData.say||hints.has(p.userData.n))&&Math.hypot(p.position.x-me.x,p.position.z+me.y)<(p.userData.h>1.5?14:6);
 const hitProp=()=>{if(inside||ride||busy)return null;return ray.intersectObjects(props.filter(talkable)).find(h=>solid(h.object.material,h.uv)&&!walled(h.object.position.x,-h.object.position.z))||null};
 // 押すキーを使う人には、正面の近くにある置物が答える
 const frontProp=()=>{const fx=-Math.sin(me.yaw),fy=Math.cos(me.yaw);let b=null,bd=1.9;for(const p of props){if(!talkable(p))continue;const x=p.position.x-me.x,y=-p.position.z-me.y,d=Math.hypot(x,y);if(d<bd&&(x*fx+y*fy)/d>.8&&!walled(p.position.x,-p.position.z)){b=p;bd=d}}return b};
 function hideHint(){if(!hint)return;hint.p.scale.y=hint.p.userData.h;hint=null;$('hint').hidden=true}
 function goShop(s){if(s===look)return enter(s);const p=route(Math.round(me.x),Math.round(me.y),(x,y)=>x===s.fx&&y===s.fy);if(p)auto={pts:p,face:s}}
-function tellProp(p){hideHint();const q=hints.tell(p.userData.n,p.position.x,-p.position.z);if(!q)return;const c=$('hint');c.replaceChildren(el('small',{textContent:q.t}),el('b',{textContent:q.h}),el('p',{textContent:q.p}));if(q.q)c.append(el('p',{textContent:q.q}));
+function tellProp(p){hideHint();const q=p.userData.say?p.userData.say():hints.tell(p.userData.n,p.position.x,-p.position.z);if(!q)return;const c=$('hint');c.replaceChildren(el('small',{textContent:q.t}),el('b',{textContent:q.h}),el('p',{textContent:q.p}));if(q.q)c.append(el('p',{textContent:q.q}));
  if(q.go)c.append(btn(q.far?'この店の前へ跳ぶ':'この店まで歩く',()=>{hideHint();q.far?jump(q.go):goShop(q.go)}));c.hidden=false;c.scrollTop=0;$('toast').hidden=true;hint={p,t:0,x:me.x,y:me.y};hintStep(0)}
 // 吹き出しを置物の上に置く。離れるか、画面から外れたら閉じる
 function hintStep(dt){if(!hint)return;const{p}=hint,c=$('hint');hint.t+=dt;const k=hint.t/.5;p.scale.y=p.userData.h*(k<1&&!calm?1+Math.sin(k*Math.PI*3)*.1*(1-k):1);
@@ -208,18 +211,18 @@ const keys=new Set(),stick={x:0,y:0,id:null},pad={f:0,t:0,s:0,b:[]};
 const KEY={ArrowUp:'f',KeyW:'f',ArrowDown:'b',KeyS:'b',ArrowLeft:'l',KeyA:'l',ArrowRight:'r',KeyD:'r',KeyQ:'sl',KeyE:'sr',ShiftLeft:'run',ShiftRight:'run'};
 const sheet=()=>[...document.querySelectorAll('.sheet')].find(s=>!s.hidden);
 const closeAll=()=>{if(!$('stall').hidden){$('stall').hidden=true;return true}const s=sheet();if(s){s.hidden=true;view.focus();return true}if(!$('item').hidden){$('item').hidden=true;return true}if(hint){hideHint();return true}return false};
-addEventListener('keydown',e=>{if(e.ctrlKey||e.metaKey||e.altKey)return;if(e.code==='Escape'){if(!closeAll()&&inside)leave();return}if(sheet())return;
+addEventListener('keydown',e=>{if(e.ctrlKey||e.metaKey||e.altKey)return;if(e.code==='Escape'){if(!closeAll()&&inside)leave();return}if(sheet())return;if(!$('stall').hidden){if(e.repeat||!KEY[e.code])return;$('stall').hidden=true;view.focus();caption()}
  if(e.code==='KeyM'){$('bmap').click();return}if(e.code==='KeyF'){if(!e.repeat&&(inside||dog.visible))touchDog();return}const k=KEY[e.code];if(k){e.preventDefault();keys.add(k);if(k!=='run')$('item').hidden=true;return}
  if(e.code==='Enter'&&inside&&!e.target.closest?.('button,a')){e.preventDefault();if(!e.repeat)toggleInfo();return}
  if((e.code==='Enter'||e.code==='Space')&&!e.target.closest?.('button,a')){e.preventDefault();if(!e.repeat)interact()}});
 addEventListener('keyup',e=>{const k=KEY[e.code];if(k)keys.delete(k)});addEventListener('blur',()=>{keys.clear();stick.x=stick.y=0});document.addEventListener('visibilitychange',()=>keys.clear());
 const touch=()=>document.body.classList.add('touch');if(matchMedia('(pointer:coarse)').matches)touch();addEventListener('touchstart',touch,{once:true,passive:true});
 {const s=$('stick'),n=s.firstElementChild,mv=e=>{const r=s.getBoundingClientRect(),dx=(e.clientX-r.left-r.width/2)/46,dy=(e.clientY-r.top-r.height/2)/46,l=Math.max(1,Math.hypot(dx,dy));stick.x=dx/l;stick.y=-dy/l;n.style.transform=`translate(${stick.x*40}px,${-stick.y*40}px)`};
- s.onpointerdown=e=>{stick.id=e.pointerId;s.setPointerCapture(e.pointerId);$('item').hidden=true;mv(e)};s.onpointermove=e=>{if(e.pointerId===stick.id)mv(e)};s.onpointerup=s.onpointercancel=()=>{stick.id=null;stick.x=stick.y=0;n.style.transform=''}}
+ s.onpointerdown=e=>{if(!$('stall').hidden){$('stall').hidden=true;caption()}stick.id=e.pointerId;s.setPointerCapture(e.pointerId);$('item').hidden=true;mv(e)};s.onpointermove=e=>{if(e.pointerId===stick.id)mv(e)};s.onpointerup=s.onpointercancel=()=>{stick.id=null;stick.x=stick.y=0;n.style.transform=''}}
 const dead=v=>Math.abs(v)<.18?0:(v-Math.sign(v)*.18)/.82;let rep=0;
 function pollPad(t){pad.f=pad.t=pad.s=0;let g;try{g=[...navigator.getGamepads()].find(p=>p&&p.connected)}catch{return}if(!g)return;
  pad.f=-dead(g.axes[1]||0);pad.t=dead(g.axes[0]||0);pad.look=dead(g.axes[2]||0);const b=g.buttons.map(q=>q.pressed),hit=i=>b[i]&&!pad.b[i];
- const s=sheet();if(s){const l=[...s.querySelectorAll('button')],row=s.id==='skip'?5:2,i=l.indexOf(document.activeElement);let mvx=(b[15]?1:0)-(b[14]?1:0)||Math.round(pad.t),mvy=(b[13]?1:0)-(b[12]?1:0)||-Math.round(pad.f);if((mvx||mvy)&&t>rep){rep=t+190;l[clamp(i<0?1:i+mvx+mvy*row,0,l.length-1)]?.focus()}if(hit(0))document.activeElement?.click();if(hit(1))closeAll();pad.f=pad.t=0}
+ const s=$('stall').hidden?sheet():$('stall');if(s){const l=[...s.querySelectorAll('button')],row=s.id==='skip'?5:2,i=l.indexOf(document.activeElement);let mvx=(b[15]?1:0)-(b[14]?1:0)||Math.round(pad.t),mvy=(b[13]?1:0)-(b[12]?1:0)||-Math.round(pad.f);if((mvx||mvy)&&t>rep){rep=t+190;l[clamp(i<0?1:i+mvx+mvy*row,0,l.length-1)]?.focus()}if(hit(0))document.activeElement?.click();if(hit(1))closeAll();pad.f=pad.t=0}
  else{if(b[12])pad.f=1;if(b[13])pad.f=-1;if(b[14])pad.t=-1;if(b[15])pad.t=1;if(pad.f||pad.t)$('item').hidden=true;if(hit(0))interact();if(hit(1)&&!closeAll()&&inside)leave();if(hit(2)){if(inside)toggleInfo();else $('bskip').click()};if(hit(3))$('bmap').click()}
  pad.b=b}
 const input=()=>{const k=n=>keys.has(n)?1:0;return{f:clamp(k('f')-k('b')+stick.y*1.05+pad.f,-1,1),t:clamp(k('r')-k('l')+Math.sign(stick.x)*Math.max(0,Math.abs(stick.x)-.22)*1.2+pad.t,-1,1),s:k('sr')-k('sl'),run:k('run')}};
@@ -235,7 +238,8 @@ cv.onpointerup=e=>{const d=drag;drag=null;if(!d||d.m>8||busy)return;aim(e);
  if(inside){const h=ray.intersectObjects(inside.items.filter(o=>o.visible))[0];if(h)pick(h.object);else $('item').hidden=true;return}
  if(ride)return;const hp=hitProp();const o=ray.ray.origin,v=ray.ray.direction;let hit=null,hd=12;for(const s of builds){const[x,y]=frontPos(s),n=DIR[s.f],den=v.x*n[0]-v.z*n[1];if(den>=0)continue;const k=((x-o.x)*n[0]+(-y-o.z)*-n[1])/den;if(k<=0||k>hd)continue;const px=o.x+v.x*k,pz=o.z+v.z*k,py=o.y+v.y*k,l=Math.abs((px-x)*n[1])+Math.abs((pz+y)*n[0]);if(l<.5&&py>0&&py<1.05){hit=s;hd=k}}
  if(hp&&(!hit||hp.distance<hd)){tellProp(hp.object);return}
- hideHint();if(hit)goShop(hit)};
+ hideHint();if(!hit&&below()){const h=ray.intersectObjects(cellar.stalls.filter(o=>Math.hypot(o.x-me.x,o.y-me.y)<9).flatMap(o=>o.parts))[0],o=h?.object.userData.stall;if(o&&!walledTo(o)){if(o===look)enter(o);else{const p=route(Math.round(me.x),Math.round(me.y),(x,y)=>x===o.x&&Math.abs(y-o.y)===1);if(p)auto={pts:p,face:o}}}return}
+ if(hit)goShop(hit)};
 // ---- 歩く
 const M=.17,open=(x,y)=>path.has(key(Math.round(x),Math.round(y)))&&path.get(key(Math.round(x),Math.round(y)))!=='stairs';
 const ok=(x,y)=>open(x-M,y-M)&&open(x+M,y-M)&&open(x-M,y+M)&&open(x+M,y+M)&&Math.hypot(x-fount[0],y-fount[1])>.42;
@@ -255,10 +259,14 @@ function walk(dt){const i=input(),mv=Math.abs(i.f)>.05||Math.abs(i.s)>.05;
  speed=mv?m/dt:0;const want=Math.hypot(dx,dy);
  if(mv&&Math.abs(i.t)<.12&&!drag&&!pad.look&&performance.now()-(me.free||0)>500){const ax=Math.round(me.yaw/(Math.PI/2))*Math.PI/2,a=ax-me.yaw;if(Math.abs(a)<.4&&(!look||m>want*.5)){me.yaw+=a*Math.min(1,dt*2.6);const cx=Math.round(me.x),cy=Math.round(me.y),ns=Math.abs(Math.cos(ax))>.5;const wide=ns?path.has(key(cx+1,cy))||path.has(key(cx-1,cy)):path.has(key(cx,cy+1))||path.has(key(cx,cy-1));if(!wide){const e=(ns?cx-me.x:cy-me.y)*Math.min(1,dt*1.6);if(ns){if(ok(me.x+e,me.y))me.x+=e}else if(ok(me.x,me.y+e))me.y+=e}}me.pitch*=1-Math.min(1,dt*2)}
  i.block=i.f>.4&&m<want*.45;return i}
-function findLook(){let b=null,ba=.62;const fx=-Math.sin(me.yaw),fy=Math.cos(me.yaw);for(const s of builds){if(Math.abs(s.fx-me.x)>1.1||Math.abs(s.fy-me.y)>1.1)continue;const[x,y]=frontPos(s),n=DIR[s.f];if((me.x-x)*n[0]+(me.y-y)*n[1]<.1||-(fx*n[0]+fy*n[1])<.72)continue;const d=Math.hypot(x-me.x,y-me.y),a=Math.abs(angle(Math.atan2(-(x-me.x),y-me.y)-me.yaw));if(d<1.35&&a<ba){ba=a;b=s}}return b}
+function findLook(){let b=null,ba=.62;const fx=-Math.sin(me.yaw),fy=Math.cos(me.yaw);for(const s of builds){if(Math.abs(s.fx-me.x)>1.1||Math.abs(s.fy-me.y)>1.1)continue;const[x,y]=frontPos(s),n=DIR[s.f];if((me.x-x)*n[0]+(me.y-y)*n[1]<.1||-(fx*n[0]+fy*n[1])<.72)continue;const d=Math.hypot(x-me.x,y-me.y),a=Math.abs(angle(Math.atan2(-(x-me.x),y-me.y)-me.yaw));if(d<1.35&&a<ba){ba=a;b=s}}if(b)return b;
+ // 階段と、地下街の屋台
+ const cx=Math.round(me.x),cy=Math.round(me.y);for(const[i,j]of DIR){const x=cx+i,y=cy+j;if(fx*i+fy*j<.8)continue;if(path.get(key(x,y))==='stairs')return stairs.get(key(x,y))||(stairs.set(key(x,y),{special:'stairs',up:below(),x,y,fx:cx,fy:cy,name:below()?'地上への階段':'地下街への階段'}),stairs.get(key(x,y)));if(below()){const o=cellar.stalls.find(o=>o.x===x&&o.y===y);if(o)return o}}
+ return null}
+const stairs=new Map();
 // ---- 店に入る・出る
 const fade=async(on)=>{$('fade').style.opacity=on?1:0;await sleep(calm?30:230)};
-async function enter(s){if(busy||inside)return;if(s.special){if(s.special==='station')toast('散策の出発点の駅です。');return}busy=true;auto=null;$('cap').hidden=true;$('guide').hidden=true;keys.delete('f');const[x,y]=frontPos(s),a={x:me.x,y:me.y,yaw:me.yaw},ty=me.yaw+angle(yawTo(x,y)-me.yaw),t0=performance.now();
+async function enter(s){if(busy||inside)return;if(s.special){if(s.special==='station')toast('散策の出発点の駅です。');else if(s.special==='stairs')await(s.up?climb(s):descend(s));else if(s.special==='stall'){push=-.4;showStall(s.s)}return}busy=true;auto=null;$('cap').hidden=true;$('guide').hidden=true;keys.delete('f');const[x,y]=frontPos(s),a={x:me.x,y:me.y,yaw:me.yaw},ty=me.yaw+angle(yawTo(x,y)-me.yaw),t0=performance.now();
  const on=fade(1);await new Promise(r=>{zoom=t=>{const k=Math.min(1,(t-t0)/(calm?30:260));me.x=a.x+(x-a.x)*.55*k;me.y=a.y+(y-a.y)*.55*k;me.yaw=a.yaw+(ty-a.yaw)*k;if(k>=1){zoom=null;r()}}});await on;me.x=a.x;me.y=a.y;
  if(!visited.has(s.i)){visited.add(s.i);if(s.ob&&!s.lan)lantern(s)}inside=null;drawInfo(s);size();inside=await buildRoom(s);push=-.5;look=null;save();caption();fade(0);busy=false}
 async function leave(){if(busy||!inside)return;busy=true;$('item').hidden=true;await fade(1);const s=inside.s;inside=null;drawInfo(null);size();me.x=s.fx;me.y=s.fy;const d=DIR[s.f];{const run=k=>{let n=0;while(n<30&&path.has(key(s.fx+DIR[k][0]*(n+1),s.fy+DIR[k][1]*(n+1))))n++;return n},a=(s.f+1)%4,b=(s.f+3)%4,k=run(a)>=run(b)?a:b;me.yaw=ride?Math.atan2(d[0],-d[1]):Math.atan2(-DIR[k][0],DIR[k][1])}me.pitch=0;me.free=performance.now();push=-.4;stream(20);look=null;lastLook=0;caption();await fade(0);busy=false;if(ride)ride.left=4}
@@ -282,23 +290,25 @@ function caption(){const at=inside?.s||ride?.stop||(look&&!look.special?look:nul
  if(inside){const s=inside.s;sm.textContent=`${U[s.u][1]} ${s.fac}`;b.textContent=s.dep;a.append(btn('学科情報を開く',toggleInfo),btn('店を出る',leave,'go'));c.hidden=infoOpen;c.classList.add('in');$('pname').textContent=s.dep;$('pdist').textContent='店の中。品物を押すと手に取れます';return}
  if(ride?.stop){const s=ride.stop;sm.textContent=`案内人 ${ride.n}/${ride.all}軒目`;b.textContent=`${U[s.u][1]}の${s.dep}に着きました。`;a.append(btn('店に入る',()=>enter(s),'go'),btn('次の店へ',()=>ride&&(ride.left=0)));c.hidden=false;return}
  if(!look||ride){c.hidden=true;return}
- if(look.special){sm.textContent=look.special==='station'?'散策の出発点':'関心から学びを探す';b.textContent=look.name;if(look.special==='fortune')a.append(el('a',{className:'go',href:'https://tofu77.github.io/univ-dept-browse/explore/',target:'_blank',rel:'noopener',textContent:'関心占いを開く'}))}
+ if(look.special==='stairs'){sm.textContent=look.up?'地上の街':'活かせる強みから探す';b.textContent=look.name;a.append(btn(look.up?'地上へ上がる':'地下街へ降りる',()=>look&&enter(look),'go'))}
+ else if(look.special==='stall'){sm.textContent=cellar.D.halls[look.s.hall].name;b.textContent=look.name;a.append(btn('屋台をのぞく',()=>look&&enter(look),'go'))}
+ else if(look.special){sm.textContent=look.special==='station'?'散策の出発点':'関心から学びを探す';b.textContent=look.name;if(look.special==='fortune')a.append(el('a',{className:'go',href:'https://tofu77.github.io/univ-dept-browse/explore/',target:'_blank',rel:'noopener',textContent:'関心占いを開く'}))}
  else{sm.textContent=`${U[look.u][1]} ${look.fac}`;b.textContent=look.dep;a.append(btn('店に入る',()=>look&&enter(look),'go'))}c.hidden=false}
 let lastCell='',lastLook=0,tt;
 function toast(s,ms=2800){$('toast').hidden=false;$('toast').firstChild.textContent=s;clearTimeout(tt);tt=setTimeout(()=>$('toast').hidden=true,ms)}
-function label(){const cx=Math.round(me.x),cy=Math.round(me.y),q=key(cx,cy);if(q===lastCell)return;lastCell=q;const k=path.get(q),n=distOf(cx,cy),g=G[n.g],_=zone=g[2],st=k==='street'||k==='pocket',onSt=cx===DATA.station[0]&&cy<-7&&cy>=DATA.station[1];
+function label(){const cx=Math.round(me.x),cy=Math.round(me.y),q=key(cx,cy);if(q===lastCell)return;lastCell=q;if(below()){zone='地下街';$('pname').textContent=cellar.hall(cx,cy).name;$('pdist').textContent='地下街';return}const k=path.get(q),n=distOf(cx,cy),g=G[n.g],_=zone=g[2],st=k==='street'||k==='pocket',onSt=cx===DATA.station[0]&&cy<-7&&cy>=DATA.station[1];
  $('pname').textContent=onSt?'駅前通り':st?g[1]:KIND[k];$('pdist').textContent=onSt?'散策の出発点':(k==='pocket'?'ひと息つく場所、':'')+(st?g[2]:g[2]+'のあたり');
- if(DIR.some(([a,b])=>path.get(key(cx+a,cy+b))==='stairs'))toast('この階段は地下道へ続きます。まだ工事中です。');else if(!ride&&DATA.balloons.some(([x,y])=>Math.abs(x-cx)+Math.abs(y-cy)<2))toast('気球の乗り場です。まだ準備中です。')}
+ if(!ride&&DATA.balloons.some(([x,y])=>Math.abs(x-cx)+Math.abs(y-cy)<2))toast('気球の乗り場です。まだ準備中です。')}
 // ---- 大学のスキップタイル
-const here=()=>inside?.s||(look&&!look.special?look:distOf(me.x,me.y)),tileUrl=[2,3].map(i=>`url(${crop('transport',i,200).toDataURL()})`);
-async function jump(s){busy=true;await fade(1);inside=null;drawInfo(null);size();$('item').hidden=true;me.x=s.fx;me.y=s.fy;me.yaw=yawTo(s.x,s.y);me.pitch=0;me.free=performance.now();push=-.4;auto=null;placeDog(dp,me);dogDir=null;stream(60);lastCell='';look=s;caption();await fade(0);busy=false;save()}
+const here=()=>inside?.s||(look&&!look.special?look:below()&&stairAt?distOf(stairAt[0],stairAt[1]):distOf(me.x,me.y)),tileUrl=[2,3].map(i=>`url(${crop('transport',i,200).toDataURL()})`);
+async function jump(s){const was=below();busy=true;await fade(1);inside=null;drawInfo(null);size();$('item').hidden=true;me.x=s.fx;me.y=s.fy;me.yaw=yawTo(s.x,s.y);me.pitch=0;me.free=performance.now();push=-.4;auto=null;placeDog(dp,me);dogDir=null;stream(60);lastCell='';if(was){label();snapSky();stairAt=null}look=s;caption();await fade(0);busy=false;save()}
 const HELP='光るタイルは、同じ分野の学科がある大学です。水色の枠は、近い内容を学ぶ学科がある大学です。踏むと、一番近い学科の店の前へ跳びます。';
 $('bskip').onclick=()=>{if(busy||ride)return;const s=here();$('sktitle').textContent=`${U[s.u][1]} ${s.dep}から跳ぶ`;$('skip-help').textContent=HELP;$('tiles').replaceChildren(...U.map((u,i)=>{if(i===s.u)return null;
   const best=l=>l.map(t=>[near(s,t),t]).sort((a,b)=>b[0]-a[0])[0],same=best(shops.filter(t=>t.u===i&&t.g===s.g)),any=best(shops.filter(t=>t.u===i)),hit=same||(any&&any[0]>0?any:null);
   const b=el('button',{textContent:short(i),className:same?'near':hit?'kin':'off',title:hit?hit[1].dep:''});b.style.backgroundImage=tileUrl[same?0:1];b.setAttribute('aria-label',u[1]+(hit?`、${hit[1].dep}へ`:'、近い学科はありません'));
   b.onclick=()=>{if(!hit){$('skip-help').textContent=u[1]+'には、近い内容を学ぶ学科がありません。';return}$('skip').hidden=true;view.focus();jump(hit[1])};return b}).filter(Boolean));keys.clear();$('skip').hidden=false};
 // ---- 人力車。店の前で待ち、入っている間は動かない
-$('bcart').onclick=()=>{if(busy)return;if(ride){endRide('車を降りました。ここからは歩いてどうぞ。');return}const cur=here().u;$('riders').replaceChildren(...[cur,...U.keys()].filter((u,i,a)=>a.indexOf(u)===i).map(u=>{const n=shops.filter(s=>s.u===u).length;const b=el('button',{textContent:`${U[u][1]}（${n}軒）`});b.onclick=async()=>{$('cart').hidden=true;view.focus();if(inside)await leave();const l=new Set(shops.filter(s=>s.u===u));ride={u,l,n:0,all:l.size,stop:null,left:0};look=null;$('bcart').textContent='車を降りる';$('bskip').disabled=true;$('bskip').style.opacity=.4;toast(`${U[u][1]}の${l.size}軒を回ります。`);nextRide()};return b}));keys.clear();$('cart').hidden=false};
+$('bcart').onclick=()=>{if(busy)return;if(ride){endRide('車を降りました。ここからは歩いてどうぞ。');return}const cur=here().u;$('riders').replaceChildren(...[cur,...U.keys()].filter((u,i,a)=>a.indexOf(u)===i).map(u=>{const n=shops.filter(s=>s.u===u).length;const b=el('button',{textContent:`${U[u][1]}（${n}軒）`});b.onclick=async()=>{$('cart').hidden=true;view.focus();if(inside)await leave();if(below())await climb();const l=new Set(shops.filter(s=>s.u===u));ride={u,l,n:0,all:l.size,stop:null,left:0};look=null;$('bcart').textContent='車を降りる';$('bskip').disabled=true;$('bskip').style.opacity=.4;toast(`${U[u][1]}の${l.size}軒を回ります。`);nextRide()};return b}));keys.clear();$('cart').hidden=false};
 function endRide(t){ride=null;auto=null;$('guide').hidden=true;$('bcart').textContent='人力車に乗る';$('bskip').disabled=false;$('bskip').style.opacity='';look=null;caption();toast(t)}
 function nextRide(){ride.stop=null;const g=new Map();for(const s of ride.l)if(!g.has(key(s.fx,s.fy)))g.set(key(s.fx,s.fy),s);if(!g.size)return endRide('ひと回りしました。ここからは歩いてどうぞ。');const p=route(Math.round(me.x),Math.round(me.y),(x,y)=>g.has(key(x,y))),e=p.at(-1),s=g.get(key(...e));ride.l.delete(s);ride.to=s;auto={pts:p,face:s};caption()}
 function rideStep(dt,i){if(ride.stop){$('guide').hidden=true;ride.left-=sheet()?0:dt;$('wait').firstElementChild.style.width=clamp(ride.left/7*100,0,100)+'%';push=i.f>.5?push+dt:0;if(push>.25){push=0;enter(ride.stop);return}if(ride.left<=0)nextRide()}
@@ -311,9 +321,23 @@ function drawMap(){const g=mc.getContext('2d'),q=(c,x,y,p=0)=>{g.fillStyle=c;g.f
  const s=inside?.s,px=s?s.x:me.x,py=s?s.y:me.y;g.save();g.translate((px-MX+.5)*MP,(MY-py+.5)*MP);g.rotate(-me.yaw);g.fillStyle='#a13567';g.strokeStyle='#fff';g.lineWidth=3;g.beginPath();g.moveTo(0,-17);g.lineTo(12,12);g.lineTo(0,5);g.lineTo(-12,12);g.closePath();g.fill();g.stroke();g.restore()}
 // 地下街の屋台の絵。窓に、いちばん多くの学科にある学びのアイコンを飾る
 const stallPic=async ks=>{const k=ks.find(k=>CON[k][2].some(c=>DATA.kicon[c])),ic=k==null?null:await conIcon(k),s=crop('landmarks',2,208);return canvas(s.width,s.height,(g,w,h)=>{g.fillStyle='#3a2a4a';g.fillRect(w*.15,h*.4,w*.7,h*.32);if(ic){g.imageSmoothingEnabled=false;g.drawImage(ic[0],ic[1],ic[2],ic[3],ic[3],w*.5-h*.16,h*.42,h*.32,h*.32)}g.drawImage(s,0,0)})};
-let townP=null;const drawTown=()=>townP??=drawUnder($('under'),$('stall'),{CON,STR,U,shops,stallPic,jump:s=>{$('map').hidden=true;view.focus();if(!busy){if(ride)endRide('車を降りました。');jump(s)}}}).catch(e=>{townP=null;$('under').textContent='地下街を読み込めませんでした。もう一度「地下」を押してください。';console.error(e)});
-const layer=down=>{const m=$('map');$('mup').setAttribute('aria-pressed',!down);$('mdown').setAttribute('aria-pressed',down);mc.hidden=down;$('under').hidden=!down;$('stall').hidden=true;if(down)drawTown();m.querySelector('p').textContent=down?'内容で束ねたカリキュラムの屋台です。隣り合う屋台は、間の絵の強みを共有します。強みを押すと、活かせる屋台が灯ります。':'道を押すと、そこへ移ります。白い店は、もう入った店です。'};
-$('mup').onclick=()=>layer(false);$('mdown').onclick=()=>layer(true);$('bmap').onclick=()=>{keys.clear();layer(false);drawMap();$('map').hidden=false};
+// 地下街。最初に使うときに読み、建てる
+let cellar=null,cellarP=null;const loadCellar=()=>cellarP??=(async()=>{const[D,brick]=await Promise.all([fetch('under.json').then(r=>r.json()),image('art/brick.webp')]);skies['地下街']=skyTex(await image('art/sky_under.webp'));
+ const c=await buildCellar(D,{town,basic,tex,canvas,crop,floor,T,path,buildAt,prop,props,gates,gateArt,STR,mix,wrap,fit,FONT,key,sides,symmetric,conIcon,CON,strIcon,image,brick});c.D=D;return cellar=c})().catch(e=>{cellarP=null;throw e});
+const below=()=>!!cellar&&!inside&&cellar.has(me.x,me.y);
+const showStall=(s,visit)=>{keys.clear();hideHint();$('cap').hidden=true;openStall($('stall'),s,{CON,STR,U,shops,visit,close:()=>{view.focus();caption()},jump:async q=>{$('map').hidden=true;view.focus();if(busy)return;if(ride)endRide('車を降りました。');await jump(q)}})};
+// 場面が大きく変わるときは、遠景と霞をすぐ切り替える
+const snapSky=()=>{const z=skies[zone]?zone:'中央広場';sky.material.map=skies[z];skyNow=z;skyNext=null;sky2.visible=false;town.fog.color.copy(TINT[zone])};
+let stairAt=null;
+async function moveTo(x,y,yaw){const was=below();me.x=x;me.y=y;me.yaw=yaw;me.pitch=0;me.free=performance.now();push=-.6;auto=null;look=null;placeDog(dp,me);dogDir=null;stream(60);lastCell='';label();if(was!==below())snapSky()}
+async function descend(s){if(busy)return;busy=true;await fade(1);try{await loadCellar();const d=cellar.down(s.x,s.y);stairAt=[s.x,s.y,Math.round(me.x),Math.round(me.y)];const[x,y]=d.to;await moveTo(x,y,Math.atan2(d.stair[0]-x>0?1:d.stair[0]-x<0?-1:0,y-d.stair[1]));caption();toast('地下街です。間に下がる札は、隣どうしの屋台に共通する強みです。',4600)}catch(e){console.error(e);toast('地下街を読み込めませんでした。もう一度お試しください。')}await fade(0);busy=false;save()}
+async function climb(s){if(busy&&s)return;busy=true;await fade(1);const u=s?cellar.up(s.x,s.y):stairAt||[26,26],n=DIR.map(([a,b])=>[u[0]+a,u[1]+b]).filter(([x,y])=>path.has(key(x,y))&&path.get(key(x,y))!=='stairs')[0];stairAt=null;await moveTo(n[0],n[1],Math.atan2(u[0]-n[0],n[1]-u[1]));caption();await fade(0);busy=false;save()}
+const visitStall=async o=>{busy=true;await fade(1);if(inside){inside=null;drawInfo(null);size()}$('item').hidden=true;if(!below())stairAt=null;await moveTo(o.x,o.y-1,0);caption();await fade(0);busy=false};
+const drawTown=async()=>{const b=$('under');try{await loadCellar()}catch(e){b.textContent='地下街を読み込めませんでした。もう一度「地下」を押してください。';console.error(e);return}
+ const D=cellar.D;if(!b.children.length)drawUnder(b,D,{STR,stallPic,open:s=>showStall(s,ride?null:async()=>{$('map').hidden=true;view.focus();if(!busy)await visitStall(cellar.stalls[D.stalls.indexOf(s)])})});
+ const n=below()?cellar.stalls.map(o=>[Math.hypot(o.x-me.x,o.y-me.y),o]).sort((a,b)=>a[0]-b[0])[0][1]:null;b.querySelectorAll('.stall').forEach(e=>{const on=e.dataset.name===n?.name;e.classList.toggle('now',on);if(on){e.setAttribute('aria-current','location');e.scrollIntoView({block:'center'})}else e.removeAttribute('aria-current')})};
+const layer=down=>{const m=$('map');$('mup').setAttribute('aria-pressed',!down);$('mdown').setAttribute('aria-pressed',down);mc.hidden=down;$('under').hidden=!down;$('stall').hidden=true;if(down)drawTown();m.querySelector('p').textContent=down?'屋台を押すと、中身を見たり、そこへ行ったりできます。隣り合う屋台は、間の絵の強みを共有します。強みを押すと、活かせる屋台が灯ります。':'道を押すと、そこへ移ります。白い店は、もう入った店です。'};
+$('mup').onclick=()=>layer(false);$('mdown').onclick=()=>layer(true);$('bmap').onclick=()=>{keys.clear();$('map').hidden=false;drawMap();layer(below())};
 mc.onclick=async e=>{if(ride||busy)return;const r=mc.getBoundingClientRect(),x=(e.clientX-r.left)/r.width*mc.width/MP+MX-.5,y=MY+.5-(e.clientY-r.top)/r.height*mc.height/MP;const c=DATA.paths.filter(p=>p[2]!=='stairs').map(p=>[Math.hypot(p[0]-x,p[1]-y),p]).sort((a,b)=>a[0]-b[0])[0];if(c[0]>2)return;const[a,b]=c[1],d=DIR.find(([i,j])=>path.has(key(a+i,b+j)));$('map').hidden=true;view.focus();await jump({x:a+d[0],y:b+d[1],fx:a,fy:b,special:1});look=null;caption()};
 document.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>{b.closest('.sheet').hidden=true;view.focus()});
 // ---- 毎フレーム
@@ -323,7 +347,7 @@ let bobT=0;
 function size(){const w=view.clientWidth,h=view.clientHeight;R.setPixelRatio(Math.min(devicePixelRatio,quality));R.setSize(w,h,false);cam.aspect=w/h;cam.fov=clamp(2*Math.atan(Math.tan(31*Math.PI/180)/cam.aspect)*180/Math.PI,56,86);cam.updateProjectionMatrix()}
 new ResizeObserver(size).observe(view);size();
 // 界隈ごとの霞の色と遠景
-const TINT={'ことばと歴史':['#ffe2c8','#8a4f7a'],'人と表現':['#ffd6f4','#8a4596'],'計算とものづくり':['#c9d2ff','#4f4a9a'],'自然の法則':['#b9dcff','#3f5a9c'],'いのちと環境':['#e2ffd6','#5f5f94'],'社会のしくみ':['#ffe9b8','#94546a'],'中央広場':['#ffffff','#6a3f8e']};for(const k in TINT)TINT[k]=new THREE.Color(TINT[k][1]);let zone='中央広場';
+const TINT={'ことばと歴史':['#ffe2c8','#8a4f7a'],'人と表現':['#ffd6f4','#8a4596'],'計算とものづくり':['#c9d2ff','#4f4a9a'],'自然の法則':['#b9dcff','#3f5a9c'],'いのちと環境':['#e2ffd6','#5f5f94'],'社会のしくみ':['#ffe9b8','#94546a'],'中央広場':['#ffffff','#6a3f8e'],'地下街':['#ffffff','#2c1c46']};for(const k in TINT)TINT[k]=new THREE.Color(TINT[k][1]);let zone='中央広場';
 function skyStep(dt){town.fog.color.lerp(TINT[zone],Math.min(1,dt*.9));if(skyNext){sky2.material.opacity=Math.min(1,sky2.material.opacity+dt/(calm?.1:1.6));if(sky2.material.opacity>=1){sky.material.map=sky2.material.map;skyNow=skyNext;skyNext=null;sky2.visible=false}return}
  if(zone===skyNow)return;const t=skies[zone];if(t===undefined){const z=zone;skies[z]=null;image(`art/sky_${PAPER[z]}.webp`).then(i=>skies[z]=skyTex(i)).catch(()=>{})}else if(t){skyNext=zone;sky2.material.map=t;sky2.material.opacity=0;sky2.visible=true}}
 function dogStep(dt,t){stepDog(dp,me,speed,!!look,open,dt);const v=dogView(dp,me.x,me.y,dogDir),a=Math.abs(v),side=v<0?1:0,f=dp.step|0,on=dp.moving||dp.turning||dp.v>.2;
@@ -333,7 +357,7 @@ function dogStep(dt,t){stepDog(dp,me,speed,!!look,open,dt);const v=dogView(dp,me
  else m=dogA[[0,0,4,8,8][a]+(on?f%4:0)][side];
  const p=petStep(dt,{x:dp.x,z:-dp.y},.24);if(p){m=dogA[p.f][0];dogWide=1;dp.idle=.4}
  dog.material=m;dog.scale.set(.24*dogWide,.24,1);dog.position.set(dp.x,p?.y||0,-dp.y);dog.visible=!ride&&Math.hypot(dp.x-me.x,dp.y-me.y)>.3}
-function tick(dt,t){pollPad(t);zoom?.(t);const stop=busy||!!sheet();
+function tick(dt,t){pollPad(t);zoom?.(t);const stop=busy||!!sheet()||!$('stall').hidden;
  if(!stop){if(inside)walkRoom(dt);else{const i=walk(dt);if(ride)rideStep(dt,i);else{const l=findLook();if(l!==look){look=l;caption()}push=look&&i.block?push+dt:Math.min(push+dt,0);if(push>.22&&look){push=0;enter(look)}}}}else speed=0;
  bobT+=dt*speed*7;const bob=calm?0:Math.sin(bobT)*.006*Math.min(1,speed);
  if(inside){seatDog(inside);const g=inside.dog,p=petStep(dt,{x:g.position.x,y:dogY,z:g.position.z},.5);g.material=dogA[p?p.f:12][0];g.position.y=dogY+(p?.y||0);cam.position.set(inside.x,1.32+bob*2,inside.z);cam.rotation.set(inside.pitch,inside.yaw,0);R.render(room,cam);hintStep(dt);return}
@@ -343,6 +367,6 @@ function tick(dt,t){pollPad(t);zoom?.(t);const stop=busy||!!sheet();
 stream(90);label();caption();tick(.016,performance.now());$('load').remove();view.focus();
 toast(matchMedia('(pointer:coarse)').matches?'左下のスティックで歩きます。画面をなぞると見回せます。':'矢印キーかWASDを押している間、歩きます。画面をなぞると見回せます。',5200);
 let last=performance.now();R.setAnimationLoop(t=>{const raw=t-last;last=t;if(raw>40&&raw<400&&!busy){if(++slow>45&&quality>1){quality=quality>1.5?1.5:1;slow=0;size()}}else slow=Math.max(0,slow-1);tick(Math.min(.05,Math.max(.001,raw/1000)),t)});
-window.__walk={propAt:p=>{const v=p.position.clone();v.y+=p.userData.h*.35;v.project(cam);return[(v.x+1)/2*cv.clientWidth,(1-v.y)/2*cv.clientHeight,v.z]},hints,props,tellProp,pet,dp,dogAt:()=>{const v=(inside?inside.dog:dog).position.clone();v.y+=inside?.2:.1;v.project(cam);return[(v.x+1)/2*cv.clientWidth,(1-v.y)/2*cv.clientHeight]},toggleInfo,me,shops,jump,enter,leave,look:()=>look,inside:()=>inside,ride:()=>ride,info:()=>R.info.render,pick,signs};
+window.__walk={path,below,loadCellar,descend,climb,cellar:()=>cellar,zone:()=>[zone,skyNow],propAt:p=>{const v=p.position.clone();v.y+=p.userData.h*.35;v.project(cam);return[(v.x+1)/2*cv.clientWidth,(1-v.y)/2*cv.clientHeight,v.z]},hints,props,tellProp,pet,dp,dogAt:()=>{const v=(inside?inside.dog:dog).position.clone();v.y+=inside?.2:.1;v.project(cam);return[(v.x+1)/2*cv.clientWidth,(1-v.y)/2*cv.clientHeight]},toggleInfo,me,shops,jump,enter,leave,look:()=>look,inside:()=>inside,ride:()=>ride,info:()=>R.info.render,pick,signs};
 }
 main().catch(e=>{const m=$('loadmsg');if(m)m.textContent='街を開けませんでした。ページを読み込み直してください。（'+e.message+'）';throw e});

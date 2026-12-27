@@ -68,7 +68,7 @@ body:not(.touch) #cap.in{margin:0;max-width:300px}
 .pick{display:flex;flex-wrap:wrap;gap:6px}.pick button{display:flex;align-items:center;gap:6px;font-size:14px;padding:2px 10px 2px 3px;background:#1f2233}.pick img{width:36px;height:36px;border-radius:50%}.pick button[aria-pressed=true]{background:var(--cream);color:var(--ink)}
 .stalls{display:grid;grid-template-columns:minmax(0,1fr) 34px minmax(0,1fr) 34px minmax(0,1fr) 34px minmax(0,1fr);grid-template-rows:auto 34px auto 34px auto;margin-top:14px;align-items:center}
 .stall{background:none;padding:0;display:flex;flex-direction:column;align-items:center;border-radius:6px;transition:opacity .15s}.stall canvas{width:100%;max-width:104px;height:auto}
-.stall span{background:var(--paper);color:var(--ink);border:2px solid var(--ink);border-radius:4px;font-size:14px;line-height:1.2;font-weight:700;padding:3px 5px;width:100%;min-height:42px;display:grid;place-items:center;text-wrap:balance;word-break:auto-phrase}
+.stall span{background:var(--paper);color:var(--ink);border:2px solid var(--ink);border-radius:4px;font-size:14px;line-height:1.2;font-weight:700;padding:3px 5px;width:100%;min-height:42px;display:grid;place-items:center;text-wrap:balance;word-break:auto-phrase;overflow-wrap:anywhere}
 .stalls i{place-self:center;display:grid;place-items:center;position:relative;width:100%;height:100%}.stalls i::before{content:"";position:absolute;background:#d9cf9188}.stalls .h::before{left:0;right:0;height:6px}.stalls .v::before{top:0;bottom:0;width:6px}.stalls i img{position:relative;width:30px;height:30px;border-radius:50%;border:2px solid var(--cream)}
 .lit .stall:not(.on){opacity:.28}.lit .stalls i{opacity:.2}.stall.on span{background:var(--cream)}
 #stall{position:absolute;left:0;right:0;bottom:0;max-width:640px;max-height:72%;margin:0 auto;overflow:auto;z-index:7;background:var(--paper);color:var(--ink);border-radius:12px 12px 0 0;padding:12px 16px 18px;touch-action:pan-y}
@@ -76,3 +76,5 @@ body:not(.touch) #cap.in{margin:0;max-width:300px}
 .has{display:flex;flex-wrap:wrap;gap:4px 14px;margin:8px 0 12px;font-size:14px}.has span{display:flex;align-items:center;gap:6px}.has img{width:32px;height:32px;border-radius:50%}
 @media(max-width:899px){#under{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:480px){.stalls{grid-template-columns:minmax(0,1fr) 22px minmax(0,1fr) 22px minmax(0,1fr) 22px minmax(0,1fr)}.hall{padding:0 6px 12px}.hall h3{margin:0 -6px 10px}.stall span{font-size:12px;padding:3px 2px}.stalls i img{width:24px;height:24px}}
+.stall.now span{outline:4px solid var(--rose);outline-offset:1px}.stall.now span::after{content:"いまここ";color:var(--rose);font-size:12px}
+#stall header{position:sticky;top:-12px;background:var(--paper);padding:8px 0;z-index:1}#stall header button{padding:6px 10px;font-size:14px}

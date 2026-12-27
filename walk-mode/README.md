@@ -11,7 +11,7 @@
 | [layout/town-map.png](layout/town-map.png) | 街の配置図 |
 | [layout/bundles.py](layout/bundles.py) | 地下街の屋台の束ね方と並び（結果は `under-layout.json`）。強みの4つの群は `under_groups.py` |
 | layout/ | 全店の座標 `town-layout.json` と、配置を作るスクリプト |
-| prototype/ | 歩ける試作。`walk.js`=街と店内、`info.js`=学科情報の枠、`under.js`=地下街の地図、`hints.js`=置物の短い話、`dog.js`=犬の動き（assets/mascot/dog からの写し）、`thick.js`=絵の厚み、`build_data.py`=データと画像を用意 |
+| prototype/ | 歩ける試作。`walk.js`=街と店内、`info.js`=学科情報の枠、`cellar.js`=歩ける地下街、`under.js`=地下街の地図と屋台の中身、`hints.js`=置物の短い話、`dog.js`=犬の動き（assets/mascot/dog からの写し）、`thick.js`=絵の厚み、`build_data.py`=データと画像を用意 |
 | assets/raw/ | 受け取った素材の原本。依頼書のファイル名のまま入れ、加工しない |
 | assets/prepare.py | 原本を切り分け、看板の位置を探し、縮小して assets/ready/ に書く |
 | assets/ready/ | 加工済みの素材と、位置の一覧 `sprites.json`（自動生成） |
