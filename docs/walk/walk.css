@@ -115,3 +115,7 @@ body:not(.touch) #cap.in{margin:0;max-width:300px}
 .pick button{padding:1px 8px 1px 2px}.pick img{width:28px;height:28px}.has{font-size:13px;gap:3px 10px;margin:5px 0 8px}.has img{width:26px;height:26px}
 #hint{padding:7px 11px 9px}#hint small{font-size:12px}#hint b{font-size:15px}#hint p{font-size:14px}#hint button{margin-top:7px}
 }
+/* 地下の屋台の中身も、学科カードと同じ暗い配色 */
+#stall{--paper:#1f2233;--card:#2b2f48;--line:#3b3f5e;color:#e4e3d8;color-scheme:dark;border-top:1px solid var(--line)}
+#stall button{background:var(--line)}#stall .say{background:var(--card);border:1px solid var(--line)}
+#stall .chips .more{background:none;color:#e4e3d8;border:1px solid #848fa1}#stall .back{background:none;color:#b3bac9}
