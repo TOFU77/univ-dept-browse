@@ -43,7 +43,7 @@ t(X(-3),yb+75,'1マス=1歩=約5m。26校・608学科の実データで配置。
 o.append('</svg>'); open('/tmp/town-map.svg','w').write(''.join(o))
 W,H=X(x1+1),Y(y0-1)+150
 open('/tmp/town-map.js','w').write(f"const{{chromium}}=require('playwright');(async()=>{{const b=await chromium.launch();const p=await b.newPage({{viewport:{{width:{W},height:{H}}}}});await p.setContent('<body style=\"margin:0\">'+require('fs').readFileSync('/tmp/town-map.svg','utf8'));await p.screenshot({{path:'{HERE}/town-map.png'}});await b.close()}})()")
-json.dump(dict(cell_m=5,paths=[[x,y,k] for (x,y),k in path.items()],signs=[[list(s_[0]),s_[3][:3]] for s_ in SIGNS if s_[3]],balloons=[[round(a),round(b)] for a,b in sq]+[[31,-1]],tower=tower[:2],station=station,shops=[dict(x=x,y=y,facing=f,university=D[i]['university'],faculty=D[i]['faculty'],department=D[i]['department'],group=D[i]['group_id']) for (x,y),(i,f) in shops.items()]),open(HERE/'town-layout.json','w'),ensure_ascii=False)
+json.dump(dict(cell_m=5,paths=[[x,y,k] for (x,y),k in path.items()],signs=[[list(s_[0]),s_[3][:3]] for s_ in SIGNS if s_[3]],balloons=[[round(a),round(b)] for a,b in sq]+[[31,-1]],tower=tower[:2],streets=streets,station=station,shops=[dict(x=x,y=y,facing=f,university=D[i]['university'],faculty=D[i]['faculty'],department=D[i]['department'],group=D[i]['group_id']) for (x,y),(i,f) in shops.items()]),open(HERE/'town-layout.json','w'),ensure_ascii=False)
 print(C.Counter(path.values()))
 
 subprocess.run(['node','/tmp/town-map.js'],check=True)

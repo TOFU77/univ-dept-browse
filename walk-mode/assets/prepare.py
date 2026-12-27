@@ -1,0 +1,43 @@
+# raw/ の原本から ready/ の画像と、切り分け位置の一覧 sprites.json を作る。python3 walk-mode/assets/prepare.py
+import json, pathlib
+import numpy as np
+from PIL import Image
+H=pathlib.Path(__file__).resolve().parent; RAW,OUT=H/'raw',H/'ready'; OUT.mkdir(exist_ok=True)
+GRID=dict(facade_1=2,facade_2=2,facade_3=2,landmarks=2,transport=2,props=4,dog=4,guide_cart=4)
+M={}
+def board(p,need,x0,y0):   # 明るい無地が横に長く続く行をまとめて看板とみなす
+    ok=(p[...,3]>200)&(p[...,0]>205)&(p[...,1]>195)&(p[...,2]>150); L=[]
+    for y,r in enumerate(ok):
+        k=np.concatenate(([0],r,[0])); d=np.flatnonzero(np.diff(k)); s,e=d[::2],d[1::2]
+        if len(s) and (e-s).max()>=need: i=(e-s).argmax(); L.append((y,s[i],e[i]))
+    g=max(np.split(np.array(L),np.where(np.diff([l[0] for l in L])>2)[0]+1),key=len)
+    return [int(x0+np.median(g[:,1])),int(y0+g[0,0]),int(np.median(g[:,2]-g[:,1])),int(g[-1,0]-g[0,0]+1)]
+def cuts(al,k,c,ax):   # 升目の境目を、絵のない列（行）に寄せる
+    p=al.sum(ax); o=[0]
+    for i in range(1,k):
+        m=round(i*c); r=range(max(0,m-45),min(len(p),m+46)); o.append(min(r,key=lambda v:(p[v]>0,p[v],abs(v-m))))
+    return o+[len(p)]
+for n,k in GRID.items():
+    im=Image.open(RAW/f'{n}.png').convert('RGBA'); a=np.array(im); c=im.width/k; cells=[]; op=a[...,3]>40; Y=cuts(op,k,c,1)
+    for r in range(k):
+        X=cuts(op[Y[r]:Y[r+1]],k,c,0)
+        for q in range(k):
+            x0,y0,x1,y1=X[q],Y[r],X[q+1],Y[r+1]; al=a[y0:y1,x0:x1,3]>40
+            ys,xs=np.where(al); e=dict(cell=[x0,y0,x1-x0,y1-y0],box=[int(x0+xs.min()),int(y0+ys.min()),int(np.ptp(xs)+1),int(np.ptp(ys)+1)])
+            e['edge']=[int(al[:,0].sum()),int(al[:,-1].sum()),int(al[0].sum()),int(al[-1].sum())]
+            if n.startswith('facade') or (n=='landmarks' and len(cells) in(1,2)):   # 無地の看板の位置
+                e['sign']=board(a[y0:y1,x0:x1].astype(int),380 if n.startswith('facade') else 190,x0,y0)
+            cells.append(e)
+    M[n]=cells; im.save(OUT/f'{n}.webp',quality=90,method=4)
+def seamless(t,b=48):   # 端どうしを重ねて、並べたときの継ぎ目を消す
+    t=t.astype(float)
+    for _ in(0,1):
+        w=t.shape[1]; f=np.linspace(0,1,b)[None,:,None]; o=t[:,:w-b].copy(); o[:,:b]=t[:,:b]*f+t[:,w-b:]*(1-f); t=o.transpose(1,0,2)
+    return t.clip(0,255).astype('uint8')
+im=Image.open(RAW/'tiles.png').convert('RGB'); c=im.width//2
+for i,n in enumerate(('cobble','grass','slab','brick')):
+    t=np.array(im)[i//2*c+3:(i//2+1)*c-3,i%2*c+3:(i%2+1)*c-3]; Image.fromarray(seamless(t) if n in('cobble','grass') else t).resize((512,512),Image.LANCZOS).save(OUT/f'{n}.webp',quality=88,method=4)
+for n in('sky_town','sky_under'):
+    t=np.array(Image.open(RAW/f'{n}.png').convert('RGB')); print(n,'左右の端の差',np.abs(t[:,0].astype(int)-t[:,-1]).mean().round(1),'隣の列の差',np.abs(t[:,0].astype(int)-t[:,1]).mean().round(1)); Image.fromarray(t).save(OUT/f'{n}.webp',quality=88,method=4)
+json.dump(M,open(OUT/'sprites.json','w'),separators=(',',':'))
+for n,l in M.items(): print(n,[(e['box'][2:],e['edge'] if any(e['edge']) else '',e.get('sign')) for e in l])
