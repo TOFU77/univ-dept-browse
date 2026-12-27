@@ -4,6 +4,7 @@ import numpy as np
 from PIL import Image
 H=pathlib.Path(__file__).resolve().parent; RAW,OUT=H/'raw',H/'ready'; OUT.mkdir(exist_ok=True)
 GRID=dict(facade_1=2,facade_2=2,facade_3=2,landmarks=2,transport=2,props=4,dog=4,guide_cart=4)
+if (RAW/'dog_2.png').exists(): GRID['dog_2']=4   # 第2便で届く、斜めの歩きと立ち姿
 M={}
 def board(p,need,x0,y0):   # 明るい無地が横に長く続く行をまとめて看板とみなす
     ok=(p[...,3]>200)&(p[...,0]>205)&(p[...,1]>195)&(p[...,2]>150); L=[]
