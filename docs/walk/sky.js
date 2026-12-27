@@ -79,17 +79,16 @@ let off=0;function lens(){if(f)cam.setViewOffset(view.clientWidth,view.clientHei
 function ease(dt){const h=view.clientHeight,p=box.hidden||f.phase==='tower'?0:Math.min(box.offsetHeight,h*.6)/2-16;off+=(p-off)*Math.min(1,dt*(calm?20:3));lens()}
 function board(spot){f={phase:'fly',alt:.3,v:[0,0],from:{x:me.x,y:me.y,yaw:me.yaw},spot};me.x=spot[0]+.45;me.y=spot[1]+.2;me.pitch=0;ship.visible=shade.visible=grp.visible=true;nameAt(null);go(root)}
 // 塔に登る。tilt は地上での視線の上向き加減。地上の視線からつながるように、少しずつ高さと向きを変える
-function climb(x,y,eye,tilt){f={phase:'tower',node:root,k:0,to:1,x,y,eye,tilt:tilt+me.pitch,from:{x:me.x,y:me.y,yaw:me.yaw,pitch:me.pitch},seen:0};me.pitch=0;for(const t of tags)t.o.visible=false;tags=tags.filter(t=>{grp.remove(t.o);return false});light([]);nameAt({x,y});ship.visible=shade.visible=false;grp.visible=true;rail.visible=false;rail.position.set(x,0,-y);
+function climb(x,y,eye,tilt){f={phase:'tower',node:root,k:0,to:1,x,y,eye,flat:tilt,tilt:tilt+me.pitch,from:{x:me.x,y:me.y,yaw:me.yaw,pitch:me.pitch},seen:0};me.pitch=0;for(const t of tags)t.o.visible=false;tags=tags.filter(t=>{grp.remove(t.o);return false});light([]);nameAt({x,y});ship.visible=shade.visible=false;grp.visible=true;rail.visible=false;rail.position.set(x,0,-y);
  const h=el('header');h.append(el('div',{},el('small',{textContent:'画面をなぞると、街を見渡せます'}),el('b',{textContent:'展望塔'})),button('塔を降りる',leaveTower));box.replaceChildren(h);box.hidden=false}
-function leaveTower(){if(f?.phase!=='tower'||!f.to)return;f.to=0;f.k0=f.k;f.yaw1=me.yaw;box.hidden=true}
-const turn=a=>Math.atan2(Math.sin(a),Math.cos(a));
+function leaveTower(){if(f?.phase!=='tower'||!f.to)return;f.to=0;box.hidden=true;if(f.k===1){f.from={...cb.landing(me.yaw),pitch:0};f.tilt=f.flat}f.from.yaw=me.yaw} // 向いている方角のまま、その方角が開けた所へ降りる
 function tower(dt,i,look){f.k=clamp(f.k+(f.to?1:-1)*dt/(calm?.3:2.4),0,1);const ease=v=>{v=clamp(v,0,1);return v*v*(3-2*v)},e=ease(f.k/.75),g=ease((f.k-.6)/.4),q=f.from; // 塔の前をまっすぐ上がり、てっぺんを越えてから真上へ寄る
  rail.visible=g>.05;rail.position.y=HIGH-1.12-(1-g)*.8;
- if(f.to){me.yaw-=(i.t+(look||0))*dt*1.4;me.pitch=clamp(me.pitch+i.f*dt*.7,-.5,.6)}else{const r=f.k/(f.k0||1);me.yaw=q.yaw+turn(f.yaw1-q.yaw)*r*r*(3-2*r)}
+ if(f.to){me.yaw-=(i.t+(look||0))*dt*1.4;me.pitch=clamp(me.pitch+i.f*dt*.7,-.5,.6)}
  me.x=q.x+(f.x-q.x)*g;me.y=q.y+(f.y-q.y)*g;f.over=e>.95&&Math.hypot(f.x-me.x,f.y-me.y)<.45;const p=f.tilt+(DOWN+me.pitch-f.tilt)*e,h=f.eye+(HIGH-f.eye)*e;f.high=e;
  cam.rotation.set(p,me.yaw,0);cam.position.set(me.x,h,-me.y);
  // 正面に見えている通りの名前
- if((f.seen-=dt)<0){f.seen=.25;const d=p<-.2?Math.min(46,h/Math.tan(-p)):46,[a,b]=fwd(),s=distOf(me.x+a*d,me.y+b*d);f.note=e>.6?`正面は「${G[s.g][2]}」、${G[s.g][1]}の通り`:'';cb.note(f.note)}
+ if((f.seen-=dt)<0){f.seen=.25;const g=cb.front();f.note=e>.6?`正面は「${G[g][2]}」、${G[g][1]}の通り`:'';cb.note(f.note)}
  if(!f.to&&!f.k)cb.ground(q);return e}
 const down=(x,y,done)=>{f.phase='down';f.goal=[x,y];f.want=.5;f.done=done;box.hidden=true;for(const t of tags)t.o.visible=false};
 function land(s,c){light([s],s);down(s.fx,s.fy,()=>cb.land(s,c))}

@@ -1,6 +1,6 @@
 // 地下街。地上と同じ場面の遠く離れた所（OFF だけ北）に建て、歩き方も犬も地上と同じものを使う
 import * as THREE from 'three';
-import {HALL} from './under.js?v=0175b8629f';
+import {HALL} from './under.js?v=99dfa9df0f';
 const OFF=400,PX=3,HW=12,HH=9,W=HW*2+1,H=HH*2+1;           // 屋台の間隔、広間1つの幅と奥行き、全体（間に壁を1マス）
 const at=(x,y)=>[x+18,OFF+H-1-y];                          // 下書きの座標（左上が 0,0）から街の座標へ
 // 地上の階段 → 下書きでの位置と、降りた人が立つ場所
