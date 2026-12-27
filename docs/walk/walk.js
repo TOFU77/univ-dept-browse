@@ -1,12 +1,12 @@
 // 散策モードの試作。街（外）と店の中を別の場面として持ち、同じ操作で歩く
-import{createHints}from'./hints.js?v=97bf331f08';
-import{drawUnder,openStall}from'./under.js?v=97bf331f08';
-import{buildCellar}from'./cellar.js?v=97bf331f08';
-import{createSky}from'./sky.js?v=97bf331f08';
+import{createHints}from'./hints.js?v=734917b76a';
+import{drawUnder,openStall}from'./under.js?v=734917b76a';
+import{buildCellar}from'./cellar.js?v=734917b76a';
+import{createSky}from'./sky.js?v=734917b76a';
 import * as THREE from 'three';
-import {renderInfo} from './info.js?v=97bf331f08';
-import {createDog,placeDog,stepDog,dogView} from './dog.js?v=97bf331f08';
-import {sides,symmetric} from './thick.js?v=97bf331f08';
+import {renderInfo} from './info.js?v=734917b76a';
+import {createDog,placeDog,stepDog,dogView} from './dog.js?v=734917b76a';
+import {sides,symmetric} from './thick.js?v=734917b76a';
 const $=i=>document.getElementById(i), sleep=ms=>new Promise(r=>setTimeout(r,ms));
 const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const FONT='"Yu Gothic UI","Hiragino Sans","Noto Sans JP",sans-serif';
@@ -25,7 +25,7 @@ async function main(){
 let got=0;const ART=['facade_1','facade_2','facade_3','landmarks','props','dog','guide_cart','transport','cobble','grass','slab','sky_town','back','w_brick','w_plaster','w_stone','w_plank','w_slate','w_hedge','w_ivy'];
 const image=async u=>{const i=new Image();i.src=u;await i.decode();return i};
 const SP=await fetch('art/sprites.json').then(r=>r.json());
-const [DATA,...imgs]=await Promise.all([fetch('walk-data.json?v=97bf331f08').then(r=>r.json()),...ART.map(async n=>{const i=await image((n==='dog'?'../assets/mascot/dog/dog.webp':`art/${n}.webp`));$('loadmsg').textContent=`街を組み立てています。${++got}/${ART.length}`;return i})]);
+const [DATA,...imgs]=await Promise.all([fetch('walk-data.json?v=734917b76a').then(r=>r.json()),...ART.map(async n=>{const i=await image((n==='dog'?'../assets/mascot/dog/dog.webp':`art/${n}.webp`));$('loadmsg').textContent=`街を組み立てています。${++got}/${ART.length}`;return i})]);
 const IMG=Object.fromEntries(ART.map((n,i)=>[n,imgs[i]]));
 // 店内の絵は街を出したあとに読む
 const PAPER={'ことばと歴史':'kotoba','人と表現':'hyogen','計算とものづくり':'keisan','自然の法則':'shizen','いのちと環境':'inochi','社会のしくみ':'shakai','中央広場':'hiroba'};
@@ -278,7 +278,7 @@ function walkRoom(dt){const o=inside,i=input();o.yaw-=i.t*dt*1.9*(.45+.55*Math.a
  push=out?push+dt:Math.min(push+dt,0);if(push>.3){push=0;leave();return}
  ray.setFromCamera(new THREE.Vector2(0,0),cam);let b=null,ba=.3;for(const q of o.items){if(!q.visible)continue;const v=q.position.clone().sub(cam.position).normalize(),a=v.angleTo(ray.ray.direction);if(a<ba){ba=a;b=q}}
  if(b!==o.sel){if(o.sel)o.sel.scale.setScalar(1);o.sel=b;if(b)b.scale.setScalar(1.07)}}
-let infoOpen=true,details=null,panel=null;const detailP=fetch('walk-detail.json?v=97bf331f08').then(r=>r.json()).then(d=>details=d);detailP.catch(()=>{});
+let infoOpen=true,details=null,panel=null;const detailP=fetch('walk-detail.json?v=734917b76a').then(r=>r.json()).then(d=>details=d);detailP.catch(()=>{});
 function drawInfo(s){const c=$('info');panel=null;c.hidden=!s||!infoOpen;c.dataset.s=s?s.i:'';if(!s)return;const go=()=>{if(c.dataset.s!==String(s.i))return;panel=renderInfo(c,s,details[s.i],{uni:U[s.u],group:G[s.g],CON,STR,toStall,leave,close:toggleInfo,touch:document.body.classList.contains('touch')})};c.replaceChildren(el('p',{textContent:'学科の情報を読み込んでいます。'}));if(details)go();else detailP.then(go).catch(()=>c.replaceChildren(el('p',{textContent:'学科の情報を読み込めませんでした。'})))}
 function toggleInfo(){infoOpen=!infoOpen;$('item').hidden=true;if(inside){$('info').hidden=!infoOpen;size();caption()}view.focus()}
 function pick(o){const u=o.userData,c=$('item');if(!u.ic)return;if(infoOpen&&panel){panel.open(u);return}const ic=canvas(144,144,g=>{g.imageSmoothingEnabled=false;g.drawImage(u.ic[0],u.ic[1],u.ic[2],u.ic[3],u.ic[3],0,0,144,144)}),x=el('button',{textContent:'棚に戻す'});x.onclick=()=>{c.hidden=true;view.focus()};
@@ -290,14 +290,14 @@ function interact(){if(busy||sky3.on())return;if(!$('item').hidden){$('item').hi
 const KIND={prom:'回遊路',square:'小広場',forum:'中央広場',lane:'通りの奥の道',end:'通りの奥の道',alley:'裏道',stairs:'地下への階段'};
 const btn=(t,f,c='')=>{const b=el('button',{textContent:t,className:c});b.onclick=()=>{f();view.focus()};return b};
 function caption(){const at=inside?.s||ride?.stop||(look&&!look.special?look:null);$('bmain').href='../'+(at?'?dept='+encodeURIComponent([U[at.u][0],at.fac,at.dep].join('|')):'');const c=$('cap');c.classList.remove('in');const[sm,b]=c.children,a=$('acts');a.replaceChildren();$('wait').hidden=!(ride?.stop&&!inside);
- if(inside){const s=inside.s;sm.textContent=`${U[s.u][1]} ${s.fac}`;b.textContent=s.dep;a.append(btn('学科情報を開く',toggleInfo),btn('店を出る',leave,'go'));c.hidden=infoOpen;c.classList.add('in');$('pname').textContent=s.dep;$('pdist').textContent='店の中。品物を押すと手に取れます';return}
- if(ride?.stop){const s=ride.stop;sm.textContent=`案内人 ${ride.n}/${ride.all}軒目`;b.textContent=`${U[s.u][1]}の${s.dep}に着きました。`;a.append(btn('店に入る',()=>enter(s),'go'),btn('次の店へ',()=>ride&&(ride.left=0)));c.hidden=false;return}
+ if(inside){const s=inside.s;sm.textContent=`${U[s.u][1]} ${s.fac}`;b.textContent=s.dep;a.append(btn('学科情報を開く',toggleInfo),btn('店を出る',leave,'go big'));c.hidden=infoOpen;c.classList.add('in');$('pname').textContent=s.dep;$('pdist').textContent='店の中。品物を押すと手に取れます';return}
+ if(ride?.stop){const s=ride.stop;sm.textContent=`案内人 ${ride.n}/${ride.all}軒目`;b.textContent=`${U[s.u][1]}の${s.dep}に着きました。`;a.append(btn('店に入る',()=>enter(s),'go big'),btn('次の店へ',()=>ride&&(ride.left=0)));c.hidden=false;return}
  if(!look||ride){c.hidden=true;return}
  if(look.special==='stairs'){sm.textContent=look.up?'地上の街':'活かせる強みから探す';b.textContent=look.name;a.append(btn(look.up?'地上へ上がる':'地下街へ降りる',()=>look&&enter(look),'go'))}
  else if(look.special==='stall'){sm.textContent=cellar.D.halls[look.s.hall].name;b.textContent=look.name;a.append(btn('屋台をのぞく',()=>look&&enter(look),'go'))}
  else if(look.special==='balloon'){sm.textContent='研究分野の系統樹をたどる';b.textContent=look.name;a.append(btn('気球に乗る',()=>look&&enter(look),'go'))}
  else if(look.special){sm.textContent=look.special==='station'?'散策の出発点':'関心から学びを探す';b.textContent=look.name;if(look.special==='fortune')a.append(el('a',{className:'go',href:'../explore/',target:'_blank',rel:'noopener',textContent:'関心占いを開く'}))}
- else{sm.textContent=`${U[look.u][1]} ${look.fac}`;b.textContent=look.dep;a.append(btn('店に入る',()=>look&&enter(look),'go'))}c.hidden=false}
+ else{sm.textContent=`${U[look.u][1]} ${look.fac}`;b.textContent=look.dep;a.append(btn('店に入る',()=>look&&enter(look),'go big'))}c.hidden=false}
 let lastCell='',lastLook=0,tt;
 function toast(s,ms=2800){$('toast').hidden=false;$('toast').firstChild.textContent=s;clearTimeout(tt);tt=setTimeout(()=>$('toast').hidden=true,ms)}
 function label(){const cx=Math.round(me.x),cy=Math.round(me.y),q=key(cx,cy);if(q===lastCell)return;lastCell=q;if(sky3.on()){zone=G[distOf(cx,cy).g][2];$('pname').textContent=sky3.place();$('pdist').textContent='気球';return}if(below()){zone='地下街';$('pname').textContent=cellar.hall(cx,cy).name;$('pdist').textContent='地下街';return}const k=path.get(q),n=distOf(cx,cy),g=G[n.g],_=zone=g[2],st=k==='street'||k==='pocket',onSt=cx===DATA.station[0]&&cy<-7&&cy>=DATA.station[1];
@@ -352,7 +352,7 @@ const outOfShop=()=>{inside=null;drawInfo(null);size();$('item').hidden=true};
 // 屋台の前へ移る。k があれば、その学びを開いて見せる
 const visitStall=async(i,k)=>{if(busy)return;busy=true;await fade(1);try{await loadCellar();markUp();const o=cellar.stalls[i];if(inside)outOfShop();await moveTo(o.x,o.y-1,0);look=findLook();caption();if(k!=null)showStall(o.s,null,k)}catch(e){console.error(e);toast('地下街を読み込めませんでした。もう一度お試しください。')}await fade(0);busy=false;save()};
 // 学び → 屋台。店の中からも使うので、並びだけ先に読んでおく
-let stallOf=new Map();const bunchP=fetch('under.json?v=97bf331f08').then(r=>r.json()).then(D=>{D.stalls.forEach((s,i)=>s.cards.flat().forEach(k=>stallOf.set(k,i)));return D});bunchP.catch(()=>{});
+let stallOf=new Map();const bunchP=fetch('under.json?v=734917b76a').then(r=>r.json()).then(D=>{D.stalls.forEach((s,i)=>s.cards.flat().forEach(k=>stallOf.set(k,i)));return D});bunchP.catch(()=>{});
 const toStall=k=>{const i=stallOf.get(k);return i==null?null:{name:bunch.stalls[i].name,go:()=>{if(ride)endRide('車を降りました。');visitStall(i,k)}}};let bunch=null;bunchP.then(D=>bunch=D).catch(()=>{});
 const drawTown=async()=>{const b=$('under');try{await loadCellar()}catch(e){b.textContent='地下街を読み込めませんでした。もう一度「地下」を押してください。';console.error(e);return}
  const D=cellar.D;if(!b.children.length)drawUnder(b,D,{STR,stallPic,open:s=>showStall(s,ride||!below()?null:async()=>{$('map').hidden=true;view.focus();await visitStall(D.stalls.indexOf(s))})});

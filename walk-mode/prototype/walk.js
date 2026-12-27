@@ -290,14 +290,14 @@ function interact(){if(busy||sky3.on())return;if(!$('item').hidden){$('item').hi
 const KIND={prom:'回遊路',square:'小広場',forum:'中央広場',lane:'通りの奥の道',end:'通りの奥の道',alley:'裏道',stairs:'地下への階段'};
 const btn=(t,f,c='')=>{const b=el('button',{textContent:t,className:c});b.onclick=()=>{f();view.focus()};return b};
 function caption(){const at=inside?.s||ride?.stop||(look&&!look.special?look:null);$('bmain').href='https://tofu77.github.io/univ-dept-browse/'+(at?'?dept='+encodeURIComponent([U[at.u][0],at.fac,at.dep].join('|')):'');const c=$('cap');c.classList.remove('in');const[sm,b]=c.children,a=$('acts');a.replaceChildren();$('wait').hidden=!(ride?.stop&&!inside);
- if(inside){const s=inside.s;sm.textContent=`${U[s.u][1]} ${s.fac}`;b.textContent=s.dep;a.append(btn('学科情報を開く',toggleInfo),btn('店を出る',leave,'go'));c.hidden=infoOpen;c.classList.add('in');$('pname').textContent=s.dep;$('pdist').textContent='店の中。品物を押すと手に取れます';return}
- if(ride?.stop){const s=ride.stop;sm.textContent=`案内人 ${ride.n}/${ride.all}軒目`;b.textContent=`${U[s.u][1]}の${s.dep}に着きました。`;a.append(btn('店に入る',()=>enter(s),'go'),btn('次の店へ',()=>ride&&(ride.left=0)));c.hidden=false;return}
+ if(inside){const s=inside.s;sm.textContent=`${U[s.u][1]} ${s.fac}`;b.textContent=s.dep;a.append(btn('学科情報を開く',toggleInfo),btn('店を出る',leave,'go big'));c.hidden=infoOpen;c.classList.add('in');$('pname').textContent=s.dep;$('pdist').textContent='店の中。品物を押すと手に取れます';return}
+ if(ride?.stop){const s=ride.stop;sm.textContent=`案内人 ${ride.n}/${ride.all}軒目`;b.textContent=`${U[s.u][1]}の${s.dep}に着きました。`;a.append(btn('店に入る',()=>enter(s),'go big'),btn('次の店へ',()=>ride&&(ride.left=0)));c.hidden=false;return}
  if(!look||ride){c.hidden=true;return}
  if(look.special==='stairs'){sm.textContent=look.up?'地上の街':'活かせる強みから探す';b.textContent=look.name;a.append(btn(look.up?'地上へ上がる':'地下街へ降りる',()=>look&&enter(look),'go'))}
  else if(look.special==='stall'){sm.textContent=cellar.D.halls[look.s.hall].name;b.textContent=look.name;a.append(btn('屋台をのぞく',()=>look&&enter(look),'go'))}
  else if(look.special==='balloon'){sm.textContent='研究分野の系統樹をたどる';b.textContent=look.name;a.append(btn('気球に乗る',()=>look&&enter(look),'go'))}
  else if(look.special){sm.textContent=look.special==='station'?'散策の出発点':'関心から学びを探す';b.textContent=look.name;if(look.special==='fortune')a.append(el('a',{className:'go',href:'https://tofu77.github.io/univ-dept-browse/explore/',target:'_blank',rel:'noopener',textContent:'関心占いを開く'}))}
- else{sm.textContent=`${U[look.u][1]} ${look.fac}`;b.textContent=look.dep;a.append(btn('店に入る',()=>look&&enter(look),'go'))}c.hidden=false}
+ else{sm.textContent=`${U[look.u][1]} ${look.fac}`;b.textContent=look.dep;a.append(btn('店に入る',()=>look&&enter(look),'go big'))}c.hidden=false}
 let lastCell='',lastLook=0,tt;
 function toast(s,ms=2800){$('toast').hidden=false;$('toast').firstChild.textContent=s;clearTimeout(tt);tt=setTimeout(()=>$('toast').hidden=true,ms)}
 function label(){const cx=Math.round(me.x),cy=Math.round(me.y),q=key(cx,cy);if(q===lastCell)return;lastCell=q;if(sky3.on()){zone=G[distOf(cx,cy).g][2];$('pname').textContent=sky3.place();$('pdist').textContent='気球';return}if(below()){zone='地下街';$('pname').textContent=cellar.hall(cx,cy).name;$('pdist').textContent='地下街';return}const k=path.get(q),n=distOf(cx,cy),g=G[n.g],_=zone=g[2],st=k==='street'||k==='pocket',onSt=cx===DATA.station[0]&&cy<-7&&cy>=DATA.station[1];

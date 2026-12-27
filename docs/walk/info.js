@@ -39,7 +39,7 @@ export function renderInfo(root,s,d,{uni,group,CON,STR,toStall,leave,close,touch
  const ot=sec('大学と資料');if(d.unit_note)ot.append(el('p',{textContent:d.unit_note}));for(const r of d.reorg)ot.append(el('p',{textContent:`${r[0]??'年不明'} ${r[1]}: ${r[2]}`}));
  if(d.top10.length)ot.append(el('p',{textContent:'研究の全国上位10（科研費・大学全体）: '+d.top10.join('、')}));if(d.focus.length)ot.append(el('p',{textContent:'研究の重点（科研費・大学全体）: '+d.focus.join('、')}));
  for(const [u,t]of[[d.page,'学部の公式ページ'],[d.source,`カリキュラムの資料${d.year?`（${d.year}年度）`:''}`],['../?dept='+encodeURIComponent([uni[0],s.fac,s.dep].join('|')),'カタログで見る']])if(u)ot.append(el('p',{},src(u,t)));
- const x=el('button',{textContent:touch?'閉じる':'閉じる Enter'}),o=el('button',{textContent:'店を出る',className:'go'});x.onclick=close;o.onclick=leave;
+ const x=el('button',{textContent:touch?'閉じる':'閉じる Enter'}),o=el('button',{textContent:'店を出る',className:'go big'});x.onclick=close;o.onclick=leave;
  const head=el('header',{},el('h2',{},el('small',{textContent:`${uni[1]}（${d.type||''}） ${s.fac}`}),s.dep),x,o);
  root.replaceChildren(head,learn,num,ex,em,ot);root.scrollTop=0;
  return{open(u){const c=chips.find(c=>u.k!=null?c.k===u.k:c.t===u.t);if(!c)return;if(c.b.getAttribute('aria-expanded')!=='true')c.b.click();root.scrollTop+=c.b.getBoundingClientRect().top-root.getBoundingClientRect().top-head.offsetHeight-12}}}

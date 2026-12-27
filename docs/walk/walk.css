@@ -98,3 +98,20 @@ body:not(.touch) #cap.in{margin:0;max-width:300px}
 @media(max-width:759px),(orientation:portrait){#info{border-left:0;border-bottom:1px solid var(--line)}}
 /* 上下に分かれる画面では、学科カードを開いている間、店内側の見出しを出さない */
 @media(max-width:759px),(orientation:portrait){#info:not([hidden])~#view #place{display:none}#info:not([hidden])~#view #toast{top:10px}}
+/* スマートフォンでは、店の出入り（.big）のほかはボタンも見出しも小さくして、街と学科カードを広く見せる */
+@media(max-width:759px),(orientation:portrait){
+#place button,#acts button,#acts a,#info header button,#item button,#hint button,#fly button,#fly header button,#stall button,#stall header button,.sheet header button,#layer button,.pick button,#riders button{min-height:32px;padding:3px 10px;font-size:13px;line-height:1.35;border-radius:6px}
+#info .chips button,#stall .chips button{min-height:28px;padding:2px 8px;font-size:13px;line-height:1.35;border-radius:5px}
+#acts .big,#info header .big{min-height:42px;padding:6px 14px;font-size:15px;font-weight:700}
+#place{padding:4px 10px}#place b{font-size:15px}#place small{font-size:12px}#toast{top:52px}#toast span{font-size:13px;padding:5px 10px}
+#cap{padding:7px 10px 9px;right:8px;bottom:8px}.touch #cap{left:124px}#cap small{font-size:12px}#cap b{font-size:15px;margin:1px 0 6px}#acts{gap:6px;align-items:center}
+#stick{width:104px;height:104px;left:10px;bottom:10px}#stick i{left:28px;top:28px;width:42px;height:42px}
+#info>header{padding:5px 10px;gap:6px}#info h2{font-size:15px}#info h2 small{font-size:12px}#info section{padding:9px 12px 3px}#info h3{font-size:15px;margin-bottom:5px}#info h4{font-size:13px;margin:7px 0 4px}.chips{gap:5px}
+#info p,.say,.say p,#item p{font-size:14px}.say{padding:7px 10px}
+#item{padding:10px 12px}#item canvas{width:52px;height:52px}#item h2,#stall h2{font-size:16px}
+#fly{padding:0 10px 9px}#fly header{padding:6px 0 5px;gap:6px}#fly header b{font-size:15px}#fly header small{font-size:12px}#fly p{font-size:14px;margin-bottom:6px}#fly p b{font-size:15px}.kids{gap:5px}#fly .kids button{padding:2px 8px 2px 4px;gap:5px}#fly .kids button:not(:has(i)){padding-left:8px}.kids button small{font-size:12px}#fly i{zoom:.8125}
+.sheet{padding:8px 10px}.sheet h2{font-size:16px}.sheet p{font-size:13px}
+#stall{padding:8px 12px 12px}#stall header{top:-8px;padding:4px 0}
+.pick button{padding:1px 8px 1px 2px}.pick img{width:28px;height:28px}.has{font-size:13px;gap:3px 10px;margin:5px 0 8px}.has img{width:26px;height:26px}
+#hint{padding:7px 11px 9px}#hint small{font-size:12px}#hint b{font-size:15px}#hint p{font-size:14px}#hint button{margin-top:7px}
+}
