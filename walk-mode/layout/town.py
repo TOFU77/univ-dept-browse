@@ -38,19 +38,23 @@ def rows(segs,extra):  # 行ごとに [左,右] か None(ひと息つく場所)
     out=[];run=0
     for si,ids in enumerate(segs):
         q=list(ids)
-        if si: out.append(None);run=0
+        if si and len(out)+1 not in extra: out.append(None);run=0
         while q:
             if run>=PK or len(out)+1 in extra: out.append(None);run=0;continue
             out.append((q.pop(0),q.pop(0) if q else None));run+=1
     return out
-def district(name,x0,y0,dr,sts,inward):
-    n=len(sts); ex=[set() for _ in sts]
+ALLEY=[]     # 裏道が抜ける通り: (界隈, x, 手前の行のy, 奥の行のy, 分野)
+def district(name,x0,y0,dr,sts,al):
+    # al, al+1 行目は裏道のためのひと息つく場所。裏道は手前の行から入り、奥の行へずれて出る
+    n=len(sts); ex=[{al,al+1} for _ in sts]
     for _ in range(12):
-        E=[len(rows([s for _,s in st],ex[i]))+1 for i,st in enumerate(sts)]; ch=False
+        E=[len(rows([s for _,s in st],ex[i]))+1 for i,st in enumerate(sts)]
+        new=[{al,al+1} for _ in sts]
         for i in range(n-1):
             r=min(E[i],E[i+1]); j=i if E[i]>E[i+1] else i+1
-            if E[i]!=E[i+1] and r not in ex[j]: ex[j]={r}|{q for q in ex[j] if q!=r}; ch=True
-        if not ch: break
+            if E[i]!=E[i+1]: new[j].add(r)
+        if new==ex: break
+        ex=new
     R=[rows([s for _,s in st],ex[i]) for i,st in enumerate(sts)]; E=[len(r)+1 for r in R]
     for i,st in enumerate(sts):
         x=x0+2+4*i
@@ -61,6 +65,7 @@ def district(name,x0,y0,dr,sts,inward):
                 for s,dx,f in((r[0],-1,'E'),(r[1],1,'W')):
                     if s is not None: shop(x+dx,y,s,f)
         P(x,y0+dr*E[i],'end')
+        ALLEY.append((name,x,y0+dr*al,y0+dr*(al+1),st))
         streets.append(dict(name=' → '.join(a for a,_ in st),district=name,x=x,y=y0,dir=dr,len=E[i],inner=False))
     for i in range(n-1):
         r=min(E[i],E[i+1]); x=x0+2+4*i
@@ -109,22 +114,50 @@ ring=[r for r in ring if r[:2] not in path]; assert len(ring)==16,len(ring)
 tower=ring.pop(8)
 for (x,y,f),i in zip(ring,ORD['liberal-arts-interdisciplinary']): shop(x,y,i,f)
 streets.append(dict(name=N['liberal-arts-interdisciplinary'],district='中央広場',x=FX,y=FY,dir=0,len=0,inner=True))
-inner('橋',3,TL,BL,G('sociology-media'))
+inner('橋',3,TL,BL,G('sociology-media'),gaps=(2,-1))
 inner('橋',16,TL,BL,G('politics-ir'))
 inner('橋',20,TM,BM,G('sports-health','nursing-health'),gaps=(0,))
 inner('橋',37,TM,BM,G('environment','tourism'),gaps=(1,))
-inner('橋',43,TR,BR,G('mathematics'))
-inner('橋',55,TR,BR,G('electrical-electronic'))
-district('ことばと歴史',0,TL,1,[G('history-geography','philosophy-religion'),G('humanities-general'),G('foreign-languages'),G('cultural-studies','japanese')],0)
-district('人と表現',20,TM,1,[G('psychology','home-economics'),half('education',0),half('education',1),G('arts')],0)
-district('計算とものづくり',40,TR,1,[half('information-computer',0),half('information-computer',1),G('data-science','systems-management-eng'),G('mechanical-aerospace'),G('architecture-civil')],0)
-district('社会のしくみ',0,BL,-1,[G('business'),G('economics'),G('policy-interdisciplinary-social','welfare-community'),G('law')],0)
-district('いのちと環境',20,BM,-1,[G('pharmacy','medicine','dentistry'),G('biology-life'),G('agriculture-food')],0)
+inner('橋',43,TR,BR,G('mathematics'),gaps=(1,-2))
+inner('橋',55,TR,BR,G('electrical-electronic'),gaps=(1,-2))
+district('ことばと歴史',0,TL,1,[G('history-geography','philosophy-religion'),G('humanities-general'),G('foreign-languages'),G('cultural-studies','japanese')],6)
+district('人と表現',20,TM,1,[G('psychology','home-economics'),half('education',0),half('education',1),G('arts')],6)
+district('計算とものづくり',40,TR,1,[half('information-computer',0),half('information-computer',1),G('data-science','systems-management-eng'),G('mechanical-aerospace'),G('architecture-civil')],4)
+district('社会のしくみ',0,BL,-1,[G('business'),G('economics'),G('policy-interdisciplinary-social','welfare-community'),G('law')],6)
+district('いのちと環境',20,BM,-1,[G('pharmacy','medicine','dentistry'),G('biology-life'),G('agriculture-food')],5)
 # 駅前通り: 短く、いのちの区画の隣
 for k in range(1,5): P(35,BM-k,'street')
 station=(35,BM-4)
-district('自然の法則',42,BR,-1,[half('physics-astronomy-earth',0),half('physics-astronomy-earth',1),G('chemistry'),G('applied-chemistry-materials')],0)
-for x,o in((0,-1),(60,1)): path[x,1]='pocket'; P(x+o,1,'pocket')
+district('自然の法則',42,BR,-1,[half('physics-astronomy-earth',0),half('physics-astronomy-earth',1),G('chemistry'),G('applied-chemistry-materials')],7)
+# ---- 裏道: 通りをひと息つく場所で横切り、となりの界隈まで抜ける
+def lane_h(x1,x2,y):
+    for x in range(min(x1,x2),max(x1,x2)+1): P(x,y,'alley')
+def lane_v(x,y1,y2):
+    for y in range(min(y1,y2),max(y1,y2)+1): P(x,y,'alley')
+def link(x1,y1,x2,y2,jog=None):
+    if y1==y2: lane_h(x1,x2,y1)
+    else: lane_h(x1,jog,y1);lane_v(jog,y1,y2);lane_h(jog,x2,y2)
+LINKS=[]
+for names in(('ことばと歴史','人と表現','計算とものづくり'),('社会のしくみ','いのちと環境','自然の法則')):
+    A=[a for n in names for a in ALLEY if a[0]==n]; out=0
+    for i,(a,b) in enumerate(zip(A,A[1:])):
+        ya=a[3-i%2]; yb=b[3-i%2]
+        link(a[1]+1,ya,b[1]-1,yb,None if ya==yb else a[1]+4); LINKS.append(((a[1]+2,ya),a[4],b[4]))
+sg=lambda *g:G(*g)
+for x1,y1,x2,y2,j,a,b in((4,-1,15,-1,None,'sociology-media','politics-ir'),(17,-4,19,-4,None,'politics-ir','nursing-health'),(38,-1,42,1,40,'tourism','mathematics'),(44,-2,54,-2,None,'mathematics','electrical-electronic')):
+    link(x1,y1,x2,y2,j); LINKS.append(((x1+1,y1),G(a),G(b)))
+lane_h(1,2,2);lane_h(56,59,1)
+T=json.load(open(R+'taxonomy/kakenhi_full_tree.json'))['nodes']; TN={v.get('code'):v['name'] for v in T.values() if v['level']==3}
+G2=lambda k:N[k.split('/')[0]]
+def shared(a,b):   # 裏道の両側の通りが共通して学ぶ小区分（例としてそれぞれの概念を1つ）
+    ga,gb=[set(D[ids[0]]['group_id'] for _,ids in q) for q in(a,b)]; out=[]
+    if ga&gb: return ga&gb,gb,out
+    for c_ in TN:
+        p=[k for k in L if k.split('/')[0] in ga and c_ in [z['code'] for z in L[k]]]; q=[k for k in L if k.split('/')[0] in gb and c_ in [z['code'] for z in L[k]]]
+        if p and q: out.append((min(sum(v[k.split('/')[0]][c_] for k in p),sum(v[k.split('/')[0]][c_] for k in q)),c_,p[0],q[0]))
+    lb=lambda k:c['glossary'][k.split('/')[0]][k.split('/')[1]]['label']
+    return ga,gb,[(TN[c_],G2(p),lb(p),G2(q),lb(q)) for _,c_,p,q in sorted(out,reverse=True)]
+SIGNS=[(cell,*shared(a,b)) for cell,a,b in LINKS]
 # ---- 検査
 def nb(c): return [(c[0]+a,c[1]+b) for a,b in((1,0),(-1,0),(0,1),(0,-1)) if (c[0]+a,c[1]+b) in path]
 def bfs(src):
@@ -137,7 +170,7 @@ def bfs(src):
 ids=[s[0] for s in shops.values()]
 open_=('forum','square')
 cross=[c for c in path if len(nb(c))==4 and path[c] not in open_ and not any(path[n] in open_ for n in nb(c))]
-dead=[c for c in path if len(nb(c))==1 and c[0] not in(-1,61)]
+dead=[c for c in path if len(nb(c))==1 ]
 pr=[c for c,k in path.items() if k in('prom','square')]
 dp=bfs(pr); d0=bfs([(28,1)])
 def run(c,dx,dy):
@@ -158,7 +191,10 @@ rnd=[jac(*random.sample(ORD[g],2)) for g in ORD if len(ORD[g])>1 for _ in range(
 frontok=all((x+{'E':1,'W':-1}.get(f,0),y+{'N':1,'S':-1}.get(f,0)) in path for (x,y),(i,f) in shops.items())
 xs=[c[0] for c in list(path)+list(shops)];ys=[c[1] for c in list(path)+list(shops)]
 for c in dead:
-    if c!=station and c[0] not in(-1,61): path[c]='stairs'
+    if c!=station : path[c]='stairs'
 print(mc);print(dict(shops=len(ids),uniq=len(set(ids)),connected=len(bfs([(28,1)]))==len(path),front=frontok,cross4=len(cross),cross=cross,dead=dead,
  max_to_prom=max(dp.values()),max_from_forum=max(d0.values()),longest_sight=sight,max_uneventful=mx,W=max(xs)-min(xs)+1,H=max(ys)-min(ys)+1,
  adj=round(sum(adj)/len(adj),3),rnd=round(sum(rnd)/len(rnd),3),bridge=sum(len(BY[g]) for g in 'sociology-media politics-ir sports-health nursing-health environment tourism mathematics electrical-electronic'.split())))
+
+if __name__=='__main__':
+    for s_ in SIGNS: print(s_)
