@@ -1,4 +1,6 @@
-// 気球。KAKENの系統樹（大区分・中区分・小区分）を、街の上空から枝分かれにたどって、学べる店の前に降りる
+// 街の上から見る2つの場所。
+// 気球: KAKENの系統樹（大区分・中区分・小区分）を枝分かれにたどって、学べる店の前に降りる
+// 展望塔: 気球より少し低い所に立ち、画面をなぞって街を見渡す
 import * as THREE from 'three';
 export function createSky(k,cb){
 const{DATA,CON,U,G,shops,distOf,town,basic,tex,canvas,cam,view,me,el,wrap,fit,FONT,clamp,mix,frontPos,COL,calm,image,balloon}=k;
@@ -31,6 +33,26 @@ function placeTags(n){for(const t of tags){grp.remove(t.o);t.o.material.map.disp
   const paint=ic=>{const g=c.getContext('2d');g.clearRect(0,0,208,200);g.fillStyle='#252945';g.fillRect(52,0,104,104);g.fillStyle='#d9cf91';g.fillRect(55,3,98,98);if(ic){g.imageSmoothingEnabled=false;g.drawImage(ic[0],ic[1],ic[2],96,96,58,6,92,92)}g.textAlign='center';let z=30,L;do{g.font=`700 ${z}px ${FONT}`;L=wrap(g,q.name,196,3)}while(L.length>(z>27?1:2)&&--z>23);const h=L.length*z*1.14+10;g.fillStyle='#252945';g.fillRect(0,102,208,h);g.fillStyle='#fff';L.forEach((t,i)=>g.fillText(t,104,102+z+i*z*1.14));o.material.map.needsUpdate=true};
   paint();const i=DATA.kicon[q.icon];if(i)sheetOf(i[0]).then(im=>paint([im,i[1],i[2]])).catch(()=>{})}}
 function light(set,only){let i=0;for(const s of set){const[x,y]=frontPos(s,-.35),k=only&&s!==only?.55:1;dm.position.set(x,0,-y);dm.scale.set(k*(only===s?1.7:1),k*(only===s?1.3:1),k*(only===s?1.7:1));dm.updateMatrix();beams.setMatrixAt(i++,dm.matrix)}beams.count=i;beams.material.opacity=clamp(1.25-i/220,.34,1);beams.instanceMatrix.needsUpdate=true}
+// ---- 展望塔のてっぺんの手すり
+const HIGH=12.5,DOWN=-.46,rail=new THREE.Group();rail.visible=false;town.add(rail);
+{const c=canvas(64,96,g=>{const b=(x,y,w,h,c)=>{g.fillStyle='#252945';g.fillRect(x-3,y-3,w+6,h+6);g.fillStyle=c;g.fillRect(x,y,w,h)};b(24,14,16,70,'#9a93bd');b(19,40,26,18,'#b3acd2');g.fillStyle='#d6d0ee';g.fillRect(26,16,4,66);b(-6,3,76,12,'#c4bde0');b(-6,82,76,11,'#8780ab')}),t=tex(c,1);t.repeat.set(26,1);
+ const bars=new THREE.Mesh(new THREE.CylinderGeometry(1,1,.46,52,1,true),basic({map:t,color:'#cfc8e6',alphaTest:.5,side:THREE.DoubleSide,fog:false})),top=new THREE.Mesh(new THREE.TorusGeometry(1,.028,6,52).rotateX(Math.PI/2),basic({color:'#9a93bd',fog:false}));top.position.y=.24;rail.add(bars,top)}
+// ---- 空の人力車。上から見ているときだけ、大きな通りをときどき走る
+const ways=new Map(DATA.paths.filter(p=>['prom','street','pocket','square','forum'].includes(p[2])).map(p=>[p[0]+','+p[1],p[2]]));
+// ある場所から、離れた回遊路までの道のり
+function trip(x,y){const from=new Map([[x+','+y,null]]),q=[[x,y,0]],far=[];for(const[a,b,d]of q){if(d>=22&&d<=60&&ways.get(a+','+b)==='prom')far.push(a+','+b);if(d<60)for(const[i,j]of[[1,0],[0,1],[-1,0],[0,-1]]){const n=(a+i)+','+(b+j);if(ways.has(n)&&!from.has(n)){from.set(n,a+','+b);q.push([a+i,b+j,d+1])}}}
+ let c=far[Math.random()*far.length|0];const o=[];while(c){o.push(c.split(',').map(Number));c=from.get(c)}return o.reverse()}
+const flip=c=>canvas(c.width,c.height,(g,w)=>{g.translate(w,0);g.scale(-1,1);g.drawImage(c,0,0)}),frames=k.carts.map(c=>[tex(c),tex(flip(c))]),CH=1.5;
+const carts=calm?[]:[0,1].map(i=>{const o=sprite(k.carts[0],{transparent:true,alphaTest:.05,depthWrite:false});o.center.set(.5,.04);o.scale.set(CH*k.carts[0].width/k.carts[0].height,CH,1);o.visible=false;o.renderOrder=1;grp.add(o);return{o,wait:1.5+i*11,on:false,face:0}});
+const spot=(c,s)=>{const i=Math.min(s|0,c.way.length-2),a=c.way[i],b=c.way[i+1],t=Math.min(1,s-i);return[a[0]+(b[0]-a[0])*t,a[1]+(b[1]-a[1])*t]};
+function runCarts(dt,t){for(const c of carts){
+ if(!c.on){c.wait-=dt;if(c.wait>0)continue;
+  // いま見えている道から走り出す。回遊路が見えないときは、通りから
+  const see=k=>[...ways].filter(([,n])=>n===k).map(([q])=>q.split(',').map(Number)).filter(([x,y])=>{const p=screen(x,.5,y);return p&&p[0]>0&&p[0]<view.clientWidth&&p[1]>60&&p[1]<view.clientHeight-box.offsetHeight-24});
+  let l=see('prom');if(l.length<8)l=see('street');c.way=l.length?trip(...l[Math.random()*l.length|0]):[];if(c.way.length<2){c.wait=2;continue}c.s=0;c.len=c.way.length-1;c.on=true}
+ c.s+=dt*3.2;const[x,y]=spot(c,c.s),[x2,y2]=spot(c,c.s+.8),a=screen(x,.3,y),b=screen(x2,.3,y2);if(a&&b&&Math.abs(b[0]-a[0])>1.5)c.face=b[0]>a[0]?0:1;
+ c.o.visible=true;c.o.position.set(x,.02+Math.abs(Math.sin(t/110))*.03,-y);c.o.material.map=frames[(t/110|0)%4][c.face];c.o.material.opacity=clamp(Math.min(c.s,c.len-c.s)/2,0,1);
+ if(c.s>c.len){c.on=c.o.visible=false;c.wait=7+Math.random()*12}}}
 // ---- 動き
 let f=null; // {phase, node, shop, alt, goal:[x,y], from:{x,y,yaw}, spot}
 const fwd=()=>[-Math.sin(me.yaw),Math.cos(me.yaw)];
@@ -48,21 +70,35 @@ function draw(){const n=f.node,h=el('header'),b=el('div',{className:'kids'}),t=e
  if(f.shop){const s=f.shop,l=[...new Set(has.get(n.f).get(s).map(c=>CON[c][0]))];box.append(el('p',{},el('b',{textContent:`${U[s.u][1]} ${short(s)}`}),`${G[s.g][1]}の通り。この分野の学びは「${l.slice(0,3).join('」「')}」${l.length>3?`など${l.length}つ`:''}。`));b.append(button('この店の前へ降りる',()=>land(s,has.get(n.f).get(s)[0]),'go'),button('ほかの店を見る',()=>{f.shop=null;light(n.set);draw()}))}
  else if(n.lv<3)b.append(...n.kids.filter(q=>q.set.size).map(q=>button([icon(q.icon),el('span',{textContent:q.name}),el('small',{textContent:q.set.size+'軒'})],()=>go(q))));
  else{box.append(el('p',{textContent:`光の柱が、この分野を学べる${n.set.size}軒です。柱か名前を押すと、降りる店を選べます。`}));const l=[...n.set].map(s=>[(s.x-me.x)**2+(s.y-me.y)**2,s]).sort((a,b)=>a[0]-b[0]).map(a=>a[1]),m=f.moreShops?l:l.slice(0,8);b.append(...m.map(s=>button(`${U[s.u][1]} ${short(s)}`,()=>choose(s))));if(l.length>m.length)b.append(button(`ほか${l.length-m.length}軒`,()=>{f.moreShops=true;draw()}))}
- box.append(b);box.hidden=false;box.scrollTop=0;lens()}
+ box.append(b);box.hidden=false;box.scrollTop=0}
 // 下の枠に隠れない範囲の真ん中に、景色の中心を合わせる
-function lens(){if(!f)return;const w=view.clientWidth,h=view.clientHeight,p=box.hidden?0:box.offsetHeight;cam.setViewOffset(w,h,0,Math.min(p,h*.6)/2-16,w,h)}
-function board(spot){f={phase:'fly',alt:.3,v:[0,0],from:{x:me.x,y:me.y,yaw:me.yaw},spot};me.x=spot[0]+.45;me.y=spot[1]+.2;me.pitch=0;grp.visible=true;go(root)}
-const down=(x,y,done)=>{f.phase='down';f.goal=[x,y];f.want=.5;f.done=done;box.hidden=true;for(const t of tags)t.o.visible=false;lens()};
+let off=0;function lens(){if(f)cam.setViewOffset(view.clientWidth,view.clientHeight,0,off,view.clientWidth,view.clientHeight)}
+// 枠の高さが変わっても景色が飛ばないように、少しずつ寄せる
+function ease(dt){const h=view.clientHeight,p=box.hidden||f.phase==='tower'?0:Math.min(box.offsetHeight,h*.6)/2-16;off+=(p-off)*Math.min(1,dt*(calm?20:3));lens()}
+function board(spot){f={phase:'fly',alt:.3,v:[0,0],from:{x:me.x,y:me.y,yaw:me.yaw},spot};me.x=spot[0]+.45;me.y=spot[1]+.2;me.pitch=0;ship.visible=shade.visible=grp.visible=true;go(root)}
+// 塔に登る。tilt は地上での視線の上向き加減。地上の視線からつながるように、少しずつ高さと向きを変える
+function climb(x,y,eye,tilt){f={phase:'tower',node:root,k:0,to:1,x,y,eye,tilt:tilt+me.pitch,from:{x:me.x,y:me.y,yaw:me.yaw,pitch:me.pitch},seen:0};me.pitch=0;for(const t of tags)t.o.visible=false;tags=tags.filter(t=>{grp.remove(t.o);return false});light([]);ship.visible=shade.visible=false;grp.visible=rail.visible=true;rail.position.set(x,HIGH-1.5,-y);
+ const h=el('header');h.append(el('div',{},el('small',{textContent:'画面をなぞると、街を見渡せます'}),el('b',{textContent:'展望塔'})),button('塔を降りる',leaveTower));box.replaceChildren(h);box.hidden=false}
+function leaveTower(){if(f?.phase!=='tower'||!f.to)return;f.to=0;f.k0=f.k;f.yaw1=me.yaw;box.hidden=true}
+const turn=a=>Math.atan2(Math.sin(a),Math.cos(a));
+function tower(dt,i,look){f.k=clamp(f.k+(f.to?1:-1)*dt/(calm?.3:2.6),0,1);const e=f.k*f.k*(3-2*f.k),q=f.from;
+ if(f.to){me.yaw-=(i.t+(look||0))*dt*1.4;me.pitch=clamp(me.pitch+i.f*dt*.7,-.5,.6)}else{const r=f.k/(f.k0||1);me.yaw=q.yaw+turn(f.yaw1-q.yaw)*r*r*(3-2*r)}
+ me.x=q.x+(f.x-q.x)*e;me.y=q.y+(f.y-q.y)*e;const p=f.tilt+(DOWN+me.pitch-f.tilt)*e,h=f.eye+(HIGH-f.eye)*e;f.high=e;
+ cam.rotation.set(p,me.yaw,0);cam.position.set(me.x,h,-me.y);
+ // 正面に見えている通りの名前
+ if((f.seen-=dt)<0){f.seen=.25;const d=p<-.2?Math.min(46,h/Math.tan(-p)):46,[a,b]=fwd(),s=distOf(me.x+a*d,me.y+b*d);f.note=e>.6?`正面は「${G[s.g][2]}」、${G[s.g][1]}の通り`:'';cb.note(f.note)}
+ if(!f.to&&!f.k)cb.ground(q);return e}
+const down=(x,y,done)=>{f.phase='down';f.goal=[x,y];f.want=.5;f.done=done;box.hidden=true;for(const t of tags)t.o.visible=false};
 function land(s,c){light([s],s);down(s.fx,s.fy,()=>cb.land(s,c))}
 function home(){light([]);const q=f.from;down(f.spot[0]+.45,f.spot[1]+.2,()=>cb.home(q))}
-function stop(){f=null;grp.visible=false;box.hidden=true;cam.clearViewOffset()}
+function stop(){f=null;off=0;grp.visible=rail.visible=false;box.hidden=true;cam.clearViewOffset()}
 const v=new THREE.Vector3(),screen=(x,h,y)=>{v.set(x,h,-y).project(cam);return v.z>1?null:[(v.x+1)/2*view.clientWidth,(1-v.y)/2*view.clientHeight]};
 // 札、光の柱、地面の順に、押したものを探す
 function tap(px,py,ray){if(!f||f.phase!=='fly')return;
  for(const t of [...tags].reverse()){const p=screen(t.x,3.1,t.y);if(p&&Math.abs(px-p[0])<t.w/2+3&&p[1]-py>-4&&p[1]-py<t.h+3){go(t.q);return}}
  if(f.node.lv===3){let b=null,m=30;for(const s of f.node.set){const[x,y]=frontPos(s,-.35),a=screen(x,.3,y),c=screen(x,2.6,y);if(!a||!c)continue;const q=clamp(((px-a[0])*(c[0]-a[0])+(py-a[1])*(c[1]-a[1]))/((c[0]-a[0])**2+(c[1]-a[1])**2||1),0,1),d=Math.hypot(px-a[0]-q*(c[0]-a[0]),py-a[1]-q*(c[1]-a[1]));if(d<m){m=d;b=s}}if(b){choose(b);return}}
  const{origin:o,direction:d}=ray;if(d.y<-.05){const q=-o.y/d.y;drift(o.x+d.x*q,-(o.z+d.z*q),f.want)}}
-function step(dt,t,i,look){const[a,b]=fwd(),go2=Math.abs(i.f)>.05||Math.abs(i.s)>.05;
+function step(dt,t,i,look){ease(dt);runCarts(dt,t);if(f.phase==='tower')return tower(dt,i,look);const[a,b]=fwd(),go2=Math.abs(i.f)>.05||Math.abs(i.s)>.05;
  if(f.phase==='fly'){me.yaw-=(i.t+(look||0))*dt*1.4;if(go2){f.goal=null;const w=7*(1+i.run*.6);f.v[0]+=((a*i.f+b*i.s)*w-f.v[0])*Math.min(1,dt*3);f.v[1]+=((b*i.f-a*i.s)*w-f.v[1])*Math.min(1,dt*3)}}
  if(f.goal){const x=f.goal[0]-me.x,y=f.goal[1]-me.y,d=Math.hypot(x,y),w=Math.min(calm?40:13,d*1.6);for(const j of[0,1])f.v[j]+=((d?[x,y][j]/d*w:0)-f.v[j])*Math.min(1,dt*4);if(d<.05&&f.phase==='fly')f.goal=null}else if(!go2)for(const j of[0,1])f.v[j]*=1-Math.min(1,dt*2.5);
  me.x=clamp(me.x+f.v[0]*dt,lim[0]-9,lim[1]+9);me.y=clamp(me.y+f.v[1]*dt,lim[2]-9,lim[3]+9);
@@ -75,4 +111,4 @@ function step(dt,t,i,look){const[a,b]=fwd(),go2=Math.abs(i.f)>.05||Math.abs(i.s)
  for(const g of tags){g.w=W;g.h=W*200/208;const z=v.set(g.x,3.1,-g.y).applyMatrix4(cam.matrixWorldInverse).z;g.o.visible=f.phase==='fly'&&z<-1;if(g.o.visible)g.o.scale.set(-z*k2*g.w,-z*k2*g.h,1)}
  if(f.phase==='down'&&Math.hypot(f.goal[0]-me.x,f.goal[1]-me.y)<.25&&f.alt<1){const g=f.done;f.phase='end';g()}
  return up}
-return{board,step,tap,stop,lens,up:()=>{if(f?.phase!=='fly')return;if(f.shop){f.shop=null;light(f.node.set);draw()}else f.node.up?go(f.node.up):home()},on:()=>!!f,state:()=>f,root,go,choose,tagAt:q=>{const t=tags.find(t=>t.q===q);return t&&screen(t.x,3.1,t.y)},beamAt:s=>{const[x,y]=frontPos(s,-.35);return screen(x,1.6,y)},place:()=>`${G[distOf(me.x,me.y).g][2]}の上空`}}
+return{board,climb,step,tap,stop,lens,note:()=>f.phase==='tower'?f.note||'':'気球',up:()=>{if(f?.phase==='tower')leaveTower();if(f?.phase!=='fly')return;if(f.shop){f.shop=null;light(f.node.set);draw()}else f.node.up?go(f.node.up):home()},on:()=>!!f,state:()=>f,root,go,choose,tagAt:q=>{const t=tags.find(t=>t.q===q);return t&&screen(t.x,3.1,t.y)},beamAt:s=>{const[x,y]=frontPos(s,-.35);return screen(x,1.6,y)},carts,place:()=>f.phase==='tower'?'展望塔':`${G[distOf(me.x,me.y).g][2]}の上空`}}
