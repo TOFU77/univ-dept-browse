@@ -27,6 +27,7 @@ run export_catalog
 run university_order
 run department_groups_report
 run build_site
+run build_walk
 run open_data
 echo "docs/ を更新しました"
 [ "${1:-}" = "--no-check" ] && exit 0

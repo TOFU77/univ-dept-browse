@@ -5,13 +5,13 @@ const EMP={'メーカー':'#7994d4','情報通信':'#79bee0','金融・保険':'
 const src=(u,t)=>u?el('a',{href:u,target:'_blank',rel:'noopener',textContent:t}):null;
 const LEVEL=v=>Math.max(1,Math.min(7,Math.round((v-52.5)/2.5)+1)); // カタログの難易度と同じ7段階
 
-export function renderInfo(root,s,d,{uni,group,CON,STR,leave,close,touch}){
+export function renderInfo(root,s,d,{uni,group,CON,STR,toStall,leave,close,touch}){
  const sec=(t,...c)=>el('section',{},el('h3',{textContent:t}),...c),note=(...c)=>el('p',{},el('small',{},...c));
  const chips=[];
  const list=(ks,cls='')=>{const box=el('div',{className:'chips '+cls});
   for(const it of ks){const b=el('button',{textContent:it.k!=null?CON[it.k][0]:STR[it.t][1]});b.setAttribute('aria-expanded','false');
    b.onclick=()=>{const was=b.getAttribute('aria-expanded')==='true';root.querySelectorAll('.say').forEach(x=>x.remove());chips.forEach(c=>c.b.setAttribute('aria-expanded','false'));if(was)return;b.setAttribute('aria-expanded','true');
-    const say=el('div',{className:'say'});if(it.k!=null){const c=CON[it.k];say.append(el('p',{textContent:c[1]}));if(c[3])say.append(el('p',{textContent:'社会での役立ち: '+c[3]}));if(c[4].length)say.append(el('p',{textContent:'活かせる強み: '+c[4].map(t=>STR[t][1]).join('、')}))}
+    const say=el('div',{className:'say'});if(it.k!=null){const c=CON[it.k];say.append(el('p',{textContent:c[1]}));if(c[3])say.append(el('p',{textContent:'社会での役立ち: '+c[3]}));if(c[4].length)say.append(el('p',{textContent:'活かせる強み: '+c[4].map(t=>STR[t][1]).join('、')}));const q=toStall(it.k);if(q){const g=el('button',{className:'dive',textContent:`地下の「${q.name}」の屋台へ`});g.onclick=q.go;say.append(g)}}
     else say.append(el('p',{textContent:'この学科で活かせる学び: '+s.all.filter(k=>CON[k][4].includes(it.t)).map(k=>CON[k][0]).join('、')}));b.after(say)};
    box.append(b);chips.push({...it,b})}return box};
  const learn=sec('学ぶ内容',s.main.length?el('h4',{textContent:'この学科ならではの学び'}):null,s.main.length?list(s.main.map(k=>({k}))):null,s.common.length?el('h4',{textContent:'同じ分野の学科と共通する学び'}):null,s.common.length?list(s.common.map(k=>({k})),'sub'):null);

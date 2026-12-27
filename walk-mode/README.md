@@ -19,3 +19,5 @@
 配置を作り直すとき: `python3 walk-mode/layout/draw.py`（座標と配置図を更新し、検査の結果を表示する）。続けて `python3 walk-mode/prototype/build_data.py` で試作のデータを作り、画像をそろえる。
 素材を差し替えるとき: `python3 walk-mode/assets/prepare.py` のあと `python3 walk-mode/prototype/build_data.py`。
 試作を手元で開くとき: `python3 -m http.server -d walk-mode/prototype`
+
+公開版 docs/walk/ へ書き出すとき: `python3 scripts/build_walk.py`（`scripts/publish_data.sh` からも呼ばれる）。three.js は `vendor/` のものを使う。

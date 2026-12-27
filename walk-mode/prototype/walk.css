@@ -78,3 +78,5 @@ body:not(.touch) #cap.in{margin:0;max-width:300px}
 @media(max-width:480px){.stalls{grid-template-columns:minmax(0,1fr) 22px minmax(0,1fr) 22px minmax(0,1fr) 22px minmax(0,1fr)}.hall{padding:0 6px 12px}.hall h3{margin:0 -6px 10px}.stall span{font-size:12px;padding:3px 2px}.stalls i img{width:24px;height:24px}}
 .stall.now span{outline:4px solid var(--rose);outline-offset:1px}.stall.now span::after{content:"いまここ";color:var(--rose);font-size:12px}
 #stall header{position:sticky;top:-12px;background:var(--paper);padding:8px 0;z-index:1}#stall header button{padding:6px 10px;font-size:14px}
+.chips .say .dive,#item .dive,#stall .back{display:block;background:none;color:#515369;font-size:13px;min-height:32px;padding:4px 0;margin:2px 0 0;text-decoration:underline;text-underline-offset:3px;text-align:left}#stall .back{margin-top:12px}
+.sheet .credit{text-align:center;font-size:13px;color:#aab0c4;margin-top:12px}

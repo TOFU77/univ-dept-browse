@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<title>散策モード｜学部カタログ</title>
+<link rel="canonical" href="https://tofu77.github.io/univ-dept-browse/walk/">
+<meta name="description" content="関東の26大学の学科がお店になった街を歩いて、学びに出会う。地下街では、活かせる強みからカリキュラムをたどれる。">
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/mascot/mascot-32.png">
+<link rel="icon" type="image/png" sizes="64x64" href="../assets/mascot/mascot-64.png">
+<link rel="apple-touch-icon" href="../assets/mascot/mascot-180.png">
+<meta name="theme-color" content="#1f2233">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="walk.css">
+<script type="importmap">{"imports":{"three":"./vendor/three.module.js"}}</script>
+</head><body>
+<div id="app">
+ <div id="main">
+ <aside id="info" hidden aria-label="学科の情報"></aside>
+ <div id="view" tabindex="-1">
+  <div id="place"><div><b id="pname">駅前</b><small id="pdist"></small></div><button id="bmap">地図</button></div>
+  <div id="toast" role="status" hidden><span></span></div>
+  <canvas id="guide" width="640" height="560" hidden></canvas>
+  <div id="stick" aria-hidden="true"><i></i></div>
+  <section id="cap" hidden aria-live="polite"><small></small><b></b><div id="acts"></div><div id="wait" hidden><i></i></div></section>
+  <section id="hint" hidden aria-live="polite"></section>
+  <section id="item" hidden aria-live="polite"></section>
+  <div id="fade"></div>
+  <section class="sheet" id="skip" hidden><header><h2 id="sktitle"></h2><button data-close>閉じる</button></header><p id="skip-help"></p><div id="tiles"></div></section>
+  <section class="sheet" id="map" hidden><header><h2>街の地図</h2><button data-close>閉じる</button></header><div id="layer"><button id="mup" aria-pressed="true">地上</button><button id="mdown" aria-pressed="false">地下</button></div><p>道を押すと、そこへ移ります。白い店は、もう入った店です。</p><canvas></canvas><p class="credit">© 2026 福田徹　画像の生成に ChatGPT を利用しています。</p><div id="under" hidden></div></section>
+  <section id="stall" hidden aria-label="屋台の中身"></section>
+  <section class="sheet" id="cart" hidden><header><h2>案内人の人力車</h2><button data-close>閉じる</button></header><p>大学を選ぶと、その大学の店だけを順に回ります。気になった店では、降りずに中をのぞけます。</p><div id="riders"></div></section>
+  <div id="load"><h1>散策モード</h1><p id="loadmsg" role="status">街を組み立てています。</p></div>
+ </div>
+ </div>
+ <nav id="bar"><button id="bskip">大学を替える</button><button id="bcart">人力車に乗る</button><a id="bmain" href="../" target="_blank" rel="noopener">カタログへ</a></nav>
+</div>
+<script type="module" src="walk.js"></script>
+</body></html>

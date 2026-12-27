@@ -22,11 +22,12 @@ for seed in range(60):   # モジュラリティを上げる局所移動
             if v[c]>v[l[i]]+1e-9: l[i]=c; go=True
     if q(l)>best[0]: best=(q(l),l)
 Q,l=best; at={s:i for i,s in enumerate(S)}
-# 左から右へ、つながりの強いまとまりを隣に置く。名前は中身を見て付けた
-G=[[at[x] for x in S if l[at[x]]==l[at[a]]] for a in('気持ちに寄り添う','じっくり掘り下げる','数字で確かめる','全体を見渡す')]
+# 2026-12-27 の計算結果で固定した。学びを足しても群は動かさない。名前は中身を見て付けた
+G=[[ids.index(x) for x in g.split()] for g in ['empathy listen connect team lead field grow idea', 'dig doubt steady explain abroad roots beauty', 'logic num org make try precise cross curious', 'wide whole future fair improve']]
 NAME=['人と関わる','掘り下げて表す','確かめて解く','見渡して組み立てる']; COL=['#e06767','#bd46b7','#79bee0','#a7d950']
-assert sorted(sum(G,[]))==list(range(n)),'まとまりが変わった。名前と並びを見直す'
+assert sorted(sum(G,[]))==list(range(n)),'強みが増減した。G を見直す'
 if __name__=='__main__':
+    print('いま計算し直しても同じ群か',{frozenset(i for i in range(n) if l[i]==c) for c in set(l)}=={frozenset(g) for g in G})
     pairs=[(lift[i,j],l[i]==l[j]) for i in range(n) for j in range(i)]
     print('まとまり',len(set(l)),'個 モジュラリティ',round(Q,3),'一緒に付く度合い 内',round(np.mean([a for a,b in pairs if b]),2),'外',round(np.mean([a for a,b in pairs if not b]),2))
     for g,nm in zip(G,NAME): print(nm,[(S[i],int(k[i]),len(field[i])) for i in sorted(g,key=lambda i:-k[i])])

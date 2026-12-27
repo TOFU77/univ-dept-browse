@@ -228,7 +228,7 @@ def main():
     out = ROOT / "docs/data"
     export(out, I, T)
     (out / "index.html").write_text(page(out, I, T), encoding="utf-8", newline="\n")
-    sitemap(ROOT / "docs/sitemap.xml", [SITE, SITE + "explore/", SITE + "data/"])
+    sitemap(ROOT / "docs/sitemap.xml", [SITE, SITE + "explore/", SITE + "walk/", SITE + "data/"])
     print("docs/data/", {t["name"]: len(t["rows"]) for t in T})
 
 
