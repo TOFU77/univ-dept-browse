@@ -3,7 +3,7 @@ import json, pathlib
 import numpy as np
 from PIL import Image
 H=pathlib.Path(__file__).resolve().parent; RAW,OUT=H/'raw',H/'ready'; OUT.mkdir(exist_ok=True)
-GRID=dict(facade_1=2,facade_2=2,facade_3=2,landmarks=2,transport=2,props=4,dog=4,guide_cart=4)
+GRID=dict(facade_1=2,facade_2=2,facade_3=2,landmarks=2,transport=2,props=4,dog=4,guide_cart=4,room_props=4,back=2)
 if (RAW/'dog_2.png').exists(): GRID['dog_2']=4   # 第2便で届く、斜めの歩きと立ち姿
 M={}
 def board(p,need,x0,y0):   # 明るい無地が横に長く続く行をまとめて看板とみなす
@@ -38,7 +38,13 @@ def seamless(t,b=48):   # 端どうしを重ねて、並べたときの継ぎ目
 im=Image.open(RAW/'tiles.png').convert('RGB'); c=im.width//2
 for i,n in enumerate(('cobble','grass','slab','brick')):
     t=np.array(im)[i//2*c+3:(i//2+1)*c-3,i%2*c+3:(i%2+1)*c-3]; Image.fromarray(seamless(t) if n in('cobble','grass') else t).resize((512,512),Image.LANCZOS).save(OUT/f'{n}.webp',quality=88,method=4)
-for n in('sky_town','sky_under'):
+# 第2便の模様。升目の縁に濃い線があるので少し内側で切る。名前は左上から右へ
+for f,N in dict(wall_1=('w_brick','w_plaster','w_stone','w_plank'),wall_2=('w_slate','','w_hedge','w_ivy'),room_tiles=('r_floor','r_check','r_beam','r_panel'),
+    room_wall_1=('p_kotoba','p_hyogen','p_keisan','p_shizen'),room_wall_2=('p_inochi','p_shakai','p_hiroba','')).items():
+    a=np.array(Image.open(RAW/f'{f}.png').convert('RGB')); c=a.shape[0]//2
+    for i,n in enumerate(N):
+        if n: t=a[i//2*c+7:(i//2+1)*c-7,i%2*c+7:(i%2+1)*c-7]; Image.fromarray(t).resize((512,512),Image.LANCZOS).save(OUT/f'{n}.webp',quality=86,method=4)
+for n in('sky_town','sky_under','sky_kotoba','sky_hyogen','sky_keisan','sky_shizen','sky_inochi','sky_shakai'):
     t=np.array(Image.open(RAW/f'{n}.png').convert('RGB')); print(n,'左右の端の差',np.abs(t[:,0].astype(int)-t[:,-1]).mean().round(1),'隣の列の差',np.abs(t[:,0].astype(int)-t[:,1]).mean().round(1)); Image.fromarray(t).save(OUT/f'{n}.webp',quality=88,method=4)
 json.dump(M,open(OUT/'sprites.json','w'),separators=(',',':'))
 for n,l in M.items(): print(n,[(e['box'][2:],e['edge'] if any(e['edge']) else '',e.get('sign')) for e in l])

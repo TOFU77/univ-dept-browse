@@ -1,0 +1,195 @@
+{
+ "retrieved": "2026-12-27",
+ "basis": {
+  "official": "大学公式の資料に画面用の数値がある",
+  "converted": "公式の印刷用の指定（CMYK・DIC・PANTONE）を近い画面の色に直した",
+  "sampled": "公式の資料の色見本やマークから色を拾った",
+  "mark": "スクールカラーの記述は見つからず、公式のマークの色を使った",
+  "name": "公式には色の名前だけがあり、近い色を当てた",
+  "unconfirmed": "公式の記述を確認できない。看板は元の茶色のまま"
+ },
+ "universities": {
+  "waseda": {
+   "main": "#8E1729",
+   "sub": null,
+   "name": "えび茶",
+   "basis": "official",
+   "source": "https://www.waseda.jp/culture/archives/other/2026/06/08/7483/"
+  },
+  "keio": {
+   "main": "#001E62",
+   "sub": "#C63527",
+   "name": "三色旗の青と赤",
+   "basis": "official",
+   "source": "https://www.keio.ac.jp/files/4234b76b9a783a55ae25d8583bba9b17e7edf64635f2aa97b8a1f52d58217078"
+  },
+  "sophia": {
+   "main": "#920539",
+   "sub": null,
+   "name": "シンボルマークの赤",
+   "basis": "sampled",
+   "source": "https://piloti.sophia.ac.jp/assets/uploads/2025/06/sophia_VI_guidelines_20240318.pdf"
+  },
+  "tus": {
+   "main": "#0C853A",
+   "sub": null,
+   "name": "シンボルマークの緑",
+   "basis": "mark",
+   "source": "https://www.tus.ac.jp/about/university/symbol/"
+  },
+  "icu": {
+   "main": "#1F5BA9",
+   "sub": null,
+   "name": "ICU Mission Blue",
+   "basis": "sampled",
+   "source": "https://www.icu.ac.jp/en/about/docs/EN_ICU_LogoGuidelines_2304.pdf"
+  },
+  "meiji": {
+   "main": "#3D3A9B",
+   "sub": null,
+   "name": "紫紺",
+   "basis": "sampled",
+   "source": "https://www.meiji.ac.jp/koho/information/symbol/6t5h7p00000jbwne-att/6t5h7p00000jnokm.pdf"
+  },
+  "aoyama": {
+   "main": "#1FA463",
+   "sub": null,
+   "name": "フレッシュグリーン",
+   "basis": "name",
+   "source": "https://www.aoyama.ac.jp/post02/2020/news_20201224_01"
+  },
+  "rikkyo": {
+   "main": "#5B2A86",
+   "sub": null,
+   "name": "紫",
+   "basis": "name",
+   "source": "https://www.rikkyo.ac.jp/about/introduction/spirit/"
+  },
+  "chuo": {
+   "main": "#E82F37",
+   "sub": "#1D2088",
+   "name": "中央大学レッドと中央大学ブルー",
+   "basis": "sampled",
+   "source": "https://www.chuo-u.ac.jp/uploads/2018/11/9946_10110165.pdf"
+  },
+  "hosei": {
+   "main": "#F08300",
+   "sub": "#1D2F8A",
+   "name": "オレンジと法政ブルー",
+   "basis": "converted",
+   "source": "https://www.hosei.ac.jp/hosei/daigakugaiyo/symbol/mark/"
+  },
+  "gakushuin": {
+   "main": "#003087",
+   "sub": null,
+   "name": "学習院ブルー（PANTONE 287C）",
+   "basis": "converted",
+   "source": "https://www.univ.gakushuin.ac.jp/about/logo/"
+  },
+  "jwu": {
+   "main": "#C9264F",
+   "sub": null,
+   "name": "校章の紅",
+   "basis": "mark",
+   "source": "https://www.jwu.ac.jp/unv/about/mark_tagline.html"
+  },
+  "utokyo": {
+   "main": "#0B8BEE",
+   "sub": null,
+   "name": "淡青",
+   "basis": "official",
+   "source": "https://www.u-tokyo.ac.jp/content/400236233.pdf"
+  },
+  "hitotsubashi": {
+   "main": null,
+   "sub": null,
+   "name": null,
+   "basis": "unconfirmed",
+   "source": null
+  },
+  "isct": {
+   "main": "#1C3177",
+   "sub": null,
+   "name": "Science Blue",
+   "basis": "official",
+   "source": "https://design-system.isct.ac.jp/ja/brand/elements/color/color-system"
+  },
+  "kaiyodai": {
+   "main": null,
+   "sub": null,
+   "name": null,
+   "basis": "unconfirmed",
+   "source": null
+  },
+  "tuat": {
+   "main": "#002FA7",
+   "sub": "#3FA535",
+   "name": "イブ・クライン・ブルーと緑",
+   "basis": "name",
+   "source": "https://www.tuat.ac.jp/documents/tuat/outline/overview/symbol/mark/vi20190401.pdf"
+  },
+  "uec": {
+   "main": "#17288B",
+   "sub": null,
+   "name": "DIC-F209",
+   "basis": "official",
+   "source": "https://www.uec.ac.jp/about/profile/emblem.html"
+  },
+  "tufs": {
+   "main": "#EE5599",
+   "sub": null,
+   "name": "牡丹色",
+   "basis": "official",
+   "source": "https://www.tufs.ac.jp/documents/abouttufs/pr/symbol/TUFS_vig_ver202309.pdf"
+  },
+  "musabi": {
+   "main": "#1F5FBF",
+   "sub": "#F5D000",
+   "name": "MAUカラーのブルーとイエロー",
+   "basis": "name",
+   "source": "https://webarchive.musabi.ac.jp/mau80/symbolmark/symbolmark/"
+  },
+  "ocha": {
+   "main": null,
+   "sub": null,
+   "name": null,
+   "basis": "unconfirmed",
+   "source": null
+  },
+  "tsukuba": {
+   "main": "#5C068C",
+   "sub": "#00C1D4",
+   "name": "つくば紫とつくばブルー",
+   "basis": "official",
+   "source": "https://www.sanrenhonbu.tsukuba.ac.jp/wp/wp-content/uploads/2024/01/venture-logo-youkou.pdf"
+  },
+  "chiba": {
+   "main": "#CC003D",
+   "sub": null,
+   "name": "ガーネット色",
+   "basis": "converted",
+   "source": "https://www.chiba-u.ac.jp/about/outline/mark_color.html"
+  },
+  "tmu": {
+   "main": "#4366B0",
+   "sub": null,
+   "name": "シンボルカラーのブルー",
+   "basis": "official",
+   "source": "https://www.tmu.ac.jp/university/symbol.html"
+  },
+  "gakugei": {
+   "main": "#713079",
+   "sub": "#9EBB00",
+   "name": "スクール・カラーの紫と黄緑",
+   "basis": "sampled",
+   "source": "https://www.u-gakugei.ac.jp/01gaiyo/ui.html"
+  },
+  "ynu": {
+   "main": "#005BAC",
+   "sub": null,
+   "name": "YNUブルー",
+   "basis": "official",
+   "source": "https://www.ynu.ac.jp/about/ynu/symbol/pdf/YNU_UI_Guideline.pdf"
+  }
+ }
+}
