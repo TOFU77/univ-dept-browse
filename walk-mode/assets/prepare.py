@@ -3,7 +3,7 @@ import json, pathlib
 import numpy as np
 from PIL import Image
 H=pathlib.Path(__file__).resolve().parent; RAW,OUT=H/'raw',H/'ready'; OUT.mkdir(exist_ok=True)
-GRID=dict(facade_1=2,facade_2=2,facade_3=2,landmarks=2,transport=2,props=4,guide_cart=4,room_props=4,back=2)
+GRID=dict(facade_1=2,facade_2=2,facade_3=2,landmarks=2,transport=2,props=4,guide_cart=4,room_props=4,back=2,facade_1_alt=2,facade_2_alt=2,facade_3_alt=2,back_alt=2)
 # 犬は assets/mascot/dog/build.py で束ねる
 M={}
 def board(p,need,x0,y0):   # 明るい無地が横に長く続く行をまとめて看板とみなす

@@ -27,7 +27,7 @@ def once(s, a, b):
 
 def stamp():
     """プログラム・配色・データの読み込み先に版の印を付ける。端末に残った古いファイルと混ざらないようにする"""
-    names = [f for f in CODE + DATA if (OUT / f).exists()]
+    names = [f for f in CODE + DATA + ["art/sprites.json"] if (OUT / f).exists()]
     v = hashlib.sha256(b"".join((OUT / f).read_bytes() for f in names)).hexdigest()[:10]
     pat = re.compile(r"""(['"])((?:\./)?(?:%s))\1""" % "|".join(map(re.escape, names)))
     for f in [n for n in names if n.endswith(".js")] + ["index.html"]:

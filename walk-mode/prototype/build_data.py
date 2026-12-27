@@ -32,7 +32,9 @@ used={c for k in con for c in k[2]}; SC=json.load(open(REPO/'walk-mode'/'school-
 ev=json.load(open(REPO/'data'/'research'/'reorganizations.json'))['events']; tree=json.load(open(A/'taxonomy'/'kakenhi_full_tree.json'))['nodes']; qs=json.load(open(A/'taxonomy'/'qualifications.json'))['items']
 # 置物に触れると出る話（hints.js）の材料
 talk=dict(quals=[[q['name'],q['work'],q['how'],q['codes']] for q in qs],events=[[ui[e['university']],e['year'],e['kind'],e['target']] for e in ev if e['university'] in ui],fields={c:tree['S_'+c]['name'].removesuffix('関連') for c in sorted(used) if 'S_'+c in tree})
-out=dict(**talk,strengths=[[k,cat['strengths'][k]] for k in sk],kicon={c:kicon[c] for c in sorted(used) if c in kicon},streets=L['streets'],universities=[[u['id'],u['name'],*(SC[u['id']][k] for k in('main','sub'))] for u in uni],groups=[[g['id'],g['name'],gd[g['id']],SLOT[g['major']]] for g in gs],concepts=con,shops=shops,paths=L['paths'],signs=L['signs'],balloons=L['balloons'],tower=L['tower'],station=L['station'])
+# 建物の絵を2組で使い分ける。1=国公立と女子大、0=そのほかの私立
+WOMEN={'jwu','ocha'}; assert WOMEN<=set(ui)
+out=dict(**talk,strengths=[[k,cat['strengths'][k]] for k in sk],kicon={c:kicon[c] for c in sorted(used) if c in kicon},streets=L['streets'],universities=[[u['id'],u['name'],*(SC[u['id']][k] for k in('main','sub')),int(u['type']!='private' or u['id'] in WOMEN)] for u in uni],groups=[[g['id'],g['name'],gd[g['id']],SLOT[g['major']]] for g in gs],concepts=con,shops=shops,paths=L['paths'],signs=L['signs'],balloons=L['balloons'],tower=L['tower'],station=L['station'])
 # 気球でたどる系統樹。学べる学科のある枝だけを残す。大区分の呼び名と絵はカタログの体系樹に合わせる
 LARGE=dict(A=('人文・社会','01010'),B=('理学','16010'),C=('機械・電気・建築','18010'),D=('材料・応用物理','26010'),E=('化学','32010'),F=('農学','38010'),G=('生物学','43010'),H=('薬学・基礎医学','47010'),I=('臨床医学・看護','52010'),J=('情報学','60010'),K=('環境学','63010'))
 M={}
