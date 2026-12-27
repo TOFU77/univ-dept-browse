@@ -96,3 +96,5 @@ body:not(.touch) #cap.in{margin:0;max-width:300px}
 #info .say{background:var(--card);border:1px solid var(--line)}#info .chips .say .dive,#item .dive{background:none;box-shadow:none}
 #info .m div{background:#12141f}#info .w{border-top-color:var(--line)}#info .key i{border-color:#fff4}
 @media(max-width:759px),(orientation:portrait){#info{border-left:0;border-bottom:1px solid var(--line)}}
+/* 上下に分かれる画面では、学科カードを開いている間、店内側の見出しを出さない */
+@media(max-width:759px),(orientation:portrait){#info:not([hidden])~#view #place{display:none}#info:not([hidden])~#view #toast{top:10px}}
