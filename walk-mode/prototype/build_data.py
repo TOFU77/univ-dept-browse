@@ -29,7 +29,7 @@ for s in L['shops']:
         top10=d.get('national_top10') or [],focus=d.get('research_focus') or [],required=d.get('required') or [],year=d.get('year'),page=d.get('faculty_page'),source=d.get('source_url')))
     shops.append([s['x'],s['y'],s['facing'],ui[s['university']],s['faculty'],s['department'],gi[s['group']],[cid(s['group'],k) for k in main],[cid(s['group'],k) for k in common]])
 used={c for k in con for c in k[2]}
-out=dict(strengths=[[k,cat['strengths'][k]] for k in sk],kicon={c:kicon[c] for c in used if c in kicon},streets=L['streets'],universities=[[u['id'],u['name']] for u in uni],groups=[[g['id'],g['name'],gd[g['id']],SLOT[g['major']]] for g in gs],concepts=con,shops=shops,paths=L['paths'],signs=L['signs'],balloons=L['balloons'],tower=L['tower'],station=L['station'])
+out=dict(strengths=[[k,cat['strengths'][k]] for k in sk],kicon={c:kicon[c] for c in sorted(used) if c in kicon},streets=L['streets'],universities=[[u['id'],u['name']] for u in uni],groups=[[g['id'],g['name'],gd[g['id']],SLOT[g['major']]] for g in gs],concepts=con,shops=shops,paths=L['paths'],signs=L['signs'],balloons=L['balloons'],tower=L['tower'],station=L['station'])
 json.dump(out,open(HERE/'walk-data.json','w'),ensure_ascii=False,separators=(',',':'))
 json.dump(detail,open(HERE/'walk-detail.json','w'),ensure_ascii=False,separators=(',',':'))
 (HERE/'icons').mkdir(exist_ok=True)
