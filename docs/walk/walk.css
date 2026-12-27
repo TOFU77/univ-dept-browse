@@ -27,8 +27,8 @@ button:active{filter:brightness(1.25)}
 #item header{display:flex;gap:12px;align-items:center}#item canvas{width:72px;height:72px;flex:none;border-radius:6px;image-rendering:pixelated}
 #item h2{flex:1;margin:0;font-size:20px;line-height:1.35}#item p{margin:10px 0 0;font-size:16px}#item p b{display:block;color:var(--rose);font-size:14px}
 #item button{background:var(--ink);color:#fff;margin-top:12px}
-#bar{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:8px 12px 10px;width:100%;max-width:640px;margin:0 auto}#bar>*{background:#4e4cc7;font-weight:700;padding:6px 4px;font-size:15px}
-#bar a{color:#fff;background:#3b3f5e;border-radius:8px;min-height:44px;display:grid;place-items:center;text-decoration:none}
+#bar{display:flex;justify-content:center;gap:8px;padding:5px 10px 6px}#bar>*{background:#3b3f5e;color:#d9d9cc;padding:3px 12px;font-size:13px;border-radius:6px;min-height:32px}
+#bar a{display:grid;place-items:center;text-decoration:none}
 .sheet{position:absolute;inset:0;background:#1f2233f2;z-index:6;padding:12px;overflow:auto;touch-action:auto}
 .sheet header{display:flex;align-items:center;gap:12px;max-width:640px;margin:0 auto 8px}.sheet h2{flex:1;margin:0;font-size:19px;line-height:1.3}
 .sheet p{max-width:640px;margin:4px auto 10px;font-size:15px}
@@ -80,3 +80,19 @@ body:not(.touch) #cap.in{margin:0;max-width:300px}
 #stall header{position:sticky;top:-12px;background:var(--paper);padding:8px 0;z-index:1}#stall header button{padding:6px 10px;font-size:14px}
 .chips .say .dive,#item .dive,#stall .back{display:block;background:none;color:#515369;font-size:13px;min-height:32px;padding:4px 0;margin:2px 0 0;text-decoration:underline;text-underline-offset:3px;text-align:left}#stall .back{margin-top:12px}
 .sheet .credit{text-align:center;font-size:13px;color:#aab0c4;margin-top:12px}
+#fly{position:absolute;left:0;right:0;bottom:0;max-width:760px;max-height:44%;margin:0 auto;overflow:auto;background:var(--paper);color:var(--ink);border-radius:12px 12px 0 0;padding:0 12px 12px;z-index:4;touch-action:pan-y;overscroll-behavior:contain}
+#fly header{position:sticky;top:0;background:var(--paper);display:flex;gap:8px;align-items:center;padding:9px 0 8px;z-index:1}#fly header div{flex:1;line-height:1.3}#fly header b{display:block;font-size:17px}#fly header small{color:var(--rose);font-weight:700;font-size:13px;display:block}
+#fly button{background:var(--ink);color:#fff}#fly header button{padding:6px 10px;font-size:14px;flex:none}#fly .go{background:var(--rose);font-weight:700}
+#fly i{width:32px;height:32px;background-size:256px auto;border-radius:4px;flex:none;image-rendering:pixelated}
+#fly p{margin:0 0 8px;font-size:15px}#fly p b{display:block;font-size:17px}
+.kids{display:flex;flex-wrap:wrap;gap:6px}.kids button{display:flex;align-items:center;gap:7px;font-size:14px;line-height:1.3;padding:5px 10px 5px 6px;text-align:left}.kids button small{color:var(--cream);font-size:13px;white-space:nowrap}.kids button:not(:has(i)){padding-left:10px}
+.flying #stick{display:none}
+/* 学科カード、手に取った品物、気球の行き先は、カタログと同じ暗い配色 */
+#info,#item,#fly{--paper:#1f2233;--card:#2b2f48;--line:#3b3f5e;--sub:#b3bac9;background:var(--paper);color:#e4e3d8;color-scheme:dark}
+#info{border-left:1px solid var(--line)}#info>header{background:var(--card);border-bottom:1px solid var(--line)}#info header button:not(.go){background:var(--line)}
+#info h3,#item p b,#fly header small{color:var(--cream)}#info section+section{border-top-color:var(--line)}
+#info small,#info .chips .say .dive,#item .dive{color:var(--sub)}#info h2 small{color:var(--cream)}#info a{color:#9ab4f0}
+#info .chips button,#item button,#fly button{background:var(--line);color:#fff}#info .chips.sub button{background:var(--card);box-shadow:inset 0 0 0 1px var(--line)}#info .chips button[aria-expanded=true],#fly .go{background:var(--rose)}
+#info .say{background:var(--card);border:1px solid var(--line)}#info .chips .say .dive,#item .dive{background:none;box-shadow:none}
+#info .m div{background:#12141f}#info .w{border-top-color:var(--line)}#info .key i{border-color:#fff4}
+@media(max-width:759px),(orientation:portrait){#info{border-left:0;border-bottom:1px solid var(--line)}}

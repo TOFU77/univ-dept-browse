@@ -23,7 +23,7 @@ export function renderInfo(root,s,d,{uni,group,CON,STR,toStall,leave,close,touch
  const st=d.students,pr=d.progress,b=d.border,num=sec('学科のようす');
  if(st){num.append(bar('学生数',[[Math.min(100,st.total/60),'#79bee0']],st.total.toLocaleString()+'人'));if(st.male!=null){const m=100*st.male/st.total;num.append(bar('男:女',[[m,'#5d74cf'],[100-m,'#e06767']],`${Math.round(m)}:${Math.round(100-m)}`))}}
  if(pr)num.append(bar('大学院進学',[[pr.rate,'#63b04f']],pr.rate+'%'));
- if(b){const lo=LEVEL(b.min??b.value),hi=LEVEL(b.max??b.value);num.append(bar('難易度',[[hi/7*100,'#a13567']],lo===hi?`${hi}/7`:`${lo}〜${hi}/7`))}
+ if(b){const lo=LEVEL(b.min??b.value),hi=LEVEL(b.max??b.value);num.append(bar('難易度',[[hi/7*100,'#d4996a']],lo===hi?`${hi}/7`:`${lo}〜${hi}/7`))}
  if(st)num.append(note(`学生数は${st.label}、${st.year}年度。`,src(st.source_url,'出典')));if(pr)num.append(note(`進学率は${pr.label}、${pr.year}年度の卒業者${pr.graduates.toLocaleString()}人のうち${pr.further_study.toLocaleString()}人。`,src(pr.source_url,'出典')));
  if(!st&&!pr&&!b)num.append(el('p',{textContent:'掲載された数値がありません。'}));
  // 入試
