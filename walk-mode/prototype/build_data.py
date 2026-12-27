@@ -29,7 +29,10 @@ for s in L['shops']:
         top10=d.get('national_top10') or [],focus=d.get('research_focus') or [],required=d.get('required') or [],year=d.get('year'),page=d.get('faculty_page'),source=d.get('source_url')))
     shops.append([s['x'],s['y'],s['facing'],ui[s['university']],s['faculty'],s['department'],gi[s['group']],[cid(s['group'],k) for k in main],[cid(s['group'],k) for k in common]])
 used={c for k in con for c in k[2]}; SC=json.load(open(REPO/'walk-mode'/'school-colors.json',encoding='utf-8'))['universities']
-out=dict(strengths=[[k,cat['strengths'][k]] for k in sk],kicon={c:kicon[c] for c in sorted(used) if c in kicon},streets=L['streets'],universities=[[u['id'],u['name'],*(SC[u['id']][k] for k in('main','sub'))] for u in uni],groups=[[g['id'],g['name'],gd[g['id']],SLOT[g['major']]] for g in gs],concepts=con,shops=shops,paths=L['paths'],signs=L['signs'],balloons=L['balloons'],tower=L['tower'],station=L['station'])
+ev=json.load(open(REPO/'data'/'research'/'reorganizations.json'))['events']; tree=json.load(open(A/'taxonomy'/'kakenhi_full_tree.json'))['nodes']; qs=json.load(open(A/'taxonomy'/'qualifications.json'))['items']
+# 置物に触れると出る話（hints.js）の材料
+talk=dict(quals=[[q['name'],q['work'],q['how'],q['codes']] for q in qs],events=[[ui[e['university']],e['year'],e['kind'],e['target']] for e in ev if e['university'] in ui],fields={c:tree['S_'+c]['name'].removesuffix('関連') for c in sorted(used) if 'S_'+c in tree})
+out=dict(**talk,strengths=[[k,cat['strengths'][k]] for k in sk],kicon={c:kicon[c] for c in sorted(used) if c in kicon},streets=L['streets'],universities=[[u['id'],u['name'],*(SC[u['id']][k] for k in('main','sub'))] for u in uni],groups=[[g['id'],g['name'],gd[g['id']],SLOT[g['major']]] for g in gs],concepts=con,shops=shops,paths=L['paths'],signs=L['signs'],balloons=L['balloons'],tower=L['tower'],station=L['station'])
 json.dump(out,open(HERE/'walk-data.json','w'),ensure_ascii=False,separators=(',',':'))
 json.dump(detail,open(HERE/'walk-detail.json','w'),ensure_ascii=False,separators=(',',':'))
 (HERE/'icons').mkdir(exist_ok=True)
