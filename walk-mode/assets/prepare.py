@@ -48,3 +48,4 @@ for n in('sky_town','sky_under','sky_kotoba','sky_hyogen','sky_keisan','sky_shiz
     t=np.array(Image.open(RAW/f'{n}.png').convert('RGB')); print(n,'左右の端の差',np.abs(t[:,0].astype(int)-t[:,-1]).mean().round(1),'隣の列の差',np.abs(t[:,0].astype(int)-t[:,1]).mean().round(1)); Image.fromarray(t).save(OUT/f'{n}.webp',quality=88,method=4)
 json.dump(M,open(OUT/'sprites.json','w'),separators=(',',':'))
 for n,l in M.items(): print(n,[(e['box'][2:],e['edge'] if any(e['edge']) else '',e.get('sign')) for e in l])
+import sides; sides.main()   # 店の側面と、背面の絵の番号、屋根の高さ

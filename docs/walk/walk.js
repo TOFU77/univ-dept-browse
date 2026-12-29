@@ -1,12 +1,12 @@
 // 散策モードの試作。街（外）と店の中を別の場面として持ち、同じ操作で歩く
-import{createHints}from'./hints.js?v=99dfa9df0f';
-import{drawUnder,openStall}from'./under.js?v=99dfa9df0f';
-import{buildCellar}from'./cellar.js?v=99dfa9df0f';
-import{createSky}from'./sky.js?v=99dfa9df0f';
+import{createHints}from'./hints.js?v=68cd6e0365';
+import{drawUnder,openStall}from'./under.js?v=68cd6e0365';
+import{buildCellar}from'./cellar.js?v=68cd6e0365';
+import{createSky}from'./sky.js?v=68cd6e0365';
 import * as THREE from 'three';
-import {renderInfo} from './info.js?v=99dfa9df0f';
-import {createDog,placeDog,stepDog,dogView} from './dog.js?v=99dfa9df0f';
-import {sides,symmetric} from './thick.js?v=99dfa9df0f';
+import {renderInfo} from './info.js?v=68cd6e0365';
+import {createDog,placeDog,stepDog,dogView} from './dog.js?v=68cd6e0365';
+import {sides,symmetric} from './thick.js?v=68cd6e0365';
 const $=i=>document.getElementById(i), sleep=ms=>new Promise(r=>setTimeout(r,ms));
 const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const FONT='"Yu Gothic UI","Hiragino Sans","Noto Sans JP",sans-serif';
@@ -22,10 +22,10 @@ const wrap=(g,s,w,n)=>{const o=[''];for(const c of s){if(g.measureText(o.at(-1)+
 const angle=a=>Math.atan2(Math.sin(a),Math.cos(a));
 async function main(){
 // ---- 読み込み
-let got=0;const ART=['facade_1','facade_2','facade_3','facade_1_alt','facade_2_alt','facade_3_alt','back_alt','landmarks','props','dog','guide_cart','transport','cobble','grass','slab','sky_town','back','w_brick','w_plaster','w_stone','w_plank','w_slate','w_hedge','w_ivy'];
+let got=0;const ART=['facade_1','facade_2','facade_3','facade_1_alt','facade_2_alt','facade_3_alt','back_alt','landmarks','props','dog','guide_cart','transport','cobble','grass','slab','sky_town','back','sides','w_slate','w_hedge'];
 const image=async u=>{const i=new Image();i.src=u;await i.decode();return i};
-const SP=await fetch('art/sprites.json?v=99dfa9df0f').then(r=>r.json());
-const [DATA,...imgs]=await Promise.all([fetch('walk-data.json?v=99dfa9df0f').then(r=>r.json()),...ART.map(async n=>{const i=await image((n==='dog'?'../assets/mascot/dog/dog.webp':`art/${n}.webp`));$('loadmsg').textContent=`街を組み立てています。${++got}/${ART.length}`;return i})]);
+const SP=await fetch('art/sprites.json?v=68cd6e0365').then(r=>r.json());
+const [DATA,...imgs]=await Promise.all([fetch('walk-data.json?v=68cd6e0365').then(r=>r.json()),...ART.map(async n=>{const i=await image((n==='dog'?'../assets/mascot/dog/dog.webp':`art/${n}.webp`));$('loadmsg').textContent=`街を組み立てています。${++got}/${ART.length}`;return i})]);
 const IMG=Object.fromEntries(ART.map((n,i)=>[n,imgs[i]]));
 // 店内の絵は街を出したあとに読む
 const PAPER={'ことばと歴史':'kotoba','人と表現':'hyogen','計算とものづくり':'keisan','自然の法則':'shizen','いのちと環境':'inochi','社会のしくみ':'shakai','中央広場':'hiroba'};
@@ -55,7 +55,7 @@ const skyTex=im=>{const t=tex(im,1);t.repeat.set(-2,1);return t},SKYH=126,SKYY=S
 const skies={'中央広場':skyTex(IMG.sky_town)},sky=skyMesh(60,{map:skies['中央広場']}),sky2=skyMesh(59.5,{map:skies['中央広場'],transparent:true,opacity:0});sky.renderOrder=-2;sky2.renderOrder=-1;sky2.visible=false;let skyNow='中央広場',skyNext=null;
 // ---- 地面
 const xs=DATA.paths.map(p=>p[0]),ys=DATA.paths.map(p=>p[1]),X0=Math.min(...xs)-26,X1=Math.max(...xs)+26,Y0=Math.min(...ys)-26,Y1=Math.max(...ys)+26,TS=1.7;
-const T={};for(const n of['cobble','grass','slab','w_brick','w_plaster','w_stone','w_plank','w_slate','w_hedge','w_ivy'])T[n]=tex(IMG[n],1);
+const T={};for(const n of['cobble','grass','slab','w_slate','w_hedge'])T[n]=tex(IMG[n],1);
 function floor(rects,t,h,color='#fff'){const p=[],uv=[],ix=[];rects.forEach(([x,y,w,d],i)=>{for(const[a,b]of[[-1,-1],[1,-1],[1,1],[-1,1]]){const X=x+a*w/2,Y=y+b*d/2;p.push(X,h,-Y);uv.push(X/TS,Y/TS)}ix.push(i*4,i*4+1,i*4+2,i*4,i*4+2,i*4+3)});const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(p,3));g.setAttribute('uv',new THREE.Float32BufferAttribute(uv,2));g.setIndex(ix);const m=new THREE.Mesh(g,basic({map:t,color}));m.frustumCulled=false;town.add(m)}
 floor([[(X0+X1)/2,(Y0+Y1)/2,X1-X0,Y1-Y0]],T.grass,0,'#a9a4cf');
 const kinds=(...k)=>DATA.paths.filter(p=>k.includes(p[2])).map(([x,y])=>[x,y,1,1]);
@@ -67,26 +67,29 @@ const back=.2,FW=1.03,TH=.085,dummy=new THREE.Object3D();
 const frontPos=(s,out=0)=>{const d=DIR[s.f];return[s.x+d[0]*(back+out),s.y+d[1]*(back+out)]};
 function inst(geo,mat,list,place){const m=new THREE.InstancedMesh(geo,mat,list.length);list.forEach((s,i)=>{dummy.scale.set(1,1,1);place(dummy,s);dummy.updateMatrix();m.setMatrixAt(i,dummy.matrix)});m.frustumCulled=false;town.add(m);return m}
 const rotY=f=>Math.PI-f*Math.PI/2;
-// 界隈ごとの [壁の模様, 裏側の絵の番号]
-const WALL={'ことばと歴史':['w_brick',0],'人と表現':['w_plaster',1],'計算とものづくり':['w_plank',3],'自然の法則':['w_stone',2],'いのちと環境':['w_ivy',3],'社会のしくみ':['w_stone',2],'中央広場':['w_plaster',1]};
-const zoneOf=s=>s.special?'中央広場':G[s.g][2];
-{const B=new THREE.BoxGeometry(.93,.74,.68),uv=B.attributes.uv;for(let i=0;i<uv.count;i++)uv.setXY(i,uv.getX(i)*1.05,uv.getY(i)*.84);
- for(const w of new Set(Object.values(WALL).map(a=>a[0])))inst(B,basic({map:T[w],color:'#cdbfe0'}),builds.filter(s=>WALL[zoneOf(s)][0]===w),(o,s)=>{const[x,y]=frontPos(s,-.35);o.position.set(x,.37,-y);o.rotation.set(0,rotY(s.f),0)});
- const r=new THREE.BufferGeometry(),w=.47,d=.36,a=[-w,0,d],b=[w,0,d],c=[w,0,-d],e=[-w,0,-d],p=[-w,.13,0],q=[w,.13,0],v=[...a,...b,...q,...a,...q,...p,...c,...e,...p,...c,...p,...q,...b,...c,...q,...e,...a,...p],col=[];for(let i=0;i<18;i++){const k=new THREE.Color(i<6?'#e6e0ff':i<12?'#a9a2cc':'#7b7399');col.push(k.r,k.g,k.b)}
- r.setAttribute('position',new THREE.Float32BufferAttribute(v,3));r.setAttribute('color',new THREE.Float32BufferAttribute(col,3));r.setAttribute('uv',new THREE.Float32BufferAttribute([0,0,1,0,1,.45,0,0,1,.45,0,.45,0,0,1,0,1,.45,0,0,1,.45,0,.45,0,0,.7,0,.35,.2,0,0,.7,0,.35,.2],2));
- inst(r,basic({map:T.w_slate,vertexColors:true,side:THREE.DoubleSide}),builds,(o,s)=>{const[x,y]=frontPos(s,-.35);o.position.set(x,.74,-y);o.rotation.set(0,rotY(s.f),0)})}
 const slots=new Map();for(const s of builds){const k=s.slot.join();slots.get(k)?.push(s)||slots.set(k,[s])}
+// 側面は、正面の絵から組んだ絵（walk-mode/assets/sides.py）を貼る。屋根は寄棟で、棟の高さは正面と背面の輪郭に隠れる高さにする
+// 面どうしを同じ位置に置くと、動いたときに点滅する。壁の上端は軒の板と瓦の間に収め、屋根は正面と背面の絵から離し、隣の店とは軒も絵も少しずらす
+const HALF=.492,DEEP=.335,EAVE=.722,TILE=1.15,lap=s=>((s.x+s.y)&1)*.004;
+for(const[k,l]of slots){const{at:[x,y,w,h],ridge:R}=SP.sides[k],put=(o,s)=>{const[px,py]=frontPos(s,-.35);o.position.set(px,0,-py);o.rotation.set(0,rotY(s.f),0)};
+ const wall=new THREE.BufferGeometry(),X=.465,Z=.34,H=.73;wall.setAttribute('position',new THREE.Float32BufferAttribute([X,0,Z,X,0,-Z,X,H,-Z,X,H,Z,-X,0,-Z,-X,0,Z,-X,H,Z,-X,H,-Z],3));wall.setAttribute('uv',new THREE.Float32BufferAttribute([0,0,1,0,1,1,0,1,0,0,1,0,1,1,0,1],2));wall.setIndex([0,1,2,0,2,3,4,5,6,4,6,7]);
+ inst(wall,basic({map:tex(canvas(w,h,g=>g.drawImage(IMG.sides,x,y,w,h,0,0,w,h))),color:'#d9cdea'}),l,put);
+ const v=[],col=[],uv=[],q=.16,sl=Math.hypot(DEEP,R-EAVE)*TILE,ss=Math.hypot(HALF-q,R-EAVE)*TILE,tri=(c,...P)=>{const k=new THREE.Color(c);for(const[a,b,z,u,t]of P){v.push(a,b,z);uv.push(u,t);col.push(k.r,k.g,k.b)}};
+ for(const[d,c]of[[1,'#e6e0ff'],[-1,'#a9a2cc']]){const A=[-HALF*d,EAVE,DEEP*d,0,0],B=[HALF*d,EAVE,DEEP*d,2*HALF*TILE,0],C=[q*d,R,0,(HALF+q)*TILE,sl],D=[-q*d,R,0,(HALF-q)*TILE,sl];tri(c,A,B,C,A,C,D)}
+ for(const d of[1,-1])tri('#c4bce2',[HALF*d,EAVE,DEEP*d,0,0],[HALF*d,EAVE,-DEEP*d,2*DEEP*TILE,0],[q*d,R,0,DEEP*TILE,ss]);
+ tri('#4b3550',[-HALF,EAVE,-DEEP,0,0],[HALF,EAVE,-DEEP,1,0],[HALF,EAVE,DEEP,1,1],[-HALF,EAVE,-DEEP,0,0],[HALF,EAVE,DEEP,1,1],[-HALF,EAVE,DEEP,0,1]);
+ const r=new THREE.BufferGeometry();r.setAttribute('position',new THREE.Float32BufferAttribute(v,3));r.setAttribute('color',new THREE.Float32BufferAttribute(col,3));r.setAttribute('uv',new THREE.Float32BufferAttribute(uv,2));inst(r,basic({map:T.w_slate,vertexColors:true,side:THREE.DoubleSide}),l,put)}
 const signBox={},rims=[];
 for(const [k,l] of slots){const [n,i]=k.split(','),e=SP['facade_'+n][i],[bx,by,bw,bh]=e.box,h=FW*bh/bw,[sx,sy,sw,sh]=e.sign;signBox[k]={x:((sx+sw/2)-(bx+bw/2))/bw*FW,y:(by+bh-sy-sh/2)/bw*FW,w:sw/bw*FW};
  const c=crop('facade_'+n,i,560),t=tex(c),tint=s=>new THREE.Color(['#ffffff','#f1e6ff','#ffeedd','#e4ecff'][(s.i??0)%4]),geo=new THREE.PlaneGeometry(FW,h).translate(0,h/2,0);
- const put=out=>(o,s)=>{const[x,y]=frontPos(s,out);o.position.set(x,0,-y);o.rotation.set(0,rotY(s.f),0);if((s.i??0)%2)o.scale.x=-1};
+ const put=out=>(o,s)=>{const[x,y]=frontPos(s,out+lap(s));o.position.set(x,0,-y);o.rotation.set(0,rotY(s.f),0);if((s.i??0)%2)o.scale.x=-1};
  const m=inst(geo,basic({map:t,alphaTest:.5,side:THREE.DoubleSide}),l,put(.006+TH));l.forEach((s,j)=>m.setColorAt(j,tint(s)));
  inst(geo,basic({map:t,alphaTest:.5,side:THREE.DoubleSide,color:'#5a4a78'}),l,put(.004));
  // 側面は近くの店だけに付ける
  const e2=inst(sides(c,FW,h,TH),basic({vertexColors:true,side:THREE.DoubleSide}),l,put(.006+TH));l.forEach((s,j)=>e2.setColorAt(j,tint(s)));e2.count=0;rims.push([e2,l,put(.006+TH),tint])}
 // 裏側。裏道や隣の通りから見える
-for(const B of['back','back_alt'])SP[B].forEach((e,i)=>{const l=builds.filter(s=>WALL[zoneOf(s)][1]===i&&!!U[s.u]?.[4]===(B==='back_alt')),[,,bw,bh]=e.box,h=FW*bh/bw,c=crop(B,i,480),D=.05;
- const put=(o,s)=>{const[x,y]=frontPos(s,-.695-D);o.position.set(x,0,-y);o.rotation.set(0,rotY(s.f)+Math.PI,0);if((s.i??0)%2)o.scale.x=-1};
+for(const B of['back','back_alt'])SP[B].forEach((e,i)=>{const l=builds.filter(s=>SP.sides[s.slot.join()].back===i&&!!U[s.u]?.[4]===(B==='back_alt')),[,,bw,bh]=e.box,h=FW*bh/bw,c=crop(B,i,480),D=.05;
+ const put=(o,s)=>{const[x,y]=frontPos(s,-.695-D-lap(s));o.position.set(x,0,-y);o.rotation.set(0,rotY(s.f)+Math.PI,0);if((s.i??0)%2)o.scale.x=-1};
  inst(new THREE.PlaneGeometry(FW,h).translate(0,h/2,0),basic({map:tex(c),alphaTest:.5,side:THREE.DoubleSide}),l,put);const m=inst(sides(c,FW,h,D),basic({vertexColors:true,side:THREE.DoubleSide}),l,put),w=()=>new THREE.Color('#fff');l.forEach((s,j)=>m.setColorAt(j,w()));m.count=0;rims.push([m,l,put,w])});
 let rimAt='';function rim(){const q=key(Math.round(me.x),Math.round(me.y));if(q===rimAt)return;rimAt=q;for(const[m,l,put,tint]of rims){let n=0;for(const s of l)if(Math.hypot(s.x-me.x,s.y-me.y)<11){dummy.scale.set(1,1,1);put(dummy,s);dummy.updateMatrix();m.setMatrixAt(n,dummy.matrix);m.setColorAt(n++,tint(s))}m.count=n;m.instanceMatrix.needsUpdate=m.instanceColor.needsUpdate=true}}
 // 看板の縁は大学の色（school-colors.json）。確認できない大学と、大学でない店は茶色
@@ -253,7 +256,7 @@ function follow(dt,v){ // 決まった道のりをたどる
  const look2=p.length?p[Math.min(1,p.length-1)]:null;if(look2){const a=angle(yawTo(...look2)-me.yaw);if(performance.now()-(me.free||0)>1500)me.yaw+=a*Math.min(1,dt*5);speed=v;return false}
  speed=0;if(auto.face){const f=auto.face,a=angle(yawTo(f.x,f.y)-me.yaw);me.yaw+=a*Math.min(1,dt*7);me.pitch*=1-Math.min(1,dt*6);if(Math.abs(a)>.03)return false}auto=null;return true}
 function walk(dt){const i=input(),mv=Math.abs(i.f)>.05||Math.abs(i.s)>.05;
- if(auto&&(mv||Math.abs(i.t)>.1)&&!ride)auto=null;if(auto){follow(dt,ride?2.5:2.3);return i}
+ if(auto&&(mv||Math.abs(i.t)>.1)&&!ride)auto=null;if(auto){follow(dt,ride?1.9:2.3);return i}
  if(ride)return i;
  me.yaw-=i.t*dt*2.1*(.45+.55*Math.abs(i.t));if(pad.look)me.yaw-=pad.look*dt*2.4;
  held=i.f>.6&&Math.abs(i.t)<.3?held+dt:0;const v=1.75*(i.run?1.7:1+Math.min(.4,Math.max(0,held-1.2)*.4)),s=Math.sin(me.yaw),c=Math.cos(me.yaw);
@@ -279,7 +282,7 @@ function walkRoom(dt){const o=inside,i=input();o.yaw-=i.t*dt*1.9*(.45+.55*Math.a
  push=out?push+dt:Math.min(push+dt,0);if(push>.3){push=0;leave();return}
  ray.setFromCamera(new THREE.Vector2(0,0),cam);let b=null,ba=.3;for(const q of o.items){if(!q.visible)continue;const v=q.position.clone().sub(cam.position).normalize(),a=v.angleTo(ray.ray.direction);if(a<ba){ba=a;b=q}}
  if(b!==o.sel){if(o.sel)o.sel.scale.setScalar(1);o.sel=b;if(b)b.scale.setScalar(1.07)}}
-let infoOpen=true,details=null,panel=null;const detailP=fetch('walk-detail.json?v=99dfa9df0f').then(r=>r.json()).then(d=>details=d);detailP.catch(()=>{});
+let infoOpen=true,details=null,panel=null;const detailP=fetch('walk-detail.json?v=68cd6e0365').then(r=>r.json()).then(d=>details=d);detailP.catch(()=>{});
 function drawInfo(s){const c=$('info');panel=null;c.hidden=!s||!infoOpen;c.dataset.s=s?s.i:'';if(!s)return;const go=()=>{if(c.dataset.s!==String(s.i))return;panel=renderInfo(c,s,details[s.i],{uni:U[s.u],group:G[s.g],CON,STR,toStall,leave,close:toggleInfo,touch:document.body.classList.contains('touch')})};c.replaceChildren(el('p',{textContent:'学科の情報を読み込んでいます。'}));if(details)go();else detailP.then(go).catch(()=>c.replaceChildren(el('p',{textContent:'学科の情報を読み込めませんでした。'})))}
 function toggleInfo(){infoOpen=!infoOpen;$('item').hidden=true;if(inside){$('info').hidden=!infoOpen;size();caption()}view.focus()}
 function pick(o){const u=o.userData,c=$('item');if(!u.ic)return;if(infoOpen&&panel){panel.open(u);return}const ic=canvas(144,144,g=>{g.imageSmoothingEnabled=false;g.drawImage(u.ic[0],u.ic[1],u.ic[2],u.ic[3],u.ic[3],0,0,144,144)}),x=el('button',{textContent:'棚に戻す'});x.onclick=()=>{c.hidden=true;view.focus()};
@@ -360,7 +363,7 @@ const outOfShop=()=>{inside=null;drawInfo(null);size();$('item').hidden=true};
 // 屋台の前へ移る。k があれば、その学びを開いて見せる
 const visitStall=async(i,k)=>{if(busy)return;busy=true;await fade(1);try{await loadCellar();markUp();const o=cellar.stalls[i];if(inside)outOfShop();await moveTo(o.x,o.y-1,0);look=findLook();caption();if(k!=null)showStall(o.s,null,k)}catch(e){console.error(e);toast('地下街を読み込めませんでした。もう一度お試しください。')}await fade(0);busy=false;save()};
 // 学び → 屋台。店の中からも使うので、並びだけ先に読んでおく
-let stallOf=new Map();const bunchP=fetch('under.json?v=99dfa9df0f').then(r=>r.json()).then(D=>{D.stalls.forEach((s,i)=>s.cards.flat().forEach(k=>stallOf.set(k,i)));return D});bunchP.catch(()=>{});
+let stallOf=new Map();const bunchP=fetch('under.json?v=68cd6e0365').then(r=>r.json()).then(D=>{D.stalls.forEach((s,i)=>s.cards.flat().forEach(k=>stallOf.set(k,i)));return D});bunchP.catch(()=>{});
 const toStall=k=>{const i=stallOf.get(k);return i==null?null:{name:bunch.stalls[i].name,go:()=>{if(ride)endRide('車を降りました。');visitStall(i,k)}}};let bunch=null;bunchP.then(D=>bunch=D).catch(()=>{});
 const drawTown=async()=>{const b=$('under');try{await loadCellar()}catch(e){b.textContent='地下街を読み込めませんでした。もう一度「地下」を押してください。';console.error(e);return}
  const D=cellar.D;if(!b.children.length)drawUnder(b,D,{STR,stallPic,open:s=>showStall(s,ride||!below()?null:async()=>{$('map').hidden=true;view.focus();await visitStall(D.stalls.indexOf(s))})});

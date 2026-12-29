@@ -52,7 +52,7 @@ function runCarts(dt,t){for(const c of carts){
   // いま見えている道から走り出す。回遊路が見えないときは、通りから
   const see=k=>[...ways].filter(([,n])=>n===k).map(([q])=>q.split(',').map(Number)).filter(([x,y])=>{const p=screen(x,.5,y);return p&&p[0]>0&&p[0]<view.clientWidth&&p[1]>60&&p[1]<view.clientHeight-box.offsetHeight-24});
   let l=see('prom');if(l.length<8)l=see('street');c.way=l.length?trip(...l[Math.random()*l.length|0]):[];if(c.way.length<2){c.wait=2;continue}c.s=0;c.len=c.way.length-1;c.on=true}
- c.s+=dt*3.2;const[x,y]=spot(c,c.s),[x2,y2]=spot(c,c.s+.8),a=screen(x,.3,y),b=screen(x2,.3,y2);if(a&&b&&Math.abs(b[0]-a[0])>1.5)c.face=b[0]>a[0]?0:1;
+ c.s+=dt*2.2;const[x,y]=spot(c,c.s),[x2,y2]=spot(c,c.s+.8),a=screen(x,.3,y),b=screen(x2,.3,y2);if(a&&b&&Math.abs(b[0]-a[0])>1.5)c.face=b[0]>a[0]?0:1;
  c.o.visible=true;c.o.position.set(x,.02+Math.abs(Math.sin(t/110))*.012,-y);c.o.material.map=frames[(t/110|0)%4][c.face];c.o.material.opacity=clamp(Math.min(c.s,c.len-c.s)/2,0,1);
  if(c.s>c.len){c.on=c.o.visible=false;c.wait=7+Math.random()*12}}}
 // ---- 動き

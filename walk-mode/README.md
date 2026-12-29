@@ -15,6 +15,7 @@
 | prototype/ | 歩ける試作。`walk.js`=街と店内、`info.js`=学科情報の枠、`cellar.js`=歩ける地下街、`under.js`=地下街の地図と屋台の中身、`hints.js`=置物の短い話、`dog.js`=犬の動き（assets/mascot/dog からの写し）、`thick.js`=絵の厚み、`build_data.py`=データと画像を用意 |
 | assets/raw/ | 受け取った素材の原本。依頼書のファイル名のまま入れ、加工しない |
 | assets/prepare.py | 原本を切り分け、看板の位置を探し、縮小して assets/ready/ に書く |
+| assets/sides.py | 店の側面を正面の絵から組み、屋根の高さを測る。`prepare.py` の最後にも流れる |
 | assets/ready/ | 加工済みの素材と、位置の一覧 `sprites.json`（自動生成） |
 
 配置を作り直すとき: `python3 walk-mode/layout/draw.py`（座標と配置図を更新し、検査の結果を表示する）。続けて `python3 walk-mode/prototype/build_data.py` で試作のデータを作り、画像をそろえる。
