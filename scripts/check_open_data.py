@@ -57,4 +57,10 @@ for d in rows:
 # 画面と案内から、スクリプトなしのリンクでたどれる
 page = re.sub(r"<script.*?</script>", "", (ROOT / "docs/index.html").read_text(encoding="utf-8"), flags=re.S)
 assert '<a href="data/">研究・分析用データ</a>' in page
+assert '<a href="guide/">' in page
+# 紹介ページから開く学科が、すべて一覧にある（学科名が変わったら guide_page.py を実行し直す）
+guide = (ROOT / "docs/guide/index.html").read_text(encoding="utf-8")
+apps = {d["app_url"].replace(SITE, "../") for d in t["departments"]}
+links = set(re.findall(r'href="(\.\./\?dept=[^"]+)"', guide))
+assert links and links <= apps, links - apps
 print("open data", len(rel), "relations", dict(n), "vocabulary", dict(words))
