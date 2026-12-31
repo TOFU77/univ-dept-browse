@@ -228,7 +228,8 @@ def main():
     out = ROOT / "docs/data"
     export(out, I, T)
     (out / "index.html").write_text(page(out, I, T), encoding="utf-8", newline="\n")
-    sitemap(ROOT / "docs/sitemap.xml", [SITE, SITE + "guide/", SITE + "explore/", SITE + "walk/", SITE + "data/"])
+    sitemap(ROOT / "docs/sitemap.xml", [SITE, SITE + "guide/", SITE + "explore/", SITE + "walk/", SITE + "data/"]
+            + [f'{SITE}fields/{g["group_id"].split(":")[1]}/' for t in T if t["name"] == "groups" for g in t["rows"]])
     print("docs/data/", {t["name"]: len(t["rows"]) for t in T})
 
 

@@ -27,7 +27,7 @@
 - **データを直したあと**: `scripts/publish_data.sh`（集計 → 書き出し → docs/ へコピー → 検査。約30秒）。就職先業種を直したときは先に `scripts/employment_build.py`
 - **足りないデータを見る**: `python3 scripts/university_status.py [大学id]`、中身の概念が少ない学科は `--thin`
 
-画面は docs/index.html と docs/explore/index.html を直接編集する。散策モードは walk-mode/prototype/ を直し、`python3 scripts/build_walk.py`（numpy と Pillow が要る）で docs/walk/ に書き出す（docs/walk/ は直接編集しない）。docs/app-data（画面用）と docs/assets は自動でコピーされ、docs/data（研究・分析用の配布データ）と docs/sitemap.xml は scripts/open_data.py が作るので編集しない。紹介ページ docs/guide/index.html の案内文は scripts/guide_page.py を直して実行する。
+画面は docs/index.html と docs/explore/index.html を直接編集する。散策モードは walk-mode/prototype/ を直し、`python3 scripts/build_walk.py`（numpy と Pillow が要る）で docs/walk/ に書き出す（docs/walk/ は直接編集しない）。docs/app-data（画面用）と docs/assets は自動でコピーされ、docs/data（研究・分析用の配布データ）と docs/sitemap.xml は scripts/open_data.py が作るので編集しない。紹介ページ docs/guide/index.html の案内文は scripts/guide_page.py、分野ごとの docs/fields/ の案内文は scripts/field_pages.py を直して実行する。
 制作メモ（判断理由・収集の課題）は画面に出さず notes/ とプロジェクトの memory に残す。main に直接 push する。
 
 ## データのルール（要約。詳細は notes/data-policy.md）
@@ -48,7 +48,7 @@
 ## ディレクトリ
 
 ```
-docs/                     公開フォルダ（GitHub Pages）。index.html=カタログ、explore/=関心占い、walk/=散策モード（自動生成）、guide/=検索から来た人への紹介と巡り方（自動生成）、app-data・assets=自動コピー、data/=研究用の配布データ（自動生成）
+docs/                     公開フォルダ（GitHub Pages）。index.html=カタログ、explore/=関心占い、walk/=散策モード（自動生成）、guide/=検索から来た人への紹介と巡り方、fields/=37分野の紹介（どちらも自動生成）、app-data・assets=自動コピー、data/=研究用の配布データ（自動生成）
 data/                     元データと生成物（何がどちらかは notes/architecture.md）
 scripts/                  取得・集計・検査。入口は publish_data.sh、university_*.{py,sh}、explore_candidates.py
 assets/                   グループ・強み・科研費小区分のアイコン、マスコット（犬の全コマと動きは mascot/dog/、ほかのアプリからも参照するのでファイル名を変えない）、配色（rampy16）

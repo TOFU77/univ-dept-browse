@@ -30,6 +30,7 @@ run build_site
 run build_walk
 run open_data
 run guide_page
+run field_pages
 echo "docs/ を更新しました"
 [ "${1:-}" = "--no-check" ] && exit 0
 # 4. 検査

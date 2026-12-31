@@ -26,6 +26,8 @@ CSS = """
 .ways img{width:100%;height:auto;display:block;border-radius:8px;border:1px solid #515369}
 .fields{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px}.fields li{margin:0}
 .fields a{display:block;padding:7px 12px;border:1px solid #515369;border-radius:6px;text-decoration:none}
+.topic h3 small{margin-left:.8em;color:#a3abbb;font-weight:400}
+.depts{list-style:none;padding:0;margin:.2em 0 1em}.depts li{padding:6px 0}.depts a{display:inline-block;padding:2px 0}.depts small{display:block;color:#a3abbb;font-size:.85rem;line-height:1.6}
 .note{color:#a3abbb;font-size:.88rem}"""
 
 
@@ -33,10 +35,39 @@ def load(name):
     return json.loads((ROOT / f"docs/data/{name}.json").read_text(encoding="utf-8"))["records"]
 
 
-def dept_name(d):
+def dept_name(d, university=True):
     """学科を置かない学部は学部名だけにする。"""
+    head = d["university_name"] + " " if university else ""
     name = d["department"]
-    return f'{d["university_name"]} {d["faculty"]}' if "学科区分なし" in name else f'{d["university_name"]} {d["faculty"]} {name}'
+    return head + (d["faculty"] if "学科区分なし" in name else f'{d["faculty"]} {name}')
+
+
+def dept_link(d, text, depth=1):
+    return f'<a href="{esc(d["app_url"].replace(SITE, "../" * depth))}">{esc(text)}</a>'
+
+
+def shell(title, desc, path, body, script):
+    """紹介ページと分野ページに共通の外枠。path は docs/ からの場所。"""
+    up, url = "../" * path.count("/"), SITE + path
+    return f'''<!doctype html>
+<!-- {script} が作る。直接編集しない -->
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark"><meta name="theme-color" content="#252945">
+<link rel="icon" type="image/png" sizes="32x32" href="{up}assets/mascot/mascot-32.png">
+<link rel="apple-touch-icon" href="{up}assets/mascot/mascot-180.png">
+<title>{esc(title)}</title><link rel="canonical" href="{url}"><meta name="description" content="{esc(desc)}">
+<meta property="og:type" content="website"><meta property="og:locale" content="ja_JP"><meta property="og:site_name" content="学部カタログ">
+<meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}">
+<meta property="og:url" content="{url}"><meta property="og:image" content="{SITE}assets/mascot/mascot-256.png"><meta name="twitter:card" content="summary">
+<style>{STYLE}{CSS}</style></head>
+<body><header><a class="brand" href="{up}"><img src="{up}assets/mascot/mascot-64.png" alt="" width="32" height="32">学部カタログ</a><a class="back" href="{up}">カタログを開く</a></header>
+<main>
+{body}
+<p class="note">© 2026 福田徹　画像（アイコン・マスコットなど）の生成に ChatGPT を利用しています。　<a href="{up}data/">研究・分析用データ</a></p>
+</main>
+</body></html>
+'''
 
 
 def main():
@@ -50,7 +81,6 @@ def main():
         elif r["relation"] == "department_teaches_concept":
             teach[r["to_id"]][r["from_id"]] = r["basis"]
     label = {t["label"]: t for t in load("topics")}
-    link = lambda d, text: f'<a href="{esc(d["app_url"].replace(SITE, "../"))}">{esc(text)}</a>'
 
     used, topics = Counter(), ""      # 例に出す大学が偏らないように、まだ出していない大学から選ぶ
     for name in TOPICS:
@@ -64,42 +94,25 @@ def main():
             ok = [d for d in found[g] if "仮称" not in d] or list(found[g])
             pick = depts[min(ok, key=lambda d: (used[depts[d]["university_name"]], found[g][d], d))]
             used[pick["university_name"]] += 1
-            rows += f'<li><span>{esc(gname[g])}</span>{link(pick, dept_name(pick))}</li>'
+            rows += f'<li><span>{esc(gname[g])}</span>{dept_link(pick, dept_name(pick))}</li>'
         topics += (f'<section class="topic"><h3>{esc(name)}</h3><p>{esc(t["explanation"])}</p>'
                    f'<details{"" if topics else " open"}><summary>{len(found)}分野の{sum(map(len, found.values()))}学科で学べる。分野ごとの例</summary><ul>{rows}</ul></details></section>')
 
-    size, first = Counter(d["group_id"] for d in depts.values()), {}
-    for d in depts.values():
-        first.setdefault(d["group_id"], d)
+    size = Counter(d["group_id"] for d in depts.values())
     fields = ""
     for major in dict.fromkeys(g["major"] for g in groups):
-        items = "".join(f'<li>{link(first[g["group_id"]], g["name"] + " " + str(size[g["group_id"]]))}</li>'
-                        for g in groups if g["major"] == major and g["group_id"] in first)
+        items = "".join(f'<li><a href="../fields/{g["group_id"].split(":")[1]}/">{esc(g["name"])} {size[g["group_id"]]}</a></li>'
+                        for g in groups if g["major"] == major)
         fields += f'<h3>{esc(major)}</h3><ul class="fields">{items}</ul>'
     univs = defaultdict(list)
     for u, kind in dict.fromkeys((d["university_name"], d["university_type"]) for d in depts.values()):
         univs[kind].append(u)
     ulist = "".join(f"<li><strong>{esc(k)}</strong>　{esc('、'.join(v))}</li>" for k, v in univs.items())
-    nu, nd, ng = sum(map(len, univs.values())), len(depts), len(first)
+    nu, nd, ng = sum(map(len, univs.values())), len(depts), len(groups)
 
     title = f"興味から大学の学部・学科を探す｜関東{nu}大学の学部カタログ"
     desc = f"学部が決められない高校生へ。気になることを出発点に、関東{nu}大学{nd}学科で学ぶ内容を、文系・理系や学部の枠を越えて見比べられる無料サイトの紹介と巡り方です。"
-    url = SITE + "guide/"
-    page = f'''<!doctype html>
-<!-- scripts/guide_page.py が作る。直接編集しない -->
-<html lang="ja"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="color-scheme" content="dark"><meta name="theme-color" content="#252945">
-<link rel="icon" type="image/png" sizes="32x32" href="../assets/mascot/mascot-32.png">
-<link rel="apple-touch-icon" href="../assets/mascot/mascot-180.png">
-<title>{esc(title)}</title><link rel="canonical" href="{url}"><meta name="description" content="{esc(desc)}">
-<meta property="og:type" content="website"><meta property="og:locale" content="ja_JP"><meta property="og:site_name" content="学部カタログ">
-<meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}">
-<meta property="og:url" content="{url}"><meta property="og:image" content="{SITE}assets/mascot/mascot-256.png"><meta name="twitter:card" content="summary">
-<style>{STYLE}{CSS}</style></head>
-<body><header><a class="brand" href="../"><img src="../assets/mascot/mascot-64.png" alt="" width="32" height="32">学部カタログ</a><a class="back" href="../">カタログを開く</a></header>
-<main>
-<h1>興味から、大学の学部・学科を探す</h1>
+    body = f'''<h1>興味から、大学の学部・学科を探す</h1>
 <p class="lead">学部がまだ決められない。気になることはあるけれど、どの学部で学べるのか分からない。そんな高校生のためのサイトです。関東の{nu}大学{nd}学科について、授業で何を学ぶのかを、学部や大学の枠を越えて見比べられます。無料で、登録は要りません。</p>
 <div class="go"><a class="main" href="../explore/"><b>関心占いから始める</b>まだ決まっていない人へ</a><a href="../"><b>カタログを開く</b>気になる分野や大学がある人へ</a></div>
 
@@ -124,21 +137,17 @@ def main():
 <ol><li><a href="../">カタログ</a>の「分野で見る」で、同じ分野の学科を大学どうしで見比べます。</li><li>「大学で見る」に切り替えて、その大学の隣の学部ものぞいてみます。</li><li>候補が絞れたら、大学の公式サイトで最新のカリキュラムと入試要項を確かめます。</li></ol>
 
 <h2>{ng}の分野から探す</h2>
-<p>数字は、載っている学科の数です。押すと、その分野の学科が並びます。</p>
+<p>数字は、載っている学科の数です。押すと、その分野で学ぶ内容と、大学ごとの学科の一覧が開きます。</p>
 {fields}
 
 <h2>載っている大学（{nu}校）</h2>
 <ul>{ulist}</ul>
 
 <h2>このサイトについて</h2>
-<p>個人が作っている、大学から独立したサイトです。学ぶ内容は、各大学が公式に公開しているカリキュラムをもとにまとめました。偏差値と入試科目は、河合塾の Kei-Net の情報です。制度やカリキュラムは変わることがあるので、出願の前には必ず大学の公式サイトで確かめてください。</p>
-<p class="note">© 2026 福田徹　画像（アイコン・マスコットなど）の生成に ChatGPT を利用しています。　<a href="../data/">研究・分析用データ</a></p>
-</main>
-</body></html>
-'''
+<p>個人が作っている、大学から独立したサイトです。学ぶ内容は、各大学が公式に公開しているカリキュラムをもとにまとめました。偏差値と入試科目は、河合塾の Kei-Net の情報です。制度やカリキュラムは変わることがあるので、出願の前には必ず大学の公式サイトで確かめてください。</p>'''
     out = ROOT / "docs/guide/index.html"
     out.parent.mkdir(exist_ok=True)
-    out.write_text(page, encoding="utf-8", newline="\n")
+    out.write_text(shell(title, desc, "guide/", body, "scripts/guide_page.py"), encoding="utf-8", newline="\n")
     print("docs/guide/", nu, "大学", nd, "学科", ng, "分野", len(desc), "字の説明文")
 
 

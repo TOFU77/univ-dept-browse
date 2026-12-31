@@ -63,4 +63,12 @@ guide = (ROOT / "docs/guide/index.html").read_text(encoding="utf-8")
 apps = {d["app_url"].replace(SITE, "../") for d in t["departments"]}
 links = set(re.findall(r'href="(\.\./\?dept=[^"]+)"', guide))
 assert links and links <= apps, links - apps
+# 分野ページは、その分野の学科をすべて載せ、行き先のないリンクがない
+for g in t["groups"]:
+    p = ROOT / "docs/fields" / g["group_id"].split(":")[1] / "index.html"
+    s = p.read_text(encoding="utf-8")
+    want = {d["app_url"].replace(SITE, "../../") for d in t["departments"] if d["group_id"] == g["group_id"]}
+    assert set(re.findall(r'href="(\.\./\.\./\?dept=[^"]+)"', s)) == want, p
+    for h in re.findall(r'href="(\.\.?/[^"?]*)"', s):
+        assert (p.parent / h).exists(), (p, h)
 print("open data", len(rel), "relations", dict(n), "vocabulary", dict(words))
