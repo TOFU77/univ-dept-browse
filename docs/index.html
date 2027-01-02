@@ -35,6 +35,10 @@ button{font:inherit;color:inherit}
 header{background:var(--ink);color:var(--paper);padding:4px 10px;padding-top:max(4px,env(safe-area-inset-top));display:flex;align-items:center;gap:8px}
 header .here{flex:1;min-width:0;font-size:12px;color:var(--sky);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 header .interest{flex:none;display:inline-flex;align-items:center;position:relative;min-height:20px;padding:1px 4px;border:1px solid var(--cream);border-radius:5px;color:var(--cream);font-size:11px;line-height:1.25;font-weight:600;white-space:nowrap;text-decoration:none}
+header .about,.about.inlist{display:none}
+.about.inlist{margin:0 0 6px;padding:7px 4px;border:1px solid var(--cream);border-radius:5px;color:var(--cream);font-size:11px;line-height:1.25;font-weight:600;text-align:center;text-decoration:none}
+.about.inlist:focus-visible{outline:2px solid var(--aqua);outline-offset:-2px}
+@media (max-width:899px){.about.inlist{display:block}}
 header .interest::before{content:"";position:absolute;inset:-6px -4px}
 header .interest.has-history{color:var(--fg2);border-color:var(--mute);font-weight:400}
 header .interest:focus-visible{outline:2px solid var(--aqua);outline-offset:2px}
@@ -283,6 +287,10 @@ footer{background:var(--ink);padding:0 8px;padding-bottom:max(6px,env(safe-area-
   .chip img{width:18px;height:18px}
   .chip.noimg{padding-left:8px}
   header{grid-column:1 / -1}
+  header .here{flex:0 1 auto}
+  header .about:not([hidden]){display:inline-flex}
+  header .here + .about{margin:0 4px}
+  header .about + .interest{margin-left:auto}
   #tree{display:flex;grid-column:1;grid-row:2 / span 3;border-right:2px solid var(--plum)}
   main,#filters,footer{grid-column:2}
   .views button.treetab{display:none}
@@ -298,6 +306,7 @@ footer{background:var(--ink);padding:0 8px;padding-bottom:max(6px,env(safe-area-
 <body>
 <header>
   <div class="here" id="here">読み込み中…</div>
+  <a class="interest about" id="about" target="_blank" rel="noopener" hidden>解説文を読む<span aria-hidden="true"> ↗</span></a>
   <a class="interest" href="./explore/" target="_blank" rel="noopener" aria-label="関心占い（よりみち学部帖を新しいタブで開く）">関心占い<span aria-hidden="true"> ↗</span></a>
   <a class="interest stroll" href="./walk/" target="_blank" rel="noopener" aria-label="散策モード（学科の街を新しいタブで開く）">散策モード<span aria-hidden="true"> ↗</span></a>
   <button class="cr" id="crBtn" title="使い方を表示"><img src="assets/mascot/mascot-64.png" alt="使い方"></button>
@@ -354,7 +363,7 @@ function syncInterestLink(){
     const runs=JSON.parse(localStorage.getItem("yorimichi.v1")||"[]");
     used=Array.isArray(runs)&&runs.some(r=>r?.answers?.length>0||r?.history?.length>0||r?.stage==="result"||r?.stage==="deck");
   }catch{}
-  document.querySelector("header .interest").classList.toggle("has-history",used);
+  document.querySelector("header .interest:not(.about)").classList.toggle("has-history",used);
 }
 syncInterestLink();
 window.addEventListener("pageshow",syncInterestLink);
@@ -442,6 +451,13 @@ function renderList(){
     h += `<button class="tile ${cls} ${state.sel===keyOf(d)?"sel":""}" data-k="${keyOf(d)}">
       <div class="u">${d.faculty}${unitOf(d).tag||""}</div><div class="d">${d.department}</div>
       ${f?`<div class="f">${f}</div>`:d.standard_type?`<div class="f">標準型</div>`:""}</button>`;
+  }
+  // 分野の紹介ページ（docs/fields/）へ。PCは現在地の横、スマホは上の帯に入らないので一覧の先頭
+  const ab = $("#about"), url = state.view==="group" && state.gmap[state.filter] ? `./fields/${state.filter}/` : "";
+  ab.hidden = !url;
+  if(url){
+    const label = `${state.gmap[state.filter].name}の解説文を読む（新しいタブで開く）`; ab.href = url; ab.setAttribute("aria-label", label);
+    h = `<a class="about inlist" href="${url}" target="_blank" rel="noopener" aria-label="${label}">解説文を読む<span aria-hidden="true"> ↗</span></a>` + h;
   }
   list.innerHTML = h || `<div class="empty" style="font-size:12px;color:var(--mute);padding:10px">まだありません</div>`;
   list.scrollTop = 0;

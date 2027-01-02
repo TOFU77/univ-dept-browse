@@ -95,7 +95,7 @@ INTRO = {
 
 # 学ぶ前に触ってみられる、作者のほかのサイト。自然につながる分野にだけ置く
 TRY = {
-"business": '<p class="note">※これは学ぶ内容ではなく、同じ作者の別サイトの案内です。会計を少しのぞいてみたい人には、架空の会社の財務諸表を読んで打ち手を選ぶ無料のゲーム「<a href="https://tofu77.github.io/accounting_model/" target="_blank" rel="noopener">大河のほとり　賽と算盤</a>」があります（別のタブで開きます）。1件3分ほどで、予備知識は要りません。</p>',
+"business": '<p class="note">※これは学ぶ内容ではなく、同じ作者の別サイトの案内です。会計を少しのぞいてみたい人には、架空の会社の財務諸表を読んで打ち手を選ぶ無料のゲーム「<a href="https://tofu77.github.io/accounting_model/" target="_blank" rel="noopener">大河のほとり　賽と算盤</a>」があります（別のタブで開きます）。1件3分ほどで、予備知識は要りません。</p>\n',
 }
 
 
@@ -151,9 +151,9 @@ def main():
 <p class="lead">{esc(about)}</p>
 <p>{esc(differ)}このページでは、「{esc(g["name"])}」の分野にまとめた関東の{nu}大学{len(ds)}学科を見比べられます。</p>
 <div class="go"><a class="main" href="{esc(ds[0]["app_url"].replace("https://tofu77.github.io/univ-dept-browse/", "../../"))}"><b>カタログで見比べる</b>入試科目、偏差値、男女比、就職先の業種も</a><a href="../../explore/"><b>関心占いで探す</b>ほかの分野も気になる人へ</a></div>
-<h2>よく学ぶ内容</h2>
+{TRY.get(fid, "")}<h2>よく学ぶ内容</h2>
 <p>各学科のカリキュラムに出てくる内容のうち、扱う学科が多いものです。</p>
-{learn}{TRY.get(fid, "")}
+{learn}
 <h2>大学ごとの学科と、学ぶ内容の例</h2>
 <p>学科名の下には、上の「よく学ぶ内容」以外で、その学科のカリキュラムに出てくるものを挙げました（ほかにないときは「よく学ぶ内容」から）。学科名を押すと、カタログで詳しい内容が開きます。</p>
 {rows}</ul>
