@@ -93,6 +93,12 @@ INTRO = {
 }
 
 
+# 学ぶ前に触ってみられる、作者のほかのサイト。自然につながる分野にだけ置く
+TRY = {
+"business": '<section class="topic"><h3>会計をのぞいてみる</h3><p>架空の会社の財務諸表を読んで打ち手を選ぶ、無料のゲーム「<a href="https://tofu77.github.io/accounting_model/" target="_blank" rel="noopener">大河のほとり　賽と算盤</a>」があります。1件3分ほどで、予備知識は要りません。</p><p class="note">同じ作者の別のサイトです。会社も出来事も架空です。</p></section>',
+}
+
+
 def main():
     groups, depts, topics, concepts = load("groups"), load("departments"), load("topics"), {c["concept_id"]: c for c in load("concepts")}
     gname = {g["group_id"]: g["name"] for g in groups}
@@ -147,7 +153,7 @@ def main():
 <div class="go"><a class="main" href="{esc(ds[0]["app_url"].replace("https://tofu77.github.io/univ-dept-browse/", "../../"))}"><b>カタログで見比べる</b>入試科目、偏差値、男女比、就職先の業種も</a><a href="../../explore/"><b>関心占いで探す</b>ほかの分野も気になる人へ</a></div>
 <h2>よく学ぶ内容</h2>
 <p>各学科のカリキュラムに出てくる内容のうち、扱う学科が多いものです。</p>
-{learn}
+{learn}{TRY.get(fid, "")}
 <h2>大学ごとの学科と、学ぶ内容の例</h2>
 <p>学科名の下には、上の「よく学ぶ内容」以外で、その学科のカリキュラムに出てくるものを挙げました（ほかにないときは「よく学ぶ内容」から）。学科名を押すと、カタログで詳しい内容が開きます。</p>
 {rows}</ul>
