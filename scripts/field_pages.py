@@ -95,7 +95,7 @@ INTRO = {
 
 # 学ぶ前に触ってみられる、作者のほかのサイト。自然につながる分野にだけ置く
 TRY = {
-"business": '<p class="note">※ここからは学ぶ内容ではなく、同じ作者の別サイトの案内です。会計を少しのぞいてみたい人には、架空の会社の財務諸表を読んで打ち手を選ぶ無料のゲーム「<a href="https://tofu77.github.io/accounting_model/" target="_blank" rel="noopener">大河のほとり　賽と算盤</a>」があります（別のタブで開きます）。1件3分ほどで、予備知識は要りません。</p>',
+"business": '<p class="note">※これは学ぶ内容ではなく、同じ作者の別サイトの案内です。会計を少しのぞいてみたい人には、架空の会社の財務諸表を読んで打ち手を選ぶ無料のゲーム「<a href="https://tofu77.github.io/accounting_model/" target="_blank" rel="noopener">大河のほとり　賽と算盤</a>」があります（別のタブで開きます）。1件3分ほどで、予備知識は要りません。</p>',
 }
 
 
