@@ -96,6 +96,10 @@ INTRO = {
 # 学ぶ前に触ってみられる、作者のほかのサイト。自然につながる分野にだけ置く
 TRY = {
 "business": '<p class="note">※会計を少しのぞいてみたい人には、架空の会社の財務諸表を読んで打ち手を選ぶ無料のゲーム「<a href="https://tofu77.github.io/accounting_model/" target="_blank" rel="noopener">大河のほとり　賽と算盤</a>」があります（別のタブで開きます）。1件3分ほどで、予備知識は要りません。これは学ぶ内容ではなく、同じ作者の別サイトの紹介です。</p>\n',
+"electrical-electronic": '<p class="note">※半導体や電子の技術が、いま何に使われようとしているのかをのぞいてみたい人には、技術と産業のつながりを記事からたどれる無料のサイト「<a href="https://tofu77.github.io/semi-tech-dashboard-draft/" target="_blank" rel="noopener">シーズ×アプリ 俯瞰ダッシュボード</a>」があります（別のタブで開きます）。1950年代からの技術の転換点の読み物もあります。これは学ぶ内容ではなく、同じ作者の別サイトの紹介です。</p>\n',
+"applied-chemistry-materials": '<p class="note">※材料の技術が、半導体などの産業にどうつながるのかをのぞいてみたい人には、技術と応用の動きを記事からたどれる無料のサイト「<a href="https://tofu77.github.io/semi-tech-dashboard-draft/" target="_blank" rel="noopener">シーズ×アプリ 俯瞰ダッシュボード</a>」があります（別のタブで開きます）。1950年代からの技術の転換点の読み物もあります。これは学ぶ内容ではなく、同じ作者の別サイトの紹介です。</p>\n',
+"information-computer": '<p class="note">※ITサービスの裏側を少しのぞいてみたい人には、町の写真館からの注文に応えながら、サーバーやクラウドの部品を組み立てる無料の教材「<a href="https://tofu77.github.io/Cloud_building_blocks/" target="_blank" rel="noopener">Cloud building blocks</a>」があります（別のタブで開きます）。登録は要りません。これは学ぶ内容ではなく、同じ作者の別サイトの紹介です。</p>\n',
+"philosophy-religion": '<p class="note">※昔の人の言葉に少しふれてみたい人には、仏典、聖書、論語、哲学書などの524の句を、読んだり、街を歩いたりしながらたどれる無料のサイト「<a href="https://tofu77.github.io/buddhist_ref/index.html#about" target="_blank" rel="noopener">Buddhist Reference</a>」があります（別のタブで開きます）。登録は要りません。これは学ぶ内容ではなく、同じ作者の別サイトの紹介です。</p>\n',
 }
 
 
